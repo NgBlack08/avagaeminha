@@ -28,6 +28,7 @@ const ARQUIVOS = [
   "js/gerado/dados-base.js",
   "js/plano-gratis.js",
   "js/engine.js",
+  "js/jornada-engine.js",
 ];
 
 /* Lidos uma vez só: são ~2 MB de fonte e cada teste monta um contexto. */

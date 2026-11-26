@@ -8,18 +8,19 @@ const $ = sel => document.querySelector(sel);
 const MAIN = () => $("#main");
 
 const VIEWS = [
-  { id: "dashboard",  nome: "Dashboard",             ico: "◧" },
-  { id: "planoestudo",nome: "Plano de Estudo",       ico: "📅" },
-  { id: "banco",      nome: "Banco de Questões",     ico: "▤" },
-  { id: "simulado",   nome: "Simulado Adaptativo",   ico: "▶" },
-  { id: "prova",      nome: "Modo Prova",            ico: "◈" },
-  { id: "ranking",    nome: "Ranking & Desafios",    ico: "🏆" },
-  { id: "raiox",      nome: "Raio-X da Banca",       ico: "◉" },
-  { id: "pegadinhas", nome: "Detector de Pegadinhas",ico: "⚠" },
-  { id: "predicao",   nome: "Predição de Cobrança",  ico: "↗" },
-  { id: "estrategias",nome: "Estratégias",           ico: "✦" },
-  { id: "perfil",     nome: "Meu Perfil",            ico: "◔" },
-  { id: "planos",     nome: "Planos",                ico: "💳" },
+  { id: "dashboard",  nome: "Dashboard",             ico: "◧", secao: "Treinamento" },
+  { id: "planoestudo",nome: "Plano de Estudo",       ico: "📅", secao: "Treinamento" },
+  { id: "jornada",    nome: "Modo Campanha",         ico: "🎮", secao: "Treinamento" },
+  { id: "banco",      nome: "Banco de Questões",     ico: "▤", secao: "Treinamento" },
+  { id: "simulado",   nome: "Simulado Adaptativo",   ico: "▶", secao: "Treinamento" },
+  { id: "prova",      nome: "Modo Prova",            ico: "◈", secao: "Treinamento" },
+  { id: "ranking",    nome: "Ranking & Desafios",    ico: "🏆", secao: "Competição" },
+  { id: "raiox",      nome: "Raio-X da Banca",       ico: "◉", secao: "Inteligência" },
+  { id: "pegadinhas", nome: "Detector de Pegadinhas",ico: "⚠", secao: "Inteligência" },
+  { id: "predicao",   nome: "Predição de Cobrança",  ico: "↗", secao: "Inteligência" },
+  { id: "estrategias",nome: "Estratégias",           ico: "✦", secao: "Inteligência" },
+  { id: "perfil",     nome: "Meu Perfil",            ico: "◔", secao: "Você" },
+  { id: "planos",     nome: "Planos",                ico: "💳", secao: "Você" },
 ];
 
 let currentView = "dashboard";
@@ -225,15 +226,12 @@ async function tratarRetornoMercadoPago() {
 
 function renderSidebar() {
   const nav = $("#nav");
+  /* Seções pelo campo `secao`, não por índice: com slice(0,5) etc., inserir
+     uma tela nova deslocava todas as seções seguintes. */
+  const secoes = [...new Set(VIEWS.map(v => v.secao))];
   nav.innerHTML =
-    '<div class="nav-sep">Treinamento</div>' +
-    VIEWS.slice(0, 5).map(navBtn).join("") +
-    '<div class="nav-sep">Competição</div>' +
-    VIEWS.slice(5, 6).map(navBtn).join("") +
-    '<div class="nav-sep">Inteligência</div>' +
-    VIEWS.slice(6, 10).map(navBtn).join("") +
-    '<div class="nav-sep">Você</div>' +
-    VIEWS.slice(10).map(navBtn).join("") +
+    secoes.map(s => `<div class="nav-sep">${s}</div>` +
+      VIEWS.filter(v => v.secao === s).map(navBtn).join("")).join("") +
     (APP_STATE.config.isAdmin
       ? '<div class="nav-sep">Administração</div>' + navBtn({ id: "admin", nome: "Usuários & Convites", ico: "🛡" })
       : "");
@@ -301,7 +299,7 @@ async function navigate(view, opts = {}) {
     dashboard: renderDashboard, planoestudo: renderPlanoEstudo, banco: renderBanco, simulado: renderSimulado,
     prova: renderProva, ranking: renderRanking, raiox: renderRaioX, pegadinhas: renderPegadinhas,
     predicao: renderPredicao, estrategias: renderEstrategias, perfil: renderPerfil, admin: renderAdmin,
-    planos: renderPlanos,
+    planos: renderPlanos, jornada: renderJornada,
   }[view];
   fn();
   window.scrollTo(0, 0);
@@ -1528,7 +1526,9 @@ function questaoCardHtml(q, opts) {
   const s = statsQuestao(q.id);
   const modo = opts.modo || "banco";
   const diff = "●".repeat(q.dificuldade) + "○".repeat(3 - q.dificuldade);
-  qUI[q.id] = { confianca: null, respondida: false, inicio: Date.now(), modo };
+  /* onRespondido: gancho genérico chamado ao fim de responder(), depois de
+     a explicação estar na tela — é por ele que o Modo Campanha avança. */
+  qUI[q.id] = { confianca: null, respondida: false, inicio: Date.now(), modo, onRespondido: opts.onRespondido || null };
   const dest = destaqueDaQuestao(q.id);
   const e = dest && dest.estrategia;
   return `<div class="card q-card ${opts.ampliada ? "ampliada" : ""} ${dest ? "com-destaque" : ""}" id="qc-${q.id}">
@@ -1549,7 +1549,7 @@ function questaoCardHtml(q, opts) {
         ? '<span class="tag warn" title="Tema retirado do conteúdo de Fisioterapia pelo Edital nº 2 (retificação) da SESAU-AL — mantido como treino complementar">fora do edital retificado SESAU-AL</span>'
         : '<span class="tag warn" title="Tema não consta do conteúdo programático de Agente/Escrivão no edital PC-AL 2026 — mantido como treino complementar">fora do edital PC-AL 2026</span>') : ""}
       ${vigenciaTagHtml(q)}
-      ${s.tentativas ? `<span class="tag ${s.ultima.branco ? "" : s.ultima.correta ? "ok" : "bad"}">${s.ultima.branco ? "em branco" : s.ultima.correta ? "acertou" : "errou"} na última</span>` : ""}
+      ${s.tentativas && !opts.semHistorico ? `<span class="tag ${s.ultima.branco ? "" : s.ultima.correta ? "ok" : "bad"}">${s.ultima.branco ? "em branco" : s.ultima.correta ? "acertou" : "errou"} na última</span>` : ""}
       <span class="tag" title="tempo ideal de resolução">⏱ ideal: ${q.tempoIdealSeg}s</span>
     </div>
     ${q.textoApoio ? `<div class="q-texto-apoio">${escapeHtml(q.textoApoio)}</div>` : ""}
@@ -1777,6 +1777,9 @@ async function responder(qid, resposta) {
     SIM.respostas.push({ qid, resposta, correta: res.correta, branco, tempoMs });
     $("#qr-" + qid).innerHTML += `<div style="margin-top:14px">
       <button class="btn" onclick="proximaSimulado()">${SIM.idx + 1 >= SIM.questoes.length ? "Ver resultado →" : "Próxima questão →"}</button></div>`;
+  }
+  if (typeof ui.onRespondido === "function") {
+    ui.onRespondido({ qid, resposta, correta: res.correta, branco, tempoMs });
   }
 }
 
