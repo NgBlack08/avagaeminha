@@ -134,5 +134,100 @@ test("persistência: rodada salva por usuário e estado corrompido não derruba"
   assert.ok(app.localStorage.chaves().some(k => k.endsWith(":jornada:u-9")));
   assert.equal(app.json(`lerJornada().fases.x.estrelas`), 2);
   app.localStorage.setItem(app.rodar("chaveJornada()"), "{quebrado");
-  assert.deepEqual(app.json(`lerJornada()`), { fases: {}, run: null });
+  assert.deepEqual(app.json(`lerJornada()`), { fases: {}, vencidos: {}, vistos: {}, stats: {}, medalhas: {}, run: null });
+});
+
+/* ---------- Revisão crítica nº 2 ---------- */
+
+test("sem itens frescos suficientes não há teste (nada de acerto por reconhecimento)", () => {
+  const app = appPCAL();
+  app.rodar(`__fase = indiceJornada().mundos[0].fases[0];
+    const agora = Date.now();
+    __fase.qids.slice(0, __fase.qids.length - 5).forEach(id => { APP_STATE.respostas[id] = [{ correta: true, branco: false, data: agora - 3600e3 }]; });`);
+  assert.equal(app.rodar(`montarTesteJornada(__fase, [], 10)`), null);
+});
+
+test("itens lidos no dossiê contam como vistos nas próximas 48h", () => {
+  const app = appPCAL();
+  app.rodar(`__fase = indiceJornada().mundos[0].fases[0]; __vistos = {}; for (const id of __fase.qids.slice(0, 12)) __vistos[id] = Date.now();`);
+  const teste = app.json(`montarTesteJornada(__fase, [], 10, Date.now(), __vistos)`);
+  const vistos = app.json(`Object.keys(__vistos)`);
+  assert.ok(teste && teste.every(id => !vistos.includes(id)));
+});
+
+test("progresso sobrevive à mudança do id da fase (gravado por assunto)", () => {
+  const app = appPCAL();
+  app.rodar(`__fase = indiceJornada().mundos.flatMap(m => m.fases).find(f => f.tipo === "mista");
+    __est = estadoJornadaVazio();
+    concluirFase(__est, __fase.id, avaliarTeste([...Array(10)].map(() => ({ correta: true, branco: false })), 10), { n: 10, respostas: [], comboMax: 10 });
+    __novo = { ...__fase, id: __fase.id + "|assunto-novo" };
+    delete __est.fases[__fase.id];`);
+  const c = app.json(`faseConcluida(__novo, __est)`);
+  assert.equal(c.concluida, true);
+  assert.equal(c.estrelas, 3);
+});
+
+test("conclusão derivada do histórico é gravada e não é revogada por um erro posterior", () => {
+  const app = appPCAL();
+  app.rodar(`__fase = indiceJornada().mundos[0].fases[0]; __est = estadoJornadaVazio();
+    __fase.qids.slice(0, 10).forEach((id, i) => { APP_STATE.respostas[id] = [{ correta: true, branco: false, data: 1000 + i }]; });`);
+  assert.equal(app.rodar(`faseConcluida(__fase, __est).concluida`), true);
+  app.rodar(`__fase.qids.slice(0, 10).forEach(id => APP_STATE.respostas[id].push({ correta: false, branco: false, data: 5000 }));`);
+  assert.equal(app.rodar(`dominioDerivado(__fase).domina`), false);
+  assert.equal(app.rodar(`faseConcluida(__fase, __est).concluida`), true);
+});
+
+test("combo: branco declarado chute/dúvida soma; branco sem confiança só preserva; erro zera", () => {
+  const app = appPCAL();
+  app.rodar(`__run = novaRodada(indiceJornada().mundos[0].fases[0].id);
+    __run = registrarRespostaNaRodada(__run, __run.teste[0], true, false, 3);
+    __run = registrarRespostaNaRodada(__run, __run.teste[1], false, true, 1);`);
+  assert.equal(app.rodar(`__run.combo`), 2);
+  app.rodar(`__run = registrarRespostaNaRodada(__run, __run.teste[2], false, true, null);`);
+  assert.equal(app.rodar(`__run.combo`), 2);
+  app.rodar(`__run = registrarRespostaNaRodada(__run, __run.teste[3], false, false, 3);`);
+  assert.equal(app.rodar(`__run.combo`), 0);
+  /* fora de ordem é ignorado */
+  app.rodar(`__run = registrarRespostaNaRodada(__run, __run.teste[9], true, false, 3);`);
+  assert.equal(app.rodar(`__run.respostas.length`), 4);
+});
+
+test("Fênix exige reprovação de verdade (≥3 respostas decididas), não chute em branco", () => {
+  const app = appPCAL();
+  app.rodar(`__run = novaRodada(indiceJornada().mundos[0].fases[0].id);
+    for (let i = 0; i < 5; i++) __run = registrarRespostaNaRodada(__run, __run.teste[i], false, true, null);
+    __r2 = rodadaDeReforco(__run);`);
+  if (app.rodar(`!__r2.erro`)) assert.equal(app.rodar(`__r2.reprovacoes`), 0);
+  app.rodar(`__run = novaRodada(indiceJornada().mundos[1].fases[0].id);
+    for (let i = 0; i < 3; i++) __run = registrarRespostaNaRodada(__run, __run.teste[i], false, false, 2);
+    __r3 = rodadaDeReforco(__run);`);
+  if (app.rodar(`!__r3.erro`)) assert.equal(app.rodar(`__r3.reprovacoes`), 1);
+});
+
+test("medalhas: vitória perfeita com branco consciente desbloqueia e não comemora duas vezes", () => {
+  const app = appPCAL();
+  app.rodar(`__est = estadoJornadaVazio(); __fase = indiceJornada().mundos[0].fases[0];
+    __run = { n: 10, comboMax: 10, reprovacoes: 1, respostas: [{ qid: "x", branco: true, correta: false, confianca: 2 }] };
+    concluirFase(__est, __fase.id, avaliarTeste([...Array(9)].map(() => ({ correta: true, branco: false })).concat([{ branco: true, correta: false }]), 10), __run);`);
+  const novas = app.json(`avaliarMedalhas(__est).novas.map(m => m.id)`);
+  for (const id of ["primeira-missao", "sem-arranhoes-1", "sangue-frio", "fenix"]) assert.ok(novas.includes(id), id);
+  assert.equal(app.json(`avaliarMedalhas(__est).novas.length`), 0);
+});
+
+test("Certeza Calibrada vem do histórico: 10 'certeza' certas seguidas", () => {
+  const app = appPCAL();
+  app.rodar(`const ids = QUESTOES.slice(0, 11).map(q => q.id);
+    ids.forEach((id, i) => { APP_STATE.respostas[id] = [{ correta: i !== 0, branco: false, confianca: 3, data: 100 + i }]; });`);
+  assert.equal(app.rodar(`maiorSequenciaCerteza()`), 10);
+});
+
+test("conquista global 'Gestão de Branco' premia usar o branco sem errar; XP do branco = do erro", () => {
+  const app = appPCAL();
+  app.rodar(`APP_STATE.sessoes = [{ n: 10, acertos: 10, erros: 0, brancos: 0, liquida: 10 }];`);
+  assert.equal(app.rodar(`calcularConquistas().find(c => c.id === "gestao-branco").desbloqueada`), false);
+  app.rodar(`APP_STATE.sessoes = [{ n: 10, acertos: 9, erros: 0, brancos: 1, liquida: 9 }];`);
+  assert.equal(app.rodar(`calcularConquistas().find(c => c.id === "gestao-branco").desbloqueada`), true);
+  app.rodar(`APP_STATE.sessoes = []; const id = QUESTOES[0].id, id2 = QUESTOES[1].id;
+    APP_STATE.respostas = { [id]: [{ branco: true, correta: false, data: 1 }], [id2]: [{ branco: false, correta: false, data: 2 }] };`);
+  assert.equal(app.rodar(`calcularXP()`), 6);
 });

@@ -1528,7 +1528,8 @@ function questaoCardHtml(q, opts) {
   const diff = "●".repeat(q.dificuldade) + "○".repeat(3 - q.dificuldade);
   /* onRespondido: gancho genérico chamado ao fim de responder(), depois de
      a explicação estar na tela — é por ele que o Modo Campanha avança. */
-  qUI[q.id] = { confianca: null, respondida: false, inicio: Date.now(), modo, onRespondido: opts.onRespondido || null };
+  qUI[q.id] = { confianca: null, respondida: false, inicio: Date.now(), modo,
+    onRegistrado: opts.onRegistrado || null, onRespondido: opts.onRespondido || null };
   const dest = destaqueDaQuestao(q.id);
   const e = dest && dest.estrategia;
   return `<div class="card q-card ${opts.ampliada ? "ampliada" : ""} ${dest ? "com-destaque" : ""}" id="qc-${q.id}">
@@ -1695,6 +1696,12 @@ async function responder(qid, resposta) {
   const tempoMs = Date.now() - ui.inicio;
   const res = registrarResposta(qid, resposta, tempoMs, ui.confianca);
   const q = QUESTOES.find(x => x.id === qid);
+  /* onRegistrado roda JÁ, antes do await da explicação: se a página cair
+     nesse intervalo, quem acompanha a sessão (Modo Campanha) não perde a
+     resposta que o histórico global já gravou. */
+  if (typeof ui.onRegistrado === "function") {
+    ui.onRegistrado({ qid, resposta, correta: res.correta, branco: respostaEmBranco(q, resposta), tempoMs, confianca: ui.confianca });
+  }
 
   /* Reinicia a contagem das demais questões ainda não respondidas —
      evita que o tempo gasto nesta questão seja somado ao tempo
@@ -1779,7 +1786,7 @@ async function responder(qid, resposta) {
       <button class="btn" onclick="proximaSimulado()">${SIM.idx + 1 >= SIM.questoes.length ? "Ver resultado →" : "Próxima questão →"}</button></div>`;
   }
   if (typeof ui.onRespondido === "function") {
-    ui.onRespondido({ qid, resposta, correta: res.correta, branco, tempoMs });
+    ui.onRespondido({ qid, resposta, correta: res.correta, branco, tempoMs, confianca: ui.confianca });
   }
 }
 
@@ -3326,6 +3333,7 @@ function renderPerfil() {
         </div>`).join("")}
     </div>
   </div>
+  ${typeof medalhasPerfilHtml === "function" ? `<div style="margin-top:16px">${medalhasPerfilHtml()}</div>` : ""}
   <div class="card" style="margin-top:16px">
     <h3>🗂 Histórico de simulados</h3>
     ${APP_STATE.sessoes.length ? APP_STATE.sessoes.slice(-8).reverse().map(s => `

@@ -1790,14 +1790,55 @@ body::before {
 .jn-no-nome { font-size: 11px; line-height: 1.25; text-align: center; color: var(--muted-forte); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.5em; }
 .jn-concluida .jn-no-ico { background: var(--ok); color: #fff; }
 .jn-disponivel { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
-.jn-disponivel .jn-no-ico { background: var(--accent); color: #fff; animation: jn-pulso 1.6s ease-in-out infinite; }
+.jn-disponivel .jn-no-ico { background: var(--accent); color: #fff; }
+/* Só a Fase do dia pulsa: com as operações em paralelo, pulsar toda fase
+   disponível punha uma dúzia de alvos piscando ao mesmo tempo. */
+.jn-dodia .jn-no-ico { animation: jn-pulso 1.6s ease-in-out infinite; }
+.jn-dodia { border-color: var(--warn); box-shadow: 0 0 0 1px var(--warn) inset; }
 .jn-bloqueada { opacity: .45; cursor: not-allowed; }
 .jn-chefe .jn-no-ico { background: var(--bad); color: #fff; }
 .jn-chefe.jn-bloqueada .jn-no-ico { background: var(--surface3); }
 .jn-atual { outline: 2px dashed var(--warn); outline-offset: 2px; }
 .jn-hist { font-size: 10px; color: var(--muted); }
-.jn-estrelas { color: #fbbf24; letter-spacing: 1px; font-size: 13px; }
-.jn-estrelas i { font-style: normal; color: var(--surface3); }
+.jn-estrelas { letter-spacing: 1px; font-size: 13px; }
+.jn-estrela { color: var(--surface3); display: inline-block; }
+.jn-estrela.on { color: #fbbf24; }
+.jn-acende { animation: jn-acende 450ms cubic-bezier(.3,1.6,.5,1) both; }
+@keyframes jn-acende { from { transform: scale(0) rotate(-40deg); opacity: 0; } }
+.jn-op { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); font-weight: 700; margin-right: 4px; }
+.jn-dmenos b { color: var(--warn-texto); }
+details.jn-regras summary, .jn-medalhas-box summary { cursor: pointer; }
+.jn-medalhas-box { margin-bottom: var(--sp-4); }
+.jn-medalhas-box summary .hint { margin-left: 6px; }
+.jn-medalhas { display: grid; gap: var(--sp-3); grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-top: var(--sp-3); }
+.jn-medalha { display: flex; gap: var(--sp-3); align-items: flex-start; padding: var(--sp-3); border-radius: var(--r-md); border: 1px solid var(--border); background: var(--surface2); --rar: var(--muted); }
+.jn-medalha.r-rara { --rar: #60a5fa; }
+.jn-medalha.r-epica { --rar: #c084fc; }
+.jn-medalha.r-lendaria { --rar: #fbbf24; }
+.jn-medalha.on { border-color: var(--rar); box-shadow: 0 0 0 1px var(--rar) inset; }
+.jn-medalha.off { opacity: .75; }
+.jn-medalha.off .jn-med-ico { filter: grayscale(1); }
+.jn-med-ico { font-size: 28px; line-height: 1; width: 44px; height: 44px; border-radius: var(--r-full); display: grid; place-items: center; background: var(--surface3); flex: none; }
+.jn-medalha.on .jn-med-ico { background: color-mix(in srgb, var(--rar) 22%, transparent); }
+.jn-med-txt { flex: 1; min-width: 0; }
+.jn-med-nome { font-weight: 700; }
+.jn-rar { font-size: 10px; text-transform: uppercase; letter-spacing: .8px; color: var(--rar); font-weight: 800; margin-left: 4px; }
+.jn-med-desc { font-size: 12px; color: var(--muted-forte); margin-top: 2px; line-height: 1.4; }
+.jn-med-data, .jn-med-num { font-size: 11px; color: var(--muted); margin-top: 4px; }
+.jn-med-prog { height: 5px; border-radius: var(--r-full); background: var(--surface3); margin-top: 6px; overflow: hidden; }
+.jn-med-prog i { display: block; height: 100%; background: var(--rar); }
+.jn-medalha.nova { animation: jn-pop 500ms ease both; }
+.jn-comemora { position: relative; overflow: hidden; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--sp-4); margin: var(--sp-4) 0; text-align: center; }
+.jn-comemora.grande { border-color: #fbbf24; box-shadow: 0 0 40px rgba(251,191,36,.18); }
+.jn-comemora-tit { font-weight: 900; letter-spacing: 1px; font-size: 18px; animation: jn-pop 500ms ease; }
+.jn-comemora .jn-medalhas { text-align: left; }
+.jn-confete { position: absolute; inset: 0; pointer-events: none; }
+.jn-confete i { position: absolute; top: -10px; left: calc(var(--i) * 5.5%); width: 7px; height: 12px; border-radius: 2px; opacity: 0;
+  background: hsl(calc(var(--i) * 47), 85%, 60%); animation: jn-confete 1.2s ease-out calc(var(--i) * 25ms) 1 both; }
+@keyframes jn-confete { 0% { opacity: 1; transform: translateY(0) rotate(0); } 100% { opacity: 0; transform: translateY(220px) rotate(540deg); } }
+.jn-prox { display: flex; align-items: center; gap: var(--sp-3); flex-wrap: wrap; margin: 12px 0 4px; }
+.jn-res-op { width: min(420px, 100%); font-size: 13px; color: var(--muted-forte); }
+.jn-erro-branco { border-left-color: var(--warn); }
 @keyframes jn-pulso { 50% { box-shadow: 0 0 0 6px var(--accent-soft); } }
 
 /* Briefing / reforço */
@@ -1852,11 +1893,16 @@ body::before {
 .jn-res-nums { display: flex; gap: var(--sp-5); flex-wrap: wrap; justify-content: center; }
 .jn-res-nums b { font-size: 22px; }
 .jn-res-acoes { display: flex; gap: var(--sp-2); flex-wrap: wrap; justify-content: center; }
+/* Abaixo de 980px o botão "☰ Menu" é sticky no topo (top:10px, ~38px de
+   altura): o HUD gruda logo abaixo dele, senão o menu cobre as vidas. */
+@media (max-width: 980px) { .jn-hud { top: 54px; } }
 @media (max-width: 640px) {
   .jn-no { width: 88px; }
   .jn-hud { gap: var(--sp-2) var(--sp-3); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .jn-disponivel .jn-no-ico, .jn-dano, .jn-pop, .jn-alerta, .jn-vit-tit, .jn-ficha, .jn-erro { animation: none; }
+  .jn-dodia .jn-no-ico, .jn-dano, .jn-pop, .jn-alerta, .jn-vit-tit, .jn-ficha, .jn-erro,
+  .jn-acende, .jn-medalha.nova, .jn-comemora-tit { animation: none; }
+  .jn-confete { display: none; }
   .jn-no, .jn-barra i { transition: none; }
 }

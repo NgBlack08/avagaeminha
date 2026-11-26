@@ -2494,7 +2494,9 @@ function calcularXP() {
   let xp = 0;
   for (const qid in APP_STATE.respostas) {
     for (const h of APP_STATE.respostas[qid]) {
-      if (h.branco) xp += 1;
+      /* Branco vale o mesmo que o erro em XP (esforço igual). Antes valia
+         menos (+1 contra +3), e o jogo premiava arriscar o que não se sabe. */
+      if (h.branco) xp += 3;
       else if (h.correta) xp += 10;
       else xp += 3;
     }
@@ -2573,8 +2575,11 @@ const CONQUISTAS = [
     condicao: c => c.sessoes.length >= 1 },
   { id: "rotina-aprovado", nome: "Rotina de Aprovado", icone: "📋", desc: "Conclua 10 simulados ou provas.",
     condicao: c => c.sessoes.length >= 10 },
-  { id: "gestao-branco", nome: "Gestão de Branco", icone: "🧊", desc: "Conclua um simulado com 10+ questões sem deixar nenhuma em branco.",
-    condicao: c => c.sessoes.some(s => s.n >= 10 && s.brancos === 0) },
+  /* Antes premiava simulado SEM nenhum branco — incentivo perverso numa
+     prova em que o erro anula um acerto. Agora premia o oposto: usar o
+     branco e não errar nada. (Apontado pela revisão crítica.) */
+  { id: "gestao-branco", nome: "Gestão de Branco", icone: "🧊", desc: "Conclua um simulado com 10+ questões usando o branco ao menos uma vez e sem nenhum erro.",
+    condicao: c => c.sessoes.some(s => s.n >= 10 && s.brancos >= 1 && s.erros === 0) },
   { id: "nota-mil", nome: "Nota Mil", icone: "💯", desc: "Acerte todas as questões de um simulado com 10 ou mais itens.",
     condicao: c => c.sessoes.some(s => s.n >= 10 && s.erros === 0 && s.brancos === 0) },
   { id: "mira-certeira", nome: "Mira Certeira", icone: "🏆", desc: "Atinja 90% de acerto geral com 50+ questões respondidas.",

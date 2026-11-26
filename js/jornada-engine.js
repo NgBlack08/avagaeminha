@@ -45,7 +45,13 @@
       aparelho OU dominada no histórico de respostas (que já sincroniza
       com a nuvem). Assim troca de aparelho não zera a campanha e o que foi
       estudado no Banco/Simulado conta — ninguém recomeça do zero perto da
-      prova. Estrelas e a rodada em andamento ficam no localStorage.
+      prova. Estrelas e a rodada em andamento ficam no localStorage. A
+      conclusão é gravada também por ASSUNTO (ids de missão mista mudam com
+      lotes novos) e nunca é revogada.
+
+   8. MEDALHAS (revisão crítica nº 2): premiam competência CEBRASPE — vencer
+      sem erro, branco consciente, revanche após reforço, chefão —, nunca
+      volume nem acerto por padrão da banca. Ver MEDALHAS, no fim do arquivo.
 
    7. ORDEM POR PESO, MUNDOS EM PARALELO. Os mundos seguem o peso da
       disciplina no edital e ficam todos abertos; o bloqueio é só entre as
@@ -136,7 +142,7 @@ function montarMundo(disciplina, qs, peso) {
 
   for (const g of grandes) {
     fases.push({ id: slug + ":" + g.chave, mundo: disciplina, tipo: "fase",
-      nome: rotulo(g), assuntos: [rotulo(g)], qids: g.qids });
+      nome: rotulo(g), assuntos: [rotulo(g)], chaves: [g.chave], qids: g.qids });
   }
   /* Missões mistas: assuntos pequenos agrupados até o mínimo de uma fase. */
   let atual = null;
@@ -154,6 +160,7 @@ function montarMundo(disciplina, qs, peso) {
       /* sobra minúscula num mundo que já tem fases: vai para a última */
       const ult = fases[fases.length - 1];
       ult.qids = ult.qids.concat(atual.qids); ult.assuntos = ult.assuntos.concat(atual.assuntos);
+      ult.chaves = ult.chaves.concat(atual.chaves);
     } else if (atual.qids.length >= JORNADA.minFaseUnica) {
       mistas.push(atual);
     }
@@ -162,33 +169,52 @@ function montarMundo(disciplina, qs, peso) {
     const nome = m.assuntos.length === 1 ? m.assuntos[0]
       : m.assuntos.slice(0, 2).join(" · ") + (m.assuntos.length > 2 ? ` +${m.assuntos.length - 2}` : "");
     fases.push({ id: slug + ":mix:" + m.chaves.join("|"), mundo: disciplina, tipo: "mista",
-      nome, assuntos: m.assuntos, qids: m.qids });
+      nome, assuntos: m.assuntos, chaves: m.chaves, qids: m.qids });
   }
   fases.forEach((f, i) => { f.indice = i; });
 
   const chefao = fases.length >= 2
     ? { id: slug + ":chefao", mundo: disciplina, tipo: "chefao", nome: "Chefão: " + disciplina,
-        assuntos: fases.flatMap(f => f.assuntos), qids: fases.flatMap(f => f.qids), indice: fases.length }
+        assuntos: fases.flatMap(f => f.assuntos), chaves: fases.flatMap(f => f.chaves), qids: fases.flatMap(f => f.qids), indice: fases.length }
     : null;
 
   return { disciplina, slug, peso, fases, chefao, total: qs.length };
 }
 
-/* ---------------- Persistência local (cache + rodada em andamento) ---------------- */
+/* ---------------- Persistência local (cache + rodada em andamento) ----------------
+   fases     — por id de fase: estrelas, melhor líquido, vitórias, origem.
+   vencidos  — por ASSUNTO normalizado ("slug:chave"): o id de uma missão
+               mista muda quando entra um lote novo ou o plano muda (o
+               agrupamento depende do pool). O assunto não muda; é ele que
+               mantém o progresso quando o id da fase muda.
+   vistos    — itens mostrados em fichas, com horário: contam como "vistos
+               recentemente" na montagem dos próximos testes, senão o item
+               cujo macete foi lido cairia no teste seguinte.
+   stats     — contadores para as medalhas da campanha.
+   medalhas  — id → data do desbloqueio (comemora-se uma vez só). */
 function chaveJornada() {
   return STORAGE_KEY + ":jornada:" + (CURRENT_USER && CURRENT_USER.id ? CURRENT_USER.id : "local");
 }
+function estadoJornadaVazio() {
+  return { fases: {}, vencidos: {}, vistos: {}, stats: {}, medalhas: {}, run: null };
+}
 function lerJornada() {
+  const vazio = estadoJornadaVazio();
   try {
     const raw = localStorage.getItem(chaveJornada());
     const v = raw ? JSON.parse(raw) : null;
     if (v && typeof v === "object" && !Array.isArray(v)) {
-      return { fases: v.fases && typeof v.fases === "object" ? v.fases : {}, run: v.run || null };
+      const obj = x => (x && typeof x === "object" && !Array.isArray(x) ? x : {});
+      return { fases: obj(v.fases), vencidos: obj(v.vencidos), vistos: obj(v.vistos),
+        stats: obj(v.stats), medalhas: obj(v.medalhas), run: v.run || null };
     }
   } catch (e) { /* estado corrompido: recomeça o cache, o domínio derivado segue valendo */ }
-  return { fases: {}, run: null };
+  return vazio;
 }
 function gravarJornada(estado) {
+  /* poda vistos fora da janela: o objeto não cresce para sempre */
+  const limite = Date.now() - JORNADA.recenteMs;
+  for (const k in estado.vistos) if (estado.vistos[k] < limite) delete estado.vistos[k];
   try { localStorage.setItem(chaveJornada(), JSON.stringify(estado)); return true; }
   catch (e) { console.error("Não foi possível gravar a campanha:", e); return false; }
 }
@@ -252,11 +278,32 @@ function dominioDerivado(fase) {
   return { domina: liquida >= metaDoTeste(JORNADA.dominioJanela), n: ultimas.length, liquida };
 }
 
+function chavesVencidas(fase) { return (fase.chaves || []).map(k => slugDisciplina(fase.mundo) + ":" + k); }
+
+/* Conclusão NUNCA é revogada. A derivada do histórico é gravada no cache na
+   primeira vez em que aparece (estado._sujo avisa quem chamou para gravar):
+   antes, um erro no Banco podia "desconcluir" a fase e bloquear as seguintes. */
 function faseConcluida(fase, estado) {
-  const reg = (estado || lerJornada()).fases[fase.id];
-  if (reg && reg.concluida) return { concluida: true, estrelas: reg.estrelas || 1, origem: "campanha" };
+  estado = estado || lerJornada();
+  /* estado parcial (versão anterior do app, ou montado à mão) */
+  for (const k of ["fases", "vencidos", "vistos", "stats", "medalhas"]) if (!estado[k]) estado[k] = {};
+  const reg = estado.fases[fase.id];
+  if (reg && reg.concluida) return { concluida: true, estrelas: reg.estrelas || 0, origem: reg.origem || "campanha" };
+  /* id mudou (lote novo / plano): o progresso continua valendo por assunto */
+  const ks = chavesVencidas(fase);
+  if (fase.tipo !== "chefao" && ks.length && ks.every(k => estado.vencidos[k] != null)) {
+    const estrelas = Math.min(...ks.map(k => estado.vencidos[k]));
+    estado.fases[fase.id] = { concluida: true, estrelas, origem: estrelas ? "campanha" : "historico", data: Date.now() };
+    estado._sujo = true;
+    return { concluida: true, estrelas, origem: estado.fases[fase.id].origem };
+  }
   /* O Chefão só se vence jogando: é a prova do mundo inteiro. */
-  if (fase.tipo !== "chefao" && dominioDerivado(fase).domina) return { concluida: true, estrelas: 0, origem: "historico" };
+  if (fase.tipo !== "chefao" && dominioDerivado(fase).domina) {
+    estado.fases[fase.id] = { concluida: true, estrelas: 0, origem: "historico", data: Date.now() };
+    for (const k of ks) if (estado.vencidos[k] == null) estado.vencidos[k] = 0;
+    estado._sujo = true;
+    return { concluida: true, estrelas: 0, origem: "historico" };
+  }
   return { concluida: false, estrelas: 0, origem: null };
 }
 
@@ -278,7 +325,7 @@ function situacaoMundo(mundo, estado) {
   }
   const total = fases.length + (chefao ? 1 : 0);
   const feitos = concluidas + (chefao && chefao.status === "concluida" ? 1 : 0);
-  return { fases, chefao, concluidas, total, pct: total ? Math.round(feitos / total * 100) : 0 };
+  return { fases, chefao, concluidas, total, feitos, pct: total ? Math.round(feitos / total * 100) : 0 };
 }
 
 /* ---------------- Montagem do teste e do briefing ---------------- */
@@ -287,33 +334,34 @@ function ultimaRespostaEm(qid) {
   return h && h.length ? h[h.length - 1].data : null;
 }
 
-/* Ordem de preferência: nunca respondido → respondido há mais de 48h (o
-   mais antigo primeiro) → respondido recentemente (só se faltar). Itens já
-   usados nesta rodada nunca voltam. O resultado sai ordenado por
-   dificuldade crescente: o teste escala ●→●●● como as fases de um jogo. */
-function montarTesteJornada(fase, usados, n, agora) {
+/* Ordem de preferência: nunca visto → visto há mais de 48h (o mais antigo
+   primeiro). "Visto" = respondido OU lido numa ficha. Item visto nas últimas
+   48h NUNCA entra: se não houver JORNADA.testeMinimo itens frescos, não há
+   teste — a fase pede intervalo (acerto por reconhecimento não é domínio, e
+   viraria estrela de graça). O resultado sai ordenado por dificuldade
+   crescente: o teste escala ●→●●● como as fases de um jogo. */
+function montarTesteJornada(fase, usados, n, agora, vistos) {
   agora = agora || Date.now();
+  vistos = vistos || {};
   const exclui = new Set(usados || []);
   const cand = embaralhar(fase.qids.filter(id => !exclui.has(id)));
+  const vistoEm = id => Math.max(ultimaRespostaEm(id) || 0, vistos[id] || 0) || null;
   const balde = id => {
-    const t = ultimaRespostaEm(id);
+    const t = vistoEm(id);
     if (t === null) return 0;
     return agora - t >= JORNADA.recenteMs ? 1 : 2;
   };
   const dificuldadeAlvo = fase.tipo === "chefao";
-  const pontuados = cand.map((id, ordem) => {
+  const frescos = cand.map((id, ordem) => {
     const q = questaoPorId(id);
-    return { id, b: balde(id), t: ultimaRespostaEm(id) || 0, d: q ? q.dificuldade : 2, ordem };
-  });
-  pontuados.sort((a, b) => a.b - b.b
+    return { id, b: balde(id), t: vistoEm(id) || 0, d: q ? q.dificuldade : 2, ordem };
+  }).filter(p => p.b < 2);
+  frescos.sort((a, b) => a.b - b.b
     || (dificuldadeAlvo ? b.d - a.d : 0)
     || (a.b === 1 ? a.t - b.t : 0)
     || a.ordem - b.ordem);
-  /* Recentes só completam o teste se não houver o bastante fora da janela. */
-  const frescos = pontuados.filter(p => p.b < 2);
-  const escolhidos = (frescos.length >= JORNADA.testeMinimo ? frescos : pontuados).slice(0, n);
-  if (escolhidos.length < JORNADA.testeMinimo) return null;
-  return escolhidos.sort((a, b) => a.d - b.d || a.ordem - b.ordem).map(p => p.id);
+  if (frescos.length < JORNADA.testeMinimo) return null;
+  return frescos.slice(0, n).sort((a, b) => a.d - b.d || a.ordem - b.ordem).map(p => p.id);
 }
 
 function tokensDe(texto) {
@@ -354,66 +402,99 @@ function montarBriefingJornada(fase, teste, usados, n, focoSubassuntos) {
 }
 
 /* ---------------- Rodada ---------------- */
-function novaRodada(faseId) {
+function marcarVistos(estado, qids) {
+  const agora = Date.now();
+  for (const id of qids || []) estado.vistos[id] = agora;
+}
+
+function novaRodada(faseId, estado) {
+  estado = estado || lerJornada();
   const fase = indiceJornada().fasesPorId.get(faseId);
   if (!fase) return { erro: "Fase não encontrada." };
   const n = fase.tipo === "chefao" ? JORNADA.chefao : JORNADA.teste;
-  const teste = montarTesteJornada(fase, [], n);
-  if (!teste) return { erro: "Esta fase não tem questões inéditas suficientes agora. Elas voltam a valer depois de 48h sem vê-las." };
+  const teste = montarTesteJornada(fase, [], n, Date.now(), estado.vistos);
+  if (!teste) return { erro: "Você já viu as questões desta fase nas últimas 48h. Elas voltam a valer depois do intervalo: o espaçamento é o que transforma reconhecimento em memória. Enquanto isso, avance em outra operação." };
   /* O Chefão não avisa: sem briefing. */
   const briefing = fase.tipo === "chefao" ? [] : montarBriefingJornada(fase, teste, [], JORNADA.briefing);
   return {
     faseId, etapa: fase.tipo === "chefao" ? "teste" : "briefing", tentativa: 1,
     teste, n: teste.length, briefing, usados: [...teste, ...briefing],
-    respostas: [], idx: 0, combo: 0, comboMax: 0, erradas: [], inicio: Date.now(),
+    respostas: [], idx: 0, combo: 0, comboMax: 0, reprovacoes: 0, inicio: Date.now(),
   };
 }
 
 /* Depois de reprovar: reforço dos subassuntos errados + teste inédito. */
-function rodadaDeReforco(run) {
+function rodadaDeReforco(run, estado) {
+  estado = estado || lerJornada();
   const fase = indiceJornada().fasesPorId.get(run.faseId);
   if (!fase) return { erro: "Fase não encontrada." };
   const n = fase.tipo === "chefao" ? JORNADA.chefao : JORNADA.teste;
-  const teste = montarTesteJornada(fase, run.usados, n);
+  const teste = montarTesteJornada(fase, run.usados, n, Date.now(), estado.vistos);
   if (!teste) return { erro: "Você esgotou as questões inéditas desta fase por hoje. Revise o reforço com calma e volte depois de 48h: o intervalo faz parte do aprendizado." };
-  const errados = run.respostas.filter(r => !r.correta).map(r => r.qid);
-  const foco = [...new Set(errados.map(id => (questaoPorId(id) || {}).subassunto).filter(Boolean))];
+  const errados = run.respostas.filter(r => !r.branco && !r.correta).map(r => r.qid);
+  const brancos = run.respostas.filter(r => r.branco).map(r => r.qid);
+  const foco = [...new Set([...errados, ...brancos].map(id => (questaoPorId(id) || {}).subassunto).filter(Boolean))];
   const briefing = montarBriefingJornada(fase, teste, run.usados, JORNADA.briefing, foco);
+  /* Reprovação "de verdade" (≥3 respostas decididas) é o que vale para a
+     medalha Fênix — reprovar chutando tudo de propósito não conta. */
+  const decididas = run.respostas.filter(r => !r.branco).length;
   return {
     ...run, etapa: "reforco", tentativa: run.tentativa + 1,
-    reforcoDe: errados, teste, n: teste.length, briefing,
+    reforcoDe: errados, reforcoBrancos: brancos, teste, n: teste.length, briefing,
     usados: [...run.usados, ...teste, ...briefing],
+    reprovacoes: (run.reprovacoes || 0) + (decididas >= 3 ? 1 : 0),
     respostas: [], idx: 0, combo: 0, comboMax: 0, inicio: Date.now(),
   };
 }
 
-function registrarRespostaNaRodada(run, qid, correta, branco) {
+/* Combo = decisões sem erro. Acerto soma; branco declarado como chute ou
+   dúvida também soma (é a decisão certa no CEBRASPE quando não se sabe);
+   branco sem confiança declarada, ou com "certeza", só preserva; erro zera.
+   Sem isso o combo empurraria o candidato a arriscar o duvidoso. */
+function registrarRespostaNaRodada(run, qid, correta, branco, confianca) {
   if (run.respostas.some(r => r.qid === qid)) return run;
+  if (run.teste[run.respostas.length] !== qid) return run; /* fora de ordem / outra tela */
   const q = questaoPorId(qid);
   const me = !!q && formatoDaQuestao(q) === "ME";
-  const respostas = [...run.respostas, { qid, correta: !!correta && !branco, branco: !!branco, me }];
-  const combo = branco ? run.combo : correta ? run.combo + 1 : 0;
+  const conf = confianca || null;
+  const respostas = [...run.respostas, { qid, correta: !!correta && !branco, branco: !!branco, me,
+    confianca: conf, pegadinha: q ? q.pegadinha || null : null }];
+  const brancoSabio = branco && (conf === 1 || conf === 2);
+  const combo = branco ? (brancoSabio ? run.combo + 1 : run.combo) : correta ? run.combo + 1 : 0;
   return { ...run, respostas, combo, comboMax: Math.max(run.comboMax, combo) };
 }
 
-/* Fecha a fase aprovada no cache local, guardando o melhor resultado. */
-function concluirFase(estado, faseId, aval) {
+/* Fecha a fase aprovada no cache local, guardando o melhor resultado, e
+   atualiza os contadores das medalhas. */
+function concluirFase(estado, faseId, aval, run) {
+  const fase = indiceJornada().fasesPorId.get(faseId);
   const ant = estado.fases[faseId] || {};
   estado.fases[faseId] = {
-    concluida: true,
+    concluida: true, origem: "campanha",
     estrelas: Math.max(ant.estrelas || 0, aval.estrelas),
     melhor: Math.max(ant.melhor == null ? -Infinity : ant.melhor, aval.liquida),
     vitorias: (ant.vitorias || 0) + 1,
     data: Date.now(),
   };
+  if (fase && fase.tipo !== "chefao") {
+    for (const k of chavesVencidas(fase)) estado.vencidos[k] = Math.max(estado.vencidos[k] || 0, aval.estrelas);
+  }
+  const s = estado.stats;
+  const inc = (k, v = 1) => { s[k] = (s[k] || 0) + v; };
+  inc("vitorias");
+  if (fase && fase.tipo === "chefao") inc("chefoes");
+  if (aval.estrelas === 3 && run && run.n >= JORNADA.teste) inc("perfeitas");
+  if (run && run.reprovacoes > 0) inc("fenix");
+  if (run && aval.erros === 0 && run.respostas.some(r => r.branco && (r.confianca === 1 || r.confianca === 2))) inc("sangueFrio");
+  s.comboMax = Math.max(s.comboMax || 0, run ? run.comboMax : 0);
   return estado;
 }
 
 /* "Fase do dia": no mundo de maior peso × (1 − progresso), a primeira fase
    disponível. É o atalho de reta final — escolhe onde a próxima hora rende
    mais, em vez de o candidato vagar pelo mapa. */
-function faseDoDia() {
-  const estado = lerJornada();
+function faseDoDia(estado) {
+  estado = estado || lerJornada();
   let melhor = null;
   for (const m of indiceJornada().mundos) {
     if (!m.fases.length) continue;
@@ -424,4 +505,101 @@ function faseDoDia() {
     if (!melhor || score > melhor.score) melhor = { score, fase: prox.fase };
   }
   return melhor ? melhor.fase : null;
+}
+
+function diasParaProva() {
+  const ed = editalDoFoco();
+  const data = APP_STATE.config.dataProva || (ed && ed.dataProva) || null;
+  if (!data) return null;
+  const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  return Math.ceil((new Date(data + "T00:00:00") - hoje) / 864e5);
+}
+
+/* ---------------- Medalhas da Operação ----------------
+   Revisadas pelo agente crítico. Premiam COMPETÊNCIA CEBRASPE, não volume:
+   cortadas as que se farmam (combo como medalha, acerto por padrão da
+   banca — o acervo tem padrões previsíveis, e premiá-los ensinaria a
+   explorar o viés —, missões diárias que empurram volume).
+   Raridade: comum < rara < épica < lendária. Medalhas em níveis
+   (Sem Arranhões) aparecem como uma só, com o nível atual. */
+const MEDALHAS = [
+  { id: "primeira-missao", nome: "Primeira Missão", icone: "🎖️", raridade: "comum",
+    desc: "Vença sua primeira fase da campanha.", alvo: 1, valor: c => c.stats.vitorias || 0 },
+  { id: "sem-arranhoes-1", grupo: "sem-arranhoes", nivel: 1, nome: "Sem Arranhões", icone: "🛡️", raridade: "rara",
+    desc: "Vença uma fase com 3 estrelas: nenhum erro.", alvo: 1, valor: c => c.stats.perfeitas || 0 },
+  { id: "sem-arranhoes-2", grupo: "sem-arranhoes", nivel: 2, nome: "Sem Arranhões II", icone: "🛡️", raridade: "epica",
+    desc: "Vença 3 fases com 3 estrelas.", alvo: 3, valor: c => c.stats.perfeitas || 0 },
+  { id: "sem-arranhoes-3", grupo: "sem-arranhoes", nivel: 3, nome: "Intocável", icone: "💎", raridade: "lendaria",
+    desc: "Vença 5 fases com 3 estrelas.", alvo: 5, valor: c => c.stats.perfeitas || 0 },
+  { id: "sangue-frio", nome: "Sangue Frio", icone: "🧊", raridade: "epica",
+    desc: "Vença uma fase sem erro, deixando em branco ao menos um item que você declarou chute ou dúvida. É a habilidade CEBRASPE pura.",
+    alvo: 1, valor: c => c.stats.sangueFrio || 0 },
+  { id: "fenix", nome: "Fênix", icone: "🔥", raridade: "rara",
+    desc: "Reprove, estude o reforço e vença a mesma fase na revanche.", alvo: 1, valor: c => c.stats.fenix || 0 },
+  { id: "cacador", nome: "Alvo Neutralizado", icone: "🎯", raridade: "epica",
+    desc: "Derrote o chefão (alvo principal) de uma operação.", alvo: 1, valor: c => c.stats.chefoes || 0 },
+  { id: "operacao-encerrada", nome: "Operação Encerrada", icone: "👑", raridade: "lendaria",
+    desc: "Conclua todas as fases e o chefão de uma disciplina.", alvo: 1, valor: c => c.mundoCompleto,
+    progresso: c => c.melhorMundo },
+  { id: "certeza-calibrada", nome: "Certeza Calibrada", icone: "🎯", raridade: "epica",
+    desc: "Acerte 10 respostas seguidas marcadas como \"certeza\" (em qualquer modo de estudo).", alvo: 10,
+    valor: c => c.certezaSeguida },
+];
+
+/* Maior sequência de respostas "certeza" corretas, em ordem cronológica.
+   Derivada do histórico sincronizado: vale em qualquer aparelho e modo. */
+function maiorSequenciaCerteza() {
+  const lista = [];
+  for (const qid in APP_STATE.respostas) {
+    for (const h of APP_STATE.respostas[qid]) if (h.confianca === 3 && !h.branco) lista.push(h);
+  }
+  lista.sort((a, b) => a.data - b.data);
+  let atual = 0, maior = 0;
+  for (const h of lista) { atual = h.correta ? atual + 1 : 0; maior = Math.max(maior, atual); }
+  return maior;
+}
+
+function contextoMedalhas(estado) {
+  let mundoCompleto = 0, melhorMundo = { feitos: 0, total: 0 };
+  for (const m of indiceJornada().mundos) {
+    if (!m.fases.length || !m.chefao) continue;
+    const s = situacaoMundo(m, estado);
+    if (s.feitos === s.total) mundoCompleto = 1;
+    if (s.total && s.feitos / s.total > (melhorMundo.total ? melhorMundo.feitos / melhorMundo.total : -1)) {
+      melhorMundo = { feitos: s.feitos, total: s.total, nome: m.disciplina };
+    }
+  }
+  return { stats: estado.stats, mundoCompleto, melhorMundo, certezaSeguida: maiorSequenciaCerteza() };
+}
+
+/* Lista de medalhas com progresso. As desbloqueadas pela primeira vez
+   são gravadas em estado.medalhas e devolvidas em `novas` — quem chamou
+   comemora e grava. Medalha desbloqueada não volta a trancar. */
+function avaliarMedalhas(estado) {
+  const ctx = contextoMedalhas(estado);
+  const novas = [];
+  const lista = MEDALHAS.map(m => {
+    const valor = m.valor(ctx);
+    const ok = !!estado.medalhas[m.id] || valor >= m.alvo;
+    if (ok && !estado.medalhas[m.id]) { estado.medalhas[m.id] = Date.now(); estado._sujo = true; novas.push(m.id); }
+    const prog = m.progresso ? m.progresso(ctx) : null;
+    return { ...m, desbloqueada: ok, data: estado.medalhas[m.id] || null,
+      atual: prog ? prog.feitos : Math.min(valor, m.alvo), total: prog ? prog.total || 1 : m.alvo,
+      detalhe: prog && prog.nome ? prog.nome : null };
+  });
+  /* Em grupo (níveis), mostra só o maior nível conquistado ou o próximo. */
+  const exibidas = [];
+  const grupos = new Map();
+  for (const m of lista) {
+    if (!m.grupo) { exibidas.push(m); continue; }
+    if (!grupos.has(m.grupo)) grupos.set(m.grupo, []);
+    grupos.get(m.grupo).push(m);
+  }
+  for (const [, niveis] of grupos) {
+    const prox = niveis.find(n => !n.desbloqueada);
+    const ultimo = [...niveis].reverse().find(n => n.desbloqueada);
+    exibidas.splice(1, 0, prox || ultimo);
+  }
+  return { todas: lista, exibidas, novas: novas.map(id => lista.find(m => m.id === id)),
+    total: lista.length, desbloqueadas: lista.filter(m => m.desbloqueada).length };
 }
