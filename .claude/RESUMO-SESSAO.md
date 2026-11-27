@@ -8,8 +8,17 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
-**Último commit:** `fc0a4cd`, versão **7.286** (redesenho Atlas + duelo no servidor), banco com 8.718 questões (7.290 C/E + 1.428 ME).
-**Push:** feito em 27/11 e confirmado no ar (Pages `success`, site = 7.286). Pendente: fase 2 da migração do duelo.
+**No ar:** v7.287 (`7223a14`, dashboard Atlas + ícones; push feito pelo usuário em 27/11).
+**Commit local, SEM push:** v7.288, correções da revisão crítica (seção abaixo). Banco com 8.718 questões (7.290 C/E + 1.428 ME).
+Pendente: fase 2 da migração do duelo; teste do duelo com duas contas reais; plano de reta final da PC-AL (não existe; o cartão de reta final só tem o da SESAU, já vencido).
+
+## 27/11/2026 — Correções da revisão crítica (v7.288)
+Achados conferidos por subagente crítico e testados no preview `questlab-app` (porta 8080), 360 px:
+1. `[hidden]{display:none!important}` em styles.css: o `.btn` (inline-flex) anulava o `hidden` e o Confirmar aparecia antes da escolha; o rótulo volta a "Confirmar" ao desfazer (app.js e desafios.js).
+2. Links de **período** no enunciado: "último período do texto", "N período do M parágrafo", "N período do texto" → `irAoParagrafo(qid,k,s)` realça só a frase (`.q-periodo`, id `qtp-<id>-<k>-s<n>`). `periodosDoParagrafo` devolve null em fronteira duvidosa (abreviação, inicial, reticências, número após ponto) e o link cai para o parágrafo. Medido no banco: 3 de 388 parágrafos duvidosos; ~50 citações ficam sem link porque o texto-base é um recorte e o item cita a numeração do original (correto: sem palpite). "Período do trecho" não vira link.
+3. `responder()`: veredito entra, rola (item fixo) e recebe foco ANTES do `await carregarDetalhes`; a explicação preenche `#qcm-<id>`; botão do simulado entra antes da espera (insertAdjacentHTML). Se o arquivo carregar sem o comentário do item, mostra aviso em vez de TypeError.
+4. Login celular: `margin:0` no `.auth-card` do Atlas e `padding-right:52px` na senha.
+5. Botão Recolher reaberto via `recolherItem(qid,false)` ao responder; o duelo passa a ligar as referências ao texto.
 Verificar deploy: `node scripts/deploy-status.js`. Testes: `npm test` (165 passando).
 
 ## Sessão de 26/11/2026 (tarde) — Redesenho visual "Atlas de prova" (protótipo, fora do app)

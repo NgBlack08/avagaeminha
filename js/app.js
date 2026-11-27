@@ -1673,13 +1673,42 @@ function partesTextoBase(q) {
 function ehFonteDoTexto(s) {
   return s.length < 400 && /(Internet\s*:|\bIn\s*:|Dispon[íi]vel em|Acesso em|com adapta[çc][õo]es|adaptado|Adaptado de)/i.test(s);
 }
+/* Períodos de um parágrafo, para o link "último período do texto".
+   Devolve os pontos de corte, ou null quando há fronteira duvidosa
+   (abreviação, inicial, reticências, numeral seguidos de maiúscula): aí
+   quem chama cai para o parágrafo inteiro — nunca chuta a frase. */
+const ABREV_PERIODO = /(?:^|[\s(])(?:arts?|incs?|n|nº|n\.º|al|par|caps?|séc|sr|sra|srs|dr|dra|drs|prof|profa|p|pp|ex|cf|v|vol|etc|obs|fl|fls|min|ltda|av|apud|op|cit|id|ibid)\.$/i;
+function periodosDoParagrafo(p) {
+  const cortes = [];
+  const re = /(\.{3}|…|[.!?])(["”»’')\]]*)(\s+)(["“«(—–-]?\s*)(\S)/gu;
+  let m;
+  while ((m = re.exec(p))) {
+    const prox = m[5];
+    re.lastIndex = m.index + m[1].length + m[2].length + m[3].length; /* não consome o início da frase seguinte */
+    if (/\p{Ll}/u.test(prox)) continue;                       /* minúscula: abreviação no meio da frase, não é fim */
+    if (!/\p{Lu}/u.test(prox)) return null;                   /* número ou símbolo depois do ponto: duvidoso */
+    const fimPont = m.index + m[1].length + m[2].length;
+    const antes = p.slice(Math.max(0, m.index - 12), m.index + m[1].length);
+    if (m[1] === "..." || m[1] === "…") return null;          /* reticências: a banca nem sempre conta como fim */
+    if (m[1] === "." && ABREV_PERIODO.test(antes)) return null;
+    if (m[1] === "." && /(?:^|[\s(])\p{Lu}\.$/u.test(antes)) return null; /* inicial: "J. Silva" */    cortes.push(fimPont + m[3].length);
+  }
+  return cortes;
+}
 function textoBaseHtml(q) {
   const { paragrafos, fonte } = partesTextoBase(q);
   const numerar = paragrafos.length >= 2;
+  const corpo = (p, i) => {
+    const cortes = periodosDoParagrafo(p);
+    if (!cortes) return escapeHtml(p);
+    const lim = [0, ...cortes, p.length];
+    return lim.slice(0, -1).map((ini, j) =>
+      `<span class="q-periodo" id="qtp-${q.id}-${i + 1}-s${j + 1}">${escapeHtml(p.slice(ini, lim[j + 1]))}</span>`).join("");
+  };
   return `<div class="q-texto-apoio" id="qtx-${q.id}">
     <span class="q-rot">Texto</span>
     ${paragrafos.map((p, i) => `<p id="qtp-${q.id}-${i + 1}" tabindex="-1">${numerar
-      ? `<span class="q-par-n" aria-label="parágrafo ${i + 1}">¶ ${i + 1}</span>` : ""}${escapeHtml(p)}</p>`).join("")}
+      ? `<span class="q-par-n" aria-label="parágrafo ${i + 1}">¶ ${i + 1}</span>` : ""}${corpo(p, i)}</p>`).join("")}
     ${fonte ? `<p class="q-fonte">${escapeHtml(fonte)}</p>` : ""}
   </div>`;
 }
@@ -1690,25 +1719,65 @@ function textoBaseHtml(q) {
    quando o número existe no texto — sem palpite. */
 const ORDINAL_PARAGRAFO = { primeiro: 1, segundo: 2, terceiro: 3, quarto: 4, quinto: 5, sexto: 6,
   "sétimo": 7, setimo: 7, oitavo: 8, nono: 9, "décimo": 10, decimo: 10 };
+/* Também "último período do texto", "segundo período do primeiro
+   parágrafo" e "terceiro período do texto": levam à frase e realçam só
+   ela. Se a divisão em períodos daquele parágrafo for duvidosa
+   (periodosDoParagrafo → null), o link cai para o parágrafo inteiro, ou
+   não aparece quando nem o parágrafo é certo. "Período do trecho" fala de
+   um trecho citado no próprio item e fica sem link. */
+const ORD_TEXTO = "primeiro|segundo|terceiro|quarto|quinto|sexto|s[ée]timo|oitavo|nono|d[ée]cimo|[úu]ltimo|pen[úu]ltimo";
+const RE_REF_TEXTO = new RegExp(`(^|[^\\p{L}])((${ORD_TEXTO})\\s+per[íi]odo\\s+do\\s+(${ORD_TEXTO})\\s+par[áa]grafo|(${ORD_TEXTO})\\s+per[íi]odo\\s+do\\s+texto|(${ORD_TEXTO})\\s+par[áa]grafo)(?!\\p{L})`, "giu");
+function ordinalParaNumero(ord, total) {
+  const o = ord.toLowerCase();
+  const k = o.startsWith("pen") ? total - 1 : /^[úu]ltimo$/.test(o) ? total : ORDINAL_PARAGRAFO[o.replace("é", "e")] || ORDINAL_PARAGRAFO[o];
+  return k && k >= 1 && k <= total ? k : 0;
+}
 function ligarRefsTexto(q, html) {
   if (!q.textoApoio) return html;
-  const n = partesTextoBase(q).paragrafos.length;
-  if (n < 2) return html;
-  const re = /(^|[^\p{L}])((primeiro|segundo|terceiro|quarto|quinto|sexto|s[ée]timo|oitavo|nono|d[ée]cimo|[úu]ltimo|pen[úu]ltimo)\s+par[áa]grafo)(?!\p{L})/giu;
-  return html.split(/(<[^>]+>)/).map(parte => parte.startsWith("<") ? parte : parte.replace(re, (m, antes, frase, ord) => {
-    const o = ord.toLowerCase();
-    const k = o.startsWith("pen") ? n - 1 : /^[úu]ltimo$/.test(o) ? n : ORDINAL_PARAGRAFO[o];
-    if (!k || k < 1 || k > n) return m;
-    return `${antes}<button type="button" class="q-ref" onclick="irAoParagrafo('${q.id}',${k})" aria-label="${frase} (ir ao parágrafo ${k} do texto)">${frase}</button>`;
-  })).join("");
+  const pars = partesTextoBase(q).paragrafos;
+  const n = pars.length;
+  if (!n) return html;
+  const periodos = pars.map(periodosDoParagrafo).map((c, i) => c ? c.length + 1 : 0); /* 0 = divisão duvidosa */
+  const btn = (frase, onclick, destino) =>
+    `<button type="button" class="q-ref" onclick="${onclick}" aria-label="${frase} (${destino})">${frase}</button>`;
+  const linkPar = (frase, k) => n >= 2 ? btn(frase, `irAoParagrafo('${q.id}',${k})`, `ir ao parágrafo ${k} do texto`) : null;
+  const linkPer = (frase, k, s) => btn(frase, `irAoParagrafo('${q.id}',${k},${s})`, `ir ao período ${s} do parágrafo ${k}`);
+  return html.split(/(<[^>]+>)/).map(parte => parte.startsWith("<") ? parte : parte.replace(RE_REF_TEXTO,
+    (m, antes, frase, ordPerPar, ordPar1, ordPerTxt, ordPar2) => {
+      let out = null;
+      if (ordPerPar) {                                   /* "N período do M parágrafo" */
+        const k = ordinalParaNumero(ordPar1, n);
+        if (k) {
+          const s = periodos[k - 1] ? ordinalParaNumero(ordPerPar, periodos[k - 1]) : 0;
+          out = s ? linkPer(frase, k, s) : linkPar(frase, k);
+        }
+      } else if (ordPerTxt) {                            /* "N período do texto": conta através dos parágrafos */
+        const ult = /^[úu]ltimo$/i.test(ordPerTxt);
+        if (ult && periodos[n - 1]) out = linkPer(frase, n, periodos[n - 1]);
+        else if (ult) out = linkPar(frase, n);
+        else if (periodos.every(Boolean)) {
+          const total = periodos.reduce((a, b) => a + b, 0);
+          let g = ordinalParaNumero(ordPerTxt, total);
+          if (g) for (let k = 1; k <= n; k++) { if (g <= periodos[k - 1]) { out = linkPer(frase, k, g); break; } g -= periodos[k - 1]; }
+        }
+      } else {                                           /* "N parágrafo" */
+        const k = ordinalParaNumero(ordPar2, n);
+        if (k) out = linkPar(frase, k);
+      }
+      return out ? antes + out : m;
+    })).join("");
 }
 function telaEstreita() { return matchMedia("(max-width: 900px)").matches; }
-function irAoParagrafo(qid, k) {
-  const card = $("#qc-" + qid);
+function irAoParagrafo(qid, k, s) {
   const p = $(`#qtp-${qid}-${k}`);
+  /* o Desafio não tem #qc-: o cartão é o .q-card que contém o texto */
+  const card = $("#qc-" + qid) || (p && p.closest(".q-card"));
   if (!card || !p) return;
   card.querySelectorAll(".q-texto-apoio .realce").forEach(el => el.classList.remove("realce"));
-  p.classList.add("realce");
+  card.querySelectorAll(".q-texto-apoio .tem-realce").forEach(el => el.classList.remove("tem-realce"));
+  const per = s ? $(`#qtp-${qid}-${k}-s${s}`) : null;
+  if (per) { per.classList.add("realce"); p.classList.add("tem-realce"); }
+  else p.classList.add("realce");
   const topoItem = card.querySelector(".q-item-topo");
   let folga = 96;
   if (card.classList.contains("q-fixo") && telaEstreita() && topoItem) {
@@ -1717,7 +1786,8 @@ function irAoParagrafo(qid, k) {
     folga = topoItem.offsetHeight + 12;
   }
   const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  scrollTo({ top: Math.max(0, p.getBoundingClientRect().top + scrollY - folga), behavior: reduz ? "auto" : "smooth" });
+  const alvoRolagem = per || p; /* parágrafo longo: a frase citada pode estar bem abaixo do início dele */
+  scrollTo({ top: Math.max(0, alvoRolagem.getBoundingClientRect().top + scrollY - folga), behavior: reduz ? "auto" : "smooth" });
   p.focus({ preventScroll: true });
 }
 function recolherItem(qid, forcar) {
@@ -1754,7 +1824,7 @@ function escolherResposta(qid, resposta) {
   card.classList.toggle("escolheu", !!ui.escolha);
   const ok = $("#qok-" + qid);
   ok.hidden = !ui.escolha;
-  if (ui.escolha) ok.textContent = "Confirmar: " + rotuloEscolha(q, ui.escolha);
+  ok.textContent = ui.escolha ? "Confirmar: " + rotuloEscolha(q, ui.escolha) : "Confirmar";
 }
 function confirmarResposta(qid) {
   const ui = qUI[qid];
@@ -1904,7 +1974,8 @@ async function responder(qid, resposta) {
     ? highlightEnunciado(q.enunciado, dest.trecho, "Trecho que materializa a estratégia: " + dest.estrategia.nome)
     : highlightPerigos(q.enunciado));
   const cardQ = $("#qc-" + qid);
-  if (cardQ) { cardQ.classList.add("respondida"); cardQ.classList.remove("escolheu", "recolhido"); }
+  if (cardQ) { cardQ.classList.add("respondida"); cardQ.classList.remove("escolheu"); }
+  recolherItem(qid, false); /* reabre o item e acerta o botão (antes ficava "Abrir ▾" com o item aberto) */
   $("#qa-" + qid).style.display = "none";
   const blocoConf = $("#qcb-" + qid);
   if (blocoConf) blocoConf.style.display = "none";
@@ -1948,15 +2019,39 @@ async function responder(qid, resposta) {
       <span>${efeito} <span class="veredito-tempo">Seu tempo: ${tSeg} s (ideal: ${q.tempoIdealSeg} s).</span></span></div>`
     + notaCalibracaoHtml(ui.confianca, branco, res.correta);
 
+  /* O veredito entra e recebe o foco ANTES de esperar a explicação: em rede
+     lenta o aluno via o texto parado, sem retorno, e o foco do teclado
+     caía no <body> porque o botão Confirmar acabou de sumir. A explicação
+     preenche depois só o espaço dela, sem recriar o veredito. */
+  alvo.innerHTML = resultadoHtml + `<div class="q-comentario-slot" id="qcm-${qid}">${q.comentario ? "" : '<div class="comentario-carregando">Carregando a explicação…</div>'}</div>`;
+  const veredito = alvo.querySelector(".veredito");
+  if (veredito) veredito.setAttribute("tabindex", "-1");
+  /* Com o item fixo, o resultado nasce abaixo do texto: leva o aluno até ele. */
+  if (cardQ && cardQ.classList.contains("q-fixo")) {
+    const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    alvo.scrollIntoView({ behavior: reduz ? "auto" : "smooth", block: "start" });
+  }
+  if (veredito) veredito.focus({ preventScroll: true });
+  const slot = $("#qcm-" + qid);
+
+  /* Antes da espera pela explicação: mesmo sem ela (rede lenta ou falha),
+     o aluno precisa do botão para seguir no simulado. insertAdjacentHTML,
+     não innerHTML +=, que recriaria o veredito e tiraria o foco dele. */
+  if (ui.modo === "simulado" && SIM) {
+    SIM.respostas.push({ qid, resposta, correta: res.correta, branco, tempoMs });
+    alvo.insertAdjacentHTML("beforeend", `<div style="margin-top:14px">
+      <button class="btn" onclick="proximaSimulado()">${SIM.idx + 1 >= SIM.questoes.length ? "Ver resultado →" : "Próxima questão →"}</button></div>`);
+  }
+
   let falhouDetalhe = false;
   if (!q.comentario) {
-    alvo.innerHTML = resultadoHtml + `<div class="comentario-carregando">Carregando a explicação…</div>`;
     try { await carregarDetalhes(q.disciplina); }
     catch { falhouDetalhe = true; }
+    if (!q.comentario) falhouDetalhe = true; /* arquivo carregou sem o item: aviso em vez de TypeError */
   }
 
   if (falhouDetalhe) {
-    alvo.innerHTML = resultadoHtml +
+    slot.innerHTML =
       `<div class="resultado bad">Não foi possível carregar a explicação desta questão. Verifique sua conexão e recarregue a página.</div>`;
   } else {
     const c = q.comentario;
@@ -1969,7 +2064,7 @@ async function responder(qid, resposta) {
       c.jurisprudencia ? `<div class="bloco"><b>Jurisprudência</b>${escapeHtml(c.jurisprudencia)}</div>` : "",
       padraoDetectadoHtml(dna),
     ].join("");
-    alvo.innerHTML = resultadoHtml + `
+    slot.innerHTML = `
       <div class="comentario">
         ${vigenciaBlocoHtml(q)}
         <section class="bloco por-que"><b>Por quê</b><p>${escapeHtml(c.resolucao)}</p>
@@ -1980,19 +2075,6 @@ async function responder(qid, resposta) {
       </div>
       ${estrategiasDaQuestaoHtml(q)}
       ${feedbackHtml(q)}`;
-  }
-  /* Com o item fixo, o resultado nasce abaixo do texto: leva o aluno até ele. */
-  if (cardQ && cardQ.classList.contains("q-fixo")) {
-    const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    alvo.scrollIntoView({ behavior: reduz ? "auto" : "smooth", block: "start" });
-  }
-
-  /* Fica fora do if: mesmo sem a explicação, o usuário precisa do botão
-     para seguir no simulado. */
-  if (ui.modo === "simulado" && SIM) {
-    SIM.respostas.push({ qid, resposta, correta: res.correta, branco, tempoMs });
-    $("#qr-" + qid).innerHTML += `<div style="margin-top:14px">
-      <button class="btn" onclick="proximaSimulado()">${SIM.idx + 1 >= SIM.questoes.length ? "Ver resultado →" : "Próxima questão →"}</button></div>`;
   }
   if (typeof ui.onRespondido === "function") {
     ui.onRespondido({ qid, resposta, correta: res.correta, branco, tempoMs, confianca: ui.confianca });

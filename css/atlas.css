@@ -140,6 +140,12 @@
 [data-visual="atlas"] .q-texto-apoio p.realce { background: var(--at-realce); }
 [data-visual="atlas"] .q-texto-apoio p.realce::before { content: ""; position: absolute; left: -12px; top: 2px; bottom: 2px;
   width: 4px; border-radius: 2px; background: var(--at-cobre); }
+/* realce do período citado ("último período do texto"): só a frase, com o
+   filete na margem do parágrafo que a contém */
+.q-texto-apoio .q-periodo.realce { background: var(--at-realce, rgba(176,98,47,.22));
+  text-decoration: underline 2px var(--at-cobre, var(--accent)); text-underline-offset: 5px; text-decoration-skip-ink: none; }
+[data-visual="atlas"] .q-texto-apoio p.tem-realce::before { content: ""; position: absolute; left: -12px; top: 2px; bottom: 2px;
+  width: 4px; border-radius: 2px; background: var(--at-cobre); }
 [data-visual="atlas"] .q-texto-apoio p:focus { outline: none; }
 [data-visual="atlas"] .q-texto-apoio p:focus-visible { outline: 2px dashed var(--at-cobre); outline-offset: 3px; }
 
@@ -301,7 +307,9 @@ details.mais-item .bloco { border: 0 !important; background: var(--surface2) !im
 .atlas-login h1 { font: 700 52px/0.95 var(--f-titulo); text-transform: uppercase; color: #113E40; margin: 40px 0 12px; }
 .atlas-login h1 u { text-decoration: none; box-shadow: inset 0 -6px 0 rgba(176,98,47,.45); }
 .al-lead { font: 400 17px/1.5 var(--f-texto); color: #4E6165; margin-bottom: 22px; max-width: 36ch; }
-.atlas-login .auth-card { max-width: none; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none; }
+/* margin: 0 anula a margem lateral da landing antiga (styles.css, ≤980px),
+   que empurrava o formulário 16 px à direita do título no celular */
+.atlas-login .auth-card { max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none; }
 .atlas-login .auth-card::after { display: none; }
 .atlas-login .auth-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; border-radius: 0; background: none; border-bottom: 1px solid #CFC2A4; margin-bottom: 18px; }
 .atlas-login .auth-tab { min-height: 44px; border-radius: 0; background: none; box-shadow: none; color: #4E6165;
@@ -313,6 +321,9 @@ details.mais-item .bloco { border: 0 !important; background: var(--surface2) !im
   height: 48px; border-radius: 6px; border: 1px solid #857759; background: #fff; padding: 0 14px;
   font: 400 16px var(--font); letter-spacing: 0; text-transform: none; color: #16343A; width: 100%;
 }
+/* a regra acima (com #approot) anulava o padding-right do .pw-wrap: o botão
+   de mostrar senha (44 px + 4 px da borda) cobria o fim da senha */
+#approot .atlas-login .auth-card label.f .pw-wrap input { padding-right: 52px; }
 .atlas-login .auth-card label.f input::placeholder { color: #5F6B67; }
 #approot .atlas-login label.f input:focus-visible, #approot .atlas-login label.f select:focus-visible { border-color: #113E40; outline: 3px solid #113E40; outline-offset: 1px; }
 .atlas-login .pw-toggle { color: #4E6165; min-width: 44px; min-height: 44px; }

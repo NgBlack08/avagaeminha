@@ -440,7 +440,7 @@ function renderDueloRunner() {
         <span class="tag diff">${"●".repeat(q.dificuldade) + "○".repeat(3 - q.dificuldade)}</span>
       </div>
       ${q.textoApoio ? textoBaseHtml(q) : ""}
-      <div class="q-enunciado">${escapeHtml(q.enunciado)}</div>
+      <div class="q-enunciado">${ligarRefsTexto(q, escapeHtml(q.enunciado))}</div>
       <div class="q-actions" role="group" aria-label="Sua resposta">
         <button type="button" class="btn q-op" data-op="C" aria-pressed="false" onclick="dueloEscolher('C')">Certo</button>
         <button type="button" class="btn q-op" data-op="E" aria-pressed="false" onclick="dueloEscolher('E')">Errado</button>
@@ -464,6 +464,8 @@ function dueloEscolher(resp) {
     const rot = { C: "Certo", E: "Errado", B: "em branco" }[DUELO.escolha];
     const ultimo = DUELO.idx + 1 >= DUELO.questoes.length;
     ok.textContent = `Confirmar: ${rot} ${ultimo ? "e encerrar" : `e ir ao item ${DUELO.idx + 2}`}`;
+  } else {
+    ok.textContent = "Confirmar";
   }
 }
 function dueloConfirmar() {

@@ -7,6 +7,9 @@
    Seletores legados preservados — apenas os valores mudaram.
    ============================================================ */
 * { box-sizing: border-box; margin: 0; padding: 0; }
+/* `hidden` precisa vencer o display das classes (.btn é inline-flex):
+   sem isso, o Confirmar aparecia antes de haver escolha. */
+[hidden] { display: none !important; }
 
 /* ---------- Fonte, servida do próprio domínio ----------
    Antes vinha do Google Fonts, com três custos: era render-blocking
