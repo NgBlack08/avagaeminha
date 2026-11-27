@@ -48,9 +48,26 @@ explícita do protótipo**; push só com pedido explícito dessa etapa.
   de trecho (`.rot` em cinza); campeonato 08/11–05/12 (antes da prova); medalha de Pontuação;
   veredito mostra o XP do treino; alvos ≥ 44 px. Pendente: a 200% o item recolhido esconde
   o link "último período".
-- **Etapa 7 ainda não começou:** aguarda aprovação explícita do protótipo atualizado.
-- Ordem proposta da etapa 7: base visual + leitura → login → desempenho/recompensas → Arena.
-  Fontes devem ir para `app/fonts/` (PWA offline), não Google Fonts.
+- **Etapa 7 (aprovada em 27/11) — 4 commits, sem push:**
+  `27655d7` v7.282 base visual + leitura (`css/atlas.css`, fontes em `fonts/`, tema claro =
+  Atlas e padrão com migração única `config.visualAtlas`, texto-base em ¶ com links de
+  parágrafo, item fixo + barra de resposta, escolher→confirmar, veredito e comentário novos);
+  `bc1e711` v7.283 login (mesmos IDs/fluxos de `auth.js`, prancha com lente sobre "turma");
+  `9e0eb0a` v7.284 Desempenho (view nova), XP novo (`detalharXP`, sem bônus de simulado —
+  patente pode cair para quem repetia muito) e medalha de retenção (`medalhasRetencao`),
+  testes em `scripts/testes/atlas.test.js`; `ca18a55` v7.285 Arena só visual.
+- **Pendente — servidor do duelo (conferido no Supabase em 27/11, nada alterado):**
+  `criar_desafio`/`responder_desafio` gravam contagens do navegador (sem gabarito no servidor,
+  sem conferir n); o desafiante joga antes de o desafio existir (pode refazer e mandar a
+  melhor); a política `desafios_select` mostra ao desafiado a líquida do desafiante; tempo vem
+  do navegador; desempate do servidor = líquida → tempo. Plano proposto (aguarda aprovação):
+  tabela `gabaritos(qid, gabarito)` semeada do banco; RPC `iniciar_duelo` cria o desafio
+  ANTES de jogar (qids sorteados, `iniciado_at` do servidor, 1 tentativa); RPC
+  `enviar_respostas_duelo(id, respostas[])` calcula acertos/erros/brancos e tempo no servidor;
+  leitura via RPC que só devolve o placar do outro quando os dois concluíram (revogar SELECT
+  direto da tabela); desempate líquida → menos erros → menor tempo → divide. Depois disso,
+  ligar no cliente o placar fechado e o desempate novo. Campeonato (temporadas) não existe
+  no servidor; o troféu fica "nenhum ainda".
 
 ## Sessão de 26/11/2026 — Modo Campanha (gamificação em fases)
 
