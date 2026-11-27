@@ -221,7 +221,7 @@ test("Certeza Calibrada vem do histórico: 10 'certeza' certas seguidas", () => 
   assert.equal(app.rodar(`maiorSequenciaCerteza()`), 10);
 });
 
-test("conquista global 'Gestão de Branco' premia usar o branco sem errar; XP do branco = do erro", () => {
+test("conquista global 'Gestão de Branco' premia usar o branco sem errar; XP do branco = média do chute", () => {
   const app = appPCAL();
   app.rodar(`APP_STATE.sessoes = [{ n: 10, acertos: 10, erros: 0, brancos: 0, liquida: 10 }];`);
   assert.equal(app.rodar(`calcularConquistas().find(c => c.id === "gestao-branco").desbloqueada`), false);
@@ -229,5 +229,6 @@ test("conquista global 'Gestão de Branco' premia usar o branco sem errar; XP do
   assert.equal(app.rodar(`calcularConquistas().find(c => c.id === "gestao-branco").desbloqueada`), true);
   app.rodar(`APP_STATE.sessoes = []; const id = QUESTOES[0].id, id2 = QUESTOES[1].id;
     APP_STATE.respostas = { [id]: [{ branco: true, correta: false, data: 1 }], [id2]: [{ branco: false, correta: false, data: 2 }] };`);
-  assert.equal(app.rodar(`calcularXP()`), 6);
+  /* regra do Atlas: branco confirmado 6 (média do chute C/E), erro 2 */
+  assert.equal(app.rodar(`calcularXP()`), 8);
 });

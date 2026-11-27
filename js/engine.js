@@ -2490,19 +2490,132 @@ function metaSemanalQuestoes() { return metaDiariaConfigurada() * 7; }
    quer premiar. Por isso as funções abaixo NÃO usam questoesDoEscopo(); a
    ausência é intencional e não deve ser "corrigida" sem rever esta decisão. */
 
-function calcularXP() {
-  let xp = 0;
-  for (const qid in APP_STATE.respostas) {
-    for (const h of APP_STATE.respostas[qid]) {
-      /* Branco vale o mesmo que o erro em XP (esforço igual). Antes valia
-         menos (+1 contra +3), e o jogo premiava arriscar o que não se sabe. */
-      if (h.branco) xp += 3;
-      else if (h.correta) xp += 10;
-      else xp += 3;
+/* ---------------- XP (regra do redesenho Atlas, decidida em 26/11/2026) ----------------
+   XP mede prática e retorno à revisão; fica FORA de qualquer placar competitivo.
+     - Primeira tentativa de cada item (inédita): acerto 10, erro 2, branco
+       confirmado 6. O 6 é a média de um chute ao acaso no C/E — (10+2)/2 —,
+       então chutar deixa de render mais que assumir a dúvida.
+     - Revisão: +5 por acertar o item de novo depois de pelo menos 7 dias da
+       tentativa anterior, uma vez por item.
+     - Qualquer outra repetição: 0. Refazer a mesma questão em seguida mede
+       memória do item, não estudo.
+   Antes: toda tentativa valia 10/3/3 e cada simulado somava 25 + 2×líquida.
+   "Sem dica" = primeira tentativa: o cartão não oferece dica antes de
+   responder (o destaque de estratégia não é registrado no histórico). */
+const XP_REGRA = { acerto: 10, erro: 2, branco: 6, revisao: 5, diasRevisao: 7 };
+
+/* Conta detalhada, opcionalmente recortada no tempo [desde, ate): uma
+   tentativa entra se foi feita dentro do recorte. Devolve as parcelas para
+   a interface poder mostrar a conta, não só o total. */
+function detalharXP({ desde = -Infinity, ate = Infinity, qids = null } = {}) {
+  const d = { acertos: 0, erros: 0, brancos: 0, revisoes: 0, outras: 0, respostas: 0, total: 0 };
+  const lista = qids || Object.keys(APP_STATE.respostas);
+  const noRecorte = h => (h.data || 0) >= desde && (h.data || 0) < ate;
+  for (const qid of lista) {
+    const hs = (APP_STATE.respostas[qid] || []).slice().sort((a, b) => (a.data || 0) - (b.data || 0));
+    let bonusUsado = false;
+    hs.forEach((h, i) => {
+      if (i === 0) {
+        if (!noRecorte(h)) return;
+        d.respostas++;
+        if (h.branco) d.brancos++; else if (h.correta) d.acertos++; else d.erros++;
+        return;
+      }
+      const elegivel = !bonusUsado && h.correta && !h.branco &&
+        (h.data || 0) - (hs[i - 1].data || 0) >= XP_REGRA.diasRevisao * 864e5;
+      if (elegivel) bonusUsado = true;
+      if (!noRecorte(h)) return;
+      d.respostas++;
+      if (elegivel) d.revisoes++; else d.outras++;
+    });
+  }
+  d.total = d.acertos * XP_REGRA.acerto + d.erros * XP_REGRA.erro +
+    d.brancos * XP_REGRA.branco + d.revisoes * XP_REGRA.revisao;
+  return d;
+}
+function calcularXP() { return detalharXP().total; }
+
+/* ---------------- Medalha de retenção (por assunto) ----------------
+   Atesta que o conteúdo ficou, não o domínio do assunto inteiro:
+     1) acertar 8 ou mais de 10 inéditas consecutivas do assunto, respondidas
+        num intervalo de até 3 dias;
+     2) entre 7 e 14 dias depois, acertar 4 ou mais das 5 primeiras inéditas
+        ADICIONAIS do mesmo assunto.
+   São 15 questões distintas, todas na primeira tentativa. Branco não conta
+   como acerto. Uma medalha por assunto (a primeira conquistada).
+   Devolve também os assuntos com a 1ª etapa cumprida e a janela da 2ª
+   ainda aberta — é o que a tela mostra como "próximo teste". */
+const MEDALHA_RETENCAO = { n1: 10, min1: 8, spanDias1: 3, n2: 5, min2: 4, de: 7, ate: 14 };
+function medalhasRetencao({ agora = Date.now(), questoes = QUESTOES } = {}) {
+  const R = MEDALHA_RETENCAO, dia = 864e5;
+  const porAssunto = new Map();
+  for (const q of questoes) {
+    const hs = APP_STATE.respostas[q.id];
+    if (!hs || !hs.length) continue;
+    const primeira = hs.reduce((a, b) => ((a.data || 0) <= (b.data || 0) ? a : b));
+    const chave = q.disciplina + "\u0000" + q.assunto;
+    if (!porAssunto.has(chave)) porAssunto.set(chave, { disciplina: q.disciplina, assunto: q.assunto, ined: [] });
+    porAssunto.get(chave).ined.push({ qid: q.id, data: primeira.data || 0, ok: !!primeira.correta && !primeira.branco });
+  }
+  const conquistadas = [], emAndamento = [];
+  for (const g of porAssunto.values()) {
+    const ined = g.ined.sort((a, b) => a.data - b.data);
+    let achou = false;
+    for (let i = 0; i + R.n1 <= ined.length && !achou; i++) {
+      const w = ined.slice(i, i + R.n1);
+      if (w[R.n1 - 1].data - w[0].data > R.spanDias1 * dia) continue;
+      const a1 = w.filter(x => x.ok).length;
+      if (a1 < R.min1) continue;
+      const d1 = w[R.n1 - 1].data;
+      const abre = d1 + R.de * dia, fecha = d1 + R.ate * dia;
+      const seg = ined.filter(x => x.data >= abre && x.data <= fecha).slice(0, R.n2);
+      if (seg.length === R.n2) {
+        const a2 = seg.filter(x => x.ok).length;
+        if (a2 >= R.min2) {
+          conquistadas.push({ ...g, ined: undefined, d1, a1, d2: seg[R.n2 - 1].data, a2 });
+          achou = true;
+        }
+      } else if (agora <= fecha) {
+        emAndamento.push({ ...g, ined: undefined, d1, a1, abre, fecha, feitas: seg.length, acertos: seg.filter(x => x.ok).length });
+        achou = true; /* uma pendência por assunto basta */
+      }
     }
   }
-  for (const s of APP_STATE.sessoes) xp += 25 + Math.max(0, s.liquida) * 2;
-  return xp;
+  conquistadas.sort((a, b) => b.d2 - a.d2);
+  emAndamento.sort((a, b) => a.abre - b.abre);
+  return { conquistadas, emAndamento };
+}
+
+/* ---------------- Desempenho por assunto (Atlas) ----------------
+   Só inéditas medem aprendizado; repetições aparecem separadas. Períodos
+   de 28 dias: o atual e o anterior, para a comparação em p.p. */
+function desempenhoPorAssunto({ agora = Date.now(), dias = 28, questoes = questoesDoEscopo() } = {}) {
+  const dia = 864e5, ini = agora - dias * dia, iniAnt = ini - dias * dia;
+  const mapa = new Map();
+  for (const q of questoes) {
+    const hs = APP_STATE.respostas[q.id];
+    if (!hs || !hs.length) continue;
+    const ord = hs.slice().sort((a, b) => (a.data || 0) - (b.data || 0));
+    const chave = q.disciplina + "\u0000" + q.assunto;
+    if (!mapa.has(chave)) mapa.set(chave, { disciplina: q.disciplina, assunto: q.assunto,
+      ined: [0, 0], inedAnt: [0, 0], rep: [0, 0], semanas: Array.from({ length: 8 }, () => [0, 0]) });
+    const g = mapa.get(chave);
+    ord.forEach((h, i) => {
+      const t = h.data || 0, ok = !!h.correta && !h.branco ? 1 : 0;
+      if (i === 0) {
+        if (t >= ini && t <= agora) { g.ined[0] += ok; g.ined[1]++; }
+        else if (t >= iniAnt && t < ini) { g.inedAnt[0] += ok; g.inedAnt[1]++; }
+        const s = Math.floor((agora - t) / (7 * dia));
+        if (s >= 0 && s < 8) { g.semanas[7 - s][0] += ok; g.semanas[7 - s][1]++; }
+      } else if (t >= ini && t <= agora) { g.rep[0] += ok; g.rep[1]++; }
+    });
+  }
+  const pct = ([a, n]) => (n ? Math.round((a / n) * 100) : null);
+  return [...mapa.values()]
+    .filter(g => g.ined[1] || g.rep[1])
+    .map(g => ({ ...g, pct: pct(g.ined), pctAnt: pct(g.inedAnt),
+      delta: g.ined[1] && g.inedAnt[1] ? pct(g.ined) - pct(g.inedAnt) : null }))
+    .sort((a, b) => b.ined[1] - a.ined[1]);
 }
 
 function nivelAtual(xp) {

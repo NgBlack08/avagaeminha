@@ -14,6 +14,7 @@ const VIEWS = [
   { id: "banco",      nome: "Banco de Questões",     ico: "▤", secao: "Treinamento" },
   { id: "simulado",   nome: "Simulado Adaptativo",   ico: "▶", secao: "Treinamento" },
   { id: "prova",      nome: "Modo Prova",            ico: "◈", secao: "Treinamento" },
+  { id: "desempenho", nome: "Desempenho",            ico: "◐", secao: "Treinamento" },
   { id: "ranking",    nome: "Ranking & Desafios",    ico: "🏆", secao: "Competição" },
   { id: "raiox",      nome: "Raio-X da Banca",       ico: "◉", secao: "Inteligência" },
   { id: "pegadinhas", nome: "Detector de Pegadinhas",ico: "⚠", secao: "Inteligência" },
@@ -309,7 +310,7 @@ async function navigate(view, opts = {}) {
     dashboard: renderDashboard, planoestudo: renderPlanoEstudo, banco: renderBanco, simulado: renderSimulado,
     prova: renderProva, ranking: renderRanking, raiox: renderRaioX, pegadinhas: renderPegadinhas,
     predicao: renderPredicao, estrategias: renderEstrategias, perfil: renderPerfil, admin: renderAdmin,
-    planos: renderPlanos, jornada: renderJornada,
+    planos: renderPlanos, jornada: renderJornada, desempenho: renderDesempenho,
   }[view];
   fn();
   window.scrollTo(0, 0);
@@ -1881,9 +1882,13 @@ async function responder(qid, resposta) {
   const marcou = escapeHtml(rotuloEscolha(q, resposta));
   const titulo = branco ? `Em branco · gabarito: ${gabTxt}`
     : res.correta ? `Você acertou · gabarito: ${gabTxt}` : `Você errou · gabarito: ${gabTxt}`;
-  const efeito = branco ? "Na prova, branco vale 0: não soma nem desconta."
+  /* XP desta tentativa, pela regra do engine (só a última tentativa entra no recorte) */
+  const ultimaH = (APP_STATE.respostas[qid] || []).slice(-1)[0];
+  const xpGanho = ultimaH ? detalharXP({ qids: [qid], desde: ultimaH.data || 0 }).total : 0;
+  const xpTxt = ` No treino: +${xpGanho} XP.`;
+  const efeito = (branco ? "Na prova, branco vale 0: não soma nem desconta."
     : res.correta ? `Você marcou ${marcou}. Na prova: +1 ponto.`
-    : `Você marcou ${marcou}. Na prova: −1 ponto (anula um acerto).`;
+    : `Você marcou ${marcou}. Na prova: −1 ponto (anula um acerto).`) + xpTxt;
 
   /* O acerto/erro aparece na hora; só a explicação espera, porque
      comentario/cognitivo vêm de um arquivo carregado sob demanda. */
@@ -3408,6 +3413,162 @@ async function submitAtivarConvitePerfil() {
   const ok = await resgatarConvite(codigo, msg, btn);
   if (ok) renderPerfil();
 }
+/* ================================================================
+   DESEMPENHO (Atlas de prova)
+   Responde duas perguntas antes de qualquer tabela — "em que melhorei?" e
+   "o que vale revisar agora?" — e separa inéditas (aprendizado) de
+   repetições (memória do item). Recompensas com papéis distintos: XP mede
+   prática, medalha mede retenção, troféu mede colocação em campeonato.
+   Recorte: a trilha ativa (desempenho é por prova); XP e medalha são
+   globais, como o resto do engajamento (ver engine.js).
+   ================================================================ */
+let desempFiltro = { dias: 28, disciplina: "", sel: null };
+const DS_PEQUENA = 10;   /* menos inéditas que isto: amostra pequena */
+const DS_COMPARA = 15;   /* mínimo em cada período para dizer "melhorou" */
+
+function dsPct([a, n]) { return n ? Math.round((a / n) * 100) : 0; }
+function dsData(t) { return new Date(t).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" }); }
+function dsDelta(d) {
+  if (d === null || d === undefined) return `<span class="ds-sem">sem comparação</span>`;
+  const s = d > 0 ? "+" : d < 0 ? "−" : "";
+  return `<span class="ds-delta ${d >= 0 ? "up" : "down"}">${s}${Math.abs(d)} p.p.</span>`;
+}
+function setDesempFiltro(campo, valor) {
+  desempFiltro = { ...desempFiltro, [campo]: campo === "dias" ? +valor : valor, sel: campo === "sel" ? valor : desempFiltro.sel };
+  renderDesempenho();
+  if (campo === "sel") { const d = $("#ds-detalhe"); if (d) d.scrollIntoView({ behavior: "smooth", block: "start" }); }
+}
+function estudarAssunto(disciplina, assunto) {
+  bancoFiltros = { formato: bancoFiltros.formato || FORMATO_PADRAO, disciplina, assunto, somenteNaoRespondidas: true };
+  bancoListaCache = null; bancoIndice = 0; bancoPagina = 0;
+  bancoModoVisual = "unica";
+  navigate("banco");
+}
+
+function renderDesempenho() {
+  const agora = Date.now(), dia = 864e5, f = desempFiltro;
+  const todas = desempenhoPorAssunto({ agora, dias: f.dias });
+  const disciplinas = [...new Set(todas.map(r => r.disciplina))].sort((a, b) => a.localeCompare(b, "pt-BR"));
+  const linhas = f.disciplina ? todas.filter(r => r.disciplina === f.disciplina) : todas;
+  const rotPeriodo = { 7: "Última semana", 28: "Últimas 4 semanas", 3650: "Desde o início" }[f.dias] || `${f.dias} dias`;
+  const periodoTxt = f.dias >= 3650 ? "desde o início" : `${dsData(agora - f.dias * dia)} – ${dsData(agora)}`;
+
+  const melhorou = linhas.filter(r => r.ined[1] >= DS_COMPARA && r.inedAnt[1] >= DS_COMPARA && r.delta > 0)
+    .sort((a, b) => b.delta - a.delta)[0];
+  const revisar = linhas.filter(r => r.ined[1] >= DS_PEQUENA)
+    .sort((a, b) => (a.delta ?? 0) - (b.delta ?? 0) || a.pct - b.pct)[0];
+  const sel = linhas.find(r => r.disciplina + "|" + r.assunto === f.sel) || revisar || linhas[0];
+
+  const med = medalhasRetencao({ agora });
+  const ultimaMed = med.conquistadas[0];
+  const xpP = detalharXP({ desde: f.dias >= 3650 ? -Infinity : agora - f.dias * dia });
+  const xpTotal = calcularXP();
+  const nivel = nivelAtual(xpTotal);
+  const R = XP_REGRA;
+
+  const perguntaMelhorou = melhorou
+    ? `<div class="ds-grande">${escapeHtml(melhorou.assunto)}</div>
+       <p class="tnum">Inéditas: ${melhorou.inedAnt[0]} de ${melhorou.inedAnt[1]} (${melhorou.pctAnt}%) no período anterior → ${melhorou.ined[0]} de ${melhorou.ined[1]} (${melhorou.pct}%) agora. Só entra assunto com ≥ ${DS_COMPARA} inéditas em cada período.</p>
+       <button class="btn ghost small" onclick="setDesempFiltro('sel', ${JSON.stringify(melhorou.disciplina + "|" + melhorou.assunto).replace(/"/g, "&quot;")})">Ver evolução</button>`
+    : `<p class="ds-vazio">Ainda não há assunto com ${DS_COMPARA} inéditas em cada período para comparar. Continue respondendo inéditas: a comparação aparece sozinha.</p>`;
+  const perguntaRevisar = revisar
+    ? `<div class="ds-grande">${escapeHtml(revisar.assunto)}</div>
+       <p class="tnum">Inéditas: ${revisar.ined[0]} de ${revisar.ined[1]} (${revisar.pct}%) no período${revisar.delta !== null ? `, ${revisar.delta < 0 ? `${Math.abs(revisar.delta)} p.p. abaixo` : revisar.delta > 0 ? `${revisar.delta} p.p. acima` : "igual"} do período anterior` : ""}. ${escapeHtml(revisar.disciplina)}.</p>
+       <button class="btn small" onclick="estudarAssunto(${JSON.stringify(revisar.disciplina).replace(/"/g, "&quot;")}, ${JSON.stringify(revisar.assunto).replace(/"/g, "&quot;")})">Fazer inéditas de ${escapeHtml(revisar.assunto)}</button>`
+    : `<p class="ds-vazio">Nenhum assunto com ${DS_PEQUENA} inéditas no período ainda. Abaixo disso, a taxa oscila demais para orientar a revisão.</p>`;
+
+  const semanasRot = Array.from({ length: 8 }, (_, i) => dsData(agora - (8 - i) * 7 * dia + dia));
+  const detalhe = sel ? `
+    <span class="q-rot">Evolução em inéditas, por semana</span>
+    <h3 class="ds-det-h">${escapeHtml(sel.assunto)} <span class="hint">${escapeHtml(sel.disciplina)}</span></h3>
+    <p class="tnum ds-sub">${sel.ined[0]} de ${sel.ined[1]} inéditas (${sel.pct}%) · ${sel.rep[0]} de ${sel.rep[1]} repetições, fora do gráfico · ${periodoTxt}</p>
+    <div class="ds-graf" role="img" aria-label="Taxa de acerto em inéditas por semana: ${sel.semanas.map((s, i) => `${semanasRot[i]}, ${s[0]} de ${s[1]}`).join("; ")}">
+      ${sel.semanas.map((s, i) => `<div class="ds-col${i === 4 ? " corte" : ""}"><b class="tnum">${s[1] ? dsPct(s) + "%" : "—"}</b><i class="${s[1] && s[1] < 5 ? "peq" : ""}" style="height:${s[1] ? Math.max(4, dsPct(s) * 1.3) : 0}px"></i><span class="tnum">${s[0]}/${s[1]}</span></div>`).join("")}
+    </div>
+    <div class="ds-graf-leg" aria-hidden="true">${semanasRot.map(s => `<span>${s}</span>`).join("")}</div>
+    <p class="hint">Linha tracejada: à esquerda, as 4 semanas anteriores; à direita, as 4 últimas. Barras listradas: semana com menos de 5 inéditas, que não sustenta conclusão sozinha.</p>
+    <div style="margin-top:12px"><button class="btn small" onclick="estudarAssunto(${JSON.stringify(sel.disciplina).replace(/"/g, "&quot;")}, ${JSON.stringify(sel.assunto).replace(/"/g, "&quot;")})">Fazer inéditas deste assunto</button></div>` : "";
+
+  const medalhaSvg = `<svg width="72" height="82" viewBox="0 0 84 96" role="img" aria-label="Medalha de cobre com uma lente sobre uma linha de texto">
+      <path d="M28 0h10l6 22H34zM46 0h10l-6 22H40z" fill="#113E40"/>
+      <circle cx="42" cy="56" r="34" fill="#C98A5B"/><circle cx="42" cy="56" r="34" fill="none" stroke="#6E3714" stroke-width="3"/>
+      <circle cx="42" cy="56" r="26" fill="#F3ECDD" stroke="#8A4519" stroke-width="2"/>
+      <path d="M22 50h40M22 58h18M50 58h12M22 66h40" stroke="#9AA6A1" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="45" cy="58" r="9" fill="#FBF7EE" stroke="#113E40" stroke-width="3"/><path d="M40 58h10" stroke="#113E40" stroke-width="3" stroke-linecap="round"/>
+      <path d="M51 64l7 7" stroke="#113E40" stroke-width="4" stroke-linecap="round"/></svg>`;
+  const pend = med.emAndamento[0];
+  const cartaoMedalha = ultimaMed
+    ? `<div class="ds-med">${medalhaSvg}<div><div class="ds-tipo">Medalha de retenção</div><div class="ds-nome">${escapeHtml(ultimaMed.assunto)} · retenção consolidada</div></div></div>
+       <p class="ds-motivo">Em ${dsData(ultimaMed.d1)} você acertou ${ultimaMed.a1} de 10 inéditas de ${escapeHtml(ultimaMed.assunto)}. Em ${dsData(ultimaMed.d2)}, ${Math.round((ultimaMed.d2 - ultimaMed.d1) / dia)} dias depois, acertou ${ultimaMed.a2} de 5 inéditas novas do mesmo assunto.</p>
+       ${med.conquistadas.length > 1 ? `<p class="hint">Você tem ${med.conquistadas.length} medalhas de retenção: ${med.conquistadas.slice(1, 6).map(m => escapeHtml(m.assunto)).join(", ")}${med.conquistadas.length > 6 ? "…" : ""}.</p>` : ""}`
+    : pend
+      ? `<p class="ds-motivo">Primeira etapa cumprida em <b>${escapeHtml(pend.assunto)}</b>: ${pend.a1} de 10 inéditas em ${dsData(pend.d1)}. O teste de retenção abre em ${dsData(pend.abre)} e fecha em ${dsData(pend.fecha)}: acerte 4 das 5 primeiras inéditas do assunto nessa janela${pend.feitas ? ` (até agora: ${pend.acertos} de ${pend.feitas})` : ""}.</p>`
+      : `<p class="ds-motivo">Nenhuma medalha ainda. Comece por um assunto: 10 inéditas em até 3 dias, com 8 ou mais certas.</p>`;
+
+  MAIN().innerHTML = topbar("Desempenho",
+    "Só questões inéditas medem aprendizado. Repetições aparecem separadas: acertar de novo a mesma questão em poucos dias mede memória do item, não domínio do assunto.") +
+  `${escopoBarraHtml()}
+  ${ultimaMed ? `<p class="ds-recente"><span class="q-rot">Última recompensa</span> Medalha “${escapeHtml(ultimaMed.assunto)} · retenção consolidada” · <a href="#ds-medalha" class="ds-lnk" onclick="event.preventDefault();const m=document.getElementById('ds-medalha');m.scrollIntoView({behavior:'smooth',block:'start'});m.focus({preventScroll:true});m.classList.remove('destaque');void m.offsetWidth;m.classList.add('destaque')">ver o motivo</a></p>` : ""}
+  <div class="ds-perguntas">
+    <section class="card" aria-labelledby="dsq1"><h3 id="dsq1">Em que assunto melhorei?</h3>${perguntaMelhorou}</section>
+    <section class="card" aria-labelledby="dsq2"><h3 id="dsq2">O que vale revisar agora?</h3>${perguntaRevisar}</section>
+  </div>
+  <div class="ds-filtros">
+    <label class="f">Período<select onchange="setDesempFiltro('dias', this.value)">
+      ${[[28, "Últimas 4 semanas"], [7, "Última semana"], [3650, "Desde o início"]].map(([v, t]) => `<option value="${v}" ${f.dias === v ? "selected" : ""}>${t}</option>`).join("")}
+    </select></label>
+    <label class="f">Disciplina<select onchange="setDesempFiltro('disciplina', this.value)">
+      <option value="">Todas da trilha</option>
+      ${disciplinas.map(d => `<option ${f.disciplina === d ? "selected" : ""}>${escapeHtml(d)}</option>`).join("")}
+    </select></label>
+  </div>
+  ${linhas.length ? `<div class="ds-tab-wrap"><table class="ds-tab">
+    <caption class="sr-only">Desempenho por assunto, ${escapeHtml(rotPeriodo.toLowerCase())}</caption>
+    <thead><tr><th scope="col">Assunto</th><th scope="col" class="num">Inéditas</th><th scope="col" class="num">Repetições</th><th scope="col" class="ds-col-tend">vs. período anterior</th></tr></thead>
+    <tbody>${linhas.slice(0, 40).map(r => {
+      const k = r.disciplina + "|" + r.assunto;
+      const peq = r.ined[1] < DS_PEQUENA;
+      return `<tr class="${sel && k === sel.disciplina + "|" + sel.assunto ? "sel" : ""}">
+        <td><button class="ds-ass" onclick="setDesempFiltro('sel', ${JSON.stringify(k).replace(/"/g, "&quot;")})">${escapeHtml(r.assunto)}</button><span class="ds-disc">${escapeHtml(r.disciplina)}</span></td>
+        <td class="num tnum" data-rot="Inéditas">${r.ined[1] ? `${r.ined[0]} de ${r.ined[1]} (${r.pct}%)<span class="ds-barra" aria-hidden="true"><i style="width:${r.pct}%"></i></span>` : "—"}${peq && r.ined[1] ? ' <span class="tag warn ds-peq">amostra pequena</span>' : ""}</td>
+        <td class="num tnum" data-rot="Repetições">${r.rep[1] ? `${r.rep[0]} de ${r.rep[1]}` : "—"}</td>
+        <td class="ds-col-tend" data-rot="vs. anterior">${dsDelta(r.delta)}</td></tr>`;
+    }).join("")}</tbody></table></div>
+    <p class="hint">${linhas.length > 40 ? `Mostrando os 40 assuntos com mais inéditas de ${linhas.length}. ` : ""}${escapeHtml(rotPeriodo)} (${periodoTxt}). p.p. = pontos percentuais.</p>
+    <section class="card ds-detalhe" id="ds-detalhe" aria-live="polite">${detalhe}</section>`
+  : `<div class="card empty"><div class="big">◐</div>Nenhuma resposta no período. Responda questões no Banco ou no Simulado e o desempenho aparece aqui.</div>`}
+
+  <section class="ds-secao" aria-labelledby="ds-rc">
+    <h3 id="ds-rc" class="ds-secao-h">Recompensas: o que cada uma mede</h3>
+    <div class="ds-recomp">
+      <article class="card">
+        <h3>XP · prática</h3>
+        <p class="ds-papel">Mede quanto você treinou e se voltou para revisar. Fica fora do placar de duelos e campeonatos.</p>
+        <table class="ds-conta tnum"><tbody>
+          <tr><td>${xpP.acertos} acertos em inéditas × ${R.acerto}</td><td>${xpP.acertos * R.acerto}</td></tr>
+          <tr><td>${xpP.erros} erros em inéditas × ${R.erro}</td><td>${xpP.erros * R.erro}</td></tr>
+          <tr><td>${xpP.brancos} inéditas em branco × ${R.branco}</td><td>${xpP.brancos * R.branco}</td></tr>
+          <tr><td>${xpP.revisoes} revisões corretas após ${R.diasRevisao}+ dias × ${R.revisao}</td><td>${xpP.revisoes * R.revisao}</td></tr>
+          <tr><td>${xpP.outras} outras repetições × 0</td><td>0</td></tr>
+          <tr class="tot"><td>${xpP.respostas} respostas · ${escapeHtml(rotPeriodo.toLowerCase())}</td><td>${xpP.total.toLocaleString("pt-BR")} XP</td></tr>
+        </tbody></table>
+        <p class="hint">Inédita conta na primeira decisão confirmada. Confirmar em branco vale ${R.branco} XP, a média entre acerto e erro no C/E. O bônus de revisão vale uma vez por item. Total geral: <b>${xpTotal.toLocaleString("pt-BR")} XP</b> · ${escapeHtml(nivel.nome)}.</p>
+      </article>
+      <article class="card" id="ds-medalha" tabindex="-1">
+        <h3>Medalha · retenção</h3>
+        <p class="ds-papel">Mede o que ficou: acerto em questões inéditas do assunto, de novo, dias depois.</p>
+        ${cartaoMedalha}
+        <p class="hint">Critério: 15 questões distintas, todas na primeira tentativa. 1) Acertar 8 ou mais de 10 inéditas do assunto, respondidas em até 3 dias. 2) Entre 7 e 14 dias depois, acertar 4 ou mais das 5 inéditas seguintes do mesmo assunto. A medalha atesta essa retenção, não o domínio do assunto inteiro, que continua medido na tabela.</p>
+      </article>
+      <article class="card">
+        <h3>Troféu · colocação</h3>
+        <p class="ds-papel">Mede posição numa competição com regras iguais para todos. Só existe em campeonato.</p>
+        <p class="ds-motivo">Nenhum troféu ainda. Ele vem da colocação numa rodada de campeonato, nunca de XP.</p>
+      </article>
+    </div>
+  </section>`;
+}
+
 function renderPerfil() {
   const g = statsGerais();
   const evo = evolucaoDiaria();
