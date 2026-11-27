@@ -235,6 +235,44 @@ async function tratarRetornoMercadoPago() {
   renderPlanos();
 }
 
+const ATLAS_ICONES = {
+  "dashboard": "M3 4h7v8H3z M14 4h7v5h-7z M3 16h7v4H3z M14 13h7v7h-7z",
+  "planoestudo": "M3 6h18v15H3z M3 10h18 M7 3v5m10-5v5 M7 14h3m3 0h3",
+  "jornada": "M5 21V3m0 1c5-4 9 4 15 0l-2 6 2 3c-6 4-10-4-15 0",
+  "banco": "M3 4c3-1 6 0 9 2 3-2 6-3 9-2v15c-4-1-6 0-9 2-3-2-6-3-9-2z M12 6v15",
+  "simulado": "M6 3l14 9-14 9z",
+  "prova": "M5 3h10l4 4v14H5z M14 3v5h5 M8 13h8m-8 4h5",
+  "desempenho": "M3 3v18h18 M7 17v-5m5 5V6m5 11v-8",
+  "ranking": "M7 3h10v6a5 5 0 0 1-10 0z M7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5 M12 15v5m-5 1h10",
+  "raiox": "M16 16l5 5 M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0z M6 10h8m-4-4v8",
+  "pegadinhas": "M12 3l10 18H2z M12 9v5m0 3v1",
+  "predicao": "M3 18l6-7 4 3 8-10m-6 0h6v6",
+  "estrategias": "M12 2l9 10-9 10-9-10z M15 8l-2 6-5 2 2-6z",
+  "perfil": "M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0z M4 21a8 8 0 0 1 16 0",
+  "planos": "M2 5h20v14H2z M2 10h20 M6 15h4",
+  "admin": "M12 2l8 3v6c0 5-4 8-8 11-4-3-8-6-8-11V5z M8 11l3 3 5-6",
+  "primeiro-passo": "M21 12a9 9 0 1 1-9-9 M17 12a5 5 0 1 1-5-5 M12 12l8-8",
+  "maratonista": "M3 17l6-10 4 7 3-5 5 8z M3 20h18",
+  "veterano": "M6 2l3 7m9-7-3 7 M18 15a6 6 0 1 1-12 0 6 6 0 0 1 12 0z M10 15l2 2 3-4",
+  "sequencia-7": "M12 2c2 6 6 7 7 12a7 7 0 1 1-14 0c0-2 1-5 3-7l1 5c1-2 3-5 3-10z",
+  "sequencia-30": "M14 2L4 14h7l-1 8 10-13h-7z",
+  "gestao-branco": "M12 2l9 5v10l-9 5-9-5V7z M3 7l9 5 9-5m-9 5v10",
+  "nota-mil": "M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z",
+  "coruja": "M4 3l5 4h6l5-4v10c0 5-4 8-8 9-4-1-8-4-8-9z M7 11h3m4 0h3m-7 3 2 3 2-3",
+  "balanca": "M12 3v17m-6 1h12 M3 7h18 M6 7l-4 8h8z M18 7l-4 8h8z",
+  "revisao": "M20 11a8 8 0 1 0-1 6 M20 4v7h-7",
+  "recruta-dedicado": "M3 4c3-1 6 0 9 2 3-2 6-3 9-2v15c-4-1-6 0-9 2-3-2-6-3-9-2z M12 6v15",
+  "batismo-fogo": "M5 21V3m0 1c5-4 9 4 15 0l-2 6 2 3c-6 4-10-4-15 0",
+  "rotina-aprovado": "M3 6h18v15H3z M3 10h18 M7 3v5m10-5v5 M7 14h3m3 0h3",
+  "mira-certeira": "M7 3h10v6a5 5 0 0 1-10 0z M7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5 M12 15v5m-5 1h10",
+  "especialista": "M12 2l9 10-9 10-9-10z M15 8l-2 6-5 2 2-6z",
+};
+
+function atlasIcone(id) {
+  const caminho = ATLAS_ICONES[id] || ATLAS_ICONES.estrategias;
+  return `<svg class="atlas-icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${caminho}"/></svg>`;
+}
+
 function renderSidebar() {
   const nav = $("#nav");
   /* Seções pelo campo `secao`, não por índice: com slice(0,5) etc., inserir
@@ -256,7 +294,7 @@ function renderSidebar() {
 }
 function navBtn(v) {
   return `<button class="nav-btn ${v.id === currentView ? "active" : ""}" onclick="navigate('${v.id}')">
-    <span class="ico">${v.ico}</span>${v.nome}</button>`;
+    <span class="ico">${atlasIcone(v.id)}</span>${v.nome}</button>`;
 }
 
 async function navigate(view, opts = {}) {
@@ -697,7 +735,7 @@ function onboardingCardHtml() {
   if (feitos === passos.length) return "";
   return `<div class="card onboarding-card" style="margin-bottom:16px">
     <div class="onboarding-top">
-      <div><h3>🚀 Primeiros passos</h3><div class="hint">${feitos}/${passos.length} concluídos — ganhe XP e desbloqueie conquistas ao completar</div></div>
+      <div><h3>${atlasIcone("jornada")} Primeiros passos</h3><div class="hint">${feitos}/${passos.length} concluídos — ganhe XP e desbloqueie conquistas ao completar</div></div>
       <button class="btn ghost small" onclick="dispensarOnboarding()" aria-label="Dispensar primeiros passos" title="Dispensar">✕</button>
     </div>
     <div class="onboarding-lista">
@@ -716,8 +754,18 @@ function dispensarOnboarding() {
 /* ================================================================
    GAMIFICAÇÃO — camada de engajamento (XP, patente, sequência, metas)
    ================================================================ */
+function mostrarDetalheConquista(botao) {
+  const painel = botao.closest(".atlas-selos");
+  for (const selo of painel.querySelectorAll("button")) {
+    selo.setAttribute("aria-pressed", String(selo === botao));
+  }
+  painel.querySelector(".atlas-selo-detalhe").textContent = botao.dataset.detalhe;
+}
+
 function gamiCardHtml(gam) {
   const { nivel, streak, semana, conquistas } = gam;
+  const destaque = conquistas.find(c => !c.desbloqueada) || conquistas[0];
+  const detalhe = c => `${c.nome} · ${c.desbloqueada ? "Conquistada" : "Bloqueada"}. ${c.desc}`;
   /* A meta do dia é por trilha (ver metaDoDia, em engine.js) enquanto a
      semanal é global — as duas convivem aqui de propósito: a de hoje diz
      o que fazer agora, a da semana mede o hábito. */
@@ -725,13 +773,13 @@ function gamiCardHtml(gam) {
   return `<div class="card gami-card" style="margin-bottom:16px">
     <div class="gami-top">
       <div class="gami-patente">
-        <div class="gami-badge">🎖️</div>
+        <div class="gami-badge">${atlasIcone("veterano")}</div>
         <div>
           <div class="gami-nome">${escapeHtml(nivel.nome)}</div>
           <div class="gami-xp">${nivel.xp} XP${nivel.proximoNome ? ` · faltam ${nivel.xpProximo - nivel.xp} XP para ${escapeHtml(nivel.proximoNome)}` : " · patente máxima atingida"}</div>
         </div>
       </div>
-      <div class="gami-streak ${streak.atual > 0 ? "on" : ""}">🔥 <b>${streak.atual}</b> dia(s) em sequência <span class="hint">recorde: ${streak.recorde}</span></div>
+      <div class="gami-streak ${streak.atual > 0 ? "on" : ""}">${atlasIcone("sequencia-7")} <b>${streak.atual}</b> dia(s) em sequência <span class="hint">recorde: ${streak.recorde}</span></div>
     </div>
     <div class="gami-bar"><i style="width:${nivel.pct}%"></i></div>
     <div class="gami-bottom">
@@ -743,8 +791,11 @@ function gamiCardHtml(gam) {
         <div class="gami-meta-lbl" style="margin-top:8px">Meta semanal: ${semana.respondidas}/${semana.meta} questões <span class="hint">(${semana.diaria}/dia × 7)</span></div>
         <div class="gami-bar small"><i style="width:${semana.pct}%"></i></div>
       </div>
-      <div class="gami-conquistas">
-        ${conquistas.map(c => `<span class="gami-badge-mini ${c.desbloqueada ? "" : "locked"}" title="${escapeHtml(c.nome)} — ${escapeHtml(c.desc)}${c.desbloqueada ? "" : " (bloqueada)"}">${c.icone}</span>`).join("")}
+      <div class="atlas-selos"><h3>Conquistas <span>${conquistas.filter(c => c.desbloqueada).length}/${conquistas.length}</span></h3><div class="gami-conquistas">
+        ${conquistas.map(c => `<button type="button" class="gami-badge-mini ${c.desbloqueada ? "" : "locked"}"
+          aria-label="${escapeHtml(detalhe(c))}" aria-pressed="${c === destaque}" data-detalhe="${escapeHtml(detalhe(c))}"
+          onclick="mostrarDetalheConquista(this)" onfocus="mostrarDetalheConquista(this)">${atlasIcone(c.id)}</button>`).join("")}</div>
+        <p class="atlas-selo-detalhe" aria-live="polite">${destaque ? escapeHtml(detalhe(destaque)) : ""}</p>
       </div>
     </div>
   </div>`;
@@ -832,7 +883,7 @@ function corteHtml() {
 
   return `
   <div class="card" style="margin-top:16px">
-    <h3>🎯 Nota de corte oficial <span class="hint">${escapeHtml(p.trilha)} · ${Math.round(p.taxa * 100)}% em ${p.respostasConsideradas} questões, ponderado pelo peso de cada disciplina</span></h3>
+    <h3>${atlasIcone("primeiro-passo")} Nota de corte oficial <span class="hint">${escapeHtml(p.trilha)} · ${Math.round(p.taxa * 100)}% em ${p.respostasConsideradas} questões, ponderado pelo peso de cada disciplina</span></h3>
     <div class="corte-wrap">${linhas}</div>
     <div style="font-size:13px;color:var(--muted);margin-top:10px">${veredito}</div>
     ${notaTaxa}
@@ -909,7 +960,7 @@ function viesRitmoHtml() {
 
   return `
   <div class="card" style="margin-top:16px">
-    <h3>🧭 Viés, ritmo e tendência <span class="hint">o que a taxa de acerto não mostra</span></h3>
+    <h3>${atlasIcone("estrategias")} Viés, ritmo e tendência <span class="hint">o que a taxa de acerto não mostra</span></h3>
     <div class="vr-grid">${blocos.join("")}</div>
     ${notas.length ? `<div class="vr-notas">${notas.map(n => `<p>${n}</p>`).join("")}</div>` : ""}
   </div>`;
@@ -955,9 +1006,8 @@ function renderDashboard() {
     : "";
 
   MAIN().innerHTML = topbar("Dashboard", "") +
-  `<div class="card hero-card">
+  `<div class="card hero-card atlas-cabecalho">
     <div class="hero-card-info">
-      <div class="hero-card-lbl">Central de comando</div>
       ${/* A trilha define o que o aluno vê em TODO o app — banco, filtros,
            plano, radar. Por isso o seletor deixou o Perfil e virou o primeiro
            controle do Dashboard, que é onde todo acesso novo começa. */""}
@@ -970,25 +1020,25 @@ function renderDashboard() {
       </label>
       <div class="hero-card-tags">
         ${ed
-          ? `<span class="tag accent">📋 ${escapeHtml(ed.fonte.split("(")[0].trim())}</span>
+          ? `<span class="tag accent">${atlasIcone("prova")} ${escapeHtml(ed.fonte.split("(")[0].trim())}</span>
              <span class="tag ok">${g.totalBanco} questões no seu edital</span>`
-          : `<span class="tag warn">Nenhuma trilha escolhida — vendo as ${g.totalBanco} questões de todos os editais</span>`}
-        <span class="tag accent">👤 ${escapeHtml(APP_STATE.config.cargoFoco)}</span>
+          : `<span class="tag accent">${g.totalBanco} questões de todos os editais</span>`}
+        <span class="tag accent">${atlasIcone("perfil")} Cargo de foco: ${escapeHtml(APP_STATE.config.cargoFoco)}</span>
       </div>
     </div>
-    <button class="btn hero-card-cta" onclick="navigate('simulado')">▶ Iniciar simulado</button>
+    <button class="btn hero-card-cta" onclick="navigate('simulado')">${atlasIcone("simulado")} Iniciar simulado</button>
   </div>` +
   onboardingCardHtml() +
   gamiCardHtml(gam) +
-  `<div class="grid cols-4" style="margin-bottom:16px">
-    <div class="card stat"><span class="ico">📚</span><span class="num">${g.respondidasUnicas}/${g.totalBanco}</span><span class="lbl">questões exploradas do banco</span></div>
-    <div class="card stat"><span class="ico">🎯</span><span class="num ${g.taxa >= .75 ? "ok" : g.taxa >= .5 ? "warn" : g.taxa === null ? "" : "bad"}">${g.taxa === null ? "—" : Math.round(g.taxa * 100) + "%"}</span><span class="lbl">taxa de acerto</span></div>
-    <div class="card stat"><span class="ico">⚖️</span><span class="num ${g.liquida > 0 ? "ok" : g.liquida < 0 ? "bad" : ""}">${g.liquida > 0 ? "+" : ""}${g.liquida}</span><span class="lbl">pontuação líquida (C anula E)</span></div>
-    <div class="card stat"><span class="ico">🔁</span><span class="num ${devidas ? "warn" : "ok"}">${devidas}</span><span class="lbl">revisões devidas (repetição espaçada)</span></div>
+  `<div class="grid cols-4 atlas-indicadores" style="margin-bottom:16px">
+    <div class="card stat"><span class="ico">${atlasIcone("banco")}</span><span class="num">${g.respondidasUnicas}/${g.totalBanco}</span><span class="lbl">questões exploradas do banco</span></div>
+    <div class="card stat"><span class="ico">${atlasIcone("primeiro-passo")}</span><span class="num ${g.taxa >= .75 ? "ok" : g.taxa >= .5 ? "warn" : g.taxa === null ? "" : "bad"}">${g.taxa === null ? "—" : Math.round(g.taxa * 100) + "%"}</span><span class="lbl">taxa de acerto</span></div>
+    <div class="card stat"><span class="ico">${atlasIcone("balanca")}</span><span class="num ${g.liquida > 0 ? "ok" : g.liquida < 0 ? "bad" : ""}">${g.liquida > 0 ? "+" : ""}${g.liquida}</span><span class="lbl">pontuação líquida (C anula E)</span></div>
+    <div class="card stat"><span class="ico">${atlasIcone("revisao")}</span><span class="num ${devidas ? "warn" : "ok"}">${devidas}</span><span class="lbl">revisões devidas (repetição espaçada)</span></div>
   </div>
   <div class="grid cols-2">
     <div class="card">
-      <h3>🎯 Radar de Aprovação <span class="hint">termômetro heurístico do seu preparo</span>
+      <h3>${atlasIcone("primeiro-passo")} Radar de Aprovação <span class="hint">termômetro heurístico do seu preparo</span>
         <button class="btn ghost small" style="margin-left:auto" onclick="editarMetaTaxa()" title="Definir sua meta de aprovação">✎ Meta</button>
       </h3>
       <div style="display:flex;justify-content:center">${chartGauge(radar.score, { sub: "índice de preparo", meta: radar.metaTaxa * 100 })}</div>
@@ -1004,7 +1054,7 @@ function renderDashboard() {
       ${AVISO_ESTATISTICO}
     </div>
     <div class="card">
-      <h3>📊 Diagnóstico por disciplina</h3>
+      <h3>${atlasIcone("desempenho")} Diagnóstico por disciplina</h3>
       <div style="font-size:12px;color:var(--muted);margin-bottom:10px">✔ Domina (≥80%) · ⚠ Precisa melhorar (60–79%) · ✖ Maior risco (&lt;60%) · ◐ Aferindo · ○ Não iniciado</div>
       ${linha(radar.dominadas, "ok", "✔")}${linha(radar.atencao, "warn", "⚠")}${linha(radar.risco, "bad", "✖")}${linha(radar.emAferricao, "idle", "◐", true)}${linha(radar.naoIniciadas, "idle", "○", true)}
       ${radar.dominadas.length + radar.atencao.length + radar.risco.length + radar.emAferricao.length + radar.naoIniciadas.length ? "" : `<div style="color:var(--muted);font-size:13px">— ainda sem dados suficientes</div>`}
@@ -1015,7 +1065,7 @@ function renderDashboard() {
   ${viesRitmoHtml()}
   <div class="grid cols-2" style="margin-top:16px">
     <div class="card card-dna">
-      <h3>🧬 DNA da banca — padrões de maior incidência</h3>
+      <h3>${atlasIcone("raiox")} DNA da banca — padrões de maior incidência</h3>
       ${(() => {
         /* A BARRA É A PROVA REAL. Até a 7.162 ela desenhava a fatia do
            padrão DENTRO DESTE BANCO — a estatística das questões que nós
@@ -1050,7 +1100,7 @@ function renderDashboard() {
       <button class="btn ghost small" style="margin-top:12px" onclick="navigate('raiox')">Ver Raio-X completo →</button>
     </div>
     <div class="card card-pred">
-      <h3>↗ Top predições de cobrança</h3>
+      <h3>${atlasIcone("predicao")} Top predições de cobrança</h3>
       ${ordenarPredicoes(inteligenciaDoFoco().predicoes).slice(0, 5).map((p, i) => `
         <div class="pred-item">
           <div class="pred-rank">${i + 1}º</div>
@@ -3632,7 +3682,7 @@ function renderPerfil() {
   <div class="card" style="margin-top:16px">
     <h3>🎖️ Patente e Conquistas</h3>
     <div class="gami-perfil-top">
-      <div class="gami-badge lg">🎖️</div>
+      <div class="gami-badge lg">${atlasIcone("veterano")}</div>
       <div style="flex:1">
         <div class="gami-nome lg">${escapeHtml(gam.nivel.nome)}</div>
         <div class="gami-xp">${gam.nivel.xp} XP total${gam.nivel.proximoNome ? ` · ${gam.nivel.xpProximo - gam.nivel.xp} XP até ${escapeHtml(gam.nivel.proximoNome)}` : " · patente máxima"}</div>
@@ -3643,7 +3693,7 @@ function renderPerfil() {
     <div class="conquistas-grid">
       ${gam.conquistas.map(c => `
         <div class="conquista-item ${c.desbloqueada ? "unlocked" : "locked"}">
-          <div class="conquista-ico">${c.icone}</div>
+          <div class="conquista-ico">${atlasIcone(c.id)}</div>
           <div><div class="conquista-nome">${escapeHtml(c.nome)}</div><div class="conquista-desc">${escapeHtml(c.desc)}</div></div>
         </div>`).join("")}
     </div>

@@ -453,3 +453,66 @@ details.mais-item .bloco { border: 0 !important; background: var(--surface2) !im
 [data-visual="atlas"] .duelo-placar .dp-liq { font-family: var(--f-titulo); }
 [data-visual="atlas"] .duelo-placar .dp-det { font-size: 13.5px; line-height: 1.6; text-align: left; display: inline-block; }
 [data-visual="atlas"] .duelo-placar .dp-lado.vencedor { border-color: var(--accent); }
+
+/* Painel Atlas: tinta e cobre, filetes de edição e selos gravados. */
+.atlas-icone {
+  width: 1.25rem; height: 1.25rem; flex: none; vertical-align: middle;
+  fill: none; stroke: currentColor; stroke-width: 1.65;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.nav-btn .ico { display: inline-grid; place-items: center; flex: none; color: var(--muted); }
+.nav-btn.active .ico { color: inherit; }
+[data-visual="atlas"] .nav-btn.active {
+  border-radius: 3px; box-shadow: inset 3px 0 var(--at-cobre);
+}
+[data-visual="atlas"] .atlas-cabecalho {
+  position: relative; isolation: isolate; overflow: hidden; padding: clamp(20px,3vw,38px);
+  border: 0; border-left: 4px solid #bf895d; border-radius: 4px;
+  background: #123e40; color: #fff8e9;
+}
+.atlas-cabecalho::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: repeating-radial-gradient(circle at 85% 130%,transparent 0 42px,#bb9c6a38 43px,transparent 44px 61px);
+}
+.atlas-cabecalho .trilha-seletor-lbl {
+  color: #f2e6cd; font: 600 17px/1.2 var(--f-titulo); letter-spacing: .07em; text-transform: uppercase;
+}
+.atlas-cabecalho .trilha-seletor select { background: #f6f0e2; color: #133f41; }
+.atlas-cabecalho .hero-card-tags .tag { background: #214d4f; color: #f6edda; border: 1px solid #77918a; border-radius: 3px; }
+.atlas-cabecalho .tag .atlas-icone { width: 15px; height: 15px; }
+[data-visual="atlas"] .atlas-cabecalho .hero-card-cta { background: #f4e8cf; color: #123e40; gap: 10px; }
+[data-visual="atlas"] .atlas-cabecalho .hero-card-cta:hover { background: #fff6e5; }
+.atlas-indicadores { gap: 0; border-block: 2px solid var(--at-linha); background: var(--surface); }
+[data-visual="atlas"] .atlas-indicadores .stat {
+  min-width: 0; border: 0; border-inline-end: 1px solid var(--at-linha);
+  border-radius: 0; background: transparent; box-shadow: none;
+}
+.atlas-indicadores .stat .ico { color: var(--muted); background: transparent; padding: 0; justify-content: start; }
+.atlas-indicadores .stat .num { font-family: var(--f-titulo); font-variant-numeric: tabular-nums; }
+.atlas-selos { flex: 1 1 320px; min-width: 0; }
+.atlas-selos h3 { display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+.atlas-selos h3 span { font: 500 12px var(--font); color: var(--muted); }
+.atlas-selo-detalhe { margin: 10px 0 0; font-size: 13px; line-height: 1.5; color: var(--text); }
+.atlas-selos button.gami-badge-mini { cursor: pointer; padding: 0; }
+.atlas-selos button[aria-pressed="true"] { outline: 2px solid var(--at-cobre); outline-offset: 2px; }
+.atlas-selos button:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+@media(max-width:640px) {
+  .atlas-selos { flex: none; }
+}
+[data-visual="atlas"] :is(.gami-badge-mini,.conquista-ico,.gami-badge) {
+  display: inline-grid; place-items: center; border-radius: 50%;
+  color: #ffedcc; background: #704424; border: 3px double #e0b988;
+}
+[data-visual="atlas"] .gami-badge-mini { width: 34px; height: 34px; }
+[data-visual="atlas"] .conquista-ico { width: 42px; height: 42px; }
+[data-visual="atlas"] :is(.gami-badge-mini.locked,.conquista-item.locked .conquista-ico) {
+  background: var(--surface); color: var(--muted); opacity: 1; filter: none;
+  border: 1px dashed var(--muted);
+}
+@media(max-width:680px) {
+  .atlas-cabecalho ~ .grid.cols-2 { grid-template-columns: minmax(0, 1fr); }
+  .atlas-cabecalho ~ .grid.cols-2 svg { max-width: 100%; }
+  .atlas-indicadores { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .atlas-indicadores .stat { padding: 14px; }
+  .atlas-cabecalho .hero-card-cta { width: 100%; justify-content: center; }
+}
