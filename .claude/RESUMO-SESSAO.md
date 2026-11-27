@@ -8,8 +8,8 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
-**Último commit:** `af2f3f0`, versão **7.281**, banco com 8.718 questões (7.290 C/E + 1.428 ME).
-**Push:** feito e confirmado no ar (Pages `success`, `version.json` do site = 7.281). Nada pendente.
+**Último commit:** `fc0a4cd`, versão **7.286** (redesenho Atlas + duelo no servidor), banco com 8.718 questões (7.290 C/E + 1.428 ME).
+**Push:** feito em 27/11 e confirmado no ar (Pages `success`, site = 7.286). Pendente: fase 2 da migração do duelo.
 Verificar deploy: `node scripts/deploy-status.js`. Testes: `npm test` (165 passando).
 
 ## Sessão de 26/11/2026 (tarde) — Redesenho visual "Atlas de prova" (protótipo, fora do app)
