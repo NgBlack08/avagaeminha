@@ -396,17 +396,24 @@ function renderDueloRunner() {
   const n = DUELO.questoes.length;
   const pct = (DUELO.idx / n) * 100;
   DUELO.inicioQ = Date.now();
+  DUELO.escolha = null;
+  const ultimo = DUELO.idx + 1 >= n;
+  /* Atlas de prova: mesmo padrão da Questão única — escolher (contorno + ✓)
+     e confirmar (único botão cheio); a confirmação grava e avança. As
+     REGRAS do duelo continuam as do servidor de hoje (ver o alvo "superar"
+     e o desempate por tempo): placar fechado e desempate novo dependem da
+     migração no Supabase que calcula o placar a partir das respostas. */
   MAIN().innerHTML =
     `<div class="duelo-bar">
       <div class="pv-meta">
-        <span class="tag accent">Duelo vs ${escapeHtml(DUELO.oponente)}</span>
-        <span class="tag">Questão ${DUELO.idx + 1} / ${n}</span>
+        <span class="q-rot">Duelo com ${escapeHtml(DUELO.oponente)} · item ${DUELO.idx + 1} de ${n}</span>
         ${DUELO.modo === "responder" ? `<span class="tag">superar: ${DUELO.alvoLiquida} líquida</span>` : ""}
       </div>
-      <span class="duelo-timer" id="duelo-timer">0:00</span>
+      <span class="duelo-timer tnum" id="duelo-timer" aria-label="Tempo decorrido">0:00</span>
     </div>
-    <div class="sim-progress" style="margin-top:14px"><i style="width:${pct}%"></i></div>
-    <div class="card q-card" style="margin-top:14px">
+    <div class="duelo-prog" aria-hidden="true">${DUELO.questoes.map((_, i) => `<i class="${i < DUELO.idx ? "f" : i === DUELO.idx ? "a" : ""}"></i>`).join("")}</div>
+    <div class="sr-only">Progresso: ${Math.round(pct)}%</div>
+    <div class="card q-card duelo-card" style="margin-top:14px">
       <div class="q-head">
         <span class="tag accent">${q.id}</span>
         <span class="tag">${escapeHtml(q.disciplina)}</span>
@@ -415,14 +422,33 @@ function renderDueloRunner() {
       </div>
       ${q.textoApoio ? textoBaseHtml(q) : ""}
       <div class="q-enunciado">${escapeHtml(q.enunciado)}</div>
-      <div class="q-actions">
-        <button class="btn ok" onclick="dueloResponder('C')">CERTO</button>
-        <button class="btn bad" onclick="dueloResponder('E')">ERRADO</button>
-        <button class="btn ghost" onclick="dueloResponder('B')">Em branco</button>
+      <div class="q-actions" role="group" aria-label="Sua resposta">
+        <button type="button" class="btn q-op" data-op="C" aria-pressed="false" onclick="dueloEscolher('C')">Certo</button>
+        <button type="button" class="btn q-op" data-op="E" aria-pressed="false" onclick="dueloEscolher('E')">Errado</button>
+        <button type="button" class="btn ghost q-op q-op-branco" data-op="B" aria-pressed="false" onclick="dueloEscolher('B')">Deixar em branco</button>
       </div>
-      <div class="aviso" style="margin-top:14px">Duelo em andamento — o gabarito e os comentários só aparecem no fim.</div>
+      <div class="q-confirma-linha">
+        <button type="button" class="btn q-confirmar" id="duelo-ok" hidden onclick="dueloConfirmar()">Confirmar</button>
+      </div>
+      <p class="hint" style="margin-top:12px">Escolha e confirme: a confirmação registra a resposta e ${ultimo ? "encerra o duelo" : "avança ao próximo item"}. Gabarito e comentários só no fim.</p>
     </div>`;
   iniciarTimerDuelo();
+}
+
+function dueloEscolher(resp) {
+  if (!DUELO) return;
+  DUELO.escolha = DUELO.escolha === resp ? null : resp;
+  document.querySelectorAll(".duelo-card [data-op]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.op === DUELO.escolha)));
+  const ok = $("#duelo-ok");
+  ok.hidden = !DUELO.escolha;
+  if (DUELO.escolha) {
+    const rot = { C: "Certo", E: "Errado", B: "em branco" }[DUELO.escolha];
+    const ultimo = DUELO.idx + 1 >= DUELO.questoes.length;
+    ok.textContent = `Confirmar: ${rot} ${ultimo ? "e encerrar" : `e ir ao item ${DUELO.idx + 2}`}`;
+  }
+}
+function dueloConfirmar() {
+  if (DUELO && DUELO.escolha) dueloResponder(DUELO.escolha);
 }
 
 let dueloTimerInterval = null;
@@ -499,25 +525,35 @@ function renderResultadoDuelo(d, meu) {
   const venci = d.vencedor_id === CURRENT_USER.id;
   const empate = d.vencedor_id === null;
   const cls = venci ? "ok" : empate ? "neutro" : "bad";
-  const titulo = venci ? "🏆 Você venceu o duelo!" : empate ? "🤝 Empate!" : "😔 Você perdeu o duelo";
+  const titulo = venci ? "Você venceu o duelo" : empate ? "Empate" : "Você perdeu o duelo";
+  /* A conta escrita e os critérios na ordem em que o servidor os aplica
+     hoje: 1) maior líquida; 2) menor tempo; tempo igual = empate. */
+  const plural = (n, s, p) => `${n} ${n === 1 ? s : p}`;
+  const conta = (a, e, b, t) => `${plural(a, "acerto", "acertos")} − ${plural(e, "erro", "erros")} = <b>${a - e}</b><br>${plural(b, "em branco", "em branco")} × 0 = 0<br>Tempo: ${t} s`;
+  const mesmaLiq = meu.liquida === d.desafiante_liquida;
+  const criterio = !mesmaLiq
+    ? `<b>Critério 1</b>, maior líquida: ${meu.liquida} × ${d.desafiante_liquida}. O critério 2 (menor tempo) não foi necessário.`
+    : meu.tempo !== d.desafiante_tempo
+      ? `<b>Critério 1</b>, maior líquida: empate (${meu.liquida} = ${d.desafiante_liquida}). <b>Critério 2</b>, menor tempo: você ${meu.tempo} s, ${escapeHtml(meu.oponente)} ${d.desafiante_tempo} s.`
+      : `<b>Critério 1</b>, maior líquida: empate. <b>Critério 2</b>, menor tempo: empate. Resultado: empate.`;
   MAIN().innerHTML = topbar("Resultado do duelo", "", `<button class="btn small" onclick="navigate('ranking')">Ver ranking</button>`) +
     `<div class="card">
-      <div class="resultado ${cls}" style="font-size:18px;text-align:center">${titulo}</div>
-      <div class="duelo-placar">
+      <div class="resultado veredito ${cls}"><strong>${titulo}</strong></div>
+      <div class="duelo-placar tnum">
         <div class="dp-lado ${venci ? "vencedor" : ""}">
-          <div class="dp-nome">Você</div>
+          <div class="dp-nome">Você ${venci ? '<span class="selo-venc">Vencedor</span>' : ""}</div>
           <div class="dp-liq">${meu.liquida}</div>
-          <div class="dp-det">${meu.acertos}✔ / ${meu.erros}✖ / ${meu.brancos}⊘ · ${meu.tempo}s</div>
+          <div class="dp-det">${conta(meu.acertos, meu.erros, meu.brancos, meu.tempo)}</div>
         </div>
         <div class="dp-x">×</div>
         <div class="dp-lado ${!venci && !empate ? "vencedor" : ""}">
-          <div class="dp-nome">${escapeHtml(meu.oponente)}</div>
+          <div class="dp-nome">${escapeHtml(meu.oponente)} ${!venci && !empate ? '<span class="selo-venc">Vencedor</span>' : ""}</div>
           <div class="dp-liq">${d.desafiante_liquida}</div>
-          <div class="dp-det">${d.desafiante_acertos}✔ / ${d.desafiante_erros}✖ / ${d.desafiante_brancos}⊘ · ${d.desafiante_tempo}s</div>
+          <div class="dp-det">${conta(d.desafiante_acertos, d.desafiante_erros, d.desafiante_brancos, d.desafiante_tempo)}</div>
         </div>
       </div>
-      <p style="color:var(--muted);font-size:13px;text-align:center;margin-top:6px">
-        Critério: maior pontuação líquida (cada erro anula um acerto). Empate na líquida é decidido pelo menor tempo.</p>
+      <p style="font-size:14.5px;margin-top:10px">${criterio}</p>
+      <p class="hint" style="margin-top:6px">Regra atual: maior pontuação líquida (cada erro anula um acerto); empate na líquida, vence o menor tempo.</p>
       <div style="text-align:center;margin-top:12px">
         <button class="btn" onclick="navigate('ranking')">Voltar ao ranking</button>
       </div>

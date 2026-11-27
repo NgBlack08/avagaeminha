@@ -438,3 +438,18 @@ details.mais-item .bloco { border: 0 !important; background: var(--surface2) !im
   .ds-graf { height: 140px; gap: 3px; }
   .ds-col { font-size: 10.5px; }
 }
+
+/* =====================================================================
+   ARENA (duelo) — mesmo padrão de resposta da Questão única; progresso
+   em segmentos, placar com a conta escrita e selo de vencedor próprio.
+   ===================================================================== */
+.duelo-prog { display: flex; gap: 4px; margin-top: 12px; flex-wrap: wrap; }
+.duelo-prog i { width: 22px; height: 6px; border-radius: 3px; background: var(--at-linha, var(--border)); }
+.duelo-prog i.f { background: var(--accent); }
+.duelo-prog i.a { background: var(--accent); outline: 2px solid var(--accent); outline-offset: 2px; }
+.duelo-card .q-actions { margin-top: 14px; }
+.selo-venc { display: inline-block; vertical-align: middle; margin-left: 6px; font: 700 12px/1.2 var(--f-titulo, var(--font)); letter-spacing: .08em;
+  text-transform: uppercase; color: var(--at-tinta-btn, #fff); background: var(--accent); border-radius: 5px; padding: 4px 8px; white-space: nowrap; }
+[data-visual="atlas"] .duelo-placar .dp-liq { font-family: var(--f-titulo); }
+[data-visual="atlas"] .duelo-placar .dp-det { font-size: 13.5px; line-height: 1.6; text-align: left; display: inline-block; }
+[data-visual="atlas"] .duelo-placar .dp-lado.vencedor { border-color: var(--accent); }
