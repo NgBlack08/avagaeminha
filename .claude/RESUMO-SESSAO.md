@@ -8,8 +8,8 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
-**No ar:** v7.287 (`7223a14`, dashboard Atlas + ícones; push feito pelo usuário em 27/11).
-**Commit local, SEM push:** v7.288, correções da revisão crítica (seção abaixo). Banco com 8.718 questões (7.290 C/E + 1.428 ME).
+**No ar:** v7.288 (`a5ba3e9`, correções da revisão crítica, seção abaixo; push em 27/11, Pages `success`, site = 7.288).
+Antes: v7.287 (`7223a14`, dashboard Atlas + ícones). Banco com 8.718 questões (7.290 C/E + 1.428 ME).
 Pendente: fase 2 da migração do duelo; teste do duelo com duas contas reais; plano de reta final da PC-AL (não existe; o cartão de reta final só tem o da SESAU, já vencido).
 
 ## 27/11/2026 — Correções da revisão crítica (v7.288)
