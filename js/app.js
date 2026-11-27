@@ -274,12 +274,13 @@ async function navigate(view, opts = {}) {
   }
   /* Proteção: sair de um duelo em andamento descarta o progresso não enviado. */
   if (typeof DUELO !== "undefined" && DUELO && view !== "ranking") {
-    const ok = await mostrarConfirm("Você está no meio de um duelo. Sair agora descarta o duelo (nada será enviado). Deseja sair?", "Abandonar duelo?");
+    const ok = await mostrarConfirm("Você está no meio de um duelo. Uma tentativa por duelo: sair agora encerra a sua vez, e os itens não respondidos contam como em branco. Deseja sair?", "Encerrar duelo?");
     if (!ok) {
       if (fromPopstate) history.pushState({ view: "ranking" }, "", "#ranking");
       return;
     }
     if (typeof pararTimerDuelo === "function") pararTimerDuelo();
+    if (typeof abandonarDuelo === "function") abandonarDuelo();
     DUELO = null;
   }
   /* Entrar no Banco vindo de outra tela conta como visita nova: a lista é

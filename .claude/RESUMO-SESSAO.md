@@ -56,7 +56,19 @@ explícita do protótipo**; push só com pedido explícito dessa etapa.
   `9e0eb0a` v7.284 Desempenho (view nova), XP novo (`detalharXP`, sem bônus de simulado —
   patente pode cair para quem repetia muito) e medalha de retenção (`medalhasRetencao`),
   testes em `scripts/testes/atlas.test.js`; `ca18a55` v7.285 Arena só visual.
-- **Pendente — servidor do duelo (conferido no Supabase em 27/11, nada alterado):**
+- **Servidor do duelo — APLICADO no Supabase em 27/11 (aprovado pelo usuário), cliente v7.286:**
+  migração `supabase/migracoes/20261127_duelo_placar_no_servidor.sql` (aditiva): tabela
+  `gabaritos` (8.718 itens, md5 conferido = `node scripts/gerar-gabaritos-sql.js --checar`),
+  status `jogando`, colunas `versao`/`*_iniciado_at`/`*_respostas`, RPCs `iniciar_duelo`,
+  `iniciar_resposta_duelo` (2ª chamada encerra com brancos), `enviar_respostas_duelo`
+  (placar e tempo no servidor; desempate líquida → erros → tempo → empate), `meus_desafios`
+  (placar do outro só com concluído); política `desafios_select` esconde do desafiado duelos v2
+  pendentes; `responder_desafio` recusa v2. Testado no servidor com ROLLBACK.
+  **A cada lote novo de questões:** `node scripts/gerar-gabaritos-sql.js --compacto` e aplicar
+  o SQL (senão o duelo recusa os itens novos com "questoes fora do servidor"); conferir o md5.
+  **Fase 2 (depois do push da v7.286):** rodar o bloco comentado no fim da migração (remove
+  `criar_desafio`/`responder_desafio` e a leitura direta de pendentes).
+- Diagnóstico original (antes da migração):
   `criar_desafio`/`responder_desafio` gravam contagens do navegador (sem gabarito no servidor,
   sem conferir n); o desafiante joga antes de o desafio existir (pode refazer e mandar a
   melhor); a política `desafios_select` mostra ao desafiado a líquida do desafiante; tempo vem

@@ -39,30 +39,33 @@ async function carregarRankingPontuadores(periodo) {
    era removido: a tela ficava parada para sempre, sem erro visível. */
 function semSessao() { return !CURRENT_USER || !CURRENT_USER.id; }
 
+/* Duelos do aluno via RPC meus_desafios (v7.286): o servidor devolve "meu"
+   e "dele" e só preenche o placar do adversário quando os dois terminaram —
+   o placar fechado não depende de o cliente se comportar. Uma chamada só
+   alimenta as três listas. */
+let _meusDesafiosPromessa = null;
+function carregarMeusDesafios() {
+  if (semSessao()) return Promise.resolve(null);
+  if (!_meusDesafiosPromessa) {
+    _meusDesafiosPromessa = supa.rpc("meus_desafios").then(({ data, error }) => {
+      if (error) { console.error("Erro ao carregar duelos:", error); return null; }
+      return data || [];
+    });
+    setTimeout(() => { _meusDesafiosPromessa = null; }, 1500);
+  }
+  return _meusDesafiosPromessa;
+}
 async function carregarDesafiosPendentes() {
-  if (semSessao()) return null;
-  const { data, error } = await supa.from("desafios").select("*")
-    .eq("desafiado_id", CURRENT_USER.id).eq("status", "pendente")
-    .order("created_at", { ascending: false });
-  if (error) { console.error("Erro ao carregar pendentes:", error); return null; }
-  return data || [];
+  const l = await carregarMeusDesafios();
+  return l && l.filter(d => d.papel === "desafiado" && d.status === "pendente");
 }
 async function carregarDesafiosEnviados() {
-  if (semSessao()) return null;
-  const { data, error } = await supa.from("desafios").select("*")
-    .eq("desafiante_id", CURRENT_USER.id).eq("status", "pendente")
-    .order("created_at", { ascending: false });
-  if (error) { console.error("Erro ao carregar enviados:", error); return null; }
-  return data || [];
+  const l = await carregarMeusDesafios();
+  return l && l.filter(d => d.papel === "desafiante" && d.status === "pendente");
 }
 async function carregarHistoricoDesafios() {
-  if (semSessao()) return null;
-  const uid = CURRENT_USER.id;
-  const { data, error } = await supa.from("desafios").select("*")
-    .or(`desafiante_id.eq.${uid},desafiado_id.eq.${uid}`).eq("status", "concluido")
-    .order("concluido_at", { ascending: false }).limit(12);
-  if (error) { console.error("Erro ao carregar histórico:", error); return null; }
-  return data || [];
+  const l = await carregarMeusDesafios();
+  return l && l.filter(d => d.status === "concluido").slice(0, 12);
 }
 
 async function salvarNickname() {
@@ -145,10 +148,12 @@ async function renderRanking() {
         <div class="desafio-item">
           <div class="desafio-info">
             <b>${escapeHtml(d.nickname_desafiante)}</b> te desafiou · ${d.n} questões${d.disciplina ? " · " + escapeHtml(d.disciplina) : ""}
-            <div class="hint">Pontuação a superar: <b>${d.desafiante_liquida} líquida</b> (${d.desafiante_acertos}✔/${d.desafiante_erros}✖)</div>
+            <div class="hint">${d.tentativa_iniciada
+              ? "Você já abriu este duelo. Uma tentativa por duelo: abrir de novo encerra com o que faltava em branco."
+              : "Placar fechado: a marca do adversário só aparece quando você terminar."}</div>
           </div>
           <div class="desafio-acoes">
-            <button class="btn small" onclick="aceitarDesafio('${d.id}')">⚔ Aceitar</button>
+            <button class="btn small" onclick="aceitarDesafio('${d.id}')">${d.tentativa_iniciada ? "Encerrar tentativa" : "⚔ Aceitar"}</button>
             <button class="btn ghost small" onclick="recusarDesafio('${d.id}')">Recusar</button>
           </div>
         </div>`).join("")}
@@ -167,7 +172,7 @@ async function renderRanking() {
     html += `<div class="card" style="margin-top:16px">
       <h3>📤 Seus desafios aguardando resposta</h3>
       ${enviados.map(d => `<div class="radar-linha">⏳ Você desafiou <b>${escapeHtml(d.nickname_desafiado)}</b> · ${d.n} questões
-        <span class="pct">sua marca: ${d.desafiante_liquida} líquida</span></div>`).join("")}
+        <span class="pct">sua marca: ${d.meu_liquida} líquida</span></div>`).join("")}
     </div>`;
   }
 
@@ -302,10 +307,8 @@ function rankingTabelaHtml(rankingCompleto, eu) {
 
 function desafioHistoricoLinha(d) {
   const uid = CURRENT_USER.id;
-  const souDesafiante = d.desafiante_id === uid;
-  const meu = souDesafiante ? d.desafiante_liquida : d.desafiado_liquida;
-  const dele = souDesafiante ? d.desafiado_liquida : d.desafiante_liquida;
-  const oponente = souDesafiante ? d.nickname_desafiado : d.nickname_desafiante;
+  const meu = d.meu_liquida, dele = d.dele_liquida;
+  const oponente = d.papel === "desafiante" ? d.nickname_desafiado : d.nickname_desafiante;
   let tag;
   if (d.vencedor_id === uid) tag = '<span class="tag ok">vitória</span>';
   else if (d.vencedor_id === null) tag = '<span class="tag">empate</span>';
@@ -340,7 +343,11 @@ async function abrirNovoDesafio() {
         </select></label>
       </div>
       <button class="btn" onclick="iniciarDueloCriar()">Começar a responder →</button>
-      <div class="aviso">Você responde primeiro. O adversário receberá exatamente as mesmas questões e precisará superar a sua pontuação líquida (cada erro anula um acerto). Sem gabarito durante o duelo.</div>
+      <div class="aviso"><b>Regras, antes de começar.</b> Você responde primeiro; o adversário recebe as mesmas questões, na mesma ordem.
+        Pontuação líquida = acertos − erros (branco vale 0), calculada no servidor a partir das respostas.
+        Empate na líquida: vence quem errou menos; persistindo, o menor tempo; se tudo coincidir, empate.
+        Uma tentativa por duelo: sair no meio conta o que faltou como em branco.
+        Placar fechado: ninguém vê a marca do outro até os dois terminarem. Gabarito e comentários só no fim.</div>
     </div>`;
 }
 
@@ -359,8 +366,14 @@ async function iniciarDueloCriar() {
      líquida do duelo (cada erro anula um acerto) também pressupõe C/E. */
   const questoes = montarProva(n, { ...(disciplina ? { disciplina } : {}), formato: "CE" });
   if (!questoes.length) { await mostrarAlerta("Nenhuma questão encontrada com esse filtro."); return; }
+  /* O desafio nasce no servidor ANTES de jogar, com o horário de início de
+     lá: não dá para refazer e mandar só a melhor marca. */
+  const { data: desafioId, error } = await supa.rpc("iniciar_duelo", {
+    p_desafiado_nickname: oponente, p_qids: questoes.map(q => q.id), p_disciplina: disciplina,
+  });
+  if (error || !desafioId) { await mostrarAlerta("Não foi possível iniciar o duelo: " + traduzErroDesafio(error ? error.message : "")); return; }
   DUELO = {
-    modo: "criar", oponente, disciplina, desafioId: null,
+    modo: "criar", oponente, disciplina, desafioId,
     questoes, qids: questoes.map(q => q.id),
     idx: 0, respostas: [], inicioQ: Date.now(), inicioTotal: Date.now(),
   };
@@ -369,13 +382,19 @@ async function iniciarDueloCriar() {
 
 /* ---------------- Aceitar / responder desafio ---------------- */
 async function aceitarDesafio(id) {
-  const { data, error } = await supa.from("desafios").select("*").eq("id", id).single();
-  if (error || !data) { await mostrarAlerta("Não foi possível carregar o desafio."); return; }
-  const questoes = data.qids.map(qid => QUESTOES.find(q => q.id === qid)).filter(Boolean);
-  if (!questoes.length) { await mostrarAlerta("As questões deste desafio não estão mais disponíveis."); return; }
+  /* Marca no servidor o início da tentativa. Se já tinha começado (recarregou,
+     abriu em outra aba), o servidor encerra com o restante em branco. */
+  const { data, error } = await supa.rpc("iniciar_resposta_duelo", { p_id: id });
+  if (error || !data) { await mostrarAlerta("Não foi possível abrir o desafio: " + traduzErroDesafio(error ? error.message : "")); renderRanking(); return; }
+  if (data.encerrado) {
+    await mostrarAlerta("Este duelo já tinha sido aberto. Uma tentativa por duelo: ele foi encerrado com os itens não respondidos em branco.", "Tentativa encerrada");
+    renderRanking(); return;
+  }
+  const questoes = (data.qids || []).map(qid => QUESTOES.find(q => q.id === qid)).filter(Boolean);
+  if (questoes.length !== data.n) { await mostrarAlerta("As questões deste desafio não estão disponíveis nesta versão do app. Atualize a página e tente de novo."); return; }
   DUELO = {
-    modo: "responder", oponente: data.nickname_desafiante, desafioId: data.id,
-    alvoLiquida: data.desafiante_liquida, disciplina: data.disciplina,
+    modo: "responder", oponente: data.nickname_desafiante, desafioId: id,
+    disciplina: data.disciplina,
     questoes, qids: questoes.map(q => q.id),
     idx: 0, respostas: [], inicioQ: Date.now(), inicioTotal: Date.now(),
   };
@@ -407,7 +426,7 @@ function renderDueloRunner() {
     `<div class="duelo-bar">
       <div class="pv-meta">
         <span class="q-rot">Duelo com ${escapeHtml(DUELO.oponente)} · item ${DUELO.idx + 1} de ${n}</span>
-        ${DUELO.modo === "responder" ? `<span class="tag">superar: ${DUELO.alvoLiquida} líquida</span>` : ""}
+        <span class="tag">🔒 placar fechado</span>
       </div>
       <span class="duelo-timer tnum" id="duelo-timer" aria-label="Tempo decorrido">0:00</span>
     </div>
@@ -477,48 +496,50 @@ function dueloResponder(resp) {
   window.scrollTo(0, 0);
 }
 
+/* Respostas na ordem dos itens; o que não foi respondido vai como branco. */
+function respostasDoDuelo(st) {
+  return st.questoes.map((q, i) => {
+    const r = st.respostas[i];
+    return !r || r.branco ? "B" : r.resp;
+  });
+}
+
+/* Sair no meio: envia o que foi respondido e o resto em branco. Sem isto,
+   o duelo do desafiante ficaria "jogando" até ele iniciar outro (o servidor
+   encerra do mesmo jeito) e o do desafiado ficaria aberto. */
+function abandonarDuelo() {
+  const st = DUELO;
+  if (!st || !st.desafioId || typeof supa === "undefined") return;
+  supa.rpc("enviar_respostas_duelo", { p_id: st.desafioId, p_respostas: respostasDoDuelo(st) })
+    .then(({ error }) => { if (error) console.warn("Duelo abandonado não registrado:", error.message); });
+}
+
 async function finalizarDuelo() {
   pararTimerDuelo();
-  const r = DUELO.respostas;
-  const acertos = r.filter(x => x.correta && !x.branco).length;
-  const erros = r.filter(x => !x.correta && !x.branco).length;
-  const brancos = r.filter(x => x.branco).length;
-  const tempo = Math.round((Date.now() - DUELO.inicioTotal) / 1000);
-  const liquida = acertos - erros;
-
   MAIN().innerHTML = `<div class="empty"><div class="big">⏳</div>Registrando o duelo…</div>`;
-
-  if (DUELO.modo === "criar") {
-    const { error } = await supa.rpc("criar_desafio", {
-      p_desafiado_nickname: DUELO.oponente, p_n: DUELO.questoes.length, p_qids: DUELO.qids,
-      p_disciplina: DUELO.disciplina, p_acertos: acertos, p_erros: erros, p_brancos: brancos, p_tempo: tempo,
-    });
-    const oponente = DUELO.oponente; DUELO = null;
-    if (error) {
-      await mostrarAlerta("Não foi possível enviar o desafio: " + traduzErroDesafio(error.message));
-      renderRanking(); return;
-    }
-    MAIN().innerHTML = topbar("Desafio enviado!", "", `<button class="btn small" onclick="navigate('ranking')">Ver ranking</button>`) +
+  const st = DUELO;
+  /* O placar e o tempo vêm do servidor, calculados das respostas contra os
+     gabaritos de lá — o navegador só manda o que o aluno marcou. */
+  const { data, error } = await supa.rpc("enviar_respostas_duelo", { p_id: st.desafioId, p_respostas: respostasDoDuelo(st) });
+  DUELO = null;
+  if (error || !data) {
+    await mostrarAlerta("Não foi possível registrar o duelo: " + traduzErroDesafio(error ? error.message : ""));
+    renderRanking(); return;
+  }
+  if (st.modo === "criar") {
+    MAIN().innerHTML = topbar("Desafio enviado", "", `<button class="btn small" onclick="navigate('ranking')">Ver ranking</button>`) +
       `<div class="card" style="text-align:center">
-        <div style="font-size:44px">📨</div>
-        <h3>Desafio enviado para ${escapeHtml(oponente)}</h3>
-        <p style="color:var(--muted)">Sua marca: <b>${liquida} líquida</b> (${acertos}✔ / ${erros}✖ / ${brancos}⊘) em ${tempo}s.</p>
-        <p style="color:var(--muted)">Assim que ${escapeHtml(oponente)} responder, o resultado aparece no seu histórico.</p>
+        <h3>Desafio enviado para ${escapeHtml(st.oponente)}</h3>
+        <p class="tnum">Sua marca: <b>${data.liquida} líquida</b> (${data.acertos} acertos − ${data.erros} erros; ${data.brancos} em branco) em ${data.tempo} s.</p>
+        <p style="color:var(--muted)">Placar fechado: ${escapeHtml(st.oponente)} só vê a sua marca quando terminar. O resultado aparece no seu histórico.</p>
         <button class="btn" style="margin-top:12px" onclick="navigate('ranking')">Voltar ao ranking</button>
       </div>`;
     return;
   }
-
-  /* modo responder */
-  const { data, error } = await supa.rpc("responder_desafio", {
-    p_id: DUELO.desafioId, p_acertos: acertos, p_erros: erros, p_brancos: brancos, p_tempo: tempo,
+  renderResultadoDuelo(data, {
+    acertos: data.desafiado_acertos, erros: data.desafiado_erros, brancos: data.desafiado_brancos,
+    tempo: data.desafiado_tempo, liquida: data.desafiado_liquida, oponente: st.oponente,
   });
-  const st = DUELO; DUELO = null;
-  if (error) {
-    await mostrarAlerta("Não foi possível registrar sua resposta: " + traduzErroDesafio(error.message));
-    renderRanking(); return;
-  }
-  renderResultadoDuelo(data, { acertos, erros, brancos, tempo, liquida, oponente: st.oponente });
 }
 
 function renderResultadoDuelo(d, meu) {
@@ -526,16 +547,21 @@ function renderResultadoDuelo(d, meu) {
   const empate = d.vencedor_id === null;
   const cls = venci ? "ok" : empate ? "neutro" : "bad";
   const titulo = venci ? "Você venceu o duelo" : empate ? "Empate" : "Você perdeu o duelo";
-  /* A conta escrita e os critérios na ordem em que o servidor os aplica
-     hoje: 1) maior líquida; 2) menor tempo; tempo igual = empate. */
+  /* A conta escrita e os critérios na ordem do servidor:
+     1) maior líquida; 2) menos erros; 3) menor tempo; tudo igual = empate. */
   const plural = (n, s, p) => `${n} ${n === 1 ? s : p}`;
   const conta = (a, e, b, t) => `${plural(a, "acerto", "acertos")} − ${plural(e, "erro", "erros")} = <b>${a - e}</b><br>${plural(b, "em branco", "em branco")} × 0 = 0<br>Tempo: ${t} s`;
-  const mesmaLiq = meu.liquida === d.desafiante_liquida;
-  const criterio = !mesmaLiq
-    ? `<b>Critério 1</b>, maior líquida: ${meu.liquida} × ${d.desafiante_liquida}. O critério 2 (menor tempo) não foi necessário.`
-    : meu.tempo !== d.desafiante_tempo
-      ? `<b>Critério 1</b>, maior líquida: empate (${meu.liquida} = ${d.desafiante_liquida}). <b>Critério 2</b>, menor tempo: você ${meu.tempo} s, ${escapeHtml(meu.oponente)} ${d.desafiante_tempo} s.`
-      : `<b>Critério 1</b>, maior líquida: empate. <b>Critério 2</b>, menor tempo: empate. Resultado: empate.`;
+  const op = escapeHtml(meu.oponente);
+  let criterio;
+  if (meu.liquida !== d.desafiante_liquida) {
+    criterio = `<b>Critério 1</b>, maior líquida: ${meu.liquida} × ${d.desafiante_liquida}. Os critérios 2 e 3 não foram necessários.`;
+  } else if (meu.erros !== d.desafiante_erros) {
+    criterio = `<b>Critério 1</b>, maior líquida: empate (${meu.liquida} = ${d.desafiante_liquida}). <b>Critério 2</b>, menos erros: você ${meu.erros}, ${op} ${d.desafiante_erros}. O critério 3 (menor tempo) não foi necessário.`;
+  } else if (meu.tempo !== d.desafiante_tempo) {
+    criterio = `<b>Critério 1</b>, maior líquida: empate. <b>Critério 2</b>, menos erros: empate (${meu.erros} = ${d.desafiante_erros}). <b>Critério 3</b>, menor tempo: você ${meu.tempo} s, ${op} ${d.desafiante_tempo} s.`;
+  } else {
+    criterio = `Líquida, erros e tempo coincidiram: empate, e vocês dividem a colocação.`;
+  }
   MAIN().innerHTML = topbar("Resultado do duelo", "", `<button class="btn small" onclick="navigate('ranking')">Ver ranking</button>`) +
     `<div class="card">
       <div class="resultado veredito ${cls}"><strong>${titulo}</strong></div>
@@ -547,13 +573,13 @@ function renderResultadoDuelo(d, meu) {
         </div>
         <div class="dp-x">×</div>
         <div class="dp-lado ${!venci && !empate ? "vencedor" : ""}">
-          <div class="dp-nome">${escapeHtml(meu.oponente)} ${!venci && !empate ? '<span class="selo-venc">Vencedor</span>' : ""}</div>
+          <div class="dp-nome">${op} ${!venci && !empate ? '<span class="selo-venc">Vencedor</span>' : ""}</div>
           <div class="dp-liq">${d.desafiante_liquida}</div>
           <div class="dp-det">${conta(d.desafiante_acertos, d.desafiante_erros, d.desafiante_brancos, d.desafiante_tempo)}</div>
         </div>
       </div>
       <p style="font-size:14.5px;margin-top:10px">${criterio}</p>
-      <p class="hint" style="margin-top:6px">Regra atual: maior pontuação líquida (cada erro anula um acerto); empate na líquida, vence o menor tempo.</p>
+      <p class="hint" style="margin-top:6px">Placar calculado no servidor a partir das respostas. Tempo contado pelo servidor, do início de cada vez até o envio.</p>
       <div style="text-align:center;margin-top:12px">
         <button class="btn" onclick="navigate('ranking')">Voltar ao ranking</button>
       </div>
@@ -565,5 +591,7 @@ function traduzErroDesafio(m) {
   if (/nao encontrado|não encontrado/i.test(m)) return "adversário não encontrado (confira o nickname).";
   if (/si mesmo/i.test(m)) return "você não pode desafiar a si mesmo.";
   if (/ja finalizado|já finalizado/i.test(m)) return "este desafio já foi finalizado.";
+  if (/fora do servidor/i.test(m)) return "algumas questões ainda não estão no servidor do duelo. Tente outra disciplina ou avise o suporte.";
+  if (/tentativa nao iniciada/i.test(m)) return "a tentativa não foi iniciada no servidor. Abra o desafio de novo.";
   return m;
 }
