@@ -1,12 +1,111 @@
-# QuestLab — Estado atual (21/08/2026)
+# QuestLab — Estado atual (26/11/2026)
+
+> **Arquivo de continuidade.** Num chat novo, leia SÓ este arquivo primeiro e
+> informe o estado antes de agir. Não releia `js/app.js` (190 KB) nem
+> `js/gerado/dados-base.js` (8 MB) inteiros: use Grep/trechos.
 
 Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`).
-Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em 2026-12-06.
+Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
+A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
-**Último commit:** `264d403`, versão 7.196, banco com 2578 questões (2513 C/E + 65 ME).
-**Push:** feito e confirmado no ar (Pages publicou `264d403` com sucesso; `version.json` do site bate com o do repo). Nada pendente.
+**Último commit:** `af2f3f0`, versão **7.281**, banco com 8.718 questões (7.290 C/E + 1.428 ME).
+**Push:** feito e confirmado no ar (Pages `success`, `version.json` do site = 7.281). Nada pendente.
+Verificar deploy: `node scripts/deploy-status.js`. Testes: `npm test` (165 passando).
 
-## O que mudou nesta sessão (a mais longa até agora: correção crítica → conversão ME → desempenho → auditoria de incidência → pesos)
+## Sessão de 26/11/2026 (tarde) — Redesenho visual "Atlas de prova" (protótipo, fora do app)
+
+Pedido em 7 etapas. Etapas 1–6 feitas; **etapa 7 (integrar ao app) aguarda aprovação
+explícita do protótipo**; push só com pedido explícito dessa etapa.
+- Direção escolhida pelo usuário: **B · Atlas de prova** (papel marfim #F3ECDD, tinta
+  petróleo #0E3B45, cobre #B0622F só em linhas/aros, cobre-texto #8A4519; títulos Archivo
+  Narrow, texto-base Source Serif 4 18/28 celular e 20/31 desktop, controles Inter).
+  A direção A · Observatório (criatura/íris) foi descartada.
+- Tudo fora do repositório `app/`, sem commit: `QuestLab/redesign/entrega-1/` (achados da
+  etapa 1 + direções A/B) e `QuestLab/redesign/prototipo/` (`index.html`, `proto.css`,
+  `proto.js`; **`entrega.html` = resumo com antes/depois, crítica corrigida e decisões
+  pendentes**; `versao-antes-critica/` = cópia anterior às correções).
+- Preview: configuração `questlab-redesign` (porta 8090) em `QuestLab/.claude/launch.json`;
+  abrir `/prototipo/index.html` (`?estatico` antes do `#` desliga a animação).
+- **Decisões tomadas (26/11, recomendação do crítico aceita pelo usuário) e já aplicadas
+  ao protótipo:** ação principal petróleo `#113E40` com texto `#F5EFDF` (cobre só na lente e
+  nas medalhas); escolher → confirmar (no estudo libera o gabarito; no duelo avança ao
+  próximo item); Source Serif 4 só no texto-base, Inter no enunciado/alternativas; medalha =
+  8/10 inéditas do assunto + 4/5 inéditas adicionais entre 7 e 14 dias depois (15 distintas,
+  sem dica); desempate líquida → menos erros → menor tempo, empate total divide a colocação;
+  XP = 10 por acerto e 2 por erro na 1ª tentativa sem dica, +5 por revisão correta após 7+
+  dias (1× por item), fora do placar competitivo; `¶ n` na margem só com 2+ parágrafos;
+  abertura com lente parada sobre "turma" (decidido). Branco confirmado = 6 XP no treino C/E
+  (média do chute, (10+2)/2), 1× por inédita sem dica; pular sem confirmar = 0. Exemplo do
+  protótipo: 1.013 XP.
+- **Pré-requisito da Arena na etapa 7** (confirmado pelo usuário no código do cliente): o
+  cliente envia contagens de acertos/erros/brancos e mostra a nota do adversário no convite
+  e durante a rodada. O servidor precisa validar os itens da rodada, calcular a pontuação a
+  partir das respostas, registrar o tempo do desempate e liberar os dois placares só depois
+  que ambos concluírem.
+- **Crítica rodada 3 (26/11) aplicada ao protótipo** (tabela em `entrega.html`): escolha marcada
+  ≠ Confirmar (contorno + ✓; só o Confirmar preenchido); menu "☰ Menu" do app no celular;
+  ordem Certo/Errado → branco → confiança → Confirmar; cobre só em lente/medalhas/realce/links
+  de trecho (`.rot` em cinza); campeonato 08/11–05/12 (antes da prova); medalha de Pontuação;
+  veredito mostra o XP do treino; alvos ≥ 44 px. Pendente: a 200% o item recolhido esconde
+  o link "último período".
+- **Etapa 7 ainda não começou:** aguarda aprovação explícita do protótipo atualizado.
+- Ordem proposta da etapa 7: base visual + leitura → login → desempenho/recompensas → Arena.
+  Fontes devem ir para `app/fonts/` (PWA offline), não Google Fonts.
+
+## Sessão de 26/11/2026 — Modo Campanha (gamificação em fases)
+
+Pedido do usuário: estudo como game em fases progressivas; cada fase explica a
+matéria, aplica teste, só avança quem prova que aprendeu; reprovou → reexplica e
+desafia com questões novas. Depois: conquistas emocionantes, estilo ajustado ao
+"modelo" (interpretado como CEBRASPE + tema policial PC-AL — **não confirmado
+pelo usuário**). O usuário pede **"ative o agente crítico"** antes de implementar:
+feito com um subagente general-purpose no papel de crítico (não há tipo de agente
+"crítico" instalado). Repetir esse fluxo quando ele pedir.
+
+Commits: `f2395da` (v7.280, campanha) e `af2f3f0` (v7.281, medalhas + correções).
+
+**Arquivos:**
+- `js/jornada-engine.js` — regras puras (testáveis). Comentário de topo lista as
+  8 decisões de desenho e o motivo de cada uma. Ler esse cabeçalho antes de mudar.
+- `js/jornada.js` — interface (mapa, dossiê, HUD, resultado, reforço, medalhas,
+  `medalhasPerfilHtml()` usada no Perfil).
+- `scripts/testes/jornada.test.js` (19 testes); `harness.js` carrega jornada-engine.
+- CSS: bloco "MODO CAMPANHA" no fim de `css/styles.css`.
+- `js/app.js`: VIEWS ganhou campo `secao` (sidebar agrupa por seção, não por
+  índice); `questaoCardHtml` aceita `semHistorico`, `onRegistrado` (estado, antes
+  do await da explicação) e `onRespondido` (UI, no fim de `responder()`).
+
+**Regras do jogo (não desfazer sem rever o motivo no código):**
+- Operação = disciplina da trilha, ordem por peso do edital, todas em paralelo;
+  fases lineares dentro da operação; Alvo principal (chefão, 15 itens, sem dossiê).
+- Fase = grupo de assuntos NORMALIZADOS (≥30 itens; menores viram missão mista).
+  O banco não comporta "assunto × nível" (333 de 631 assuntos têm <10 itens).
+- Teste: 10 itens ordenados ●→●●●, 3 vidas (erro custa; branco não), líquido ≥60%.
+- Dossiê: fichas de itens FORA do teste, sem enunciado/gabarito, excluindo itens
+  parecidos (Jaccard) — o banco tem pares V/F deliberados.
+- Item visto nas últimas 48h (respondido ou lido em ficha) nunca entra no teste;
+  sem 6 frescos, a fase pede intervalo.
+- Progresso: localStorage `questlab-v1:jornada:<userId>` (fases, vencidos por
+  assunto, vistos, stats, medalhas, run) + conclusão derivada do histórico
+  sincronizado; conclusão nunca é revogada. Sem migração no Supabase.
+- 9 medalhas com raridade; premiam competência CEBRASPE, não volume. **Cortadas
+  pelo crítico, não reintroduzir:** medalha por padrão do DNA (explora viés do
+  acervo), missões diárias, som, medalha de combo.
+- Também mudou fora da campanha: conquista global `gestao-branco` agora premia
+  USAR o branco sem errar (antes premiava nunca usar); XP do branco = 3 (= erro).
+
+**Testar no navegador sem login** (não usar credenciais reais): preview
+`cebraspe-lab-static` (porta 8080) e no console:
+`APP_STATE.config.plano="completo"; APP_STATE.config.concursoFoco="PCAL"; iniciarApp(); navigate("jornada")`.
+Ao terminar, `localStorage.removeItem(chaveJornada())`.
+
+**Pendências da campanha:**
+- Coluna XP do painel admin vem do servidor (RPC) — pode estar com a regra antiga do branco (+1).
+- Confirmar com o usuário a interpretação de "estilo ajustado para o modelo".
+- Interpretação de Texto rende fichas fracas (conteúdo ligado ao texto-base).
+- 39% dos comentários têm `fundamento` = só citação da fonte; a ficha usa a resolução nesses casos.
+
+## Sessão de 21/08/2026 (a mais longa até então: correção crítica → conversão ME → desempenho → auditoria de incidência → pesos)
 
 1. **Corrigido "Envio travado"** — CHECK do Supabase só aceitava C/E/B; respostas ME
    ficavam presas na fila e travavam tudo atrás. Ver commits `b0e25fe`, `f59fdb4`.

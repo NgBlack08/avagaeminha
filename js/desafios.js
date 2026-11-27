@@ -413,7 +413,7 @@ function renderDueloRunner() {
         <span class="tag">${escapeHtml(q.assunto)}</span>
         <span class="tag diff">${"●".repeat(q.dificuldade) + "○".repeat(3 - q.dificuldade)}</span>
       </div>
-      ${q.textoApoio ? `<div class="q-texto-apoio">${escapeHtml(q.textoApoio)}</div>` : ""}
+      ${q.textoApoio ? textoBaseHtml(q) : ""}
       <div class="q-enunciado">${escapeHtml(q.enunciado)}</div>
       <div class="q-actions">
         <button class="btn ok" onclick="dueloResponder('C')">CERTO</button>

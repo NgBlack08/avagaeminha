@@ -199,7 +199,17 @@ window.addEventListener("popstate", (e) => {
 function iniciarApp({ novoAcesso = false } = {}) {
   const root = document.getElementById("approot");
   if (root) root.classList.remove("no-sidebar");
-  document.documentElement.dataset.theme = APP_STATE.config.tema || "dark";
+  /* Redesenho "Atlas de prova" (v7.282): o tema claro passou a ser o papel
+     marfim do Atlas e virou o padrão. Migração única: quem tinha o escuro
+     salvo (o antigo padrão) entra no Atlas uma vez; depois o ◐ Tema volta
+     a decidir. */
+  if (!APP_STATE.config.visualAtlas) {
+    APP_STATE.config.visualAtlas = 1;
+    APP_STATE.config.tema = "light";
+    saveState();
+  }
+  document.documentElement.dataset.theme = APP_STATE.config.tema || "light";
+  document.documentElement.dataset.visual = "atlas";
   renderSidebar();
   iniciarMonitorInatividade();
   atualizarStatusRede(); /* pode haver fila herdada de uma sessão offline anterior */
@@ -1532,7 +1542,17 @@ function questaoCardHtml(q, opts) {
     onRegistrado: opts.onRegistrado || null, onRespondido: opts.onRespondido || null };
   const dest = destaqueDaQuestao(q.id);
   const e = dest && dest.estrategia;
-  return `<div class="card q-card ${opts.ampliada ? "ampliada" : ""} ${dest ? "com-destaque" : ""}" id="qc-${q.id}">
+  /* Atlas de prova: com texto-base, nos contextos de uma questão por vez
+     (Questão única, Simulado, Campanha), o item fica fixo ao lado do texto
+     (desktop) ou no topo, com a barra de resposta embaixo (celular). Na
+     lista do Banco, vários cartões fixos ao mesmo tempo brigariam pela tela. */
+  const ce = formatoDaQuestao(q) === "CE";
+  const temTexto = !!q.textoApoio;
+  const fixo = temTexto && ce && (opts.ampliada || modo === "simulado" || modo === "jornada");
+  const enunciadoHtml = dest
+    ? marcarTrechoEstrategia(q.enunciado, dest.trecho, "Trecho que materializa a estratégia: " + e.nome)
+    : escapeHtml(q.enunciado);
+  return `<div class="card q-card ${opts.ampliada ? "ampliada" : ""} ${dest ? "com-destaque" : ""} ${fixo ? "q-fixo" : ""}" id="qc-${q.id}">
     ${dest ? `<div class="estrategia-flag">
       <div class="ef-top">
         <span class="tag accent">✦ ${escapeHtml(e.nome)}</span>
@@ -1553,27 +1573,140 @@ function questaoCardHtml(q, opts) {
       ${s.tentativas && !opts.semHistorico ? `<span class="tag ${s.ultima.branco ? "" : s.ultima.correta ? "ok" : "bad"}">${s.ultima.branco ? "em branco" : s.ultima.correta ? "acertou" : "errou"} na última</span>` : ""}
       <span class="tag" title="tempo ideal de resolução">⏱ ideal: ${q.tempoIdealSeg}s</span>
     </div>
-    ${q.textoApoio ? `<div class="q-texto-apoio">${escapeHtml(q.textoApoio)}</div>` : ""}
-    <div class="q-enunciado" id="qe-${q.id}">${dest
-      ? marcarTrechoEstrategia(q.enunciado, dest.trecho, "Trecho que materializa a estratégia: " + e.nome)
-      : escapeHtml(q.enunciado)}</div>
-    <div class="conf-bloco" id="qcb-${q.id}">
-      <div class="conf">Antes de marcar, qual sua confiança?
-        <button onclick="setConf('${q.id}',1,this)">chute</button>
-        <button onclick="setConf('${q.id}',2,this)">dúvida</button>
-        <button onclick="setConf('${q.id}',3,this)">certeza</button>
+    <div class="q-corpo ${temTexto ? "tem-texto" : ""}">
+      ${temTexto ? textoBaseHtml(q) : ""}
+      <div class="q-item" id="qi-${q.id}">
+        <div class="q-item-topo">
+          ${temTexto ? `<div class="q-item-cab"><span class="q-rot">Item · ${ce ? "Certo ou errado?" : "Escolha a alternativa"}</span>${fixo
+            ? `<button type="button" class="q-recolher" id="qrc-${q.id}" onclick="recolherItem('${q.id}')" aria-expanded="true" aria-controls="qe-${q.id}">Recolher ▴</button>` : ""}</div>` : ""}
+          <div class="q-enunciado" id="qe-${q.id}">${ligarRefsTexto(q, enunciadoHtml)}</div>
+        </div>
+        ${alternativasHtml(q)}
+        <div class="q-escolha" id="qa-${q.id}">
+          <div class="q-actions ${ce ? "" : "so-branco"}" role="group" aria-label="Sua resposta">
+            ${ce ? `<button type="button" class="btn q-op" data-op="C" aria-pressed="false" onclick="escolherResposta('${q.id}','C')">Certo</button>
+            <button type="button" class="btn q-op" data-op="E" aria-pressed="false" onclick="escolherResposta('${q.id}','E')">Errado</button>` : ""}
+            <button type="button" class="btn ghost q-op q-op-branco" data-op="${tokenBranco(q)}" aria-pressed="false" onclick="escolherResposta('${q.id}','${tokenBranco(q)}')">Deixar em branco</button>
+          </div>
+          <div class="conf-bloco" id="qcb-${q.id}">
+            <div class="conf" role="group" aria-label="Confiança (opcional)"><span>Confiança:</span>
+              <button type="button" onclick="setConf('${q.id}',1,this)">chute</button>
+              <button type="button" onclick="setConf('${q.id}',2,this)">dúvida</button>
+              <button type="button" onclick="setConf('${q.id}',3,this)">certeza</button>
+            </div>
+            <div class="conf-feedback" id="qcf-${q.id}"></div>
+          </div>
+          <div class="q-confirma-linha">
+            <button type="button" class="btn q-confirmar" id="qok-${q.id}" hidden onclick="confirmarResposta('${q.id}')">Confirmar</button>
+            <span class="q-timer" id="qt-${q.id}" data-ideal="${q.tempoIdealSeg}">0:00</span>
+          </div>
+        </div>
       </div>
-      <div class="conf-feedback" id="qcf-${q.id}"></div>
     </div>
-    ${alternativasHtml(q)}
-    <div class="q-actions ${formatoDaQuestao(q) === "ME" ? "so-branco" : ""}" id="qa-${q.id}">
-      ${formatoDaQuestao(q) === "CE" ? `<button class="btn ok" onclick="responder('${q.id}','C')">CERTO</button>
-      <button class="btn bad" onclick="responder('${q.id}','E')">ERRADO</button>` : ""}
-      <button class="btn ghost" onclick="responder('${q.id}','${tokenBranco(q)}')">Em branco</button>
-      <span class="q-timer" id="qt-${q.id}" data-ideal="${q.tempoIdealSeg}">0:00</span>
-    </div>
-    <div id="qr-${q.id}"></div>
+    <div class="q-resultado" id="qr-${q.id}"></div>
   </div>`;
+}
+
+/* ---- Texto-base (Atlas de prova) ----
+   Parágrafos separados por linha em branco, como no caderno. Os números
+   "¶ n" ficam na margem só quando há 2+ parágrafos e nunca alteram a
+   redação da banca. A última linha costuma ser a fonte ("Internet: …"),
+   que não é parágrafo do texto e por isso não recebe número. */
+function partesTextoBase(q) {
+  const partes = String(q.textoApoio || "").split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
+  let fonte = null;
+  if (partes.length > 1 && ehFonteDoTexto(partes[partes.length - 1])) fonte = partes.pop();
+  return { paragrafos: partes, fonte };
+}
+function ehFonteDoTexto(s) {
+  return s.length < 400 && /(Internet\s*:|\bIn\s*:|Dispon[íi]vel em|Acesso em|com adapta[çc][õo]es|adaptado|Adaptado de)/i.test(s);
+}
+function textoBaseHtml(q) {
+  const { paragrafos, fonte } = partesTextoBase(q);
+  const numerar = paragrafos.length >= 2;
+  return `<div class="q-texto-apoio" id="qtx-${q.id}">
+    <span class="q-rot">Texto</span>
+    ${paragrafos.map((p, i) => `<p id="qtp-${q.id}-${i + 1}" tabindex="-1">${numerar
+      ? `<span class="q-par-n" aria-label="parágrafo ${i + 1}">¶ ${i + 1}</span>` : ""}${escapeHtml(p)}</p>`).join("")}
+    ${fonte ? `<p class="q-fonte">${escapeHtml(fonte)}</p>` : ""}
+  </div>`;
+}
+
+/* "No segundo parágrafo…" vira um link que leva ao ¶ 2 e o realça: o
+   candidato confere o trecho em um toque, em vez de contar parágrafos.
+   Só atua em texto fora de tags (o enunciado pode já trazer <mark>), e só
+   quando o número existe no texto — sem palpite. */
+const ORDINAL_PARAGRAFO = { primeiro: 1, segundo: 2, terceiro: 3, quarto: 4, quinto: 5, sexto: 6,
+  "sétimo": 7, setimo: 7, oitavo: 8, nono: 9, "décimo": 10, decimo: 10 };
+function ligarRefsTexto(q, html) {
+  if (!q.textoApoio) return html;
+  const n = partesTextoBase(q).paragrafos.length;
+  if (n < 2) return html;
+  const re = /(^|[^\p{L}])((primeiro|segundo|terceiro|quarto|quinto|sexto|s[ée]timo|oitavo|nono|d[ée]cimo|[úu]ltimo|pen[úu]ltimo)\s+par[áa]grafo)(?!\p{L})/giu;
+  return html.split(/(<[^>]+>)/).map(parte => parte.startsWith("<") ? parte : parte.replace(re, (m, antes, frase, ord) => {
+    const o = ord.toLowerCase();
+    const k = o.startsWith("pen") ? n - 1 : /^[úu]ltimo$/.test(o) ? n : ORDINAL_PARAGRAFO[o];
+    if (!k || k < 1 || k > n) return m;
+    return `${antes}<button type="button" class="q-ref" onclick="irAoParagrafo('${q.id}',${k})" aria-label="${frase} (ir ao parágrafo ${k} do texto)">${frase}</button>`;
+  })).join("");
+}
+function telaEstreita() { return matchMedia("(max-width: 900px)").matches; }
+function irAoParagrafo(qid, k) {
+  const card = $("#qc-" + qid);
+  const p = $(`#qtp-${qid}-${k}`);
+  if (!card || !p) return;
+  card.querySelectorAll(".q-texto-apoio .realce").forEach(el => el.classList.remove("realce"));
+  p.classList.add("realce");
+  const topoItem = card.querySelector(".q-item-topo");
+  let folga = 96;
+  if (card.classList.contains("q-fixo") && telaEstreita() && topoItem) {
+    /* item longo na tela baixa: recolhe para o trecho caber */
+    if (topoItem.offsetHeight > innerHeight * 0.3) recolherItem(qid, true);
+    folga = topoItem.offsetHeight + 12;
+  }
+  const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  scrollTo({ top: Math.max(0, p.getBoundingClientRect().top + scrollY - folga), behavior: reduz ? "auto" : "smooth" });
+  p.focus({ preventScroll: true });
+}
+function recolherItem(qid, forcar) {
+  const card = $("#qc-" + qid);
+  const b = $("#qrc-" + qid);
+  if (!card || !b) return;
+  const rec = typeof forcar === "boolean" ? forcar : !card.classList.contains("recolhido");
+  card.classList.toggle("recolhido", rec);
+  b.setAttribute("aria-expanded", String(!rec));
+  b.textContent = rec ? "Abrir ▾" : "Recolher ▴";
+}
+
+/* Dois passos: escolher e confirmar. Um toque só gravava a tentativa —
+   com −1 em jogo, um toque acidental custava caro. Tocar de novo na mesma
+   opção desfaz a escolha; o branco continua sempre à mão. */
+function rotuloEscolha(q, r) {
+  if (respostaEmBranco(q, r)) return "em branco";
+  if (formatoDaQuestao(q) === "CE") return r === "C" ? "Certo" : "Errado";
+  return "alternativa " + r;
+}
+function escolherResposta(qid, resposta) {
+  const ui = qUI[qid];
+  if (!ui || ui.respondida) return;
+  const q = QUESTOES.find(x => x.id === qid);
+  ui.escolha = ui.escolha === resposta ? null : resposta;
+  const card = $("#qc-" + qid);
+  if (!card) return;
+  card.querySelectorAll("[data-op]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.op === ui.escolha)));
+  card.querySelectorAll(".q-alt").forEach(b => {
+    const sel = b.id === `qalt-${qid}-${ui.escolha}`;
+    b.classList.toggle("escolhida", sel);
+    b.setAttribute("aria-pressed", String(sel));
+  });
+  card.classList.toggle("escolheu", !!ui.escolha);
+  const ok = $("#qok-" + qid);
+  ok.hidden = !ui.escolha;
+  if (ui.escolha) ok.textContent = "Confirmar: " + rotuloEscolha(q, ui.escolha);
+}
+function confirmarResposta(qid) {
+  const ui = qUI[qid];
+  if (ui && ui.escolha && !ui.respondida) responder(qid, ui.escolha);
 }
 /* Alternativas de um item de múltipla escolha, uma por linha e clicáveis
    inteiras — a letra sozinha é alvo pequeno demais no celular, e a banca
@@ -1585,7 +1718,7 @@ function alternativasHtml(q) {
   return `<div class="q-alts" id="qalts-${q.id}">
     ${q.alternativas.map((texto, i) => {
       const letra = String.fromCharCode(65 + i);
-      return `<button class="q-alt" id="qalt-${q.id}-${letra}" onclick="responder('${q.id}','${letra}')">
+      return `<button type="button" class="q-alt" id="qalt-${q.id}-${letra}" aria-pressed="false" onclick="escolherResposta('${q.id}','${letra}')">
         <span class="qa-letra">${letra}</span><span class="qa-texto">${escapeHtml(texto)}</span>
       </button>`;
     }).join("")}
@@ -1715,9 +1848,11 @@ async function responder(qid, resposta) {
   /* revela destaques de palavras perigosas no enunciado, preservando o
      recorte da estratégia quando o usuário veio da aba Estratégias */
   const dest = destaqueDaQuestao(qid);
-  $("#qe-" + qid).innerHTML = dest
+  $("#qe-" + qid).innerHTML = ligarRefsTexto(q, dest
     ? highlightEnunciado(q.enunciado, dest.trecho, "Trecho que materializa a estratégia: " + dest.estrategia.nome)
-    : highlightPerigos(q.enunciado);
+    : highlightPerigos(q.enunciado));
+  const cardQ = $("#qc-" + qid);
+  if (cardQ) { cardQ.classList.add("respondida"); cardQ.classList.remove("escolheu", "recolhido"); }
   $("#qa-" + qid).style.display = "none";
   const blocoConf = $("#qcb-" + qid);
   if (blocoConf) blocoConf.style.display = "none";
@@ -1741,14 +1876,20 @@ async function responder(qid, resposta) {
   const tSeg = Math.round(tempoMs / 1000);
   const cls = branco ? "neutro" : res.correta ? "ok" : "bad";
   const gabTxt = escapeHtml(rotuloResposta(q, res.gabarito));
-  const msg = branco ? `⊘ Em branco — gabarito: <b>${gabTxt}</b> (no CEBRASPE, branco não pontua nem desconta)`
-    : res.correta ? `✔ Você ACERTOU — gabarito: <b>${gabTxt}</b>`
-    : `✖ Você ERROU — gabarito: <b>${gabTxt}</b> (no sistema líquido, este erro anula um acerto)`;
+  /* Veredito: gabarito e efeito na nota primeiro, numa linha que se lê
+     sem esforço; o tempo vem depois, como detalhe. */
+  const marcou = escapeHtml(rotuloEscolha(q, resposta));
+  const titulo = branco ? `Em branco · gabarito: ${gabTxt}`
+    : res.correta ? `Você acertou · gabarito: ${gabTxt}` : `Você errou · gabarito: ${gabTxt}`;
+  const efeito = branco ? "Na prova, branco vale 0: não soma nem desconta."
+    : res.correta ? `Você marcou ${marcou}. Na prova: +1 ponto.`
+    : `Você marcou ${marcou}. Na prova: −1 ponto (anula um acerto).`;
 
   /* O acerto/erro aparece na hora; só a explicação espera, porque
      comentario/cognitivo vêm de um arquivo carregado sob demanda. */
   const alvo = $("#qr-" + qid);
-  const resultadoHtml = `<div class="resultado ${cls}">${msg} · seu tempo: ${tSeg}s (ideal: ${q.tempoIdealSeg}s)</div>`
+  const resultadoHtml = `<div class="resultado veredito ${cls}" role="status"><strong>${titulo}</strong>
+      <span>${efeito} <span class="veredito-tempo">Seu tempo: ${tSeg} s (ideal: ${q.tempoIdealSeg} s).</span></span></div>`
     + notaCalibracaoHtml(ui.confianca, branco, res.correta);
 
   let falhouDetalhe = false;
@@ -1763,19 +1904,31 @@ async function responder(qid, resposta) {
       `<div class="resultado bad">Não foi possível carregar a explicação desta questão. Verifique sua conexão e recarregue a página.</div>`;
   } else {
     const c = q.comentario;
+    /* Ordem do Atlas: por quê (com o fundamento citado) e a pegadinha à
+       vista; o resto recolhido em "Mais sobre este item". Antes eram seis
+       blocos com o mesmo peso, e o essencial se perdia entre eles. */
+    const mais = [
+      c.macete ? `<div class="bloco"><b>Macete</b>${escapeHtml(c.macete)}</div>` : "",
+      c.comoBancaPensa ? `<div class="bloco"><b>Como a banca pensa</b>${escapeHtml(c.comoBancaPensa)}</div>` : "",
+      c.jurisprudencia ? `<div class="bloco"><b>Jurisprudência</b>${escapeHtml(c.jurisprudencia)}</div>` : "",
+      padraoDetectadoHtml(dna),
+    ].join("");
     alvo.innerHTML = resultadoHtml + `
       <div class="comentario">
         ${vigenciaBlocoHtml(q)}
-        <div class="bloco"><b>Resolução</b>${escapeHtml(c.resolucao)}</div>
-        <div class="bloco"><b>Fundamento legal</b>${escapeHtml(c.fundamento)}</div>
-        ${c.jurisprudencia ? `<div class="bloco"><b>Jurisprudência</b>${escapeHtml(c.jurisprudencia)}</div>` : ""}
-        <div class="bloco"><b>Macete</b>${escapeHtml(c.macete)}</div>
-        <div class="bloco"><b>Erro mais comum</b>${escapeHtml(c.erroComum)}</div>
-        <div class="bloco"><b>Como a banca pensa</b>${escapeHtml(c.comoBancaPensa)}</div>
-        ${padraoDetectadoHtml(dna)}
+        <section class="bloco por-que"><b>Por quê</b><p>${escapeHtml(c.resolucao)}</p>
+          ${c.fundamento ? `<blockquote class="q-fund">${escapeHtml(c.fundamento)}<span class="src">Fundamento</span></blockquote>` : ""}
+        </section>
+        ${c.erroComum ? `<section class="bloco pegadinha"><b>A pegadinha</b><p>${escapeHtml(c.erroComum)}</p></section>` : ""}
+        ${mais.trim() ? `<details class="mais-item"><summary>Mais sobre este item</summary><div class="mais-corpo">${mais}</div></details>` : ""}
       </div>
       ${estrategiasDaQuestaoHtml(q)}
       ${feedbackHtml(q)}`;
+  }
+  /* Com o item fixo, o resultado nasce abaixo do texto: leva o aluno até ele. */
+  if (cardQ && cardQ.classList.contains("q-fixo")) {
+    const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    alvo.scrollIntoView({ behavior: reduz ? "auto" : "smooth", block: "start" });
   }
 
   /* Fica fora do if: mesmo sem a explicação, o usuário precisa do botão
@@ -2173,7 +2326,7 @@ function renderProvaRunner() {
         <button class="btn ghost small" style="margin-left:auto" onclick="provaMarcar('${q.id}')">
           ${PROVA.marcadas[q.id] ? "★ Marcada" : "☆ Marcar p/ revisar"}</button>
       </div>
-      ${q.textoApoio ? `<div class="q-texto-apoio">${escapeHtml(q.textoApoio)}</div>` : ""}
+      ${q.textoApoio ? textoBaseHtml(q) : ""}
       <div class="q-enunciado">${escapeHtml(q.enunciado)}</div>
       ${formatoDaQuestao(q) === "ME" ? `<div class="q-alts">
         ${q.alternativas.map((texto, i) => {
@@ -2360,7 +2513,7 @@ function provaRevisaoHtml(d, i) {
       <span class="tag">${escapeHtml(q.assunto)}</span>
       <span class="tag" title="seu tempo nesta questão">⏱ ${Math.round(d.tempoMs / 1000)}s</span>
     </div>
-    ${q.textoApoio ? `<div class="q-texto-apoio">${escapeHtml(q.textoApoio)}</div>` : ""}
+    ${q.textoApoio ? textoBaseHtml(q) : ""}
     <div class="q-enunciado">${highlightPerigos(q.enunciado)}</div>
     <div class="resultado ${cls}">
       Sua resposta: <b>${suaTxt}</b> · Gabarito: <b>${gabTxt}</b>${d.branco ? " (em branco não pontua nem desconta)" : d.correta ? " — você acertou" : " — este erro anulou um acerto"}
