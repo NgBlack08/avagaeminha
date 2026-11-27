@@ -288,3 +288,84 @@ details.mais-item > summary { cursor: pointer; min-height: 48px; display: flex; 
 :root[data-theme="dark"] details.mais-item > summary { color: var(--text); }
 details.mais-item .mais-corpo { display: grid; gap: 10px; padding: 0 12px 12px; }
 details.mais-item .bloco { border: 0 !important; background: var(--surface2) !important; }
+
+/* =====================================================================
+   ENTRADA (login) — painel à esquerda, prancha com a lente à direita.
+   No celular a prancha vira faixa de 210 px no topo e "Entrar" fica na
+   primeira tela, sem rolar.
+   ===================================================================== */
+.atlas-login { min-height: 100vh; display: grid; grid-template-columns: minmax(420px, 520px) 1fr; background: #F3ECDD; color: #16343A; }
+.al-painel { padding: 44px 56px 32px; display: flex; flex-direction: column; background: #FBF7EE; border-right: 1px solid #CFC2A4; position: relative; z-index: 2; }
+.al-marca { font: 700 17px var(--f-titulo); letter-spacing: .09em; text-transform: uppercase; color: #113E40; }
+.al-marca span { color: #8A4519; }
+.atlas-login h1 { font: 700 52px/0.95 var(--f-titulo); text-transform: uppercase; color: #113E40; margin: 40px 0 12px; }
+.atlas-login h1 u { text-decoration: none; box-shadow: inset 0 -6px 0 rgba(176,98,47,.45); }
+.al-lead { font: 400 17px/1.5 var(--f-texto); color: #4E6165; margin-bottom: 22px; max-width: 36ch; }
+.atlas-login .auth-card { max-width: none; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none; }
+.atlas-login .auth-card::after { display: none; }
+.atlas-login .auth-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; border-radius: 0; background: none; border-bottom: 1px solid #CFC2A4; margin-bottom: 18px; }
+.atlas-login .auth-tab { min-height: 44px; border-radius: 0; background: none; box-shadow: none; color: #4E6165;
+  font: 700 14px var(--f-titulo); letter-spacing: .09em; text-transform: uppercase; }
+.atlas-login .auth-tab.active { color: #113E40; background: none; box-shadow: inset 0 -3px 0 #113E40; }
+.atlas-login label.f { font: 700 12.5px var(--f-titulo); letter-spacing: .08em; text-transform: uppercase; color: #4E6165; gap: 6px; }
+/* #approot: a regra base de input em styles.css tem oito :not() e venceria */
+#approot .atlas-login .auth-card label.f input, #approot .atlas-login .auth-card label.f select {
+  height: 48px; border-radius: 6px; border: 1px solid #857759; background: #fff; padding: 0 14px;
+  font: 400 16px var(--font); letter-spacing: 0; text-transform: none; color: #16343A; width: 100%;
+}
+.atlas-login .auth-card label.f input::placeholder { color: #5F6B67; }
+#approot .atlas-login label.f input:focus-visible, #approot .atlas-login label.f select:focus-visible { border-color: #113E40; outline: 3px solid #113E40; outline-offset: 1px; }
+.atlas-login .pw-toggle { color: #4E6165; min-width: 44px; min-height: 44px; }
+.atlas-login .auth-forgot { margin-top: 2px; }
+.atlas-login .link-btn { min-height: 44px; padding: 0 4px; font: 500 14px var(--font); color: #113E40; text-decoration-color: #B0622F; text-underline-offset: 4px; }
+.atlas-login .auth-card .btn[type="submit"] { min-height: 52px; font-size: 17px; border-radius: 6px; box-shadow: none; background: #113E40; color: #F5EFDF; }
+.atlas-login .auth-divider { color: #4E6165; font-size: 13px; margin: 14px 0; }
+.atlas-login .auth-divider span { background: #CFC2A4; }
+.atlas-login .btn-google { min-height: 48px; background: #fff; color: #16343A; border: 1.5px solid #857759;
+  font: 600 15px var(--font); letter-spacing: 0; text-transform: none; }
+.atlas-login .btn-google:hover { background: #EFE8D8; }
+.atlas-login .auth-foot { color: #4E6165; font-size: 12.5px; }
+.al-numeros { margin-top: auto; padding-top: 24px; font-size: 12.5px; color: #4E6165; }
+
+/* arte: página ampliada + lente */
+.al-prancha { position: relative; overflow: hidden; background: #E9DFC9; min-height: 100%; }
+.al-prancha .al-marca-m { display: none; }
+.al-pagina { position: absolute; left: -4%; top: 8%; width: 112%; transform: rotate(-5deg); transform-origin: 0 0;
+  font: 400 clamp(26px, 2.6vw, 40px)/1.55 var(--f-texto); color: rgba(17,62,64,.30); filter: blur(.6px); user-select: none; }
+.al-pagina .t { color: rgba(17,62,64,.38); }
+.al-prancha::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse at 60% 45%, transparent 40%, rgba(233,223,201,.75) 100%); }
+.al-lente { position: absolute; width: var(--D, 260px); height: var(--D, 260px); border-radius: 50%; overflow: hidden; z-index: 3; background: #FBF7EE;
+  box-shadow: 0 0 0 7px #B0622F, 0 0 0 9px #6E3714, 0 0 0 10px rgba(255,255,255,.35), 0 30px 50px -10px rgba(17,62,64,.45), inset 0 0 40px rgba(17,62,64,.22); }
+.al-lente .al-pagina { filter: none; color: #113E40; }
+.al-lente .al-pagina .t { color: #113E40; font-weight: 600; box-shadow: inset 0 -.12em 0 #B0622F; }
+.al-lente::after { content: ""; position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle at 30% 26%, rgba(255,255,255,.65), rgba(255,255,255,0) 30%),
+              radial-gradient(circle at 74% 82%, rgba(17,62,64,.14), transparent 46%),
+              radial-gradient(circle, transparent 62%, rgba(176,98,47,.16) 100%); }
+.al-cabo { position: absolute; z-index: 2; width: calc(var(--D, 260px) * .13); height: calc(var(--D, 260px) * .62); border-radius: 12px;
+  background: linear-gradient(90deg, #6E3714, #C98A5B 45%, #8B4A22); transform: rotate(-40deg); transform-origin: top center;
+  box-shadow: 0 18px 26px rgba(17,62,64,.32); }
+.al-etiqueta { position: absolute; z-index: 4; background: #113E40; color: #F5EFDF; font: 700 13px/1.25 var(--f-titulo);
+  letter-spacing: .08em; text-transform: uppercase; padding: 7px 10px; border-radius: 5px; max-width: 150px; }
+.al-etiqueta::before { content: ""; position: absolute; left: -6px; top: 12px; border: 6px solid transparent; border-left: 0; border-right-color: #113E40; }
+@media (prefers-reduced-motion: no-preference) {
+  /* a lente já está no lugar; a animação só "focaliza" a ampliação */
+  .al-prancha.anim .al-zoom { animation: al-focar 1.6s cubic-bezier(.2,.7,.1,1) .2s both; }
+  .al-prancha.anim .al-etiqueta { animation: al-surgir .5s 1.6s ease-out both; }
+}
+@keyframes al-focar { from { transform: scale(1.2); filter: blur(2px); } }
+@keyframes al-surgir { from { opacity: 0; transform: translateX(-6px); } }
+
+@media (max-width: 900px) {
+  .atlas-login { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .al-prancha { order: -1; height: 210px; min-height: 0; }
+  .al-painel { padding: 0 22px 28px; border: 0; background: #F3ECDD; }
+  .al-painel > .al-marca { display: none; }
+  .al-prancha .al-marca-m { display: block; position: absolute; top: 12px; left: 14px; z-index: 5; background: rgba(251,247,238,.9); padding: 5px 9px; border-radius: 5px; }
+  .atlas-login h1 { font-size: 36px; margin: 18px 0 6px; }
+  .al-lead { font-size: 15.5px; margin-bottom: 14px; }
+  .al-pagina { font-size: 22px; }
+  .al-etiqueta { font-size: 11.5px; max-width: 110px; padding: 5px 8px; }
+  .al-numeros { padding-top: 18px; }
+}

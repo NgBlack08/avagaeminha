@@ -138,54 +138,25 @@ function renderAuthScreen(erro) {
   const nBlocos = new Set(QUESTOES.filter(q => q.textoApoio).map(q => q.textoApoio)).size;
   const nPadroes = DNA_BANCA.length;
 
-  const feats = [
-    ["🧬", "Questões inéditas com padrão CEBRASPE"],
-    ["🎯", "Simulados adaptativos"],
-    ["🧠", "Estratégias da banca por questão"],
-    ["🔁", "Revisão espaçada"],
-    ["📊", "Estatísticas inteligentes"],
-    ["🧭", "Diagnóstico por disciplina"],
-  ];
-  const cred = [
-    ["📚", nQ, "questões inéditas"],
-    ["🗂️", nDisc, "disciplinas do edital"],
-    ["📝", nBlocos, "blocos de simulado"],
-    ["🧩", nPadroes, "padrões da banca mapeados"],
-  ];
+  const fmt = n => n.toLocaleString("pt-BR");
+
+  /* Atlas de prova: a tela de entrada é sempre o papel marfim — quem usa o
+     tema escuro volta a ele ao entrar (iniciarApp aplica o tema salvo). */
+  document.documentElement.dataset.theme = "light";
+  document.documentElement.dataset.visual = "atlas";
 
   MAIN().innerHTML = `
-  <div class="landing">
-    <div class="landing-split">
-      <div class="landing-panel landing-panel-brand">
-        <header class="landing-top">
-          <div class="brand">
-            <div class="logo">QL</div>
-            <h1>QuestLab<small>Foco: Carreiras Policiais</small></h1>
-          </div>
-        </header>
-
-        <div class="landing-panel-brand-content fx-stagger">
-          <span class="hero-eyebrow">Plataforma especializada em Engenharia Reversa da Banca CEBRASPE</span>
-          <h1>Estude como a banca pensa.<br><span class="grad">Aprove com método.</span></h1>
-          <p class="lead">Laboratório de engenharia reversa da CEBRASPE para carreiras policiais:
-          questões inéditas com a estratégia que neutraliza cada padrão, simulados adaptativos com repetição espaçada
-          e estatísticas que mostram exatamente onde você erra.</p>
-          <div class="feat-grid" aria-label="Principais recursos">
-            ${feats.map(([ico, label]) => `<div class="feat-card"><span class="ficon">${ico}</span><span>${label}</span></div>`).join("")}
-          </div>
-
-          <section class="credibility-band fx-stagger" aria-label="Números da plataforma">
-            ${cred.map(([ico, n, label]) => `<div class="cred-card"><span class="cico">${ico}</span><div><div class="cnum" data-count="${n}">0</div><div class="clbl">${label}</div></div></div>`).join("")}
-          </section>
-        </div>
-      </div>
-
-      <div class="landing-panel landing-panel-form">
-        <section class="card auth-card fx-stagger" aria-label="Acesso à plataforma">
+  <div class="atlas-login">
+    <section class="al-painel" aria-labelledby="al-h">
+      <div class="al-marca">Quest<span>Lab</span></div>
+      <h1 id="al-h">Decifre o <u>padrão</u> da banca</h1>
+      <p class="al-lead">Questões no estilo CEBRASPE, com o porquê de cada pegadinha.</p>
+      <div class="al-form">
+        <section class="auth-card" aria-label="Acesso à plataforma">
           ${erro ? `<div class="resultado bad" style="margin-bottom:12px">${escapeHtml(erro)}</div>` : ""}
           <div id="auth-offline" class="auth-offline" role="status" aria-live="polite" hidden></div>
           <div class="auth-tabs" role="tablist" aria-label="Entrar ou criar conta">
-            <button class="auth-tab" id="tab-entrar" role="tab" aria-selected="true" aria-controls="auth-form" onclick="setAuthTab('entrar')">Entrar</button>
+            <button class="auth-tab" id="tab-entrar" role="tab" aria-selected="true" aria-controls="auth-form" onclick="setAuthTab('entrar')">Tenho conta</button>
             <button class="auth-tab" id="tab-criar" role="tab" aria-selected="false" aria-controls="auth-form" onclick="setAuthTab('criar')">Criar conta</button>
           </div>
           <form id="auth-form" role="tabpanel" onsubmit="return submitAuthForm(event)">
@@ -220,15 +191,83 @@ function renderAuthScreen(erro) {
           <button type="button" class="btn btn-google" id="btn-google" onclick="loginComGoogle()">${GOOGLE_ICON}<span>Continuar com Google</span></button>
           <div id="auth-msg" style="margin-top:10px;font-size:13px;min-height:18px" role="status" aria-live="polite"></div>
           <div class="auth-foot">
-            É necessário entrar ou criar uma conta para acessar a plataforma. Seu progresso fica salvo e sincronizado entre seus dispositivos.
+            Seu progresso fica salvo e sincronizado entre seus dispositivos.
           </div>
         </section>
       </div>
+      <p class="al-numeros">${fmt(nQ)} questões inéditas · ${fmt(nDisc)} disciplinas · ${fmt(nBlocos)} textos-base · ${fmt(nPadroes)} padrões da banca mapeados</p>
+    </section>
+    <div class="al-prancha" id="al-prancha" aria-hidden="true">
+      <div class="al-marca al-marca-m">Quest<span>Lab</span></div>
+      <div class="al-pagina" id="al-pg"></div>
+      <div class="al-cabo" id="al-cabo"></div>
+      <div class="al-lente" id="al-lente"></div>
+      <div class="al-etiqueta" id="al-etq">Quem é a turma?</div>
     </div>
   </div>`;
   setAuthTab("entrar");
   atualizarAvisoAuthOffline();
-  initLandingFX();
+  montarPranchaLogin();
+}
+
+/* ---- Arte da entrada: lente parada sobre "turma" ----
+   A página ao fundo é o texto-base real da PT-445; a lente amplia a palavra
+   cujo referente o aluno precisa achar naquela questão. Parada de propósito
+   (decisão do redesenho): a ampliação já diz o que o QuestLab faz, sem
+   disputar atenção com o formulário. Sem a PT-445 no banco, fica só o papel. */
+const LENTE_ID = "PT-445";
+function montarPranchaLogin() {
+  const pg = document.getElementById("al-pg");
+  const q = (typeof QUESTOES !== "undefined") && QUESTOES.find(x => x.id === LENTE_ID);
+  if (!pg || !q || !q.textoApoio) return;
+  const partes = q.textoApoio.split(/\n\s*\n/).slice(0, 4);
+  const ultimo = partes.pop();
+  const i = ultimo.lastIndexOf("turma");
+  if (i < 0) return;
+  pg.innerHTML = escapeHtml(partes.join(" ") + " " + ultimo.slice(0, i)) +
+    '<span class="t" id="al-alvo">turma</span>' + escapeHtml(ultimo.slice(i + 5) + " " + partes[0]);
+  const desenhar = () => posicionarLenteLogin();
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => {
+    desenhar();
+    const pr = document.getElementById("al-prancha");
+    const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (pr && !reduz) requestAnimationFrame(() => pr.classList.add("anim"));
+  });
+  if (!montarPranchaLogin.ouvindo) {
+    montarPranchaLogin.ouvindo = true;
+    addEventListener("resize", () => { if (document.getElementById("al-prancha")) posicionarLenteLogin(); });
+  }
+}
+function posicionarLenteLogin() {
+  const pr = document.getElementById("al-prancha"), alvo = document.getElementById("al-alvo");
+  const lente = document.getElementById("al-lente"), pg = document.getElementById("al-pg");
+  if (!pr || !alvo || !lente || !pr.offsetWidth) return;
+  const estreita = matchMedia("(max-width: 900px)").matches;
+  const D = estreita ? 150 : Math.min(320, pr.offsetWidth * 0.34);
+  pr.style.setProperty("--D", D + "px");
+  /* desloca a página para "turma" cair no ponto focal da arte */
+  const p = pr.getBoundingClientRect();
+  const fx = p.width * (estreita ? 0.42 : 0.46), fy = p.height * (estreita ? 0.58 : 0.44);
+  pg.style.left = "0px"; pg.style.top = "0px";
+  let a = alvo.getBoundingClientRect();
+  pg.style.left = (fx - (a.left + a.width / 2 - p.left)) + "px";
+  pg.style.top = (fy - (a.top + a.height / 2 - p.top)) + "px";
+  a = alvo.getBoundingClientRect();
+  const cx = a.left + a.width / 2 - p.left, cy = a.top + a.height / 2 - p.top;
+  lente.style.left = (cx - D / 2) + "px"; lente.style.top = (cy - D / 2) + "px";
+  lente.innerHTML = "";
+  const zoom = document.createElement("div");
+  zoom.className = "al-zoom";
+  zoom.style.cssText = `position:absolute;left:${-(cx - D / 2)}px;top:${-(cy - D / 2)}px;width:${p.width}px;height:${p.height}px;transform-origin:${cx}px ${cy}px;transform:scale(1.7)`;
+  const clone = pg.cloneNode(true);
+  clone.removeAttribute("id");
+  const t = clone.querySelector(".t"); if (t) t.removeAttribute("id");
+  zoom.appendChild(clone); lente.appendChild(zoom);
+  const cabo = document.getElementById("al-cabo");
+  cabo.style.left = (cx + D * 0.3) + "px"; cabo.style.top = (cy + D * 0.33) + "px";
+  const et = document.getElementById("al-etq");
+  et.style.left = Math.min(cx + D / 2 + 16, p.width - (estreita ? 118 : 160)) + "px";
+  et.style.top = (estreita ? cy + 6 : cy - D / 2 + 8) + "px";
 }
 
 /* Antes do service worker, ficar sem rede simplesmente não carregava a
