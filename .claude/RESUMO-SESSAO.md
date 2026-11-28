@@ -12,7 +12,8 @@ A prova SESAU-AL (Fisioterapia) já passou (01/11).
 Antes: v7.295 (`5a19b7a`, pergaminho interativo no login + correções de foco, leitura e layout do login Atlas; imagens `imagens/pergaminho-*.webp`, mudanças em `js/auth.js` e `css/atlas.css`).
 Antes: v7.288 (`a5ba3e9`, correções da revisão crítica, seção abaixo).
 Antes: v7.287 (`7223a14`, dashboard Atlas + ícones). Banco com 8.718 questões (7.290 C/E + 1.428 ME).
-Pendente: fase 2 da migração do duelo; teste do duelo com duas contas reais; plano de reta final da PC-AL (não existe; o cartão de reta final só tem o da SESAU, já vencido).
+Fase 2 do duelo APLICADA no Supabase em 28/11 (migração `duelo_fase2_remove_contagens_do_navegador`: sem `criar_desafio`/`responder_desafio`; `desafios_select` = desafiante só fora de pendente, desafiado só concluído; tabela estava vazia).
+Pendente: teste do duelo com duas contas reais; plano de reta final da PC-AL (não existe; o cartão de reta final só tem o da SESAU, já vencido).
 
 ## 27/11/2026 — Correções da revisão crítica (v7.288)
 Achados conferidos por subagente crítico e testados no preview `questlab-app` (porta 8080), 360 px:
@@ -77,7 +78,7 @@ explícita do protótipo**; push só com pedido explícito dessa etapa.
   pendentes; `responder_desafio` recusa v2. Testado no servidor com ROLLBACK.
   **A cada lote novo de questões:** `node scripts/gerar-gabaritos-sql.js --compacto` e aplicar
   o SQL (senão o duelo recusa os itens novos com "questoes fora do servidor"); conferir o md5.
-  **Fase 2 (depois do push da v7.286):** rodar o bloco comentado no fim da migração (remove
+  **Fase 2 — aplicada em 28/11** (bloco comentado no fim da migração: remove
   `criar_desafio`/`responder_desafio` e a leitura direta de pendentes).
 - Diagnóstico original (antes da migração):
   `criar_desafio`/`responder_desafio` gravam contagens do navegador (sem gabarito no servidor,
