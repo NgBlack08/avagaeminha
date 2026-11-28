@@ -3119,20 +3119,45 @@ async function abrirEditorMetaDiaria() {
 /* Revisão agregada: manda ao Banco só os itens que o usuário errou, em
    todas as disciplinas — é o modo mais direto de atacar os erros. */
 function revisarErrosAgora() {
-  bancoFiltros = { somenteErradas: true };
+  bancoFiltros = { formato: bancoFiltros.formato || FORMATO_PADRAO, somenteErradas: true };
   bancoIndice = 0;
   bancoPagina = 0;
   navigate("banco");
 }
-/* Plano de reta final (js/data-sesaual-plano-reta-final.js): roteiro dia a
-   dia escrito para a trilha, com check por bloco guardado no estado do
-   usuário. Só aparece na trilha a que pertence, e some depois da prova. */
+/* Plano de reta final (js/data-*-plano-reta-final.js): roteiro dia a dia
+   escrito para a trilha, com check por bloco. Só aparece na trilha a que
+   pertence, e some depois da prova. */
+function planoRetaFinalAtivo() {
+  const planos = [
+    typeof PLANO_RETA_FINAL_PCAL !== "undefined" ? PLANO_RETA_FINAL_PCAL : null,
+    typeof PLANO_RETA_FINAL_SESAU !== "undefined" ? PLANO_RETA_FINAL_SESAU : null,
+  ];
+  return planos.find(P => P && P.trilha === APP_STATE.config.concursoFoco) || null;
+}
+/* Os checks ficavam em APP_STATE.retaFinal, mas saveState() só grava
+   tema/foco/cargo (nuvem) e loadLocalState() não restaura o campo: tudo
+   sumia no F5. Agora têm chave própria no localStorage, por usuário, no
+   mesmo padrão da campanha (chaveJornada). Ficam neste aparelho. */
+function chaveRetaFinal() {
+  return STORAGE_KEY + ":retaFinal:" + (CURRENT_USER && CURRENT_USER.id ? CURRENT_USER.id : "local");
+}
+function lerRetaFinal() {
+  try {
+    const v = JSON.parse(localStorage.getItem(chaveRetaFinal()) || "null");
+    return v && typeof v === "object" && !Array.isArray(v) ? v : {};
+  } catch (e) { return {}; }
+}
+function gravarRetaFinal(feitos) {
+  try { localStorage.setItem(chaveRetaFinal(), JSON.stringify(feitos)); }
+  catch (e) { console.error("Não foi possível gravar a reta final:", e); }
+}
 function cardRetaFinal() {
-  const P = typeof PLANO_RETA_FINAL_SESAU !== "undefined" ? PLANO_RETA_FINAL_SESAU : null;
-  if (!P || APP_STATE.config.concursoFoco !== P.trilha) return "";
+  const P = planoRetaFinalAtivo();
+  if (!P) return "";
   const hoje = new Date().toLocaleDateString("sv-SE"); /* AAAA-MM-DD no fuso local; toISOString viraria o dia às 21h em Alagoas */
   if (hoje > P.dataProva) return "";
-  const feitos = APP_STATE.retaFinal || {};
+  const feitos = lerRetaFinal();
+  const rotuloAcao = { simulado: "Abrir simulado →", prova: "Abrir Modo Prova →", erros: "Revisar meus erros →" };
   const todos = P.dias.flatMap(d => d.blocos);
   const nFeitos = todos.filter(b => feitos[b.id]).length;
   const diaAtual = P.dias.find(d => d.data === hoje) || P.dias.find(d => d.data > hoje) || P.dias[P.dias.length - 1];
@@ -3142,7 +3167,7 @@ function cardRetaFinal() {
         <input type="checkbox" ${feitos[b.id] ? "checked" : ""} onchange="marcarRetaFinal('${b.id}', this.checked)" style="margin-top:4px">
         <span>${b.h ? `<b>${String(b.h).replace(".", ",")} h</b> · ` : ""}${escapeHtml(b.txt)}</span>
       </label>
-      ${b.disc || b.acao ? `<div style="text-align:right"><button class="btn ghost small" onclick="abrirBlocoRetaFinal('${b.id}')">${b.acao === "simulado" ? "Abrir simulado →" : "Questões deste bloco →"}</button></div>` : ""}
+      ${b.disc || b.acao ? `<div style="text-align:right"><button class="btn ghost small" onclick="abrirBlocoRetaFinal('${b.id}')">${rotuloAcao[b.acao] || "Questões deste bloco →"}</button></div>` : ""}
     </div>`;
   const dia = d => `
     <details ${d === diaAtual ? "open" : ""} style="margin:6px 0">
@@ -3155,10 +3180,11 @@ function cardRetaFinal() {
   <div class="card" style="margin-bottom:16px">
     <h3>🏁 ${escapeHtml(P.titulo)} <span class="hint">${nFeitos}/${todos.length} blocos feitos</span></h3>
     <div class="gami-bar" style="margin:6px 0 10px"><i style="width:${Math.round(100 * nFeitos / todos.length)}%"></i></div>
+    ${P.aviso ? `<p class="hint" style="margin:0 0 8px">${escapeHtml(P.aviso)}</p>` : ""}
     ${P.dias.map(dia).join("")}
     <details style="margin-top:10px"><summary style="cursor:pointer"><b>🎯 Estratégia de prova (CEBRASPE)</b></summary>
       <ul>${P.estrategiaProva.map(t => `<li>${escapeHtml(t)}</li>`).join("")}</ul></details>
-    <details style="margin-top:6px"><summary style="cursor:pointer"><b>✍ Discursiva de Atualidades</b></summary>
+    <details style="margin-top:6px"><summary style="cursor:pointer"><b>✍ ${escapeHtml(P.discursiva.titulo || "Discursiva de Atualidades")}</b></summary>
       <p class="hint" style="margin:6px 0">Estrutura</p>
       <ol>${P.discursiva.estrutura.map(t => `<li>${escapeHtml(t)}</li>`).join("")}</ol>
       <p class="hint" style="margin:6px 0">Temas prováveis para treino</p>
@@ -3166,16 +3192,28 @@ function cardRetaFinal() {
   </div>`;
 }
 function marcarRetaFinal(id, feito) {
-  APP_STATE.retaFinal = { ...(APP_STATE.retaFinal || {}), [id]: !!feito };
-  if (!feito) delete APP_STATE.retaFinal[id];
-  saveState();
+  const feitos = lerRetaFinal();
+  if (feito) feitos[id] = true; else delete feitos[id];
+  gravarRetaFinal(feitos);
   renderPlanoEstudo();
 }
 function abrirBlocoRetaFinal(id) {
-  const b = PLANO_RETA_FINAL_SESAU.dias.flatMap(d => d.blocos).find(x => x.id === id);
+  const P = planoRetaFinalAtivo();
+  const b = P && P.dias.flatMap(d => d.blocos).find(x => x.id === id);
   if (!b) return;
   if (b.acao === "simulado") { navigate("simulado"); return; }
-  bancoFiltros = { disciplina: b.disc };
+  if (b.acao === "prova") { pvModelo = "oficial"; navigate("prova"); return; }
+  if (b.acao === "erros") {
+    /* `discs` restringe a revisão às disciplinas do bloco (revisão de 24 h). */
+    bancoFiltros = { formato: FORMATO_PADRAO, somenteErradas: true };
+    if (b.discs && b.discs.length) bancoFiltros.disciplina = b.discs.slice();
+    bancoIndice = 0;
+    bancoPagina = 0;
+    navigate("banco");
+    return;
+  }
+  /* Sem `formato` o Banco mistura itens ME enquanto o seletor mostra C/E. */
+  bancoFiltros = { formato: FORMATO_PADRAO, disciplina: b.disc };
   if (b.assuntos && b.assuntos.length) bancoFiltros.assunto = b.assuntos;
   bancoIndice = 0;
   bancoPagina = 0;

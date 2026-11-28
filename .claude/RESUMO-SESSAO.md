@@ -8,12 +8,14 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
-**No ar:** v7.296 (`c88d7ae`, corrige o arraste por toque da lupa no pergaminho do login no celular). Verificado em 28/11: Pages `success`, site = 7.296, `main` = `origin/main`.
+**No ar:** v7.296 (local: v7.297 commitada, sem push) (`c88d7ae`, corrige o arraste por toque da lupa no pergaminho do login no celular). Verificado em 28/11: Pages `success`, site = 7.296, `main` = `origin/main`.
 Antes: v7.295 (`5a19b7a`, pergaminho interativo no login + correções de foco, leitura e layout do login Atlas; imagens `imagens/pergaminho-*.webp`, mudanças em `js/auth.js` e `css/atlas.css`).
 Antes: v7.288 (`a5ba3e9`, correções da revisão crítica, seção abaixo).
 Antes: v7.287 (`7223a14`, dashboard Atlas + ícones). Banco com 8.718 questões (7.290 C/E + 1.428 ME).
 Fase 2 do duelo APLICADA no Supabase em 28/11 (migração `duelo_fase2_remove_contagens_do_navegador`: sem `criar_desafio`/`responder_desafio`; `desafios_select` = desafiante só fora de pendente, desafiado só concluído; tabela estava vazia).
-Pendente: teste do duelo com duas contas reais; plano de reta final da PC-AL (não existe; o cartão de reta final só tem o da SESAU, já vencido).
+**Commitado, sem push (28/11): v7.297 — plano de reta final PC-AL** (`js/data-pcal-plano-reta-final.js`, 36 blocos de 28/11 a 05/12, 8 h/dia; perfil: Escrivão, 8 h/dia só de estudo, prova 06/12 às 08h — o usuário disse 08–13h, o edital no repo diz 4 h 30 (`EDITAIS.PCAL.duracaoMin` 270), o plano usa 4 h 30 e manda conferir o cartão de confirmação; discursiva de tema livre do conteúdo programático; nunca tinha feito simulado completo). Revisado por crítico + estrategista e ajustado (Português em 3 dias, revisão de erros por disciplina via `discs`, exatas reduzidas, improbidade fora). `cardRetaFinal` agora genérico (`planoRetaFinalAtivo`), checks em localStorage `questlab-v1:retaFinal:<userId>` (antes sumiam no F5), ações `prova`/`erros`, Banco aberto pelo cartão fixa `formato: CE`. Teste `scripts/testes/reta-final.test.js` (177 testes). Congelar até a prova: sem lotes novos/migrações; nada de deploy em 05–06/12.
+Achados do crítico no duelo, **não corrigidos** (deixar para depois da prova): o desafiante escolhe os qids antes do relógio (servidor deveria sortear); gabaritos no bundle; `recusar_desafio` aceita recusa depois de iniciado; farm com n=1; sem expiração; grants amplos em `desafios`. Detalhes em `side-session-notes/.../critico-duelo-fase2.md`.
+Pendente: teste do duelo com duas contas reais.
 
 ## 27/11/2026 — Correções da revisão crítica (v7.288)
 Achados conferidos por subagente crítico e testados no preview `questlab-app` (porta 8080), 360 px:

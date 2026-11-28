@@ -56,6 +56,8 @@ const GLOBAIS_PUBLICAS = [
   /* Roteiro dia a dia da reta final da trilha SESAU-AL, desenhado na tela
      de Plano de Estudo. js/data-sesaual-plano-reta-final.js. */
   "PLANO_RETA_FINAL_SESAU",
+  /* Idem para a PC-AL (prova 06/12/2026). js/data-pcal-plano-reta-final.js. */
+  "PLANO_RETA_FINAL_PCAL",
 ];
 
 /* A ordem de carga só tem uma restrição real: data.js precisa vir primeiro,
