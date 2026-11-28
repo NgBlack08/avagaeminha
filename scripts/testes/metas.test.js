@@ -86,3 +86,13 @@ test("a barra semanal não estoura 100% mesmo passando da meta", () => {
   assert.ok(semana.respondidas > semana.meta, "cenário não configurado");
   assert.equal(semana.pct, 100);
 });
+
+test("a fila do botão cobre tudo o que falta quando a meta passa do estoque do foco", () => {
+  const a = app();
+  /* Reta final (<= 7 dias): o foco só puxa erros, e quem tem poucos erros
+     ficava com uma fila bem menor que a meta. */
+  a.rodar('APP_STATE.config.plano = "completo"; APP_STATE.config.concursoFoco = "PCAL"; const d = new Date(); d.setDate(d.getDate() + 5); APP_STATE.config.dataProva = d.toLocaleDateString("sv-SE");');
+  a.chamar("definirMetaDiaria", 157);
+  const r = a.json("(() => { const p = planoEstudoDirigido(); return { fila: p.fila.length, faltam: p.hoje.restantes }; })()");
+  assert.equal(r.fila, r.faltam);
+});

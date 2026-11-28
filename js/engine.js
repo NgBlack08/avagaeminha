@@ -2022,7 +2022,9 @@ function metaDoDia() {
    É o que permite um único clique resolver "o que falta hoje" em vez de
    obrigar o candidato a entrar disciplina por disciplina. */
 function montarFilaDoDia(foco, restantes) {
-  if (restantes <= 0 || !foco.length) return [];
+  /* Foco vazio (ex.: reta final sem erros acumulados) não encerra: as
+     passadas de complemento abaixo ainda montam a fila. */
+  if (restantes <= 0) return [];
   const escopo = questoesDoEscopo();
   const usados = new Set();
   const fila = [];
@@ -2048,6 +2050,19 @@ function montarFilaDoDia(foco, restantes) {
   for (const it of foco) {
     if (fila.length >= restantes) break;
     saca(it, restantes - fila.length);
+  }
+  /* Terceira e quarta passadas: o foco tem só 5 disciplinas e, no modo
+     "revisar", só os erros delas — com meta alta o estoque acabava e o
+     botão dizia "Fazer as 96 que faltam" ao lado de "Faltam 155".
+     Completa com inéditas e depois erros de qualquer disciplina do escopo. */
+  if (fila.length < restantes) {
+    const outras = [...new Set(escopo.map(q => q.disciplina))];
+    for (const modo of ["explorar", "revisar"]) {
+      for (const disciplina of outras) {
+        if (fila.length >= restantes) break;
+        saca({ disciplina, modo }, restantes - fila.length);
+      }
+    }
   }
   return fila.slice(0, restantes);
 }
