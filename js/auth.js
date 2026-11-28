@@ -150,7 +150,8 @@ function renderAuthScreen(erro) {
     <section class="al-painel" aria-labelledby="al-h">
       <div class="al-marca">Quest<span>Lab</span></div>
       <h1 id="al-h">Decifre o <u>padrão</u> da banca</h1>
-      <p class="al-lead">Questões no estilo CEBRASPE, com o porquê de cada pegadinha.</p>
+      <p class="al-lead">Treine com questões no estilo CEBRASPE e descubra como uma palavra pode mudar a resposta.</p>
+      <button type="button" class="al-atalho">Experimentar a lupa ↓</button>
       <div class="al-form">
         <section class="auth-card" aria-label="Acesso à plataforma">
           ${erro ? `<div class="resultado bad" style="margin-bottom:12px">${escapeHtml(erro)}</div>` : ""}
@@ -195,79 +196,231 @@ function renderAuthScreen(erro) {
           </div>
         </section>
       </div>
-      <p class="al-numeros">${fmt(nQ)} questões inéditas · ${fmt(nDisc)} disciplinas · ${fmt(nBlocos)} textos-base · ${fmt(nPadroes)} padrões da banca mapeados</p>
+      <p class="al-numeros">${fmt(nQ)} questões no banco · ${fmt(nDisc)} disciplinas · ${fmt(nBlocos)} textos-base · ${fmt(nPadroes)} padrões da banca mapeados</p>
     </section>
-    <div class="al-prancha" id="al-prancha" aria-hidden="true">
-      <div class="al-marca al-marca-m">Quest<span>Lab</span></div>
-      <div class="al-pagina" id="al-pg"></div>
-      <div class="al-cabo" id="al-cabo"></div>
-      <div class="al-lente" id="al-lente"></div>
-      <div class="al-etiqueta" id="al-etq">Quem é a turma?</div>
-    </div>
+    <section class="al-prancha" aria-labelledby="al-desafio">
+      <div class="al-prova">
+        <p class="al-rubrica">Interpretação de texto</p>
+        <h2 id="al-desafio"></h2>
+        <p class="al-instrucao"></p>
+        <div class="al-experimento fechado">
+          <button type="button" class="al-abrir" aria-expanded="false"><span>Abrir pergaminho</span></button>
+          <p class="al-folha" hidden></p>
+          <div class="al-lente" aria-hidden="true"><div class="al-vidro"></div><svg class="al-anel" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" pathLength="1"/></svg></div>
+        </div>
+        <div id="al-pista" class="al-resposta" role="status" aria-atomic="true"></div>
+        <div class="al-legenda">
+          <button type="button" class="al-fechar" hidden>Fechar pergaminho</button>
+          <button type="button" class="al-proximo">Outro enigma →</button></div>
+      </div>
+    </section>
   </div>`;
   setAuthTab("entrar");
+  document.querySelector(".atlas-login .auth-tabs").onkeydown = e => {
+    if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) return;
+    e.preventDefault();
+    const inicial = e.key === "Home" || (e.key !== "End" && authTab === "criar");
+    const tab = inicial ? "entrar" : "criar";
+    setAuthTab(tab);
+    document.getElementById("tab-" + tab).focus();
+  };
   atualizarAvisoAuthOffline();
   montarPranchaLogin();
 }
 
-/* ---- Arte da entrada: lente parada sobre "turma" ----
-   A página ao fundo é o texto-base real da PT-445; a lente amplia a palavra
-   cujo referente o aluno precisa achar naquela questão. Parada de propósito
-   (decisão do redesenho): a ampliação já diz o que o QuestLab faz, sem
-   disputar atenção com o formulário. Sem a PT-445 no banco, fica só o papel. */
-const LENTE_ID = "PT-445";
+/* A lente recorta a mesma página, na mesma posição, ampliada sob o vidro. */
 function montarPranchaLogin() {
-  const pg = document.getElementById("al-pg");
-  const q = (typeof QUESTOES !== "undefined") && QUESTOES.find(x => x.id === LENTE_ID);
-  if (!pg || !q || !q.textoApoio) return;
-  const partes = q.textoApoio.split(/\n\s*\n/).slice(0, 4);
-  const ultimo = partes.pop();
-  const i = ultimo.lastIndexOf("turma");
-  if (i < 0) return;
-  pg.innerHTML = escapeHtml(partes.join(" ") + " " + ultimo.slice(0, i)) +
-    '<span class="t" id="al-alvo">turma</span>' + escapeHtml(ultimo.slice(i + 5) + " " + partes[0]);
-  const desenhar = () => posicionarLenteLogin();
-  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => {
-    desenhar();
-    const pr = document.getElementById("al-prancha");
-    const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (pr && !reduz) requestAnimationFrame(() => pr.classList.add("anim"));
-  });
-  if (!montarPranchaLogin.ouvindo) {
-    montarPranchaLogin.ouvindo = true;
-    addEventListener("resize", () => { if (document.getElementById("al-prancha")) posicionarLenteLogin(); });
+  const area = document.querySelector(".al-experimento");
+  const folha = area.querySelector(".al-folha");
+  const enigmas = [
+    ["O relatório permite afirmar que todos os pedidos foram aprovados?", "Após a análise dos documentos, a comissão informou que alguns pedidos receberam parecer favorável.", "alguns", "A aprovação de parte dos pedidos é suficiente para a frase ser verdadeira. O resultado dos demais continua em aberto."],
+    ["A vistoria já tem data confirmada?", "Em nota divulgada pela manhã, a equipe informou que a vistoria poderá ocorrer na sexta-feira.", "poderá", "O verbo indica possibilidade. Uma confirmação exigiria uma afirmação como “ocorrerá na sexta-feira”."],
+    ["O atendimento terminou ao meio-dia?", "A recepção permaneceu aberta durante a manhã e registrou chamados inclusive depois do meio-dia.", "depois", "A expressão situa novos chamados após o horário indicado na pergunta."],
+    ["A revisão garante a aprovação do projeto?", "O conselho informou que a revisão do projeto é necessária para que ele seja aprovado.", "necessária", "Uma condição necessária precisa ser cumprida. Isso deixa aberta a possibilidade de haver outras exigências."],
+    ["A regra vale para todos os documentos?", "O arquivo disponibiliza seus documentos para consulta pública, exceto aqueles protegidos por sigilo.", "exceto", "A palavra introduz uma exceção. Os documentos sigilosos ficam fora da regra geral."]
+  ];
+  const prancha = area.closest(".al-prancha");
+  const abrir = area.querySelector(".al-abrir");
+  const lente = area.querySelector(".al-lente");
+  const vidro = lente.querySelector(".al-vidro");
+  const proximo = prancha.querySelector(".al-proximo");
+  const fechar = prancha.querySelector(".al-fechar");
+  const resposta = prancha.querySelector(".al-resposta");
+  const instrucao = prancha.querySelector(".al-instrucao");
+  let indice = Math.floor(Date.now() / 45000) % enigmas.length;
+  let alvo, copia, descoberta, espera, aproximacao;
+  const pistas = [
+    "Procure a palavra que indica quantos pedidos foram aprovados.",
+    "Qual verbo expressa uma possibilidade?",
+    "Qual palavra situa os chamados em relação ao meio-dia?",
+    "Que palavra descreve o tipo de condição exigida?",
+    "Qual palavra introduz os documentos que ficam fora da regra?"
+  ];
+  const reduz = matchMedia("(prefers-reduced-motion: reduce)");
+  const tempoLeitura = 1000;
+  const anel = lente.querySelector(".al-anel circle");
+  let emLeitura, volta, ponteiro;
+  function cancelarLeitura() {
+    clearTimeout(espera);
+    emLeitura = null;
+    ponteiro = null;
+    volta?.cancel();
+    lente.classList.remove("lendo");
   }
-}
-function posicionarLenteLogin() {
-  const pr = document.getElementById("al-prancha"), alvo = document.getElementById("al-alvo");
-  const lente = document.getElementById("al-lente"), pg = document.getElementById("al-pg");
-  if (!pr || !alvo || !lente || !pr.offsetWidth) return;
-  const estreita = matchMedia("(max-width: 900px)").matches;
-  const D = estreita ? 150 : Math.min(320, pr.offsetWidth * 0.34);
-  pr.style.setProperty("--D", D + "px");
-  /* desloca a página para "turma" cair no ponto focal da arte */
-  const p = pr.getBoundingClientRect();
-  const fx = p.width * (estreita ? 0.42 : 0.46), fy = p.height * (estreita ? 0.58 : 0.44);
-  pg.style.left = "0px"; pg.style.top = "0px";
-  let a = alvo.getBoundingClientRect();
-  pg.style.left = (fx - (a.left + a.width / 2 - p.left)) + "px";
-  pg.style.top = (fy - (a.top + a.height / 2 - p.top)) + "px";
-  a = alvo.getBoundingClientRect();
-  const cx = a.left + a.width / 2 - p.left, cy = a.top + a.height / 2 - p.top;
-  lente.style.left = (cx - D / 2) + "px"; lente.style.top = (cy - D / 2) + "px";
-  lente.innerHTML = "";
-  const zoom = document.createElement("div");
-  zoom.className = "al-zoom";
-  zoom.style.cssText = `position:absolute;left:${-(cx - D / 2)}px;top:${-(cy - D / 2)}px;width:${p.width}px;height:${p.height}px;transform-origin:${cx}px ${cy}px;transform:scale(1.7)`;
-  const clone = pg.cloneNode(true);
-  clone.removeAttribute("id");
-  const t = clone.querySelector(".t"); if (t) t.removeAttribute("id");
-  zoom.appendChild(clone); lente.appendChild(zoom);
-  const cabo = document.getElementById("al-cabo");
-  cabo.style.left = (cx + D * 0.3) + "px"; cabo.style.top = (cy + D * 0.33) + "px";
-  const et = document.getElementById("al-etq");
-  et.style.left = Math.min(cx + D / 2 + 16, p.width - (estreita ? 118 : 160)) + "px";
-  et.style.top = (estreita ? cy + 6 : cy - D / 2 + 8) + "px";
+  function ler(palavra, posicao) {
+    ponteiro = posicao;
+    if (emLeitura === palavra || descoberta) return;
+    cancelarLeitura();
+    if (!palavra) return;
+    emLeitura = palavra;
+    ponteiro = posicao;
+    lente.classList.add("lendo");
+    if (!reduz.matches) {
+      volta = anel.animate([{ strokeDashoffset: "1" }, { strokeDashoffset: "0" }], tempoLeitura);
+    }
+    espera = setTimeout(() => {
+      const aindaSobre = !ponteiro || palavra.contains(document.elementFromPoint(ponteiro.x, ponteiro.y));
+      cancelarLeitura();
+      if (aindaSobre && area.isConnected && !document.hidden) escolher(palavra);
+    }, tempoLeitura);
+  }
+  function preparar() {
+    cancelarLeitura();
+    clearTimeout(aproximacao);
+    descoberta = false;
+    alvo = copia = null;
+    area.classList.add("fechado");
+    area.classList.remove("revelado");
+    folha.hidden = true;
+    abrir.hidden = false;
+    abrir.setAttribute("aria-expanded", "false");
+    fechar.hidden = true;
+    resposta.textContent = "";
+    prancha.querySelector("h2").textContent = enigmas[indice][0];
+    instrucao.textContent = "Aproxime a lupa ou toque no pergaminho para abrir.";
+    lente.style.transform = "";
+    lente.style.left = lente.style.top = "";
+    folha.replaceChildren();
+    vidro.replaceChildren();
+  }
+  function mover(x,y) {
+    const r = lente.offsetWidth / 2;
+    const cx = Math.max(r,Math.min(area.clientWidth-r,x));
+    const cy = Math.max(r,Math.min(area.clientHeight-r,y));
+    lente.style.left = lente.style.top = "0px";
+    lente.style.transform = `translate(${cx-r}px,${cy-r}px)`;
+    if (!copia) return;
+    const z = 1.3;
+    copia.style.width = folha.offsetWidth+"px";
+    copia.style.transform = `translate(${r+(folha.offsetLeft-cx)*z}px,${r+(folha.offsetTop-cy)*z}px) scale(${z})`;
+  }
+  function descobrir() {
+    if (descoberta) return;
+    descoberta = true;
+    area.classList.add("revelado");
+    alvo.classList.add("encontrada");
+    copia.children[Array.from(folha.children).indexOf(alvo)].classList.add("encontrada");
+    const titulo = document.createElement("strong");
+    titulo.textContent = "Pista encontrada · “" + enigmas[indice][2] + "”";
+    resposta.replaceChildren(titulo, document.createTextNode(enigmas[indice][3]));
+  }
+  function escolher(palavra) {
+    if (palavra === alvo) descobrir();
+    else if (!descoberta) resposta.textContent = pistas[indice];
+  }
+  function desenrolar(teclado) {
+    if (!folha.hidden) return;
+    area.classList.remove("fechado");
+    abrir.setAttribute("aria-expanded","true");
+    abrir.hidden = true;
+    fechar.hidden = false;
+    folha.hidden = false;
+    instrucao.textContent = "Mantenha a lupa sobre a palavra por 1 segundo. No celular, toque para fixar a lupa.";
+    enigmas[indice][1].split(" ").forEach((termo,i) => {
+      if(i) folha.append(" ");
+      const btn=document.createElement("button");
+      btn.type="button"; btn.textContent=termo; btn.tabIndex=i===0?0:-1;
+      if(termo.replace(/[.,]/g,"")===enigmas[indice][2]) alvo=btn;
+      folha.append(btn);
+    });
+    copia=document.createElement("p");
+    copia.className="al-folha";
+    for(const palavra of folha.children) {
+      if(copia.children.length) copia.append(" ");
+      const span=document.createElement("span"); span.textContent=palavra.textContent; copia.append(span);
+    }
+    vidro.replaceChildren(copia);
+    estacionarLupa();
+    if(teclado) folha.firstElementChild.focus();
+  }
+  abrir.onclick=e=>desenrolar(e.detail===0);
+  document.querySelector(".al-atalho").onclick = () => {
+    (folha.hidden ? abrir : folha.querySelector('[tabindex="0"]')).focus();
+  };
+  function focalizarPalavra(palavra) {
+    const p = palavra.getBoundingClientRect(), a = area.getBoundingClientRect();
+    mover(p.left-a.left+p.width/2,p.top-a.top+p.height/2);
+  }
+  function estacionarLupa() {
+    mover(area.clientWidth - lente.offsetWidth, area.clientHeight - lente.offsetWidth / 2 - 8);
+  }
+  function seguir(e) {
+    const caixa=area.getBoundingClientRect();
+    const x=e.clientX-caixa.left-area.clientLeft,y=e.clientY-caixa.top-area.clientTop;
+    clearTimeout(aproximacao);
+    if(folha.hidden && abrir.matches(":hover")) aproximacao=setTimeout(()=>desenrolar(false),320);
+    const palavra = folha.contains(e.target) ? e.target.closest("button") : null;
+    if (!reduz.matches) mover(x,y);
+    else if (palavra && palavra !== emLeitura) focalizarPalavra(palavra);
+    ler(palavra, {x:e.clientX, y:e.clientY});
+  }
+  area.onpointermove=e=>{if(e.pointerType==="mouse") seguir(e);};
+  area.onpointerleave=e=>{if(e.pointerType==="mouse") cancelarLeitura();clearTimeout(aproximacao);};
+  folha.onclick=e=>{
+    if(e.target.tagName!=="BUTTON") return;
+    focalizarPalavra(e.target);
+    ler(e.target);
+  };
+  folha.onfocusout=cancelarLeitura;
+  folha.onfocusin=e=>{
+    if(e.target.tagName!=="BUTTON")return;
+    const anterior=folha.querySelector('[tabindex="0"]');
+    if(anterior) anterior.tabIndex=-1;
+    e.target.tabIndex=0;
+    focalizarPalavra(e.target);
+  };
+  folha.onkeydown=e=>{
+    const ir={"ArrowRight":"nextElementSibling","ArrowLeft":"previousElementSibling"}[e.key];
+    if(ir){e.preventDefault();e.target[ir]?.focus();}
+  };
+  folha.setAttribute("aria-label","Palavras do enigma. Use as setas para percorrer e Enter para escolher.");
+  fechar.onclick=()=>{preparar();abrir.focus();};
+  prancha.onkeydown=e=>{if(e.key==="Escape" && !folha.hidden) fechar.click();};
+  proximo.onclick=()=>{indice=(indice+1)%enigmas.length;preparar();abrir.focus();};
+  preparar();
+  const ocultar = () => {
+    if (document.hidden) { cancelarLeitura(); clearTimeout(aproximacao); }
+  };
+  document.addEventListener("visibilitychange", ocultar);
+  const relogio=setInterval(()=>{
+    if(!area.isConnected){
+      clearInterval(relogio); cancelarLeitura(); tamanho.disconnect();
+      document.removeEventListener("visibilitychange", ocultar);
+      return;
+    }
+    if(folha.hidden && !document.hidden && !prancha.matches(":hover, :focus-within")){
+      indice=(indice+1)%enigmas.length;preparar();
+    }
+  },45000);
+  const tamanho=new ResizeObserver(()=>{
+    if (!copia) return;
+    if (emLeitura && !ponteiro) focalizarPalavra(emLeitura);
+    else {
+      cancelarLeitura();
+      estacionarLupa();
+    }
+  });
+  tamanho.observe(area);
 }
 
 /* Antes do service worker, ficar sem rede simplesmente não carregava a
@@ -404,6 +557,9 @@ function setAuthTab(tab) {
      tela, não dizia nada. */
   $("#tab-entrar").setAttribute("aria-selected", String(entrar));
   $("#tab-criar").setAttribute("aria-selected", String(!entrar));
+  $("#tab-entrar").tabIndex = entrar ? 0 : -1;
+  $("#tab-criar").tabIndex = entrar ? -1 : 0;
+  $("#auth-form").setAttribute("aria-labelledby", entrar ? "tab-entrar" : "tab-criar");
   $("#auth-submit").textContent = entrar ? "Entrar" : "Criar conta";
   /* O campo de senha é o mesmo nas duas abas, e ficava sempre como
      "current-password": ao criar conta, o gerenciador oferecia a senha
