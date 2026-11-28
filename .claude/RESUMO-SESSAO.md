@@ -1,4 +1,4 @@
-# QuestLab — Estado atual (26/11/2026)
+# QuestLab — Estado atual (28/11/2026)
 
 > **Arquivo de continuidade.** Num chat novo, leia SÓ este arquivo primeiro e
 > informe o estado antes de agir. Não releia `js/app.js` (190 KB) nem
@@ -8,7 +8,8 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
-**No ar:** v7.288 (`a5ba3e9`, correções da revisão crítica, seção abaixo; push em 27/11, Pages `success`, site = 7.288).
+**No ar:** v7.295 (`5a19b7a`, pergaminho interativo no login + correções de foco, leitura e layout do login Atlas; imagens `imagens/pergaminho-*.webp`, mudanças em `js/auth.js` e `css/atlas.css`). Verificado em 28/11: Pages `success`, site = 7.295, `main` = `origin/main`, árvore limpa.
+Antes: v7.288 (`a5ba3e9`, correções da revisão crítica, seção abaixo).
 Antes: v7.287 (`7223a14`, dashboard Atlas + ícones). Banco com 8.718 questões (7.290 C/E + 1.428 ME).
 Pendente: fase 2 da migração do duelo; teste do duelo com duas contas reais; plano de reta final da PC-AL (não existe; o cartão de reta final só tem o da SESAU, já vencido).
 
