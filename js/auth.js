@@ -260,6 +260,7 @@ function montarPranchaLogin() {
   const tempoLeitura = 1000;
   const anel = lente.querySelector(".al-anel circle");
   let emLeitura, volta, ponteiro;
+  let arraste, ignorarClique = false;
   function cancelarLeitura() {
     clearTimeout(espera);
     emLeitura = null;
@@ -335,7 +336,7 @@ function montarPranchaLogin() {
     abrir.hidden = true;
     fechar.hidden = false;
     folha.hidden = false;
-    instrucao.textContent = "Mantenha a lupa sobre a palavra por 1 segundo. No celular, toque para fixar a lupa.";
+    instrucao.textContent = "Deslize a lupa e mantenha sobre a palavra por 1 segundo. Você também pode tocar para fixá-la.";
     enigmas[indice][1].split(" ").forEach((termo,i) => {
       if(i) folha.append(" ");
       const btn=document.createElement("button");
@@ -369,14 +370,41 @@ function montarPranchaLogin() {
     const x=e.clientX-caixa.left-area.clientLeft,y=e.clientY-caixa.top-area.clientTop;
     clearTimeout(aproximacao);
     if(folha.hidden && abrir.matches(":hover")) aproximacao=setTimeout(()=>desenrolar(false),320);
-    const palavra = folha.contains(e.target) ? e.target.closest("button") : null;
-    if (!reduz.matches) mover(x,y);
+    const elemento = document.elementFromPoint(e.clientX, e.clientY);
+    const palavra = folha.contains(elemento) ? elemento.closest("button") : null;
+    if (!reduz.matches || e.pointerType !== "mouse") mover(x,y);
     else if (palavra && palavra !== emLeitura) focalizarPalavra(palavra);
     ler(palavra, {x:e.clientX, y:e.clientY});
   }
-  area.onpointermove=e=>{if(e.pointerType==="mouse") seguir(e);};
+  area.onpointerdown=e=>{
+    if (e.pointerType === "mouse") { ignorarClique = false; return; }
+    if (folha.hidden || !e.isPrimary || arraste) return;
+    ignorarClique = false;
+    arraste = { id:e.pointerId, x:e.clientX, y:e.clientY };
+    area.setPointerCapture(e.pointerId);
+    seguir(e);
+  };
+  area.onpointermove=e=>{
+    if (e.pointerType === "mouse") { seguir(e); return; }
+    if (arraste?.id !== e.pointerId) return;
+    if (Math.hypot(e.clientX-arraste.x, e.clientY-arraste.y) > 6) ignorarClique = true;
+    seguir(e);
+  };
+  area.onpointerup=e=>{
+    if (arraste?.id !== e.pointerId) return;
+    seguir(e);
+    arraste = null;
+    area.releasePointerCapture(e.pointerId);
+  };
+  area.onpointercancel=area.onlostpointercapture=e=>{
+    if (arraste?.id !== e.pointerId) return;
+    arraste = null;
+    ignorarClique = true;
+    cancelarLeitura();
+  };
   area.onpointerleave=e=>{if(e.pointerType==="mouse") cancelarLeitura();clearTimeout(aproximacao);};
   folha.onclick=e=>{
+    if (ignorarClique && e.detail !== 0) return;
     if(e.target.tagName!=="BUTTON") return;
     focalizarPalavra(e.target);
     ler(e.target);

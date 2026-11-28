@@ -584,3 +584,4 @@ details.mais-item .bloco { border: 0 !important; background: var(--surface2) !im
 .al-anel { position:absolute; inset:-5px; width:calc(100% + 10px); height:calc(100% + 10px); transform:rotate(-90deg); opacity:0; }
 .al-lente.lendo .al-anel { opacity:1; }
 .al-anel circle { fill:none; stroke:#123e40; stroke-width:5; stroke-linecap:round; stroke-dasharray:1; }
+.al-experimento:not(.fechado) { touch-action: none; user-select: none; -webkit-user-select: none; }
