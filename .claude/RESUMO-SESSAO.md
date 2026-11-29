@@ -17,6 +17,30 @@ Fase 2 do duelo APLICADA no Supabase em 28/11 (migração `duelo_fase2_remove_co
 Achados do crítico no duelo, **não corrigidos** (deixar para depois da prova): o desafiante escolhe os qids antes do relógio (servidor deveria sortear); gabaritos no bundle; `recusar_desafio` aceita recusa depois de iniciado; farm com n=1; sem expiração; grants amplos em `desafios`. Detalhes em `side-session-notes/.../critico-duelo-fase2.md`.
 Pendente: teste do duelo com duas contas reais.
 
+## 29/11/2026 — Trilha PM-BA, fase 1 (v7.302, commit local, NÃO publicada)
+Decidido com o usuário: entrar com as 1.384 questões FCC/IBFC do RadarDSO
+(`material/RadarDSO-PMBA/radardso-pmba-com-gabarito.json`, gabarito completo)
+em lotes JÁ comentados, por disciplina; e isolar a PM-BA da PC-AL.
+- `EDITAIS.PMBA` (`formato: "ME"`, `concursos: ["PMBA"]`, `descontoPorErro: false`,
+  `dataProva: null`, 50 + 30 itens do edital SAEB/02/2022; divisão por disciplina é
+  ESTIMATIVA tirada do gabarito extraoficial, conferir no edital novo).
+  `INTELIGENCIA.PMBA`: contagem do acervo RadarDSO por tema (rotulada como tal), sem predições.
+- Isolamento: `questaoNaTrilha()` em engine.js (trilha com `concursos` só vê essas
+  origens; elas somem das outras). Validador e `escopo.test.js` usam a mesma regra.
+- `formatoPadrao()` substitui `FORMATO_PADRAO` nas telas (PM-BA abre em A–E);
+  projeção de corte desligada para trilha ME; feedback da resposta sem "−1 ponto".
+- Lote 190 = Igualdade Racial e de Gênero (51 questões, Leis 7.716/9.455/11.340/12.288).
+  Pipeline: `material/RadarDSO-PMBA/spec/pmbaNNN.py` → `python -I gerar_lote.py . NNN slug "título" "disciplina"`.
+  IDs `PMBA-DSOnnnnn`. Mapeamento de disciplinas DSO → app: Português → Língua Portuguesa,
+  História → História do Brasil, Geografia → Geografia do Brasil, Legislação Extravagante
+  Federal → Igualdade Racial e de Gênero; as demais com o mesmo nome.
+- **Falta antes de publicar** (e só depois da prova PC-AL de 06/12): os outros ~1.333
+  itens (Português 540, Constitucional 202, Penal 198, Matemática 105, Administrativo 101,
+  Direitos Humanos 71, História 44, Informática 34, Geografia 19, Penal Militar 14,
+  Atualidades 5; 31 com imagem a conferir); correção de Simulado/Modo Prova ainda é
+  "estilo CEBRASPE (1 líquida)" e textos do Raio-X/DNA falam de CEBRASPE; cabeçalho do
+  Banco diz "estilo CEBRASPE". O bundle de boot cresce com cada lote (1,33 MB gz hoje).
+
 ## 27/11/2026 — Correções da revisão crítica (v7.288)
 Achados conferidos por subagente crítico e testados no preview `questlab-app` (porta 8080), 360 px:
 1. `[hidden]{display:none!important}` em styles.css: o `.btn` (inline-flex) anulava o `hidden` e o Confirmar aparecia antes da escolha; o rótulo volta a "Confirmar" ao desfazer (app.js e desafios.js).

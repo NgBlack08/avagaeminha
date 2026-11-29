@@ -947,10 +947,16 @@ const FORMATOS_ITEM = [
   { id: "CE", nome: "Certo ou Errado", curto: "C/E" },
   { id: "ME", nome: "Múltipla escolha", curto: "A–E" },
 ];
-/* O padrão é C/E, e é deliberado: é o formato de 99% do acervo e o que a
+/* O padrão é C/E, e é deliberado: é o formato do acervo CEBRASPE e o que a
    banca usa em Agente e Escrivão na PC-AL. Múltipla escolha é escolha
-   explícita do usuário, nunca estado inicial. */
+   explícita do usuário, nunca estado inicial — exceto na trilha cuja banca
+   só aplica múltipla escolha (PM-BA, FCC/IBFC), que declara `formato: "ME"`
+   no edital. Ali abrir em C/E mostraria um banco vazio. */
 const FORMATO_PADRAO = "CE";
+function formatoPadrao() {
+  const ed = typeof editalDoFoco === "function" ? editalDoFoco() : null;
+  return (ed && ed.formato) || FORMATO_PADRAO;
+}
 
 function formatoDaQuestao(q) { return q && q.tipo === "ME" ? "ME" : "CE"; }
 function tokenBranco(q) { return formatoDaQuestao(q) === "ME" ? "-" : "B"; }
@@ -1148,7 +1154,8 @@ function escopoAtual() {
     const discs = ed ? new Set(Object.keys(ed.itensPorDisciplina)) : null;
     escopoMemo = {
       discs,
-      questoes: QUESTOES.filter(q => questaoLiberada(q) && (!discs || discs.has(q.disciplina))),
+      ed,
+      questoes: QUESTOES.filter(q => questaoLiberada(q) && (!ed || questaoNaTrilha(q, ed))),
     };
     escopoMemoChave = chave;
   }
@@ -1159,8 +1166,34 @@ function disciplinasDoFoco() {
   return escopoAtual().discs;
 }
 function noEscopo(q) {
-  const discs = escopoAtual().discs;
-  return !discs || discs.has(q.disciplina);
+  const ed = escopoAtual().ed;
+  return !ed || questaoNaTrilha(q, ed);
+}
+
+/* ISOLAMENTO POR ORIGEM (trilha PM-BA).
+
+   O recorte por disciplina basta enquanto todas as trilhas são da mesma
+   banca. A PM-BA é FCC/IBFC, múltipla escolha de 5 alternativas sem
+   desconto por erro, e divide nomes de disciplina com a PC-AL (Língua
+   Portuguesa, Direito Penal, Constitucional, Administrativo, Direitos
+   Humanos, Atualidades). Só pela disciplina, as questões da FCC cairiam na
+   trilha da PC-AL e os itens C/E da CEBRASPE na da PM-BA.
+
+   Um edital que declara `concursos` só enxerga questões dessas origens, e
+   essas origens deixam de aparecer nas trilhas que não as declaram. As
+   trilhas antigas não declaram nada e continuam iguais. Sem trilha
+   escolhida, o escopo segue sendo o banco inteiro. */
+let concursosExclusivosMemo = null;
+function concursosExclusivos() {
+  if (!concursosExclusivosMemo) {
+    concursosExclusivosMemo = new Set(Object.values(EDITAIS).flatMap(e => e.concursos || []));
+  }
+  return concursosExclusivosMemo;
+}
+function questaoNaTrilha(q, ed) {
+  if (!(q.disciplina in ed.itensPorDisciplina)) return false;
+  if (ed.concursos) return ed.concursos.includes(q.concurso);
+  return !concursosExclusivos().has(q.concurso);
 }
 /* Trilhas em que a questão de fato cai, pelo mesmo critério de noEscopo():
    a DISCIPLINA constar do edital. Não confundir com `q.concurso`, que é
@@ -1170,7 +1203,7 @@ function noEscopo(q) {
    redigida para SESAU vale igualmente para PC-AL, cujo conteúdo
    programático cobra a mesma Lei estadual 6.754/2006. */
 function trilhasDaQuestao(q) {
-  return Object.values(EDITAIS).filter(e => q.disciplina in e.itensPorDisciplina);
+  return Object.values(EDITAIS).filter(e => questaoNaTrilha(q, e));
 }
 /* Cargos da trilha; sem trilha, todos os conhecidos (união dos editais). */
 function cargosDoFoco() {
@@ -1633,7 +1666,9 @@ function montarProvaOficial() {
          Escrivão, que é inteiramente CERTO/ERRADO. Fixar o formato aqui
          impede que um item de múltipla escolha entre num simulacro do
          caderno real — e a correção líquida do modelo pressupõe C/E. */
-      const pool = embaralhar(filtrarQuestoes({ disciplina: c.nome, formato: "CE" }));
+      /* Trilha de múltipla escolha (PM-BA) declara `formato: "ME"` e monta o
+         caderno com os itens A–E da própria banca. */
+      const pool = embaralhar(filtrarQuestoes({ disciplina: c.nome, formato: ed.formato || "CE" }));
       const escolhidas = pool.slice(0, c.itens);
       if (escolhidas.length < c.itens) {
         faltantes.push({ disciplina: c.nome, previstos: c.itens, disponiveis: escolhidas.length });
@@ -1864,6 +1899,12 @@ function statsPrimeiraTentativa() {
 function projecaoCorte() {
   const ed = editalDoFoco();
   if (!ed || !ed.corte || !ed.blocos) return null;
+  /* O modelo abaixo é o da CEBRASPE: item C/E, erro anulando acerto,
+     chute valendo 0,5. Na múltipla escolha sem desconto (PM-BA, FCC/IBFC)
+     o chute vale 0,2 e não há pontuação líquida — aplicar esta conta daria
+     uma chance de aprovação sem base. Até existir o modelo próprio, o
+     cartão de corte não aparece nessa trilha. */
+  if (ed.formato === "ME") return null;
 
   const st = statsPrimeiraTentativa();
   if (st.taxa === null) return null;

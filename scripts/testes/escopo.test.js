@@ -22,7 +22,11 @@ const trilhas = app => app.json("Object.keys(EDITAIS)");
 const escopoNaUnha = app => app.json(`(() => {
   const ed = APP_STATE.config.concursoFoco && EDITAIS[APP_STATE.config.concursoFoco];
   const discs = ed ? new Set(Object.keys(ed.itensPorDisciplina)) : null;
-  return QUESTOES.filter(q => questaoLiberada(q) && (!discs || discs.has(q.disciplina))).length;
+  /* Isolamento por origem: trilha com \`concursos\` só vê essas origens, e
+     elas ficam fora das demais trilhas. */
+  const exclusivos = new Set(Object.values(EDITAIS).flatMap(e => e.concursos || []));
+  const origemOk = q => !ed || (ed.concursos ? ed.concursos.includes(q.concurso) : !exclusivos.has(q.concurso));
+  return QUESTOES.filter(q => questaoLiberada(q) && (!discs || discs.has(q.disciplina)) && origemOk(q)).length;
 })()`);
 
 test("o escopo em cache é igual ao filtro refeito na unha", () => {
@@ -119,4 +123,48 @@ test("reTermo reaproveita a expressão sem vazar lastIndex", () => {
     return r;
   })()`);
   assert.deepEqual(testes, [true, true, true, true, true], "test() com \"g\" alternou por lastIndex retido");
+});
+
+/* Trilha PM-BA (FCC/IBFC, múltipla escolha). Divide nomes de disciplina com
+   a PC-AL — Português, Direito Penal, Constitucional... —, e só o recorte
+   por disciplina misturaria as duas bancas. */
+test("PM-BA e PC-AL não trocam questões, mesmo nas disciplinas em comum", () => {
+  const app = criarApp();
+  app.rodar(`APP_STATE.config.plano = "completo";`);
+
+  app.rodar(`APP_STATE.config.concursoFoco = "PMBA";`);
+  const naPmba = app.json("questoesDoEscopo().map(q => q.concurso)");
+  assert.ok(naPmba.length > 0, "a trilha PM-BA precisa ter questões");
+  assert.deepEqual([...new Set(naPmba)], ["PMBA"], "a PM-BA só pode ver questões de origem PMBA");
+  assert.equal(app.json("questoesDoEscopo().every(q => q.tipo === 'ME')"), true, "a PM-BA é só múltipla escolha");
+
+  for (const outra of ["PCAL", "SESAUAL_FISIO"]) {
+    app.rodar(`APP_STATE.config.concursoFoco = ${JSON.stringify(outra)};`);
+    assert.equal(app.json("questoesDoEscopo().filter(q => q.concurso === 'PMBA').length"), 0,
+      `questão da PM-BA vazou para ${outra}`);
+  }
+});
+
+test("trilhasDaQuestao respeita o isolamento", () => {
+  const app = criarApp();
+  const pm = app.json("trilhasDaQuestao(QUESTOES.find(q => q.concurso === 'PMBA')).map(e => e.id)");
+  assert.deepEqual(pm, ["PMBA"]);
+  const pc = app.json("trilhasDaQuestao(QUESTOES.find(q => q.concurso !== 'PMBA' && q.disciplina === 'Direito Penal')).map(e => e.id)");
+  assert.ok(!pc.includes("PMBA"), "questão CEBRASPE de Direito Penal não pode cair na PM-BA");
+});
+
+test("o formato padrão acompanha a trilha", () => {
+  const app = criarApp();
+  app.rodar(`APP_STATE.config.concursoFoco = "PMBA";`);
+  assert.equal(app.json("formatoPadrao()"), "ME");
+  app.rodar(`APP_STATE.config.concursoFoco = "PCAL";`);
+  assert.equal(app.json("formatoPadrao()"), "CE");
+  app.rodar(`APP_STATE.config.concursoFoco = null;`);
+  assert.equal(app.json("formatoPadrao()"), "CE");
+});
+
+test("a projeção de corte da CEBRASPE não é aplicada à PM-BA", () => {
+  const app = criarApp();
+  app.rodar(`APP_STATE.config.concursoFoco = "PMBA";`);
+  assert.equal(app.json("projecaoCorte()"), null);
 });

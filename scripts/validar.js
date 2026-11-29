@@ -421,6 +421,13 @@ function validar({ quieto = false } = {}) {
   }
   const idsVigencia = new Set(VIGENCIA_STATUS.map(v => v.id));
   const cargosConhecidos = new Set(Object.values(EDITAIS).flatMap(e => e.cargos));
+  const exclusivos = new Set(Object.values(EDITAIS).flatMap(e => e.concursos || []));
+  /* Trilha de múltipla escolha só pode receber questão ME da própria origem:
+     um item C/E ali não teria como ser exibido no formato da banca. */
+  for (const ed of Object.values(EDITAIS)) {
+    if (!ed.concursos) continue;
+    if (ed.formato && !["CE", "ME"].includes(ed.formato)) erros.push(`EDITAIS.${ed.id}: formato "${ed.formato}" inválido (CE ou ME)`);
+  }
   const vistosId = new Map();
   const vistosEnunciado = new Map();
 
@@ -482,6 +489,10 @@ function validar({ quieto = false } = {}) {
          divididos entre as duas. O cargo deve ser a união. */
       for (const trilha of Object.values(EDITAIS)) {
         if (!(q.disciplina in trilha.itensPorDisciplina)) continue;
+        /* Mesmo isolamento de questaoNaTrilha() em js/engine.js: a trilha
+           que declara `concursos` só enxerga essas origens, e essas origens
+           não entram nas outras trilhas. */
+        if (trilha.concursos ? !trilha.concursos.includes(q.concurso) : exclusivos.has(q.concurso)) continue;
         if (!trilha.cargos.some(c => q.cargo.includes(c))) {
           erros.push(`${onde}: "${q.disciplina}" consta do edital ${trilha.curto || trilha.id}, mas nenhum cargo dessa trilha está em q.cargo — a questão fica invisível para ela`);
         }
@@ -999,6 +1010,16 @@ function validar({ quieto = false } = {}) {
     const itensEdital = trilha.itensPorDisciplina;
     const rotulo = trilha.curto || trilha.id;
 
+    /* Contagem dentro do escopo da trilha, com o mesmo isolamento por
+       origem do app: as 110 questões de Atualidades da PC-AL não contam
+       para a PM-BA, e vice-versa. */
+    const naTrilha = new Map();
+    for (const q of QUESTOES) {
+      if (!(q.disciplina in itensEdital)) continue;
+      if (trilha.concursos ? !trilha.concursos.includes(q.concurso) : exclusivos.has(q.concurso)) continue;
+      naTrilha.set(q.disciplina, (naTrilha.get(q.disciplina) || 0) + 1);
+    }
+    const discNoBanco = naTrilha;
     const semQuestao = Object.keys(itensEdital).filter(d => !discNoBanco.has(d));
     if (semQuestao.length) {
       avisos.push(`[${rotulo}] ${semQuestao.length} disciplina(s) do edital sem nenhuma questão no banco: ${semQuestao.join(", ")}.`);

@@ -1125,7 +1125,7 @@ function renderDashboard() {
    FORMATO_PADRAO ("CE"). O pedido foi explícito: o banco abre em CERTO ou
    Errado e só troca por ação do usuário — múltipla escolha nunca é o
    estado de partida. */
-let bancoFiltros = { formato: FORMATO_PADRAO };
+let bancoFiltros = {};
 /* Modo de visualização do Banco: "scroll" (lista, padrão) ou "unica"
    (uma questão por vez, card ampliado). Persistido para lembrar a
    preferência entre sessões. */
@@ -1182,7 +1182,7 @@ function chaveCacheBanco() {
 function listaBancoAtual() {
   const chave = chaveCacheBanco();
   if (!bancoListaCache || bancoListaCache.chave !== chave) {
-    bancoListaCache = { chave, lista: embaralhar(filtrarQuestoes(bancoFiltros)) };
+    bancoListaCache = { chave, lista: embaralhar(filtrarQuestoes({ ...bancoFiltros, formato: bancoFiltros.formato || formatoPadrao() })) };
   }
   return bancoListaCache.lista;
 }
@@ -1334,8 +1334,10 @@ async function trocarTrilha(id) {
   bancoPagina = 0;
   /* Simulado e Modo Prova guardam filtros de disciplina que podem não existir
      na trilha nova — ficariam escondendo tudo em silêncio, como os do Banco. */
-  simFiltros = { formato: simFiltros.formato || FORMATO_PADRAO };
-  pvFiltros = { formato: pvFiltros.formato || FORMATO_PADRAO };
+  /* O formato volta ao padrão da trilha nova: quem sai da PC-AL (C/E) para
+     a PM-BA (só múltipla escolha) ficaria com tudo filtrado. */
+  simFiltros = {};
+  pvFiltros = {};
   /* O Raio-X guarda a disciplina escolhida no gráfico de frequência, que
      pode não existir na tabela de inteligência da trilha nova. */
   raioxDisc = inteligenciaDoFoco().frequenciaTemas[0].disciplina;
@@ -1378,7 +1380,7 @@ function renderBanco() {
            é a diferença mais visível que o painel pode produzir — some com
            99% do acervo —, então o estado sobe para o resumo em vez de
            ficar escondido junto com o controle. */""}
-      ${(bancoFiltros.formato || FORMATO_PADRAO) !== FORMATO_PADRAO
+      ${(bancoFiltros.formato || formatoPadrao()) !== formatoPadrao()
         ? `<span class="tag warn">múltipla escolha</span>` : ""}
       ${nAtivos ? `<span class="tag accent">${nAtivos} ativo${nAtivos > 1 ? "s" : ""}</span>
         <button type="button" class="btn ghost small" style="margin-left:auto"
@@ -1424,7 +1426,7 @@ function renderBanco() {
    `escopo` é o conjunto de filtros da tela, usado só para contar — a
    contagem respeita o escopo da trilha e o "ver banco completo". */
 function formatoToggleHtml(estado, escopo, onSet) {
-  const atual = estado.formato || FORMATO_PADRAO;
+  const atual = estado.formato || formatoPadrao();
   const contar = id => filtrarQuestoes({ ...escopo, formato: id }).length;
   return `<div class="f formato-f">
     <span class="formato-lbl">Formato da questão</span>
@@ -1442,7 +1444,7 @@ function formatoToggleHtml(estado, escopo, onSet) {
 }
 
 function setFormatoBanco(id) {
-  if ((bancoFiltros.formato || FORMATO_PADRAO) === id) return;
+  if ((bancoFiltros.formato || formatoPadrao()) === id) return;
   bancoFiltros = { ...bancoFiltros, formato: id };
   bancoListaCache = null;
   bancoIndice = 0;
@@ -1549,7 +1551,7 @@ function limparFiltrosBanco() {
      modo de prova em que o candidato está treinando — zerá-lo junto
      jogaria quem escolheu múltipla escolha de volta para C/E sem aviso,
      que é o mesmo tipo de mudança silenciosa que o botão deveria evitar. */
-  bancoFiltros = { formato: bancoFiltros.formato || FORMATO_PADRAO };
+  bancoFiltros = { formato: bancoFiltros.formato || formatoPadrao() };
   /* Zera o cache explicitamente: se os filtros JÁ estavam vazios, a chave não
      muda e o clique não teria efeito nenhum — nem visual, nem de ordem. */
   bancoListaCache = null;
@@ -1961,10 +1963,22 @@ function dicaConfiancaHtml(nivel) {
    numa faixa perdedora custa pontos mesmo quando dá certo. */
 function notaCalibracaoHtml(conf, branco, correta) {
   if (!conf) {
+    /* O argumento para marcar a confiança é a conta do branco, que não
+       existe sem desconto por erro. */
+    if (editalDoFoco()?.descontoPorErro === false) return "";
     return `<div class="calib-nota hint">Você não marcou a confiança nesta. Marcar leva um clique e é o que me permite dizer, com o seu histórico, quando vale deixar em branco.</div>`;
   }
   const rotulo = CONFIANCA_ROTULOS[conf];
   const f = orientacaoBranco().porNivel[conf];
+  /* Sem desconto por erro (PM-BA), a conta do branco não existe: qualquer
+     palpite vale mais que zero. Fica só o alerta de excesso de confiança. */
+  if (editalDoFoco()?.descontoPorErro === false) {
+    if (branco) return `<div class="calib-nota warn">Nesta banca errar não desconta: deixar em branco só perde ponto. Na prova, marque sempre — elimine o que puder e escolha entre as que sobrarem.</div>`;
+    if (!correta && conf === 3) {
+      return `<div class="calib-nota bad">Atenção: você errou algo que marcou como <b>certeza</b>. Não é falta de conteúdo, é excesso de confiança. Vale reler a resolução com atenção redobrada.</div>`;
+    }
+    return "";
+  }
   if (branco) {
     return conf === 3
       ? `<div class="calib-nota warn">Você deixou em branco algo que marcou como <b>${rotulo}</b>. Se a confiança se confirma no seu histórico, aqui você deixou ponto na mesa.</div>`
@@ -2067,8 +2081,13 @@ async function responder(qid, resposta) {
   const ultimaH = (APP_STATE.respostas[qid] || []).slice(-1)[0];
   const xpGanho = ultimaH ? detalharXP({ qids: [qid], desde: ultimaH.data || 0 }).total : 0;
   const xpTxt = ` No treino: +${xpGanho} XP.`;
-  const efeito = (branco ? "Na prova, branco vale 0: não soma nem desconta."
+  /* Na PM-BA (FCC/IBFC) errar não desconta: o "−1 ponto" da CEBRASPE
+     ensinaria a deixar em branco numa prova em que o branco só perde. */
+  const semDesconto = editalDoFoco()?.descontoPorErro === false;
+  const efeito = (branco
+      ? (semDesconto ? "Na prova, branco vale 0 — e como errar não desconta, chutar nunca é pior que deixar em branco." : "Na prova, branco vale 0: não soma nem desconta.")
     : res.correta ? `Você marcou ${marcou}. Na prova: +1 ponto.`
+    : semDesconto ? `Você marcou ${marcou}. Na prova: 0 ponto (errar não desconta nesta banca).`
     : `Você marcou ${marcou}. Na prova: −1 ponto (anula um acerto).`) + xpTxt;
 
   /* O acerto/erro aparece na hora; só a explicação espera, porque
@@ -2186,7 +2205,7 @@ function renderSimulado() {
 /* Filtros do Simulado (concurso/disciplina) — persistem entre renders,
    mesmo padrão de bancoFiltros; sem isto, marcar uma caixa no dropdown
    fecharia o próprio dropdown a cada re-render. */
-let simFiltros = { formato: FORMATO_PADRAO };
+let simFiltros = {};
 function toggleFiltroSimMulti(campo, valor) {
   const atual = simFiltros[campo];
   const lista = Array.isArray(atual) ? atual : (valorFiltroAtivo(atual) ? [atual] : []);
@@ -2201,7 +2220,7 @@ async function iniciarSimulado() {
      combina() trata array vazio/undefined como "sem restrição", então não
      há necessidade de normalizar para null aqui — []/undefined têm o
      mesmo efeito. */
-  const filtros = { concurso: simFiltros.concurso, disciplina: simFiltros.disciplina, formato: simFiltros.formato || FORMATO_PADRAO };
+  const filtros = { concurso: simFiltros.concurso, disciplina: simFiltros.disciplina, formato: simFiltros.formato || formatoPadrao() };
   let questoes;
   if (modo === "revisao") {
     questoes = embaralhar(questoesDevidas()).slice(0, n);
@@ -2391,7 +2410,7 @@ function renderProva() {
 }
 /* Filtro de disciplina do Modo Prova — persiste entre renders, mesmo
    padrão de bancoFiltros/simFiltros. */
-let pvFiltros = { formato: FORMATO_PADRAO };
+let pvFiltros = {};
 function toggleFiltroProvaMulti(campo, valor) {
   const atual = pvFiltros[campo];
   const lista = Array.isArray(atual) ? atual : (valorFiltroAtivo(atual) ? [atual] : []);
@@ -2428,7 +2447,7 @@ async function iniciarProva() {
   } else {
     const n = +$("#pv-n").value;
     const tempoSel = $("#pv-tempo").value;
-    const filtros = { disciplina: pvFiltros.disciplina, formato: pvFiltros.formato || FORMATO_PADRAO };
+    const filtros = { disciplina: pvFiltros.disciplina, formato: pvFiltros.formato || formatoPadrao() };
     questoes = montarProva(n, filtros);
     if (!questoes.length) { await mostrarAlerta("Nenhuma questão encontrada com esses filtros."); return; }
     if (questoes.length < n) {
@@ -2832,7 +2851,7 @@ function renderRaioX() {
            </div>
          </div>`
       : `<div class="chart-scroll">${chartHBar(freqData)}</div>
-         <div style="font-size:12px;color:var(--muted)">${medido
+         <div style="font-size:12px;color:var(--muted)">${intel.notaFreq ? escapeHtml(intel.notaFreq) : medido
            ? `itens que cada tema teve no caderno <b>PC/AL 2021 (Agente)</b> — ${freq.itens2021} itens na disciplina, 120 na prova. Contagem, não estimativa.`
            : "peso derivado do conteúdo programático do edital — não há prova anterior deste concurso para medir"}</div>`}
   </div>
@@ -2846,9 +2865,9 @@ function renderRaioX() {
              <div class="big">📉</div>
              Sem prova anterior para comparar.
              <div style="font-size:12.5px;color:var(--muted);margin-top:8px;max-width:44ch;margin-inline:auto">
-               ${escapeHtml(ed ? ed.nome : "")} é primeira edição — o Edital nº 1 não tem certame anterior.
+               ${intel.semComparacao ? escapeHtml(intel.semComparacao) : `${escapeHtml(ed ? ed.nome : "")} é primeira edição — o Edital nº 1 não tem certame anterior.
                Traçar uma curva de anos passados aqui seria inventar dado.
-               A <b>Frequência de temas</b> acima usa o peso programático do edital, que é informação real.
+               A <b>Frequência de temas</b> acima usa o peso programático do edital, que é informação real.`}
              </div>
            </div>`}
     </div>
@@ -3191,7 +3210,7 @@ async function abrirEditorMetaDiaria() {
 /* Revisão agregada: manda ao Banco só os itens que o usuário errou, em
    todas as disciplinas — é o modo mais direto de atacar os erros. */
 function revisarErrosAgora() {
-  bancoFiltros = { formato: bancoFiltros.formato || FORMATO_PADRAO, somenteErradas: true };
+  bancoFiltros = { formato: bancoFiltros.formato || formatoPadrao(), somenteErradas: true };
   bancoIndice = 0;
   bancoPagina = 0;
   navigate("banco");
@@ -3278,7 +3297,7 @@ function abrirBlocoRetaFinal(id) {
   if (b.acao === "prova") { pvModelo = "oficial"; navigate("prova"); return; }
   if (b.acao === "erros") {
     /* `discs` restringe a revisão às disciplinas do bloco (revisão de 24 h). */
-    bancoFiltros = { formato: FORMATO_PADRAO, somenteErradas: true };
+    bancoFiltros = { formato: formatoPadrao(), somenteErradas: true };
     if (b.discs && b.discs.length) bancoFiltros.disciplina = b.discs.slice();
     bancoIndice = 0;
     bancoPagina = 0;
@@ -3286,7 +3305,7 @@ function abrirBlocoRetaFinal(id) {
     return;
   }
   /* Sem `formato` o Banco mistura itens ME enquanto o seletor mostra C/E. */
-  bancoFiltros = { formato: FORMATO_PADRAO, disciplina: b.disc };
+  bancoFiltros = { formato: formatoPadrao(), disciplina: b.disc };
   if (b.assuntos && b.assuntos.length) bancoFiltros.assunto = b.assuntos;
   bancoIndice = 0;
   bancoPagina = 0;
@@ -3691,7 +3710,7 @@ function setDesempFiltro(campo, valor) {
   if (campo === "sel") { const d = $("#ds-detalhe"); if (d) d.scrollIntoView({ behavior: "smooth", block: "start" }); }
 }
 function estudarAssunto(disciplina, assunto) {
-  bancoFiltros = { formato: bancoFiltros.formato || FORMATO_PADRAO, disciplina, assunto, somenteNaoRespondidas: true };
+  bancoFiltros = { formato: bancoFiltros.formato || formatoPadrao(), disciplina, assunto, somenteNaoRespondidas: true };
   bancoListaCache = null; bancoIndice = 0; bancoPagina = 0;
   bancoModoVisual = "unica";
   navigate("banco");

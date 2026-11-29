@@ -1276,6 +1276,88 @@ const INTELIGENCIA = {
         motivos: ["Sete licenças com prazos distintos e regras de remuneração", "Terreno natural de troca numérica"] },
     ],
   },
+
+  PMBA: {
+    /* O que dá para medir hoje: quantas questões FCC/IBFC o RadarDSO
+       seleciona para a carreira PM-BA, por tema (1.384 questões coletadas
+       em 29/11/2026). É contagem real, mas do acervo selecionado — não da
+       prova. Por isso `notaFreq` substitui a legenda padrão do Raio-X. */
+    notaFreq: "questões FCC/IBFC que o RadarDSO seleciona para a carreira PM-BA (1.384 coletadas em 29/11/2026) — contagem do acervo, não incidência medida em prova",
+    frequenciaTemas: [
+      { disciplina: "Língua Portuguesa", temas: [
+        { tema: "Morfologia (classes de palavras)", freq: 190 },
+        { tema: "Sintaxe da oração e do período", freq: 207 },
+        { tema: "Interpretação textual", freq: 100 },
+        { tema: "Semântica e estilística", freq: 22 },
+        { tema: "Fonologia e acentuação", freq: 13 },
+        { tema: "Ortografia", freq: 8 },
+      ]},
+      { disciplina: "Matemática", temas: [
+        { tema: "Aritmética e matemática básica", freq: 64 },
+        { tema: "Álgebra", freq: 33 },
+        { tema: "Geometria", freq: 7 },
+        { tema: "Trigonometria", freq: 1 },
+      ]},
+      { disciplina: "História do Brasil", temas: [
+        { tema: "História do Brasil (geral)", freq: 44 },
+      ]},
+      { disciplina: "Geografia do Brasil", temas: [
+        { tema: "Geografia regional (estados)", freq: 14 },
+        { tema: "Geografia do Brasil", freq: 5 },
+      ]},
+      { disciplina: "Atualidades", temas: [
+        { tema: "Atualidades internacionais", freq: 5 },
+      ]},
+      { disciplina: "Informática", temas: [
+        { tema: "Planilhas eletrônicas", freq: 10 },
+        { tema: "Sistemas operacionais", freq: 7 },
+        { tema: "Internet e navegadores", freq: 7 },
+        { tema: "Editores de texto", freq: 5 },
+        { tema: "Redes, correio e apresentações", freq: 5 },
+      ]},
+      { disciplina: "Direito Constitucional", temas: [
+        { tema: "Direitos e garantias fundamentais", freq: 106 },
+        { tema: "Organização do Estado", freq: 42 },
+        { tema: "Princípios fundamentais", freq: 30 },
+        { tema: "Defesa do Estado e segurança pública", freq: 24 },
+      ]},
+      { disciplina: "Direito Administrativo", temas: [
+        { tema: "Poderes da Administração", freq: 33 },
+        { tema: "Organização da Administração Pública", freq: 32 },
+        { tema: "Agentes públicos", freq: 23 },
+        { tema: "Princípios da Administração Pública", freq: 13 },
+      ]},
+      { disciplina: "Igualdade Racial e de Gênero", temas: [
+        { tema: "Lei Maria da Penha (Lei 11.340/2006)", freq: 20 },
+        { tema: "Crimes de preconceito de raça ou cor (Lei 7.716/1989)", freq: 13 },
+        { tema: "Crimes de tortura (Lei 9.455/1997)", freq: 13 },
+        { tema: "Estatuto da Igualdade Racial (Lei 12.288/2010)", freq: 5 },
+      ]},
+      { disciplina: "Direito Penal Militar", temas: [
+        { tema: "Crimes militares em tempo de paz", freq: 14 },
+      ]},
+      { disciplina: "Direito Penal", temas: [
+        { tema: "Teoria geral do crime", freq: 133 },
+        { tema: "Crimes contra o patrimônio", freq: 37 },
+        { tema: "Crimes contra a pessoa", freq: 13 },
+        { tema: "Crimes contra a dignidade sexual", freq: 8 },
+        { tema: "Crimes contra a Administração Pública", freq: 7 },
+      ]},
+      { disciplina: "Direitos Humanos", temas: [
+        { tema: "Sistema global (DUDH e convenções)", freq: 42 },
+        { tema: "Grupos vulneráveis — proteção à mulher", freq: 17 },
+        { tema: "Sistema interamericano (Pacto de São José)", freq: 12 },
+      ]},
+    ],
+    /* Sem série histórica medida ainda: os cadernos de 2020 (IBFC) e 2023
+       (FCC) não foram contados item a item. */
+    timeline: null,
+    semComparacao: "Os cadernos da IBFC (2020) e da FCC (2023) ainda não foram contados item a item, então não há comparação medida entre os dois concursos. Desenhar uma tendência sem essa contagem seria inventar dado.",
+    /* Nenhuma predição: o app não publica predição sem contagem em prova
+       real ou declaração de estreia, e a PM-BA ainda não tem nenhuma das
+       duas. */
+    predicoes: [],
+  },
 };
 
 /* ---------------- ESTRATÉGIAS (Módulo 10) ----------------
@@ -1936,6 +2018,68 @@ const EDITAIS = {
       p2: ["Fisioterapia"],
     },
   },
+
+  PMBA: {
+    id: "PMBA",
+    nome: "Soldado — PM-BA",
+    curto: "PM-BA",
+    fonte: "Edital SAEB/02/2022 (Soldado PM-BA e CBM-BA, Fundação Carlos Chagas), prova de 22/01/2023. O edital do próximo concurso ainda não saiu: esta trilha usa a estrutura do último e deve ser revista quando ele for publicado.",
+    cargos: ["Soldado PM-BA"],
+    /* Sem data: o edital novo não saiu. O aluno pode marcar uma no Plano. */
+    dataProva: null,
+    duracaoMin: 270,
+    /* Banca FCC/IBFC: múltipla escolha de 5 alternativas, sem desconto por
+       erro. `formato` faz o Banco, o Simulado e o Modo Prova abrirem em A–E,
+       e `concursos` isola a trilha (ver questaoNaTrilha em js/engine.js):
+       ela só vê as questões `concurso: "PMBA"`, e essas não aparecem na
+       PC-AL nem na SESAU. */
+    formato: "ME",
+    concursos: ["PMBA"],
+    /* Edital 2022, item 9.3: cada questão vale 1,25 ponto e não há desconto
+       por erro. Sem isso, as telas repetiriam a regra da CEBRASPE (o erro
+       anula um acerto) e ensinariam a deixar em branco. */
+    descontoPorErro: false,
+    /* Edital 2022, itens 9.3 e 9.4: 50 questões de Conhecimentos Gerais e
+       30 de Específicos, 1,25 ponto cada, habilitado quem somar 60 pontos
+       (48 acertos). Não há mínimo por bloco. `corte` existe para o caderno
+       do Modo Prova e para o validador; a projeção de aprovação fica
+       desligada nesta trilha (o modelo do app é o da CEBRASPE, com erro
+       anulando acerto). */
+    corte: {
+      p1: { itens: 50 },
+      p2: { itens: 30 },
+      total: { itens: 80, pontos: 60, acertos: 48 },
+    },
+    /* ESTIMATIVA. O edital diz só 50 + 30 e lista as disciplinas de cada
+       bloco, sem quantidade por disciplina. A divisão abaixo vem da ordem
+       das questões no gabarito extraoficial da prova de 22/01/2023
+       (Estratégia), lida por assunto — não é contagem oficial. História e
+       Geografia vieram juntas (16 questões) e foram divididas meio a meio.
+       Conferir no caderno aplicado ou no edital novo. */
+    itensPorDisciplina: {
+      /* Conhecimentos Gerais — 50 */
+      "Língua Portuguesa": 10,
+      "Matemática": 8,
+      "História do Brasil": 8,
+      "Geografia do Brasil": 8,
+      "Atualidades": 8,
+      "Informática": 8,
+      /* Conhecimentos Específicos — 30 */
+      "Direito Constitucional": 6,
+      "Direito Administrativo": 6,
+      "Igualdade Racial e de Gênero": 6,
+      "Direito Penal Militar": 5,
+      "Direito Penal": 4,
+      "Direitos Humanos": 3,
+    },
+    blocos: {
+      p1: ["Língua Portuguesa", "Matemática", "História do Brasil",
+           "Geografia do Brasil", "Atualidades", "Informática"],
+      p2: ["Direito Constitucional", "Direito Administrativo",
+           "Igualdade Racial e de Gênero", "Direito Penal Militar",
+           "Direito Penal", "Direitos Humanos"],
+    },
+  },
 };
 
 /* Mantido por compatibilidade: `EDITAL_PCAL2026` era a constante única
@@ -1971,4 +2115,8 @@ const DISCIPLINAS_JURIDICAS = [
      conferir o protocolo clínico, não o artigo. */
   "Legislação Aplicada ao SUS",
   "Legislação Estadual (AL)",
+  /* Trilha PM-BA: Penal Militar (CPM) e Igualdade Racial e de Gênero
+     (Leis 7.716, 9.455, 11.340 e 12.288) são norma. */
+  "Direito Penal Militar",
+  "Igualdade Racial e de Gênero",
 ];
