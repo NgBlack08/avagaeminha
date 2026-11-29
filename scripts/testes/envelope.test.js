@@ -11,6 +11,45 @@ for (const arquivo of ["envelope-conteudo.js","envelope.js"]) {
 const casos = vm.runInContext("ENVELOPE_CASOS", ctx);
 const semana = 7 * 86400000;
 
+test("resumo preserva provas parciais, etapa atual e distingue erro de branco", () => {
+  const resumir = e => {
+    ctx.sessaoTeste = e;
+    ctx.mapaPilotoResumo = () => ({});
+    return vm.runInContext('EnvelopeAtlas.prototype.resumoMapa.call({base:"teste",visual:"mapa",ler: chave => chave === "teste" ? sessaoTeste : null})',ctx);
+  };
+  const e = ctx.criarEnvelopeAtlas("piloto", () => 0);
+  e.estudoMapa = true;
+  for (let i = 0; i < 3; i++) {
+    ctx.responderEnvelope(e,"B",null,100);
+    ctx.avancarEnvelope(e,200);
+  }
+  assert.equal(resumir(e).percursos[0].resultados.length,0);
+  e.fase = "item";
+  ctx.responderEnvelope(e,"B",null,e.abre);
+  const parcial = resumir(e).percursos[0];
+  assert.equal(parcial.resultados.length,1);
+  assert.equal(parcial.resultados[0].liquida,0);
+  assert.equal(parcial.passoAtual.tipo,"prova");
+  assert.equal(parcial.pos,4);
+  assert.equal(parcial.abre,e.abre);
+  e.respostas[3].resposta = casos[e.roteiro[3].hab].prova.gabarito === "C" ? "E" : "C";
+  assert.equal(resumir(e).percursos[0].resultados[0].liquida,-1);
+});
+
+test("Cais Norte corrige a fonte policial em D7 e mantém o caderno neutro separado", () => {
+  const e = ctx.criarEnvelopeAtlas("demo");
+  e.missao = "cais";
+  const h = ctx.habilidadeEnvelope(e,e.guiada);
+  assert.notEqual(h,casos[e.guiada]);
+  assert.ok(ctx.responderEnvelope(e,h.treino.gabarito,h.treino.evidencia,10));
+  ctx.avancarEnvelope(e,20);
+  e.fase = "item";
+  assert.equal(ctx.responderEnvelope(e,"E",2,e.abre - 1),false);
+  assert.ok(ctx.responderEnvelope(e,"E",2,e.abre));
+  assert.equal(ctx.reciboEnvelope(e)[0].sustentou,true);
+  assert.equal(ctx.habilidadeEnvelope({},e.guiada),casos[e.guiada]);
+});
+
 test("demonstração reserva o segundo contexto por sete dias e separa evidência de acerto", () => {
   const e = ctx.criarEnvelopeAtlas("demo");
   assert.equal(e.roteiro.length, 2);

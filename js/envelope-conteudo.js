@@ -79,3 +79,33 @@ const ENVELOPE_CASOS = {
     acao: "Escreva os dois acontecimentos em uma linha, do mais antigo ao mais recente. Marque no texto a expressão que justifica a ordem e compare sua linha com o item.",
   },
 };
+
+/* Caso ficcional da missão opcional. No D7, apresentar apenas frases e item
+   antes da resposta. A correção julga a suficiência do documento. */
+const MISSAO_CAIS = {
+  nome: "O arquivo do Cais Norte",
+  guia: "Localize a expressão de quantidade no documento. A que grupo ela se refere?",
+  treino: {
+    frases: [
+      "O manifesto de terça-feira lista as cargas recebidas no Cais Norte, agrupadas por remessa.",
+      "Em cada remessa, o conferente anotou atraso na entrega de pelo menos uma carga.",
+      "A via do arquivo leva a assinatura do conferente do turno da tarde.",
+    ],
+    item: "O manifesto permite registrar que todas as cargas de terça-feira chegaram com atraso.",
+    gabarito: "E",
+    evidencia: 1,
+    explicacao: "Uma remessa com duas cargas, uma atrasada e outra pontual, é compatível com a anotação. Por isso, o manifesto não sustenta a conclusão sobre todas as cargas.",
+  },
+  prova: {
+    frases: [
+      "O relatório final examina três ordens de retenção de mercadorias no Cais Norte.",
+      "Uma cópia assinada do relatório integra o volume de documentos do porto.",
+      "Segundo o relatório, cada ordem partiu de um dos três investigados conhecidos pelos apelidos Leme, Serra e Rei do Crime.",
+    ],
+    item: "Com base no relatório, cabe confirmar a imputação de que o Rei do Crime mandou reter mercadorias em pelo menos uma ocasião.",
+    gabarito: "E",
+    evidencia: 2,
+    explicacao: "As três ordens poderiam ter partido de Leme. O relatório também admite uma distribuição com participação do Rei do Crime. Portanto, esse documento é insuficiente para confirmar a imputação.",
+  },
+  acao: "Liste as ordens em uma coluna. Ao lado de cada uma, escreva um nome compatível com o relatório. Confira se a imputação vale em toda distribuição permitida.",
+};

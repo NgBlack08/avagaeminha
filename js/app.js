@@ -3768,7 +3768,7 @@ function renderDesempenho() {
   const objetivoMedalha = pend
       ? `<p class="ds-motivo">Primeira etapa cumprida em <b>${escapeHtml(pend.assunto)}</b>: ${pend.a1} de 10 inéditas em ${dsData(pend.d1)}. O teste de retenção abre em ${dsData(pend.abre)} e fecha em ${dsData(pend.fecha)}: acerte 4 das 5 primeiras inéditas do assunto nessa janela${pend.feitas ? ` (até agora: ${pend.acertos} de ${pend.feitas})` : ""}.</p>`
       : meta ? `<p class="ds-motivo">Próxima medalha em <b>${escapeHtml(meta.assunto)}</b> · ${escapeHtml(meta.disciplina)}.</p>`
-      : `<button type="button" class="btn small" onclick="abrirEnvelopeAtlasDoDesempenho()">Abrir Envelope Atlas</button>`;
+      : `<button type="button" class="btn small" onclick="abrirEnvelopeAtlasDoDesempenho()">Abrir missões do Atlas</button>`;
 
   MAIN().innerHTML = topbar("Desempenho",
     "Só questões inéditas medem aprendizado. Repetições aparecem separadas: acertar de novo a mesma questão em poucos dias mede memória do item, não domínio do assunto.") +
@@ -3820,7 +3820,7 @@ function renderDesempenho() {
         <p class="hint">Inédita conta na primeira decisão confirmada. Confirmar em branco vale ${R.branco} XP, a média entre acerto e erro no C/E. O bônus de revisão vale uma vez por item. Total geral: <b>${xpTotal.toLocaleString("pt-BR")} XP</b> · ${escapeHtml(nivel.nome)}.</p>
       </article>
       <article class="card" id="ds-medalha" tabindex="-1">
-        <h3>${ultimaMed || meta ? "Medalha · retenção" : "Envelope Atlas"}</h3>
+        <h3>${ultimaMed || meta ? "Medalha · retenção" : "Missões do Atlas"}</h3>
         ${historicoMedalha}
         ${objetivoMedalha}
         ${meta ? `<p class="hint">São 15 questões do mesmo assunto com IDs e enunciados distintos. Na primeira tentativa, acerte pelo menos 8 de 10 em até 3 dias. Entre 7 e 14 dias depois, acerte pelo menos 4 das 5 primeiras inéditas dessa janela.</p>` : ""}

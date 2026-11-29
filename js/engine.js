@@ -2495,7 +2495,7 @@ function listaAssuntos(disciplina, { todoOBanco } = {}) {
 }
 
 function resetarDados() {
-  if (typeof chaveEnvelopeAtlas === "function") localStorage.removeItem(chaveEnvelopeAtlas());
+  if (typeof limparPercursosAtlas === "function") limparPercursosAtlas();
   APP_STATE.respostas = {}; APP_STATE.srs = {}; APP_STATE.sessoes = [];
   if (MODO === "cloud" && CURRENT_USER) {
     /* Descarta o que ainda não subiu: sem isso, a fila drenaria depois

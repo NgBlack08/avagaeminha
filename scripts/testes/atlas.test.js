@@ -177,7 +177,7 @@ test("Desempenho: troca a meta pelo Envelope Atlas e foca o widget após navegar
   assert.match(main.innerHTML, /Próxima medalha/);
   app.rodar('APP_STATE.config.plano = "gratuito"; renderDesempenho()');
   assert.doesNotMatch(main.innerHTML, /Próxima medalha|15 questões do mesmo assunto/);
-  assert.match(main.innerHTML, /onclick="abrirEnvelopeAtlasDoDesempenho\(\)">Abrir Envelope Atlas/);
+  assert.match(main.innerHTML, /onclick="abrirEnvelopeAtlasDoDesempenho\(\)">Abrir missões do Atlas/);
   const chamadas = [];
   const widget = { focus: () => chamadas.push("foco"), scrollIntoView: () => chamadas.push("rolagem") };
   app.ctx.navigate = async view => { await Promise.resolve(); chamadas.push(view); };
