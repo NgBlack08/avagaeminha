@@ -103,6 +103,8 @@ test("disciplina que exibe 80% fica em DOMINA, não em melhorar", () => {
   assert.ok(dc, "Direito Constitucional foi classificada");
   assert.equal(Math.round(dc.taxaSuave * 100), 80, "fixture na borda: exibe 80%");
   assert.ok(dc.taxaSuave < 0.8, "fixture na borda: decimal abaixo de 0,8");
+  assert.equal(app.json("planoEstudoDirigido().progresso.dominadas"), 1,
+    "o Plano também classifica pelo percentual suavizado e arredondado");
 
   assert.ok(r.dominadas.some(d => d.disciplina === "Direito Constitucional"),
     'exibindo 80%, a disciplina tem de aparecer em "Domina (≥80%)" — ' +
@@ -144,6 +146,73 @@ test("as faixas cobrem todas as disciplinas do escopo, sem sobra nem falta", () 
   const discs = new Set(app.json("questoesDoEscopo().map(q => q.disciplina)")).size;
   assert.equal(soma, discs);
   /* E cada faixa respeita o seu próprio critério de amostra. */
-  assert.ok(r.emAferricao.every(d => { const n = d.acertos + d.erros; return n > 0 && n < 4; }));
+  assert.ok(r.emAferricao.every(d => d.n < 4 || d.topicos < 2));
   assert.ok(r.naoIniciadas.every(d => d.acertos + d.erros === 0));
+});
+
+/* Dois assuntos na mesma disciplina e um terceiro em outra. Sempre há
+   uma questão nova para as duas disciplinas aparecerem no Plano. */
+function comEscopoPequeno() {
+  const app = criarApp();
+  app.rodar(`
+    const amostra = QUESTOES.slice(0, 8).map((q, i) => ({ ...q,
+      id: "teste-" + i, disciplina: i < 6 ? "D1" : "D2",
+      assunto: i < 4 ? "A" : i < 6 ? "B" : "C" }));
+    questoesDoEscopo = () => amostra;
+    APP_STATE.config.dataProva = "2099-12-31";
+  `);
+  return app;
+}
+
+test("Radar e Plano exigem quatro primeiras tentativas julgadas e dois assuntos", () => {
+  const app = comEscopoPequeno();
+  const radar = () => app.json("radarAprovacao()");
+  const plano = () => app.json("planoEstudoDirigido()");
+  const d1 = () => plano().foco.find(d => d.disciplina === "D1");
+  assert.equal(radar().score, null);
+  assert.equal(d1().statusId, "naoIniciada");
+  app.rodar(`
+    const registrar = i => APP_STATE.respostas[amostra[i].id] = [{ correta: true, data: 1 }];
+    [0, 1, 4].forEach(registrar);
+  `);
+  assert.equal(radar().taxa, null, "três IDs em dois assuntos");
+  app.rodar('delete APP_STATE.respostas["teste-4"]; [2, 3].forEach(registrar)');
+  assert.equal(radar().score, null, "quatro IDs em um único assunto");
+  assert.equal(d1().statusId, "aferindo");
+  assert.equal(d1().taxa, null);
+  assert.equal(plano().progresso.dominadas, 0);
+  app.rodar('delete APP_STATE.respostas["teste-3"]; registrar(6)');
+  assert.equal(radar().taxa, 1, "o total pode atingir o piso antes das disciplinas");
+  assert.equal(radar().emAferricao.length, 2);
+  app.rodar("registrar(4)");
+  assert.equal(radar().dominadas[0].n, 4);
+  assert.equal(d1().statusId, "dominada");
+  assert.equal(plano().progresso.dominadas, 1);
+});
+
+test("revisões, brancos e ordem de importação preservam o diagnóstico e as pendências", () => {
+  const app = comEscopoPequeno();
+  app.rodar(`
+    const erro = { correta: false, confianca: 3, data: 10 };
+    const acerto = { correta: true, confianca: 3, data: 20 };
+    for (const i of [0, 1, 2, 4]) APP_STATE.respostas[amostra[i].id] = [erro];
+    APP_STATE.respostas["teste-3"] = [{ ...erro, branco: true }];
+  `);
+  const antes = app.json("radarAprovacao()");
+  app.rodar(`
+    APP_STATE.respostas["teste-0"] = [acerto, erro, acerto];
+    APP_STATE.respostas["teste-1"].push(...Array(20).fill(acerto));
+    APP_STATE.respostas["teste-3"].push(acerto);
+  `);
+  const historico = app.json("APP_STATE.respostas");
+  const depois = app.json("radarAprovacao()");
+  for (const chave of ["score", "taxa", "calibracao", "cobertura", "n", "topicos"])
+    assert.equal(depois[chave], antes[chave], chave);
+  assert.equal(depois.n, 4);
+  assert.equal(depois.calibracao, 0);
+  const plano = app.json("planoEstudoDirigido()");
+  assert.equal(plano.foco.find(d => d.disciplina === "D1").statusId, "risco");
+  assert.equal(plano.totalErros, 2, "os dois erros já corrigidos saíram da revisão");
+  assert.equal(plano.progresso.vistas, 5, "branco consome o item para cobertura do Plano");
+  assert.deepEqual(app.json("APP_STATE.respostas"), historico);
 });

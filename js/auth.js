@@ -150,8 +150,8 @@ function renderAuthScreen(erro) {
     <section class="al-painel" aria-labelledby="al-h">
       <div class="al-marca">Quest<span>Lab</span></div>
       <h1 id="al-h">Decifre o <u>padrão</u> da banca</h1>
-      <p class="al-lead">Treine com questões no estilo CEBRASPE e descubra como uma palavra pode mudar a resposta.</p>
-      <button type="button" class="al-atalho">Experimentar a lupa ↓</button>
+      <p class="al-lead">Encontre a pista no pergaminho. Depois, julgue outro caso no estilo CEBRASPE e descubra se o seu raciocínio se sustenta. Experimente sem conta.</p>
+      <button type="button" class="al-atalho">Experimentar o desafio ↓</button>
       <div class="al-form">
         <section class="auth-card" aria-label="Acesso à plataforma">
           ${erro ? `<div class="resultado bad" style="margin-bottom:12px">${escapeHtml(erro)}</div>` : ""}
@@ -202,13 +202,24 @@ function renderAuthScreen(erro) {
       <div class="al-prova">
         <p class="al-rubrica">Interpretação de texto</p>
         <h2 id="al-desafio"></h2>
-        <p class="al-instrucao"></p>
+        <p id="al-instrucao" class="al-instrucao"></p>
         <div class="al-experimento fechado">
-          <button type="button" class="al-abrir" aria-expanded="false"><span>Abrir pergaminho</span></button>
-          <p class="al-folha" hidden></p>
+          <button type="button" class="al-abrir" aria-controls="al-palavras" aria-describedby="al-desafio" aria-expanded="false"><span>Abrir pergaminho</span></button>
+          <div id="al-palavras" class="al-folha" role="group" aria-describedby="al-desafio al-instrucao" hidden></div>
           <div class="al-lente" aria-hidden="true"><div class="al-vidro"></div><svg class="al-anel" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" pathLength="1"/></svg></div>
         </div>
         <div id="al-pista" class="al-resposta" role="status" aria-atomic="true"></div>
+        <section class="al-item" aria-labelledby="al-item-titulo" hidden>
+          <h3 id="al-item-titulo">Julgue o novo item</h3>
+          <blockquote id="al-trecho" class="al-trecho"></blockquote>
+          <p id="al-afirmacao"></p>
+          <div class="al-escolhas" role="group" aria-label="Julgamento do item" aria-describedby="al-trecho al-afirmacao">
+            <button type="button" value="C">Certo</button>
+            <button type="button" value="E">Errado</button>
+          </div>
+          <p class="al-comentario" role="status" aria-atomic="true"></p>
+          <button type="button" class="al-cadastrar" hidden>Criar conta para continuar treinando</button>
+        </section>
         <div class="al-legenda">
           <button type="button" class="al-fechar" hidden>Fechar pergaminho</button>
           <button type="button" class="al-proximo">Outro enigma →</button></div>
@@ -233,11 +244,51 @@ function montarPranchaLogin() {
   const area = document.querySelector(".al-experimento");
   const folha = area.querySelector(".al-folha");
   const enigmas = [
-    ["O relatório permite afirmar que todos os pedidos foram aprovados?", "Após a análise dos documentos, a comissão informou que alguns pedidos receberam parecer favorável.", "alguns", "A aprovação de parte dos pedidos é suficiente para a frase ser verdadeira. O resultado dos demais continua em aberto."],
-    ["A vistoria já tem data confirmada?", "Em nota divulgada pela manhã, a equipe informou que a vistoria poderá ocorrer na sexta-feira.", "poderá", "O verbo indica possibilidade. Uma confirmação exigiria uma afirmação como “ocorrerá na sexta-feira”."],
-    ["O atendimento terminou ao meio-dia?", "A recepção permaneceu aberta durante a manhã e registrou chamados inclusive depois do meio-dia.", "depois", "A expressão situa novos chamados após o horário indicado na pergunta."],
-    ["A revisão garante a aprovação do projeto?", "O conselho informou que a revisão do projeto é necessária para que ele seja aprovado.", "necessária", "Uma condição necessária precisa ser cumprida. Isso deixa aberta a possibilidade de haver outras exigências."],
-    ["A regra vale para todos os documentos?", "O arquivo disponibiliza seus documentos para consulta pública, exceto aqueles protegidos por sigilo.", "exceto", "A palavra introduz uma exceção. Os documentos sigilosos ficam fora da regra geral."]
+    {
+      pergunta: "O relatório permite afirmar que todos os pedidos foram aprovados?",
+      texto: "Após a reunião de sexta-feira, a comissão informou que alguns pedidos de revisão foram aprovados pelo conselho durante a sessão.",
+      alvo: "alguns", dica: "Que palavra indica a quantidade de pedidos aprovados?",
+      leitura: "“Alguns” confirma que houve aprovações. O relatório deixa em aberto se todos os pedidos foram aprovados.",
+      trecho: "Parte das mudas floresceu em agosto.",
+      afirmacao: "O registro permite concluir que houve ao menos uma muda com flores em agosto.",
+      gabarito: "C", comentario: "Se parte das mudas floresceu, pelo menos uma floresceu. É só isso que o item afirma."
+    },
+    {
+      pergunta: "A nota confirma a data da vistoria?",
+      texto: "Em nota publicada nesta manhã, a equipe informou que a vistoria da ponte poderá ocorrer na sexta-feira, durante o turno da tarde.",
+      alvo: "poderá", dica: "Qual verbo indica o grau de certeza sobre a data?",
+      leitura: "“Poderá” apresenta a sexta-feira como uma data possível. A nota ainda deixa a data em aberto.",
+      trecho: "Há chance de geada na serra nesta noite.",
+      afirmacao: "A previsão garante que haverá geada na serra nesta noite.",
+      gabarito: "E", comentario: "“Há chance” admite uma noite com ou sem geada. Ao usar “garante”, o item transforma a possibilidade em certeza."
+    },
+    {
+      pergunta: "Quando a recepção registrou o chamado?",
+      texto: "Segundo o livro de ocorrências, a recepção iniciou o plantão às oito horas e registrou o chamado da oficina após o meio-dia.",
+      alvo: "após", dica: "Qual palavra situa o registro em relação ao meio-dia?",
+      leitura: "“Após” situa o registro em um momento posterior ao meio-dia. A hora exata continua desconhecida.",
+      trecho: "A cortina subiu depois do terceiro sinal.",
+      afirmacao: "Quando a cortina subiu, o terceiro sinal já havia soado.",
+      gabarito: "C", comentario: "“Depois” fixa a ordem dos acontecimentos. Primeiro soou o terceiro sinal. Em seguida, a cortina subiu."
+    },
+    {
+      pergunta: "A revisão, por si só, garante a aprovação?",
+      texto: "Segundo o parecer da comissão, o conselho exige uma revisão do orçamento para aprovar o projeto de reforma da biblioteca.",
+      alvo: "exige", dica: "Qual verbo torna a revisão obrigatória?",
+      leitura: "“Exige” torna a revisão uma condição para aprovar o projeto. Mesmo revisado, ele ainda pode ser rejeitado.",
+      trecho: "Só embarca no barco quem apresenta um bilhete.",
+      afirmacao: "Pela regra, apresentar um bilhete basta para garantir o embarque.",
+      gabarito: "E", comentario: "Todo passageiro precisa apresentar o bilhete. A regra ainda permite outras exigências para embarcar."
+    },
+    {
+      pergunta: "A consulta pública abrange todos os documentos?",
+      texto: "Durante o horário de atendimento, o arquivo libera todos os documentos do acervo para consulta pública, exceto os classificados como sigilosos.",
+      alvo: "exceto", dica: "Qual palavra retira um grupo da regra geral?",
+      leitura: "“Exceto” retira os documentos sigilosos do conjunto liberado para consulta pública.",
+      trecho: "O museu abre todos os dias, salvo às terças-feiras.",
+      afirmacao: "De acordo com esse horário, o museu abre às quartas-feiras.",
+      gabarito: "C", comentario: "“Salvo” exclui apenas as terças-feiras. A quarta-feira continua entre os dias de abertura."
+    }
   ];
   const prancha = area.closest(".al-prancha");
   const abrir = area.querySelector(".al-abrir");
@@ -249,13 +300,12 @@ function montarPranchaLogin() {
   const instrucao = prancha.querySelector(".al-instrucao");
   let indice = Math.floor(Date.now() / 45000) % enigmas.length;
   let alvo, copia, descoberta, espera, aproximacao;
-  const pistas = [
-    "Procure a palavra que indica quantos pedidos foram aprovados.",
-    "Qual verbo expressa uma possibilidade?",
-    "Qual palavra situa os chamados em relação ao meio-dia?",
-    "Que palavra descreve o tipo de condição exigida?",
-    "Qual palavra introduz os documentos que ficam fora da regra?"
-  ];
+  const item = prancha.querySelector(".al-item");
+  const trecho = item.querySelector(".al-trecho");
+  const afirmacao = item.querySelector("#al-afirmacao");
+  const escolhas = item.querySelectorAll(".al-escolhas button");
+  const comentario = item.querySelector(".al-comentario");
+  const cadastrar = item.querySelector(".al-cadastrar");
   const reduz = matchMedia("(prefers-reduced-motion: reduce)");
   const tempoLeitura = 1000;
   const anel = lente.querySelector(".al-anel circle");
@@ -297,8 +347,14 @@ function montarPranchaLogin() {
     abrir.setAttribute("aria-expanded", "false");
     fechar.hidden = true;
     resposta.textContent = "";
-    prancha.querySelector("h2").textContent = enigmas[indice][0];
-    instrucao.textContent = "Aproxime a lupa ou toque no pergaminho para abrir.";
+    item.hidden = cadastrar.hidden = true;
+    comentario.textContent = "";
+    escolhas.forEach(botao => {
+      botao.removeAttribute("aria-disabled");
+      botao.classList.remove("marcada");
+    });
+    prancha.querySelector("h2").textContent = enigmas[indice].pergunta;
+    instrucao.textContent = "Abra o pergaminho e encontre a palavra que decide a resposta.";
     lente.style.transform = "";
     lente.style.left = lente.style.top = "";
     folha.replaceChildren();
@@ -322,12 +378,38 @@ function montarPranchaLogin() {
     alvo.classList.add("encontrada");
     copia.children[Array.from(folha.children).indexOf(alvo)].classList.add("encontrada");
     const titulo = document.createElement("strong");
-    titulo.textContent = "Pista encontrada · “" + enigmas[indice][2] + "”";
-    resposta.replaceChildren(titulo, document.createTextNode(enigmas[indice][3]));
+    const enigma = enigmas[indice];
+    titulo.textContent = "Pista encontrada · “" + enigma.alvo + "”";
+    resposta.replaceChildren(titulo, document.createTextNode(enigma.leitura));
+    trecho.textContent = enigma.trecho;
+    afirmacao.textContent = enigma.afirmacao;
+    item.hidden = false;
+    instrucao.textContent = "Aplique a mesma leitura ao item abaixo.";
   }
+  escolhas.forEach(botao => {
+    botao.onclick = () => {
+      if (item.hidden || !cadastrar.hidden) return;
+      const enigma = enigmas[indice];
+      const gabarito = enigma.gabarito === "C" ? "Certo" : "Errado";
+      const titulo = document.createElement("strong");
+      titulo.textContent = botao.value === enigma.gabarito
+        ? "Você acertou. " + gabarito + ". "
+        : "Você marcou " + botao.textContent + ". Gabarito: " + gabarito + ". ";
+      comentario.replaceChildren(titulo, document.createTextNode(enigma.comentario));
+      botao.classList.add("marcada");
+      escolhas.forEach(opcao => opcao.setAttribute("aria-disabled", "true"));
+      cadastrar.hidden = false;
+    };
+  });
+  cadastrar.onclick = () => {
+    setAuthTab("criar");
+    const form = document.getElementById("auth-form");
+    (Array.from(form.querySelectorAll("input[required]")).find(campo => !campo.validity.valid)
+      || document.getElementById("auth-email")).focus();
+  };
   function escolher(palavra) {
     if (palavra === alvo) descobrir();
-    else if (!descoberta) resposta.textContent = pistas[indice];
+    else if (!descoberta) resposta.textContent = enigmas[indice].dica;
   }
   function desenrolar(teclado) {
     if (!folha.hidden) return;
@@ -336,12 +418,12 @@ function montarPranchaLogin() {
     abrir.hidden = true;
     fechar.hidden = false;
     folha.hidden = false;
-    instrucao.textContent = "Deslize a lupa e mantenha sobre a palavra por 1 segundo. Você também pode tocar para fixá-la.";
-    enigmas[indice][1].split(" ").forEach((termo,i) => {
+    instrucao.textContent = "Deslize a lupa e pare por 1 segundo sobre a palavra. Toque para fixar a lupa ou use as setas e Enter. A leitura leva o mesmo tempo.";
+    enigmas[indice].texto.split(" ").forEach((termo,i) => {
       if(i) folha.append(" ");
       const btn=document.createElement("button");
       btn.type="button"; btn.textContent=termo; btn.tabIndex=i===0?0:-1;
-      if(termo.replace(/[.,]/g,"")===enigmas[indice][2]) alvo=btn;
+      if(termo.replace(/[.,]/g,"")===enigmas[indice].alvo) alvo=btn;
       folha.append(btn);
     });
     copia=document.createElement("p");
@@ -407,21 +489,21 @@ function montarPranchaLogin() {
     if (ignorarClique && e.detail !== 0) return;
     if(e.target.tagName!=="BUTTON") return;
     focalizarPalavra(e.target);
-    ler(e.target);
+    ler(e.target, e.detail ? {x:e.clientX, y:e.clientY} : null);
   };
-  folha.onfocusout=cancelarLeitura;
-  folha.onfocusin=e=>{
+  folha.addEventListener("focusout", cancelarLeitura);
+  folha.addEventListener("focusin", e=>{
     if(e.target.tagName!=="BUTTON")return;
     const anterior=folha.querySelector('[tabindex="0"]');
     if(anterior) anterior.tabIndex=-1;
     e.target.tabIndex=0;
     focalizarPalavra(e.target);
-  };
+  });
   folha.onkeydown=e=>{
     const ir={"ArrowRight":"nextElementSibling","ArrowLeft":"previousElementSibling"}[e.key];
     if(ir){e.preventDefault();e.target[ir]?.focus();}
   };
-  folha.setAttribute("aria-label","Palavras do enigma. Use as setas para percorrer e Enter para escolher.");
+  folha.setAttribute("aria-label","Palavras do pergaminho");
   fechar.onclick=()=>{preparar();abrir.focus();};
   prancha.onkeydown=e=>{if(e.key==="Escape" && !folha.hidden) fechar.click();};
   proximo.onclick=()=>{indice=(indice+1)%enigmas.length;preparar();abrir.focus();};
@@ -429,10 +511,17 @@ function montarPranchaLogin() {
   const ocultar = () => {
     if (document.hidden) { cancelarLeitura(); clearTimeout(aproximacao); }
   };
+  const interromperFora = e => {
+    if (!area.contains(e.target)) cancelarLeitura();
+  };
+  document.addEventListener("pointerdown", interromperFora, true);
+  window.addEventListener("blur", cancelarLeitura);
   document.addEventListener("visibilitychange", ocultar);
   const relogio=setInterval(()=>{
     if(!area.isConnected){
       clearInterval(relogio); cancelarLeitura(); tamanho.disconnect();
+      document.removeEventListener("pointerdown", interromperFora, true);
+      window.removeEventListener("blur", cancelarLeitura);
       document.removeEventListener("visibilitychange", ocultar);
       return;
     }

@@ -351,7 +351,8 @@ async function navigate(view, opts = {}) {
     predicao: renderPredicao, estrategias: renderEstrategias, perfil: renderPerfil, admin: renderAdmin,
     planos: renderPlanos, jornada: renderJornada, desempenho: renderDesempenho,
   }[view];
-  fn();
+  if (view === "banco" && opts.reteste) renderReteste(opts.reteste, opts.voltar);
+  else fn();
   window.scrollTo(0, 0);
 }
 
@@ -769,6 +770,7 @@ function gamiCardHtml(gam) {
   /* A meta do dia é por trilha (ver metaDoDia, em engine.js) enquanto a
      semanal é global — as duas convivem aqui de propósito: a de hoje diz
      o que fazer agora, a da semana mede o hábito. */
+  const encerrada = calendarioDaProva().fase.id === "encerrada";
   const dia = metaDoDia();
   return `<div class="card gami-card" style="margin-bottom:16px">
     <div class="gami-top">
@@ -784,12 +786,14 @@ function gamiCardHtml(gam) {
     <div class="gami-bar"><i style="width:${nivel.pct}%"></i></div>
     <div class="gami-bottom">
       <div class="gami-meta">
+        ${encerrada ? `<div class="gami-meta-lbl">Prova encerrada · <a href="#" onclick="navigate('planoestudo');return false;">Escolher nova data</a></div>
+        <div class="hint">${dia.feitas} questões hoje nesta trilha · ${semana.respondidas} na semana em todas as trilhas</div>` : `
         <div class="gami-meta-lbl">Meta de hoje: ${dia.feitas}/${dia.meta} questões ${dia.cumprida
           ? '<span class="tag ok">✓ batida</span>'
           : `<a href="#" onclick="navigate('planoestudo');return false;">faltam ${dia.restantes} →</a>`}</div>
         <div class="gami-bar small ${dia.cumprida ? "ok" : ""}"><i style="width:${dia.pct}%"></i></div>
         <div class="gami-meta-lbl" style="margin-top:8px">Meta semanal: ${semana.respondidas}/${semana.meta} questões <span class="hint">(${semana.diaria}/dia × 7)</span></div>
-        <div class="gami-bar small"><i style="width:${semana.pct}%"></i></div>
+        <div class="gami-bar small"><i style="width:${semana.pct}%"></i></div>`}
       </div>
       <div class="atlas-selos"><h3>Conquistas <span>${conquistas.filter(c => c.desbloqueada).length}/${conquistas.length}</span></h3><div class="gami-conquistas">
         ${conquistas.map(c => `<button type="button" class="gami-badge-mini ${c.desbloqueada ? "" : "locked"}"
@@ -991,11 +995,11 @@ function renderDashboard() {
      que explica a diferença entre as duas. */
   const linha = (arr, cls, icone, idle) => arr.length
     ? arr.map(d => {
-        const n = (d.acertos || 0) + (d.erros || 0);
+        const n = d.n;
         const pct = idle ? null : Math.round((d.taxaSuave ?? d.taxa) * 100);
         const bruta = idle || d.taxa === null ? null : Math.round(d.taxa * 100);
-        const dica = idle ? "Ainda sem respostas nesta disciplina"
-          : `Taxa bruta: ${bruta}% em ${n} ${n === 1 ? "resposta" : "respostas"}. ` +
+        const dica = idle ? `${n} questões julgadas na primeira tentativa · ${d.topicos} assuntos.`
+          : `Taxa bruta: ${bruta}% em ${n} primeiras tentativas julgadas. ` +
             `O valor exibido (${pct}%) é suavizado — com poucas respostas ele é puxado para a sua média geral.`;
         return `<div class="diag-linha" title="${escapeHtml(dica)}">
         <span class="diag-nome">${icone} ${escapeHtml(d.disciplina)}</span>
@@ -1028,11 +1032,13 @@ function renderDashboard() {
     </div>
     <button class="btn hero-card-cta" onclick="navigate('simulado')">${atlasIcone("simulado")} Iniciar simulado</button>
   </div>` +
+  conviteRetesteHtml(sugerirReteste(), "dashboard") +
+  '<questlab-envelope id="envelope-atlas" tabindex="-1"></questlab-envelope>' +
   onboardingCardHtml() +
   gamiCardHtml(gam) +
   `<div class="grid cols-4 atlas-indicadores" style="margin-bottom:16px">
     <div class="card stat"><span class="ico">${atlasIcone("banco")}</span><span class="num">${g.respondidasUnicas}/${g.totalBanco}</span><span class="lbl">questões exploradas do banco</span></div>
-    <div class="card stat"><span class="ico">${atlasIcone("primeiro-passo")}</span><span class="num ${g.taxa >= .75 ? "ok" : g.taxa >= .5 ? "warn" : g.taxa === null ? "" : "bad"}">${g.taxa === null ? "—" : Math.round(g.taxa * 100) + "%"}</span><span class="lbl">taxa de acerto</span></div>
+    <div class="card stat"><span class="ico">${atlasIcone("primeiro-passo")}</span><span class="num ${radar.taxa >= .75 ? "ok" : radar.taxa >= .5 ? "warn" : radar.taxa === null ? "" : "bad"}">${radar.taxa === null ? "—" : Math.round(radar.taxa * 100) + "%"}</span><span class="lbl">acerto na primeira tentativa julgada</span></div>
     <div class="card stat"><span class="ico">${atlasIcone("balanca")}</span><span class="num ${g.liquida > 0 ? "ok" : g.liquida < 0 ? "bad" : ""}">${g.liquida > 0 ? "+" : ""}${g.liquida}</span><span class="lbl">pontuação líquida (C anula E)</span></div>
     <div class="card stat"><span class="ico">${atlasIcone("revisao")}</span><span class="num ${devidas ? "warn" : "ok"}">${devidas}</span><span class="lbl">revisões devidas (repetição espaçada)</span></div>
   </div>
@@ -1041,9 +1047,9 @@ function renderDashboard() {
       <h3>${atlasIcone("primeiro-passo")} Radar de Aprovação <span class="hint">termômetro heurístico do seu preparo</span>
         <button class="btn ghost small" style="margin-left:auto" onclick="editarMetaTaxa()" title="Definir sua meta de aprovação">✎ Meta</button>
       </h3>
-      <div style="display:flex;justify-content:center">${chartGauge(radar.score, { sub: "índice de preparo", meta: radar.metaTaxa * 100 })}</div>
+      ${radar.score === null ? "" : `<div style="display:flex;justify-content:center">${chartGauge(radar.score, { sub: "índice de preparo", meta: radar.metaTaxa * 100 })}</div>`}
       <div style="text-align:center;font-size:13px;color:var(--muted);margin-top:4px">
-        ${g.taxa === null ? `Responda questões para calibrar o radar. Meta atual: <b>${Math.round(radar.metaTaxa * 100)}% de acertos</b>.`
+        ${radar.score === null ? `Aferindo o preparo. O índice aparece a partir de 4 questões diferentes julgadas na primeira tentativa em pelo menos 2 assuntos. Questões julgadas: <b>${radar.n}</b> · assuntos: <b>${radar.topicos}</b>.`
           : `Sua meta: <b>${Math.round(radar.metaTaxa * 100)}% de acertos</b>. ` +
             (radar.horasEstimadas === null
               ? `Responda mais algumas questões para eu estimar o tempo restante pelo seu ritmo real.`
@@ -1058,7 +1064,7 @@ function renderDashboard() {
       <div style="font-size:12px;color:var(--muted);margin-bottom:10px">✔ Domina (≥80%) · ⚠ Precisa melhorar (60–79%) · ✖ Maior risco (&lt;60%) · ◐ Aferindo · ○ Não iniciado</div>
       ${linha(radar.dominadas, "ok", "✔")}${linha(radar.atencao, "warn", "⚠")}${linha(radar.risco, "bad", "✖")}${linha(radar.emAferricao, "idle", "◐", true)}${linha(radar.naoIniciadas, "idle", "○", true)}
       ${radar.dominadas.length + radar.atencao.length + radar.risco.length + radar.emAferricao.length + radar.naoIniciadas.length ? "" : `<div style="color:var(--muted);font-size:13px">— ainda sem dados suficientes</div>`}
-      <div style="font-size:11.5px;color:var(--muted);margin-top:8px">A porcentagem mostrada é a <b>taxa suavizada</b> — a mesma que define a faixa. Com poucas respostas ela é puxada para a sua média geral até haver evidência bastante; passe o mouse na linha para ver a <b>taxa bruta</b> e o número de respostas. Disciplinas com menos de 4 respostas ficam em <b>◐ aferindo</b>, sem virar risco nem domínio.</div>
+      <div style="font-size:11.5px;color:var(--muted);margin-top:8px">A faixa usa a <b>taxa suavizada</b> pela média geral das primeiras tentativas. Cada disciplina precisa de pelo menos 4 questões diferentes julgadas na primeira tentativa e 2 assuntos. Passe o mouse na linha para consultar a amostra.</div>
     </div>
   </div>
   ${corteHtml()}
@@ -1196,6 +1202,59 @@ function irQuestaoBanco(delta) {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+/* O reteste abre um único card pelos controles normais do banco. Não cria
+   sessão de simulado nem muda os filtros escolhidos para a lista. */
+function conviteRetesteHtml(par, voltar) {
+  if (!par) return "";
+  const q = par.origem;
+  // O nome de padrões como “restrição indevida” sugere um gabarito antes
+  // da tentativa. A pergunta-guia deixa as duas conclusões em aberto.
+  const guias = {
+    "literalidade": "Qual detalhe da afirmação você precisa conferir na fonte?",
+    "troca-conceito": "A definição corresponde ao nome usado?",
+    "troca-numerica": "Qual valor e qual unidade se aplicam a este caso?",
+    "termo-absoluto": "A regra vale em todos os casos mencionados?",
+    "restricao-indevida": "Quais situações a regra realmente abrange?",
+    "verdade-mais-falso": "Cada parte da afirmação se sustenta por conta própria?",
+    "exigencia-inexistente": "Quais condições são exigidas aqui?",
+    "generalizacao": "Até onde os dados permitem estender a conclusão?",
+    "negacao-dupla": "Como ficaria a frase se você a reescrevesse na forma afirmativa?",
+    "juris-mais-lei": "O que vem da lei e o que vem da decisão do tribunal?",
+    "troca-sujeito": "A quem cabe cada ação mencionada?",
+    "juris-inventada": "O entendimento citado se aplica a estes fatos?"
+  };
+  return `<section class="card reteste-convite">
+    <div><span class="reteste-ref">${escapeHtml(q.id)} · ${escapeHtml(q.disciplina)}</span>
+    <h3>Aplique em outra questão</h3>
+    <p>Você errou um item sobre <b>${escapeHtml(q.assunto)}</b>. ${q.subassunto && q.subassunto === par.nova.subassunto
+      ? "Volte ao mesmo tópico em uma questão que você ainda não respondeu."
+      : "Pratique esse padrão de leitura em uma questão inédita para você, sobre outro tópico."}</p>
+    ${guias[q.pegadinha] ? `<small>${escapeHtml(guias[q.pegadinha])}</small>` : ""}</div>
+    <button class="btn" onclick="navigate('banco', {reteste:'${q.id}', voltar:'${voltar}'})">Fazer o reteste →</button>
+  </section>`;
+}
+
+function renderReteste(id, voltar) {
+  const par = sugerirReteste(id);
+  const destino = voltar === "dashboard" ? "dashboard" : "banco";
+  const retorno = `<button class="btn ghost small" onclick="navigate('${destino}')">Voltar ao ${destino === "dashboard" ? "Dashboard" : "Banco"}</button>`;
+  MAIN().innerHTML = topbar("Reteste", "") + `<div id="reteste-ativo">
+    ${par ? `<div class="reteste-contexto"><p>Você errou a questão <b>${escapeHtml(id)}</b>.
+      Julgue este novo item sobre <b>${escapeHtml(par.nova.assunto)}</b>.</p>
+      <details><summary>Relembrar a questão ${escapeHtml(id)}</summary>
+        ${par.origem.textoApoio ? textoBaseHtml(par.origem) : ""}
+        <p>${escapeHtml(par.origem.enunciado)}</p>
+        <p><b>Gabarito</b> · ${escapeHtml(rotuloResposta(par.origem, par.origem.gabarito))}</p>
+      </details></div>
+      ${questaoCardHtml(par.nova, { modo: "reteste", ampliada: true, origemReteste: par.origem })}` :
+      '<p>Este reteste já saiu da sua fila.</p>'}
+    ${retorno}</div>`;
+  if (par) iniciarTimersVisiveis();
+  const inicio = MAIN().querySelector("#reteste-ativo p");
+  inicio.tabIndex = -1;
+  inicio.focus();
+}
+
 /* Setas navegam no modo "Questão única". O modo existe para treinar ritmo,
    e ter de buscar o mouse a cada item quebra exatamente isso.
 
@@ -1206,7 +1265,7 @@ function irQuestaoBanco(delta) {
    O guarda de foco evita sequestrar as setas de quem está escrevendo na
    busca ou navegando um select de filtro. */
 document.addEventListener("keydown", e => {
-  if (currentView !== "banco" || bancoModoVisual !== "unica") return;
+  if (currentView !== "banco" || bancoModoVisual !== "unica" || document.getElementById("reteste-ativo")) return;
   if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
   if (e.ctrlKey || e.altKey || e.metaKey) return;
   const alvo = e.target;
@@ -1590,9 +1649,9 @@ function questaoCardHtml(q, opts) {
   const diff = "●".repeat(q.dificuldade) + "○".repeat(3 - q.dificuldade);
   /* onRespondido: gancho genérico chamado ao fim de responder(), depois de
      a explicação estar na tela — é por ele que o Modo Campanha avança. */
-  qUI[q.id] = { confianca: null, respondida: false, inicio: Date.now(), modo,
+  qUI[q.id] = { confianca: null, respondida: false, inicio: Date.now(), modo, origemReteste: opts.origemReteste,
     onRegistrado: opts.onRegistrado || null, onRespondido: opts.onRespondido || null };
-  const dest = destaqueDaQuestao(q.id);
+  const dest = modo === "reteste" ? null : destaqueDaQuestao(q.id);
   const e = dest && dest.estrategia;
   /* Atlas de prova: com texto-base, nos contextos de uma questão por vez
      (Questão única, Simulado, Campanha), o item fica fixo ao lado do texto
@@ -1969,7 +2028,7 @@ async function responder(qid, resposta) {
 
   /* revela destaques de palavras perigosas no enunciado, preservando o
      recorte da estratégia quando o usuário veio da aba Estratégias */
-  const dest = destaqueDaQuestao(qid);
+  const dest = ui.modo === "reteste" ? null : destaqueDaQuestao(qid);
   $("#qe-" + qid).innerHTML = ligarRefsTexto(q, dest
     ? highlightEnunciado(q.enunciado, dest.trecho, "Trecho que materializa a estratégia: " + dest.estrategia.nome)
     : highlightPerigos(q.enunciado));
@@ -2017,7 +2076,14 @@ async function responder(qid, resposta) {
   const alvo = $("#qr-" + qid);
   const resultadoHtml = `<div class="resultado veredito ${cls}" role="status"><strong>${titulo}</strong>
       <span>${efeito} <span class="veredito-tempo">Seu tempo: ${tSeg} s (ideal: ${q.tempoIdealSeg} s).</span></span></div>`
-    + notaCalibracaoHtml(ui.confianca, branco, res.correta);
+    + notaCalibracaoHtml(ui.confianca, branco, res.correta)
+    + (ui.origemReteste ? `<section class="reteste-contexto"><h3>Compare as duas questões</h3><p>${branco
+      ? "Você deixou o novo item em branco. Confira abaixo o que decide o gabarito."
+      : res.correta ? "Você acertou a primeira tentativa em outro item do mesmo padrão."
+      : "O segundo item também trouxe dificuldade. Compare seu raciocínio com a explicação abaixo."}</p>
+      <dl class="reteste-pistas">${[ui.origemReteste, q].map(item =>
+        `<div><dt>${escapeHtml(item.id)} · ponto de atenção</dt><dd>${escapeHtml(item.palavraChave)}</dd></div>`
+      ).join("")}</dl></section>` : "");
 
   /* O veredito entra e recebe o foco ANTES de esperar a explicação: em rede
      lenta o aluno via o texto parado, sem retorno, e o foco do teclado
@@ -2075,6 +2141,13 @@ async function responder(qid, resposta) {
       </div>
       ${estrategiasDaQuestaoHtml(q)}
       ${feedbackHtml(q)}`;
+  }
+  if (ui.modo === "banco" && !branco && !res.correta) {
+    const par = sugerirReteste(qid);
+    const revisao = APP_STATE.srs[qid]?.proxima;
+    if (par) slot.insertAdjacentHTML("beforeend", conviteRetesteHtml(par, "banco"));
+    else if (revisao) slot.insertAdjacentHTML("beforeend", `<p class="reteste-contexto">Sem outro item disponível para este reteste.
+      Próxima revisão de ${escapeHtml(qid)} em ${new Date(revisao).toLocaleDateString("pt-BR")}.</p>`);
   }
   if (typeof ui.onRespondido === "function") {
     ui.onRespondido({ qid, resposta, correta: res.correta, branco, tempoMs, confianca: ui.confianca });
@@ -3057,15 +3130,13 @@ function renderPredicao() {
    disciplina (radar/diagnóstico) numa lista única do que priorizar
    hoje, com cota sugerida de questões por disciplina.
    ================================================================ */
-async function salvarDataProva() {
-  const val = $("#pe-data-input").value;
-  if (!val) return;
-  definirDataProva(val);
+function salvarDataProva() {
+  const campo = $("#pe-data-input");
+  if (!campo.reportValidity()) return;
+  definirDataProva(campo.value);
   renderPlanoEstudo();
 }
-async function limparDataProva() {
-  const ok = await mostrarConfirm("Remover a data da prova? O plano volta a mostrar só as prioridades, sem contagem de dias.", "Remover data da prova");
-  if (!ok) return;
+function limparDataProva() {
   definirDataProva(null);
   renderPlanoEstudo();
 }
@@ -3083,6 +3154,7 @@ function estudarDisciplinaAgora(disciplina, modo) {
    disciplina e contar de cabeça quantas ainda faltavam. */
 async function iniciarMetaDoDia() {
   const plano = planoEstudoDirigido();
+  if (plano.fase.id === "encerrada") { renderPlanoEstudo(); return; }
   /* Com a meta já cumprida a fila vem vazia (restantes = 0), então
      remonta-se uma rodada extra do tamanho da própria cota. */
   const fila = plano.fila.length
@@ -3132,7 +3204,8 @@ function planoRetaFinalAtivo() {
     typeof PLANO_RETA_FINAL_PCAL !== "undefined" ? PLANO_RETA_FINAL_PCAL : null,
     typeof PLANO_RETA_FINAL_SESAU !== "undefined" ? PLANO_RETA_FINAL_SESAU : null,
   ];
-  return planos.find(P => P && P.trilha === APP_STATE.config.concursoFoco) || null;
+  const { dataProva } = calendarioDaProva();
+  return planos.find(P => P && P.trilha === APP_STATE.config.concursoFoco && P.dataProva === dataProva) || null;
 }
 /* Os checks ficavam em APP_STATE.retaFinal, mas saveState() só grava
    tema/foco/cargo (nuvem) e loadLocalState() não restaura o campo: tudo
@@ -3221,21 +3294,32 @@ function abrirBlocoRetaFinal(id) {
 }
 function renderPlanoEstudo() {
   const plano = planoEstudoDirigido();
-  const statusCls = { naoIniciada: "idle", risco: "bad", atencao: "warn", dominada: "ok" };
-  const statusIco = { naoIniciada: "○", risco: "✖", atencao: "⚠", dominada: "✔" };
+  const statusCls = { naoIniciada: "idle", aferindo: "idle", risco: "bad", atencao: "warn", dominada: "ok" };
+  const statusIco = { naoIniciada: "○", aferindo: "◐", risco: "✖", atencao: "⚠", dominada: "✔" };
 
+  const encerrada = plano.fase.id === "encerrada";
+  const editorData = `<form class="pe-sem-data" onsubmit="salvarDataProva();return false;">
+    <label class="f">Data da sua prova
+      <input type="date" id="pe-data-input" required min="${new Date().toLocaleDateString("sv-SE")}" value="${escapeHtml(encerrada ? "" : plano.dataProva || "")}"></label>
+    <button class="btn small" type="submit">Salvar data</button>
+    ${APP_STATE.config.dataProva ? `<button class="btn ghost small" type="button" onclick="limparDataProva()">${editalDoFoco()?.dataProva ? "Voltar à data do edital" : "Remover data"}</button>` : ""}
+  </form>`;
   const contagemHtml = plano.dataProva
-    ? `<div class="pe-contagem">
-        <div class="pe-dias ${plano.diasRestantes <= 7 ? "urgente" : ""}">${plano.diasRestantes >= 0 ? plano.diasRestantes : 0}</div>
-        <div class="pe-dias-lbl">dia${plano.diasRestantes === 1 ? "" : "s"} até a prova
-          <div class="hint">${new Date(plano.dataProva + "T00:00:00").toLocaleDateString("pt-BR")} · <a href="#" onclick="limparDataProva();return false;">alterar</a></div>
-        </div>
-      </div>`
-    : `<div class="pe-sem-data">
-        <label class="f">Data da sua prova (opcional — ativa a contagem regressiva)
-          <input type="date" id="pe-data-input" min="${new Date().toISOString().slice(0, 10)}"></label>
-        <button class="btn small" onclick="salvarDataProva()">Definir data</button>
-      </div>`;
+    ? `${encerrada ? "" : `<div class="pe-contagem">
+        <div class="pe-dias ${plano.diasRestantes <= 7 ? "urgente" : ""}">${plano.diasRestantes}</div>
+        <div class="pe-dias-lbl">dia${plano.diasRestantes === 1 ? "" : "s"} até a prova</div>
+      </div>`}
+      <div class="hint">${APP_STATE.config.dataProva ? "Data escolhida" : "Data do edital"} · ${new Date(plano.dataProva + "T00:00:00").toLocaleDateString("pt-BR")}</div>
+      <details${encerrada ? " open" : ""}><summary>${encerrada ? "Escolher nova data" : "Alterar data"}</summary>${editorData}</details>`
+    : editorData;
+  const calendarioHtml = `<div class="card" style="margin-bottom:16px">
+    <h3>📅 ${encerrada ? "Prova encerrada" : "Contagem regressiva"}</h3>
+    ${contagemHtml}
+    <div class="pe-fase pe-fase-${plano.fase.id}">
+      <span class="pe-fase-nome">Fase: ${plano.fase.nome}</span>
+      <span class="pe-fase-desc">${plano.fase.desc}</span>
+    </div>
+  </div>`;
 
   const modoBadge = { revisar: '<span class="tag warn">↻ revisar erros</span>', explorar: '<span class="tag">＋ conteúdo novo</span>' };
   const modoBottom = it => it.modo === "revisar"
@@ -3265,6 +3349,11 @@ function renderPlanoEstudo() {
     </div>
     ${ritmoHtml}
   </div>` : "";
+
+  if (encerrada) {
+    MAIN().innerHTML = topbar("Plano de Estudo Dirigido", "Seu histórico nesta trilha") + calendarioHtml + progressoHtml;
+    return;
+  }
 
   /* Card da meta do dia. É o primeiro da tela por ser a única resposta que
      o candidato precisa antes de qualquer outra: quantas já fiz hoje e
@@ -3326,15 +3415,7 @@ function renderPlanoEstudo() {
 
   MAIN().innerHTML = topbar("Plano de Estudo Dirigido",
     "O que priorizar hoje, cruzando dias até a prova, peso do edital e seu desempenho por disciplina") +
-  `<div class="card" style="margin-bottom:16px">
-    <h3>📅 Contagem regressiva</h3>
-    ${contagemHtml}
-    <div class="pe-fase pe-fase-${plano.fase.id}">
-      <span class="pe-fase-nome">Fase: ${plano.fase.nome}</span>
-      <span class="pe-fase-desc">${plano.fase.desc}</span>
-    </div>
-  </div>
-  ${cardRetaFinal()}
+  calendarioHtml + `${cardRetaFinal()}
   ${metaDiaHtml}
   ${progressoHtml}
   ${revisaoHtml}
@@ -3354,7 +3435,7 @@ function renderPlanoEstudo() {
         </div>
         <div class="diag-bar ${statusCls[it.statusId]}"><i style="width:${it.taxa === null ? 100 : Math.round(it.taxa * 100)}%"></i></div>
         <div class="pe-item-bottom">
-          <span class="hint">${it.taxa === null ? "Ainda não iniciada" : Math.round(it.taxa * 100) + "% de acerto"} · ${modoBottom(it)} · ${it.cumprida ? "cota do dia cumprida" : `${it.restantesHoje === 1 ? "falta 1" : `faltam ${it.restantesHoje}`} para a cota`}</span>
+          <span class="hint">${it.taxa === null ? "A faixa exige 4 questões julgadas na primeira tentativa em 2 assuntos" : Math.round(it.taxa * 100) + "% de acerto (taxa suavizada)"} · ${modoBottom(it)} · ${it.cumprida ? "cota do dia cumprida" : `${it.restantesHoje === 1 ? "falta 1" : `faltam ${it.restantesHoje}`} para a cota`}</span>
           <button class="btn ghost small" onclick="estudarDisciplinaAgora('${it.disciplina}','${it.modo}')">${modoBtn(it)}</button>
         </div>
       </div>`).join("")
@@ -3590,8 +3671,8 @@ async function submitAtivarConvitePerfil() {
    "o que vale revisar agora?" — e separa inéditas (aprendizado) de
    repetições (memória do item). Recompensas com papéis distintos: XP mede
    prática, medalha mede retenção, troféu mede colocação em campeonato.
-   Recorte: a trilha ativa (desempenho é por prova); XP e medalha são
-   globais, como o resto do engajamento (ver engine.js).
+   Conquistas históricas são globais. A próxima medalha depende das
+   questões disponíveis no plano e na trilha ativa.
    ================================================================ */
 let desempFiltro = { dias: 28, disciplina: "", sel: null };
 const DS_PEQUENA = 10;   /* menos inéditas que isto: amostra pequena */
@@ -3614,6 +3695,16 @@ function estudarAssunto(disciplina, assunto) {
   bancoListaCache = null; bancoIndice = 0; bancoPagina = 0;
   bancoModoVisual = "unica";
   navigate("banco");
+}
+
+async function abrirEnvelopeAtlasDoDesempenho() {
+  await navigate('dashboard');
+  const envelope = document.getElementById("envelope-atlas");
+  if (envelope) {
+    envelope.tabIndex = -1;
+    envelope.focus({ preventScroll: true });
+    envelope.scrollIntoView({ block: "start" });
+  }
 }
 
 function renderDesempenho() {
@@ -3668,13 +3759,16 @@ function renderDesempenho() {
       <circle cx="45" cy="58" r="9" fill="#FBF7EE" stroke="#113E40" stroke-width="3"/><path d="M40 58h10" stroke="#113E40" stroke-width="3" stroke-linecap="round"/>
       <path d="M51 64l7 7" stroke="#113E40" stroke-width="4" stroke-linecap="round"/></svg>`;
   const pend = med.emAndamento[0];
-  const cartaoMedalha = ultimaMed
+  const meta = med.elegiveis[0];
+  const historicoMedalha = ultimaMed
     ? `<div class="ds-med">${medalhaSvg}<div><div class="ds-tipo">Medalha de retenção</div><div class="ds-nome">${escapeHtml(ultimaMed.assunto)} · retenção consolidada</div></div></div>
        <p class="ds-motivo">Em ${dsData(ultimaMed.d1)} você acertou ${ultimaMed.a1} de 10 inéditas de ${escapeHtml(ultimaMed.assunto)}. Em ${dsData(ultimaMed.d2)}, ${Math.round((ultimaMed.d2 - ultimaMed.d1) / dia)} dias depois, acertou ${ultimaMed.a2} de 5 inéditas novas do mesmo assunto.</p>
        ${med.conquistadas.length > 1 ? `<p class="hint">Você tem ${med.conquistadas.length} medalhas de retenção: ${med.conquistadas.slice(1, 6).map(m => escapeHtml(m.assunto)).join(", ")}${med.conquistadas.length > 6 ? "…" : ""}.</p>` : ""}`
-    : pend
+    : "";
+  const objetivoMedalha = pend
       ? `<p class="ds-motivo">Primeira etapa cumprida em <b>${escapeHtml(pend.assunto)}</b>: ${pend.a1} de 10 inéditas em ${dsData(pend.d1)}. O teste de retenção abre em ${dsData(pend.abre)} e fecha em ${dsData(pend.fecha)}: acerte 4 das 5 primeiras inéditas do assunto nessa janela${pend.feitas ? ` (até agora: ${pend.acertos} de ${pend.feitas})` : ""}.</p>`
-      : `<p class="ds-motivo">Nenhuma medalha ainda. Comece por um assunto: 10 inéditas em até 3 dias, com 8 ou mais certas.</p>`;
+      : meta ? `<p class="ds-motivo">Próxima medalha em <b>${escapeHtml(meta.assunto)}</b> · ${escapeHtml(meta.disciplina)}.</p>`
+      : `<button type="button" class="btn small" onclick="abrirEnvelopeAtlasDoDesempenho()">Abrir Envelope Atlas</button>`;
 
   MAIN().innerHTML = topbar("Desempenho",
     "Só questões inéditas medem aprendizado. Repetições aparecem separadas: acertar de novo a mesma questão em poucos dias mede memória do item, não domínio do assunto.") +
@@ -3726,10 +3820,10 @@ function renderDesempenho() {
         <p class="hint">Inédita conta na primeira decisão confirmada. Confirmar em branco vale ${R.branco} XP, a média entre acerto e erro no C/E. O bônus de revisão vale uma vez por item. Total geral: <b>${xpTotal.toLocaleString("pt-BR")} XP</b> · ${escapeHtml(nivel.nome)}.</p>
       </article>
       <article class="card" id="ds-medalha" tabindex="-1">
-        <h3>Medalha · retenção</h3>
-        <p class="ds-papel">Mede o que ficou: acerto em questões inéditas do assunto, de novo, dias depois.</p>
-        ${cartaoMedalha}
-        <p class="hint">Critério: 15 questões distintas, todas na primeira tentativa. 1) Acertar 8 ou mais de 10 inéditas do assunto, respondidas em até 3 dias. 2) Entre 7 e 14 dias depois, acertar 4 ou mais das 5 inéditas seguintes do mesmo assunto. A medalha atesta essa retenção, não o domínio do assunto inteiro, que continua medido na tabela.</p>
+        <h3>${ultimaMed || meta ? "Medalha · retenção" : "Envelope Atlas"}</h3>
+        ${historicoMedalha}
+        ${objetivoMedalha}
+        ${meta ? `<p class="hint">São 15 questões do mesmo assunto com IDs e enunciados distintos. Na primeira tentativa, acerte pelo menos 8 de 10 em até 3 dias. Entre 7 e 14 dias depois, acerte pelo menos 4 das 5 primeiras inéditas dessa janela.</p>` : ""}
       </article>
       <article class="card">
         <h3>Troféu · colocação</h3>

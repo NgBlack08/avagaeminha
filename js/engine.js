@@ -1223,6 +1223,56 @@ function statsQuestao(qid) {
     ultima: hist.length ? hist[hist.length - 1] : null };
 }
 
+/* O reteste usa a última tentativa de cada grupo. Assim, um acerto posterior
+   em outro item do grupo já encerra aquela sugestão no Dashboard. */
+function sugerirReteste(origemId = null) {
+  const grupos = new Map();
+  const foco = APP_STATE.config;
+  const origem = origemId && QUESTOES_POR_ID.get(origemId);
+  function grupo(q) {
+    return JSON.stringify([q.disciplina, q.assunto, q.pegadinha, formatoDaQuestao(q)]);
+  }
+  if (origemId && !origem) return null;
+  const chavePedida = origem && grupo(origem);
+  for (const q of questoesDoEscopo()) {
+    if (!q.pegadinha || q.foraEdital || (q.vigencia && q.vigencia !== "vigente")) continue;
+    if (foco.concursoFoco && foco.cargoFoco && !q.cargo.includes(foco.cargoFoco)) continue;
+    const chave = grupo(q);
+    if (chavePedida && chave !== chavePedida) continue;
+    let g = grupos.get(chave);
+    if (!g) { g = { novas: [], ultima: null, origem: null }; grupos.set(chave, g); }
+    const historico = APP_STATE.respostas[q.id];
+    if (!historico?.length) {
+      g.novas.push(q);
+      continue;
+    }
+    // Um branco consome o item inédito, mas mantém o último erro em aberto.
+    for (let i = historico.length - 1; i >= 0; i--) {
+      const tentativa = historico[i];
+      if (tentativa.branco) continue;
+      if (!g.ultima || tentativa.data > g.ultima.data) {
+        g.ultima = tentativa;
+        g.origem = q;
+      }
+      break;
+    }
+  }
+  let melhor = null;
+  for (const g of grupos.values()) {
+    if (!g.ultima || g.ultima.correta || g.ultima.branco || (origemId && g.origem.id !== origemId)) continue;
+    if (melhor && melhor.data >= g.ultima.data) continue;
+    let nova = null;
+    let menorDistancia = Infinity;
+    for (const q of g.novas) {
+      if (q.enunciado === g.origem.enunciado || (q.textoApoio && q.textoApoio === g.origem.textoApoio)) continue;
+      const distancia = (q.subassunto === g.origem.subassunto ? 0 : 3) + Math.abs(q.dificuldade - g.origem.dificuldade);
+      if (distancia < menorDistancia) { menorDistancia = distancia; nova = q; }
+    }
+    if (nova) melhor = { origem: g.origem, nova, data: g.ultima.data };
+  }
+  return melhor;
+}
+
 function statsPorDisciplina() {
   const map = {};
   for (const q of questoesDoEscopo()) {
@@ -1323,42 +1373,65 @@ function statsPorPegadinha() {
   }).sort((a, b) => a.taxaSuave - b.taxaSuave);
 }
 
-/* ---------------- Radar de Aprovação (Módulo 12) ----------------
-   Heurística transparente: combina taxa de acerto, cobertura do banco
-   e regularidade. NÃO é garantia — é um termômetro de estudo. */
+/* Radar e Plano usam o primeiro contato para diagnóstico. A fila de
+   revisão continua seguindo a última resposta, como o filtro do Banco. */
+function diagnosticoDoEscopo() {
+  const porDisc = new Map();
+  const suficiente = (n, topicos) => n >= 4 && topicos >= 2;
+  let n = 0, acertos = 0, confiantes = 0, acertosConfiantes = 0;
+  const escopo = questoesDoEscopo();
+  for (const q of escopo) {
+    if (!porDisc.has(q.disciplina)) {
+      porDisc.set(q.disciplina, { disciplina: q.disciplina, total: 0, novas: 0,
+        errosPendentes: 0, n: 0, acertos: 0, assuntos: new Set() });
+    }
+    const d = porDisc.get(q.disciplina);
+    d.total++;
+    const hist = APP_STATE.respostas[q.id];
+    if (!hist?.length) { d.novas++; continue; }
+    const ultima = hist[hist.length - 1];
+    if (!ultima.branco && !ultima.correta) d.errosPendentes++;
+    const primeira = hist.reduce((a, b) => (b.data || 0) < (a.data || 0) ? b : a);
+    if (primeira.branco || respostaEmBranco(q, primeira.resposta)) continue;
+    d.n++;
+    n++;
+    if (primeira.correta) { d.acertos++; acertos++; }
+    if (primeira.confianca === 3) {
+      confiantes++;
+      if (primeira.correta) acertosConfiantes++;
+    }
+    const assunto = q.assunto?.trim();
+    if (assunto) d.assuntos.add(assunto);
+  }
+  const prior = n ? acertos / n : null;
+  let topicos = 0, novas = 0;
+  for (const d of porDisc.values()) {
+    d.topicos = d.assuntos.size;
+    topicos += d.topicos;
+    novas += d.novas;
+    d.erros = d.n - d.acertos;
+    d.taxa = d.n ? d.acertos / d.n : null;
+    d.amostraSuficiente = suficiente(d.n, d.topicos);
+    d.taxaSuave = d.amostraSuficiente ? taxaSuavizada(d.acertos, d.n, prior) : null;
+    if (!d.amostraSuficiente) d.statusId = d.total === d.novas ? "naoIniciada" : "aferindo";
+    else {
+      const pct = Math.round(d.taxaSuave * 100);
+      d.statusId = pct >= 80 ? "dominada" : pct >= 60 ? "atencao" : "risco";
+    }
+  }
+  return { disciplinas: [...porDisc.values()], n, topicos, novas, total: escopo.length,
+    taxa: suficiente(n, topicos) ? prior : null, liquida: acertos - (n - acertos),
+    calibracao: confiantes ? acertosConfiantes / confiantes : null };
+}
+
 function radarAprovacao() {
-  const g = statsGerais();
-  const porDisc = g.porDisc.filter(d => d.acertos + d.erros > 0);
-  /* Classificação por taxa SUAVIZADA e com piso de amostra em todas as
-     faixas. Antes só "dominada" exigia n mínimo: duas respostas erradas
-     bastavam para uma disciplina inteira aparecer como "maior risco",
-     que é justamente o rótulo que assusta e desvia o plano de estudo. */
-  const MIN_AMOSTRA = 4;
-  const prior = g.taxa ?? 0.5;
-  const comTaxa = porDisc.map(d => {
-    const n = d.acertos + d.erros;
-    return { ...d, n, taxaSuave: taxaSuavizada(d.acertos, n, prior), amostraSuficiente: n >= MIN_AMOSTRA };
-  });
-  const maduras = comTaxa.filter(d => d.amostraSuficiente);
-  /* O CORTE É FEITO NO INTEIRO EXIBIDO, não no decimal cru, e a razão é
-     que a tela anuncia as faixas em porcentagem cheia ("Domina ≥80%").
-     Comparando o decimal, uma disciplina em 0,7996 mostrava "80%" e caía
-     em "Precisa melhorar (60–79%)" — a legenda contradizia o número ao
-     lado dela. Aconteceu com Direito Constitucional num histórico real.
-     Arredondar antes de comparar torna a contradição impossível por
-     construção, em vez de depender de o texto e a conta concordarem. */
-  const pctDe = d => Math.round(d.taxaSuave * 100);
-  const dominadas = maduras.filter(d => pctDe(d) >= 80);
-  const atencao = maduras.filter(d => pctDe(d) >= 60 && pctDe(d) < 80);
-  const risco = maduras.filter(d => pctDe(d) < 60);
-  /* Amostra ainda insuficiente para julgar: não é domínio nem risco. */
-  const emAferricao = comTaxa.filter(d => !d.amostraSuficiente);
-  const naoIniciadas = g.porDisc.filter(d => d.acertos + d.erros === 0);
-  const cobertura = g.respondidasUnicas / g.totalBanco;
-  const taxa = g.taxa ?? 0;
+  const g = diagnosticoDoEscopo();
+  const faixa = id => g.disciplinas.filter(d => d.statusId === id);
+  const cobertura = g.total ? g.n / g.total : 0;
+  const taxa = g.taxa;
   /* nota 0-100: 60% desempenho + 25% cobertura + 15% calibração */
   const calib = g.calibracao ?? taxa;
-  const score = Math.round(100 * (0.60 * taxa + 0.25 * cobertura + 0.15 * calib));
+  const score = taxa === null ? null : Math.round(100 * (0.60 * taxa + 0.25 * cobertura + 0.15 * calib));
   /* referência: nota de corte típica CEBRASPE ≈ acima de 50% líquido;
      aprovados em carreiras policiais costumam ter 70%+ de acerto bruto —
      mas o usuário pode ajustar essa meta (APP_STATE.config.metaTaxa). */
@@ -1369,9 +1442,10 @@ function radarAprovacao() {
      Sem histórico de tempo suficiente, devolve null — melhor não exibir do
      que exibir número inventado. */
   const ritmo = analiseRitmo();
-  const restantes = Math.max(0, g.totalBanco - g.respondidasUnicas);
+  const restantes = g.novas;
   const horasEstimadas = ritmo ? Math.round(restantes * ritmo.segMediano / 3600) : null;
-  return { dominadas, atencao, risco, naoIniciadas, emAferricao, score, taxa, cobertura,
+  return { dominadas: faixa("dominada"), atencao: faixa("atencao"), risco: faixa("risco"),
+    naoIniciadas: faixa("naoIniciada"), emAferricao: faixa("aferindo"), n: g.n, topicos: g.topicos, score, taxa, cobertura,
     calibracao: g.calibracao, liquida: g.liquida, horasEstimadas, metaTaxa,
     horasBaseadaEmRitmo: !!ritmo, questoesRestantes: restantes };
 }
@@ -1919,12 +1993,13 @@ const CONFIANCA_ROTULOS = { 1: "chute", 2: "dúvida", 3: "certeza" };
    Cruza três coisas que já existiam isoladas no app: dias até a prova
    (config.dataProva), o quanto cada disciplina "pesa" na banca segundo
    a Predição de Cobrança (PREDICOES, por tema) e o desempenho real do
-   usuário por disciplina (statsPorDisciplina). O resultado é uma lista
+   usuário por disciplina (diagnosticoDoEscopo). O resultado é uma lista
    priorizada do que estudar hoje, com uma cota sugerida de questões —
    não é mágica: é a meta DIÁRIA de sempre, só redistribuída pelo que
    mais pesa e pelo que está mais fraco. */
 const PLANO_STATUS = {
   naoIniciada: { fator: 1.00, nome: "Não iniciada" },
+  aferindo:    { fator: 1.00, nome: "Aferindo" },
   risco:       { fator: 1.35, nome: "Maior risco" },
   atencao:     { fator: 0.85, nome: "Precisa melhorar" },
   dominada:    { fator: 0.25, nome: "Domina" },
@@ -1939,12 +2014,22 @@ const PLANO_FASES = {
   base:    { id: "base",    nome: "Base",       desc: "Ampliar a cobertura do edital, sem descuidar do que já errou." },
   reforco: { id: "reforco", nome: "Reforço",   desc: "Reforçar os pontos fracos sem parar de cobrir o que falta." },
   reta:    { id: "reta",    nome: "Reta final", desc: "Só revisão: erros e questões vencidas. Nada de conteúdo novo." },
+  encerrada: { id: "encerrada", nome: "Pós-prova", desc: "Seu histórico de estudo continua disponível." },
 };
 function faseDoPlano(diasRestantes) {
   if (diasRestantes === null) return PLANO_FASES.base;
+  if (diasRestantes < 0) return PLANO_FASES.encerrada;
   if (diasRestantes <= 7) return PLANO_FASES.reta;
   if (diasRestantes <= 30) return PLANO_FASES.reforco;
   return PLANO_FASES.base;
+}
+
+function calendarioDaProva() {
+  const dataProva = APP_STATE.config.dataProva || editalDoFoco()?.dataProva || null;
+  const hoje = new Date().toLocaleDateString("sv-SE");
+  // Compare datas civis: a duração do dia local pode variar com o fuso.
+  const diasRestantes = dataProva ? (Date.parse(dataProva) - Date.parse(hoje)) / 864e5 : null;
+  return { dataProva, diasRestantes, fase: faseDoPlano(diasRestantes) };
 }
 
 /* ---------------- Meta do dia ----------------
@@ -2071,47 +2156,22 @@ function planoEstudoDirigido() {
   /* A data informada pelo candidato prevalece; na falta dela, usa-se a do
      edital da trilha, que agora existe em EDITAIS. Antes, quem não digitasse
      nada ficava sem contagem regressiva mesmo com data pública conhecida. */
-  const ed = editalDoFoco();
-  const dataProva = APP_STATE.config.dataProva || (ed && ed.dataProva) || null;
-  let diasRestantes = null;
-  if (dataProva) {
-    const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
-    const alvo = new Date(dataProva + "T00:00:00");
-    diasRestantes = Math.ceil((alvo - hoje) / 864e5);
-  }
-  const fase = faseDoPlano(diasRestantes);
-  const agora = Date.now();
+  const { dataProva, diasRestantes, fase } = calendarioDaProva();
+  const encerrada = fase.id === "encerrada";
 
-  /* Uma passada só, classificando cada questão liberada em "nova" (nunca
-     respondida) ou "erro" (última resposta errada — mesma semântica do
-     filtro 'só as que errei' do Banco, para o botão bater com a contagem). */
-  const porDisc = {};
-  for (const q of questoesDoEscopo()) {
-    const d = porDisc[q.disciplina] || (porDisc[q.disciplina] =
-      { disciplina: q.disciplina, total: 0, novas: 0, erros: 0, acertos: 0, totErros: 0 });
-    d.total++;
-    const hist = APP_STATE.respostas[q.id] || [];
-    if (!hist.length) { d.novas++; continue; }
-    for (const h of hist) { if (h.branco) continue; else if (h.correta) d.acertos++; else d.totErros++; }
-    const ultima = hist[hist.length - 1];
-    if (!ultima.branco && !ultima.correta) d.erros++;
-  }
+  const diagnostico = diagnosticoDoEscopo();
+  const discs = diagnostico.disciplinas;
 
   const naReta = fase.id === "reta";
-  const itens = Object.values(porDisc).map(d => {
-    const taxa = (d.acertos + d.totErros) ? d.acertos / (d.acertos + d.totErros) : null;
+  const itens = discs.map(d => {
+    const { statusId, errosPendentes } = d;
     /* Sem trilha escolhida cai no peso padrão para todas — o plano ainda
        funciona, só não sabe o que vale mais naquela prova. */
     const itens = editalDoFoco()?.itensPorDisciplina || {};
     const peso = itens[d.disciplina] ?? PLANO_ITENS_PADRAO;
-    let statusId;
-    if (taxa === null) statusId = "naoIniciada";
-    else if (taxa < 0.6) statusId = "risco";
-    else if (taxa < 0.8) statusId = "atencao";
-    else statusId = "dominada";
     /* Na reta final, conteúdo novo é descartado: só entra quem tem erro a
        revisar. Nas demais fases, novas e erros contam. */
-    const pendentes = naReta ? d.erros : d.novas + d.erros;
+    const pendentes = naReta ? errosPendentes : d.novas + errosPendentes;
     /* Modo do botão varia por fase, criando um gradiente real:
        - Base (>30d): cobertura primeiro — explora conteúdo novo se houver.
        - Reforço (8-30d): disciplina fraca com erro pendente vira revisão;
@@ -2120,12 +2180,12 @@ function planoEstudoDirigido() {
     const ehFraca = statusId === "risco" || statusId === "atencao";
     let modo;
     if (fase.id === "reta") modo = "revisar";
-    else if (fase.id === "reforco" && ehFraca && d.erros > 0) modo = "revisar";
+    else if (fase.id === "reforco" && ehFraca && errosPendentes > 0) modo = "revisar";
     else if (d.novas > 0) modo = "explorar";
     else modo = "revisar";
     const prioridade = pendentes > 0 ? peso * PLANO_STATUS[statusId].fator : 0;
-    return { disciplina: d.disciplina, novas: d.novas, erros: d.erros, pendentes,
-      taxa, statusId, statusNome: PLANO_STATUS[statusId].nome, peso, modo, prioridade };
+    return { disciplina: d.disciplina, novas: d.novas, erros: errosPendentes, pendentes,
+      taxa: d.taxaSuave, statusId, statusNome: PLANO_STATUS[statusId].nome, peso, modo, prioridade };
   }).filter(it => it.pendentes > 0).sort((a, b) => b.prioridade - a.prioridade);
 
   /* A cota do dia agora sai de metaDoDia(), que já resolve o padrão x o
@@ -2134,30 +2194,29 @@ function planoEstudoDirigido() {
   const hoje = metaDoDia();
   const metaDiaria = hoje.meta;
   const somaPrioridade = itens.reduce((s, it) => s + it.prioridade, 0) || 1;
-  const foco = itens.slice(0, 5).map(it => {
+  const foco = encerrada ? [] : itens.slice(0, 5).map(it => {
     const questoesSugeridas = Math.max(1, Math.round((it.prioridade / somaPrioridade) * metaDiaria));
     const feitasHoje = hoje.porDisciplina[it.disciplina] || 0;
     return { ...it, questoesSugeridas, feitasHoje,
       restantesHoje: Math.max(0, questoesSugeridas - feitasHoje),
       cumprida: feitasHoje >= questoesSugeridas };
   });
-  const fila = montarFilaDoDia(foco, hoje.restantes);
+  const fila = encerrada ? [] : montarFilaDoDia(foco, hoje.restantes);
 
   /* Revisão do dia, agregada: erros acumulados e questões vencidas no SRS. */
-  const totalErros = Object.values(porDisc).reduce((s, d) => s + d.erros, 0);
+  const totalErros = discs.reduce((s, d) => s + d.errosPendentes, 0);
   const devidasSRS = questoesDevidas().length;
 
   /* Trajetória (item 4): quanto do edital já foi ao menos visto uma vez, e
      em que estado estão as disciplinas. */
-  const discs = Object.values(porDisc);
-  const totalQuestoes = discs.reduce((s, d) => s + d.total, 0);
-  const novasRestantes = discs.reduce((s, d) => s + d.novas, 0);
+  const totalQuestoes = diagnostico.total;
+  const novasRestantes = diagnostico.novas;
   const progresso = {
     total: totalQuestoes,
     vistas: totalQuestoes - novasRestantes,
     cobertura: totalQuestoes ? (totalQuestoes - novasRestantes) / totalQuestoes : 0,
-    emRisco: itens.filter(it => it.statusId === "risco").length,
-    dominadas: discs.filter(d => (d.acertos + d.totErros) && d.acertos / (d.acertos + d.totErros) >= 0.8).length,
+    emRisco: discs.filter(d => d.statusId === "risco").length,
+    dominadas: discs.filter(d => d.statusId === "dominada").length,
   };
 
   /* Ritmo (item 3): só faz sentido com data marcada, dias pela frente e
@@ -2436,6 +2495,7 @@ function listaAssuntos(disciplina, { todoOBanco } = {}) {
 }
 
 function resetarDados() {
+  if (typeof chaveEnvelopeAtlas === "function") localStorage.removeItem(chaveEnvelopeAtlas());
   APP_STATE.respostas = {}; APP_STATE.srs = {}; APP_STATE.sessoes = [];
   if (MODO === "cloud" && CURRENT_USER) {
     /* Descarta o que ainda não subiu: sem isso, a fila drenaria depois
@@ -2561,22 +2621,42 @@ function calcularXP() { return detalharXP().total; }
    Devolve também os assuntos com a 1ª etapa cumprida e a janela da 2ª
    ainda aberta — é o que a tela mostra como "próximo teste". */
 const MEDALHA_RETENCAO = { n1: 10, min1: 8, spanDias1: 3, n2: 5, min2: 4, de: 7, ate: 14 };
-function medalhasRetencao({ agora = Date.now(), questoes = QUESTOES } = {}) {
+function medalhasRetencao({ agora = Date.now(), questoes = QUESTOES,
+  escopo = questoes === QUESTOES ? questoesDoEscopo() : questoes } = {}) {
   const R = MEDALHA_RETENCAO, dia = 864e5;
+  const liberados = new Set(escopo.map(q => q.id));
+  const ids = new Set();
   const porAssunto = new Map();
   for (const q of questoes) {
+    if (!q.id || ids.has(q.id)) continue;
+    ids.add(q.id);
     const hs = APP_STATE.respostas[q.id];
-    if (!hs || !hs.length) continue;
-    const primeira = hs.reduce((a, b) => ((a.data || 0) <= (b.data || 0) ? a : b));
+    const liberada = liberados.has(q.id);
+    if (!liberada && !hs?.length) continue;
+    const texto = (q.enunciado || "").normalize("NFC").trim().toLowerCase().replace(/\s+/g, " ");
+    if (!texto) continue;
     const chave = q.disciplina + "\u0000" + q.assunto;
-    if (!porAssunto.has(chave)) porAssunto.set(chave, { disciplina: q.disciplina, assunto: q.assunto, ined: [] });
-    porAssunto.get(chave).ined.push({ qid: q.id, data: primeira.data || 0, ok: !!primeira.correta && !primeira.branco });
+    if (!porAssunto.has(chave)) porAssunto.set(chave, {
+      disciplina: q.disciplina, assunto: q.assunto, disponiveis: new Set(), primeiras: new Map(),
+    });
+    const grupo = porAssunto.get(chave);
+    if (liberada) grupo.disponiveis.add(texto);
+    if (!hs?.length) continue;
+    const primeira = hs.reduce((a, b) => ((a.data || 0) <= (b.data || 0) ? a : b));
+    const data = primeira.data || 0;
+    const anterior = grupo.primeiras.get(texto);
+    if (data <= agora && (!anterior || data < anterior.data)) {
+      grupo.primeiras.set(texto, { data, ok: !!primeira.correta && !primeira.branco, liberada });
+    }
   }
-  const conquistadas = [], emAndamento = [];
-  for (const g of porAssunto.values()) {
-    const ined = g.ined.sort((a, b) => a.data - b.data);
-    let achou = false;
-    for (let i = 0; i + R.n1 <= ined.length && !achou; i++) {
+  const conquistadas = [], emAndamento = [], elegiveis = [];
+  for (const { disciplina, assunto, disponiveis, primeiras } of porAssunto.values()) {
+    if (disponiveis.size < R.n1 + R.n2 && primeiras.size < R.n1 + R.n2) continue;
+    const ined = [...primeiras.values()].sort((a, b) => a.data - b.data);
+    for (const texto of primeiras.keys()) disponiveis.delete(texto);
+    const restantes = disponiveis.size;
+    let conquista, pendencia;
+    for (let i = 0; i + R.n1 <= ined.length; i++) {
       const w = ined.slice(i, i + R.n1);
       if (w[R.n1 - 1].data - w[0].data > R.spanDias1 * dia) continue;
       const a1 = w.filter(x => x.ok).length;
@@ -2587,18 +2667,35 @@ function medalhasRetencao({ agora = Date.now(), questoes = QUESTOES } = {}) {
       if (seg.length === R.n2) {
         const a2 = seg.filter(x => x.ok).length;
         if (a2 >= R.min2) {
-          conquistadas.push({ ...g, ined: undefined, d1, a1, d2: seg[R.n2 - 1].data, a2 });
-          achou = true;
+          conquista = { disciplina, assunto, d1, a1, d2: seg[R.n2 - 1].data, a2 };
+          break;
         }
-      } else if (agora <= fecha) {
-        emAndamento.push({ ...g, ined: undefined, d1, a1, abre, fecha, feitas: seg.length, acertos: seg.filter(x => x.ok).length });
-        achou = true; /* uma pendência por assunto basta */
+      } else if (!pendencia && agora <= fecha && restantes >= R.n2 - seg.length &&
+                 w.every(x => x.liberada) && seg.every(x => x.liberada)) {
+        const acertos = seg.filter(x => x.ok).length;
+        if (acertos + R.n2 - seg.length >= R.min2)
+          pendencia = { disciplina, assunto, d1, a1, abre, fecha, feitas: seg.length, acertos };
       }
     }
+    if (conquista) { conquistadas.push(conquista); continue; }
+    if (pendencia) {
+      emAndamento.push(pendencia);
+      elegiveis.push({ disciplina, assunto });
+      continue;
+    }
+    /* Uma nova primeira etapa pode aproveitar o fim da sequência recente.
+       Reserve cinco inéditas para a segunda etapa antes de oferecer a meta. */
+    let aproveitadas = 0, erros = 0;
+    for (const x of ined.slice(-(R.n1 - 1)).reverse()) {
+      if (!x.liberada || agora - x.data > R.spanDias1 * dia) break;
+      if (!x.ok && ++erros > R.n1 - R.min1) break;
+      aproveitadas++;
+    }
+    if (restantes + aproveitadas >= R.n1 + R.n2) elegiveis.push({ disciplina, assunto });
   }
   conquistadas.sort((a, b) => b.d2 - a.d2);
   emAndamento.sort((a, b) => a.abre - b.abre);
-  return { conquistadas, emAndamento };
+  return { conquistadas, emAndamento, elegiveis };
 }
 
 /* ---------------- Desempenho por assunto (Atlas) ----------------
