@@ -24,6 +24,26 @@ ler o arquivo. A memória do professor é `app/.claude/DOSSIE-PROFESSOR.md` (map
 o que foi medido por banca, régua da questão comentada, lições). As lições aprovadas de cada
 etapa entram na seção 4 do dossiê: é assim que ele é refinado.
 
+## 03/12/2026 — PM-BA: Direito Administrativo (v7.307, commit local, NÃO publicada)
+- Lote 201 = Direito Administrativo, 97 questões (spec `pmba201.py` + `_a/_b/_c`), 6 assuntos: princípios,
+  organização direta/indireta, agências reguladoras e executivas, agentes públicos, poderes, poder de polícia.
+  Trilha PM-BA = 1.154 questões. Cabeçalho do lote diz "conferido contra a lei, a jurisprudência do STF e a
+  doutrina majoritária" (novo ramo em `gerar_lote.py`).
+- Excluídas 4 (motivo no cabeçalho de `pmba201.py`): DSO61670 (LIA pós-Lei 14.230 torna D também certa),
+  DSO59975 e DSO59950 (nenhuma alternativa correta; ADCT 19 exige 5 anos "continuados"), DSO60812 (abuso x
+  desvio de poder: B tão defensável quanto o gabarito C).
+- Gabaritos discutíveis mantidos com explicação no `res`: DSO65156, DSO61678, DSO61675, DSO60704, DSO58743,
+  DSO59966, DSO41993, DSO41825, DSO67064, DSO61671.
+- Crítico + professor-banca aplicados (Tema 532 com ordem de polícia indelegável, "ausência de tutela" das
+  reguladoras como exceção legal, rótulos literalidade, campos `banca` genéricos reescritos).
+- Lacuna de conteúdo (acervo não tem): atos administrativos, responsabilidade civil do Estado, controle,
+  improbidade, processo administrativo. Conferir no edital SAEB/02/2022 antes de considerar a disciplina coberta.
+- Estrategista: cobertura ~40/80 itens (ESTIMATIVA) contra corte de 48. Próximo = Informática (34) + Direito
+  Penal Militar (14) em dois lotes curtos (+13 itens, ESTIMATIVA), depois História (44); Direitos Humanos (71,
+  ~3 itens) por último e limitado. Antes, ver se "Legislação Extravagante Federal" (51) cai em Igualdade ou
+  Penal Militar. O "15%" que o validador dá para Administrativo não bate com 6/80 = 7,5%: conferir a conta em
+  `scripts/validar.js`.
+
 ## 03/12/2026 — PM-BA: Matemática (v7.306, commit local, NÃO publicada)
 - Lote 200 = Matemática, 98 questões (spec `pmba200.py` + `_a/_b/_c`), 7 assuntos: naturais/divisibilidade/
   MMC-MDC 25, equações e sistemas do 1º grau 21, combinatória 16, frações/regra de três 14, 2º grau 9,
