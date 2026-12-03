@@ -24,6 +24,24 @@ ler o arquivo. A memória do professor é `app/.claude/DOSSIE-PROFESSOR.md` (map
 o que foi medido por banca, régua da questão comentada, lições). As lições aprovadas de cada
 etapa entram na seção 4 do dossiê: é assim que ele é refinado.
 
+## 03/12/2026 — PM-BA: Informática + Direito Penal Militar (v7.308, commit local, NÃO publicada)
+- Lote 202 = Informática, 32 questões (spec `pmba202.py`; 6 assuntos: SO, texto, planilhas, apresentações,
+  internet/nuvem, redes). Excluídas DSO5925 e DSO5912 (resposta depende de valores numa imagem). DSO20926 e
+  DSO5965 com `aviso`. Cabeçalho: "conferido contra a documentação e o funcionamento atual dos programas".
+- Lote 203 = Direito Penal Militar, 14 questões (spec `pmba203.py`), todas da parte especial (tempo de paz).
+  CPM conferido no Planalto em 03/12/2026 com a Lei 14.688/2023 (tirou "ou assemelhado" dos arts. 149-151;
+  art. 177 § 1º-A novo; art. 303 "servidor público"). Nenhuma excluída.
+- Trilha PM-BA = 1.200 questões. Disciplinas ainda sem questão: História, Geografia, Atualidades, Direitos
+  Humanos. ("Legislação Extravagante Federal" do acervo = lote 190 de Igualdade, já feito.)
+- Crítico + professor-banca aplicados (Excel pt-BR: vírgula é separador decimal; DSO1031 E = usurpação +
+  fim da prevaricação; art. 199 também tem forma culposa; tirada a heurística "absoluto = errado").
+- Lacunas (acervo não tem): Informática sem segurança da informação, e-mail (SMTP/POP/IMAP) e redes além de
+  HTTP/TCP-IP; Penal Militar sem parte geral e sem art. 9º (crime militar). Autorais só depois de conferir o
+  edital SAEB/02/2022.
+- Estrategista: cobertura ~53/80 itens (ESTIMATIVA), corte 48. Próximo = História (44) + Geografia (19) juntas
+  (~16 itens, ESTIMATIVA); depois Direitos Humanos limitado a ~25-30; Atualidades por último (autoral perto da
+  prova).
+
 ## 03/12/2026 — PM-BA: Direito Administrativo (v7.307, commit local, NÃO publicada)
 - Lote 201 = Direito Administrativo, 97 questões (spec `pmba201.py` + `_a/_b/_c`), 6 assuntos: princípios,
   organização direta/indireta, agências reguladoras e executivas, agentes públicos, poderes, poder de polícia.
