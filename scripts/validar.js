@@ -796,7 +796,8 @@ function validar({ quieto = false } = {}) {
   const AUTORAIS_CE = AUTORAIS.filter(q => q.tipo !== "ME");
   const N_ME = QUESTOES.filter(q => q.tipo === "ME").length;
 
-  const portugues = AUTORAIS.filter(q => q.disciplina === "Língua Portuguesa");
+  // Questões reais FCC/IBFC da PM-BA não entram: este aviso mede o Português autoral da PC-AL.
+  const portugues = AUTORAIS.filter(q => q.disciplina === "Língua Portuguesa" && q.concurso !== "PMBA");
   if (portugues.length >= 30) {
     const comTexto = portugues.filter(q => q.textoApoio).length;
     const fatiaTexto = comTexto / portugues.length;

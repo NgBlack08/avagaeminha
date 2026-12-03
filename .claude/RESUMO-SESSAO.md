@@ -24,6 +24,42 @@ ler o arquivo. A memória do professor é `app/.claude/DOSSIE-PROFESSOR.md` (map
 o que foi medido por banca, régua da questão comentada, lições). As lições aprovadas de cada
 etapa entram na seção 4 do dossiê: é assim que ele é refinado.
 
+## 03/12/2026 — PM-BA: Língua Portuguesa (v7.305, commit local, NÃO publicada)
+- Lotes 195–199 = Português, 513 questões em 17 assuntos: 195 semântica/tipologia/interpretação (119),
+  196 sintaxe (88), 197 concordância/colocação/crase/pontuação (111), 198 classes de palavras e verbo
+  (113), 199 conectivos/advérbio/QUE-SE/ortografia (82). Trilha PM-BA: 959 questões.
+- Specs divididas em partes `spec/pmbaNNN_[a-z].py`, carregadas em ordem pela principal
+  (`_z.py` por último, com as notas). Exec manual exige `g={'__file__': 'spec/pmbaNNN.py'}`.
+- O sublinhado do original se perdeu na extração (~145 questões falam em "sublinhado/destacado/
+  grifado"; ~110 levaram nota ou colchetes, o resto tem destaque inferível pelo trecho citado). Recursos novos do `gerar_lote.py`, todos por questão no spec:
+  `nota(dso, texto)` → "[Nota do QuestLab: o destaque do original se perdeu… texto]" no enunciado;
+  `SPEC[dso]["alts"] = {"A": ...}` troca o texto da alternativa (ex.: palavra destacada entre
+  colchetes, quando duas alternativas ficariam idênticas); `["ta"]`/`["enun"]` movem um texto que
+  veio dentro do enunciado para o textoApoio; `["aviso"]` = nota livre (ex.: alternativa ajustada
+  porque o original tinha duas idênticas — DSO3779, DSO66408).
+- Excluídas: DSO20848 (afirmativas I–V faltando), DSO3787 = DSO6058 e DSO3768 = DSO6052
+  (duplicatas exatas), DSO17331 (gabarito trata VTI + se como passiva; é sujeito indeterminado)
+  e ~20 que dependem de imagem (baixar exige permissão do usuário).
+- Gabarito discutível seguido com aviso no comentário: DSO3760, DSO58019, DSO3778, DSO17381,
+  DSO17503, DSO17687, DSO58037, DSO65847, DSO59130.
+- **Revisão de fim de etapa (3 agentes), aplicada:** excluídas DSO3765 e DSO66412 (mesmo critério da
+  DSO17331: pela gramática tradicional nenhuma alternativa sobra) e DSO65823 (gabarito "V.Sa. está
+  equivocada" para Rousseau); notas em DSO17384, DSO20862, DSO14219, DSO17463, DSO17375, DSO14217,
+  DSO3761, DSO61579; lixo da fonte tirado da alternativa D da DSO16911; constantes HIF, INV e CRASE
+  corrigidas; "molde repetido" e "absolutos nas erradas" deixaram de ser apresentados como padrão
+  de banca; 4 rótulos de pegadinha reclassificados; cabeçalho dos lotes de Português fala em
+  norma-padrão (não "letra da lei"); `validar.js` passou a medir o texto-base de Português só da PC-AL
+  (a PM-BA mascarava o aviso: 38% → 20,6% real).
+- **Pendências apontadas e NÃO feitas:** `fundamento` genérico em ~329 questões ("Crase.") e
+  `comoBancaPensa` vazio em ~138 ("Molde da FCC."); `peg` = troca-conceito em ~96% (precisa de rótulos
+  de Português no DNA_BANCA); [sic] nos enunciados com desvio (DSO58019, DSO17687); correções menores
+  de `res` em DSO47549, DSO65824, DSO50833, DSO44911, DSO3759; lacunas: funções da linguagem (0),
+  discurso direto/indireto (3). dados-base.js cresceu 18% (8,7 → 10,3 MB): publicar só depois de 06/12.
+- Estrategista: próximo = Matemática (105 no acervo, ~8 itens ESTIMATIVA), depois Administrativo (101)
+  e Direitos Humanos + Penal Militar (85). História/Geografia/Informática/Atualidades (102 questões
+  para ~32 itens ESTIMADOS) e Igualdade (acervo esgotado) precisam de outra fonte. Depois de 06/12:
+  marcar o simulado PM-BA como "cobertura parcial: 26/80 itens".
+
 ## 03/12/2026 — PM-BA: Direito Penal (v7.304, commit local, NÃO publicada)
 - Lotes 193 e 194 = Direito Penal (98 + 96 questões; specs `spec/pmba193.py` + `pmba193_b.py`
   e `pmba194.py` + `pmba194_b.py`). Spec longa demais para o shell do Windows: a 2ª metade vai
