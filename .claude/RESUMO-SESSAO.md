@@ -8,7 +8,7 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
-**No ar:** v7.297 (`3aad53f`, plano de reta final PC-AL; publicado e verificado em 28/11: Pages success, site = 7.297). Antes: v7.296 (`c88d7ae`, corrige o arraste por toque da lupa no pergaminho do login no celular). Verificado em 28/11: Pages `success`, site = 7.296, `main` = `origin/main`.
+**No ar:** v7.308 (`ee7104a`, publicado em 03/12/2026 a pedido do usuário: trilha PM-BA completa até o lote 203, 1.200 questões; site = 7.308 verificado). Antes: v7.297 (`3aad53f`, plano de reta final PC-AL; publicado e verificado em 28/11: Pages success, site = 7.297). Antes: v7.296 (`c88d7ae`, corrige o arraste por toque da lupa no pergaminho do login no celular). Verificado em 28/11: Pages `success`, site = 7.296, `main` = `origin/main`.
 Antes: v7.295 (`5a19b7a`, pergaminho interativo no login + correções de foco, leitura e layout do login Atlas; imagens `imagens/pergaminho-*.webp`, mudanças em `js/auth.js` e `css/atlas.css`).
 Antes: v7.288 (`a5ba3e9`, correções da revisão crítica, seção abaixo).
 Antes: v7.287 (`7223a14`, dashboard Atlas + ícones). Banco com 8.718 questões (7.290 C/E + 1.428 ME).
@@ -24,7 +24,7 @@ ler o arquivo. A memória do professor é `app/.claude/DOSSIE-PROFESSOR.md` (map
 o que foi medido por banca, régua da questão comentada, lições). As lições aprovadas de cada
 etapa entram na seção 4 do dossiê: é assim que ele é refinado.
 
-## 03/12/2026 — PM-BA: Informática + Direito Penal Militar (v7.308, commit local, NÃO publicada)
+## 03/12/2026 — PM-BA: Informática + Direito Penal Militar (v7.308, publicada em 03/12)
 - Lote 202 = Informática, 32 questões (spec `pmba202.py`; 6 assuntos: SO, texto, planilhas, apresentações,
   internet/nuvem, redes). Excluídas DSO5925 e DSO5912 (resposta depende de valores numa imagem). DSO20926 e
   DSO5965 com `aviso`. Cabeçalho: "conferido contra a documentação e o funcionamento atual dos programas".
@@ -42,7 +42,7 @@ etapa entram na seção 4 do dossiê: é assim que ele é refinado.
   (~16 itens, ESTIMATIVA); depois Direitos Humanos limitado a ~25-30; Atualidades por último (autoral perto da
   prova).
 
-## 03/12/2026 — PM-BA: Direito Administrativo (v7.307, commit local, NÃO publicada)
+## 03/12/2026 — PM-BA: Direito Administrativo (v7.307, publicada em 03/12)
 - Lote 201 = Direito Administrativo, 97 questões (spec `pmba201.py` + `_a/_b/_c`), 6 assuntos: princípios,
   organização direta/indireta, agências reguladoras e executivas, agentes públicos, poderes, poder de polícia.
   Trilha PM-BA = 1.154 questões. Cabeçalho do lote diz "conferido contra a lei, a jurisprudência do STF e a
@@ -62,7 +62,7 @@ etapa entram na seção 4 do dossiê: é assim que ele é refinado.
   Penal Militar. O "15%" que o validador dá para Administrativo não bate com 6/80 = 7,5%: conferir a conta em
   `scripts/validar.js`.
 
-## 03/12/2026 — PM-BA: Matemática (v7.306, commit local, NÃO publicada)
+## 03/12/2026 — PM-BA: Matemática (v7.306, publicada em 03/12)
 - Lote 200 = Matemática, 98 questões (spec `pmba200.py` + `_a/_b/_c`), 7 assuntos: naturais/divisibilidade/
   MMC-MDC 25, equações e sistemas do 1º grau 21, combinatória 16, frações/regra de três 14, 2º grau 9,
   geometria e trigonometria 8, probabilidade 5. Trilha PM-BA: 1.057 questões (cobertura ~34/80 itens, ESTIMATIVA).
