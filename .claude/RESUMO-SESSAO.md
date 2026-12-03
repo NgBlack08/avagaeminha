@@ -17,6 +17,18 @@ Fase 2 do duelo APLICADA no Supabase em 28/11 (migração `duelo_fase2_remove_co
 Achados do crítico no duelo, **não corrigidos** (deixar para depois da prova): o desafiante escolhe os qids antes do relógio (servidor deveria sortear); gabaritos no bundle; `recusar_desafio` aceita recusa depois de iniciado; farm com n=1; sem expiração; grants amplos em `desafios`. Detalhes em `side-session-notes/.../critico-duelo-fase2.md`.
 Pendente: teste do duelo com duas contas reais.
 
+## 03/12/2026 — PM-BA: Direito Constitucional (v7.303, commit local, NÃO publicada)
+- Lotes 191 e 192 = Direito Constitucional (101 + 101 questões; specs `spec/pmba191.py` e
+  `pmba192.py`, que usam um helper `q(...)` em vez de dict literal). Gabaritos conferidos
+  contra a CF/88, já com EC 131/2023 (perda de nacionalidade), EC 133/2024 (30% pretos e
+  pardos) e EC 114/2021 (renda básica). DSO67037 (lei estadual que pune policial civil por
+  se manifestar) segue o gabarito da banca e o comentário avisa que a questão é discutível.
+- `validar.js`: a regra de enunciado duplicado agora compara enunciado + alternativas quando
+  a questão tem `alternativas` (comandos genéricos de ME repetiam; caso PMBA-DSO42099 x DSO61055).
+- Trilha PM-BA: 253 questões (Constitucional 202 + Igualdade 51). Falta: Português 540,
+  Penal 198, Matemática 105, Administrativo 101, Direitos Humanos 71, História 44,
+  Informática 34, Geografia 19, Penal Militar 14, Atualidades 5.
+
 ## 29/11/2026 — Trilha PM-BA, fase 1 (v7.302, commit local, NÃO publicada)
 Decidido com o usuário: entrar com as 1.384 questões FCC/IBFC do RadarDSO
 (`material/RadarDSO-PMBA/radardso-pmba-com-gabarito.json`, gabarito completo)

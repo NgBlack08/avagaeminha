@@ -526,7 +526,9 @@ function validar({ quieto = false } = {}) {
     if (vistosId.has(q.id)) erros.push(`${onde}: ID repetido (já usado)`);
     else vistosId.set(q.id, true);
 
-    const chave = normalizar(q.enunciado);
+    // Em múltipla escolha o comando costuma ser genérico ("De acordo com a CF, ..."):
+    // a questão é a mesma só se as alternativas também forem.
+    const chave = normalizar(q.enunciado) + (Array.isArray(q.alternativas) ? "|" + q.alternativas.map(normalizar).join("|") : "");
     if (vistosEnunciado.has(chave)) erros.push(`${onde}: enunciado idêntico ao de ${vistosEnunciado.get(chave)}`);
     else vistosEnunciado.set(chave, q.id);
   }
