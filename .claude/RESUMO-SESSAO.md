@@ -17,6 +17,13 @@ Fase 2 do duelo APLICADA no Supabase em 28/11 (migração `duelo_fase2_remove_co
 Achados do crítico no duelo, **não corrigidos** (deixar para depois da prova): o desafiante escolhe os qids antes do relógio (servidor deveria sortear); gabaritos no bundle; `recusar_desafio` aceita recusa depois de iniciado; farm com n=1; sem expiração; grants amplos em `desafios`. Detalhes em `side-session-notes/.../critico-duelo-fase2.md`.
 Pendente: teste do duelo com duas contas reais.
 
+## Regra permanente (03/12/2026): três agentes ao fim de CADA etapa
+Crítico, estrategista e **professor-banca** (avaliador de banca de concurso). As definições estão em
+`QuestLab/.claude/agents/*.md`; se o tipo não estiver carregado, usar general-purpose mandando
+ler o arquivo. A memória do professor é `app/.claude/DOSSIE-PROFESSOR.md` (mapa das fontes,
+o que foi medido por banca, régua da questão comentada, lições). As lições aprovadas de cada
+etapa entram na seção 4 do dossiê: é assim que ele é refinado.
+
 ## 03/12/2026 — PM-BA: Direito Penal (v7.304, commit local, NÃO publicada)
 - Lotes 193 e 194 = Direito Penal (98 + 96 questões; specs `spec/pmba193.py` + `pmba193_b.py`
   e `pmba194.py` + `pmba194_b.py`). Spec longa demais para o shell do Windows: a 2ª metade vai
@@ -26,10 +33,29 @@ Pendente: teste do duelo com duas contas reais.
   (B e E corretas: roubo e extorsão simples têm a mesma pena) e DSO66211 (ação penal dos
   crimes sexuais mudou com a Lei 13.718/2018). Seguem a banca, com aviso no comentário:
   DSO66058, DSO66062, DSO46364, DSO63286 e DSO63392 (mais as já anotadas do lote 193).
-- Trilha PM-BA: 447 questões (Constitucional 202 + Penal 194 + Igualdade 51). Falta:
+- Trilha PM-BA: 446 questões (Constitucional 202 + Penal 193 + Igualdade 51). Falta:
   Português 540, Matemática 105, Administrativo 101, Direitos Humanos 71, História 44,
   Informática 34, Geografia 19, Penal Militar 14, Atualidades 5.
 - `versionar.js X.Y` fixa a versão (útil para reversionar sem pular número).
+- **Revisão de fim de etapa (1ª rodada dos 3 agentes), aplicada em `spec/pmba_penal_ajustes.py`**
+  (exec no fim de pmba193.py e pmba194.py):
+  - `assunto` pelo 3º nível do RadarDSO: Fato típico 30, Ilicitude 29, Culpabilidade 24, Erro de tipo e
+    descriminantes 15, Consumação e tentativa 33, mais Patrimônio 32, Pessoa 14, Administração 9, Sexual 7.
+  - DSO51190 saiu por quase-duplicata da DSO41998. Penal fica com 193 e a trilha PM-BA com 446.
+  - Corrigidos os comentários de DSO6337, DSO71276, DSO66106, DSO44338 × DSO59641 (cruzados),
+    DSO4710/64607/59620 (Lei 10.684/2003), DSO66209 e mais 7 menores; 4 rótulos `negacao-dupla`/
+    `troca-numerica` → `literalidade`; macetes de tentativa e de corrupção.
+- **Pendências apontadas e NÃO feitas:**
+  - (a) `probReaparecer` vem de uma tabela fixa por dificuldade (`gerar_lote.py:54`) e o app mostra
+    "Reaparecimento estimado ≈ 60%" (`js/app.js:1934`). É número sem medição, em todas as trilhas;
+    mexer no app.js só depois de 06/12.
+  - (b) `detalhes-direito-penal.js` cresceu 47% com a PM-BA, e quem estuda para a PC-AL baixa esse
+    peso a mais. Por isso publicar 7.302–7.304 só depois de 06/12.
+  - (c) Os nomes de `assunto` da PM-BA levam prefixo ("Código Penal — ") e os da PC-AL não.
+  - (d) Estrategista: Português a seguir, em 5 lotes por assunto, mantendo os textos de apoio
+    inteiros (470 de 540 têm `texto_apoio`). Depois Administrativo e, em seguida, Penal Militar com
+    Direitos Humanos. História, Geografia, Atualidades e Informática têm acervo fraco (102 questões
+    para ~32 itens ESTIMADOS) e precisam de outra fonte.
 
 ## 03/12/2026 — PM-BA: Direito Constitucional (v7.303, commit local, NÃO publicada)
 - Lotes 191 e 192 = Direito Constitucional (101 + 101 questões; specs `spec/pmba191.py` e

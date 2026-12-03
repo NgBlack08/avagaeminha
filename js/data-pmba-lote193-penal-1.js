@@ -13,7 +13,7 @@
 
 const QUESTOES_PMBA_LOTE193 = [
   {
-    id: "PMBA-DSO6265", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crime e contravenção",
+    id: "PMBA-DSO6265", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime e contravenção",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO6265), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -39,7 +39,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50216", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Conduta",
+    id: "PMBA-DSO50216", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Conduta",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
     origem: "FCC - 2014 — questão do acervo RadarDSO (DSO50216), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -65,7 +65,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40951", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Iter criminis",
+    id: "PMBA-DSO40951", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Iter criminis",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
     origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO40951), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -91,7 +91,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO32979", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Coação física irresistível",
+    id: "PMBA-DSO32979", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Coação física irresistível",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
     origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO32979), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -116,7 +116,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40954", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes supralegais da tipicidade",
+    id: "PMBA-DSO40954", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Excludentes supralegais da tipicidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
     origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO40954), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -142,7 +142,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO60894", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Dolo e culpa",
+    id: "PMBA-DSO60894", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo e culpa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
     origem: "FCC - 2012 — questão do acervo RadarDSO (DSO60894), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -168,7 +168,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50213", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Dolo",
+    id: "PMBA-DSO50213", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
     origem: "FCC - 2015 — questão do acervo RadarDSO (DSO50213), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -194,7 +194,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40913", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Culpa",
+    id: "PMBA-DSO40913", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Culpa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO40913), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -220,7 +220,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40850", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Teorias do dolo",
+    id: "PMBA-DSO40850", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Teorias do dolo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
     origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO40850), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -245,7 +245,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50204", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Dolo direto de segundo grau",
+    id: "PMBA-DSO50204", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo direto de segundo grau",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "FCC - 2022 — questão do acervo RadarDSO (DSO50204), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -271,7 +271,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71281", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crime culposo",
+    id: "PMBA-DSO71281", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime culposo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2006,
     origem: "FCC - 2006 — questão do acervo RadarDSO (DSO71281), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -297,7 +297,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71276", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Dolo eventual e culpa em concurso",
+    id: "PMBA-DSO71276", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo eventual e culpa em concurso",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2010,
     origem: "FCC - 2010 — questão do acervo RadarDSO (DSO71276), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -315,15 +315,15 @@ const QUESTOES_PMBA_LOTE193 = [
       palavraCritica: "instiga",
     },
     comentario: {
-      resolucao: "A, conforme o gabarito. José, ao instigar a velocidade esperando o atropelamento, assume o risco do resultado (dolo eventual, na leitura da banca); João, sem saber do propósito, apenas dirige em velocidade imprudente — culpa. No concurso de pessoas cada um responde na medida de sua culpabilidade (art. 29).",
-      fundamento: "CP, arts. 18 e 29.",
-      macete: "Cada concorrente responde pelo próprio elemento subjetivo.",
+      resolucao: "A, conforme o gabarito. José, ao instigar a velocidade esperando o atropelamento, assume o risco do resultado (dolo eventual, na leitura da banca); João, sem saber do propósito, apenas dirige em velocidade imprudente — culpa. Não há concurso de pessoas entre dolo e culpa, porque falta o vínculo subjetivo: cada um responde pelo seu crime (José por homicídio doloso; João por homicídio culposo na direção de veículo, CTB, art. 302).",
+      fundamento: "CP, arts. 18 e 29; CTB, art. 302.",
+      macete: "Dolo de um + culpa do outro = crimes separados, sem concurso de pessoas.",
       erroComum: "Dar a João o mesmo dolo de José.",
       comoBancaPensa: "Exige separar a intenção de quem instiga da de quem executa.",
     },
   },
   {
-    id: "PMBA-DSO71275", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Modalidades de culpa",
+    id: "PMBA-DSO71275", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Modalidades de culpa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
     origem: "FCC - 2009 — questão do acervo RadarDSO (DSO71275), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -349,7 +349,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71273", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crime preterdoloso",
+    id: "PMBA-DSO71273", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime preterdoloso",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
     origem: "FCC - 2009 — questão do acervo RadarDSO (DSO71273), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -375,7 +375,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71269", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crime culposo",
+    id: "PMBA-DSO71269", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime culposo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2011,
     origem: "FCC - 2011 — questão do acervo RadarDSO (DSO71269), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -401,7 +401,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71266", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crime qualificado pelo resultado",
+    id: "PMBA-DSO71266", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime qualificado pelo resultado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
     origem: "FCC - 2014 — questão do acervo RadarDSO (DSO71266), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -427,7 +427,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71258", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Dolo e culpa",
+    id: "PMBA-DSO71258", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo e culpa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
     origem: "FCC - 2015 — questão do acervo RadarDSO (DSO71258), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -453,7 +453,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO60893", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crime culposo",
+    id: "PMBA-DSO60893", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime culposo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2006,
     origem: "FCC - 2006 — questão do acervo RadarDSO (DSO60893), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -479,7 +479,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71272", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Culpa consciente",
+    id: "PMBA-DSO71272", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Culpa consciente",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
     origem: "FCC - 2012 — questão do acervo RadarDSO (DSO71272), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -505,7 +505,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71268", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Plano subjetivo",
+    id: "PMBA-DSO71268", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Plano subjetivo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
     origem: "FCC - 2013 — questão do acervo RadarDSO (DSO71268), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -531,7 +531,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71259", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Culpa imprópria",
+    id: "PMBA-DSO71259", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Culpa imprópria",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
     origem: "FCC - 2015 — questão do acervo RadarDSO (DSO71259), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -557,7 +557,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50209", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Nexo causal",
+    id: "PMBA-DSO50209", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Nexo causal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
     origem: "FCC - 2015 — questão do acervo RadarDSO (DSO50209), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -583,7 +583,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50208", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Nexo causal",
+    id: "PMBA-DSO50208", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Nexo causal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
     origem: "FCC - 2016 — questão do acervo RadarDSO (DSO50208), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -609,7 +609,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO20863", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Causalidade e tentativa",
+    id: "PMBA-DSO20863", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Causalidade e tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
     origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO20863), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -634,7 +634,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50215", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Tipicidade",
+    id: "PMBA-DSO50215", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Tipicidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
     origem: "FCC - 2021 — questão do acervo RadarDSO (DSO50215), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -660,7 +660,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50214", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Exclusão da tipicidade",
+    id: "PMBA-DSO50214", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Exclusão da tipicidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
     origem: "FCC - 2014 — questão do acervo RadarDSO (DSO50214), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -686,7 +686,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50212", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Elementos do crime",
+    id: "PMBA-DSO50212", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Elementos do crime",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
     origem: "FCC - 2015 — questão do acervo RadarDSO (DSO50212), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -712,7 +712,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50210", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Tipicidade",
+    id: "PMBA-DSO50210", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Tipicidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
     origem: "FCC - 2014 — questão do acervo RadarDSO (DSO50210), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -738,7 +738,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50207", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Omissão imprópria",
+    id: "PMBA-DSO50207", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Omissão imprópria",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "FCC - 2022 — questão do acervo RadarDSO (DSO50207), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -764,7 +764,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63078", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-DSO63078", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
     origem: "FCC - 2012 — questão do acervo RadarDSO (DSO63078), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -790,7 +790,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63071", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Estado de necessidade",
+    id: "PMBA-DSO63071", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "FCC - 2017 — questão do acervo RadarDSO (DSO63071), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -816,7 +816,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO45802", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Estado de necessidade",
+    id: "PMBA-DSO45802", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
     origem: "FCC - 2026 — questão do acervo RadarDSO (DSO45802), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -842,7 +842,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO44338", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Estado de necessidade x legítima defesa",
+    id: "PMBA-DSO44338", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade x legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
     origem: "FCC - 2025 — questão do acervo RadarDSO (DSO44338), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -860,15 +860,15 @@ const QUESTOES_PMBA_LOTE193 = [
       palavraCritica: "funcionário",
     },
     comentario: {
-      resolucao: "D, conforme o gabarito. Contra Lucas, Rodrigo agia em legítima defesa; o funcionário, porém, não agrediu ninguém. A banca adotou a corrente de que a lesão ao terceiro inocente, sacrificado para salvar a própria vida, se justifica pelo estado de necessidade. Há corrente que aplica o art. 73 (aberratio ictus) e mantém a legítima defesa; a FCC ficou com a primeira.",
+      resolucao: "D, conforme o gabarito. Contra Lucas, Rodrigo agia em legítima defesa; o funcionário, porém, não agrediu ninguém. A banca adotou a corrente de que a lesão ao terceiro inocente, sacrificado para salvar a própria vida, se justifica pelo estado de necessidade. Há corrente que aplica o art. 73 (aberratio ictus) e mantém a legítima defesa; a FCC ficou com a primeira. Atenção: em 2009 (DSO59641) a própria FCC estendeu a legítima defesa ao terceiro atingido por erro na execução. As duas leituras existem; leia o que o enunciado pede.",
       fundamento: "CP, arts. 24, 25 e 73.",
-      macete: "Agressor = legítima defesa; inocente atingido = estado de necessidade (corrente da banca).",
+      macete: "Terceiro inocente atingido ao se defender: a FCC já aceitou as duas teses (estado de necessidade, ou art. 73 + legítima defesa).",
       erroComum: "Marcar legítima defesa real sem notar que a vítima é terceiro.",
       comoBancaPensa: "Explora divergência doutrinária.",
     },
   },
   {
-    id: "PMBA-DSO41974", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-DSO41974", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
     origem: "FCC - 2019 — questão do acervo RadarDSO (DSO41974), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -894,7 +894,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41973", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-DSO41973", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
     origem: "FCC - 2019 — questão do acervo RadarDSO (DSO41973), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -920,7 +920,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41969", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Estado de necessidade",
+    id: "PMBA-DSO41969", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "FCC - 2022 — questão do acervo RadarDSO (DSO41969), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -946,7 +946,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40878", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Legítima defesa",
+    id: "PMBA-DSO40878", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
     origem: "IBFC - 2026 — questão do acervo RadarDSO (DSO40878), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -972,7 +972,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1932", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-DSO1932", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1932), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -984,7 +984,7 @@ const QUESTOES_PMBA_LOTE193 = [
       "Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo",
       "Embora seja razoável exigir-se o sacrifício do direito ameaçado, é vedado, nesta hipótese, a redução de pena",
     ],
-    gabarito: "E", pegadinha: "negacao-dupla", palavraChave: "pode ser reduzida",
+    gabarito: "E", pegadinha: "literalidade", palavraChave: "pode ser reduzida",
     cognitivo: {
       motivo: "Conferir regras dos arts. 23 a 25.",
       palavraCritica: "vedado",
@@ -998,7 +998,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40937", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Teoria do crime",
+    id: "PMBA-DSO40937", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Teoria do crime",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO40937), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1024,7 +1024,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63074", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Requisitos da legítima defesa",
+    id: "PMBA-DSO63074", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Requisitos da legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
     origem: "FCC - 2014 — questão do acervo RadarDSO (DSO63074), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1050,7 +1050,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63070", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Legítima defesa — atualidade",
+    id: "PMBA-DSO63070", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa — atualidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "FCC - 2022 — questão do acervo RadarDSO (DSO63070), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1076,7 +1076,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41976", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Legítima defesa",
+    id: "PMBA-DSO41976", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
     origem: "FCC - 2018 — questão do acervo RadarDSO (DSO41976), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1102,7 +1102,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41972", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Legítima defesa",
+    id: "PMBA-DSO41972", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
     origem: "FCC - 2021 — questão do acervo RadarDSO (DSO41972), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1128,7 +1128,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41971", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Legítima defesa da honra",
+    id: "PMBA-DSO41971", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa da honra",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
     origem: "FCC - 2021 — questão do acervo RadarDSO (DSO41971), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1148,13 +1148,13 @@ const QUESTOES_PMBA_LOTE193 = [
     comentario: {
       resolucao: "B. O STF declarou inconstitucional a tese da legítima defesa da honra e proibiu seu uso, direta ou indiretamente, em qualquer fase do processo e no júri, sob pena de nulidade (ADPF 779). Ela não é tecnicamente legítima defesa.",
       fundamento: "STF, ADPF 779; CF/88, arts. 1º, III, e 5º, caput.",
-      macete: "Legítima defesa da honra em feminicídio: banida (ADPF 779).",
+      macete: "Legítima defesa da honra: banida em crimes contra a vida, direta ou indiretamente (ADPF 779).",
       erroComum: "Aceitar A por achar que ainda seria 'tecnicamente' legítima defesa.",
       comoBancaPensa: "Oferece versões atenuadas da decisão.",
     },
   },
   {
-    id: "PMBA-DSO41970", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Legítima defesa",
+    id: "PMBA-DSO41970", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
     origem: "FCC - 2021 — questão do acervo RadarDSO (DSO41970), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1180,7 +1180,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40871", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Legítima defesa",
+    id: "PMBA-DSO40871", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
     origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO40871), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1206,7 +1206,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO10354", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Legítima defesa — atualidade",
+    id: "PMBA-DSO10354", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa — atualidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
     origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10354), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1232,7 +1232,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO69707", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Ilicitude e imputabilidade",
+    id: "PMBA-DSO69707", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Ilicitude e imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2006,
     origem: "FCC - 2006 — questão do acervo RadarDSO (DSO69707), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1258,7 +1258,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO69705", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Descriminante putativa",
+    id: "PMBA-DSO69705", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Descriminante putativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
     origem: "FCC - 2012 — questão do acervo RadarDSO (DSO69705), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1284,7 +1284,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO69701", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-DSO69701", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
     origem: "FCC - 2018 — questão do acervo RadarDSO (DSO69701), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1310,7 +1310,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41876", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Disposições gerais",
+    id: "PMBA-DSO41876", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Disposições gerais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
     origem: "FCC - 2018 — questão do acervo RadarDSO (DSO41876), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1336,7 +1336,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40875", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-DSO40875", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
     origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO40875), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1362,7 +1362,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63072", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Causas supralegais",
+    id: "PMBA-DSO63072", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Causas supralegais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "FCC - 2017 — questão do acervo RadarDSO (DSO63072), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -1388,7 +1388,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63080", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Ilicitude",
+    id: "PMBA-DSO63080", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2010,
     origem: "FCC - 2010 — questão do acervo RadarDSO (DSO63080), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1414,7 +1414,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63079", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Abate de animal",
+    id: "PMBA-DSO63079", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Abate de animal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
     origem: "FCC - 2016 — questão do acervo RadarDSO (DSO63079), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1432,7 +1432,7 @@ const QUESTOES_PMBA_LOTE193 = [
       palavraCritica: "autorizado pela autoridade",
     },
     comentario: {
-      resolucao: "A. Não é crime o abate de animal para proteger lavouras, pomares e rebanhos da ação predatória ou destruidora, desde que legal e expressamente autorizado (Lei 9.605/1998, art. 37, II) — hipótese de estado de necessidade (excludente de ilicitude).",
+      resolucao: "A. Não é crime o abate de animal para proteger lavouras, pomares e rebanhos da ação predatória ou destruidora, desde que legal e expressamente autorizado (Lei 9.605/1998, art. 37, II) — hipótese especial de exclusão da ilicitude prevista na própria lei.",
       fundamento: "Lei 9.605/1998, art. 37.",
       macete: "Art. 37 da Lei 9.605: fome, proteger lavoura, animal nocivo — não é crime.",
       erroComum: "Marcar 'indiferente penal'.",
@@ -1440,7 +1440,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63077", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-DSO63077", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
     origem: "FCC - 2016 — questão do acervo RadarDSO (DSO63077), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1466,7 +1466,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63075", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Ilicitude",
+    id: "PMBA-DSO63075", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
     origem: "FCC - 2014 — questão do acervo RadarDSO (DSO63075), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1492,7 +1492,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40876", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-DSO40876", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO40876), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1518,7 +1518,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41979", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Culpabilidade",
+    id: "PMBA-DSO41979", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Culpabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "FCC - 2022 — questão do acervo RadarDSO (DSO41979), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -1544,7 +1544,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO47689", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Critério biopsicológico",
+    id: "PMBA-DSO47689", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Critério biopsicológico",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO47689), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1570,7 +1570,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40890", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Medida de segurança",
+    id: "PMBA-DSO40890", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Medida de segurança",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
     origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO40890), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1595,7 +1595,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41977", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de culpabilidade",
+    id: "PMBA-DSO41977", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Excludentes de culpabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
     origem: "FCC - 2020 — questão do acervo RadarDSO (DSO41977), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1621,7 +1621,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40923", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Imputabilidade",
+    id: "PMBA-DSO40923", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
     origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO40923), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1647,7 +1647,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40921", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Embriaguez",
+    id: "PMBA-DSO40921", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Embriaguez",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
     origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO40921), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1673,7 +1673,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40918", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Imputabilidade",
+    id: "PMBA-DSO40918", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
     origem: "IBFC - 2014 — questão do acervo RadarDSO (DSO40918), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1684,7 +1684,7 @@ const QUESTOES_PMBA_LOTE193 = [
       "A embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos exclui a imputabilidade penal.",
       "A emoção e a paixão não excluem a imputabilidade penal.",
     ],
-    gabarito: "C", pegadinha: "negacao-dupla", palavraChave: "não exclui",
+    gabarito: "C", pegadinha: "literalidade", palavraChave: "não exclui",
     cognitivo: {
       motivo: "Conferir os arts. 26 a 28.",
       palavraCritica: "exclui a imputabilidade",
@@ -1698,7 +1698,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40911", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Imputabilidade",
+    id: "PMBA-DSO40911", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO40911), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1724,7 +1724,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40891", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Menoridade e tempo do crime",
+    id: "PMBA-DSO40891", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Menoridade e tempo do crime",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
     origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO40891), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1749,7 +1749,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO26041", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Imputabilidade",
+    id: "PMBA-DSO26041", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "FCC - 2017 — questão do acervo RadarDSO (DSO26041), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1775,7 +1775,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO25170", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Imputabilidade",
+    id: "PMBA-DSO25170", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
     origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO25170), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1801,7 +1801,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1929", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Embriaguez preordenada",
+    id: "PMBA-DSO1929", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Embriaguez preordenada",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
     origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO1929), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1827,7 +1827,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1437", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Menoridade",
+    id: "PMBA-DSO1437", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Menoridade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
     origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1437), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1852,7 +1852,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1435", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Imputabilidade",
+    id: "PMBA-DSO1435", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
     origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1435), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1864,7 +1864,7 @@ const QUESTOES_PMBA_LOTE193 = [
       "A emoção ou a paixão sempre excluem a imputabilidade penal.",
       "É isento de pena o agente que, por embriaguez completa, proveniente de caso fortuito ou força maior, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.",
     ],
-    gabarito: "E", pegadinha: "troca-numerica", palavraChave: "embriaguez completa",
+    gabarito: "E", pegadinha: "literalidade", palavraChave: "embriaguez completa",
     cognitivo: {
       motivo: "Conferir os arts. 26 a 28.",
       palavraCritica: "capaz / 16 anos / sempre",
@@ -1878,7 +1878,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1431", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de culpabilidade",
+    id: "PMBA-DSO1431", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Excludentes de culpabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
     origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1431), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1904,7 +1904,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40916", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Súmulas do STJ",
+    id: "PMBA-DSO40916", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Súmulas do STJ",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
     origem: "IBFC - 2014 — questão do acervo RadarDSO (DSO40916), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1930,7 +1930,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1433", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Imputabilidade",
+    id: "PMBA-DSO1433", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1433), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -1956,7 +1956,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63277", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erro de tipo e de proibição",
+    id: "PMBA-DSO63277", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Erro de tipo e de proibição",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
     origem: "FCC - 2015 — questão do acervo RadarDSO (DSO63277), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1982,7 +1982,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41982", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Espécies de erro",
+    id: "PMBA-DSO41982", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Espécies de erro",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
     origem: "FCC - 2021 — questão do acervo RadarDSO (DSO41982), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -2008,7 +2008,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41992", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erro de proibição indireto",
+    id: "PMBA-DSO41992", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Erro de proibição indireto",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
     origem: "FCC - 2019 — questão do acervo RadarDSO (DSO41992), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -2034,7 +2034,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO66059", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Inexigibilidade de conduta diversa",
+    id: "PMBA-DSO66059", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Inexigibilidade de conduta diversa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
     origem: "FCC - 2009 — questão do acervo RadarDSO (DSO66059), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -2060,7 +2060,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO44323", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Obediência hierárquica",
+    id: "PMBA-DSO44323", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Obediência hierárquica",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
     origem: "FCC - 2026 — questão do acervo RadarDSO (DSO44323), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -2086,7 +2086,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41995", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Coação moral irresistível",
+    id: "PMBA-DSO41995", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Coação moral irresistível",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "FCC - 2017 — questão do acervo RadarDSO (DSO41995), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -2112,7 +2112,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1430", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de culpabilidade",
+    id: "PMBA-DSO1430", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Excludentes de culpabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1430), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -2138,7 +2138,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63279", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erro de tipo",
+    id: "PMBA-DSO63279", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
     origem: "FCC - 2015 — questão do acervo RadarDSO (DSO63279), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -2164,7 +2164,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41896", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erro de tipo",
+    id: "PMBA-DSO41896", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
     origem: "FCC - 2026 — questão do acervo RadarDSO (DSO41896), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -2190,7 +2190,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41877", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erro de tipo",
+    id: "PMBA-DSO41877", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
     origem: "FCC - 2018 — questão do acervo RadarDSO (DSO41877), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -2216,7 +2216,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41870", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erro de tipo",
+    id: "PMBA-DSO41870", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "FCC - 2022 — questão do acervo RadarDSO (DSO41870), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -2242,7 +2242,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40869", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erro de tipo",
+    id: "PMBA-DSO40869", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO40869), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -2268,7 +2268,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41873", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erros acidentais",
+    id: "PMBA-DSO41873", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erros acidentais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
     origem: "FCC - 2021 — questão do acervo RadarDSO (DSO41873), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -2294,7 +2294,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40851", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Teoria do crime",
+    id: "PMBA-DSO40851", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Teoria do crime",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO40851), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -2320,7 +2320,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO46494", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erro na execução",
+    id: "PMBA-DSO46494", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro na execução",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "FCC - 2017 — questão do acervo RadarDSO (DSO46494), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -2346,7 +2346,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41899", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Espécies de erro",
+    id: "PMBA-DSO41899", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Espécies de erro",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
     origem: "FCC - 2018 — questão do acervo RadarDSO (DSO41899), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -2372,7 +2372,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO60385", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Teoria do erro",
+    id: "PMBA-DSO60385", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Teoria do erro",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
     origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO60385), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -2397,7 +2397,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO5130", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Descriminantes putativas",
+    id: "PMBA-DSO5130", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Descriminantes putativas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
     origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO5130), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -2409,7 +2409,7 @@ const QUESTOES_PMBA_LOTE193 = [
       "Considera-se evitável o erro se o agente atua ou se omite sem a consciência da ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência",
       "É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Há igualmente isenção de pena quando o erro deriva de culpa, ainda que o fato seja punível como crime culposo",
     ],
-    gabarito: "E", pegadinha: "negacao-dupla", palavraChave: "não há isenção",
+    gabarito: "E", pegadinha: "literalidade", palavraChave: "não há isenção",
     cognitivo: {
       motivo: "Conferir o art. 20, § 1º.",
       palavraCritica: "deriva de culpa",
@@ -2423,7 +2423,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO51191", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Excludentes de culpabilidade",
+    id: "PMBA-DSO51191", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Excludentes de culpabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
     origem: "FCC - 2015 — questão do acervo RadarDSO (DSO51191), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -2450,33 +2450,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO51190", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erro de proibição indireto",
-    concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO51190), gabarito conferido na plataforma",
-    tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
-    enunciado: "Um cidadão americano residente no Estado da Califórnia, onde o uso medicinal de Cannabis é permitido, vem ao Brasil para um período de férias em Santa Catarina e traz em sua bagagem uma certa quantidade da substância, conforme sua receita médica. Ao ser revistado no aeroporto é preso pelo delito de tráfico internacional de drogas. Neste caso, considerando-se que seja possível a não imputação do crime, seria possível alegar erro de:",
-    alternativas: [
-      "proibição indireto.",
-      "tipo permissivo.",
-      "proibição direto.",
-      "tipo.",
-      "subsunção.",
-    ],
-    gabarito: "A", pegadinha: "troca-conceito", palavraChave: "permissão inexistente",
-    cognitivo: {
-      motivo: "Classificar o erro de quem supõe uma permissão estrangeira válida aqui.",
-      palavraCritica: "uso medicinal",
-    },
-    comentario: {
-      resolucao: "A. O turista sabe o que carrega (não há erro de tipo) e sabe que a droga é, em regra, proibida, mas supõe existir uma autorização (o uso medicinal) que no Brasil não o ampara: erro sobre a existência de causa de permissão — erro de proibição indireto.",
-      fundamento: "CP, art. 21; Lei 11.343/2006.",
-      macete: "Supor uma permissão que não existe = proibição indireto.",
-      erroComum: "Marcar erro de proibição direto.",
-      comoBancaPensa: "Exige separar direto e indireto.",
-    },
-  },
-  {
-    id: "PMBA-DSO41998", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erro de proibição indireto",
+    id: "PMBA-DSO41998", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de proibição indireto",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "FCC - 2017 — questão do acervo RadarDSO (DSO41998), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -2502,7 +2476,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41872", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Erro de tipo permissivo",
+    id: "PMBA-DSO41872", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo permissivo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "FCC - 2022 — questão do acervo RadarDSO (DSO41872), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -2528,7 +2502,7 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO36477", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Descriminantes putativas",
+    id: "PMBA-DSO36477", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Descriminantes putativas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
     origem: "FCC - 2018 — questão do acervo RadarDSO (DSO36477), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,

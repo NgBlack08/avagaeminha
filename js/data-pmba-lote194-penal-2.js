@@ -13,7 +13,7 @@
 
 const QUESTOES_PMBA_LOTE194 = [
   {
-    id: "PMBA-DSO66098", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Iter criminis e consumação",
+    id: "PMBA-DSO66098", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Iter criminis e consumação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
     origem: "FCC - 2015 — questão do acervo RadarDSO (DSO66098), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -39,7 +39,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66084", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Atos preparatórios",
+    id: "PMBA-DSO66084", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Atos preparatórios",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
     origem: "FCC - 2013 — questão do acervo RadarDSO (DSO66084), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -65,10 +65,10 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66058", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Arrependimento eficaz",
+    id: "PMBA-DSO66058", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Arrependimento eficaz",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
     origem: "FCC - 2026 — questão do acervo RadarDSO (DSO66058), gabarito conferido na plataforma",
-    tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
+    tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Sobre as disposições da parte geral do Código Penal,",
     alternativas: [
       "não se admite a tentativa em crime culposo próprio, mas é perfeitamente possível nas hipóteses de culpa imprópria.",
@@ -91,7 +91,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO51193", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Atos preparatórios",
+    id: "PMBA-DSO51193", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Atos preparatórios",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "FCC - 2022 — questão do acervo RadarDSO (DSO51193), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -117,7 +117,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO41874", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Dolo na tentativa",
+    id: "PMBA-DSO41874", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Dolo na tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
     origem: "FCC - 2026 — questão do acervo RadarDSO (DSO41874), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -143,7 +143,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO40942", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Espécies de tentativa",
+    id: "PMBA-DSO40942", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Espécies de tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
     origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO40942), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -169,7 +169,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO41871", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Tentativa",
+    id: "PMBA-DSO41871", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
     origem: "FCC - 2024 — questão do acervo RadarDSO (DSO41871), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -195,7 +195,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66105", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Consumação de crime formal",
+    id: "PMBA-DSO66105", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Consumação de crime formal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
     origem: "FCC - 2009 — questão do acervo RadarDSO (DSO66105), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -221,7 +221,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66062", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Latrocínio com várias vítimas",
+    id: "PMBA-DSO66062", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Latrocínio com várias vítimas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
     origem: "FCC - 2025 — questão do acervo RadarDSO (DSO66062), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -247,7 +247,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60395", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crimes materiais e omissivos impróprios",
+    id: "PMBA-DSO60395", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes materiais e omissivos impróprios",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
     origem: "FCC - 2012 — questão do acervo RadarDSO (DSO60395), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -273,7 +273,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60392", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Momento consumativo",
+    id: "PMBA-DSO60392", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Momento consumativo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
     origem: "FCC - 2015 — questão do acervo RadarDSO (DSO60392), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -299,7 +299,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66135", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Elementos da tentativa",
+    id: "PMBA-DSO66135", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Elementos da tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2008,
     origem: "FCC - 2008 — questão do acervo RadarDSO (DSO66135), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -325,10 +325,10 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66106", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Tentativa e dolo",
+    id: "PMBA-DSO66106", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa e dolo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2008,
     origem: "FCC - 2008 — questão do acervo RadarDSO (DSO66106), gabarito conferido na plataforma",
-    tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
+    tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A tentativa",
     alternativas: [
       "é impunível nos casos de ineficácia absoluta do meio e de relativa impropriedade do objeto.",
@@ -343,7 +343,7 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "exige comportamento doloso",
     },
     comentario: {
-      resolucao: "E. Só há tentativa de crime doloso: o agente quer o resultado que não vem. A é errada (a impropriedade relativa do objeto permite tentativa punível); a tentativa de contravenção é impunível; a redução segue o caminho percorrido, não a culpabilidade.",
+      resolucao: "E. Só há tentativa de crime doloso: o agente quer o resultado que não vem. A é errada (a impropriedade relativa do objeto permite tentativa punível); a B, a rigor, também é verdadeira (toda tentativa exige início da execução; o art. 4º da LCP só a torna impunível), mas a banca quis a E; a redução segue o caminho percorrido, não a culpabilidade.",
       fundamento: "CP, arts. 14, 17 e 18; LCP, art. 4º.",
       macete: "Art. 14, II: tentativa = iniciada a execução, não se consuma por circunstâncias ALHEIAS à vontade. Pena do consumado reduzida de 1/3 a 2/3, conforme o caminho percorrido.",
       erroComum: "Marcar a D, achando que a redução segue a culpabilidade.",
@@ -351,7 +351,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66103", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Tentativa",
+    id: "PMBA-DSO66103", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
     origem: "FCC - 2009 — questão do acervo RadarDSO (DSO66103), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -377,7 +377,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66086", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Tentativa como norma de extensão",
+    id: "PMBA-DSO66086", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa como norma de extensão",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
     origem: "FCC - 2013 — questão do acervo RadarDSO (DSO66086), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -403,7 +403,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66077", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Tentativa punível",
+    id: "PMBA-DSO66077", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa punível",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
     origem: "FCC - 2012 — questão do acervo RadarDSO (DSO66077), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -429,7 +429,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66071", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Conceito de tentativa",
+    id: "PMBA-DSO66071", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Conceito de tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO66071), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -455,7 +455,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO51199", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Conceito de tentativa",
+    id: "PMBA-DSO51199", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Conceito de tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
     origem: "FCC - 2018 — questão do acervo RadarDSO (DSO51199), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -481,7 +481,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO6255", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Classificações da tentativa",
+    id: "PMBA-DSO6255", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Classificações da tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO6255), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -507,7 +507,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66108", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Redução da pena na tentativa",
+    id: "PMBA-DSO66108", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Redução da pena na tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2008,
     origem: "FCC - 2008 — questão do acervo RadarDSO (DSO66108), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -533,7 +533,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66097", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Redução da pena na tentativa",
+    id: "PMBA-DSO66097", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Redução da pena na tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
     origem: "FCC - 2014 — questão do acervo RadarDSO (DSO66097), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -559,7 +559,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60393", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Redução da pena na tentativa",
+    id: "PMBA-DSO60393", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Redução da pena na tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
     origem: "FCC - 2009 — questão do acervo RadarDSO (DSO60393), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -585,7 +585,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66101", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crimes que não admitem tentativa",
+    id: "PMBA-DSO66101", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes que não admitem tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
     origem: "FCC - 2013 — questão do acervo RadarDSO (DSO66101), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -605,13 +605,13 @@ const QUESTOES_PMBA_LOTE194 = [
     comentario: {
       resolucao: "C. Crime culposo não admite tentativa, porque não há vontade dirigida ao resultado. A descreve a tentativa perfeita; a cogitação nunca é punida; o crime tentado é típico (por extensão); a concussão se consuma com a exigência.",
       fundamento: "CP, arts. 14, 312, §2º, e 316.",
-      macete: "Não admitem tentativa: culposos, preterdolosos, contravenções, omissivos próprios, unissubsistentes, habituais.",
+      macete: "Não admitem tentativa: culposos, preterdolosos, contravenções (tentativa impunível: LCP, art. 4º), omissivos próprios, unissubsistentes, habituais.",
       erroComum: "Achar que a concussão exige o recebimento.",
       comoBancaPensa: "A E troca o momento consumativo da concussão.",
     },
   },
   {
-    id: "PMBA-DSO66081", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crimes que admitem tentativa",
+    id: "PMBA-DSO66081", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes que admitem tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2011,
     origem: "FCC - 2011 — questão do acervo RadarDSO (DSO66081), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -631,13 +631,13 @@ const QUESTOES_PMBA_LOTE194 = [
     comentario: {
       resolucao: "E. O omissivo impróprio (comissivo por omissão) é crime material e admite tentativa (ex.: mãe que deixa de alimentar o filho, que é salvo por terceiro). Contravenções, omissivos puros, culposos e unissubsistentes não admitem.",
       fundamento: "CP, arts. 13, §2º, e 14, II; LCP, art. 4º.",
-      macete: "Não admitem tentativa: culposos, preterdolosos, contravenções, omissivos próprios, unissubsistentes, habituais.",
+      macete: "Não admitem tentativa: culposos, preterdolosos, contravenções (tentativa impunível: LCP, art. 4º), omissivos próprios, unissubsistentes, habituais.",
       erroComum: "Achar que todo crime omissivo rejeita tentativa.",
       comoBancaPensa: "Lista quase todas as exceções e esconde a regra.",
     },
   },
   {
-    id: "PMBA-DSO66075", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crimes que não admitem tentativa",
+    id: "PMBA-DSO66075", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes que não admitem tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
     origem: "FCC - 2015 — questão do acervo RadarDSO (DSO66075), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -657,13 +657,13 @@ const QUESTOES_PMBA_LOTE194 = [
     comentario: {
       resolucao: "C. Crime culposo não admite tentativa. A erra porque a Súmula Vinculante 24 trata de crime MATERIAL contra a ordem tributária; B descreve o crime impossível (quase crime); D descreve o arrependimento posterior; E descreve a tentativa perfeita.",
       fundamento: "CP, arts. 14 a 17; Súmula Vinculante 24.",
-      macete: "Não admitem tentativa: culposos, preterdolosos, contravenções, omissivos próprios, unissubsistentes, habituais.",
+      macete: "Não admitem tentativa: culposos, preterdolosos, contravenções (tentativa impunível: LCP, art. 4º), omissivos próprios, unissubsistentes, habituais.",
       erroComum: "Aceitar 'crime formal' na A.",
       comoBancaPensa: "Cada alternativa traz o nome trocado de outro instituto.",
     },
   },
   {
-    id: "PMBA-DSO66069", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Tentativa em crime formal",
+    id: "PMBA-DSO66069", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa em crime formal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
     origem: "FCC - 2020 — questão do acervo RadarDSO (DSO66069), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -689,7 +689,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO45809", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Tentativa x desistência",
+    id: "PMBA-DSO45809", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa x desistência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "FCC - 2022 — questão do acervo RadarDSO (DSO45809), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -715,7 +715,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO1815", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Desistência voluntária",
+    id: "PMBA-DSO1815", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Desistência voluntária",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
     origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1815), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -741,7 +741,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO41892", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Arrependimento posterior",
+    id: "PMBA-DSO41892", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Arrependimento posterior",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
     origem: "FCC - 2019 — questão do acervo RadarDSO (DSO41892), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -767,7 +767,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO10351", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Arrependimento posterior — coautor",
+    id: "PMBA-DSO10351", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Arrependimento posterior — coautor",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
     origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10351), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -793,7 +793,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60427", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crime impossível",
+    id: "PMBA-DSO60427", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crime impossível",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
     origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO60427), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -819,7 +819,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60426", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crime impossível x tentativa",
+    id: "PMBA-DSO60426", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crime impossível x tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
     origem: "FCC - 2009 — questão do acervo RadarDSO (DSO60426), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -845,7 +845,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO51195", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Crime impossível",
+    id: "PMBA-DSO51195", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crime impossível",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
     origem: "FCC - 2026 — questão do acervo RadarDSO (DSO51195), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
@@ -871,7 +871,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO44336", disciplina: "Direito Penal", assunto: "Código Penal — Teoria geral do crime", subassunto: "Falsificação grosseira",
+    id: "PMBA-DSO44336", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Falsificação grosseira",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
     origem: "FCC - 2025 — questão do acervo RadarDSO (DSO44336), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -966,7 +966,7 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "pode concorrer com as qualificadoras objetivas",
     },
     comentario: {
-      resolucao: "A. O privilégio é de natureza subjetiva e só convive com qualificadoras objetivas (meio e modo). Motivos se comunicam ao coautor que os conhece; premeditação não é qualificadora; no erro quanto à pessoa consideram-se as qualidades da vítima VISADA; o perdão judicial é do homicídio culposo.",
+      resolucao: "A. O privilégio é de natureza subjetiva e só convive com qualificadoras objetivas (meio e modo). Para a corrente adotada pela banca, motivos se comunicam ao coautor que os conhece (o tema é controvertido no art. 30); premeditação não é qualificadora; no erro quanto à pessoa consideram-se as qualidades da vítima VISADA; o perdão judicial é do homicídio culposo.",
       fundamento: "CP, arts. 20, §3º, 30 e 121.",
       macete: "Privilégio (subjetivo) + qualificadora OBJETIVA = possível e NÃO hediondo.",
       erroComum: "Achar que se consideram as qualidades da vítima atingida.",
@@ -1018,7 +1018,7 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "veículo de transporte de passageiros",
     },
     comentario: {
-      resolucao: "A. O art. 302, §1º, IV, do CTB aumenta de 1/3 até a metade a pena do homicídio culposo no trânsito quando o motorista, no exercício da profissão, conduz veículo de transporte de passageiros. Matar sob estado puerperal é infanticídio (outro tipo); a paga qualifica para ambos; o qualificado tentado continua hediondo; o regime depende da pena.",
+      resolucao: "A. O art. 302, §1º, IV, do CTB aumenta de 1/3 até a metade a pena do homicídio culposo no trânsito quando o motorista, no exercício da profissão, conduz veículo de transporte de passageiros. Matar sob estado puerperal é infanticídio (outro tipo); a paga qualifica ao menos o executor (para o mandante há divergência no STJ); o qualificado tentado continua hediondo; o regime depende da pena.",
       fundamento: "CTB, art. 302, §1º, IV; CP, art. 123; Lei 8.072/1990.",
       macete: "Hediondo tentado continua hediondo.",
       erroComum: "Achar que estado puerperal é causa de diminuição do homicídio.",
@@ -1043,8 +1043,8 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "deixar de aplicar a pena",
     },
     comentario: {
-      resolucao: "B. O art. 129, §8º, manda aplicar à lesão culposa o perdão judicial do art. 121, §5º, quando as consequências atingem o próprio agente de forma tão grave que a pena se torna desnecessária. Lesões graves e gravíssimas são qualificadoras; o privilégio reduz de 1/6 a 1/3, mas a C diz 'poderá'; a pena da violência doméstica não é a da D.",
-      fundamento: "CP, art. 129, §§1º, 2º, 4º, 8º e 9º.",
+      resolucao: "B. O art. 129, §8º, manda aplicar à lesão culposa o perdão judicial do art. 121, §5º, quando as consequências atingem o próprio agente de forma tão grave que a pena se torna desnecessária. A erra: lesões graves e gravíssimas são qualificadoras, não causas de aumento. C troca 'sob o DOMÍNIO' por 'sob a INFLUÊNCIA' de violenta emoção; 'influência' é só a atenuante do art. 65, III, c. D erra a pena do §9º: na época da prova era detenção de 3 meses a 3 anos e hoje é reclusão de 2 a 5 anos (Lei 14.994/2024); 3 meses a 3 anos de reclusão nunca foi a pena.",
+      fundamento: "CP, arts. 65, III, c, e 129, §§1º, 2º, 4º, 8º e 9º.",
       macete: "Perdão judicial: homicídio culposo e lesão culposa (art. 129, §8º).",
       erroComum: "Tratar grave e gravíssima como causas de aumento.",
       comoBancaPensa: "Troca qualificadora por majorante e mexe na pena.",
@@ -1406,7 +1406,7 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "aberratio ictus",
     },
     comentario: {
-      resolucao: "C. Só III está correta: se, em legítima defesa, o agente atinge também um terceiro por erro na execução (art. 73), a excludente se estende a ele. I erra porque não se presume o dolo na receptação; II erra porque o saque com cartão clonado é furto mediante fraude, não furto e estelionato.",
+      resolucao: "C. Só III está correta: se, em legítima defesa, o agente atinge também um terceiro por erro na execução (art. 73), a excludente se estende a ele. Atenção: em 2025 (DSO44338) a FCC preferiu o estado de necessidade para o terceiro inocente. I erra porque não se presume o dolo na receptação; II erra porque o saque com cartão clonado é furto mediante fraude, não furto e estelionato.",
       fundamento: "CP, arts. 73, 155, §4º, II, e 180.",
       macete: "Erro na execução (art. 73): responde como se tivesse atingido a vítima visada, inclusive para as excludentes.",
       erroComum: "Ver dois crimes no cartão clonado.",
@@ -1432,7 +1432,7 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "é de pequeno valor a coisa furtada",
     },
     comentario: {
-      resolucao: "E. É o furto privilegiado: réu primário e coisa de pequeno valor → o juiz pode trocar reclusão por detenção, reduzir de 1/3 a 2/3 ou aplicar só multa. Há furto com representação (art. 182); a delação na extorsão mediante sequestro reduz a pena, não extingue a punibilidade; no esbulho com violência a ação é pública.",
+      resolucao: "E. É o furto privilegiado: réu primário e coisa de pequeno valor → o juiz pode trocar reclusão por detenção, reduzir de 1/3 a 2/3 ou aplicar só multa. Há furto com representação (art. 182); a delação na extorsão mediante sequestro reduz a pena, não extingue a punibilidade; no esbulho com violência a ação é pública. Atenção: fora do CP, o pagamento integral do débito extingue a punibilidade a qualquer tempo (Lei 10.684/2003, art. 9º, §2º). A questão cobra só o texto do Código.",
       fundamento: "CP, arts. 155, §2º, 159, §4º, 161, §3º, e 182.",
       macete: "Pequeno valor = até um salário mínimo (jurisprudência). Privilégio convive com qualificadora objetiva (Súmula 511 do STJ).",
       erroComum: "Achar que todo furto é de ação incondicionada.",
@@ -1457,7 +1457,7 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "Equipara-se à coisa móvel",
     },
     comentario: {
-      resolucao: "C. Literalidade do art. 155, §3º. A erra porque, com vítima idosa (70 anos ou mais), a ação do estelionato é incondicionada; não há dano culposo no CP; subtrair coisa comum de quem a detém legitimamente É o crime do art. 156.",
+      resolucao: "C. Literalidade do art. 155, §3º. A erra porque, com vítima maior de 70 anos (entre 60 e 70 segue condicionada), a ação do estelionato é incondicionada; não há dano culposo no CP; subtrair coisa comum de quem a detém legitimamente É o crime do art. 156.",
       fundamento: "CP, arts. 155, §3º, 156, 163 e 171, §5º.",
       macete: "Estelionato: condicionado à representação, salvo vítima pública, criança/adolescente, deficiente mental, maior de 70 ou incapaz.",
       erroComum: "Achar que existe dano culposo no CP.",
@@ -1665,7 +1665,7 @@ const QUESTOES_PMBA_LOTE194 = [
     comentario: {
       resolucao: "B. 'Constranger alguém, mediante violência ou grave ameaça, para obter vantagem econômica' é extorsão (art. 158), crime contra o patrimônio. A é facilitação de descaminho (318); C, prevaricação (319); D, concussão (316).",
       fundamento: "CP, arts. 158, 316, 318 e 319.",
-      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Cada um responde pelo seu: exceção à teoria monista.",
+      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Corrupção ativa × passiva: exceção pluralista à teoria monista. Na concussão, o particular é vítima.",
       erroComum: "Ver concussão em 'constranger'.",
       comoBancaPensa: "Usa linguagem de crime funcional para disfarçar a extorsão.",
     },
@@ -1922,7 +1922,7 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "deixar de aplicar a pena",
     },
     comentario: {
-      resolucao: "D. Quando a lei permite ao juiz deixar de aplicar a pena em situações previstas, trata-se de perdão judicial, causa extintiva da punibilidade (art. 107, IX).",
+      resolucao: "D. Quando a lei permite ao juiz deixar de aplicar a pena em situações previstas, trata-se de perdão judicial, causa extintiva da punibilidade (art. 107, IX). Atenção: fora do CP, o pagamento integral do débito extingue a punibilidade a qualquer tempo (Lei 10.684/2003, art. 9º, §2º). A questão cobra só o texto do Código.",
       fundamento: "CP, arts. 107, IX, e 168-A, §3º.",
       macete: "'O juiz pode deixar de aplicar a pena' = perdão judicial.",
       erroComum: "Confundir com absolvição imprópria (aplica medida de segurança).",
@@ -1956,7 +1956,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO64604", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Sonegação previdenciária — empregador pessoa física",
+    id: "PMBA-DSO64604", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Sonegação previdenciária — empregador pessoa física",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
     origem: "FCC - 2012 — questão do acervo RadarDSO (DSO64604), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
@@ -1999,7 +1999,7 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "antes da sentença",
     },
     comentario: {
-      resolucao: "B (incorreta). O §3º, I, permite perdão judicial ou só multa se o pagamento for feito após o início da ação fiscal e antes de OFERECIDA A DENÚNCIA, não 'antes da sentença'. As demais reproduzem os §§1º a 3º.",
+      resolucao: "B (incorreta). O §3º, I, permite perdão judicial ou só multa se o pagamento for feito após o início da ação fiscal e antes de OFERECIDA A DENÚNCIA, não 'antes da sentença'. As demais reproduzem os §§1º a 3º. Atenção: fora do CP, o pagamento integral do débito extingue a punibilidade a qualquer tempo (Lei 10.684/2003, art. 9º, §2º). A questão cobra só o texto do Código.",
       fundamento: "CP, art. 168-A, §§1º a 3º.",
       macete: "Antes da ação fiscal → extingue a punibilidade. Depois da ação fiscal e antes da denúncia → perdão ou multa.",
       erroComum: "Passar pelo marco 'sentença'.",
@@ -2059,7 +2059,7 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59638", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Tipo anormal",
+    id: "PMBA-DSO59638", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Tipo anormal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2010,
     origem: "FCC - 2010 — questão do acervo RadarDSO (DSO59638), gabarito conferido na plataforma",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
@@ -2154,7 +2154,7 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "qualquer ato libidinoso contra menor de 14 anos",
     },
     comentario: {
-      resolucao: "D. O STJ (Tema 1121) entende que qualquer ato libidinoso com menor de 14 anos consuma o estupro de vulnerável, sem desclassificação para importunação. A banca ainda afirma que não cabe tentativa; a doutrina admite a tentativa em tese, então leia como 'o ato libidinoso já consuma'. As demais contrariam a jurisprudência: a Maria da Penha presume a vulnerabilidade, dispensa relação duradoura, e a falta de reação não afasta o estupro.",
+      resolucao: "D. O STJ (Tema 1121) entende que qualquer ato libidinoso com menor de 14 anos consuma o estupro de vulnerável, sem desclassificação para importunação. A banca ainda afirma que não cabe tentativa; a doutrina admite a tentativa em tese, então leia como 'o ato libidinoso já consuma'. (A B traz erro de digitação da fonte: 'são podem' quer dizer 'não podem'.) As demais contrariam a jurisprudência: a Maria da Penha presume a vulnerabilidade, dispensa relação duradoura, e a falta de reação não afasta o estupro.",
       fundamento: "CP, art. 217-A; STJ, Tema 1121; Súmula 593 do STJ.",
       macete: "Menor de 14: consentimento, experiência anterior ou namoro não importam (Súmula 593).",
       erroComum: "Achar que a falta de reação física exclui o estupro.",
@@ -2206,11 +2206,11 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "independentemente de ter havido conjunção carnal",
     },
     comentario: {
-      resolucao: "C. A Lei 12.845/2013 considera violência sexual qualquer atividade sexual não consentida (art. 2º) e determina que o médico preserve os materiais que possam ser coletados no exame médico-legal (art. 3º, §3º). O atendimento é obrigatório em todos os hospitais do SUS, sem exigir que a vítima prove algo.",
+      resolucao: "C. A Lei 12.845/2013 considera violência sexual qualquer atividade sexual não consentida (art. 2º) e determina que o médico preserve os materiais que possam ser coletados no exame médico-legal (art. 3º, §2º). O atendimento é obrigatório em todos os hospitais do SUS, sem exigir que a vítima prove algo.",
       fundamento: "Lei 12.845/2013, arts. 1º a 3º.",
       macete: "Violência sexual = qualquer atividade sexual NÃO consentida. Atendimento imediato e obrigatório em todo o SUS.",
       erroComum: "Achar que a lei exige conjunção carnal.",
-      comoBancaPensa: "Inventa exames de DNA e condições.",
+      comoBancaPensa: "Mistura o exame de DNA (que existe, mas cabe ao órgão de medicina legal, art. 3º, §3º) com condições inventadas, como 'comprovar convênio'.",
     },
   },
   {
@@ -2364,7 +2364,7 @@ const QUESTOES_PMBA_LOTE194 = [
     comentario: {
       resolucao: "C. I é peculato-desvio (312); II, concussão (316); III, excesso de exação (316, §1º); IV, corrupção passiva (317).",
       fundamento: "CP, arts. 312, 316 e 317.",
-      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Cada um responde pelo seu: exceção à teoria monista.",
+      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Corrupção ativa × passiva: exceção pluralista à teoria monista. Na concussão, o particular é vítima.",
       erroComum: "Confundir concussão com corrupção passiva.",
       comoBancaPensa: "A ordem das condutas é a ordem dos artigos.",
     },
@@ -2390,7 +2390,7 @@ const QUESTOES_PMBA_LOTE194 = [
     comentario: {
       resolucao: "C. Cada crime se reconhece pelo verbo: na desobediência o particular só descumpre; na resistência ele reage com força ou intimidação contra o ato legal; o funcionário que pede ou aceita pratica corrupção passiva, e o que impõe a vantagem, concussão; o particular que propõe a vantagem pratica corrupção ativa.",
       fundamento: "CP, arts. 316, 317, 329, 330 e 333.",
-      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Cada um responde pelo seu: exceção à teoria monista.",
+      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Corrupção ativa × passiva: exceção pluralista à teoria monista. Na concussão, o particular é vítima.",
       erroComum: "Trocar concussão e corrupção passiva.",
       comoBancaPensa: "Alternativas que só trocam um par.",
     },
@@ -2416,7 +2416,7 @@ const QUESTOES_PMBA_LOTE194 = [
     comentario: {
       resolucao: "E. A corrupção ativa exige oferecer ou prometer vantagem PARA DETERMINAR o funcionário a agir; a oferta depois do ato praticado é atípica. A vantagem pode não ser patrimonial; havendo exigência do funcionário (concussão), quem paga é vítima; o crime é formal (a recusa não afasta) e admite interposta pessoa.",
       fundamento: "CP, arts. 316 e 333.",
-      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Cada um responde pelo seu: exceção à teoria monista.",
+      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Corrupção ativa × passiva: exceção pluralista à teoria monista. Na concussão, o particular é vítima.",
       erroComum: "Achar que a recusa do funcionário impede o crime.",
       comoBancaPensa: "A C nega o caráter formal.",
     },
@@ -2440,9 +2440,9 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "se limita a pedir",
     },
     comentario: {
-      resolucao: "D. Sem oferta ou promessa de vantagem, o simples pedido ao funcionário não é corrupção ativa (pode ser, no máximo, tráfico de influência ou advocacia administrativa por parte de outro). A oferta posterior ao ato é atípica; a aceitação não apaga a corrupção ativa; não há forma culposa; recompensa pública ao informante não é corrupção.",
+      resolucao: "D. Sem oferta ou promessa de vantagem, o simples pedido ao funcionário não é corrupção ativa (se o funcionário atende ao pedido, ele comete corrupção passiva privilegiada, art. 317, §2º, e quem pediu pode ser partícipe). A oferta posterior ao ato é atípica; a aceitação não apaga a corrupção ativa; não há forma culposa; recompensa pública ao informante não é corrupção.",
       fundamento: "CP, art. 333.",
-      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Cada um responde pelo seu: exceção à teoria monista.",
+      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Corrupção ativa × passiva: exceção pluralista à teoria monista. Na concussão, o particular é vítima.",
       erroComum: "Achar que a aceitação do funcionário absorve a corrupção ativa.",
       comoBancaPensa: "A A afirma o contrário da questão anterior da mesma banca.",
     },
@@ -2467,7 +2467,7 @@ const QUESTOES_PMBA_LOTE194 = [
     comentario: {
       resolucao: "D. Só I está correta: João ofereceu vantagem (corrupção ativa). Em II os funcionários propuseram o acordo (corrupção passiva) e Zé apenas aceitou, sem oferecer nem prometer: não há corrupção ativa. Em III, esquecer o armário aberto é peculato CULPOSO, não peculato mediante erro de outrem.",
       fundamento: "CP, arts. 312, §2º, 313, 317 e 333.",
-      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Cada um responde pelo seu: exceção à teoria monista.",
+      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Corrupção ativa × passiva: exceção pluralista à teoria monista. Na concussão, o particular é vítima.",
       erroComum: "Ver corrupção ativa em quem só aceita a proposta do funcionário.",
       comoBancaPensa: "Casos curiosos para confundir quem iniciou a negociação.",
     },
@@ -2493,7 +2493,7 @@ const QUESTOES_PMBA_LOTE194 = [
     comentario: {
       resolucao: "C. Arthur ofereceu dinheiro: corrupção ativa (art. 333). Os policiais aceitaram: corrupção passiva (art. 317). É exceção pluralística à teoria monista: cada parte responde por um tipo.",
       fundamento: "CP, arts. 317 e 333.",
-      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Cada um responde pelo seu: exceção à teoria monista.",
+      macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Corrupção ativa × passiva: exceção pluralista à teoria monista. Na concussão, o particular é vítima.",
       erroComum: "Inverter ativa e passiva.",
       comoBancaPensa: "Alternativas invertem os papéis.",
     },

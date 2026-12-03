@@ -1,0 +1,112 @@
+# Dossiê do Professor de Banca — QuestLab
+
+Base de conhecimento do agente `professor-banca` (`QuestLab/.claude/agents/professor-banca.md`).
+Ele lê este arquivo ANTES de avaliar qualquer etapa e, ao terminar, propõe acréscimos na
+seção "Lições acumuladas". O agente principal confere e grava. Nada aqui é palpite: cada
+número tem fonte; o que é estimativa está marcado como **ESTIMATIVA**.
+
+Criado em 03/12/2026 (v7.304).
+
+---
+
+## 1. Onde está cada conhecimento (ler sob demanda, não tudo)
+
+| Assunto | Arquivo |
+|---|---|
+| Estado do app, pendências, decisões do usuário | `app/.claude/RESUMO-SESSAO.md` (topo) |
+| Prova CEBRASPE real × heurísticas (372 → 2.474 itens, 36 cadernos) | `app/AUDITORIA-PROVA-REAL-2021.md` |
+| Incidência de temas (de onde vêm os pesos) | `app/AUDITORIA-INCIDENCIA-TEMAS.md`, `app/REVISAO-PESOS-2026.md` |
+| FGV 2026 com assinatura de IA (3 modos, 9 operadores) | `app/AUDITORIA-IA-FGV-PCPR-2026.md`, `app/perfis-banca/fgv-2026.json` |
+| Parâmetros do site × achados FGV | `app/AUDITORIA-PARAMETROS-SITE-vs-FGV-IA.md` |
+| Catálogo de pegadinhas (DNA medido) | `app/js/data.js` → `DNA_BANCA` (linha ~69) |
+| Editais e frequência de temas por trilha | `app/js/data.js` → `EDITAIS`, `INTELIGENCIA` (PCAL, PMBA…) |
+| Regras automáticas de qualidade (erros e avisos) | `app/scripts/validar.js` (rodar `node scripts/validar.js`) |
+| Acervo PM-BA (1.384 FCC/IBFC, gabarito completo) | `material/RadarDSO-PMBA/radardso-pmba-com-gabarito.json` |
+| Specs dos lotes PM-BA (comentário autoral) | `material/RadarDSO-PMBA/spec/pmbaNNN.py` (+ `_b.py`) |
+| Lote gerado (o que o aluno vê) | `app/js/data-pmba-loteNNN-*.js` |
+
+## 2. O que foi MEDIDO sobre as bancas
+
+### CEBRASPE (C/E) — alvo da trilha PC-AL
+- Viés de gabarito: leve inclinação para ERRADO, 53,2% no total e 54,1% nas policiais. Nada além disso.
+- **Refutado em prova real:** "item longo tende a CERTO", "termo absoluto tende a ERRADO" e marcadores lexicais com confiabilidade própria. O radar lexical serve para LOCALIZAR o ponto de leitura, não para prever o gabarito.
+- **Mecanismos medidos em 131 itens de caderno aplicado:** literalidade 40,5%, troca-conceito 19,1%, troca-numérica 9,2%, termo absoluto 6,9%, restrição indevida 6,1%, exigência inexistente 4,6%, juris + lei 1,5%. **Jurisprudência inventada: 0%, nunca observada.**
+- A única técnica de forma com validade demonstrada é a aritmética do branco: com erro anulando acerto, só vale arriscar acima de 50% de chance real.
+- **Incidência:** os pesos da PC-AL vêm de UMA prova (PC-AL 2021, 120 itens). Tratá-los como distribuição da banca é erro.
+- **Vazamento:** o banco autoral já ensinou atalho falso (8,4 pp). O validador mede isso. Questão autoral não pode ter forma que entregue o gabarito.
+
+### FGV 2026 — vale só para a FGV
+- A prova é híbrida, em 3 modos: A (sintetizador, alternativas isométricas, um operador por distrator), B (conversão de fonte técnica) e C (molde jurídico, "Nesse cenário…").
+- O termo absoluto aparece mais na alternativa errada (1,86) na FGV 2026 e se inverte na FGV 2022 (0,72).
+- **Nunca** aplicar esses padrões à CEBRASPE nem à FCC/IBFC.
+
+### FCC e IBFC — trilha PM-BA (observado nos lotes 190–194, 2026-11/12)
+Fonte: leitura item a item de 502 questões (Igualdade 51, Constitucional 202, Penal 198). Os padrões são **observação qualitativa**, não percentual medido.
+- **FCC:**
+  - Múltipla escolha A–E.
+  - Casos com nomes próprios ("Jasão", "Brutus") que pedem enquadramento típico.
+  - Itens I–V com "está correto SOMENTE/APENAS".
+  - Cobra súmula e tese do STJ/STF dentro do caso: Súmulas 582 e 610, Tema 1087, Súmula 593, entre outras.
+  - Cobra nomenclatura doutrinária: tipo anormal, tentativa branca/vermelha, norma de extensão.
+  - Distratores típicos: o nome do instituto vizinho (art. 14 × 15 × 16 × 17) ou uma fração trocada (1/3–2/3 × 1/3–1/2).
+- **IBFC:**
+  - Frequentemente 4 alternativas (A–D).
+  - Pede muito "assinale a INCORRETA".
+  - Literalidade quase pura de artigo e enunciados longos copiados da lei.
+  - Às vezes mal redigido (ex.: "conduta que não é incriminada" querendo dizer "afirmação incorreta"), e o comentário precisa avisar.
+- **Questões antigas no acervo (2006–2015):** podem estar DESATUALIZADAS. Conferir sempre as leis que mudaram:
+  - Lei 13.964/2019 (Pacote Anticrime: arma branca no roubo, estelionato condicionado, art. 157 §2º-B).
+  - Lei 13.718/2018 (ação penal incondicionada nos crimes sexuais, importunação sexual).
+  - Lei 13.654/2018 (explosivo; retirou a arma branca, que voltou em 2019).
+  - Lei 14.155/2021 (fraude eletrônica).
+  - Leis 14.188/2021 e 14.994/2024 (violência contra a mulher, art. 129 §13, feminicídio autônomo — art. 121-A).
+  - ECs 114/2021, 131/2023 e 133/2024.
+- **Gabarito da plataforma RadarDSO:**
+  - Penal: 4 de 198 errados ou desatualizados (≈2%).
+  - Ficaram de fora DSO63076, DSO59621, DSO59619 e DSO66211.
+  - Regra do usuário: se o gabarito está claramente errado, EXCLUIR; se é discutível, seguir a banca e avisar no comentário.
+- **Edital PM-BA:** 50 + 30 itens (SAEB/02/2022). A divisão por disciplina é **ESTIMATIVA** do gabarito extraoficial. Data da prova: desconhecida.
+
+## 3. Régua de avaliação de uma questão comentada
+
+Campos da spec: `assunto, sub, dif, peg, chave, motivo, critica, res, fund, mac, erro, banca`.
+
+1. **Gabarito vs. lei vigente:** confere com o texto ATUAL? Houve mudança legal depois do ano da prova? Súmula superada? Duas alternativas defensáveis?
+2. **`res`:**
+   - Começa pela letra.
+   - Explica POR QUE a certa é certa e onde cada distrator erra.
+   - Não repete o enunciado (o validador acusa repetição ≥ ~80%).
+   - Não copia comentário de professor (marca d'água CPF).
+3. **`fund`:** artigo, súmula ou tema exatos. Nada de "jurisprudência pacífica" genérica.
+4. **`peg`:** o slug bate com a DEFINIÇÃO do `DNA_BANCA`?
+   - Literalidade = texto da fonte com UMA palavra trocada.
+   - Troca-conceito = definição certa com o nome errado.
+   - Troca-numérica = número.
+   - Restrição-indevida = recorta uma regra ampla.
+   - Exigência-inexistente = cria um requisito.
+   - Troca-sujeito = troca quem faz o quê.
+   - Juris-mais-lei = só fecha com lei + jurisprudência.
+   - Nunca usar juris-inventada sem prova real.
+5. **`dif` (1–3):**
+   - 1 = artigo literal muito cobrado.
+   - 2 = distinguir institutos vizinhos ou aplicar a um caso.
+   - 3 = jurisprudência, doutrina minoritária, várias leis ou detalhe de parágrafo.
+6. **`critica`:** o trecho do enunciado onde o aluno precisa olhar.
+7. **`mac`:** regra memorizável que serve para OUTRAS questões, não só esta.
+8. **`erro`:** o raciocínio errado mais provável, não a alternativa errada em si.
+9. **`banca`:** o padrão de elaboração da banca (o "como ela tenta te pegar"), sem estatística inventada.
+10. **pt-BR,** sem jargão desnecessário, frases curtas.
+
+## 4. Lições acumuladas (o professor propõe, o agente principal grava)
+
+- 03/12/2026 — Penal: questão antiga de crimes sexuais (pré-2018) inverte o gabarito hoje. Checar o ano da prova contra a data da lei.
+- 03/12/2026 — Penal: quando duas alternativas têm o mesmo teor legal (ex.: penas idênticas de roubo e extorsão), o item tem duas certas. Excluir.
+- 03/12/2026 — Penal: em tema com divergência STF × STJ (latrocínio com várias vítimas, art. 29 §2º no roubo armado), seguir a banca e nomear a divergência no `res`.
+- 03/12/2026 — Penal: o `res` precisa dizer POR QUE o distrator erra, pela letra exata da lei. Na DSO6337 ele apontou "poderá", mas o erro era "influência" no lugar de "domínio" (art. 129, §4º × art. 65, III, c).
+- 03/12/2026 — Penal FCC: a mesma banca deu respostas opostas para o terceiro atingido na legítima defesa (DSO59641 de 2009 × DSO44338 de 2025). Questões do mesmo tema no mesmo lote precisam de comentários cruzados que não se contradigam.
+- 03/12/2026 — Crimes tributários e previdenciários: a letra do CP (arts. 168-A e 337-A) convive com a extinção da punibilidade pelo pagamento integral a qualquer tempo (Lei 10.684/2003, art. 9º, §2º). Avisar sempre.
+- 03/12/2026 — Rótulo: "assinale a incorreta" com uma palavra da lei trocada (vedado/pode, tirar o "não", capaz/incapaz) é `literalidade`. `negacao-dupla` só vale para frase com duas negativas.
+- 03/12/2026 — Macete em constante compartilhada espalha um erro por várias questões: revisar cada constante uma vez antes de usá-la em lote (ex.: "contravenções não admitem tentativa" → a tentativa existe, só é impunível, LCP art. 4º).
+- 03/12/2026 — **Erro do próprio professor:** citou a pena antiga do art. 129, §9º (detenção de 3 meses a 3 anos). Desde a Lei 14.994/2024 ela é reclusão de 2 a 5 anos. Ao propor texto com pena, prazo ou fração, confirmar a redação ATUAL e dizer "na época da prova era X, hoje é Y" quando mudou.
+- 03/12/2026 — **Lacuna do professor, achada pelo crítico:** o lote saiu com 68% num só `assunto` e o filtro do app não isolava tentativa nem culpabilidade. Conferir também a granularidade do `assunto` (padrão: 3º nível da árvore da fonte, como nos lotes 191–192), os itens em título errado (art. 337-A é Administração Pública) e as quase-duplicatas (mesmas alternativas e mesmo gabarito, com enunciado diferente em uma oração).
+- 03/12/2026 — Cobertura PM-BA Penal: o acervo não tem aplicação da lei penal, concurso de pessoas/crimes, penas, extinção da punibilidade, estelionato próprio nem fé pública. São candidatos a questão autoral SE estiverem no edital (conferir o edital SAEB/02/2022).
