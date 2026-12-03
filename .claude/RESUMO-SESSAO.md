@@ -17,6 +17,20 @@ Fase 2 do duelo APLICADA no Supabase em 28/11 (migração `duelo_fase2_remove_co
 Achados do crítico no duelo, **não corrigidos** (deixar para depois da prova): o desafiante escolhe os qids antes do relógio (servidor deveria sortear); gabaritos no bundle; `recusar_desafio` aceita recusa depois de iniciado; farm com n=1; sem expiração; grants amplos em `desafios`. Detalhes em `side-session-notes/.../critico-duelo-fase2.md`.
 Pendente: teste do duelo com duas contas reais.
 
+## 03/12/2026 — PM-BA: Direito Penal (v7.304, commit local, NÃO publicada)
+- Lotes 193 e 194 = Direito Penal (98 + 96 questões; specs `spec/pmba193.py` + `pmba193_b.py`
+  e `pmba194.py` + `pmba194_b.py`). Spec longa demais para o shell do Windows: a 2ª metade vai
+  num `_b.py`, carregado no fim da principal com `exec(open(...))` (mesmo namespace do `q`).
+- 4 questões ficaram de fora por gabarito errado ou desatualizado: DSO63076 (C contraria o
+  art. 23), DSO59621 (repouso noturno dado como "metade"; o art. 155, §1º diz 1/3), DSO59619
+  (B e E corretas: roubo e extorsão simples têm a mesma pena) e DSO66211 (ação penal dos
+  crimes sexuais mudou com a Lei 13.718/2018). Seguem a banca, com aviso no comentário:
+  DSO66058, DSO66062, DSO46364, DSO63286 e DSO63392 (mais as já anotadas do lote 193).
+- Trilha PM-BA: 447 questões (Constitucional 202 + Penal 194 + Igualdade 51). Falta:
+  Português 540, Matemática 105, Administrativo 101, Direitos Humanos 71, História 44,
+  Informática 34, Geografia 19, Penal Militar 14, Atualidades 5.
+- `versionar.js X.Y` fixa a versão (útil para reversionar sem pular número).
+
 ## 03/12/2026 — PM-BA: Direito Constitucional (v7.303, commit local, NÃO publicada)
 - Lotes 191 e 192 = Direito Constitucional (101 + 101 questões; specs `spec/pmba191.py` e
   `pmba192.py`, que usam um helper `q(...)` em vez de dict literal). Gabaritos conferidos
