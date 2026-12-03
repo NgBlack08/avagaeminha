@@ -24,6 +24,33 @@ ler o arquivo. A memória do professor é `app/.claude/DOSSIE-PROFESSOR.md` (map
 o que foi medido por banca, régua da questão comentada, lições). As lições aprovadas de cada
 etapa entram na seção 4 do dossiê: é assim que ele é refinado.
 
+## 03/12/2026 — PM-BA: Matemática (v7.306, commit local, NÃO publicada)
+- Lote 200 = Matemática, 98 questões (spec `pmba200.py` + `_a/_b/_c`), 7 assuntos: naturais/divisibilidade/
+  MMC-MDC 25, equações e sistemas do 1º grau 21, combinatória 16, frações/regra de três 14, 2º grau 9,
+  geometria e trigonometria 8, probabilidade 5. Trilha PM-BA: 1.057 questões (cobertura ~34/80 itens, ESTIMATIVA).
+- Cada gabarito foi conferido resolvendo a questão (crítico e professor refizeram as 98: todos certos).
+  Excluídas: 6 com imagem e DSO57410 (alternativas eram imagens).
+- `gerar_lote.py` ganhou `subs(dso, (de, para), ...)`: troca em enunciado e alternativas, usada para
+  repor expoentes perdidos na extração (x2 → x², cm3 → cm³, (1/3)-1 → (1/3)⁻¹). O cabeçalho de
+  Matemática diz "conferido contra a resolução completa de cada questão".
+- Revisão dos 3 agentes aplicada: constante MDCQ com as duas faces do MDC; 9 rótulos invertidos
+  (restricao-indevida/exigencia-inexistente) → troca-conceito; ~14 `erro`/`banca` que citavam valores
+  ausentes das alternativas reescritos; aviso de redação na DSO12711 e de empate na DSO16419.
+- **Pendências (app, depois de 06/12):**
+  - (a) Em questão ME, o painel "Padrão da banca" mostra "% caem em CERTO" contando a LETRA do gabarito
+    (C = certo, E = errado): `composicaoPadroes` em `engine.js:1747`, `padraoDetectadoHtml` em
+    `app.js:653-670`; e `estrategiasDaQuestao` (`engine.js:2428`) oferece técnicas de C/E ("prescindir",
+    "Divergiu ⇒ ERRADO"). Correção ~3–5 linhas: filtrar `tipo !== "ME"` / sair cedo em ME. Afeta também
+    o DNA do Dashboard na trilha PM-BA (`app.js:1083`, `2809`).
+  - (b) `probReaparecer` ("Reaparecimento estimado ≈ 60%") continua sem base (já anotado).
+  - (c) Rótulos de pegadinha próprios de exatas no DNA_BANCA (`resposta-intermediaria`, `modelo-trocado`,
+    `condicao-ignorada`, `unidade-escala`) e de Português; hoje Matemática usa troca-numerica/troca-conceito.
+  - (d) Questões FCC 2008–2012 de outros cargos levam `cargo: ["Soldado PM-BA"]`; conferir se a tela mostra `origem`.
+- Estrategista: Matemática basta por ora (acervo esgotado). Próximo = Direito Administrativo (101, ~6 itens),
+  depois Direitos Humanos + Penal Militar (85). Baixar o edital SAEB/02/2022 (o conteúdo de Matemática
+  não está no repositório) para checar lacunas: porcentagem como tema, juros, razão/proporção, regra de
+  três composta, medidas, estatística. Conhecimentos Gerais (~32 itens ESTIMADOS) segue sem fonte.
+
 ## 03/12/2026 — PM-BA: Língua Portuguesa (v7.305, commit local, NÃO publicada)
 - Lotes 195–199 = Português, 513 questões em 17 assuntos: 195 semântica/tipologia/interpretação (119),
   196 sintaxe (88), 197 concordância/colocação/crase/pontuação (111), 198 classes de palavras e verbo
