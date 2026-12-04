@@ -8,7 +8,7 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
-**Local (não publicada):** v7.309 — História + Geografia PM-BA (lotes 204-205, 1.260 questões).
+**Local (não publicada):** v7.310 — PM-BA lotes 204-207 (História, Geografia, Direitos Humanos, convenções de Igualdade; 1.325 questões). Publicar só depois de 06/12.
 **No ar:** v7.308 (`ee7104a`, publicado em 03/12/2026 a pedido do usuário: trilha PM-BA completa até o lote 203, 1.200 questões; site = 7.308 verificado). Antes: v7.297 (`3aad53f`, plano de reta final PC-AL; publicado e verificado em 28/11: Pages success, site = 7.297). Antes: v7.296 (`c88d7ae`, corrige o arraste por toque da lupa no pergaminho do login no celular). Verificado em 28/11: Pages `success`, site = 7.296, `main` = `origin/main`.
 Antes: v7.295 (`5a19b7a`, pergaminho interativo no login + correções de foco, leitura e layout do login Atlas; imagens `imagens/pergaminho-*.webp`, mudanças em `js/auth.js` e `css/atlas.css`).
 Antes: v7.288 (`a5ba3e9`, correções da revisão crítica, seção abaixo).
@@ -24,6 +24,21 @@ Crítico, estrategista e **professor-banca** (avaliador de banca de concurso). A
 ler o arquivo. A memória do professor é `app/.claude/DOSSIE-PROFESSOR.md` (mapa das fontes,
 o que foi medido por banca, régua da questão comentada, lições). As lições aprovadas de cada
 etapa entram na seção 4 do dossiê: é assim que ele é refinado.
+
+## 03/12/2026 — PM-BA: Direitos Humanos + convenções de Igualdade (v7.310, commit local, NÃO publicada)
+- Lote 206 = Direitos Humanos, 48 (spec `pmba206.py`): DUDH 29, Pacto de San José 9, PIDESC 2, Pequim 8.
+  Fora por recorte do edital (CADH arts. 1-32; PIDESC 1-15): DSO59734, DSO37438, DSO37431, DSO58926, DSO58922
+  (reincluir se o novo edital abrir esses artigos). Duplicata: DSO58946.
+- Lote 207 = Igualdade Racial e de Gênero, 17 (spec `pmba207.py`): CERD 7, CEDAW 8, CF 1, Estatuto 1 — o acervo
+  as classifica em DH, mas o edital põe os Decretos 65.810/1969 e 4.377/2002 em Igualdade. Igualdade = 68.
+- Trilha PM-BA = 1.325. Só Atualidades sem questão (5 no acervo).
+- Crítico + professor-banca aplicados: art. 4º CF está no Título I (DSO59740); duas traduções da DUDH
+  (DSO62206, DSO53086); CADH art. 27.2 (DSO10283); Protocolo da CEDAW arts. 10, 17, 19 (DSO58945); 13 rótulos
+  `troca-conceito` → `literalidade`; nota da EC 117/2022 saiu do enunciado e foi para o comentário.
+- Lacunas (acervo não tem): PIDCP, Genocídio, Liga das Nações/OIT (DH); Constituição da Bahia cap. "Do Negro",
+  Lei Caó, Leis 10.549/2006-BA e 10.678/2003 (Igualdade); CADH arts. 4.2-4.6, 13, 27; PIDESC arts. 2, 6, 8, 9, 11, 12.
+- Estrategista: NÃO publicar 7.309/7.310 antes da prova PC-AL; publicar em 07/12. Depois: Atualidades (autoral,
+  ~8 itens ESTIMATIVA) > Constituição da Bahia + Lei Caó > PIDCP/Genocídio. DH tem muita questão para ~3 itens.
 
 ## 03/12/2026 — PM-BA: História do Brasil + Geografia do Brasil (v7.309, commit local, NÃO publicada)
 - Lote 204 = História do Brasil, 42 questões (spec `pmba204.py`; assuntos: Colônia, Joanino/Independência/
