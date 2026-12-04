@@ -8,6 +8,7 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**Local (não publicada):** v7.309 — História + Geografia PM-BA (lotes 204-205, 1.260 questões).
 **No ar:** v7.308 (`ee7104a`, publicado em 03/12/2026 a pedido do usuário: trilha PM-BA completa até o lote 203, 1.200 questões; site = 7.308 verificado). Antes: v7.297 (`3aad53f`, plano de reta final PC-AL; publicado e verificado em 28/11: Pages success, site = 7.297). Antes: v7.296 (`c88d7ae`, corrige o arraste por toque da lupa no pergaminho do login no celular). Verificado em 28/11: Pages `success`, site = 7.296, `main` = `origin/main`.
 Antes: v7.295 (`5a19b7a`, pergaminho interativo no login + correções de foco, leitura e layout do login Atlas; imagens `imagens/pergaminho-*.webp`, mudanças em `js/auth.js` e `css/atlas.css`).
 Antes: v7.288 (`a5ba3e9`, correções da revisão crítica, seção abaixo).
@@ -23,6 +24,23 @@ Crítico, estrategista e **professor-banca** (avaliador de banca de concurso). A
 ler o arquivo. A memória do professor é `app/.claude/DOSSIE-PROFESSOR.md` (mapa das fontes,
 o que foi medido por banca, régua da questão comentada, lições). As lições aprovadas de cada
 etapa entram na seção 4 do dossiê: é assim que ele é refinado.
+
+## 03/12/2026 — PM-BA: História do Brasil + Geografia do Brasil (v7.309, commit local, NÃO publicada)
+- Lote 204 = História do Brasil, 42 questões (spec `pmba204.py`; assuntos: Colônia, Joanino/Independência/
+  Império, Bahia — revoltas, Primeira República, 1930/Vargas, Ditadura/redemocratização). Fora: duplicatas
+  DSO49364 (= DSO15068) e DSO48539 (= DSO15994).
+- Lote 205 = Geografia do Brasil, 18 questões (spec `pmba205.py`; Bahia 11, urbanização/população, energia e
+  ambiente, espaço econômico). Fora: DSO16292 (depende de mapa). DSO16294 com aviso (charge desnecessária).
+- `gerar_lote.py`: cabeçalho próprio para História e Geografia; `ta: None` no spec agora apaga o texto de apoio.
+- Crítico + professor-banca aplicados: Farroupilha 1835-1845; voto aberto vinha da lei eleitoral (CF/1891
+  art. 70 não fala de mulheres); poema de Castro Alves (DSO48492) e tabela do milagre (DSO48538) remontados;
+  Antonil (DSO13523) para o texto de apoio, rótulo `literalidade` (cópia de Caio Prado com 1 palavra trocada);
+  avisos de gabarito discutível em DSO39200, DSO15954, DSO48507, DSO14153, DSO13923, DSO15963.
+- Trilha PM-BA = 1.260 questões. Sem questão: Direitos Humanos (71 no acervo) e Atualidades (5).
+- Lacunas (acervo não tem; candidatas a autoral depois de 06/12): Conjuração Baiana, 2 de Julho, Dia do Fico,
+  Governo Provisório/Revolta da Armada, 1946-1964, Nova República; relevo e clima do Brasil (teoria), eólica/solar.
+- Estrategista: próximo = Direitos Humanos (lote 206); depois um lote autoral (Atualidades + itens baianos),
+  marcado como autoral, sem `banca` FCC/IBFC.
 
 ## 03/12/2026 — PM-BA: Informática + Direito Penal Militar (v7.308, publicada em 03/12)
 - Lote 202 = Informática, 32 questões (spec `pmba202.py`; 6 assuntos: SO, texto, planilhas, apresentações,
