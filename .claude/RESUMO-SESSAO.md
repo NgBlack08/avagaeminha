@@ -1,4 +1,4 @@
-# QuestLab — Estado atual (28/11/2026)
+# QuestLab — Estado atual (05/12/2026)
 
 > **Arquivo de continuidade.** Num chat novo, leia SÓ este arquivo primeiro e
 > informe o estado antes de agir. Não releia `js/app.js` (190 KB) nem
@@ -8,8 +8,10 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
-**Local (não publicada):** v7.310 — PM-BA lotes 204-207 (História, Geografia, Direitos Humanos, convenções de Igualdade; 1.325 questões). Publicar só depois de 06/12.
-**No ar:** v7.308 (`ee7104a`, publicado em 03/12/2026 a pedido do usuário: trilha PM-BA completa até o lote 203, 1.200 questões; site = 7.308 verificado). Antes: v7.297 (`3aad53f`, plano de reta final PC-AL; publicado e verificado em 28/11: Pages success, site = 7.297). Antes: v7.296 (`c88d7ae`, corrige o arraste por toque da lupa no pergaminho do login no celular). Verificado em 28/11: Pages `success`, site = 7.296, `main` = `origin/main`.
+**No ar:** v7.310 (`2949f7d`, publicado em 05/12/2026 a pedido do usuário, antes da data combinada: PM-BA lotes 204-207, trilha com 1.325 questões; Pages success, site = 7.310 verificado; 198/198 testes).
+**Próximo:** MVP do plano por concurso-alvo (PC-PE) — decisões aprovadas em `.claude/PLANO-CONCURSO-ALVO.md`; nada implementado.
+**Pendente (confirmar com o usuário):** redesenho da logo/marca (`../redesign/redesign-marca.html`).
+**Antes:** v7.308 (`ee7104a`, publicado em 03/12/2026 a pedido do usuário: trilha PM-BA completa até o lote 203, 1.200 questões; site = 7.308 verificado). Antes: v7.297 (`3aad53f`, plano de reta final PC-AL; publicado e verificado em 28/11: Pages success, site = 7.297). Antes: v7.296 (`c88d7ae`, corrige o arraste por toque da lupa no pergaminho do login no celular). Verificado em 28/11: Pages `success`, site = 7.296, `main` = `origin/main`.
 Antes: v7.295 (`5a19b7a`, pergaminho interativo no login + correções de foco, leitura e layout do login Atlas; imagens `imagens/pergaminho-*.webp`, mudanças em `js/auth.js` e `css/atlas.css`).
 Antes: v7.288 (`a5ba3e9`, correções da revisão crítica, seção abaixo).
 Antes: v7.287 (`7223a14`, dashboard Atlas + ícones). Banco com 8.718 questões (7.290 C/E + 1.428 ME).
