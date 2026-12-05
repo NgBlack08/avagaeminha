@@ -28,6 +28,7 @@ const ARQUIVOS = [
   "js/gerado/dados-base.js",
   "js/plano-gratis.js",
   "js/engine.js",
+  "js/alvo-engine.js",
   "js/jornada-engine.js",
 ];
 

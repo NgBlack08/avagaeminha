@@ -98,7 +98,9 @@ let jornadaMemo = null, jornadaMemoChave = null;
 
 function indiceJornada() {
   const cfg = APP_STATE.config;
-  const chave = cfg.plano + "|" + cfg.concursoFoco + "|" + QUESTOES.length;
+  /* cargoFoco entra na chave: na PC-PE o Escrivão tem outra tabela de
+     disciplinas (Arquivologia no lugar de Contabilidade). */
+  const chave = cfg.plano + "|" + cfg.concursoFoco + "|" + cfg.cargoFoco + "|" + QUESTOES.length;
   if (jornadaMemo && jornadaMemoChave === chave) return jornadaMemo;
 
   const ed = editalDoFoco();
@@ -485,7 +487,9 @@ function concluirFase(estado, faseId, aval, run) {
   if (fase && fase.tipo === "chefao") inc("chefoes");
   if (aval.estrelas === 3 && run && run.n >= JORNADA.teste) inc("perfeitas");
   if (run && run.reprovacoes > 0) inc("fenix");
-  if (run && aval.erros === 0 && run.respostas.some(r => r.branco && (r.confianca === 1 || r.confianca === 2))) inc("sangueFrio");
+  /* Branco estratégico só é virtude onde o erro desconta. */
+  if (run && aval.erros === 0 && editalDoFoco()?.descontoPorErro !== false &&
+      run.respostas.some(r => r.branco && (r.confianca === 1 || r.confianca === 2))) inc("sangueFrio");
   s.comboMax = Math.max(s.comboMax || 0, run ? run.comboMax : 0);
   return estado;
 }
@@ -508,8 +512,9 @@ function faseDoDia(estado) {
 }
 
 function diasParaProva() {
-  const ed = editalDoFoco();
-  const data = APP_STATE.config.dataProva || (ed && ed.dataProva) || null;
+  /* Mesma regra de data do Plano (calendarioDaProva): data própria já
+     passada não vence a data futura do edital. */
+  const data = calendarioDaProva().dataProva;
   if (!data) return null;
   const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
   return Math.ceil((new Date(data + "T00:00:00") - hoje) / 864e5);
@@ -533,7 +538,7 @@ const MEDALHAS = [
     desc: "Vença 5 fases com 3 estrelas.", alvo: 5, valor: c => c.stats.perfeitas || 0 },
   { id: "sangue-frio", nome: "Sangue Frio", icone: "🧊", raridade: "epica",
     desc: "Vença uma fase sem erro, deixando em branco ao menos um item que você declarou chute ou dúvida. É a habilidade CEBRASPE pura.",
-    alvo: 1, valor: c => c.stats.sangueFrio || 0 },
+    alvo: 1, valor: c => c.stats.sangueFrio || 0, soComDesconto: true },
   { id: "fenix", nome: "Fênix", icone: "🔥", raridade: "rara",
     desc: "Reprove, estude o reforço e vença a mesma fase na revanche.", alvo: 1, valor: c => c.stats.fenix || 0 },
   { id: "cacador", nome: "Alvo Neutralizado", icone: "🎯", raridade: "epica",
@@ -578,7 +583,10 @@ function contextoMedalhas(estado) {
 function avaliarMedalhas(estado) {
   const ctx = contextoMedalhas(estado);
   const novas = [];
-  const lista = MEDALHAS.map(m => {
+  /* Em trilha sem desconto por erro (PM-BA, PC-PE), branco vale zero:
+     a medalha que premia o branco não aparece, a não ser já conquistada. */
+  const semDesconto = editalDoFoco()?.descontoPorErro === false;
+  const lista = MEDALHAS.filter(m => !(m.soComDesconto && semDesconto && !estado.medalhas[m.id])).map(m => {
     const valor = m.valor(ctx);
     const ok = !!estado.medalhas[m.id] || valor >= m.alvo;
     if (ok && !estado.medalhas[m.id]) { estado.medalhas[m.id] = Date.now(); estado._sujo = true; novas.push(m.id); }

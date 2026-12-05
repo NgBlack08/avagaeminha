@@ -2080,6 +2080,137 @@ const EDITAIS = {
            "Direito Penal", "Direitos Humanos"],
     },
   },
+  PCPE: {
+    id: "PCPE",
+    nome: "Agente e Escrivão — PC-PE",
+    curto: "PC-PE",
+    banca: "CEBRASPE",
+    fonte: "Edital nº 1 – PCPE, de 2/10/2026 (Cebraspe), consolidado até o Edital 3 (9/11/2026): itens 7.2, 7.5, 8.1, 8.2, 8.11.2–8.11.4, 8.11.7, 9.1, 9.8.5, 9.8.5.1 e 17.1. Quantidade por disciplina: ESTIMATIVA pela prova PC-PE 2023 (material/PC-PE-2023-prova/MEDICAO.md).",
+    /* Data do texto do edital usado aqui. Se sair retificação que mude
+       pesos ou notas mínimas, troque este valor: o plano do aluno guarda a
+       versão com que foi montado e pode avisar que o edital mudou. */
+    versaoEdital: "2026-11-09",
+    cargos: ["Agente", "Escrivão"],
+    dataProva: "2027-03-07",
+    inscricoesAte: "2026-12-16",
+    /* Itens 7.2 (Agente, tarde) e 7.5 (Escrivão, manhã): objetiva e
+       discursiva em 4 horas, num turno só. */
+    duracaoMin: 240,
+    /* FORMATO DA PROVA x FORMATO DO TREINO.
+
+       A prova é de múltipla escolha A–E, uma correta, sem desconto
+       (8.2 e 8.11.2: erro e branco valem 0). Mas o banco do app tem pouca
+       múltipla escolha da CEBRASPE, então `formato` fica de fora de
+       propósito: o Banco e o Simulado continuam abrindo no C/E, onde está
+       o volume de treino. Quem lê `formatoProva` é a lógica do alvo
+       (js/alvo-engine.js): meta por disciplina, branco contando como erro
+       e projeção de nota no modelo de 5 alternativas. A projeção C/E de
+       projecaoCorte() fica desligada para esta trilha.
+
+       `descontoPorErro: false` faz as telas de resposta dizerem que chutar
+       nunca é pior que deixar em branco. */
+    formatoProva: "ME",
+    alternativas: 5,
+    descontoPorErro: false,
+    /* 8.1 e 8.11.4: 60 pontos, 1 por questão, eliminado com menos de 30.
+       Não há mínimo por bloco. 8.11.7: além do piso, só seguem os mais bem
+       classificados (`aprovadosObjetiva`, somadas todas as listas); fora
+       disso a discursiva não é corrigida e o candidato é eliminado (9.8.2).
+       Em 2023 o último Agente de ampla concorrência com discursiva corrigida
+       tinha 42 acertos (MEDICAO.md). */
+    corte: {
+      p1: { itens: 20 },
+      p2: { itens: 40 },
+      total: { itens: 60, pontos: 30, acertos: 30 },
+    },
+    /* 9.1, 9.8.5 e 9.8.5.1: redação de até 30 linhas sobre segurança
+       pública, 30 pontos, aprovação com NPD ≥ 15 (abaixo disso, eliminado).
+       NPD = NC − 6 × NE ÷ TL: cada erro gramatical pesa mais em texto curto,
+       e linha além da 30ª não conta. 17.1: soma com a objetiva na nota final
+       (60 + 30). O app não corrige texto: a discursiva entra no plano como
+       tarefa. */
+    aprovadosObjetiva: 7200,   /* Agente: 4.680 AC + 360 PCD + 1.800 PP + 216 PI + 144 PQ */
+    discursiva: { pontos: 30, minimo: 15, linhas: 30 },
+    /* ESTIMATIVA. Mediana dos candidatos a Agente de ampla concorrência com
+       discursiva corrigida na lista do Edital 5/2023: 44 acertos (1.348
+       registros lidos; conta em material/PC-PE-2023-prova/MEDICAO.md).
+       Em 2026 há 1.200 vagas de Agente, contra 250 em 2023, então o corte
+       real deve ser outro. É um alvo de estudo, não uma previsão de corte:
+       o aluno pode trocar, e o piso legal de 30 aparece sempre ao lado. */
+    metaCompetitiva: { acertos: 44, rotulo: "ESTIMATIVA",
+      fonte: "Mediana dos candidatos a Agente de ampla concorrência com discursiva corrigida, PC-PE 2023 (Edital 5/2023)." },
+    /* Lacunas que o banco não cobre e o plano precisa dizer. */
+    lacunas: [
+      "Redação oficial (Manual de Redação da Presidência): 3 a 4 das 12 questões de Português em 2023, e o app não tem questões dela.",
+      "Legislação Estadual de PE: leia a lei seca das 5 normas do item 22.2.3.1 — Constituição de PE (arts. 101 a 105-B), Lei 6.425/1972, Lei 6.123/1968, LC 137/2008 e LC 317/2015. Em 2023 caiu uma questão por norma, nenhuma da LC 317.",
+      "Direito Penal de 2026 inclui o Estatuto da Juventude (Lei 12.852/2013), acrescentado pelo Edital 2.",
+    ],
+    /* Nomes do banco → nome no edital, só para exibição. O conteúdo de
+       Informática da PC-PE é mais básico que o de "TI e Segurança
+       Cibernética" da PC-AL, mas é o único C/E da CEBRASPE que o banco tem. */
+    rotulos: {
+      "TI e Segurança Cibernética": "Informática",
+      "Raciocínio Lógico-Matemático": "Raciocínio Lógico",
+      "Contabilidade e Análise Financeira": "Contabilidade",
+    },
+    /* ESTIMATIVA: contagem medida na prova PC-PE 2023 (uma prova só). O
+       edital de 2026 fixa só P1 = 20 e P2 = 40 (7.1). Conteúdo de 2026 ≈
+       2023, com o Estatuto da Juventude acrescentado em Penal (Edital 2) e
+       Informática reorganizada sob Microsoft 365. `itensPorDisciplina` é o
+       do Agente; cargosDetalhe troca a tabela quando o cargo do aluno é
+       Escrivão (ver editalDoCargo em js/engine.js). As disciplinas sem
+       questão no banco (Legislação Estadual de PE, Arquivologia) aparecem
+       no plano como "estudar por material", nunca são escondidas.
+       Legislação de PE: 5 normas no 22.2.3.1; em 2023, 4 questões e
+       nenhuma da LC 317/2015. */
+    itensPorDisciplina: {
+      /* P1 — Noções de Direito: 20 */
+      "Legislação Estadual (PE)": 4,
+      "Direito Constitucional": 3,
+      "Direito Administrativo": 3,
+      "Direito Penal": 5,
+      "Processo Penal": 5,
+      /* P2 — Conhecimentos Específicos: 40 */
+      "Língua Portuguesa": 12,
+      "TI e Segurança Cibernética": 6,
+      "Raciocínio Lógico-Matemático": 7,
+      "Contabilidade e Análise Financeira": 8,
+      "Estatística": 7,
+    },
+    blocos: {
+      p1: ["Legislação Estadual (PE)", "Direito Constitucional",
+           "Direito Administrativo", "Direito Penal", "Processo Penal"],
+      p2: ["Língua Portuguesa", "TI e Segurança Cibernética",
+           "Raciocínio Lógico-Matemático", "Contabilidade e Análise Financeira",
+           "Estatística"],
+    },
+    cargosDetalhe: {
+      "Escrivão": {
+        itensPorDisciplina: {
+          "Legislação Estadual (PE)": 4,
+          "Direito Constitucional": 3,
+          "Direito Administrativo": 3,
+          "Direito Penal": 5,
+          "Processo Penal": 5,
+          "Língua Portuguesa": 12,
+          "TI e Segurança Cibernética": 6,
+          "Raciocínio Lógico-Matemático": 5,
+          "Estatística": 7,
+          "Arquivologia": 10,
+        },
+        blocos: {
+          p1: ["Legislação Estadual (PE)", "Direito Constitucional",
+               "Direito Administrativo", "Direito Penal", "Processo Penal"],
+          p2: ["Língua Portuguesa", "TI e Segurança Cibernética",
+               "Raciocínio Lógico-Matemático", "Estatística", "Arquivologia"],
+        },
+        aprovadosObjetiva: 420,  /* 270 AC + 24 PCD + 108 PP + 12 PI + 6 PQ (8.11.7) */
+        metaCompetitiva: { acertos: 39, rotulo: "ESTIMATIVA",
+          fonte: "Mediana dos candidatos a Escrivão de ampla concorrência com discursiva corrigida, PC-PE 2023 (Edital 5/2023); o último corrigido tinha 37." },
+        avisos: ["Há prova prática de digitação, eliminatória, só para Escrivão (quadro de provas do item 7.1)."],
+      },
+    },
+  },
 };
 
 /* Mantido por compatibilidade: `EDITAL_PCAL2026` era a constante única
@@ -2115,6 +2246,9 @@ const DISCIPLINAS_JURIDICAS = [
      conferir o protocolo clínico, não o artigo. */
   "Legislação Aplicada ao SUS",
   "Legislação Estadual (AL)",
+  /* Trilha PC-PE: Constituição de PE arts. 101-105-B, Leis 6.425 e 6.123,
+     LC 137. */
+  "Legislação Estadual (PE)",
   /* Trilha PM-BA: Penal Militar (CPM) e Igualdade Racial e de Gênero
      (Leis 7.716, 9.455, 11.340 e 12.288) são norma. */
   "Direito Penal Militar",

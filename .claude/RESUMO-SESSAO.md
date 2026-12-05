@@ -9,7 +9,8 @@ Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 2
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
 **No ar:** v7.310 (`2949f7d`, publicado em 05/12/2026 a pedido do usuário, antes da data combinada: PM-BA lotes 204-207, trilha com 1.325 questões; Pages success, site = 7.310 verificado; 198/198 testes).
-**Próximo:** MVP do plano por concurso-alvo (PC-PE) — decisões aprovadas em `.claude/PLANO-CONCURSO-ALVO.md`; nada implementado.
+**Local (não publicada):** v7.311 — etapa 1 do plano por concurso-alvo: trilha PC-PE (Agente/Escrivão, A–E sem desconto), `js/alvo-engine.js`, cartão "Seu alvo" no Plano, resultado do Modo Prova sem "líquida" em trilha sem desconto. 226/226 testes; crítico, estrategista e professor-banca aplicados. Detalhes e pendências em `.claude/PLANO-CONCURSO-ALVO.md`. Publicar só com OK do usuário.
+**Próximo:** pendências da seção "Pendente" do PLANO-CONCURSO-ALVO.md (migração `profiles.alvo`, mapeamento de disciplinas, simulado PC-PE 2023, checklist da discursiva).
 **Pendente (confirmar com o usuário):** redesenho da logo/marca (`../redesign/redesign-marca.html`).
 **Antes:** v7.308 (`ee7104a`, publicado em 03/12/2026 a pedido do usuário: trilha PM-BA completa até o lote 203, 1.200 questões; site = 7.308 verificado). Antes: v7.297 (`3aad53f`, plano de reta final PC-AL; publicado e verificado em 28/11: Pages success, site = 7.297). Antes: v7.296 (`c88d7ae`, corrige o arraste por toque da lupa no pergaminho do login no celular). Verificado em 28/11: Pages `success`, site = 7.296, `main` = `origin/main`.
 Antes: v7.295 (`5a19b7a`, pergaminho interativo no login + correções de foco, leitura e layout do login Atlas; imagens `imagens/pergaminho-*.webp`, mudanças em `js/auth.js` e `css/atlas.css`).

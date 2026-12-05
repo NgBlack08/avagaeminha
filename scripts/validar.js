@@ -697,8 +697,18 @@ function validar({ quieto = false } = {}) {
      `blocos`. Repetição sem conferência diverge: renomear uma disciplina
      num lugar e esquecer o outro faria a projeção simplesmente ignorar
      aquele peso, sem erro visível — o aluno veria um prognóstico de
-     aprovação calculado sobre menos prova do que a real. */
-  for (const ed of Object.values(EDITAIS)) {
+     aprovação calculado sobre menos prova do que a real.
+
+     Edital com tabela por cargo (PC-PE: `cargosDetalhe`) é conferido uma
+     vez por cargo, já mesclado como o app mescla (editalDoCargo). */
+  const visoesDeCargo = () => Object.values(EDITAIS).flatMap(ed => [
+    ed,
+    ...Object.entries(ed.cargosDetalhe || {}).map(([cargo, det]) => {
+      if (!ed.cargos.includes(cargo)) erros.push(`EDITAIS.${ed.id}: cargosDetalhe cita "${cargo}", que não está em cargos`);
+      return { ...ed, ...det, id: `${ed.id}/${cargo}`, curto: `${ed.curto || ed.id} · ${cargo}` };
+    }),
+  ]);
+  for (const ed of visoesDeCargo()) {
     const onde = `EDITAIS.${ed.id}`;
     if (!ed.blocos) { erros.push(`${onde}: falta \`blocos\` (necessário para a projeção de corte)`); continue; }
 
@@ -1009,7 +1019,7 @@ function validar({ quieto = false } = {}) {
     avisos.push(`${semPesoNenhum.length} disciplina(s) do banco sem peso em nenhuma trilha — tratadas como treino complementar: ${semPesoNenhum.join(", ")}.`);
   }
 
-  for (const trilha of trilhas) {
+  for (const trilha of visoesDeCargo()) {
     const itensEdital = trilha.itensPorDisciplina;
     const rotulo = trilha.curto || trilha.id;
 
@@ -1034,6 +1044,8 @@ function validar({ quieto = false } = {}) {
     if (!comPeso.length) continue;
 
     const somaItens = comPeso.reduce((s, x) => s + x.itens, 0);
+    /* A fatia "da prova" conta também as disciplinas sem questão no banco. */
+    const somaProva = Object.values(itensEdital).reduce((s, x) => s + x, 0);
     /* Denominador é o escopo da trilha, não o banco todo. */
     const totalNaTrilha = comPeso.reduce((s, x) => s + discNoBanco.get(x.d), 0);
     for (const { d, itens } of comPeso.sort((a, b) => b.itens - a.itens)) {
@@ -1041,7 +1053,7 @@ function validar({ quieto = false } = {}) {
       const real = discNoBanco.get(d) / totalNaTrilha;
       const desvio = (real - ideal) * 100;
       if (desvio < -3) {
-        avisos.push(`[${rotulo}] "${d}" vale ~${itens} itens na prova (${pct(ideal, 1)} dela) mas é só ${pct(discNoBanco.get(d), totalNaTrilha)} do escopo da trilha (${discNoBanco.get(d)} questões) — ${Math.abs(desvio).toFixed(1)}pp abaixo do proporcional.`);
+        avisos.push(`[${rotulo}] "${d}" vale ~${itens} itens na prova (${pct(itens, somaProva)} dela) mas é só ${pct(discNoBanco.get(d), totalNaTrilha)} do escopo da trilha (${discNoBanco.get(d)} questões) — ${Math.abs(desvio).toFixed(1)}pp abaixo do proporcional.`);
       }
     }
   }

@@ -2377,6 +2377,7 @@ function renderProva() {
     ${pvModelo === "oficial" && !oficial
       ? `<div class="aviso" style="border-left-color:var(--warn)">Escolha uma trilha no Dashboard para montar a prova oficial. Sem trilha, só o modo livre funciona.</div>`
       : ""}
+    ${oficial && editalDoFoco()?.formatoProva === "ME" ? `<div class="aviso" style="border-left-color:var(--warn)">A prova real desta trilha é de múltipla escolha A–E, e o banco ainda tem pouca questão A–E da banca. Este caderno sai em Certo/Errado: serve de treino de tempo e conteúdo, e a nota não se compara com o piso.</div>` : ""}
     ${oficial ? provaOficialHtml(oficial) : ""}
     ${pvModelo === "livre" ? `
     <div class="opts">
@@ -2668,13 +2669,28 @@ async function renderProvaResultado(r) {
     .sort((a, b) => b.tempoMs - a.tempoMs).slice(0, 5);
   const mmss = seg => `${Math.floor(seg / 60)}min ${Math.round(seg % 60)}s`;
 
+  /* Trilha sem desconto por erro (PM-BA, PC-PE): a nota é o número de
+     acertos e o branco vale zero. Mostrar "líquida" e elogiar o branco ali
+     ensinaria a regra da CEBRASPE clássica numa prova em que ela custa
+     ponto. Na PC-PE o caderno ainda sai em C/E (o banco quase não tem A–E
+     da banca): a nota serve de treino, não se compara com o piso de 30/60. */
+  const edProva = editalDoFoco();
+  const semDesconto = edProva?.descontoPorErro === false;
+  const chuteMedio = detalhe.filter(d => d.branco)
+    .reduce((s, d) => s + (formatoDaQuestao(d.q) === "ME" ? 1 / (edProva?.alternativas || 5) : 0.5), 0);
+  const provaEmCE = semDesconto && edProva?.formatoProva === "ME" && detalhe.some(d => formatoDaQuestao(d.q) === "CE");
+
   MAIN().innerHTML = topbar("Resultado da Prova",
-    `${porTempo ? "⏱ Tempo esgotado — prova entregue automaticamente. " : ""}Correção estilo CEBRASPE (1 líquida)`) +
+    `${porTempo ? "⏱ Tempo esgotado — prova entregue automaticamente. " : ""}${semDesconto
+      ? "Correção sem desconto: nota = acertos" : "Correção estilo CEBRASPE (1 líquida)"}`) +
+  (provaEmCE ? `<div class="aviso" style="margin-bottom:12px">Este caderno saiu com itens Certo/Errado, porque o banco ainda tem pouca múltipla escolha da CEBRASPE. A nota é de treino: não compare com o piso de ${edProva.corte?.total?.acertos ?? ""}/${edProva.corte?.total?.itens ?? ""} da prova A–E.</div>` : "") +
   `<div class="grid cols-4" style="margin-bottom:16px">
     <div class="card stat"><span class="num ok">${acertos}</span><span class="lbl">acertos</span></div>
-    <div class="card stat"><span class="num bad">${erros}</span><span class="lbl">erros (cada um anula 1 acerto)</span></div>
-    <div class="card stat"><span class="num">${brancos}</span><span class="lbl">em branco</span></div>
-    <div class="card stat"><span class="num ${liquida > 0 ? "ok" : liquida < 0 ? "bad" : ""}">${liquida > 0 ? "+" : ""}${liquida}</span><span class="lbl">pontuação líquida</span></div>
+    <div class="card stat"><span class="num bad">${erros}</span><span class="lbl">${semDesconto ? "erros (não descontam)" : "erros (cada um anula 1 acerto)"}</span></div>
+    <div class="card stat"><span class="num">${brancos}</span><span class="lbl">${semDesconto ? "em branco (valem zero)" : "em branco"}</span></div>
+    ${semDesconto
+      ? `<div class="card stat"><span class="num">${acertos}/${n}</span><span class="lbl">nota (acertos)</span></div>`
+      : `<div class="card stat"><span class="num ${liquida > 0 ? "ok" : liquida < 0 ? "bad" : ""}">${liquida > 0 ? "+" : ""}${liquida}</span><span class="lbl">pontuação líquida</span></div>`}
   </div>
 
   <div class="grid cols-2">
@@ -2699,7 +2715,15 @@ async function renderProvaResultado(r) {
           <span class="pct ${d.branco ? "" : d.correta ? "" : ""}" style="color:${d.correta && !d.branco ? "var(--ok)" : d.branco ? "var(--muted)" : "var(--bad)"}">${Math.round(d.tempoMs / 1000)}s ${d.branco ? "⊘" : d.correta ? "✔" : "✖"}</span></div>`).join("")}`
         : `<div style="margin-top:10px;font-size:13px;color:var(--ok)">✔ Bom controle: nenhuma questão passou muito do tempo ideal.</div>`}
     </div>
-    <div class="card">
+    ${semDesconto ? `<div class="card">
+      <h3>🎲 Branco vale zero</h3>
+      <p style="font-size:13.5px;color:var(--muted);margin-bottom:10px">Nesta prova errar não desconta. Nunca deixe em branco: no pior caso o chute vale o mesmo que o branco.</p>
+      <div class="radar-linha">Questões em branco<span class="pct">${brancos}</span></div>
+      <div class="radar-linha">Acertos que o chute daria, em média<span class="pct" style="color:var(--ok)">+${chuteMedio.toFixed(1)}</span></div>
+      <div class="aviso" style="margin-top:12px">${brancos
+        ? `Você deixou ${brancos} em branco. Chutando, a nota esperada subiria cerca de ${chuteMedio.toFixed(1)} ponto(s), sem risco de perder nada.`
+        : "Nenhum branco: é o certo numa prova sem desconto."}</div>
+    </div>` : `<div class="card">
       <h3>🎲 Gestão do branco (1 líquida)</h3>
       <p style="font-size:13.5px;color:var(--muted);margin-bottom:10px">No CEBRASPE, cada erro anula um acerto. Deixar em branco quando não se tem convicção protege a nota.</p>
       <div class="radar-linha">Se tivesse chutado tudo (0 branco)<span class="pct">líquida seria pior a cada erro</span></div>
@@ -2712,7 +2736,7 @@ async function renderProvaResultado(r) {
           ? `Excelente controle de risco: <b>zero erros</b>. ${brancos ? "Avalie se alguns brancos eram recuperáveis com as técnicas do Detector de Pegadinhas." : "Aproveitamento máximo."}`
           : `Boa gestão: você deixou em branco (${brancos}) mais do que errou (${erros}), protegendo a líquida.`}
       </div>
-    </div>
+    </div>`}
   </div>
 
   <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
@@ -3311,6 +3335,103 @@ function abrirBlocoRetaFinal(id) {
   bancoPagina = 0;
   navigate("banco");
 }
+/* CARTÃO DO ALVO (decisões de 05/12/2026, js/alvo-engine.js).
+   Só aparece em trilha com régua de alvo (hoje, PC-PE). Mostra a régua do
+   edital (piso legal, corte por classificação e meta de estudo), a projeção
+   no formato da prova com o rótulo de onde veio o número, o estado de cada
+   disciplina contra a meta — inclusive as que o banco ainda não cobre — e a
+   discursiva, que o app não corrige mas o plano não pode esquecer. */
+const ALVO_CLS = { semQuestoes: "idle", naoIniciada: "idle", aferindo: "idle", reforco: "bad", perto: "warn", noNivel: "ok" };
+function seletorCargoAlvo(ed, destaque) {
+  return `<label class="f" style="min-width:160px">${destaque ? "<b>Qual é o seu cargo?</b>" : "Cargo"}
+      <select onchange="escolherCargoAlvo(this.value)">
+        ${destaque ? `<option value="" selected disabled>Escolha…</option>` : ""}
+        ${ed.cargos.map(c => `<option value="${escapeHtml(c)}" ${!destaque && APP_STATE.config.cargoFoco === c ? "selected" : ""}>${escapeHtml(c)}</option>`).join("")}
+      </select></label>`;
+}
+function escolherCargoAlvo(cargo) {
+  const ed = EDITAIS[APP_STATE.config.concursoFoco];
+  if (!ed || !ed.cargos.includes(cargo)) return;
+  confirmarCargoDoAlvo(ed.id, cargo);
+  APP_STATE.config.cargoFoco = cargo;
+  saveState();
+  renderPlanoEstudo();
+}
+function cardAlvo(plano) {
+  const ed = editalDoFoco();
+  if (plano.alvoCargoPendente) {
+    return `<div class="card" style="margin-bottom:16px">
+      <h3>🎯 Seu alvo: ${escapeHtml(ed.curto || ed.id)}</h3>
+      <p>Agente e Escrivão fazem provas diferentes nesta trilha. Escolha o cargo para o plano montar a prova certa.</p>
+      ${seletorCargoAlvo(ed, true)}
+    </div>`;
+  }
+  const a = plano.alvo;
+  if (!a) return "";
+  const r = a.regua;
+  const pct = x => x === null || x === undefined ? "—" : Math.round(x * 100) + "%";
+  const mil = x => Number(x).toLocaleString("pt-BR");
+  const pj = a.projecao;
+  const editorMeta = `<form class="pe-sem-data" onsubmit="salvarMetaAcertos();return false;">
+      <label class="f">Sua meta (acertos de ${r.itens})
+        <input type="number" id="alvo-meta-input" min="${r.piso}" max="${r.itens}" value="${r.meta}" required></label>
+      <button class="btn small" type="submit">Salvar meta</button>
+      ${r.rotulo === "SUA META"
+        ? `<button class="btn ghost small" type="button" onclick="salvarMetaAcertos(null)">Voltar à estimativa</button>` : ""}
+    </form>`;
+  const linhas = a.disciplinas.map(d => {
+    const st = ALVO_STATUS[d.statusId];
+    const nivel = d.fonte
+      ? `${pct(d.nivel)}${d.fonte === "CE-convertido" ? ` <span class="hint" title="Acerto em Certo/Errado convertido para 5 alternativas. HIPÓTESE: o app ainda não mediu essa conversão.">(C/E convertido)</span>` : ""}`
+      : d.statusId === "aferindo" ? `<span class="hint">${d.amostra || 0} de ${ALVO_AMOSTRA_MIN}</span>` : "—";
+    return `<tr>
+      <td>${escapeHtml(d.rotulo)}</td>
+      <td class="num">${d.itens}</td>
+      <td><span class="tag ${ALVO_CLS[d.statusId]}" title="${escapeHtml(st.desc)}">${escapeHtml(st.nome)}</span></td>
+      <td class="num">${nivel}</td>
+      <td class="num" title="Questões de prova que faltam para a sua meta nesta disciplina">${d.deficit > 0 ? d.deficit.toFixed(1) : "0"}</td>
+    </tr>`;
+  }).join("");
+  const semQuestoes = a.disciplinas.filter(d => d.statusId === "semQuestoes");
+  const disc = r.discursiva;
+  const avisos = [...(ed.lacunas || []), ...(ed.avisos || [])];
+  const projecaoHtml = pj.confiavel
+    ? `Projeção da objetiva: <b>${pj.esperado.toFixed(1)}</b> acertos (faixa ${Math.round(pj.intervalo.min)}–${Math.round(pj.intervalo.max)}) ·
+       chance de passar do piso ${pct(pj.chancePiso)} · de bater a meta ${pct(pj.chanceMeta)}
+       <span class="tag">${escapeHtml(pj.rotulo)}</span>`
+    : `Projeção da objetiva: ainda sem base. Só ${pj.disciplinasMedidas} de ${pj.disciplinasTotal} disciplinas têm medida
+       (${ALVO_AMOSTRA_MIN} primeiras tentativas em ${ALVO_ASSUNTOS_MIN} assuntos). A projeção aparece quando metade do edital estiver medida.`;
+  return `<div class="card" style="margin-bottom:16px">
+    <h3>🎯 Seu alvo: ${escapeHtml(ed.curto || ed.id)}${ed.cargoAplicado ? " · " + escapeHtml(ed.cargoAplicado) : ""}
+      <span class="hint">${ed.versaoEdital ? `edital na versão de ${new Date(ed.versaoEdital + "T00:00:00").toLocaleDateString("pt-BR")}, ` : ""}${r.formato === "ME" ? `múltipla escolha A–E, sem desconto` : "Certo/Errado"}</span></h3>
+    ${ed.cargosDetalhe ? seletorCargoAlvo(ed, false) : ""}
+    <div class="pe-prog-nums" style="margin:8px 0">
+      <span class="tag bad" title="Abaixo disso, eliminado">Piso: ${r.piso}/${r.itens}</span>
+      <span class="tag accent" title="${escapeHtml(r.fonte || "")}">Meta: ${r.meta}/${r.itens} · ${escapeHtml(r.rotulo)}</span>
+      ${r.formato === "ME" ? `<span class="tag" title="Saída de um modelo: fração do conteúdo que você precisa dominar, contando o chute de 1 em ${Math.round(1 / r.chute)} no resto">domínio exigido ≈ ${pct(r.dominioMeta)} (modelo)</span>` : ""}
+    </div>
+    ${r.aprovadosObjetiva ? `<div class="hint">O piso só evita a eliminação direta. Para ter a redação corrigida, é preciso estar entre os ${mil(r.aprovadosObjetiva)} mais bem classificados na objetiva, somadas todas as listas (item 8.11.7).</div>` : ""}
+    ${r.descontoPorErro ? "" : `<div class="hint">Nesta prova o erro não desconta e o branco vale zero: <b>nunca deixe questão em branco</b>.</div>`}
+    <div class="pe-ritmo ${pj.confiavel ? (pj.chancePiso >= 0.9 ? "ok" : "bad") : ""}" style="margin-top:10px">${projecaoHtml}</div>
+    <div class="table-wrap" style="margin-top:10px"><table class="tbl">
+      <thead><tr><th>Disciplina</th><th class="num" title="ESTIMATIVA: contagem da prova de 2023; o edital de 2026 fixa só 20 + 40">Questões na prova (≈)</th><th>Estado</th><th class="num">Seu nível</th><th class="num">Déficit</th></tr></thead>
+      <tbody>${linhas}</tbody>
+    </table></div>
+    <div class="hint" style="margin-top:6px">Nível = primeira tentativa em questões novas, nas ${ALVO_JANELA_N} mais recentes (ou nos últimos ${ALVO_JANELA_DIAS} dias); revisão e respostas de menos de 3 s não contam. Em Certo/Errado, o branco vale meio ponto (o chute que você deixou de dar). O reforço só liga com ${ALVO_AMOSTRA_MIN} respostas em ${ALVO_ASSUNTOS_MIN} assuntos.</div>
+    ${semQuestoes.length ? `<div class="pe-hoje-sugestao">📚 Sem questões no app: ${semQuestoes.map(d => `<b>${escapeHtml(d.rotulo)}</b> (${d.itens} na prova)`).join(", ")}. Estude por material e lei seca; essas disciplinas entram na projeção valendo o chute.</div>` : ""}
+    ${avisos.length ? `<ul class="hint" style="margin:8px 0 0 18px">${avisos.map(t => `<li>${escapeHtml(t)}</li>`).join("")}</ul>` : ""}
+    ${disc ? `<div class="pe-hoje-sugestao">✍️ Redação: ${disc.pontos} pontos, mínimo ${disc.minimo} (abaixo disso, eliminado)${disc.linhas ? `, até ${disc.linhas} linhas` : ""}. Soma com a objetiva na nota final; cada erro de português desconta 6 ÷ linhas escritas, então texto curto perde mais. O app não corrige texto: escreva sobre segurança pública ao menos uma vez por semana, com hora marcada, e duas por semana no último mês.</div>` : ""}
+    <details style="margin-top:8px"><summary>Ajustar meta</summary>${editorMeta}</details>
+  </div>`;
+}
+function salvarMetaAcertos(valor) {
+  const ed = editalDoFoco();
+  if (!ed) return;
+  const v = valor === null ? null : Number(document.getElementById("alvo-meta-input")?.value);
+  gravarPrefsAlvo(ed.id, { ...lerPrefsAlvo(ed.id), metaAcertos: Number.isFinite(v) ? v : null });
+  renderPlanoEstudo();
+}
+
 function renderPlanoEstudo() {
   const plano = planoEstudoDirigido();
   const statusCls = { naoIniciada: "idle", aferindo: "idle", risco: "bad", atencao: "warn", dominada: "ok" };
@@ -3435,6 +3556,7 @@ function renderPlanoEstudo() {
   MAIN().innerHTML = topbar("Plano de Estudo Dirigido",
     "O que priorizar hoje, cruzando dias até a prova, peso do edital e seu desempenho por disciplina") +
   calendarioHtml + `${cardRetaFinal()}
+  ${cardAlvo(plano)}
   ${metaDiaHtml}
   ${progressoHtml}
   ${revisaoHtml}
@@ -3447,14 +3569,16 @@ function renderPlanoEstudo() {
           ${faixaPrioridadeTag(it.disciplina)}
           <span class="tag" title="Peso de estudo desta disciplina: repartição do bloco pela faixa de prioridade. NÃO é previsão de quantos itens a prova terá — o edital define objetos de avaliação, não quota por disciplina.">peso ${it.peso}</span>
           ${modoBadge[it.modo] || ""}
-          <b class="pe-disc">${escapeHtml(it.disciplina)}</b>
+          <b class="pe-disc">${escapeHtml(rotuloDisciplina(editalDoFoco(), it.disciplina))}</b>
           <span class="pe-cota ${it.cumprida ? "ok" : ""}" title="Feitas hoje nesta disciplina / cota do dia">${it.cumprida
             ? `✓ ${it.feitasHoje} hoje`
             : `${it.feitasHoje}/${it.questoesSugeridas} hoje`}</span>
         </div>
         <div class="diag-bar ${statusCls[it.statusId]}"><i style="width:${it.taxa === null ? 100 : Math.round(it.taxa * 100)}%"></i></div>
         <div class="pe-item-bottom">
-          <span class="hint">${it.taxa === null ? "A faixa exige 4 questões julgadas na primeira tentativa em 2 assuntos" : Math.round(it.taxa * 100) + "% de acerto (taxa suavizada)"} · ${modoBottom(it)} · ${it.cumprida ? "cota do dia cumprida" : `${it.restantesHoje === 1 ? "falta 1" : `faltam ${it.restantesHoje}`} para a cota`}</span>
+          <span class="hint">${it.alvoStatusId
+            ? (it.taxa === null ? `Nível ainda sem medida: precisa de ${ALVO_AMOSTRA_MIN} primeiras tentativas em ${ALVO_ASSUNTOS_MIN} assuntos` : `nível ${Math.round(it.taxa * 100)}%${it.fonteNivel === "CE-convertido" ? " (C/E convertido, hipótese)" : ""} · meta ${Math.round(plano.alvo.regua.rMeta * 100)}%`)
+            : it.taxa === null ? "A faixa exige 4 questões julgadas na primeira tentativa em 2 assuntos" : Math.round(it.taxa * 100) + "% de acerto (taxa suavizada)"} · ${modoBottom(it)} · ${it.cumprida ? "cota do dia cumprida" : `${it.restantesHoje === 1 ? "falta 1" : `faltam ${it.restantesHoje}`} para a cota`}</span>
           <button class="btn ghost small" onclick="estudarDisciplinaAgora('${it.disciplina}','${it.modo}')">${modoBtn(it)}</button>
         </div>
       </div>`).join("")

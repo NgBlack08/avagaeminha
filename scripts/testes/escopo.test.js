@@ -20,7 +20,11 @@ const trilhas = app => app.json("Object.keys(EDITAIS)");
 
 /* Referência independente do cache: refaz o filtro na unha. */
 const escopoNaUnha = app => app.json(`(() => {
-  const ed = APP_STATE.config.concursoFoco && EDITAIS[APP_STATE.config.concursoFoco];
+  const base = APP_STATE.config.concursoFoco && EDITAIS[APP_STATE.config.concursoFoco];
+  /* Edital com tabela por cargo (PC-PE): o Escrivão troca Contabilidade
+     por Arquivologia. Refeito aqui sem passar por editalDoCargo(). */
+  const det = base && base.cargosDetalhe && base.cargosDetalhe[APP_STATE.config.cargoFoco];
+  const ed = det ? { ...base, ...det } : base;
   const discs = ed ? new Set(Object.keys(ed.itensPorDisciplina)) : null;
   /* Isolamento por origem: trilha com \`concursos\` só vê essas origens, e
      elas ficam fora das demais trilhas. */
@@ -167,4 +171,19 @@ test("a projeção de corte da CEBRASPE não é aplicada à PM-BA", () => {
   const app = criarApp();
   app.rodar(`APP_STATE.config.concursoFoco = "PMBA";`);
   assert.equal(app.json("projecaoCorte()"), null);
+});
+
+test("trocar de cargo invalida o cache quando o edital tem tabela por cargo (PC-PE)", () => {
+  const app = criarApp();
+  app.rodar(`APP_STATE.config.plano = "completo"; APP_STATE.config.concursoFoco = "PCPE";
+             APP_STATE.config.cargoFoco = "Agente";`);
+  const agente = escopo(app);
+  assert.equal(agente, escopoNaUnha(app));
+  assert.ok(app.json(`disciplinasDoFoco().has("Contabilidade e Análise Financeira")`));
+  app.rodar(`APP_STATE.config.cargoFoco = "Escrivão";`);
+  const escrivao = escopo(app);
+  assert.equal(escrivao, escopoNaUnha(app));
+  assert.ok(app.json(`disciplinasDoFoco().has("Arquivologia")`));
+  assert.ok(!app.json(`disciplinasDoFoco().has("Contabilidade e Análise Financeira")`));
+  assert.notEqual(agente, escrivao);
 });

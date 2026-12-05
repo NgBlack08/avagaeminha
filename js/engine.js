@@ -1122,7 +1122,31 @@ function pesoEhMedido(disciplina, ed) {
 
 function editalDoFoco() {
   const foco = APP_STATE.config.concursoFoco;
-  return (foco && EDITAIS[foco]) || null;
+  const ed = (foco && EDITAIS[foco]) || null;
+  return ed ? editalDoCargo(ed, APP_STATE.config.cargoFoco) : null;
+}
+/* EDITAL POR CARGO (PC-PE).
+
+   Agente e Escrivão da PC-PE fazem provas diferentes: o Escrivão troca
+   Contabilidade por Arquivologia e tem 2 questões a menos de Raciocínio
+   Lógico. O edital guarda a tabela do primeiro cargo em
+   `itensPorDisciplina` e as dos outros em `cargosDetalhe`. Devolver uma
+   visão já mesclada aqui faz TODO consumidor de editalDoFoco() (plano,
+   escopo, Modo Prova, jornada) ver a prova certa sem mudar uma linha.
+
+   Memoizado por edital+cargo: o objeto mesclado precisa ser o mesmo entre
+   chamadas, porque há caches que comparam identidade. */
+const editalCargoMemo = new Map();
+function editalDoCargo(ed, cargo) {
+  if (!ed.cargosDetalhe || !ed.cargos.includes(cargo)) return ed;
+  /* O primeiro cargo usa a tabela base; marcar cargoAplicado também nele
+     deixa claro, na tela, para qual prova o plano foi montado. */
+  const det = ed.cargosDetalhe[cargo] || {};
+  const chave = ed.id + "|" + cargo;
+  if (!editalCargoMemo.has(chave)) {
+    editalCargoMemo.set(chave, { ...ed, ...det, cargoAplicado: cargo });
+  }
+  return editalCargoMemo.get(chave);
 }
 /* MEMOIZAÇÃO DO ESCOPO — medida, não suposta.
 
@@ -1148,7 +1172,7 @@ let escopoMemoChave = "";
 
 function escopoAtual() {
   const cfg = APP_STATE.config;
-  const chave = cfg.plano + "|" + cfg.concursoFoco + "|" + QUESTOES.length;
+  const chave = cfg.plano + "|" + cfg.concursoFoco + "|" + cfg.cargoFoco + "|" + QUESTOES.length;
   if (!escopoMemo || escopoMemoChave !== chave) {
     const ed = editalDoFoco();
     const discs = ed ? new Set(Object.keys(ed.itensPorDisciplina)) : null;
@@ -1904,7 +1928,7 @@ function projecaoCorte() {
      o chute vale 0,2 e não há pontuação líquida — aplicar esta conta daria
      uma chance de aprovação sem base. Até existir o modelo próprio, o
      cartão de corte não aparece nessa trilha. */
-  if (ed.formato === "ME") return null;
+  if (ed.formato === "ME" || ed.formatoProva === "ME") return null;
 
   const st = statsPrimeiraTentativa();
   if (st.taxa === null) return null;
@@ -2066,8 +2090,14 @@ function faseDoPlano(diasRestantes) {
 }
 
 function calendarioDaProva() {
-  const dataProva = APP_STATE.config.dataProva || editalDoFoco()?.dataProva || null;
   const hoje = new Date().toLocaleDateString("sv-SE");
+  /* A data digitada pelo aluno vale para UMA prova, mas o perfil só tem uma
+     coluna. Quem marcou 06/12/2026 para a PC-AL e trocou de trilha herdaria
+     essa data, e o plano da PC-PE abriria "encerrado". Data própria já
+     passada não vence a data futura do edital escolhido. */
+  const doEdital = editalDoFoco()?.dataProva || null;
+  const propria = APP_STATE.config.dataProva || null;
+  const dataProva = propria && !(propria < hoje && doEdital && doEdital >= hoje) ? propria : (doEdital || propria);
   // Compare datas civis: a duração do dia local pode variar com o fuso.
   const diasRestantes = dataProva ? (Date.parse(dataProva) - Date.parse(hoje)) / 864e5 : null;
   return { dataProva, diasRestantes, fase: faseDoPlano(diasRestantes) };
@@ -2203,9 +2233,27 @@ function planoEstudoDirigido() {
   const diagnostico = diagnosticoDoEscopo();
   const discs = diagnostico.disciplinas;
 
+  /* MODO ALVO (js/alvo-engine.js). Trilha com régua própria — formato de
+     prova declarado ou meta competitiva — troca os limiares fixos 80/60
+     pela meta daquele edital, prioriza pelo déficit em questões de prova e
+     reparte a cota com teto de reforço. As demais trilhas seguem iguais. */
+  const edFoco = editalDoFoco();
+  const temAlvo = !!(edFoco && (edFoco.formatoProva || edFoco.metaCompetitiva) &&
+    typeof diagnosticoDoAlvo === "function");
+  /* Cargo ainda não escolhido: o plano segue o modo antigo e o cartão do
+     alvo pergunta o cargo antes de qualquer número. */
+  const alvoCargoPendente = temAlvo && cargoPendenteDoAlvo(edFoco);
+  const alvo = temAlvo && !alvoCargoPendente ? diagnosticoDoAlvo(edFoco) : null;
+  const alvoPorDisc = alvo ? new Map(alvo.disciplinas.map(a => [a.disciplina, a])) : null;
+  const STATUS_DO_ALVO = { reforco: "risco", perto: "atencao", noNivel: "dominada",
+    aferindo: "aferindo", naoIniciada: "naoIniciada" };
+
   const naReta = fase.id === "reta";
   const itens = discs.map(d => {
-    const { statusId, errosPendentes } = d;
+    const a = alvoPorDisc?.get(d.disciplina);
+    const statusId = a ? (STATUS_DO_ALVO[a.statusId] || d.statusId) : d.statusId;
+    /* Sem desconto, branco é erro a revisar; o diagnóstico do alvo já conta assim. */
+    const errosPendentes = a ? a.errosPendentes : d.errosPendentes;
     /* Sem trilha escolhida cai no peso padrão para todas — o plano ainda
        funciona, só não sabe o que vale mais naquela prova. */
     const itens = editalDoFoco()?.itensPorDisciplina || {};
@@ -2224,9 +2272,13 @@ function planoEstudoDirigido() {
     else if (fase.id === "reforco" && ehFraca && errosPendentes > 0) modo = "revisar";
     else if (d.novas > 0) modo = "explorar";
     else modo = "revisar";
-    const prioridade = pendentes > 0 ? peso * PLANO_STATUS[statusId].fator : 0;
+    const prioridade = pendentes <= 0 ? 0
+      : a ? Math.max(a.deficit, 0.1) * (a.statusId === "reforco" ? 1.5 : 1)
+      : peso * PLANO_STATUS[statusId].fator;
     return { disciplina: d.disciplina, novas: d.novas, erros: errosPendentes, pendentes,
-      taxa: d.taxaSuave, statusId, statusNome: PLANO_STATUS[statusId].nome, peso, modo, prioridade };
+      taxa: a ? a.nivel : d.taxaSuave, statusId, statusNome: a ? ALVO_STATUS[a.statusId].nome : PLANO_STATUS[statusId].nome,
+      peso, modo, prioridade, alvoStatusId: a ? a.statusId : null, deficit: a ? a.deficit : null,
+      fonteNivel: a ? a.fonte : null };
   }).filter(it => it.pendentes > 0).sort((a, b) => b.prioridade - a.prioridade);
 
   /* A cota do dia agora sai de metaDoDia(), que já resolve o padrão x o
@@ -2235,8 +2287,15 @@ function planoEstudoDirigido() {
   const hoje = metaDoDia();
   const metaDiaria = hoje.meta;
   const somaPrioridade = itens.reduce((s, it) => s + it.prioridade, 0) || 1;
-  const foco = encerrada ? [] : itens.slice(0, 5).map(it => {
-    const questoesSugeridas = Math.max(1, Math.round((it.prioridade / somaPrioridade) * metaDiaria));
+  const cotaAlvo = alvo ? repartirCotaDoAlvo(
+    alvo.disciplinas.map(a => ({ ...a, novas: naReta ? 0 : a.novas })), metaDiaria) : null;
+  /* No modo alvo a cota fecha exatamente com a meta do dia, então o foco
+     mostra toda disciplina que recebeu cota, não só as cinco primeiras. */
+  const daVez = cotaAlvo ? itens.filter(it => cotaAlvo[it.disciplina] > 0) : itens.slice(0, 5);
+  const foco = encerrada ? [] : daVez.map(it => {
+    const questoesSugeridas = cotaAlvo
+      ? cotaAlvo[it.disciplina]
+      : Math.max(1, Math.round((it.prioridade / somaPrioridade) * metaDiaria));
     const feitasHoje = hoje.porDisciplina[it.disciplina] || 0;
     return { ...it, questoesSugeridas, feitasHoje,
       restantesHoje: Math.max(0, questoesSugeridas - feitasHoje),
@@ -2273,7 +2332,8 @@ function planoEstudoDirigido() {
     };
   }
 
-  return { dataProva, diasRestantes, fase, metaDiaria, foco, hoje, fila,
+  return { dataProva, diasRestantes, fase, metaDiaria, foco, hoje, fila, alvo, alvoCargoPendente,
+    semQuestoes: alvo ? alvo.disciplinas.filter(a => a.statusId === "semQuestoes") : [],
     metaPersonalizada: Number.isFinite(APP_STATE.config.metaDiaria) && APP_STATE.config.metaDiaria > 0,
     totalDisciplinasPendentes: itens.length, totalErros, devidasSRS, progresso, ritmo };
 }

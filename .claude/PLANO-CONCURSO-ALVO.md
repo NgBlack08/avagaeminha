@@ -1,6 +1,6 @@
 # Plano "concurso-alvo" — APROVADO pelo usuário em 05/12/2026
 
-Síntese do estrategista + crítico (05/12/2026). **Nenhuma linha implementada ainda.**
+Síntese do estrategista + crítico (05/12/2026).
 O usuário aprovou as 9 decisões abaixo; o que não estiver completo deve ser confirmado com ele antes.
 
 ## Decisões aprovadas (05/12/2026)
@@ -49,3 +49,20 @@ O usuário aprovou as 9 decisões abaixo; o que não estiver completo deve ser c
 - MVP (07/12 → ~10/01): EDITAIS.PCPE (Agente/Escrivão), split de escopo, meta/D_d no plano dirigido, projeção ME, alvo no perfil + assistente de 4 telas, cadernos PC-PE 2023 como simulado diagnóstico, lote Leg. PE do RadarDSO, discursiva = cronograma+checklist, testes.
 - Fase 2 (fev): calibração C/E→ME por aluno, simulado ME em blocos, jornada com regra ME, reta final escrita PC-PE (D-14), sync com updated_at.
 - Fase 3 (pós-março): alvos genéricos, correção de discursiva, telemetria do reforço, perfis de banca plugáveis.
+
+## Etapa 1 — feita em 05/12/2026 (v7.311, local)
+- `EDITAIS.PCPE` (js/data.js): formatoProva ME, Agente (base) e Escrivão (`cargosDetalhe`), piso 30, `aprovadosObjetiva` 7.200/420, meta ESTIMATIVA 44 (Agente) e 39 (Escrivão), discursiva, lacunas e avisos. Contas em material/PC-PE-2023-prova/MEDICAO.md.
+- `editalDoFoco()` devolve a visão do cargo (`editalDoCargo`); escopo e Jornada com cargo na chave.
+- `js/alvo-engine.js`: régua, conversão C/E→ME (HIPÓTESE), Beta, primeira tentativa (branco C/E = ½, branco A–E = 0, < 3 s fora), medida A–E só CEBRASPE, janela 40/45 dias (máx. 80), reforço (n ≥ 20 em 3 assuntos, P ≥ 0,8, déficit ≥ 0,5, folga de 5 pp na fonte convertida, histerese ceil(20·meta) em 2 blocos), cota pelo maior resto (reforço ≤ 60%, cada um ≤ min(35%, 2,5 × peso)), projeção escondida até metade do edital medida.
+- Plano dirigido em modo alvo só na PC-PE; cargo obrigatório (pergunta antes de montar); data própria já passada não vence a do edital.
+- Modo Prova: resultado sem "líquida" em trilha sem desconto (vale também para PM-BA); aviso de caderno C/E na PC-PE.
+- Medalha "Sangue Frio" some em trilha sem desconto. Validador confere a tabela do Escrivão.
+- Meta do aluno e cargo confirmado ficam no localStorage por usuário+edital (até a migração).
+
+## Pendente (confirmar com o usuário antes)
+1. Migração `profiles.alvo` (jsonb) no Supabase: meta, cargo confirmado e checks no servidor.
+2. Mapeamento de várias disciplinas do banco para uma do edital (Legislação Especial → Penal; Matemática/Informática da PM-BA → RL/Informática).
+3. Simulado diagnóstico com o caderno do Agente 2023 (60 A–E com gabarito definitivo) para calibrar a conversão C/E→ME; Escrivão 2023 guardado para fevereiro.
+4. Checklist da discursiva a partir de `Agente-discursiva-padrao.txt`.
+5. Lote de Legislação de PE (RadarDSO, outra sessão).
+6. Assistente de escolha do alvo; separar escopo (estatísticas globais) por último.
