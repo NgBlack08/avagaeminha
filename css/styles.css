@@ -390,6 +390,21 @@ body {
   background: var(--surface2); font-size: 13px; color: var(--muted); }
 .pe-hoje-sugestao b { color: var(--text); }
 .pe-hoje-sugestao a { color: var(--accent-texto); font-weight: 600; }
+/* Plano de motivação (js/motivacao.js): alerta, questão do dia, frase,
+   véspera, depois da prova e compromisso. Tom neutro: borda de destaque,
+   sem vermelho, para o aviso não soar como bronca. */
+.mot-alerta { border-left: 4px solid var(--accent); }
+.mot-alerta-txt { font-size: 14px; line-height: 1.55; margin: 6px 0 0; }
+.mot-acoes { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.mot-rodape { display: flex; gap: 14px; flex-wrap: wrap; align-items: baseline; margin-top: 10px; font-size: 13px; }
+.mot-rodape a { color: var(--accent-texto); }
+.mot-rodape .hint { flex-basis: 100%; }
+.mot-frase { margin: 0 0 16px; padding: 10px 14px; border-radius: var(--r-md); background: var(--surface2);
+  font-size: 14px; color: var(--muted-forte); font-style: italic; }
+.mot-vespera summary { cursor: pointer; font-weight: 600; }
+.mot-vespera ul { margin: 8px 0 0 18px; line-height: 1.55; }
+.mot-compromisso form { display: grid; gap: 8px; margin-top: 8px; }
+.mot-compromisso input { width: 100%; }
 .pe-hoje.cumprida .pe-hoje-placar b { color: var(--ok); }
 .pe-hoje.cumprida .gami-bar i { background: var(--ok); }
 

@@ -2093,6 +2093,37 @@ const EDITAIS = {
     cargos: ["Agente", "Escrivão"],
     dataProva: "2027-03-07",
     inscricoesAte: "2026-12-16",
+    /* Anexo I (cronograma previsto). Alimentam o alerta F (js/alertas-engine.js),
+       que avisa de 3 dias antes até o dia. Se sair novo cronograma, atualize. */
+    prazos: [
+      { id: "inscricao", rotulo: "Fim das inscrições", data: "2026-12-16", hora: "18h (Brasília)", fonte: "edital, Anexo I" },
+      { id: "pagamento", rotulo: "Último dia para pagar a taxa", data: "2026-12-18", fonte: "edital, Anexo I" },
+      { id: "foto", rotulo: "Prazo para conferir e reenviar a foto da inscrição", data: "2026-12-18", hora: "18h (Brasília)", fonte: "edital, Anexo I (17 e 18/12)" },
+      { id: "locais", rotulo: "Edital com a consulta aos locais de prova", data: "2027-02-22", fonte: "edital, Anexo I" },
+    ],
+    /* Itens 2.1 e 2.3 (Agente e Escrivão, LC estadual 551/2024) e 4.1.
+       Únicos números que as frases de "vida e estabilidade" podem citar:
+       sempre com o item, nunca como promessa (decisão de 05/12/2026). */
+    remuneracao: { valor: "R$ 5.667,92", fonte: "edital, itens 2.1 e 2.3" },
+    vagas: { "Agente": { total: 1200, ac: 780 }, "Escrivão": { total: 70, ac: 45 }, fonte: "edital, item 4.1" },
+    /* Último candidato de ampla concorrência com redação corrigida em 2023
+       (material/PC-PE-2023-prova/MEDICAO.md). Referência, não previsão:
+       em 2026 há 1.200 vagas de Agente, contra 250 em 2023. */
+    corteRedacao2023: { "Agente": 42, "Escrivão": 37, fonte: "PC-PE 2023, Edital 5/2023" },
+    /* Assuntos do banco (vindos da PC-AL) que o conteúdo da PC-PE não cobra.
+       Saem da questão do dia (js/alertas-engine.js); continuam no Banco.
+       Lista do professor-banca, 05/12/2026, conferida contra o edital PE
+       (Informática: Windows, Microsoft 365, redes e Internet, segurança,
+       backup; Contabilidade: CONTABILIDADE GERAL). */
+    assuntosForaDoEdital: {
+      "TI e Segurança Cibernética": ["Banco de dados", "Linguagem SQL", "Linguagem de programação Java",
+        "Linguagem de programação C#", "Linguagem de programação Python", "Linguagem de programação Apex",
+        "Programação", "Aritmética computacional", "Arquitetura de sistemas", "Inteligência artificial",
+        "Ciência de dados e aprendizado de máquina", "Segurança de aplicações web"],
+      "Contabilidade e Análise Financeira": ["Orçamento empresarial", "Gestão de riscos financeiros",
+        "Lei 4.320/1964", "Despesa pública", "Receita pública", "Lavagem de dinheiro", "Tipologias de lavagem",
+        "Contabilidade e crimes tributários", "Análise de fraudes financeiras", "Análise financeira investigativa"],
+    },
     /* Itens 7.2 (Agente, tarde) e 7.5 (Escrivão, manhã): objetiva e
        discursiva em 4 horas, num turno só. */
     duracaoMin: 240,

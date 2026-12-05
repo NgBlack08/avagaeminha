@@ -1393,7 +1393,7 @@ function evolucaoDiaria() {
   for (const qid in APP_STATE.respostas) {
     if (!idsDoEscopo.has(qid)) continue;
     for (const h of APP_STATE.respostas[qid]) {
-      const dia = new Date(h.data).toISOString().slice(0, 10);
+      const dia = diaLocal(h.data); /* fuso local, como o streak */
       if (!porDia[dia]) porDia[dia] = { dia, acertos: 0, erros: 0 };
       if (!h.branco) (h.correta ? porDia[dia].acertos++ : porDia[dia].erros++);
     }
@@ -2841,11 +2841,22 @@ function nivelAtual(xp) {
     xpProximo: prox ? prox.xp : null, proximoNome: prox ? prox.nome : null, pct };
 }
 
-/* Sequência de dias com pelo menos uma resposta registrada. */
+/* AAAA-MM-DD no fuso do aparelho. toISOString() usa UTC e, no Brasil,
+   vira o dia às 21h: quem estudava entre 21h e 23h59 tinha o estudo
+   contado no dia seguinte (achado do crítico, 05/12/2026). */
+function diaLocal(t = Date.now()) {
+  const d = new Date(t);
+  const p = n => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+}
+
+/* Sequência de dias com pelo menos uma resposta registrada, em dias do
+   fuso local. Não alimenta nenhum alerta (decisão de 05/12/2026): sequência
+   quebrada não é motivo para cobrar ninguém. */
 function calcularStreak() {
   const dias = new Set();
   for (const qid in APP_STATE.respostas) {
-    for (const h of APP_STATE.respostas[qid]) dias.add(new Date(h.data).toISOString().slice(0, 10));
+    for (const h of APP_STATE.respostas[qid]) dias.add(diaLocal(h.data));
   }
   const lista = [...dias].sort();
   if (!lista.length) return { atual: 0, recorde: 0, ultimoDia: null };
@@ -2855,8 +2866,8 @@ function calcularStreak() {
     corrente = diff === 1 ? corrente + 1 : 1;
     recorde = Math.max(recorde, corrente);
   }
-  const hoje = new Date().toISOString().slice(0, 10);
-  const ontem = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
+  const hoje = diaLocal();
+  const ontem = diaLocal(Date.now() - 864e5);
   const ultimoDia = lista[lista.length - 1];
   let atual = 0;
   if (ultimoDia === hoje || ultimoDia === ontem) {

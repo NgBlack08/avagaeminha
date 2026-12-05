@@ -29,6 +29,7 @@ const ARQUIVOS = [
   "js/plano-gratis.js",
   "js/engine.js",
   "js/alvo-engine.js",
+  "js/alertas-engine.js",
   "js/jornada-engine.js",
 ];
 

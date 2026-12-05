@@ -39,6 +39,7 @@ const DIR_SAIDA = path.join(DIR_JS, "gerado");
 
 /* Campos adiáveis: só são exibidos depois que o usuário responde. */
 const CAMPOS_PESADOS = ["comentario", "cognitivo"];
+const RE_DISCUTIVEL = /diverg[eê]ncia|divergente|anulad[ao]|desatualizad[ao]|gabarito (oficial )?discut/i;
 
 function hashDe(conteudo) {
   return crypto.createHash("sha1").update(conteudo).digest("hex").slice(0, 8);
@@ -67,6 +68,11 @@ function dividirDados({ silencioso = false } = {}) {
     for (const [k, v] of Object.entries(q)) {
       (CAMPOS_PESADOS.includes(k) ? pesado : leve)[k] = v;
     }
+    /* Gabarito discutível: o comentário avisa divergência, anulação ou
+       desatualização. Fica no Banco, mas a questão do dia (escolha
+       automática, sem contexto) não manda esse item. Professor-banca,
+       05/12/2026. */
+    if (pesado.comentario && RE_DISCUTIVEL.test(JSON.stringify(pesado.comentario))) leve.discutivel = true;
     leves.push(leve);
 
     if (!Object.keys(pesado).length) { semDetalhe.push(q.id); continue; }

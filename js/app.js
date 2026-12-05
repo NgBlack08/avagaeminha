@@ -352,6 +352,7 @@ async function navigate(view, opts = {}) {
     planos: renderPlanos, jornada: renderJornada, desempenho: renderDesempenho,
   }[view];
   if (view === "banco" && opts.reteste) renderReteste(opts.reteste, opts.voltar);
+  else if (view === "banco" && opts.questaoDia && typeof renderQuestaoDoDia === "function") renderQuestaoDoDia();
   else fn();
   window.scrollTo(0, 0);
 }
@@ -1009,7 +1010,9 @@ function renderDashboard() {
       }).join("")
     : "";
 
-  MAIN().innerHTML = topbar("Dashboard", "") +
+  /* Alerta, questão do dia e frase (js/motivacao.js, plano de 05/12/2026). */
+  const motivacaoHtml = typeof motivacaoDashboardHtml === "function" ? motivacaoDashboardHtml() : "";
+  MAIN().innerHTML = topbar("Dashboard", "") + motivacaoHtml +
   `<div class="card hero-card atlas-cabecalho">
     <div class="hero-card-info">
       ${/* A trilha define o que o aluno vê em TODO o app — banco, filtros,
@@ -1653,7 +1656,9 @@ function questaoCardHtml(q, opts) {
      a explicação estar na tela — é por ele que o Modo Campanha avança. */
   qUI[q.id] = { confianca: null, respondida: false, inicio: Date.now(), modo, origemReteste: opts.origemReteste,
     onRegistrado: opts.onRegistrado || null, onRespondido: opts.onRespondido || null };
-  const dest = modo === "reteste" ? null : destaqueDaQuestao(q.id);
+  /* Reteste e questão do dia não mostram destaque de estratégia: seria dica
+     ANTES da resposta, e ela entraria como primeira tentativa na medida do alvo. */
+  const dest = modo === "reteste" || modo === "dia" ? null : destaqueDaQuestao(q.id);
   const e = dest && dest.estrategia;
   /* Atlas de prova: com texto-base, nos contextos de uma questão por vez
      (Questão única, Simulado, Campanha), o item fica fixo ao lado do texto
@@ -2042,7 +2047,7 @@ async function responder(qid, resposta) {
 
   /* revela destaques de palavras perigosas no enunciado, preservando o
      recorte da estratégia quando o usuário veio da aba Estratégias */
-  const dest = ui.modo === "reteste" ? null : destaqueDaQuestao(qid);
+  const dest = ui.modo === "reteste" || ui.modo === "dia" ? null : destaqueDaQuestao(qid);
   $("#qe-" + qid).innerHTML = ligarRefsTexto(q, dest
     ? highlightEnunciado(q.enunciado, dest.trecho, "Trecho que materializa a estratégia: " + dest.estrategia.nome)
     : highlightPerigos(q.enunciado));
@@ -3401,7 +3406,7 @@ function cardAlvo(plano) {
        <span class="tag">${escapeHtml(pj.rotulo)}</span>`
     : `Projeção da objetiva: ainda sem base. Só ${pj.disciplinasMedidas} de ${pj.disciplinasTotal} disciplinas têm medida
        (${ALVO_AMOSTRA_MIN} primeiras tentativas em ${ALVO_ASSUNTOS_MIN} assuntos). A projeção aparece quando metade do edital estiver medida.`;
-  return `<div class="card" style="margin-bottom:16px">
+  return `<div class="card pe-alvo" style="margin-bottom:16px">
     <h3>🎯 Seu alvo: ${escapeHtml(ed.curto || ed.id)}${ed.cargoAplicado ? " · " + escapeHtml(ed.cargoAplicado) : ""}
       <span class="hint">${ed.versaoEdital ? `edital na versão de ${new Date(ed.versaoEdital + "T00:00:00").toLocaleDateString("pt-BR")}, ` : ""}${r.formato === "ME" ? `múltipla escolha A–E, sem desconto` : "Certo/Errado"}</span></h3>
     ${ed.cargosDetalhe ? seletorCargoAlvo(ed, false) : ""}
@@ -3422,6 +3427,7 @@ function cardAlvo(plano) {
     ${avisos.length ? `<ul class="hint" style="margin:8px 0 0 18px">${avisos.map(t => `<li>${escapeHtml(t)}</li>`).join("")}</ul>` : ""}
     ${disc ? `<div class="pe-hoje-sugestao">✍️ Redação: ${disc.pontos} pontos, mínimo ${disc.minimo} (abaixo disso, eliminado)${disc.linhas ? `, até ${disc.linhas} linhas` : ""}. Soma com a objetiva na nota final; cada erro de português desconta 6 ÷ linhas escritas, então texto curto perde mais. O app não corrige texto: escreva sobre segurança pública ao menos uma vez por semana, com hora marcada, e duas por semana no último mês.</div>` : ""}
     <details style="margin-top:8px"><summary>Ajustar meta</summary>${editorMeta}</details>
+    ${typeof compromissoHtml === "function" ? compromissoHtml(ed) : ""}
   </div>`;
 }
 function salvarMetaAcertos(valor) {
@@ -3491,7 +3497,8 @@ function renderPlanoEstudo() {
   </div>` : "";
 
   if (encerrada) {
-    MAIN().innerHTML = topbar("Plano de Estudo Dirigido", "Seu histórico nesta trilha") + calendarioHtml + progressoHtml;
+    const depoisHtml = typeof cardDepoisDaProvaHtml === "function" ? cardDepoisDaProvaHtml(plano) : "";
+    MAIN().innerHTML = topbar("Plano de Estudo Dirigido", "Seu histórico nesta trilha") + depoisHtml + calendarioHtml + progressoHtml;
     return;
   }
 
@@ -3555,7 +3562,7 @@ function renderPlanoEstudo() {
 
   MAIN().innerHTML = topbar("Plano de Estudo Dirigido",
     "O que priorizar hoje, cruzando dias até a prova, peso do edital e seu desempenho por disciplina") +
-  calendarioHtml + `${cardRetaFinal()}
+  calendarioHtml + `${typeof cardVesperaHtml === "function" ? cardVesperaHtml(plano) : ""}${cardRetaFinal()}
   ${cardAlvo(plano)}
   ${metaDiaHtml}
   ${progressoHtml}
