@@ -25,6 +25,9 @@ const VIEWS = [
 ];
 
 let currentView = "dashboard";
+/* Item do menu a destacar quando a tela não é a do próprio item: a questão
+   do dia usa a tela do Banco, mas sai do Dashboard e volta para ele. */
+let navDestaque = null;
 let SIM = null; /* estado do simulado adaptativo em andamento */
 let PROVA = null; /* estado do Modo Prova em andamento */
 let historyInitialized = false; /* controla a integração com o histórico do navegador */
@@ -293,7 +296,7 @@ function renderSidebar() {
   }
 }
 function navBtn(v) {
-  return `<button class="nav-btn ${v.id === currentView ? "active" : ""}" onclick="navigate('${v.id}')">
+  return `<button class="nav-btn ${v.id === (navDestaque || currentView) ? "active" : ""}" onclick="navigate('${v.id}')">
     <span class="ico">${atlasIcone(v.id)}</span>${v.nome}</button>`;
 }
 
@@ -334,6 +337,7 @@ async function navigate(view, opts = {}) {
     bancoPagina = 0;
   }
   currentView = view;
+  navDestaque = (view === "banco" && opts.questaoDia) ? "dashboard" : null;
   if (!fromPopstate) {
     if (!historyInitialized) {
       history.replaceState({ view }, "", "#" + view);
@@ -1428,8 +1432,8 @@ function renderBanco() {
 
    `escopo` é o conjunto de filtros da tela, usado só para contar — a
    contagem respeita o escopo da trilha e o "ver banco completo". */
-function formatoToggleHtml(estado, escopo, onSet) {
-  const atual = estado.formato || formatoPadrao();
+function formatoToggleHtml(estado, escopo, onSet, padrao = formatoPadrao()) {
+  const atual = estado.formato || padrao;
   const contar = id => filtrarQuestoes({ ...escopo, formato: id }).length;
   return `<div class="f formato-f">
     <span class="formato-lbl">Formato da questão</span>
@@ -2193,7 +2197,7 @@ function renderSimulado() {
         <option value="5">5 (rápido)</option><option value="10" selected>10</option>
         <option value="20">20</option><option value="40">40</option><option value="60">60</option><option value="120">120 (prova completa)</option>
       </select></label>
-      ${formatoToggleHtml(simFiltros, {}, "setFormatoSim")}
+      ${formatoToggleHtml(simFiltros, {}, "setFormatoSim", formatoPadraoSimulado())}
       ${mselHtml(simFiltros, "concurso", "sim:concurso", "Concurso", CONCURSOS.map(c => ({ v: c.id, t: c.id })), "toggleFiltroSimMulti")}
       ${mselHtml(simFiltros, "disciplina", "sim:disciplina", "Disciplina", listaDisciplinas().map(d => ({ v: d, t: d })), "toggleFiltroSimMulti")}
       <label class="f">Modo<select id="sim-modo">
@@ -2204,7 +2208,9 @@ function renderSimulado() {
     </div>
     <div style="font-size:12px;color:var(--muted);margin-top:2px">Sem marcar concurso ou disciplina, o simulado sorteia entre todos${APP_STATE.config.concursoFoco ? ` (seu foco: ${APP_STATE.config.concursoFoco})` : ""} — priorizando adaptativamente seus pontos fracos.</div>
     <button class="btn" onclick="iniciarSimulado()">▶ Começar</button>
-    <div class="aviso">Correção estilo CEBRASPE: <b>cada erro anula um acerto</b>; em branco não pontua. Use o botão "Em branco" estrategicamente, como faria na prova.</div>
+    <div class="aviso">${editalDoFoco()?.descontoPorErro === false
+      ? `Nesta prova o erro não desconta e o branco vale zero: <b>marque sempre</b>, como faria na prova.`
+      : `Correção estilo CEBRASPE: <b>cada erro anula um acerto</b>; em branco não pontua. Use o botão "Em branco" estrategicamente, como faria na prova.`}</div>
   </div>`;
 }
 /* Filtros do Simulado (concurso/disciplina) — persistem entre renders,
@@ -2225,7 +2231,7 @@ async function iniciarSimulado() {
      combina() trata array vazio/undefined como "sem restrição", então não
      há necessidade de normalizar para null aqui — []/undefined têm o
      mesmo efeito. */
-  const filtros = { concurso: simFiltros.concurso, disciplina: simFiltros.disciplina, formato: simFiltros.formato || formatoPadrao() };
+  const filtros = { concurso: simFiltros.concurso, disciplina: simFiltros.disciplina, formato: simFiltros.formato || formatoPadraoSimulado() };
   let questoes;
   if (modo === "revisao") {
     questoes = embaralhar(questoesDevidas()).slice(0, n);
@@ -2269,7 +2275,8 @@ function finalizarSimulado() {
   const liquida = acertos - erros;
   const tempoTotal = Math.round((Date.now() - SIM.inicio) / 1000);
   const taxa = (acertos + erros) ? acertos / (acertos + erros) : 0;
-  registrarSessao({ data: Date.now(), n: r.length, acertos, erros, brancos, liquida, tempoTotal });
+  registrarSessao({ data: Date.now(), n: r.length, acertos, erros, brancos, liquida, tempoTotal,
+    formato: formatoDaSessao(SIM.questoes.filter(q => r.some(x => x.qid === q.id))) });
 
   /* desempenho por disciplina nesta sessão */
   const porDisc = {};
@@ -2283,12 +2290,17 @@ function finalizarSimulado() {
     display: `${v.a}✔ ${v.e}✖`, color: (v.a + v.e) && v.a / (v.a + v.e) >= .7 ? "#10b981" : "#ef4444",
   }));
 
-  MAIN().innerHTML = topbar("Resultado do Simulado", "Correção estilo CEBRASPE (1 líquida)") +
+  /* Sem desconto por erro (PM-BA, PC-PE), a nota é o número de acertos,
+     como no resultado do Modo Prova. */
+  const semDescontoSim = editalDoFoco()?.descontoPorErro === false;
+  MAIN().innerHTML = topbar("Resultado do Simulado", semDescontoSim ? "Correção da sua trilha: erro não desconta" : "Correção estilo CEBRASPE (1 líquida)") +
   `<div class="grid cols-4" style="margin-bottom:16px">
     <div class="card stat"><span class="num ok">${acertos}</span><span class="lbl">acertos</span></div>
-    <div class="card stat"><span class="num bad">${erros}</span><span class="lbl">erros</span></div>
-    <div class="card stat"><span class="num">${brancos}</span><span class="lbl">em branco</span></div>
-    <div class="card stat"><span class="num ${liquida > 0 ? "ok" : "bad"}">${liquida > 0 ? "+" : ""}${liquida}</span><span class="lbl">pontuação líquida</span></div>
+    <div class="card stat"><span class="num bad">${erros}</span><span class="lbl">${semDescontoSim ? "erros (não descontam)" : "erros"}</span></div>
+    <div class="card stat"><span class="num">${brancos}</span><span class="lbl">${semDescontoSim ? "em branco (valem zero)" : "em branco"}</span></div>
+    ${semDescontoSim
+      ? `<div class="card stat"><span class="num">${acertos}/${acertos + erros + brancos}</span><span class="lbl">nota (acertos)</span></div>`
+      : `<div class="card stat"><span class="num ${liquida > 0 ? "ok" : "bad"}">${liquida > 0 ? "+" : ""}${liquida}</span><span class="lbl">pontuação líquida</span></div>`}
   </div>
   <div class="grid cols-2">
     <div class="card">
@@ -2382,7 +2394,7 @@ function renderProva() {
     ${pvModelo === "oficial" && !oficial
       ? `<div class="aviso" style="border-left-color:var(--warn)">Escolha uma trilha no Dashboard para montar a prova oficial. Sem trilha, só o modo livre funciona.</div>`
       : ""}
-    ${oficial && editalDoFoco()?.formatoProva === "ME" ? `<div class="aviso" style="border-left-color:var(--warn)">A prova real desta trilha é de múltipla escolha A–E, e o banco ainda tem pouca questão A–E da banca. Este caderno sai em Certo/Errado: serve de treino de tempo e conteúdo, e a nota não se compara com o piso.</div>` : ""}
+    ${oficial && editalDoFoco()?.formatoProva === "ME" ? `<div class="aviso" style="border-left-color:var(--warn)">A prova real desta trilha é de múltipla escolha A–E, e o caderno sai em A–E. O banco ainda tem pouca questão A–E da própria banca: parte das questões vem de outras bancas ou foi adaptada de itens Certo/Errado, e as disciplinas sem questão A–E ficam de fora (veja abaixo).</div>` : ""}
     ${oficial ? provaOficialHtml(oficial) : ""}
     ${pvModelo === "livre" ? `
     <div class="opts">
@@ -2391,7 +2403,9 @@ function renderProva() {
         <option value="20" selected>20 questões</option>
         <option value="30">30 questões</option>
         <option value="50">50 questões</option>
-        <option value="120">120 (prova completa)</option>
+        ${(() => { /* "prova completa" = itens da trilha (60 na PC-PE, 120 na PC-AL) */
+          const ed = editalDoFoco(), t = ed ? Object.values(ed.itensPorDisciplina || {}).reduce((s, n) => s + n, 0) : 0;
+          return `<option value="${t || 120}">${t || 120} (prova completa)</option>`; })()}
       </select></label>
       <label class="f">Tempo de prova<select id="pv-tempo">
         <option value="auto" selected>Automático (≈2,5 min/questão)</option>
@@ -2401,7 +2415,7 @@ function renderProva() {
         <option value="180">3 horas</option>
         <option value="240">4 horas</option>
       </select></label>
-      ${formatoToggleHtml(pvFiltros, {}, "setFormatoProva")}
+      ${formatoToggleHtml(pvFiltros, {}, "setFormatoProva", formatoPadraoSimulado())}
       ${mselHtml(pvFiltros, "disciplina", "pv:disciplina", "Disciplina", discs.map(d => ({ v: d, t: d })), "toggleFiltroProvaMulti")}
     </div>
     <div style="font-size:12px;color:var(--muted);margin-top:2px">Sem marcar disciplina, a prova sai com mistura balanceada entre todas.</div>
@@ -2409,8 +2423,9 @@ function renderProva() {
     <button class="btn" onclick="iniciarProva()" ${pvModelo === "oficial" && !oficial ? "disabled" : ""}>◈ Iniciar prova${pvModelo === "oficial" && oficial ? ` — ${oficial.questoes.length} itens` : ""}</button>
     <div class="aviso">
       <b>Regras da prova:</b> o cronômetro não para; você navega livremente e pode marcar questões para revisar;
-      <b>não há gabarito nem comentário até você finalizar</b>. Correção estilo CEBRASPE (cada erro anula um acerto;
-      em branco não pontua). Ao esgotar o tempo, a prova é entregue automaticamente.
+      <b>não há gabarito nem comentário até você finalizar</b>. ${editalDoFoco()?.descontoPorErro === false
+        ? "Correção da sua trilha: erro não desconta e branco vale zero, então marque todas."
+        : "Correção estilo CEBRASPE (cada erro anula um acerto; em branco não pontua)."} Ao esgotar o tempo, a prova é entregue automaticamente.
     </div>
   </div>`;
 }
@@ -2453,7 +2468,7 @@ async function iniciarProva() {
   } else {
     const n = +$("#pv-n").value;
     const tempoSel = $("#pv-tempo").value;
-    const filtros = { disciplina: pvFiltros.disciplina, formato: pvFiltros.formato || formatoPadrao() };
+    const filtros = { disciplina: pvFiltros.disciplina, formato: pvFiltros.formato || formatoPadraoSimulado() };
     questoes = montarProva(n, filtros);
     if (!questoes.length) { await mostrarAlerta("Nenhuma questão encontrada com esses filtros."); return; }
     if (questoes.length < n) {
@@ -2640,7 +2655,8 @@ function finalizarProva(porTempo) {
   const brancos = detalhe.filter(d => d.branco).length;
   const liquida = acertos - erros;
   const taxa = (acertos + erros) ? acertos / (acertos + erros) : 0;
-  registrarSessao({ data: Date.now(), n: detalhe.length, acertos, erros, brancos, liquida, tempoTotal });
+  registrarSessao({ data: Date.now(), n: detalhe.length, acertos, erros, brancos, liquida, tempoTotal,
+    formato: formatoDaSessao(detalhe.map(d => d.q)) });
 
   renderProvaResultado({ detalhe, acertos, erros, brancos, liquida, taxa, tempoTotal, porTempo });
 }
@@ -2677,8 +2693,9 @@ async function renderProvaResultado(r) {
   /* Trilha sem desconto por erro (PM-BA, PC-PE): a nota é o número de
      acertos e o branco vale zero. Mostrar "líquida" e elogiar o branco ali
      ensinaria a regra da CEBRASPE clássica numa prova em que ela custa
-     ponto. Na PC-PE o caderno ainda sai em C/E (o banco quase não tem A–E
-     da banca): a nota serve de treino, não se compara com o piso de 30/60. */
+     ponto. Na PC-PE o caderno oficial sai em A–E (formatoProva), mas com
+     pouca questão A–E da própria banca: a nota serve de treino, não se
+     compara com o piso de 30/60. */
   const edProva = editalDoFoco();
   const semDesconto = edProva?.descontoPorErro === false;
   const chuteMedio = detalhe.filter(d => d.branco)

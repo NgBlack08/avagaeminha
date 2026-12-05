@@ -48,13 +48,37 @@ const ALERTA_TELEMETRIA_TETO = 10;                /* eventos de motivação por 
 
 /* O piso evita a eliminação, mas não é a meta: no edital CEBRASPE a redação
    só é corrigida para os mais bem classificados (lição do professor-banca).
-   Texto que cita só o piso ensina a mirar no 30. */
+   Texto que cita só o piso ensina a mirar no 30.
+   Revisão de 05/12/2026 (parecer externo aprovado pelo usuário): o alerta
+   diz o mínimo e a regra da classificação; o número de classificados vai
+   para o detalhe, junto com o corte de 2023 (42/37), conferido em
+   05/12/2026. */
 function textoCorteObjetiva(ed) {
   if (!ed || !ed.aprovadosObjetiva) return "";
-  const cargo = ed.cargoAplicado || null;
+  const piso = ed.corte && ed.corte.total ? ed.corte.total.acertos : null;
+  return (piso ? ` O mínimo na objetiva é de ${piso} acertos (itens 8.11.2 e 8.11.4).` : "")
+    + " A correção da redação depende da sua classificação na objetiva (item 8.11.7).";
+}
+function detalheCorteObjetiva(ed) {
+  if (!ed || !ed.aprovadosObjetiva) return "";
+  /* Corte de 2023 conferido em 05/12/2026 (recontagem do Edital nº 5 e
+     lista de editais posteriores): fica no detalhe, como referência. */
+  /* Sem cargo confirmado, `cargoAplicado` vale o padrão do app
+     ("Escrivão"), e o número seria de um cargo que o aluno não escolheu:
+     só a regra. */
+  const pendente = typeof cargoPendenteDoAlvo === "function" && cargoPendenteDoAlvo(ed);
+  const cargo = pendente ? null : (ed.cargoAplicado || null);
   const c = ed.corteRedacao2023 && cargo ? ed.corteRedacao2023[cargo] : null;
-  return ` Passar de ${ed.corte && ed.corte.total ? ed.corte.total.acertos : "o mínimo"} evita a eliminação, mas só os ${ed.aprovadosObjetiva.toLocaleString("pt-BR")} mais bem classificados na objetiva têm a redação corrigida (item 8.11.7).`
-    + (c ? ` Em 2023, o último de ampla concorrência com redação corrigida tinha ${c} acertos (${ed.corteRedacao2023.fonte}).` : "");
+  if (!cargo) return "Pelo edital (item 8.11.7), só os mais bem classificados na objetiva de cada cargo, somadas as modalidades de concorrência, têm a redação corrigida. Fora disso, o candidato é eliminado mesmo acima do mínimo (item 8.11.7.7).";
+  const ref = c ?` Referência: em 2023, o último de ampla concorrência com redação corrigida tinha ${c} acertos (${ed.corteRedacao2023.fonte}). Em 2026 o número de vagas mudou, então o corte deve ser outro.` : "";
+  return `Pelo edital (item 8.11.7), só os ${ed.aprovadosObjetiva.toLocaleString("pt-BR")} mais bem classificados na objetiva para ${cargo}, somadas as modalidades de concorrência, têm a redação corrigida, com remanejamento entre as listas (itens 8.11.7.1 a 8.11.7.6). Fora disso, o candidato é eliminado mesmo acima do mínimo (item 8.11.7.7).${ref}`;
+}
+
+/* Fim de um prazo com hora (ex.: "18h"), no horário de Brasília (UTC-3,
+   sem horário de verão desde 2019). Sem hora: fim do dia. */
+function fimDoPrazo(p) {
+  const m = /(\d{1,2})h(\d{2})?/.exec(p.hora || "");
+  return m ? Date.parse(`${p.data}T${String(m[1]).padStart(2, "0")}:${m[2] || "00"}:00-03:00`) : null;
 }
 
 /* Diferença em dias civis entre duas datas AAAA-MM-DD. */
@@ -117,10 +141,14 @@ function candidatosDeAlerta({ agora = Date.now(), plano = null, est = lerEstadoA
   for (const p of [...((ed && ed.prazos) || [])].sort((a, b) => a.data.localeCompare(b.data))) {
     const falta = diasEntre(hoje, p.data);
     if (falta < 0 || falta > ALERTA_PRAZO_DIAS) continue;
+    /* Passou da hora (ex.: 18h de Brasília): o prazo encerrou; dizer
+       "Hoje" a quem abre às 20h seria informação errada. */
+    const fim = fimDoPrazo(p);
+    if (fim && agora > fim) continue;
     if ((est.resolvidos || {})["F:" + p.id]) continue; /* "Já resolvi" */
     lista.push({ id: "F", sub: p.id,
       titulo: falta === 0 ? `Hoje: ${p.rotulo.toLowerCase()}` : `${p.rotulo}: faltam ${falta} dia${falta === 1 ? "" : "s"}`,
-      texto: `${nomeCurtoDoFoco(ed)} · ${p.rotulo} em ${new Date(p.data + "T00:00:00").toLocaleDateString("pt-BR")}${p.hora ? `, até ${p.hora}` : ""} (${p.fonte}). Confira no site da banca.`,
+      texto: `${nomeCurtoDoFoco(ed)} · ${p.rotulo}: ${new Date(p.data + "T00:00:00").toLocaleDateString("pt-BR")}${p.hora ? `, às ${p.hora}, no horário de Brasília` : ""} (${p.fonte}). Confira no site da banca.`,
       acao10: null });
     break; /* um prazo por vez */
   }
@@ -136,13 +164,15 @@ function candidatosDeAlerta({ agora = Date.now(), plano = null, est = lerEstadoA
     const parado = diasEntre(diaLocal(ultima), hoje);
     if (parado >= ALERTA_PAUSA_DIAS) {
       const n = Math.min(10, plano.devidasSRS || 0) || 10;
+      /* Sem "uns 10 minutos": não há medida que sustente o tempo. */
+      const bloco = plano.devidasSRS > 0 ? `${n} revisões vencidas` : `um bloco de ${n} questões do seu plano`;
       lista.push({ id: "A",
-        titulo: parado >= ALERTA_PAUSA_LONGA_DIAS ? "Pausas acontecem" : `${parado} dias sem questões`,
+        titulo: parado >= ALERTA_PAUSA_LONGA_DIAS ? "Pausas acontecem" : `Retome com ${n} questões`,
         texto: (parado >= ALERTA_PAUSA_LONGA_DIAS
-          ? `O plano já foi refeito a partir de hoje e seu histórico continua todo aqui. Recomece com ${n} questões, uns 10 minutos.`
-          : `Faz ${parado} dias desde a última resposta. ${n} questões, uns 10 minutos, já retomam o ritmo.`)
+          ? `Você pode atualizar o plano a partir de hoje. Seu histórico continua disponível. Comece com ${bloco}.`
+          : `Faz ${parado} dias desde sua última resposta. Comece com ${bloco}.`)
           + (porque ? ` Você escreveu: "${porque}".` : ""),
-        acao10: plano.devidasSRS > 0 ? "revisao" : "meta" });
+        acao10: plano.devidasSRS > 0 ? "revisao" : "meta", n });
     }
   }
 
@@ -151,8 +181,9 @@ function candidatosDeAlerta({ agora = Date.now(), plano = null, est = lerEstadoA
   const ritmoRuim = !!(rt && !rt.noRitmo && rt.ritmoNecessario > ALERTA_RITMO_FATOR * plano.metaDiaria);
   const desdeB = marcarDesde(est, "B", ritmoRuim, agora);
   if (ritmoRuim && agora - desdeB >= ALERTA_RITMO_DIAS * 864e5) {
-    lista.push({ id: "B", metaTipo: "dia", titulo: "O ritmo atual não cobre o edital até a prova",
-      texto: `Faltam ${rt.novasRestantes} questões não vistas e ${dias} dias. Com ${plano.metaDiaria}/dia elas levam ~${rt.diasParaCobrir} dias; para cobrir tudo seriam ${rt.ritmoNecessario}/dia. Dá para subir a meta ou cortar pelo peso das disciplinas.`,
+    /* "por dia", não "por dia de estudo": a conta usa dias corridos. */
+    lista.push({ id: "B", metaTipo: "dia", titulo: "Questões inéditas até a prova",
+      texto: `Você tem ${rt.novasRestantes} questões inéditas na trilha e faltam ${dias} dias. Para responder a todas até a prova, seriam ${rt.ritmoNecessario} por dia; com a meta atual (${plano.metaDiaria}/dia), levariam ~${rt.diasParaCobrir} dias. Ajuste a meta do dia ou priorize as disciplinas de maior peso.`,
       acao10: "meta" });
   }
 
@@ -171,8 +202,8 @@ function candidatosDeAlerta({ agora = Date.now(), plano = null, est = lerEstadoA
       lista.push({ id: "C", sub: d.disciplina,
         titulo: `${d.rotulo || d.disciplina}: ${d.itens} questões na prova`,
         texto: achou.motivo === "reforco"
-          ? `Está abaixo da sua meta há ${ALERTA_PARADA_DIAS} dias ou mais. Um bloco de 20 questões inéditas mostra se o assunto já assentou.`
-          : `Faltam ${dias} dias e ainda há poucas respostas para medir. Um bloco de 20 questões inéditas, de assuntos variados, resolve a dúvida.`,
+          ? `Está abaixo da sua meta há ${ALERTA_PARADA_DIAS} dias ou mais. Faça um bloco de até 20 questões inéditas para identificar o que revisar.`
+          : `Ainda há poucas respostas para estimar seu desempenho em ${d.rotulo || d.disciplina}, e faltam ${dias} dias. Um bloco de até 20 questões inéditas, de assuntos variados, dá essa medida.`,
         acao10: "disciplina", disciplina: d.disciplina, rotuloDisc: d.rotulo || d.disciplina });
     }
   }
@@ -186,18 +217,19 @@ function candidatosDeAlerta({ agora = Date.now(), plano = null, est = lerEstadoA
     const marco = ALERTA_MARCOS_PROJECAO.filter(m => dias <= m).pop();
     const regua = plano.alvo.regua;
     const corteObjetiva = textoCorteObjetiva(ed);
+    const detalhe = detalheCorteObjetiva(ed) || null;
     if (marco && !est.marcos["D" + marco + ":" + (ed && ed.id)]) {
       if (!pj.confiavel) {
-        lista.push({ id: "D", sub: "D" + marco, metaTipo: "acertos",
-          titulo: `Ainda sem base para projetar sua nota, a ${dias} dias da prova`,
-          texto: `Só ${pj.disciplinasMedidas} de ${pj.disciplinasTotal} disciplinas têm medida, e sem isso não dá para dizer se você está perto da sua meta (${regua.meta}). Um simulado do tamanho da prova dá essa régua agora, com tempo para corrigir a rota.${corteObjetiva}`
+        lista.push({ id: "D", sub: "D" + marco, metaTipo: "acertos", detalhe,
+          titulo: `Ainda sem base para estimar sua objetiva, a ${dias} dias da prova`,
+          texto: `Ainda há poucas respostas para estimar seu desempenho na objetiva: só ${pj.disciplinasMedidas} de ${pj.disciplinasTotal} disciplinas têm medida, e sem isso não dá para comparar com a sua meta pessoal (${regua.meta} acertos). Um simulado do tamanho da prova ajuda a identificar o que revisar, com tempo para corrigir a rota.${corteObjetiva}`
             + (porque ? ` Você escreveu: "${porque}".` : ""),
           acao10: "simulado" });
       } else if (pj.esperado < regua.meta) {
         const abaixoPiso = pj.esperado < regua.piso;
-        lista.push({ id: "D", sub: "D" + marco, metaTipo: "acertos",
-          titulo: abaixoPiso ? `Projeção abaixo do mínimo, a ${dias} dias da prova` : `Projeção abaixo da sua meta, a ${dias} dias da prova`,
-          texto: `Hoje a projeção é de ~${Math.round(pj.esperado)} acertos em ${regua.itens} (faixa ${Math.round(pj.intervalo.min)}–${Math.round(pj.intervalo.max)}, ${pj.rotulo}). Sua meta: ${regua.meta}. Dá para reforçar o que mais pesa, rever a meta ou mirar outro edital com mais tempo.${corteObjetiva}`
+        lista.push({ id: "D", sub: "D" + marco, metaTipo: "acertos", detalhe,
+          titulo: abaixoPiso ? `Estimativa abaixo do mínimo, a ${dias} dias da prova` : `Estimativa abaixo da sua meta, a ${dias} dias da prova`,
+          texto: `Estimativa da objetiva: ~${Math.round(pj.esperado)} acertos em ${regua.itens}, com faixa de ${Math.round(pj.intervalo.min)} a ${Math.round(pj.intervalo.max)} (${pj.rotulo}), calculada com as suas primeiras tentativas recentes em cada disciplina. Sua meta pessoal: ${regua.meta}. Dá para reforçar o que mais pesa, rever a meta ou mirar outro edital com mais tempo.${corteObjetiva}`
             + (porque ? ` Você escreveu: "${porque}".` : ""),
           acao10: "meta" });
       }
@@ -208,13 +240,18 @@ function candidatosDeAlerta({ agora = Date.now(), plano = null, est = lerEstadoA
   const itensProva = ed ? Object.values(ed.itensPorDisciplina || {}).reduce((s, n) => s + n, 0) : 0;
   if (dias !== null && dias <= ALERTA_SIMULADO_D && itensProva) {
     /* As sessões não guardam a trilha: só valem as dos últimos 90 dias, para
-       um simulado antigo de outra prova não desligar o aviso. */
+       um simulado antigo de outra prova não desligar o aviso. E só no formato
+       da prova (A–E na PC-PE): treino C/E não simula a prova. Sessão gravada
+       antes de existir o campo `formato` não conta. Branco não conta como
+       questão feita: abrir e encerrar a prova na hora não é simulado. */
     const desde = agora - ALERTA_SIMULADO_JANELA_MS;
-    const fez = (APP_STATE.sessoes || []).some(s => (s.data || 0) >= desde && (s.n || 0) >= ALERTA_SIMULADO_FRACAO * itensProva);
+    const formatoAlvo = formatoDaProva(ed);
+    const fez = (APP_STATE.sessoes || []).some(s => (s.data || 0) >= desde && s.formato === formatoAlvo
+      && ((s.n || 0) - (s.brancos || 0)) >= ALERTA_SIMULADO_FRACAO * itensProva);
     if (!fez) {
-      const duracao = ed.duracaoMin ? `, em ${ed.duracaoMin % 60 ? `${Math.floor(ed.duracaoMin / 60)} h ${ed.duracaoMin % 60}` : `${ed.duracaoMin / 60} horas`}` : "";
+      const duracao = ed.duracaoMin ? (ed.duracaoMin % 60 ? `${Math.floor(ed.duracaoMin / 60)} h ${ed.duracaoMin % 60}` : `${ed.duracaoMin / 60} horas`) : null;
       lista.push({ id: "E", titulo: "Você ainda não fez um simulado completo",
-        texto: `Faltam ${dias} dias. Um simulado do tamanho da prova (${itensProva} questões${ed.discursiva ? " e a redação" : ""}${duracao}) mostra onde o tempo e a atenção falham, e não dá para descobrir isso na hora. Reserve um fim de semana.`,
+        texto: `Faltam ${dias} dias. Reserve ${duracao ? `um bloco de ${duracao}` : "um bloco contínuo"} para fazer a prova oficial do Modo Prova (até ${itensProva} questões${formatoAlvo === "ME" ? " de múltipla escolha" : ""})${ed.discursiva ? " e a redação" : ""} no ritmo da prova${ed.fonteFormato && !(typeof cargoPendenteDoAlvo === "function" && cargoPendenteDoAlvo(ed)) ? ` (${ed.fonteFormato})` : ""}. A sessão inteira mostra onde o tempo e a atenção falham; treino em partes revisa conteúdo, mas não mostra isso.`,
         acao10: "simulado" });
     }
   }
@@ -277,8 +314,9 @@ function responderAlerta(chave, acao, agora = Date.now()) {
 
 /* As quatro saídas de todo alerta (decisão aprovada em 05/12/2026). */
 function saidasDoAlerta(a) {
-  const rotulo10 = a.acao10 === "disciplina" ? `Fazer 20 questões novas de ${a.rotuloDisc || a.disciplina}`
-    : { revisao: "Fazer 10 revisões", meta: "Fazer 10 questões do plano", simulado: "Fazer um simulado" }[a.acao10] || "Fazer 10 questões";
+  const rotulo10 = a.acao10 === "disciplina" ? `Fazer até 20 questões novas de ${a.rotuloDisc || a.disciplina}`
+    /* O número do botão é o mesmo do texto (o A pode pedir 3 revisões). */
+    : { revisao: `Fazer ${a.n || 10} revisões`, meta: `Fazer ${a.n || 10} questões do plano`, simulado: "Fazer um simulado" }[a.acao10] || "Fazer 10 questões";
   return [
     { acao: "acao10", rotulo: rotulo10 },
     { acao: "replanejar", rotulo: "Replanejar" },
@@ -443,7 +481,7 @@ function frasesDisponiveis(agora = Date.now(), plano = null) {
     }
   }
   out.push({ tipo: "implementacao", texto: "Se o dia apertar, faça só as revisões vencidas. Dia curto também conta." });
-  out.push({ tipo: "bemestar", texto: "Descansar faz parte do plano. Sono regular rende mais que a madrugada estudando." });
+  out.push({ tipo: "bemestar", texto: "Descansar faz parte do plano. Se estiver tarde, retome amanhã." });
 
   /* Cargo só depois de confirmado: o padrão do app é "Escrivão", e citar
      vagas de um cargo que o aluno não escolheu seria dado errado. */
@@ -471,6 +509,18 @@ function momentoDaProva(plano = null) {
   if (d >= 1 && d <= 3) return "vespera";
   if (d < 0) return "depois";
   return null;
+}
+/* Próximo alvo sugerido depois da prova. Só edital da mesma família
+   (as policiais têm Direito Penal): quem estuda Fisioterapia não recebe
+   "mude para a PC-PE". Só com prova depois de `hoje`; sem
+   candidato, a tela oferece "Escolher novo alvo". Não avalia se a pessoa
+   pode se inscrever nem se há tempo para se preparar (pendência). */
+function proximoAlvoSugerido(ed, hoje) {
+  if (!ed) return null;
+  const policial = e => !!(e.itensPorDisciplina && e.itensPorDisciplina["Direito Penal"]);
+  if (!policial(ed)) return null;
+  return Object.values(EDITAIS).filter(e => e.id !== ed.id && e.dataProva && e.dataProva > hoje && policial(e))
+    .sort((a, b) => a.dataProva.localeCompare(b.dataProva))[0] || null;
 }
 function chaveDesfecho(editalId, dataProva) { return `${editalId}:${dataProva}`; }
 function lerDesfecho(editalId, dataProva) {

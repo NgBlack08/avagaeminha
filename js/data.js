@@ -2096,9 +2096,9 @@ const EDITAIS = {
     /* Anexo I (cronograma previsto). Alimentam o alerta F (js/alertas-engine.js),
        que avisa de 3 dias antes até o dia. Se sair novo cronograma, atualize. */
     prazos: [
-      { id: "inscricao", rotulo: "Fim das inscrições", data: "2026-12-16", hora: "18h (Brasília)", fonte: "edital, Anexo I" },
+      { id: "inscricao", rotulo: "Fim das inscrições", data: "2026-12-16", hora: "18h", fonte: "edital, Anexo I" },
       { id: "pagamento", rotulo: "Último dia para pagar a taxa", data: "2026-12-18", fonte: "edital, Anexo I" },
-      { id: "foto", rotulo: "Prazo para conferir e reenviar a foto da inscrição", data: "2026-12-18", hora: "18h (Brasília)", fonte: "edital, Anexo I (17 e 18/12)" },
+      { id: "foto", rotulo: "Prazo para conferir e reenviar a foto da inscrição", data: "2026-12-18", hora: "18h", fonte: "edital, Anexo I (17 e 18/12)" },
       { id: "locais", rotulo: "Edital com a consulta aos locais de prova", data: "2027-02-22", fonte: "edital, Anexo I" },
     ],
     /* Itens 2.1 e 2.3 (Agente e Escrivão, LC estadual 551/2024) e 4.1.
@@ -2107,9 +2107,12 @@ const EDITAIS = {
     remuneracao: { valor: "R$ 5.667,92", fonte: "edital, itens 2.1 e 2.3" },
     vagas: { "Agente": { total: 1200, ac: 780 }, "Escrivão": { total: 70, ac: 45 }, fonte: "edital, item 4.1" },
     /* Último candidato de ampla concorrência com redação corrigida em 2023
-       (material/PC-PE-2023-prova/MEDICAO.md). Referência, não previsão:
+       (material/PC-PE-2023-prova/MEDICAO.md). Conferido em 05/12/2026: a
+       recontagem com registros quebrados reparados leu 1.437 Agente e 1.017
+       Escrivão, mínimos 42 e 37; os editais posteriores (6 a 67) só incluem
+       candidatos sub judice, um a um. Referência, não previsão:
        em 2026 há 1.200 vagas de Agente, contra 250 em 2023. */
-    corteRedacao2023: { "Agente": 42, "Escrivão": 37, fonte: "PC-PE 2023, Edital 5/2023" },
+    corteRedacao2023: { "Agente": 42, "Escrivão": 37, fonte: "Edital nº 5 da PC-PE 2023, de 1º/4/2024" },
     /* Assuntos do banco (vindos da PC-AL) que o conteúdo da PC-PE não cobra.
        Saem da questão do dia (js/alertas-engine.js); continuam no Banco.
        Lista do professor-banca, 05/12/2026, conferida contra o edital PE
@@ -2127,13 +2130,15 @@ const EDITAIS = {
     /* Itens 7.2 (Agente, tarde) e 7.5 (Escrivão, manhã): objetiva e
        discursiva em 4 horas, num turno só. */
     duracaoMin: 240,
+    fonteFormato: "edital, itens 7.1.1 e 7.2", /* citado no alerta E (Agente; Escrivão abaixo) */
     /* FORMATO DA PROVA x FORMATO DO TREINO.
 
        A prova é de múltipla escolha A–E, uma correta, sem desconto
        (8.2 e 8.11.2: erro e branco valem 0). Mas o banco do app tem pouca
        múltipla escolha da CEBRASPE, então `formato` fica de fora de
-       propósito: o Banco e o Simulado continuam abrindo no C/E, onde está
-       o volume de treino. Quem lê `formatoProva` é a lógica do alvo
+       propósito: o Banco continua abrindo no C/E, onde está o volume de
+       treino. Simulado e Modo Prova (livre e oficial) abrem em A–E, pelo
+       `formatoProva` (decisão do usuário, 05/12/2026). Quem lê `formatoProva` é a lógica do alvo
        (js/alvo-engine.js): meta por disciplina, branco contando como erro
        e projeção de nota no modelo de 5 alternativas. A projeção C/E de
        projecaoCorte() fica desligada para esta trilha.
@@ -2163,13 +2168,13 @@ const EDITAIS = {
     aprovadosObjetiva: 7200,   /* Agente: 4.680 AC + 360 PCD + 1.800 PP + 216 PI + 144 PQ */
     discursiva: { pontos: 30, minimo: 15, linhas: 30 },
     /* ESTIMATIVA. Mediana dos candidatos a Agente de ampla concorrência com
-       discursiva corrigida na lista do Edital 5/2023: 44 acertos (1.348
+       discursiva corrigida na lista do Edital nº 5, de 1º/4/2024: 44 acertos (1.348
        registros lidos; conta em material/PC-PE-2023-prova/MEDICAO.md).
        Em 2026 há 1.200 vagas de Agente, contra 250 em 2023, então o corte
        real deve ser outro. É um alvo de estudo, não uma previsão de corte:
        o aluno pode trocar, e o piso legal de 30 aparece sempre ao lado. */
     metaCompetitiva: { acertos: 44, rotulo: "ESTIMATIVA",
-      fonte: "Mediana dos candidatos a Agente de ampla concorrência com discursiva corrigida, PC-PE 2023 (Edital 5/2023)." },
+      fonte: "Mediana dos candidatos a Agente de ampla concorrência com discursiva corrigida, PC-PE 2023 (Edital nº 5, de 1º/4/2024)." },
     /* Lacunas que o banco não cobre e o plano precisa dizer. */
     lacunas: [
       "Redação oficial (Manual de Redação da Presidência): 3 a 4 das 12 questões de Português em 2023, e o app não tem questões dela.",
@@ -2235,9 +2240,10 @@ const EDITAIS = {
           p2: ["Língua Portuguesa", "TI e Segurança Cibernética",
                "Raciocínio Lógico-Matemático", "Estatística", "Arquivologia"],
         },
+        fonteFormato: "edital, itens 7.1.3 e 7.5",
         aprovadosObjetiva: 420,  /* 270 AC + 24 PCD + 108 PP + 12 PI + 6 PQ (8.11.7) */
         metaCompetitiva: { acertos: 39, rotulo: "ESTIMATIVA",
-          fonte: "Mediana dos candidatos a Escrivão de ampla concorrência com discursiva corrigida, PC-PE 2023 (Edital 5/2023); o último corrigido tinha 37." },
+          fonte: "Mediana dos candidatos a Escrivão de ampla concorrência com discursiva corrigida, PC-PE 2023 (Edital nº 5, de 1º/4/2024); o último corrigido tinha 37." },
         avisos: ["Há prova prática de digitação, eliminatória, só para Escrivão (quadro de provas do item 7.1)."],
       },
     },

@@ -470,7 +470,7 @@ function reaplicarPendentes(userId) {
       if (APP_STATE.sessoes.some(s => s.data === quando)) continue;
       APP_STATE.sessoes.push({
         data: quando, n: p.n, acertos: p.acertos, erros: p.erros,
-        brancos: p.brancos, liquida: p.liquida, tempoTotal: p.tempo_total,
+        brancos: p.brancos, liquida: p.liquida, tempoTotal: p.tempo_total, formato: p.formato || null,
       });
     } else if (item.tipo === "perfil") {
       /* Sem isto, mudar a meta diária sem rede e recarregar mostraria o
@@ -768,7 +768,7 @@ async function carregarEstadoNuvem(user) {
   if (falhou(rSessoes)) {
     APP_STATE.sessoes = recuo.sessoes;
   } else {
-    APP_STATE.sessoes = (rSessoes.data || []).map(s => ({ data: new Date(s.created_at).getTime(), n: s.n, acertos: s.acertos, erros: s.erros, brancos: s.brancos, liquida: s.liquida, tempoTotal: s.tempo_total }));
+    APP_STATE.sessoes = (rSessoes.data || []).map(s => ({ data: new Date(s.created_at).getTime(), n: s.n, acertos: s.acertos, erros: s.erros, brancos: s.brancos, liquida: s.liquida, tempoTotal: s.tempo_total, formato: s.formato || null }));
   }
 
   if (!falhou(rFeedback)) {
@@ -957,8 +957,22 @@ function formatoPadrao() {
   const ed = typeof editalDoFoco === "function" ? editalDoFoco() : null;
   return (ed && ed.formato) || FORMATO_PADRAO;
 }
+/* Simulado e Modo Prova simulam a prova, então abrem no formato DA PROVA
+   (`formatoProva`), não no do treino. Na PC-PE: Banco em C/E (volume),
+   Simulado e Prova em A–E. Decisão do usuário em 05/12/2026: "se simula,
+   deve ser o mais semelhante possível". */
+function formatoPadraoSimulado() {
+  const ed = typeof editalDoFoco === "function" ? editalDoFoco() : null;
+  return (ed && (ed.formatoProva || ed.formato)) || FORMATO_PADRAO;
+}
 
 function formatoDaQuestao(q) { return q && q.tipo === "ME" ? "ME" : "CE"; }
+/* Formato de uma sessão inteira: "ME", "CE" ou "misto". O alerta E só
+   conta como simulado a sessão no formato da prova do alvo. */
+function formatoDaSessao(questoes) {
+  const f = new Set((questoes || []).map(formatoDaQuestao));
+  return f.size === 1 ? [...f][0] : (f.size ? "misto" : null);
+}
 function tokenBranco(q) { return formatoDaQuestao(q) === "ME" ? "-" : "B"; }
 function respostaEmBranco(q, resposta) { return resposta === tokenBranco(q); }
 
@@ -1018,6 +1032,7 @@ function registrarSessao(sessao) {
     enfileirar("sessao", {
       user_id: CURRENT_USER.id, n: sessao.n, acertos: sessao.acertos, erros: sessao.erros,
       brancos: sessao.brancos, liquida: sessao.liquida, tempo_total: sessao.tempoTotal,
+      formato: sessao.formato || null,
       created_at: new Date(sessao.data || Date.now()).toISOString(),
     });
   } else {
@@ -1690,9 +1705,10 @@ function montarProvaOficial() {
          Escrivão, que é inteiramente CERTO/ERRADO. Fixar o formato aqui
          impede que um item de múltipla escolha entre num simulacro do
          caderno real — e a correção líquida do modelo pressupõe C/E. */
-      /* Trilha de múltipla escolha (PM-BA) declara `formato: "ME"` e monta o
-         caderno com os itens A–E da própria banca. */
-      const pool = embaralhar(filtrarQuestoes({ disciplina: c.nome, formato: ed.formato || "CE" }));
+      /* Trilha de múltipla escolha monta o caderno em A–E: a PM-BA declara
+         `formato: "ME"`; a PC-PE, `formatoProva: "ME"` (o treino no Banco
+         continua em C/E, mas o caderno simula a prova). */
+      const pool = embaralhar(filtrarQuestoes({ disciplina: c.nome, formato: ed.formatoProva || ed.formato || "CE" }));
       const escolhidas = pool.slice(0, c.itens);
       if (escolhidas.length < c.itens) {
         faltantes.push({ disciplina: c.nome, previstos: c.itens, disponiveis: escolhidas.length });

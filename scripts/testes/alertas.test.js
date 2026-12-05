@@ -58,7 +58,9 @@ test("A: 3 dias parado gera alerta de pausa; 7 dias muda para o tom de retomada"
   responderEm(a, Date.now() - 4 * DIA);
   const c = a.json(`candidatosDeAlerta({}).find(c => c.id === "A")`);
   assert.ok(c);
-  assert.match(c.titulo, /4 dias sem questões/);
+  assert.match(c.titulo, /Retome com 10 questões/);
+  assert.match(c.texto, /Faz 4 dias desde sua última resposta/);
+  assert.doesNotMatch(c.texto, /minutos/, "sem estimativa de tempo sem base");
   assert.doesNotMatch(c.texto, /zerou|perdeu|culpa/i);
 
   const b = app();
@@ -132,10 +134,47 @@ test("E: sem simulado completo até D-30; um simulado de ≥ 80% dos itens desli
   a.rodar(`APP_STATE.sessoes = [{ data: Date.now(), n: 10, acertos: 5, erros: 5, brancos: 0, liquida: 0 }]`);
   assert.ok(ids(a, Date.now()).includes("E"), "10 questões não é simulado completo");
   a.rodar(`(() => { const t = Object.values(editalDoFoco().itensPorDisciplina).reduce((s, n) => s + n, 0);
-    APP_STATE.sessoes.push({ data: Date.now(), n: Math.ceil(0.8 * t), acertos: 1, erros: 1, brancos: 0, liquida: 0 }); })()`);
+    const ed = editalDoFoco(), alvo = ed.formatoProva || ed.formato || "CE", outro = alvo === "ME" ? "CE" : "ME";
+    APP_STATE.sessoes.push({ data: Date.now(), n: Math.ceil(0.8 * t), acertos: 1, erros: 1, brancos: 0, liquida: 0 });
+    APP_STATE.sessoes.push({ data: Date.now(), n: t, acertos: 1, erros: 1, brancos: 0, liquida: 0, formato: outro });
+    APP_STATE.sessoes.push({ data: Date.now(), n: t, acertos: 1, erros: 1, brancos: 0, liquida: 0, formato: "misto" }); })()`);
+  assert.ok(ids(a, Date.now()).includes("E"), "sessão sem formato, em outro formato ou mista não é simulado da prova");
+  a.rodar(`(() => { const t = Object.values(editalDoFoco().itensPorDisciplina).reduce((s, n) => s + n, 0);
+    const ed = editalDoFoco();
+    APP_STATE.sessoes.push({ data: Date.now(), n: Math.ceil(0.8 * t), acertos: 1, erros: 1, brancos: 0, liquida: 0, formato: ed.formatoProva || ed.formato || "CE" }); })()`);
   assert.ok(!ids(a, Date.now()).includes("E"));
   /* longe da prova, não cobra simulado */
   assert.ok(!ids(app({ diasAteProva: 60 }), Date.now()).includes("E"));
+});
+
+test("E na PC-PE: só simulado A–E conta; C/E de 60 e prova em branco não desligam", () => {
+  const a = app({ trilha: "PCPE", diasAteProva: 20 });
+  const sessao = extra => `APP_STATE.sessoes.push(Object.assign({ data: Date.now(), n: 60, acertos: 30, erros: 30, brancos: 0, liquida: 0 }, ${JSON.stringify(extra)}))`;
+  assert.ok(ids(a, Date.now()).includes("E"));
+  assert.match(a.json(`candidatosDeAlerta({ agora: Date.now() }).find(c => c.id === "E").texto`), /prova oficial do Modo Prova \(até 60 questões de múltipla escolha\)/);
+  a.rodar(sessao({ formato: "CE" }));
+  assert.ok(ids(a, Date.now()).includes("E"), "60 C/E não simula a prova A–E");
+  a.rodar(sessao({ formato: "ME", acertos: 0, erros: 0, brancos: 60 }));
+  assert.ok(ids(a, Date.now()).includes("E"), "prova encerrada em branco não conta");
+  a.rodar(sessao({ formato: "ME", n: 48, acertos: 24, erros: 24 }));
+  assert.ok(!ids(a, Date.now()).includes("E"), "48 A–E respondidas (80%) desligam");
+});
+
+test("Simulado e prova oficial da PC-PE abrem em A–E; o Banco segue em C/E", () => {
+  const a = app({ trilha: "PCPE" });
+  assert.equal(a.json(`formatoPadraoSimulado()`), "ME");
+  assert.equal(a.json(`formatoPadrao()`), "CE");
+  assert.equal(a.json(`montarProvaOficial().questoes.every(q => q.tipo === "ME")`), true);
+  const b = app({ trilha: "PCAL" });
+  assert.equal(b.json(`formatoPadraoSimulado()`), "CE");
+});
+
+test("formatoDaSessao: ME, CE, misto e vazio", () => {
+  const a = app();
+  assert.equal(a.json(`formatoDaSessao([{ tipo: "ME" }, { tipo: "ME" }])`), "ME");
+  assert.equal(a.json(`formatoDaSessao([{ tipo: "CE" }, {}])`), "CE");
+  assert.equal(a.json(`formatoDaSessao([{ tipo: "ME" }, { tipo: "CE" }])`), "misto");
+  assert.equal(a.json(`formatoDaSessao([])`), null);
 });
 
 test("todo alerta oferece as 4 saídas", () => {
@@ -293,7 +332,93 @@ test("texto de projeção não ensina a mirar no piso: cita o corte da redação
   const a = app({ trilha: "PCPE", cargo: "Agente" });
   const t = a.json("textoCorteObjetiva(editalDoFoco())");
   assert.match(t, /8\.11\.7/);
-  assert.match(t, /42 acertos/);
+  assert.match(t, /mínimo na objetiva é de 30 acertos \(itens 8\.11\.2 e 8\.11\.4\)/);
+  assert.match(t, /classificação na objetiva \(item 8\.11\.7\)/);
+  /* O corte de 2023 fica no detalhe, não no texto do alerta (revisão de 05/12). */
+  assert.doesNotMatch(t, /42|2023/);
+  assert.match(a.json("detalheCorteObjetiva(editalDoFoco())"), /7\.200 mais bem classificados.*8\.11\.7\.7.*tinha 42 acertos \(Edital nº 5 da PC-PE 2023, de 1º\/4\/2024\)/);
+  const e = app({ trilha: "PCPE", cargo: "Escrivão" });
+  assert.match(e.json("detalheCorteObjetiva(editalDoFoco())"), /420 mais bem classificados.*tinha 37 acertos.*Em 2026 o número de vagas mudou, então o corte deve ser outro\./);
+  /* sem cargo confirmado: só a regra, sem número de outro cargo */
+  const s = app({ trilha: "PCPE" });
+  assert.equal(s.json("cargoPendenteDoAlvo(editalDoFoco())"), true);
+  const ds = s.json("detalheCorteObjetiva(editalDoFoco())");
+  assert.match(ds, /8\.11\.7\.7/);
+  assert.doesNotMatch(ds, /7\.200|420|42|37|2023/);
+  assert.equal(e.json("editalDoFoco().fonteFormato"), "edital, itens 7.1.3 e 7.5");
+});
+
+test("A com 3 revisões vencidas: título, texto e botão dizem o mesmo número", () => {
+  const a = app();
+  responderEm(a, Date.now() - 4 * DIA);
+  const c = a.json(`(() => { const p = planoEstudoDirigido(); p.devidasSRS = 3; return candidatosDeAlerta({ plano: p }).find(c => c.id === "A"); })()`);
+  assert.equal(c.titulo, "Retome com 3 questões");
+  assert.match(c.texto, /3 revisões vencidas/);
+  assert.equal(a.json(`saidasDoAlerta(${JSON.stringify(c)})[0].rotulo`), "Fazer 3 revisões");
+});
+
+test("fimDoPrazo aceita minutos e usa o horário de Brasília", () => {
+  const a = app();
+  assert.equal(a.json(`fimDoPrazo({ data: "2026-12-16", hora: "18h30" })`), Date.parse("2026-12-16T18:30:00-03:00"));
+  assert.equal(a.json(`fimDoPrazo({ data: "2026-12-16" })`), null);
+});
+
+/* ---- Revisão do usuário com o parecer externo (05/12/2026) ---- */
+
+test("'lembrar em 3 dias' no 4º dia encontra o A do 7º dia, já no tom de pausa longa", () => {
+  const a = app();
+  a.rodar("APP_STATE.config.metaDiaria = 200");
+  const agora = Date.now();
+  responderEm(a, agora - 4 * DIA);
+  const d4 = a.json(`alertaDaVez({ agora: ${agora} })`);
+  assert.equal(d4.titulo, "Retome com 10 questões");
+  a.rodar(`responderAlerta("A", "adiar", ${agora})`);
+  assert.equal(a.json(`alertaDaVez({ agora: ${agora + 2 * DIA} })`), null);
+  const d7 = a.json(`alertaDaVez({ agora: ${agora + 3 * DIA + 3600e3} })`);
+  assert.equal(d7.id, "A");
+  assert.equal(d7.titulo, "Pausas acontecem");
+  assert.match(d7.texto, /Você pode atualizar o plano a partir de hoje/);
+  /* e não volta de novo no dia seguinte */
+  assert.equal(a.json(`alertaDaVez({ agora: ${agora + 4 * DIA + 3600e3} })`), null);
+});
+
+test("F: depois das 18h de Brasília do último dia, a inscrição sai e entra o próximo prazo", () => {
+  const a = app({ trilha: "PCPE", cargo: "Agente" });
+  const antes18 = Date.parse("2026-12-16T17:30:00-03:00");
+  const depois18 = Date.parse("2026-12-16T18:30:00-03:00");
+  const f = a.json(`candidatosDeAlerta({ agora: ${antes18} }).find(c => c.id === "F")`);
+  assert.equal(f.sub, "inscricao");
+  assert.match(f.titulo, /^Hoje: fim das inscrições/);
+  assert.match(f.texto, /às 18h, no horário de Brasília/);
+  const g = a.json(`candidatosDeAlerta({ agora: ${depois18} }).find(c => c.id === "F")`);
+  assert.notEqual(g && g.sub, "inscricao");
+  assert.equal(g.sub, "pagamento");
+  /* prazo sem hora vale o dia todo */
+  const p = a.json(`candidatosDeAlerta({ agora: ${Date.parse("2026-12-18T22:00:00-03:00")} }).find(c => c.id === "F")`);
+  assert.equal(p.sub, "pagamento");
+});
+
+test("pós-prova com datas reais: depois da PC-PE não sugere prova já passada nem outra família", () => {
+  const a = app({ trilha: "PCPE", cargo: "Agente" });
+  const hoje = "2027-03-10";
+  /* Hoje nenhum edital policial do app tem prova depois da PC-PE: a tela
+     oferece "Escolher novo alvo". Se um edital novo entrar, este teste
+     obriga a conferir a sugestão. */
+  assert.equal(a.json(`proximoAlvoSugerido(EDITAIS.PCPE, ${JSON.stringify(hoje)})`), null);
+  /* na véspera da PC-AL, a PC-AL ainda conta como prova à frente */
+  assert.equal(a.json(`proximoAlvoSugerido(EDITAIS.PCPE, "2026-12-05")?.id`), "PCAL");
+  /* fora da família policial, nenhuma sugestão */
+  const fisio = a.json(`Object.values(EDITAIS).find(e => !(e.itensPorDisciplina || {})["Direito Penal"])?.id`);
+  assert.ok(fisio, "há edital fora da família policial (SESAU)");
+  assert.equal(a.json(`proximoAlvoSugerido(EDITAIS[${JSON.stringify(fisio)}], "2026-11-02")`), null);
+});
+
+test("textos revisados: E cita o formato do edital; frase de descanso; C com 'até 20'", () => {
+  const a = app({ trilha: "PCPE", cargo: "Agente", diasAteProva: 20 });
+  const e = a.json(`candidatosDeAlerta({}).find(c => c.id === "E")`);
+  assert.match(e.texto, /bloco de 4 horas para fazer a prova oficial do Modo Prova \(até 60 questões de múltipla escolha\) e a redação no ritmo da prova \(edital, itens 7\.1\.1 e 7\.2\)/);
+  assert.equal(a.json(`frasesDisponiveis().find(f => f.tipo === "bemestar").texto`), "Descansar faz parte do plano. Se estiver tarde, retome amanhã.");
+  assert.match(a.json(`saidasDoAlerta({ id: "C", acao10: "disciplina", rotuloDisc: "Penal" })[0].rotulo`), /^Fazer até 20 questões novas/);
 });
 
 test("eventos de motivação têm teto próprio e não gastam o da telemetria de falhas", () => {

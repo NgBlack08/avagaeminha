@@ -33,6 +33,7 @@ function cardAlertaHtml() {
   return `<section class="card mot-alerta" aria-labelledby="mot-alerta-titulo" style="margin-bottom:16px">
     <h3 id="mot-alerta-titulo">${escapeHtml(a.titulo)}</h3>
     <p class="mot-alerta-txt">${escapeHtml(a.texto)}</p>
+    ${a.detalhe ? `<details class="mot-detalhe"><summary>Ver detalhe do edital</summary><p class="hint">${escapeHtml(a.detalhe)}</p></details>` : ""}
     <div class="mot-acoes">${saidas.map((s, i) =>
       `<button class="btn small ${i ? "ghost" : ""}" onclick="agirAlerta('${s.acao}')">${escapeHtml(s.rotulo)}</button>`).join("")}</div>
     <div class="mot-rodape">
@@ -50,7 +51,9 @@ async function agirAlerta(acao) {
   registrarAlerta("alerta_acao", a.id, acao);
   ALERTA_DA_SESSAO = null; /* some da tela; volta só numa próxima abertura, respeitando os limites */
   if (acao === "acao10") {
-    if (a.acao10 === "simulado") { navigate("prova"); return; }
+    /* Abre o caderno oficial da trilha: o livre guardado da última visita
+       pode estar em 20 questões, que não contam como simulado. */
+    if (a.acao10 === "simulado") { pvModelo = "oficial"; navigate("prova"); return; }
     if (a.acao10 === "disciplina") { await iniciarBlocoDisciplina(a.disciplina, 20); return; }
     await iniciarDezQuestoes(a.acao10 === "revisao");
     return;
@@ -160,7 +163,7 @@ function cardVesperaHtml(plano) {
     </ul>
     ${projecao}
     <div class="mot-acoes">
-      <button class="btn small" onclick="this.closest('details').open=false">Vou e uso como simulado</button>
+      <button class="btn small" onclick="this.closest('details').open=false">Fazer a prova como treino</button>
       <button class="btn ghost small" onclick="navigate('perfil')">Trocar o alvo</button>
     </div>
   </details>`;
@@ -171,14 +174,9 @@ function cardDepoisDaProvaHtml(plano) {
   const ed = editalDoFoco();
   if (!ed || !plano.dataProva) return "";
   const desf = lerDesfecho(ed.id, plano.dataProva);
-  /* Sugere o próximo edital com prova à frente, sem escolher por ele. */
-  const hoje = diaLocal();
-  /* Só sugere edital da mesma família de prova (as policiais têm Direito
-     Penal no edital): quem estuda Fisioterapia não recebe "mude para a
-     PC-PE". Fora disso, só "Escolher novo alvo". */
-  const policial = e => !!(e.itensPorDisciplina && e.itensPorDisciplina["Direito Penal"]);
-  const proximo = Object.values(EDITAIS).filter(e => e.id !== ed.id && e.dataProva && e.dataProva > hoje && policial(e) === policial(ed) && policial(ed))
-    .sort((a, b) => a.dataProva.localeCompare(b.dataProva))[0];
+  /* Sugere o próximo edital com prova à frente, sem escolher por ele
+     (regra em proximoAlvoSugerido, js/alertas-engine.js). */
+  const proximo = proximoAlvoSugerido(ed, diaLocal());
   const botaoAlvo = proximo
     ? `<button class="btn small" onclick="trocarTrilha('${proximo.id}')">Mudar o alvo para ${escapeHtml(proximo.curto || proximo.nome)}</button>`
     : `<button class="btn small" onclick="navigate('perfil')">Escolher novo alvo</button>`;
