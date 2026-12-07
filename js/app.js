@@ -1377,7 +1377,7 @@ function renderBanco() {
     : bancoFiltrosAbertos;
 
   MAIN().innerHTML = topbar("Banco Inteligente de Questões",
-    `${QUESTOES.length} questões inéditas em estilo CEBRASPE · filtros combinados`, toggleVisual) +
+    `${QUESTOES.filter(q => !questaoReservada(q)).length} questões inéditas em estilo CEBRASPE · filtros combinados`, toggleVisual) +
   escopoBarraHtml() +
   `<details class="card filtros-card" style="margin-bottom:18px" ${filtrosAbertos ? "open" : ""}
            ontoggle="bancoFiltrosAbertos = this.open">
@@ -2372,9 +2372,90 @@ function provaOficialHtml(p) {
     </div>`;
 }
 
+/* Caderno diagnóstico (EDITAIS.<id>.cadernoDiagnostico): o que é, quanto
+   tempo dura e, se o aluno já fez, a nota da primeira vez. */
+function cadernoSetupHtml(cad) {
+  const ant = tentativaAnteriorCaderno(cad);
+  const outroCargo = cad.cargoAluno && cad.cargoAluno !== cad.cargoDaProva;
+  return `
+    <div class="pv-oficial">
+      <div class="pv-resumo">
+        <div><b>${cad.questoes.length}</b><span>questões</span></div>
+        <div><b>${Math.round(cad.duracaoSeg / 60)}</b><span>minutos</span></div>
+        <div><b>A–E</b><span>sem desconto</span></div>
+      </div>
+      <div style="font-size:13px;color:var(--muted);line-height:1.5">
+        As questões da prova real de ${escapeHtml(cad.cargoDaProva)}, na ordem do caderno, com o gabarito definitivo.
+        As ${cad.nAnuladas} anuladas ficam de fora; no resultado elas voltam como ponto (valeram para todos em 2023),
+        e a sua nota fica na escala de 60 para comparar com as notas daquele ano.
+        Estas questões não aparecem no Banco nem no Simulado: faça de uma vez, como na prova, e deixe a discursiva para depois.
+      </div>
+      ${outroCargo ? `<div class="aviso" style="border-left-color:var(--warn)">Este é o caderno do ${escapeHtml(cad.cargoDaProva)}. A prova do ${escapeHtml(cad.cargoAluno)} troca Contabilidade por Arquivologia e tem 2 questões a menos de Raciocínio Lógico. Serve de diagnóstico para as disciplinas em comum; o resultado não compara com as notas de ${escapeHtml(cad.cargoDaProva)}.</div>` : ""}
+      ${!ant && cad.vistasAntes ? `<div class="aviso" style="border-left-color:var(--warn)">Você já respondeu no Banco ${cad.vistasAntes} questão(ões) tiradas desta prova (antes de ela virar caderno). A nota pode sair um pouco acima do seu nível nessas partes.</div>` : ""}
+      ${ant ? `<div class="aviso">Você fez este caderno em ${new Date(ant.data).toLocaleDateString("pt-BR")}: <b>${ant.nota} de ${cad.itensProva}</b> com as anuladas, <b>${ant.projecao}</b> espalhando seus acertos pelas 60. Refazer mede memória, não nível; a nota que vale é a da primeira vez.</div>` : ""}
+    </div>`;
+}
+/* Resultado do caderno contra as notas de 2023. ESTIMATIVA de referência:
+   uma prova só, com 250 vagas de Agente (em 2026 são 1.200). A faixa usa
+   o menor entre a nota com anuladas e a projeção, e a frase cita esse
+   número. Escrivão não é comparado com notas de Agente. Refação mostra a
+   nota da 1ª vez ao lado (crítico, 07/12/2026). */
+function cadernoResultadoHtml(cad, n, detalheCad, primeira) {
+  const r = cad.referencia;
+  const outroCargo = cad.cargoAluno && cad.cargoAluno !== cad.cargoDaProva;
+  const pelo = n.base === n.nota ? `Com ${n.nota} (nota com as anuladas)` : `Pela projeção de ${n.projecao} (seus acertos espalhados pelas 60)`;
+  const leitura = {
+    "abaixo-piso": `${pelo}, abaixo do mínimo de ${cad.piso} do edital. É o retrato de hoje, a ${diasAteProvaTexto()} da prova: use a lista abaixo para decidir por onde começar.`,
+    "piso-corte": `${pelo}, acima do mínimo de ${cad.piso}, mas em 2023 quem teve a discursiva corrigida (ampla concorrência) fez pelo menos ${r.corteRedacao}.`,
+    "corte-mediana": `${pelo}, na faixa de quem teve a discursiva corrigida em 2023 (de ${r.corteRedacao} em diante), abaixo da mediana de ${r.mediana}.`,
+    "mediana-acima": `${pelo}, na mediana de 2023 (${r.mediana}) ou acima, numa prova só. Agora a prioridade é a discursiva: vale 30 dos 90 pontos e elimina abaixo de 15.`,
+  }[n.faixa];
+  /* Onde os pontos foram perdidos, por disciplina (amostra de 3 a 11
+     questões cada: serve para ordenar, não para medir nível). */
+  const porDisc = {};
+  for (const d of detalheCad) {
+    const k = d.q.disciplina;
+    porDisc[k] ||= { n: 0, a: 0 };
+    porDisc[k].n++;
+    if (!d.branco && d.correta) porDisc[k].a++;
+  }
+  const rot = editalDoFoco()?.rotulos || {};
+  const perdas = Object.entries(porDisc).map(([k, v]) => ({ k, ...v, p: v.n - v.a }))
+    .sort((x, y) => y.p - x.p || y.n - x.n);
+  return `
+    <div class="card" style="margin-bottom:16px">
+      <h3>◈ ${primeira ? "Refação" : "Diagnóstico"}: ${escapeHtml(cad.titulo)}</h3>
+      ${primeira ? `<div class="aviso" style="border-left-color:var(--warn)">Refação: mede memória, não nível. A nota do diagnóstico é a da 1ª vez (${new Date(primeira.data).toLocaleDateString("pt-BR")}): <b>${primeira.nota}</b> com as anuladas, <b>${primeira.projecao}</b> pela projeção.</div>` : ""}
+      <div class="grid cols-3" style="margin:8px 0 12px">
+        <div class="card stat"><span class="num">${n.nota}/${cad.itensProva}</span><span class="lbl">nota com as anuladas (${n.acertos} acertos + ${cad.nAnuladas} anuladas)</span></div>
+        <div class="card stat"><span class="num">${n.p1}/${cad.p1Ate}</span><span class="lbl">P1 · Noções de Direito${outroCargo ? "" : ` (mediana 2023: ${r.medianaP1})`}</span></div>
+        <div class="card stat"><span class="num">${n.p2}/${cad.itensProva - cad.p1Ate}</span><span class="lbl">P2 · Específicos${outroCargo ? "" : ` (mediana 2023: ${r.medianaP2})`}</span></div>
+      </div>
+      <div class="radar-linha">Projeção: seus acertos espalhados pelas 60 questões, sem as anuladas<span class="pct">${n.projecao}</span></div>
+      <div class="radar-linha">Mínimo do edital<span class="pct">${cad.piso}</span></div>
+      ${outroCargo
+        ? `<div class="aviso" style="margin-top:12px">Este é o caderno do ${escapeHtml(cad.cargoDaProva)}: a nota não se compara com as do ${escapeHtml(cad.cargoAluno)}. Use a lista abaixo para ver as disciplinas em comum.</div>`
+        : `<div class="radar-linha">Último com discursiva corrigida em 2023 (em 2026, com mais vagas, deve ser outro)<span class="pct">${r.corteRedacao}</span></div>
+      <div class="radar-linha">Mediana desse grupo em 2023 (meta ESTIMATIVA do app)<span class="pct">${r.mediana}</span></div>
+      <div class="aviso" style="margin-top:12px">${leitura}</div>`}
+      <h4 style="margin:14px 0 6px">Onde você perdeu pontos</h4>
+      ${perdas.map(x => `<div class="radar-linha">${escapeHtml(rot[x.k] || x.k)}<span class="pct">${x.a} de ${x.n}${x.p ? ` · −${x.p}` : ""}</span></div>`).join("")}
+      <div style="font-size:12px;color:var(--muted);margin-top:6px">Cada disciplina tem de 3 a 11 questões aqui: a lista serve para decidir por onde começar, não mede o seu nível na disciplina. Por enquanto, este resultado ainda não entra nas estatísticas nem no plano dirigido; o gabarito comentado está logo abaixo.</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:8px">Referência, não previsão. Uma prova só tem margem de cerca de 3 questões para mais ou para menos (ESTIMATIVA, conta binomial), então 42 e 44 não se distinguem; e em 2023 havia 250 vagas de Agente (em 2026 são 1.200). Fonte: ${escapeHtml(r.fonte)}.</div>
+    </div>`;
+}
+function diasAteProvaTexto() {
+  const ed = editalDoFoco();
+  if (!ed || !ed.dataProva) return "algumas semanas";
+  const dias = Math.ceil((new Date(ed.dataProva + "T12:00:00") - Date.now()) / 86400000);
+  return dias > 1 ? `${dias} dias` : "poucos dias";
+}
+
 function renderProva() {
   if (PROVA && !PROVA.finalizada) { renderProvaRunner(); return; }
   const discs = listaDisciplinas();
+  const cad = cadernoDoFoco();
+  if (pvModelo === "caderno" && !cad) pvModelo = "oficial"; /* trocou para trilha sem caderno */
   const oficial = pvModelo === "oficial" ? montarProvaOficial() : null;
 
   MAIN().innerHTML = topbar("Modo Prova",
@@ -2390,7 +2471,12 @@ function renderProva() {
         aria-checked="${pvModelo === "livre"}" onclick="setProvaModelo('livre')">
         <b>Livre</b><span>Você escolhe quantas questões e de quais disciplinas</span>
       </button>
+      ${cad ? `<button class="pv-modelo-op ${pvModelo === "caderno" ? "ativo" : ""}" role="radio"
+        aria-checked="${pvModelo === "caderno"}" onclick="setProvaModelo('caderno')">
+        <b>${escapeHtml(cad.titulo)}</b><span>A prova real, inteira e na ordem: diagnóstico do seu nível hoje</span>
+      </button>` : ""}
     </div>
+    ${pvModelo === "caderno" && cad ? cadernoSetupHtml(cad) : ""}
     ${pvModelo === "oficial" && !oficial
       ? `<div class="aviso" style="border-left-color:var(--warn)">Escolha uma trilha no Dashboard para montar a prova oficial. Sem trilha, só o modo livre funciona.</div>`
       : ""}
@@ -2420,7 +2506,7 @@ function renderProva() {
     </div>
     <div style="font-size:12px;color:var(--muted);margin-top:2px">Sem marcar disciplina, a prova sai com mistura balanceada entre todas.</div>
     ` : ""}
-    <button class="btn" onclick="iniciarProva()" ${pvModelo === "oficial" && !oficial ? "disabled" : ""}>◈ Iniciar prova${pvModelo === "oficial" && oficial ? ` — ${oficial.questoes.length} itens` : ""}</button>
+    <button class="btn" onclick="iniciarProva()" ${pvModelo === "oficial" && !oficial ? "disabled" : ""}>◈ Iniciar prova${pvModelo === "oficial" && oficial ? ` — ${oficial.questoes.length} itens` : pvModelo === "caderno" && cad ? ` — ${cad.questoes.length} questões, ${Math.round(cad.duracaoSeg / 60)} min` : ""}</button>
     <div class="aviso">
       <b>Regras da prova:</b> o cronômetro não para; você navega livremente e pode marcar questões para revisar;
       <b>não há gabarito nem comentário até você finalizar</b>. ${editalDoFoco()?.descontoPorErro === false
@@ -2449,9 +2535,20 @@ function montarProva(n, filtros) {
 }
 
 async function iniciarProva() {
-  let questoes, duracaoSeg, estrutura = null;
+  let questoes, duracaoSeg, estrutura = null, caderno = null, primeiraCaderno = null;
 
-  if (pvModelo === "oficial") {
+  if (pvModelo === "caderno") {
+    const cad = cadernoDoFoco();
+    if (!cad) { await mostrarAlerta("O caderno diagnóstico só existe na trilha PC-PE."); return; }
+    primeiraCaderno = tentativaAnteriorCaderno(cad);
+    if (primeiraCaderno) {
+      const ok = await mostrarConfirm("Você já fez este caderno. Uma segunda vez mede memória, não nível, e a nota do diagnóstico continua sendo a da primeira. Refazer mesmo assim?", "Caderno já feito");
+      if (!ok) return;
+    }
+    questoes = cad.questoes;
+    duracaoSeg = cad.duracaoSeg;
+    caderno = cad.id;
+  } else if (pvModelo === "oficial") {
     const p = montarProvaOficial();
     if (!p) { await mostrarAlerta("Escolha uma trilha no Dashboard para montar a prova oficial."); return; }
     if (!p.questoes.length) { await mostrarAlerta("Não há questões suficientes no banco para montar esta prova."); return; }
@@ -2482,7 +2579,7 @@ async function iniciarProva() {
     questoes, respostas: {}, marcadas: {}, tempoPorQ: {},
     idx: 0, inicio: Date.now(), fim: Date.now() + duracaoSeg * 1000,
     duracaoSeg, desde: Date.now(), finalizada: false,
-    modelo: pvModelo, estrutura,
+    modelo: pvModelo, estrutura, caderno, primeiraCaderno,
   };
   renderProvaRunner();
   iniciarTimerProva();
@@ -2658,12 +2755,16 @@ function finalizarProva(porTempo) {
   registrarSessao({ data: Date.now(), n: detalhe.length, acertos, erros, brancos, liquida, tempoTotal,
     formato: formatoDaSessao(detalhe.map(d => d.q)) });
 
-  renderProvaResultado({ detalhe, acertos, erros, brancos, liquida, taxa, tempoTotal, porTempo });
+  renderProvaResultado({ detalhe, acertos, erros, brancos, liquida, taxa, tempoTotal, porTempo, caderno: PROVA.caderno, primeiraCaderno: PROVA.primeiraCaderno });
 }
 
 async function renderProvaResultado(r) {
   const { detalhe, acertos, erros, brancos, liquida, taxa, tempoTotal, porTempo } = r;
   const n = detalhe.length;
+  /* Caderno diagnóstico: nota desta tentativa na escala da prova. Se for
+     refação, a tela de configuração já avisou que vale a da 1ª vez. */
+  const cad = r.caderno ? cadernoDoFoco() : null;
+  const cadHtml = cad && cad.id === r.caderno ? cadernoResultadoHtml(cad, notaCaderno(cad, detalhe), detalhe, r.primeiraCaderno) : "";
 
   /* No Modo Prova o usuário responde tudo sem ver comentário, então os
      detalhes destas disciplinas provavelmente ainda não foram carregados —
@@ -2706,6 +2807,7 @@ async function renderProvaResultado(r) {
     `${porTempo ? "⏱ Tempo esgotado — prova entregue automaticamente. " : ""}${semDesconto
       ? "Correção sem desconto: nota = acertos" : "Correção estilo CEBRASPE (1 líquida)"}`) +
   (provaEmCE ? `<div class="aviso" style="margin-bottom:12px">Este caderno saiu com itens Certo/Errado, porque o banco ainda tem pouca múltipla escolha da CEBRASPE. A nota é de treino: não compare com o piso de ${edProva.corte?.total?.acertos ?? ""}/${edProva.corte?.total?.itens ?? ""} da prova A–E.</div>` : "") +
+  cadHtml +
   `<div class="grid cols-4" style="margin-bottom:16px">
     <div class="card stat"><span class="num ok">${acertos}</span><span class="lbl">acertos</span></div>
     <div class="card stat"><span class="num bad">${erros}</span><span class="lbl">${semDesconto ? "erros (não descontam)" : "erros (cada um anula 1 acerto)"}</span></div>

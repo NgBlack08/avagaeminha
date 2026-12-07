@@ -62,7 +62,7 @@ O usuário aprovou as 9 decisões abaixo; o que não estiver completo deve ser c
 ## Pendente (confirmar com o usuário antes)
 1. Migração `profiles.alvo` (jsonb) no Supabase: meta, cargo confirmado e checks no servidor.
 2. Mapeamento de várias disciplinas do banco para uma do edital (Legislação Especial → Penal; Matemática/Informática da PM-BA → RL/Informática).
-3. Simulado diagnóstico com o caderno do Agente 2023 (60 A–E com gabarito definitivo) para calibrar a conversão C/E→ME; Escrivão 2023 guardado para fevereiro.
+3. ~~Simulado diagnóstico com o caderno do Agente 2023~~ FEITO em 07/12/2026 (v7.314, local): modelo "Caderno PC-PE 2023" no Modo Prova. Falta ligar as respostas ao D_d/calibração C/E→ME. Escrivão 2023 guardado para fevereiro.
 4. Checklist da discursiva a partir de `Agente-discursiva-padrao.txt`.
 5. Lote de Legislação de PE (RadarDSO, outra sessão).
 6. Assistente de escolha do alvo; separar escopo (estatísticas globais) por último.

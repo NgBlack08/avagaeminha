@@ -2113,6 +2113,34 @@ const EDITAIS = {
        candidatos sub judice, um a um. Referência, não previsão:
        em 2026 há 1.200 vagas de Agente, contra 250 em 2023. */
     corteRedacao2023: { "Agente": 42, "Escrivão": 37, fonte: "Edital nº 5 da PC-PE 2023, de 1º/4/2024" },
+    /* SIMULADO DIAGNÓSTICO: o caderno real do Agente 2023, na ordem da
+       prova, sem as 7 anuladas (js/data-pcpe2023-caderno-agente.js). Na
+       prova, anulada valeu ponto para todos; somar `anuladas` aos acertos
+       põe a nota do aluno na mesma escala das notas de 2023 (MEDICAO.md,
+       Agente, ampla concorrência, n = 1.348). Comparação com UMA prova e
+       com o corte de outro ano: referência de estudo, nunca previsão. O
+       caderno do Escrivão 2023 fica para fevereiro (plano, Fase 2). */
+    cadernoDiagnostico: {
+      id: "PCPE2023-AGENTE",
+      titulo: "Caderno PC-PE 2023 — Agente",
+      cargoDaProva: "Agente",
+      itensProva: 60,
+      p1Ate: 20,                       /* questões 1 a 20 = P1, 21 a 60 = P2 */
+      anuladas: { p1: 2, p2: 5 },      /* 4, 14 | 25, 35, 40, 47, 54 */
+      duracaoMin: 180,                 /* 240 do turno − 60 reservados à discursiva, como na prova oficial */
+      /* Questões do banco que SÃO deste caderno (mesmo enunciado, texto 1A1-I
+         ou conversão C/E de uma alternativa dele), vindas de outros lotes.
+         Ficam reservadas junto com o caderno, senão o diagnóstico vazava
+         pelo Banco (crítico, 07/12/2026; achadas por n-gramas de 8 palavras
+         + origem PC-PE 2024). TI-243 é da questão 35, anulada: fica no banco. */
+      reservaTambem: ["DA-083", "DA-084", "DA-085", "DC-122", "ES-138", "CT-084", "CT-085",
+        "PT-475", "PT-791", "PT-918", "PT-919", "PT-1056", "PT-1148", "PT-1155", "PT-1156",
+        "PT-1157", "PT-1158", "PT-1159", "PT-1160", "PT-1161", "PT-1167"],
+      referencia: {
+        corteRedacao: 42, mediana: 44, p90: 47, medianaP1: 17, medianaP2: 28,
+        fonte: "PC-PE 2023, Agente, ampla concorrência com discursiva corrigida (Edital nº 5, de 1º/4/2024; material/PC-PE-2023-prova/MEDICAO.md)",
+      },
+    },
     /* Assuntos do banco (vindos da PC-AL) que o conteúdo da PC-PE não cobra.
        Saem da questão do dia (js/alertas-engine.js); continuam no Banco.
        Lista do professor-banca, 05/12/2026, conferida contra o edital PE

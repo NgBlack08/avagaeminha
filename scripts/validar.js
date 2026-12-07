@@ -63,7 +63,7 @@ const CAMPOS_COGNITIVO = ["motivo", "palavraCritica"];
    exceção é estreita de propósito — cobre só os qualificadores que
    transformam "texto" em referência normativa. */
 const PADRAO_EXIGE_TEXTO_APOIO =
-  /\b(primeiro|segundo|terceiro|quarto|quinto|último|penúltimo)\s+par[aá]grafo\b|\b(no|do|ao)\s+texto\b(?!\s+(constitucional|legal|normativo|da lei|da norma))|predomina no texto|período final do texto|início do texto|ao longo do texto/i;
+  /\b(primeiro|segundo|terceiro|quarto|quinto|último|penúltimo)\s+par[aá]grafo\b|\b(no|do|ao)\s+texto\b(?!\s+(constitucional|legal|normativo|da lei|da norma|da CF))|predomina no texto|período final do texto|início do texto|ao longo do texto/i;
 
 /* Limiares dos avisos. Não são leis da natureza — são o ponto em que um
    desequilíbrio deixa de ser ruído e passa a ensinar o reflexo errado. */
@@ -488,6 +488,9 @@ function validar({ quieto = false } = {}) {
          94 de Português inacessíveis à trilha da SESAU e 50 de Ética
          divididos entre as duas. O cargo deve ser a união. */
       for (const trilha of Object.values(EDITAIS)) {
+        /* Caderno reservado (diagnóstico) não entra em trilha nenhuma: só
+           sai pelo Modo Prova, então o cargo dele não precisa cobri-las. */
+        if (q.caderno) break;
         if (!(q.disciplina in trilha.itensPorDisciplina)) continue;
         /* Mesmo isolamento de questaoNaTrilha() em js/engine.js: a trilha
            que declara `concursos` só enxerga essas origens, e essas origens
@@ -1028,6 +1031,7 @@ function validar({ quieto = false } = {}) {
        para a PM-BA, e vice-versa. */
     const naTrilha = new Map();
     for (const q of QUESTOES) {
+      if (q.caderno) continue; /* reservado ao diagnóstico, fora do escopo (questaoReservada) */
       if (!(q.disciplina in itensEdital)) continue;
       if (trilha.concursos ? !trilha.concursos.includes(q.concurso) : exclusivos.has(q.concurso)) continue;
       naTrilha.set(q.disciplina, (naTrilha.get(q.disciplina) || 0) + 1);

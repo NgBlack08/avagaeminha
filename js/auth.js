@@ -133,9 +133,11 @@ function renderAuthScreen(erro) {
 
   /* Prova social HONESTA: números reais computados da própria plataforma
      (nunca métricas inventadas). */
-  const nQ = QUESTOES.length;
-  const nDisc = new Set(QUESTOES.map(q => q.disciplina)).size;
-  const nBlocos = new Set(QUESTOES.filter(q => q.textoApoio).map(q => q.textoApoio)).size;
+  /* Caderno reservado ao diagnóstico fica fora: não está no Banco. */
+  const abertas = QUESTOES.filter(q => !questaoReservada(q));
+  const nQ = abertas.length;
+  const nDisc = new Set(abertas.map(q => q.disciplina)).size;
+  const nBlocos = new Set(abertas.filter(q => q.textoApoio).map(q => q.textoApoio)).size;
   const nPadroes = DNA_BANCA.length;
 
   const fmt = n => n.toLocaleString("pt-BR");

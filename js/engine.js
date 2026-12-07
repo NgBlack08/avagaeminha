@@ -1085,6 +1085,29 @@ function atualizarSRS(qid, acertou, branco) {
 function questaoLiberada(q) {
   return APP_STATE.config.plano === "completo" || FREE_QUESTION_IDS.has(q.id);
 }
+/* CADERNO RESERVADO (diagnóstico PC-PE 2023).
+
+   Questões com `caderno` são a prova real de um ano anterior, guardada
+   para o simulado diagnóstico do Modo Prova. Se aparecessem no Banco, no
+   Simulado, na revisão ou na questão do dia, o aluno chegaria ao
+   diagnóstico já tendo visto parte delas e a nota deixaria de medir o
+   nível. Por isso ficam fora do escopo e de filtrarQuestoes() — inclusive
+   com "ver todo o banco" — e só saem por questoesDoCaderno(). As
+   respostas dadas no caderno continuam no histórico global. */
+let reservaCadernoMemo = null;
+function idsReservadosPorCaderno() {
+  if (!reservaCadernoMemo) {
+    reservaCadernoMemo = new Set(Object.values(EDITAIS)
+      .flatMap(e => (e.cadernoDiagnostico && e.cadernoDiagnostico.reservaTambem) || []));
+  }
+  return reservaCadernoMemo;
+}
+function questaoReservada(q) {
+  return !!q.caderno || idsReservadosPorCaderno().has(q.id);
+}
+function questoesDoCaderno(id) {
+  return QUESTOES.filter(q => q.caderno === id).sort((a, b) => a.ordemCaderno - b.ordemCaderno);
+}
 
 /* ---------------- Escopo da trilha ----------------
    A trilha escolhida (APP_STATE.config.concursoFoco) delimita QUAIS
@@ -1194,7 +1217,7 @@ function escopoAtual() {
     escopoMemo = {
       discs,
       ed,
-      questoes: QUESTOES.filter(q => questaoLiberada(q) && (!ed || questaoNaTrilha(q, ed))),
+      questoes: QUESTOES.filter(q => questaoLiberada(q) && !questaoReservada(q) && (!ed || questaoNaTrilha(q, ed))),
     };
     escopoMemoChave = chave;
   }
@@ -1205,6 +1228,7 @@ function disciplinasDoFoco() {
   return escopoAtual().discs;
 }
 function noEscopo(q) {
+  if (questaoReservada(q)) return false;
   const ed = escopoAtual().ed;
   return !ed || questaoNaTrilha(q, ed);
 }
@@ -1729,6 +1753,73 @@ function montarProvaOficial() {
     duracaoSeg: minutos * 60,
     reservaDiscursivaMin: ed.duracaoMin ? RESERVA_DISCURSIVA_MIN : 0,
   };
+}
+
+/* SIMULADO DIAGNÓSTICO COM CADERNO REAL (EDITAIS.<id>.cadernoDiagnostico).
+
+   A prova oficial acima sorteia itens do banco; o caderno é a prova de um
+   ano anterior, inteira e na ordem, sem as anuladas. O tempo é o da prova
+   oficial (turno menos a reserva da discursiva) proporcional às questões
+   que sobraram. Devolve null fora de trilha com caderno. */
+function cadernoDoFoco() {
+  const ed = editalDoFoco();
+  const cad = ed && ed.cadernoDiagnostico;
+  if (!cad) return null;
+  const questoes = questoesDoCaderno(cad.id);
+  if (!questoes.length) return null;
+  const nAnuladas = cad.anuladas.p1 + cad.anuladas.p2;
+  /* Quem já respondeu, antes, uma questão do banco que é deste caderno
+     chega ao diagnóstico com parte dele vista: a tela avisa. */
+  const vistasAntes = (cad.reservaTambem || []).filter(id => (APP_STATE.respostas[id] || []).length).length;
+  return {
+    ...cad, questoes, nAnuladas, vistasAntes,
+    piso: (ed.corte && ed.corte.total && ed.corte.total.acertos) || 30,
+    cargoAluno: ed.cargoAplicado || null,
+    duracaoSeg: Math.round(cad.duracaoMin * questoes.length / (questoes.length + nAnuladas)) * 60,
+  };
+}
+/* Nota na escala da prova: acertos + anuladas (que valeram ponto para
+   todos em 2023). Branco e erro valem zero (sem desconto). `itens` =
+   [{ q, correta, branco }]. */
+function notaCaderno(cad, itens) {
+  let p1 = 0, p2 = 0, respondidas = 0;
+  for (const d of itens) {
+    if (d.branco) continue;
+    respondidas++;
+    if (!d.correta) continue;
+    if (d.q.ordemCaderno <= cad.p1Ate) p1++; else p2++;
+  }
+  const r = cad.referencia;
+  const nota = p1 + p2 + cad.anuladas.p1 + cad.anuladas.p2;
+  /* As anuladas são um número de 2023 (12% da prova) que pode não se
+     repetir. A projeção espalha a taxa de acerto pelas 60 questões; a
+     faixa usa o MENOR dos dois números, para não prometer o que as
+     anuladas deram de graça (estrategista, 07/12/2026). */
+  const projecao = itens.length ? Math.round((p1 + p2) * cad.itensProva / itens.length) : 0;
+  const base = Math.min(nota, projecao);
+  const faixa = base < (cad.piso || 30) ? "abaixo-piso"
+    : base < r.corteRedacao ? "piso-corte"
+    : base < r.mediana ? "corte-mediana"
+    : "mediana-acima";
+  return {
+    acertos: p1 + p2, respondidas, n: itens.length,
+    p1: p1 + cad.anuladas.p1, p2: p2 + cad.anuladas.p2, nota, projecao, base, faixa,
+  };
+}
+/* Primeira vez que o aluno fez o caderno, lida do histórico global (vale
+   em qualquer aparelho). Só a 1ª tentativa de cada questão conta: a
+   segunda passada mede memória, não nível. null se nunca fez. */
+function tentativaAnteriorCaderno(cad) {
+  const itens = [];
+  let data = Infinity;
+  for (const q of cad.questoes) {
+    const h = (APP_STATE.respostas[q.id] || [])[0];
+    if (!h) continue;
+    itens.push({ q, correta: !!h.correta, branco: !!h.branco });
+    if (h.data < data) data = h.data;
+  }
+  if (!itens.length) return null;
+  return { data, completa: itens.length === cad.questoes.length, ...notaCaderno(cad, itens) };
 }
 
 function analiseRitmo({ reservaDiscursivaMin = RESERVA_DISCURSIVA_MIN } = {}) {
@@ -2453,7 +2544,7 @@ function combinaAlgum(filtro, valores) {
 
 function filtrarQuestoes(f) {
   return QUESTOES.filter(q => {
-    if (!questaoLiberada(q)) return false;
+    if (!questaoLiberada(q) || questaoReservada(q)) return false;
     /* `todoOBanco` é a válvula de escape do Banco de Questões: o escopo da
        trilha esconde ~90% do acervo, e esconder em silêncio é justamente o
        modo de falha que este projeto combate. A tela mostra o escopo ativo
@@ -2603,11 +2694,11 @@ function highlightEnunciado(texto, trecho, titulo) {
    dropdown não ofereça disciplina que não cai na prova do candidato.
    `todoOBanco` acompanha o filtro homônimo de filtrarQuestoes. */
 function listaDisciplinas({ todoOBanco } = {}) {
-  const base = todoOBanco ? QUESTOES.filter(questaoLiberada) : questoesDoEscopo();
+  const base = todoOBanco ? QUESTOES.filter(q => questaoLiberada(q) && !questaoReservada(q)) : questoesDoEscopo();
   return [...new Set(base.map(q => q.disciplina))];
 }
 function listaAssuntos(disciplina, { todoOBanco } = {}) {
-  const base = todoOBanco ? QUESTOES.filter(questaoLiberada) : questoesDoEscopo();
+  const base = todoOBanco ? QUESTOES.filter(q => questaoLiberada(q) && !questaoReservada(q)) : questoesDoEscopo();
   return [...new Set(base.filter(q => combina(disciplina, q.disciplina)).map(q => q.assunto))];
 }
 

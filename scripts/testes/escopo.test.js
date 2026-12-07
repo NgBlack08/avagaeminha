@@ -30,7 +30,11 @@ const escopoNaUnha = app => app.json(`(() => {
      elas ficam fora das demais trilhas. */
   const exclusivos = new Set(Object.values(EDITAIS).flatMap(e => e.concursos || []));
   const origemOk = q => !ed || (ed.concursos ? ed.concursos.includes(q.concurso) : !exclusivos.has(q.concurso));
-  return QUESTOES.filter(q => questaoLiberada(q) && (!discs || discs.has(q.disciplina)) && origemOk(q)).length;
+  /* Caderno reservado ao diagnóstico (q.caderno) e as questões do banco
+     que são o mesmo caderno (cadernoDiagnostico.reservaTambem) nunca
+     entram no escopo. */
+  const reservadas = new Set(Object.values(EDITAIS).flatMap(e => (e.cadernoDiagnostico && e.cadernoDiagnostico.reservaTambem) || []));
+  return QUESTOES.filter(q => questaoLiberada(q) && !q.caderno && !reservadas.has(q.id) && (!discs || discs.has(q.disciplina)) && origemOk(q)).length;
 })()`);
 
 test("o escopo em cache é igual ao filtro refeito na unha", () => {
