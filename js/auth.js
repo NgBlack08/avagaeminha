@@ -150,10 +150,12 @@ function renderAuthScreen(erro) {
   MAIN().innerHTML = `
   <div class="atlas-login">
     <section class="al-painel" aria-labelledby="al-h">
-      <div class="al-marca">Quest<span>Lab</span></div>
-      <h1 id="al-h">Decifre o <u>padrão</u> da banca</h1>
-      <p class="al-lead">Encontre a pista no pergaminho. Depois, julgue outro caso no estilo CEBRASPE e descubra se o seu raciocínio se sustenta. Experimente sem conta.</p>
-      <button type="button" class="al-atalho">Experimentar o desafio ↓</button>
+      <header class="al-intro">
+        <div class="al-marca">Quest<span>Lab</span></div>
+        <h1 id="al-h"><span>Decifre o</span> <span>padrão da banca</span></h1>
+        <p class="al-lead">Marque a evidência. Julgue um item no estilo CEBRASPE, sem conta.</p>
+        <button type="button" class="al-atalho">Experimentar o desafio <span aria-hidden="true">↓</span></button>
+      </header>
       <div class="al-form">
         <section class="auth-card" aria-label="Acesso à plataforma">
           ${erro ? `<div class="resultado bad" style="margin-bottom:12px">${escapeHtml(erro)}</div>` : ""}
@@ -201,30 +203,55 @@ function renderAuthScreen(erro) {
       <p class="al-numeros">${fmt(nQ)} questões no banco · ${fmt(nDisc)} disciplinas · ${fmt(nBlocos)} textos-base · ${fmt(nPadroes)} padrões da banca mapeados</p>
     </section>
     <section class="al-prancha" aria-labelledby="al-desafio">
-      <div class="al-prova">
-        <p class="al-rubrica">Interpretação de texto</p>
-        <h2 id="al-desafio"></h2>
-        <p id="al-instrucao" class="al-instrucao"></p>
-        <div class="al-experimento fechado">
-          <button type="button" class="al-abrir" aria-controls="al-palavras" aria-describedby="al-desafio" aria-expanded="false"><span>Abrir pergaminho</span></button>
-          <div id="al-palavras" class="al-folha" role="group" aria-describedby="al-desafio al-instrucao" hidden></div>
-          <div class="al-lente" aria-hidden="true"><div class="al-vidro"></div><svg class="al-anel" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" pathLength="1"/></svg></div>
+      <div class="al-cenario" aria-hidden="true">
+        <div class="al-efeitos-cenario">
+          <div class="al-reflexo-vela"></div>
+          <div class="al-poeira-vela"></div>
+          <div class="al-chama"></div>
         </div>
-        <div id="al-pista" class="al-resposta" role="status" aria-atomic="true"></div>
-        <section class="al-item" aria-labelledby="al-item-titulo" hidden>
-          <h3 id="al-item-titulo">Julgue o novo item</h3>
-          <blockquote id="al-trecho" class="al-trecho"></blockquote>
+      </div>
+      <div class="al-prova">
+        <p class="al-rubrica">Interpretação de texto · Certo ou errado</p>
+        <h2 id="al-desafio" tabindex="-1"></h2>
+        <div class="al-item-proposto">
+          <span>Item para julgamento</span>
           <p id="al-afirmacao"></p>
-          <div class="al-escolhas" role="group" aria-label="Julgamento do item" aria-describedby="al-trecho al-afirmacao">
-            <button type="button" value="C">Certo</button>
-            <button type="button" value="E">Errado</button>
+        </div>
+        <p id="al-instrucao" class="al-instrucao"></p>
+        <div class="al-mesa">
+          <div class="al-experimento fechado">
+            <button type="button" class="al-abrir" aria-controls="al-palavras" aria-describedby="al-desafio" aria-expanded="false"><span>Abrir pergaminho</span></button>
+            <div id="al-palavras" class="al-folha" role="group" aria-label="Trechos do pergaminho" aria-describedby="al-afirmacao al-instrucao" hidden></div>
+            <div class="al-lente" aria-hidden="true"><div class="al-vidro"></div></div>
           </div>
-          <p class="al-comentario" role="status" aria-atomic="true"></p>
+          <div class="al-reflexo-abertura" aria-hidden="true"></div>
+        </div>
+        <p id="al-selecao" class="sr-only" role="status" aria-atomic="true"></p>
+        <section class="al-item" aria-labelledby="al-item-titulo" hidden>
+          <h3 id="al-item-titulo" tabindex="-1">2. Julgue a afirmação</h3>
+          <p class="al-item-repetido"></p>
+          <p id="al-criterio" class="al-criterio">
+            Marque <strong>Certo</strong> se dá para chegar a essa conclusão pelo texto.
+            Marque <strong>Errado</strong> se o texto contradiz a afirmação ou não dá informação suficiente.
+          </p>
+          <p class="al-resposta">Marque um trecho no pergaminho para liberar as respostas.</p>
+          <div class="al-escolhas" role="group" aria-label="Julgamento do item" aria-describedby="al-afirmacao al-criterio">
+            <button type="button" value="C" disabled><span aria-hidden="true">C</span>Certo</button>
+            <button type="button" value="E" disabled><span aria-hidden="true">E</span>Errado</button>
+          </div>
+          <div class="al-comentario" role="status" aria-atomic="true">
+            <strong class="al-gabarito"></strong>
+            <p class="al-retorno"></p>
+            <p class="al-evidencia-retorno"></p>
+            <p class="al-explicacao"></p>
+          </div>
           <button type="button" class="al-cadastrar" hidden>Criar conta para continuar treinando</button>
         </section>
         <div class="al-legenda">
           <button type="button" class="al-fechar" hidden>Fechar pergaminho</button>
-          <button type="button" class="al-proximo">Outro enigma →</button></div>
+          <button type="button" class="al-proximo">Outro caso →</button>
+          <button type="button" class="al-pausa-cenario">Pausar cenário</button>
+        </div>
       </div>
     </section>
   </div>`;
@@ -241,166 +268,259 @@ function renderAuthScreen(erro) {
   montarPranchaLogin();
 }
 
-/* A lente recorta a mesma página, na mesma posição, ampliada sob o vidro. */
+/* A lente amplia a mesma página sob o vidro. */
 function montarPranchaLogin() {
-  const area = document.querySelector(".al-experimento");
-  const folha = area.querySelector(".al-folha");
-  const enigmas = [
+  const casos = [
     {
-      pergunta: "O relatório permite afirmar que todos os pedidos foram aprovados?",
-      texto: "Após a reunião de sexta-feira, a comissão informou que alguns pedidos de revisão foram aprovados pelo conselho durante a sessão.",
-      alvo: "alguns", dica: "Que palavra indica a quantidade de pedidos aprovados?",
-      leitura: "“Alguns” confirma que houve aprovações. O relatório deixa em aberto se todos os pedidos foram aprovados.",
-      trecho: "Parte das mudas floresceu em agosto.",
-      afirmacao: "O registro permite concluir que houve ao menos uma muda com flores em agosto.",
-      gabarito: "C", comentario: "Se parte das mudas floresceu, pelo menos uma floresceu. É só isso que o item afirma."
+      titulo: "O relatório das 48 horas",
+      afirmacao: "A triagem digital, sozinha, foi responsável pela redução do tempo de atendimento.",
+      trechos: [
+        "No mês anterior à triagem digital, o tempo mediano de atendimento foi de 48 horas. No primeiro mês com a triagem, caiu para 30 horas.",
+        "No mesmo mês, a equipe também passou a contar com dois servidores a mais. O relatório não isolou o efeito de cada mudança.",
+        "A medição adotou o mesmo procedimento nos dois meses e excluiu os pedidos cancelados pelo próprio solicitante."
+      ],
+      evidencia: 1,
+      gabarito: "E",
+      comentario: "A comparação registra uma queda, mas houve duas mudanças ao mesmo tempo. Como o relatório não isolou seus efeitos, não é possível atribuir a redução exclusivamente à triagem."
     },
     {
-      pergunta: "A nota confirma a data da vistoria?",
-      texto: "Em nota publicada nesta manhã, a equipe informou que a vistoria da ponte poderá ocorrer na sexta-feira, durante o turno da tarde.",
-      alvo: "poderá", dica: "Qual verbo indica o grau de certeza sobre a data?",
-      leitura: "“Poderá” apresenta a sexta-feira como uma data possível. A nota ainda deixa a data em aberto.",
-      trecho: "Há chance de geada na serra nesta noite.",
-      afirmacao: "A previsão garante que haverá geada na serra nesta noite.",
-      gabarito: "E", comentario: "“Há chance” admite uma noite com ou sem geada. Ao usar “garante”, o item transforma a possibilidade em certeza."
+      titulo: "A chave do arquivo",
+      afirmacao: "A norma prevê que o registro da solicitação é necessário para o acesso antecipado, ainda que ele não assegure, por si só, a liberação.",
+      trechos: [
+        "Antes da publicação do índice, o acesso ao acervo depende de solicitação registrada e de autorização expressa da chefia.",
+        "Após a publicação, os documentos de consulta pública passam a ser acessíveis sem autorização individual.",
+        "O registro eletrônico permite acompanhar a tramitação, e a resposta da chefia é enviada ao endereço informado no formulário."
+      ],
+      evidencia: 0,
+      gabarito: "C",
+      comentario: "Antes da publicação, a regra exige tanto o registro quanto a autorização. Um pedido registrado pode, portanto, terminar sem acesso se faltar a autorização."
     },
     {
-      pergunta: "Quando a recepção registrou o chamado?",
-      texto: "Segundo o livro de ocorrências, a recepção iniciou o plantão às oito horas e registrou o chamado da oficina após o meio-dia.",
-      alvo: "após", dica: "Qual palavra situa o registro em relação ao meio-dia?",
-      leitura: "“Após” situa o registro em um momento posterior ao meio-dia. A hora exata continua desconhecida.",
-      trecho: "A cortina subiu depois do terceiro sinal.",
-      afirmacao: "Quando a cortina subiu, o terceiro sinal já havia soado.",
-      gabarito: "C", comentario: "“Depois” fixa a ordem dos acontecimentos. Primeiro soou o terceiro sinal. Em seguida, a cortina subiu."
+      titulo: "A contagem de atendimentos",
+      afirmacao: "Mesmo com o aumento no total de atendimentos, o número de pessoas atendidas pode ter permanecido o mesmo.",
+      trechos: [
+        "A central registrou 120 atendimentos em abril e 180 em maio. Ambos os totais incluem apenas atendimentos concluídos.",
+        "O horário da central permaneceu o mesmo nos dois meses. Os atendimentos passaram a poder ser agendados também por telefone.",
+        "Cada atendimento concluído gera um registro próprio. O sistema mantém registros separados mesmo quando uma pessoa retorna."
+      ],
+      evidencia: 2,
+      gabarito: "C",
+      comentario: "Os números contam atendimentos, não pessoas. Os mesmos 60 usuários, atendidos duas vezes em abril e três em maio, produziriam os dois totais informados."
     },
     {
-      pergunta: "A revisão, por si só, garante a aprovação?",
-      texto: "Segundo o parecer da comissão, o conselho exige uma revisão do orçamento para aprovar o projeto de reforma da biblioteca.",
-      alvo: "exige", dica: "Qual verbo torna a revisão obrigatória?",
-      leitura: "“Exige” torna a revisão uma condição para aprovar o projeto. Mesmo revisado, ele ainda pode ser rejeitado.",
-      trecho: "Só embarca no barco quem apresenta um bilhete.",
-      afirmacao: "Pela regra, apresentar um bilhete basta para garantir o embarque.",
-      gabarito: "E", comentario: "Todo passageiro precisa apresentar o bilhete. A regra ainda permite outras exigências para embarcar."
+      titulo: "O intervalo sem imagens",
+      afirmacao: "O parecer permite concluir que ninguém entrou pelo acesso lateral entre as 19 h e as 21 h.",
+      trechos: [
+        "A equipe examinou a gravação do acesso lateral entre as 19 h e as 21 h. Nenhuma entrada foi identificada nos trechos disponíveis.",
+        "Entre 19 h 42 min e 19 h 58 min, uma falha interrompeu a gravação. A equipe não dispunha de outra fonte para esse intervalo.",
+        "A câmera da entrada principal registrou três acessos no mesmo período. O parecer apresenta esses registros em apêndice."
+      ],
+      evidencia: 1,
+      gabarito: "E",
+      comentario: "A conclusão do parecer alcança apenas os trechos gravados. Durante os 16 minutos sem imagem, uma entrada continuou possível."
     },
     {
-      pergunta: "A consulta pública abrange todos os documentos?",
-      texto: "Durante o horário de atendimento, o arquivo libera todos os documentos do acervo para consulta pública, exceto os classificados como sigilosos.",
-      alvo: "exceto", dica: "Qual palavra retira um grupo da regra geral?",
-      leitura: "“Exceto” retira os documentos sigilosos do conjunto liberado para consulta pública.",
-      trecho: "O museu abre todos os dias, salvo às terças-feiras.",
-      afirmacao: "De acordo com esse horário, o museu abre às quartas-feiras.",
-      gabarito: "C", comentario: "“Salvo” exclui apenas as terças-feiras. A quarta-feira continua entre os dias de abertura."
+      titulo: "A melhora no indicador",
+      afirmacao: "A proporção de solicitações concluídas no prazo aumentou, embora o número absoluto de conclusões no prazo tenha diminuído.",
+      trechos: [
+        "Em março, o setor concluiu 96 das 120 solicitações no prazo. Em abril, concluiu no prazo 81 das 90 solicitações.",
+        "O prazo regulamentar e os critérios de contagem foram mantidos nos dois meses. Solicitações em duplicidade ficaram fora da apuração.",
+        "O painel publica os totais mensais ao lado dos percentuais, para permitir a comparação entre períodos com volumes diferentes."
+      ],
+      evidencia: 0,
+      gabarito: "C",
+      comentario: "O total de conclusões no prazo caiu de 96 para 81. Como o volume de solicitações também diminuiu, a proporção subiu de 80% para 90%."
     }
   ];
-  const prancha = area.closest(".al-prancha");
+  const prancha = document.querySelector(".al-prancha");
+  const cenario = prancha.querySelector(".al-cenario");
+  const area = prancha.querySelector(".al-experimento");
+  const reflexoAbertura = prancha.querySelector(".al-reflexo-abertura");
+  const folha = area.querySelector(".al-folha");
   const abrir = area.querySelector(".al-abrir");
   const lente = area.querySelector(".al-lente");
   const vidro = lente.querySelector(".al-vidro");
-  const proximo = prancha.querySelector(".al-proximo");
   const fechar = prancha.querySelector(".al-fechar");
-  const resposta = prancha.querySelector(".al-resposta");
+  const proximo = prancha.querySelector(".al-proximo");
+  const titulo = prancha.querySelector("#al-desafio");
+  const afirmacao = prancha.querySelector("#al-afirmacao");
   const instrucao = prancha.querySelector(".al-instrucao");
-  let indice = Math.floor(Date.now() / 45000) % enigmas.length;
-  let alvo, copia, descoberta, espera, aproximacao;
+  const selecao = prancha.querySelector("#al-selecao");
   const item = prancha.querySelector(".al-item");
-  const trecho = item.querySelector(".al-trecho");
-  const afirmacao = item.querySelector("#al-afirmacao");
+  const tituloJulgamento = item.querySelector("#al-item-titulo");
+  const pista = item.querySelector(".al-resposta");
   const escolhas = item.querySelectorAll(".al-escolhas button");
-  const comentario = item.querySelector(".al-comentario");
+  const gabarito = item.querySelector(".al-gabarito");
+  const retorno = item.querySelector(".al-retorno");
+  const retornoEvidencia = item.querySelector(".al-evidencia-retorno");
+  const explicacao = item.querySelector(".al-explicacao");
   const cadastrar = item.querySelector(".al-cadastrar");
   const reduz = matchMedia("(prefers-reduced-motion: reduce)");
-  const tempoLeitura = 1000;
-  const anel = lente.querySelector(".al-anel circle");
-  let emLeitura, volta, ponteiro;
-  let arraste, ignorarClique = false;
-  function cancelarLeitura() {
-    clearTimeout(espera);
-    emLeitura = null;
-    ponteiro = null;
-    volta?.cancel();
-    lente.classList.remove("lendo");
-  }
-  function ler(palavra, posicao) {
-    ponteiro = posicao;
-    if (emLeitura === palavra || descoberta) return;
-    cancelarLeitura();
-    if (!palavra) return;
-    emLeitura = palavra;
-    ponteiro = posicao;
-    lente.classList.add("lendo");
-    if (!reduz.matches) {
-      volta = anel.animate([{ strokeDashoffset: "1" }, { strokeDashoffset: "0" }], tempoLeitura);
-    }
-    espera = setTimeout(() => {
-      const aindaSobre = !ponteiro || palavra.contains(document.elementFromPoint(ponteiro.x, ponteiro.y));
-      cancelarLeitura();
-      if (aindaSobre && area.isConnected && !document.hidden) escolher(palavra);
-    }, tempoLeitura);
-  }
+  const somAbertura = new Audio("audio/pergaminho-abrir.wav?v=6f4cb0fc");
+  somAbertura.volume = .55;
+  const irJulgamento = document.createElement("button");
+  irJulgamento.type = "button";
+  irJulgamento.className = "al-ir-julgamento";
+  irJulgamento.textContent = "Ir para o julgamento ↓";
+  irJulgamento.onclick = () => {
+    tituloJulgamento.focus({ preventScroll: true });
+    item.scrollIntoView({ block: "start", behavior: "instant" });
+  };
+  const copiaIrJulgamento = document.createElement("div");
+  copiaIrJulgamento.className = irJulgamento.className;
+  copiaIrJulgamento.textContent = irJulgamento.textContent;
+  let indice = 0;
+  let selecionado = -1;
+  let julgado = false;
+  let copia = null;
+
   function preparar() {
-    cancelarLeitura();
-    clearTimeout(aproximacao);
-    descoberta = false;
-    alvo = copia = null;
+    const caso = casos[indice];
+    somAbertura.pause();
+    somAbertura.currentTime = 0;
+    reflexoAbertura.classList.remove("aceso");
+    selecionado = -1;
+    julgado = false;
+    copia = null;
+    titulo.textContent = caso.titulo;
+    afirmacao.textContent = caso.afirmacao;
+    item.querySelector(".al-item-repetido").textContent = caso.afirmacao;
+    instrucao.textContent = "Abra o pergaminho para verificar se dá para chegar a essa conclusão com base no texto.";
     area.classList.add("fechado");
     area.classList.remove("revelado");
-    folha.hidden = true;
-    abrir.hidden = false;
+    item.removeAttribute("data-gabarito");
     abrir.setAttribute("aria-expanded", "false");
-    fechar.hidden = true;
-    resposta.textContent = "";
-    item.hidden = cadastrar.hidden = true;
-    comentario.textContent = "";
-    escolhas.forEach(botao => {
-      botao.removeAttribute("aria-disabled");
-      botao.classList.remove("marcada");
-    });
-    prancha.querySelector("h2").textContent = enigmas[indice].pergunta;
-    instrucao.textContent = "Abra o pergaminho e encontre a palavra que decide a resposta.";
-    lente.style.transform = "";
-    lente.style.left = lente.style.top = "";
+    abrir.hidden = false;
+    fechar.hidden = folha.hidden = item.hidden = cadastrar.hidden = true;
     folha.replaceChildren();
     vidro.replaceChildren();
+    lente.style.translate = "";
+    lente.style.left = lente.style.top = "";
+    pista.hidden = false;
+    selecao.textContent = gabarito.textContent = retorno.textContent = retornoEvidencia.textContent = explicacao.textContent = "";
+    escolhas.forEach(botao => {
+      botao.disabled = true;
+      botao.removeAttribute("aria-disabled");
+      botao.classList.remove("marcada", "gabarito");
+    });
   }
-  function mover(x,y) {
-    const r = lente.offsetWidth / 2;
-    const cx = Math.max(r,Math.min(area.clientWidth-r,x));
-    const cy = Math.max(r,Math.min(area.clientHeight-r,y));
+
+  function mover(x, y) {
+    const raio = lente.offsetWidth / 2;
+    const cx = Math.max(raio, Math.min(area.clientWidth - raio, x));
+    const cy = Math.max(raio, Math.min(area.clientHeight - raio, y));
     lente.style.left = lente.style.top = "0px";
-    lente.style.transform = `translate(${cx-r}px,${cy-r}px)`;
+    lente.style.translate = `${cx - raio}px ${cy - raio}px`;
+    area.style.setProperty("--al-luz-x", cx + "px");
+    area.style.setProperty("--al-luz-y", cy + "px");
     if (!copia) return;
-    const z = 1.3;
-    copia.style.width = folha.offsetWidth+"px";
-    copia.style.transform = `translate(${r+(folha.offsetLeft-cx)*z}px,${r+(folha.offsetTop-cy)*z}px) scale(${z})`;
+    const zoom = 1.3;
+    copia.style.width = folha.offsetWidth + "px";
+    copia.style.transform = `translate(${raio + (folha.offsetLeft - cx) * zoom}px, ${raio + (folha.offsetTop - cy) * zoom}px) scale(${zoom})`;
   }
-  function descobrir() {
-    if (descoberta) return;
-    descoberta = true;
-    area.classList.add("revelado");
-    alvo.classList.add("encontrada");
-    copia.children[Array.from(folha.children).indexOf(alvo)].classList.add("encontrada");
-    const titulo = document.createElement("strong");
-    const enigma = enigmas[indice];
-    titulo.textContent = "Pista encontrada · “" + enigma.alvo + "”";
-    resposta.replaceChildren(titulo, document.createTextNode(enigma.leitura));
-    trecho.textContent = enigma.trecho;
-    afirmacao.textContent = enigma.afirmacao;
-    item.hidden = false;
-    instrucao.textContent = "Aplique a mesma leitura ao item abaixo.";
+
+  function estacionarLupa() {
+    mover(area.clientWidth - lente.offsetWidth - 8, area.clientHeight - lente.offsetWidth / 2 - 15);
   }
+
+  function centroTrecho(trecho) {
+    const caixa = trecho.getBoundingClientRect();
+    const papel = area.getBoundingClientRect();
+    return { x: caixa.left - papel.left + caixa.width / 2, y: caixa.top - papel.top + caixa.height / 2 };
+  }
+
+  function escolher(posicao) {
+    if (julgado || posicao === selecionado) return;
+    selecionado = posicao;
+    const trechos = folha.querySelectorAll(".al-fragmento");
+    const trechosCopia = copia.querySelectorAll(".al-fragmento");
+    trechos.forEach((botao, i) => {
+      const marcado = i === posicao;
+      botao.setAttribute("aria-pressed", String(marcado));
+      trechosCopia[i].classList.toggle("marcada", marcado);
+    });
+    trechos[posicao].after(irJulgamento);
+    trechosCopia[posicao].after(copiaIrJulgamento);
+    escolhas.forEach(botao => { botao.disabled = false; });
+    pista.hidden = true;
+    selecao.textContent = `Trecho ${posicao + 1} marcado. Você pode trocar de trecho ou ir para o julgamento.`;
+    irJulgamento.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "instant" });
+  }
+
+  function criarTrecho(texto, posicao, interativo) {
+    const trecho = document.createElement(interativo ? "button" : "div");
+    const numero = document.createElement("span");
+    numero.className = "al-fragmento-numero";
+    numero.setAttribute("aria-hidden", "true");
+    numero.textContent = String(posicao + 1).padStart(2, "0");
+    const conteudo = document.createElement("span");
+    conteudo.textContent = texto;
+    trecho.className = "al-fragmento";
+    trecho.append(numero, conteudo);
+    if (interativo) {
+      trecho.type = "button";
+      trecho.setAttribute("aria-label", `Trecho ${posicao + 1}. ${texto}`);
+      trecho.setAttribute("aria-pressed", "false");
+      trecho.onclick = () => escolher(posicao);
+    }
+    return trecho;
+  }
+
+  function desenrolar(e) {
+    if (!folha.hidden) return;
+    somAbertura.play().catch(() => {});
+    if (!reduz.matches && !prancha.classList.contains("al-cenario-pausado")) {
+      reflexoAbertura.classList.add("aceso");
+    }
+    const caso = casos[indice];
+    copia = document.createElement("div");
+    copia.className = "al-folha";
+    caso.trechos.forEach((texto, posicao) => {
+      folha.append(criarTrecho(texto, posicao, true));
+      copia.append(criarTrecho(texto, posicao, false));
+    });
+    vidro.append(copia);
+    area.classList.remove("fechado");
+    abrir.setAttribute("aria-expanded", "true");
+    abrir.hidden = true;
+    folha.hidden = fechar.hidden = item.hidden = false;
+    instrucao.textContent = "1. Marque o trecho que mais ajuda a decidir se a afirmação é certa ou errada.";
+    estacionarLupa();
+    if (e.detail === 0) folha.firstElementChild.focus();
+  }
+
   escolhas.forEach(botao => {
     botao.onclick = () => {
-      if (item.hidden || !cadastrar.hidden) return;
-      const enigma = enigmas[indice];
-      const gabarito = enigma.gabarito === "C" ? "Certo" : "Errado";
-      const titulo = document.createElement("strong");
-      titulo.textContent = botao.value === enigma.gabarito
-        ? "Você acertou. " + gabarito + ". "
-        : "Você marcou " + botao.textContent + ". Gabarito: " + gabarito + ". ";
-      comentario.replaceChildren(titulo, document.createTextNode(enigma.comentario));
+      if (julgado || selecionado < 0) return;
+      julgado = true;
+      const caso = casos[indice];
+      const acertou = botao.value === caso.gabarito;
+      irJulgamento.remove();
+      copiaIrJulgamento.remove();
+      const trechos = folha.querySelectorAll(".al-fragmento");
+      const evidencia = trechos[caso.evidencia];
+      const { x, y } = centroTrecho(evidencia);
+      area.style.setProperty("--al-pista-x", x + "px");
+      area.style.setProperty("--al-pista-y", y + "px");
+      area.classList.add("revelado");
+      instrucao.textContent = "O trecho decisivo está destacado no documento.";
+      evidencia.classList.add("encontrada");
+      copia.querySelectorAll(".al-fragmento")[caso.evidencia].classList.add("encontrada");
+      trechos.forEach(trecho => trecho.setAttribute("aria-disabled", "true"));
+      escolhas.forEach(opcao => {
+        opcao.setAttribute("aria-disabled", "true");
+        opcao.classList.toggle("gabarito", opcao.value === caso.gabarito);
+      });
       botao.classList.add("marcada");
-      escolhas.forEach(opcao => opcao.setAttribute("aria-disabled", "true"));
+      item.dataset.gabarito = caso.gabarito;
+      gabarito.textContent = caso.gabarito === "C" ? "Gabarito: certo" : "Gabarito: errado";
+      retorno.textContent = acertou ? "Você acertou o julgamento." : `Você marcou ${botao.value === "C" ? "Certo" : "Errado"} e errou o julgamento.`;
+      retornoEvidencia.textContent = selecionado === caso.evidencia
+        ? `Você identificou o trecho decisivo, o trecho ${caso.evidencia + 1}.`
+        : `Você marcou o trecho ${selecionado + 1}. O decisivo era o trecho ${caso.evidencia + 1}.`;
+      explicacao.textContent = caso.comentario;
       cadastrar.hidden = false;
+      estacionarLupa();
     };
   });
   cadastrar.onclick = () => {
@@ -409,135 +529,57 @@ function montarPranchaLogin() {
     (Array.from(form.querySelectorAll("input[required]")).find(campo => !campo.validity.valid)
       || document.getElementById("auth-email")).focus();
   };
-  function escolher(palavra) {
-    if (palavra === alvo) descobrir();
-    else if (!descoberta) resposta.textContent = enigmas[indice].dica;
+
+  function centralizarCenario() {
+    cenario.style.removeProperty("--al-cenario-x");
+    cenario.style.removeProperty("--al-cenario-y");
   }
-  function desenrolar(teclado) {
-    if (!folha.hidden) return;
-    area.classList.remove("fechado");
-    abrir.setAttribute("aria-expanded","true");
-    abrir.hidden = true;
-    fechar.hidden = false;
-    folha.hidden = false;
-    instrucao.textContent = "Deslize a lupa e pare por 1 segundo sobre a palavra. Toque para fixar a lupa ou use as setas e Enter. A leitura leva o mesmo tempo.";
-    enigmas[indice].texto.split(" ").forEach((termo,i) => {
-      if(i) folha.append(" ");
-      const btn=document.createElement("button");
-      btn.type="button"; btn.textContent=termo; btn.tabIndex=i===0?0:-1;
-      if(termo.replace(/[.,]/g,"")===enigmas[indice].alvo) alvo=btn;
-      folha.append(btn);
-    });
-    copia=document.createElement("p");
-    copia.className="al-folha";
-    for(const palavra of folha.children) {
-      if(copia.children.length) copia.append(" ");
-      const span=document.createElement("span"); span.textContent=palavra.textContent; copia.append(span);
-    }
-    vidro.replaceChildren(copia);
-    estacionarLupa();
-    if(teclado) folha.firstElementChild.focus();
-  }
-  abrir.onclick=e=>desenrolar(e.detail===0);
-  document.querySelector(".al-atalho").onclick = () => {
-    (folha.hidden ? abrir : folha.querySelector('[tabindex="0"]')).focus();
+  const pausaCenario = prancha.querySelector(".al-pausa-cenario");
+  pausaCenario.onclick = () => {
+    const pausado = prancha.classList.toggle("al-cenario-pausado");
+    pausaCenario.textContent = pausado ? "Retomar cenário" : "Pausar cenário";
+    if (pausado) centralizarCenario();
   };
-  function focalizarPalavra(palavra) {
-    const p = palavra.getBoundingClientRect(), a = area.getBoundingClientRect();
-    mover(p.left-a.left+p.width/2,p.top-a.top+p.height/2);
-  }
-  function estacionarLupa() {
-    mover(area.clientWidth - lente.offsetWidth, area.clientHeight - lente.offsetWidth / 2 - 8);
-  }
-  function seguir(e) {
-    const caixa=area.getBoundingClientRect();
-    const x=e.clientX-caixa.left-area.clientLeft,y=e.clientY-caixa.top-area.clientTop;
-    clearTimeout(aproximacao);
-    if(folha.hidden && abrir.matches(":hover")) aproximacao=setTimeout(()=>desenrolar(false),320);
-    const elemento = document.elementFromPoint(e.clientX, e.clientY);
-    const palavra = folha.contains(elemento) ? elemento.closest("button") : null;
-    if (!reduz.matches || e.pointerType !== "mouse") mover(x,y);
-    else if (palavra && palavra !== emLeitura) focalizarPalavra(palavra);
-    ler(palavra, {x:e.clientX, y:e.clientY});
-  }
-  area.onpointerdown=e=>{
-    if (e.pointerType === "mouse") { ignorarClique = false; return; }
-    if (folha.hidden || !e.isPrimary || arraste) return;
-    ignorarClique = false;
-    arraste = { id:e.pointerId, x:e.clientX, y:e.clientY };
-    area.setPointerCapture(e.pointerId);
-    seguir(e);
-  };
-  area.onpointermove=e=>{
-    if (e.pointerType === "mouse") { seguir(e); return; }
-    if (arraste?.id !== e.pointerId) return;
-    if (Math.hypot(e.clientX-arraste.x, e.clientY-arraste.y) > 6) ignorarClique = true;
-    seguir(e);
-  };
-  area.onpointerup=e=>{
-    if (arraste?.id !== e.pointerId) return;
-    seguir(e);
-    arraste = null;
-    area.releasePointerCapture(e.pointerId);
-  };
-  area.onpointercancel=area.onlostpointercapture=e=>{
-    if (arraste?.id !== e.pointerId) return;
-    arraste = null;
-    ignorarClique = true;
-    cancelarLeitura();
-  };
-  area.onpointerleave=e=>{if(e.pointerType==="mouse") cancelarLeitura();clearTimeout(aproximacao);};
-  folha.onclick=e=>{
-    if (ignorarClique && e.detail !== 0) return;
-    if(e.target.tagName!=="BUTTON") return;
-    focalizarPalavra(e.target);
-    ler(e.target, e.detail ? {x:e.clientX, y:e.clientY} : null);
-  };
-  folha.addEventListener("focusout", cancelarLeitura);
-  folha.addEventListener("focusin", e=>{
-    if(e.target.tagName!=="BUTTON")return;
-    const anterior=folha.querySelector('[tabindex="0"]');
-    if(anterior) anterior.tabIndex=-1;
-    e.target.tabIndex=0;
-    focalizarPalavra(e.target);
+  prancha.addEventListener("pointermove", e => {
+    if (reduz.matches || prancha.classList.contains("al-cenario-pausado") ||
+      (e.pointerType !== "mouse" && !e.buttons)) return;
+    const caixa = prancha.getBoundingClientRect();
+    const x = (e.clientX - caixa.left) / caixa.width - .5;
+    const y = (e.clientY - caixa.top) / caixa.height - .5;
+    cenario.style.setProperty("--al-cenario-x", Math.max(-10, Math.min(10, x * -20)) + "px");
+    cenario.style.setProperty("--al-cenario-y", Math.max(-8, Math.min(8, y * -16)) + "px");
+  }, { passive: true });
+  prancha.addEventListener("pointerleave", centralizarCenario);
+  prancha.addEventListener("pointercancel", centralizarCenario);
+  prancha.addEventListener("pointerup", e => {
+    if (e.pointerType !== "mouse") centralizarCenario();
   });
-  folha.onkeydown=e=>{
-    const ir={"ArrowRight":"nextElementSibling","ArrowLeft":"previousElementSibling"}[e.key];
-    if(ir){e.preventDefault();e.target[ir]?.focus();}
+  area.addEventListener("pointermove", e => {
+    if (julgado || reduz.matches) return;
+    const caixa = area.getBoundingClientRect();
+    mover(e.clientX - caixa.left, e.clientY - caixa.top);
+  }, { passive: true });
+  area.addEventListener("pointerleave", () => {
+    if (copia && !julgado) estacionarLupa();
+  });
+  folha.addEventListener("focusin", e => {
+    if (julgado || !e.target.matches(".al-fragmento:focus-visible")) return;
+    const { x, y } = centroTrecho(e.target);
+    mover(x, y);
+  });
+  abrir.onclick = desenrolar;
+  document.querySelector(".al-atalho").onclick = () => titulo.focus();
+  fechar.onclick = () => { preparar(); abrir.focus(); };
+  prancha.onkeydown = e => { if (e.key === "Escape" && !folha.hidden) fechar.click(); };
+  proximo.onclick = () => {
+    indice = (indice + 1) % casos.length;
+    preparar();
+    titulo.focus();
   };
-  folha.setAttribute("aria-label","Palavras do pergaminho");
-  fechar.onclick=()=>{preparar();abrir.focus();};
-  prancha.onkeydown=e=>{if(e.key==="Escape" && !folha.hidden) fechar.click();};
-  proximo.onclick=()=>{indice=(indice+1)%enigmas.length;preparar();abrir.focus();};
   preparar();
-  const ocultar = () => {
-    if (document.hidden) { cancelarLeitura(); clearTimeout(aproximacao); }
-  };
-  const interromperFora = e => {
-    if (!area.contains(e.target)) cancelarLeitura();
-  };
-  document.addEventListener("pointerdown", interromperFora, true);
-  window.addEventListener("blur", cancelarLeitura);
-  document.addEventListener("visibilitychange", ocultar);
-  const relogio=setInterval(()=>{
-    if(!area.isConnected){
-      clearInterval(relogio); cancelarLeitura(); tamanho.disconnect();
-      document.removeEventListener("pointerdown", interromperFora, true);
-      window.removeEventListener("blur", cancelarLeitura);
-      document.removeEventListener("visibilitychange", ocultar);
-      return;
-    }
-    if(folha.hidden && !document.hidden && !prancha.matches(":hover, :focus-within")){
-      indice=(indice+1)%enigmas.length;preparar();
-    }
-  },45000);
-  const tamanho=new ResizeObserver(()=>{
-    if (!copia) return;
-    if (emLeitura && !ponteiro) focalizarPalavra(emLeitura);
-    else {
-      cancelarLeitura();
-      estacionarLupa();
-    }
+  const tamanho = new ResizeObserver(() => {
+    if (!area.isConnected) tamanho.disconnect();
+    else if (copia) estacionarLupa();
   });
   tamanho.observe(area);
 }
