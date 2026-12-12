@@ -63,16 +63,61 @@ const EVENTO_ROTULOS = {
     ajuda: "Exceção que chegou ao window.onerror." },
   storage_cheio: { titulo: "Navegador recusou gravar", cls: "bad",
     ajuda: "localStorage sem espaço. A fila offline depende dele: sem gravar, resposta feita sem rede não sobrevive a fechar a aba." },
+  leitura_no_teto: { titulo: "Leitura cortada no teto", cls: "bad",
+    ajuda: "A leitura da nuvem parou no limite de linhas e o aluno ficou com dados incompletos. Uso normal não chega lá: é sinal de defeito." },
+};
+
+/* Eventos de motivação chegam pela mesma RPC, mas são uso, não defeito.
+   Contados como falha, esconderiam as falhas de verdade. Tipo que não está
+   aqui continua no card de falhas: na dúvida, é melhor aparecer lá. */
+const EVENTO_MOTIVACAO = {
+  alerta_exibido: { titulo: "Alerta exibido", ajuda: "O aluno viu um alerta de motivação." },
+  alerta_acao: { titulo: "Ação em alerta", ajuda: "O aluno tocou em uma das saídas do alerta." },
+  questao_dia_feita: { titulo: "Questão do dia feita", ajuda: "O aluno respondeu à questão do dia." },
+  prova_desfecho: { titulo: "Desfecho da prova informado", ajuda: "O aluno respondeu se fez ou não a prova." },
 };
 
 function eventosClienteHtml(lista) {
+  const ehMotivacao = e => Object.hasOwn(EVENTO_MOTIVACAO, e.tipo);
+  return falhasClienteHtml(lista.filter(e => !ehMotivacao(e))) +
+    motivacaoClienteHtml(lista.filter(ehMotivacao));
+}
+
+/* Sem a coluna de exemplo: o detalhe é só código interno ("A|meta"). */
+function motivacaoClienteHtml(lista) {
+  if (!lista.length) return "";
+  return `<div class="card" style="margin-bottom:16px">
+    <h3>📣 Uso dos alertas e da questão do dia</h3>
+    <div style="font-size:12px;color:var(--muted);margin-bottom:10px">
+      Últimos 7 dias. É uso do app, não falha.
+    </div>
+    <div class="chart-scroll">
+    <table class="ranking-tab">
+      <thead><tr><th>Evento</th><th>Ocorr.</th><th>Alunos</th><th>Última</th></tr></thead>
+      <tbody>
+        ${lista.map(e => {
+          const r = EVENTO_MOTIVACAO[e.tipo];
+          return `<tr>
+            <td class="rk-nome"><span class="tag">${escapeHtml(r.titulo)}</span>
+              <div style="font-size:11.5px;color:var(--muted);white-space:normal;max-width:280px;margin-top:4px">${escapeHtml(r.ajuda)}</div></td>
+            <td>${e.ocorrencias}</td>
+            <td>${e.usuarios}</td>
+            <td style="white-space:nowrap">${new Date(e.ultima).toLocaleString("pt-BR")}</td>
+          </tr>`;
+        }).join("")}
+      </tbody>
+    </table></div>
+  </div>`;
+}
+
+function falhasClienteHtml(lista) {
   if (!lista.length) {
     return `<div class="card" style="margin-bottom:16px">
       <h3>🩺 Falhas reportadas pelos alunos</h3>
       <div style="font-size:13px;color:var(--muted)">
         Nenhuma falha nos últimos 7 dias. Cobre perda de resposta no envio,
-        leitura do estado, erro de tela e storage cheio — os quatro caminhos
-        por onde dado do aluno some em silêncio.
+        leitura do estado, leitura cortada no teto, erro de tela e storage
+        cheio — os caminhos por onde dado do aluno some em silêncio.
       </div>
     </div>`;
   }

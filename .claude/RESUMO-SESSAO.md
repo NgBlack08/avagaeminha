@@ -14,7 +14,7 @@ A prova SESAU-AL (Fisioterapia) já passou (01/11).
 - Código: `apagarSimulados`, `patenteAtual` (−1 posto a cada 7 dias completos sem responder, +1 por dia com resposta, vale desde 13/12/2026, XP intacto), `registrarConquistas` (grava em `profiles.conquistas`), conquistas com contagem global. Fila: item mesclado ganha id novo; item retirado não é enviado.
 - Migrações aplicadas em 12/12, nesta ordem: `20261212_conquistas_permanentes`, `20261212_profiles_colunas_protegidas` (fecha a falha em que aluno gravava `is_admin`/`plano`; testada como aluno comum), `20261212_eventos_tipo_check`.
 - **Coluna nova em `profiles` que o navegador grave precisa de `grant update (coluna) ... to authenticated`** na própria migração; sem isso a fila do aluno trava.
-- Pendente: o card "Falhas reportadas" do admin vai misturar eventos de motivação com falhas (admin.js sem rótulo para os tipos novos).
+- v7.317: painel admin separa eventos de motivação (card próprio) das falhas; `leitura_no_teto` com rótulo. Tipo novo de evento = CHECK + função + rótulo em admin.js (`admin-eventos.test.js` confere os três).
 - Três agentes aplicados. Fora do escopo: `gestao-branco` e XP do branco premiam o branco também em prova A–E sem desconto (professor).
 
 **No ar: v7.314 (`7ab211e`, publicada em 07/12/2026 com OK do usuário; sem migração; site = 7.314 e caderno no dados-base verificados por curl; API de Actions sem cota na hora) — caderno diagnóstico PC-PE 2023 (Agente).**
