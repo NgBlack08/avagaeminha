@@ -30,7 +30,7 @@ test("offline: responder enfileira e não envia nada", async () => {
   app.chamar("registrarResposta", qid, gabarito, 4200, 2);
   await app.timers.rodar();
 
-  assert.equal(pendentes(app), 2, "uma resposta + um registro de SRS");
+  assert.equal(pendentes(app), 3, "resposta + SRS + conquista Primeiro Passo (perfil)");
   assert.equal(app.supa.chamadas.length, 0, "nada foi para a rede");
 });
 
@@ -241,17 +241,18 @@ test("outro usuário não drena a fila alheia", async () => {
   assert.ok(app.chamar("filaPendentes", "ana").length > 0, "a fila da Ana segue intacta");
 });
 
-test("zerar o progresso descarta a fila", async () => {
+test("apagar simulados tira da fila só o simulado", async () => {
   const { app, qid, gabarito } = appLogado({ online: false });
   app.chamar("registrarResposta", qid, gabarito, 4000, 2);
+  app.chamar("registrarSessao", { data: Date.now(), n: 10, acertos: 7, erros: 2, brancos: 1, liquida: 5, tempoTotal: 600 });
   await app.timers.rodar();
-  assert.ok(pendentes(app) > 0);
 
-  app.chamar("resetarDados");
+  assert.equal(await app.chamar("apagarSimulados"), true);
 
-  /* Sem isso a fila drenaria depois do DELETE e ressuscitaria justamente
-     o progresso que o usuário mandou apagar. */
-  assert.equal(pendentes(app), 0);
+  /* O simulado na fila ressuscitaria depois do DELETE; a resposta é
+     progresso e não pode ser tocada. */
+  assert.ok(!fila(app).some(i => i.tipo === "sessao"));
+  assert.ok(fila(app).some(i => i.tipo === "resposta"));
 });
 
 test("a sessão de simulado também entra na fila", async () => {
@@ -271,7 +272,7 @@ test("statusFila separa respostas de registros internos", async () => {
   await app.timers.rodar();
 
   const st = app.json("statusFila()");
-  assert.equal(st.pendentes, 2, "conta tudo, para controlar o envio");
+  assert.equal(st.pendentes, 3, "conta tudo, para controlar o envio");
   assert.equal(st.respostas, 1, "mostra só o que o aluno reconhece como trabalho dele");
   assert.equal(st.online, false);
 });
@@ -356,18 +357,17 @@ test("configuração pendente reaparece após recarga offline", async () => {
   assert.equal(app.get("APP_STATE.config.metaDiaria"), 40);
 });
 
-test("zerar o progresso não descarta configuração pendente", async () => {
+test("apagar simulados não descarta configuração pendente", async () => {
   const { app } = appLogado({ online: false });
   app.chamar("definirMetaDiaria", 40);
   const q = app.json("QUESTOES[0]");
   app.chamar("registrarResposta", q.id, q.gabarito, 4000, 2);
   await app.timers.rodar();
 
-  app.chamar("resetarDados");
+  await app.chamar("apagarSimulados");
 
-  /* Apagar o progresso é uma coisa; a preferência do aluno é outra. */
   assert.ok(fila(app).some(i => i.tipo === "perfil"), "configuração preservada");
-  assert.ok(!fila(app).some(i => i.tipo === "resposta"), "progresso descartado");
+  assert.ok(fila(app).some(i => i.tipo === "resposta"), "resposta preservada");
 });
 
 test("configuração não conta como resposta no aviso ao aluno", async () => {

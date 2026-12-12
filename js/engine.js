@@ -77,7 +77,7 @@ function estadoInicial() {
     config: {
       tema: "dark", concursoFoco: null, cargoFoco: "Escrivão", isAdmin: false,
       plano: "gratuito", onboardingVisitas: {}, metaTaxa: 0.75,
-      metaDiaria: null, dataProva: null,
+      metaDiaria: null, dataProva: null, conquistas: {},
     },
   };
 }
@@ -209,6 +209,7 @@ const FILA_ERROS_PERMANENTES = new Set(["23505", "23503", "23502", "23514", "22P
 
 let filaTimer = null;
 let filaEmVoo = false;
+let fimDoVoo = Promise.resolve(); /* resolve quando o envio em andamento termina */
 let filaFalhasSeguidas = 0;
 
 function novoId() {
@@ -256,6 +257,7 @@ function enfileirar(tipo, payload) {
   if (tipo === "srs") {
     const i = fila.findIndex(x => x.tipo === "srs" && x.userId === CURRENT_USER.id && x.payload.qid === payload.qid);
     if (i >= 0) {
+      fila[i].id = novoId(); /* ver o comentário do perfil, abaixo */
       fila[i].payload = payload;
       fila[i].tentativas = 0;
       gravarFila(fila);
@@ -266,10 +268,14 @@ function enfileirar(tipo, payload) {
   /* Perfil colapsa MESCLANDO, não substituindo: cada chamada mexe em
      colunas diferentes (tema aqui, meta ali), e substituir perderia o que
      ainda não subiu. Trocar de trilha cinco vezes deixa um item, não
-     cinco — só o estado final importa. */
+     cinco — só o estado final importa.
+     O id muda a cada mescla: se a versão anterior estiver em voo, o fim do
+     envio remove pelo id ANTIGO e o que acabou de entrar continua na fila.
+     Com o mesmo id, a alteração nova era descartada sem ser enviada. */
   if (tipo === "perfil") {
     const i = fila.findIndex(x => x.tipo === "perfil" && x.userId === CURRENT_USER.id);
     if (i >= 0) {
+      fila[i].id = novoId();
       fila[i].payload.campos = { ...fila[i].payload.campos, ...payload.campos };
       fila[i].tentativas = 0;
       gravarFila(fila);
@@ -351,9 +357,13 @@ async function flushFila() {
   if (!meus.length) { filaFalhasSeguidas = 0; notificarStatusFila(); return; }
 
   filaEmVoo = true;
+  let encerrarVoo;
+  fimDoVoo = new Promise(r => { encerrarVoo = r; });
   let travou = false;
   try {
     for (const item of meus) {
+      /* Saiu da fila (ou foi mesclado) depois da fotografia: não enviar. */
+      if (!lerFila().some(x => x.id === item.id)) continue;
       const r = await enviarItemDaFila(item);
       if (r === "ok" || r === "descartar") {
         removerDaFila(item.id);
@@ -375,6 +385,7 @@ async function flushFila() {
     }
   } finally {
     filaEmVoo = false;
+    encerrarVoo();
   }
 
   if (travou) { filaFalhasSeguidas++; agendarFlush(); }
@@ -446,6 +457,7 @@ const PERFIL_COLUNA_PARA_CONFIG = {
   meta_diaria: "metaDiaria",
   data_prova: "dataProva",
   onboarding_visitas: "onboardingVisitas",
+  conquistas: "conquistas",
 };
 
 /* Reaplica sobre o APP_STATE recém-carregado o que ainda não subiu,
@@ -478,7 +490,9 @@ function reaplicarPendentes(userId) {
          a alteração. */
       for (const [coluna, valor] of Object.entries(p.campos || {})) {
         const chave = PERFIL_COLUNA_PARA_CONFIG[coluna];
-        if (chave) APP_STATE.config[chave] = valor;
+        /* Conquista só se acumula: o que está na fila soma, não substitui. */
+        if (chave === "conquistas") APP_STATE.config.conquistas = { ...valor, ...APP_STATE.config.conquistas };
+        else if (chave) APP_STATE.config[chave] = valor;
       }
     }
   }
@@ -797,6 +811,7 @@ async function carregarEstadoNuvem(user) {
       metaTaxa: perfil?.meta_taxa ?? 0.75,
       metaDiaria: perfil?.meta_diaria ?? null,
       dataProva: perfil?.data_prova || null,
+      conquistas: perfil?.conquistas || {},
     };
   }
 
@@ -816,6 +831,7 @@ async function carregarEstadoNuvem(user) {
     ESTADO_DESATUALIZADO = null;
     /* Só grava a cópia quando a leitura veio inteira — cache montado a
        partir de leitura parcial congelaria o buraco. */
+    registrarConquistas();
     salvarCacheNuvem(user.id);
   }
   notificarSincronizacao();
@@ -1005,6 +1021,8 @@ function registrarResposta(qid, resposta, tempoMs, confianca) {
   atualizarSRS(qid, branco ? false : correta, branco);
   if (MODO === "cloud" && CURRENT_USER) persistirRespostaNuvem(registro);
   else saveLocalState();
+  /* A cada resposta: quem atinge 90% agora e erra a próxima já conquistou. */
+  registrarConquistas();
   return { correta, gabarito: q.gabarito };
 }
 
@@ -1028,6 +1046,7 @@ function persistirRespostaNuvem(registro) {
 /* Registra o resumo de um simulado concluído (Módulo 7 + 8). */
 function registrarSessao(sessao) {
   APP_STATE.sessoes.push(sessao);
+  registrarConquistas();
   if (MODO === "cloud" && CURRENT_USER) {
     enfileirar("sessao", {
       user_id: CURRENT_USER.id, n: sessao.n, acertos: sessao.acertos, erros: sessao.erros,
@@ -2702,37 +2721,63 @@ function listaAssuntos(disciplina, { todoOBanco } = {}) {
   return [...new Set(base.filter(q => combina(disciplina, q.disciplina)).map(q => q.assunto))];
 }
 
-function resetarDados() {
-  if (typeof limparPercursosAtlas === "function") limparPercursosAtlas();
-  APP_STATE.respostas = {}; APP_STATE.srs = {}; APP_STATE.sessoes = [];
+/* Apaga SÓ o histórico de simulados (decisão do usuário, 12/12/2026).
+
+   Antes o botão "Zerar meu histórico" apagava também as respostas e as
+   revisões. Patente, conquistas, sequência e todo o Perfil são calculados a
+   partir das respostas: o botão levava tudo junto, sem volta, porque o plano
+   do Supabase não tem backup. Respostas e SRS não são apagados por nenhum
+   botão; não reintroduzir sem nova decisão.
+
+   O servidor vem primeiro: se o DELETE falhar, nada muda na tela e o aluno
+   é avisado — antes a falha só ia para o console e os dados "voltavam" no
+   F5. Devolve true quando apagou.
+
+   Ordem, e o motivo de cada passo:
+     1) estado desatualizado recusa: a lista de conquistas pode estar velha;
+     2) simulados ainda na fila saem dela e o envio em andamento termina,
+        senão um deles subiria depois do DELETE e ressuscitaria;
+     3) as conquistas são CONFIRMADAS no servidor antes do DELETE: as que
+        dependem de simulado não poderiam ser recalculadas depois. */
+async function apagarSimulados() {
+  if (MODO === "cloud" && ESTADO_DESATUALIZADO) return false;
+  registrarConquistas();
   if (MODO === "cloud" && CURRENT_USER) {
-    /* Descarta o que ainda não subiu: sem isso, a fila drenaria depois
-       do DELETE e ressuscitaria justamente o progresso que o usuário
-       acabou de mandar apagar. A cópia local vai junto, pelo mesmo
-       motivo: uma leitura que falhasse em seguida restauraria da cópia
-       o histórico recém-apagado. */
-    gravarFila(lerFila().filter(i =>
-      i.userId !== CURRENT_USER.id || i.tipo === "perfil"));
-    salvarCacheNuvem(CURRENT_USER.id);
+    const userId = CURRENT_USER.id;
+    const doSimulado = i => i.userId === userId && i.tipo === "sessao";
+    const tirados = lerFila().filter(doSimulado);
+    gravarFila(lerFila().filter(i => !doSimulado(i)));
+    const conquistas = APP_STATE.config.conquistas || {};
+    let erro = null;
+    try {
+      await fimDoVoo;
+      ({ error: erro } = await supa.from("profiles").update({ conquistas }).eq("id", userId));
+      if (!erro) ({ error: erro } = await supa.from("sessoes").delete().eq("user_id", userId));
+    } catch (e) { erro = e; }
+    if (erro) {
+      console.error("Erro ao apagar os simulados na nuvem:", erro);
+      /* O que já tinha subido no voo sai de novo com o mesmo client_id:
+         o servidor ignora a duplicata. */
+      gravarFila([...lerFila(), ...tirados]);
+      agendarFlush(0);
+      return false;
+    }
+    if (CURRENT_USER?.id !== userId) return true; /* trocou de conta no meio */
+    APP_STATE.sessoes = [];
+    salvarCacheNuvem(userId);
     notificarStatusFila();
-    Promise.all([
-      supa.from("respostas").delete().eq("user_id", CURRENT_USER.id),
-      supa.from("srs").delete().eq("user_id", CURRENT_USER.id),
-      supa.from("sessoes").delete().eq("user_id", CURRENT_USER.id),
-    ]).then(results => {
-      const erro = results.find(r => r.error);
-      if (erro) console.error("Erro ao zerar dados na nuvem:", erro.error);
-    });
   } else {
+    APP_STATE.sessoes = [];
     saveLocalState();
   }
+  return true;
 }
 
 /* ---------------- Gamificação ----------------
-   Camada inteiramente calculada a partir de respostas/sessões já
-   persistidas — nenhuma tabela nova no Supabase, nenhum novo estado
-   para sincronizar. XP, patente, sequência de dias, meta semanal e
-   conquistas são recalculados a cada leitura. */
+   XP, patente (inclusive a queda por inatividade), sequência de dias e meta
+   semanal são recalculados a cada leitura a partir das respostas. A exceção
+   são as conquistas: uma vez obtidas ficam gravadas em profiles.conquistas
+   (ver registrarConquistas) e não se perdem. */
 const PATENTES = [
   { nome: "Recruta",              xp: 0 },
   { nome: "Soldado",               xp: 100 },
@@ -2948,6 +2993,56 @@ function nivelAtual(xp) {
     xpProximo: prox ? prox.xp : null, proximoNome: prox ? prox.nome : null, pct };
 }
 
+/* ---------------- Patente cai por inatividade ----------------
+   Decisão do usuário (12/12/2026): patente decai sem atividade; conquista não.
+     - Atividade = responder ao menos uma questão no dia.
+     - A cada 7 dias completos sem atividade, a patente cai um posto.
+     - Cada dia com atividade devolve um posto, até o posto que o XP garante.
+   O XP nunca diminui: a queda é só do posto exibido. Tudo sai das datas das
+   respostas, então não há estado para sincronizar.
+   A regra vale a partir de `desde`: lacunas anteriores não rebaixam ninguém. */
+const PATENTE_INATIVIDADE = { dias: 7, avisoDias: 3, desde: "2026-12-13" };
+
+function patenteAtual(agora = Date.now()) {
+  const R = PATENTE_INATIVIDADE;
+  /* Meio-dia UTC da data LOCAL: diferença de dias exata, sem horário de verão. */
+  const num = dia => Math.round(Date.parse(dia + "T12:00:00Z") / 864e5);
+  const inicio = num(R.desde), hoje = num(diaLocal(agora));
+  const dias = new Set();
+  for (const qid in APP_STATE.respostas) {
+    for (const h of APP_STATE.respostas[qid]) {
+      if (!h.data) continue;
+      const d = num(diaLocal(h.data));
+      if (d >= inicio && d <= hoje) dias.add(d);
+    }
+  }
+  const pleno = nivelAtual(calcularXP());
+  let rebaixo = 0, ref = inicio - 1;
+  /* Ninguém deve mais postos do que tinha ao parar: sem este teto, um
+     Soldado ausente por dez semanas levaria dez dias para voltar. */
+  const cair = ate => {
+    const queda = Math.floor(Math.max(0, ate - ref - 1) / R.dias);
+    if (!queda) return;
+    const fimDoDiaRef = new Date(agora);
+    fimDoDiaRef.setHours(0, 0, 0, 0);
+    fimDoDiaRef.setDate(fimDoDiaRef.getDate() - (hoje - ref) + 1);
+    const teto = nivelAtual(detalharXP({ ate: fimDoDiaRef.getTime() }).total).indice;
+    rebaixo = Math.min(rebaixo + queda, teto);
+  };
+  for (const d of [...dias].sort((a, b) => a - b)) {
+    cair(d);
+    rebaixo = Math.max(0, rebaixo - 1);
+    ref = d;
+  }
+  cair(hoje);
+  const diasInativo = Math.max(0, hoje - ref - 1);
+  const indice = Math.max(0, pleno.indice - rebaixo);
+  return { ...pleno, indice, nome: PATENTES[indice].nome, nomePleno: pleno.nome,
+    rebaixo, diasInativo,
+    /* null = já está no primeiro posto, não há o que perder. */
+    diasParaCair: indice > 0 ? R.dias - (diasInativo % R.dias) : null };
+}
+
 /* AAAA-MM-DD no fuso do aparelho. toISOString() usa UTC e, no Brasil,
    vira o dia às 21h: quem estudava entre 21h e 23h59 tinha o estudo
    contado no dia seguinte (achado do crítico, 05/12/2026). */
@@ -3026,8 +3121,8 @@ const CONQUISTAS = [
     condicao: c => c.sessoes.some(s => s.n >= 10 && s.brancos >= 1 && s.erros === 0) },
   { id: "nota-mil", nome: "Nota Mil", icone: "💯", desc: "Acerte todas as questões de um simulado com 10 ou mais itens.",
     condicao: c => c.sessoes.some(s => s.n >= 10 && s.erros === 0 && s.brancos === 0) },
-  { id: "mira-certeira", nome: "Mira Certeira", icone: "🏆", desc: "Atinja 90% de acerto geral com 50+ questões respondidas.",
-    condicao: c => c.taxaGeral !== null && c.taxaGeral >= 0.9 && c.totalRespondidas >= 50 },
+  { id: "mira-certeira", nome: "Mira Certeira", icone: "🏆", desc: "Atinja 90% de acerto geral com 50+ questões respondidas, sem contar as em branco.",
+    condicao: c => c.taxaGeral !== null && c.taxaGeral >= 0.9 && c.julgadas >= 50 },
   { id: "especialista", nome: "Especialista de Disciplina", icone: "🧠", desc: "Domine uma disciplina com 85%+ de acerto em 20+ questões.",
     condicao: c => c.disciplinasEspecialista >= 1 },
   { id: "coruja", nome: "Coruja da Delegacia", icone: "🦉", desc: "Responda uma questão entre 0h e 5h da manhã.",
@@ -3035,28 +3130,68 @@ const CONQUISTAS = [
 ];
 
 function calcularConquistas() {
-  const g = statsGerais();
+  /* Contagem GLOBAL, como manda o comentário de escopo acima. Antes vinha de
+     statsGerais(), que é da trilha: trocar de trilha ou voltar ao plano
+     gratuito bloqueava conquista já obtida. */
   const streak = calcularStreak();
-  const totalRespondidas = g.acertos + g.erros + g.brancos;
+  let acertos = 0, erros = 0, totalRespondidas = 0;
+  const porDisc = {};
   let temRespostaMadrugada = false;
   for (const qid in APP_STATE.respostas) {
+    const disc = QUESTOES_POR_ID.get(qid)?.disciplina;
     for (const h of APP_STATE.respostas[qid]) {
+      totalRespondidas++;
+      if (!h.branco) {
+        if (h.correta) acertos++; else erros++;
+        if (disc) {
+          const d = porDisc[disc] || (porDisc[disc] = { acertos: 0, n: 0 });
+          d.n++; if (h.correta) d.acertos++;
+        }
+      }
       const hora = new Date(h.data).getHours();
       if (hora >= 0 && hora < 5) temRespostaMadrugada = true;
     }
   }
-  const disciplinasEspecialista = statsPorDisciplina()
-    .filter(d => d.taxa !== null && d.taxa >= 0.85 && (d.acertos + d.erros) >= 20).length;
-  const ctx = { totalRespondidas, taxaGeral: g.taxa, streak, sessoes: APP_STATE.sessoes, disciplinasEspecialista, temRespostaMadrugada };
-  return CONQUISTAS.map(a => ({ id: a.id, nome: a.nome, icone: a.icone, desc: a.desc, desbloqueada: !!a.condicao(ctx) }));
+  const disciplinasEspecialista = Object.values(porDisc)
+    .filter(d => d.n >= 20 && d.acertos / d.n >= 0.85).length;
+  const taxaGeral = acertos + erros ? acertos / (acertos + erros) : null;
+  const ctx = { totalRespondidas, julgadas: acertos + erros, taxaGeral, streak, sessoes: APP_STATE.sessoes, disciplinasEspecialista, temRespostaMadrugada };
+  const guardadas = APP_STATE.config.conquistas || {};
+  return CONQUISTAS.map(a => ({ id: a.id, nome: a.nome, icone: a.icone, desc: a.desc,
+    desbloqueada: !!guardadas[a.id] || !!a.condicao(ctx) }));
+}
+
+/* Conquista é permanente: grava a data da primeira vez em
+   profiles.conquistas e nunca remove (o gatilho do banco também só soma).
+   Sem isto, apagar simulados ou baixar a taxa de acerto bloqueava de novo
+   uma conquista já obtida.
+   Com o estado desatualizado não grava: a lista guardada pode não ter sido
+   lida. */
+function registrarConquistas(lista = null) {
+  if (MODO === "cloud" && ESTADO_DESATUALIZADO) return;
+  const guardadas = APP_STATE.config.conquistas || {};
+  const novas = (lista || calcularConquistas()).filter(c => c.desbloqueada && !guardadas[c.id]);
+  /* Estreia da coluna: estas duas eram medidas na trilha. Quem já as via
+     desbloqueadas pelo critério antigo fica com elas. */
+  if (!Object.keys(guardadas).length) {
+    const g = statsGerais();
+    const antigas = [];
+    if (g.taxa !== null && g.taxa >= 0.9 && g.acertos + g.erros + g.brancos >= 50) antigas.push("mira-certeira");
+    if (g.porDisc.some(d => d.taxa !== null && d.taxa >= 0.85 && d.acertos + d.erros >= 20)) antigas.push("especialista");
+    for (const id of antigas) if (!novas.some(c => c.id === id)) novas.push({ id });
+  }
+  if (!novas.length) return;
+  const quando = new Date().toISOString();
+  APP_STATE.config.conquistas = { ...guardadas, ...Object.fromEntries(novas.map(c => [c.id, quando])) };
+  salvarPerfil({ conquistas: APP_STATE.config.conquistas });
 }
 
 /* API pública consumida pela interface. */
 function gamificacao() {
-  const xp = calcularXP();
-  const nivel = nivelAtual(xp);
+  const nivel = patenteAtual();
   const streak = calcularStreak();
   const semana = calcularMetaSemanal();
+  registrarConquistas();
   const conquistas = calcularConquistas();
   return { nivel, streak, semana, conquistas,
     desbloqueadas: conquistas.filter(c => c.desbloqueada).length, totalConquistas: conquistas.length };

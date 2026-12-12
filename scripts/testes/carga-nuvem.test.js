@@ -205,20 +205,23 @@ test("sair da conta apaga a cópia local", async () => {
   assert.equal(app.json("statusSincronizacao()").desatualizado, false);
 });
 
-test("zerar o progresso não deixa a cópia ressuscitá-lo", async () => {
+test("apagar simulados: a cópia não os ressuscita e as respostas ficam", async () => {
   const app = criarApp();
   povoarServidor(app);
   await app.chamar("carregarEstadoNuvem", USUARIO);
   app.logar(USUARIO.id);
 
-  app.chamar("resetarDados");
+  const antes = app.get("Object.keys(APP_STATE.respostas).length");
+  assert.ok(antes > 0);
+  await app.chamar("apagarSimulados");
+  assert.deepEqual(app.supa.chamadas.filter(c => c.op === "delete").map(c => c.tabela), ["sessoes"]);
   /* Agora o servidor fica ilegível: a carga cai na cópia local. */
   for (const t of ["profiles", "respostas", "srs", "sessoes", "assinaturas", "feedback_questao"]) {
     app.supa.leitura.falhar.add(t);
   }
   await app.chamar("carregarEstadoNuvem", USUARIO);
 
-  assert.equal(app.get("Object.keys(APP_STATE.respostas).length"), 0);
+  assert.equal(app.get("Object.keys(APP_STATE.respostas).length"), antes);
   assert.equal(app.get("APP_STATE.sessoes.length"), 0);
 });
 

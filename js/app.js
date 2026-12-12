@@ -619,9 +619,13 @@ async function editarMetaTaxa() {
   definirMetaTaxa(valor / 100);
   renderDashboard();
 }
-async function confirmarResetarDados() {
-  const ok = await mostrarConfirm("Apagar todo o seu histórico de respostas e estatísticas? Esta ação não pode ser desfeita.", "Zerar histórico");
-  if (ok) { resetarDados(); navigate("perfil"); }
+async function confirmarApagarSimulados() {
+  const ok = await mostrarConfirm("Apagar o histórico de simulados? Suas respostas, estatísticas do perfil, revisões, patente e conquistas continuam. Os simulados apagados não podem ser recuperados.", "Apagar simulados");
+  if (!ok) return;
+  if (await apagarSimulados()) navigate("perfil");
+  else await modal({ titulo: "Simulados não apagados",
+    mensagem: "Não foi possível apagar agora e nada foi alterado. Verifique a conexão e tente de novo.",
+    botoes: [{ label: "Entendi", value: true, cls: "", cancelavel: true }] });
 }
 
 function toggleTheme() {
@@ -768,6 +772,16 @@ function mostrarDetalheConquista(botao) {
   painel.querySelector(".atlas-selo-detalhe").textContent = botao.dataset.detalhe;
 }
 
+/* Linha sob o XP: posto reduzido, queda próxima ou distância do seguinte. */
+function patenteLinhaHtml(nivel) {
+  const dias = n => `${n} ${n === 1 ? "dia" : "dias"}`;
+  const queda = nivel.diasParaCair !== null && nivel.diasInativo > 0 && nivel.diasParaCair <= PATENTE_INATIVIDADE.avisoDias
+    ? ` · a patente cai ${nivel.rebaixo ? "de novo " : ""}em ${dias(nivel.diasParaCair)} se você não responder questões` : "";
+  if (nivel.rebaixo) return ` · posto reduzido por inatividade: responda ao menos uma questão em ${dias(nivel.rebaixo)} para voltar a ${escapeHtml(nivel.nomePleno)}${queda}`;
+  if (queda) return queda;
+  return nivel.proximoNome
+    ? ` · faltam ${nivel.xpProximo - nivel.xp} XP para ${escapeHtml(nivel.proximoNome)}` : " · patente máxima atingida";
+}
 function gamiCardHtml(gam) {
   const { nivel, streak, semana, conquistas } = gam;
   const destaque = conquistas.find(c => !c.desbloqueada) || conquistas[0];
@@ -783,12 +797,12 @@ function gamiCardHtml(gam) {
         <div class="gami-badge">${atlasIcone("veterano")}</div>
         <div>
           <div class="gami-nome">${escapeHtml(nivel.nome)}</div>
-          <div class="gami-xp">${nivel.xp} XP${nivel.proximoNome ? ` · faltam ${nivel.xpProximo - nivel.xp} XP para ${escapeHtml(nivel.proximoNome)}` : " · patente máxima atingida"}</div>
+          <div class="gami-xp">${nivel.xp} XP${patenteLinhaHtml(nivel)}</div>
         </div>
       </div>
       <div class="gami-streak ${streak.atual > 0 ? "on" : ""}">${atlasIcone("sequencia-7")} <b>${streak.atual}</b> dia(s) em sequência <span class="hint">recorde: ${streak.recorde}</span></div>
     </div>
-    <div class="gami-bar"><i style="width:${nivel.pct}%"></i></div>
+    ${nivel.rebaixo ? "" : `<div class="gami-bar"><i style="width:${nivel.pct}%"></i></div>`}
     <div class="gami-bottom">
       <div class="gami-meta">
         ${encerrada ? `<div class="gami-meta-lbl">Prova encerrada · <a href="#" onclick="navigate('planoestudo');return false;">Escolher nova data</a></div>
@@ -1320,7 +1334,7 @@ async function trocarTrilha(id) {
   if (respondidas > 0 && novo !== anterior) {
     const nome = novo ? EDITAIS[novo].nome : "Todas (sem trilha)";
     const ok = await mostrarConfirm(
-      `Mudar para "${nome}"? Suas estatísticas de desempenho — taxa de acerto, radar, cobertura e plano de estudo — passam a contar apenas as disciplinas dessa trilha. Seu XP, patente e sequência de dias não mudam: eles medem esforço, não conteúdo. Nada é apagado; voltando à trilha anterior, os números reaparecem.`,
+      `Mudar para "${nome}"? Suas estatísticas de desempenho — taxa de acerto, radar, cobertura e plano de estudo — passam a contar apenas as disciplinas dessa trilha. Seu XP, patente e sequência de dias não mudam com a troca: eles medem esforço, não conteúdo. Nada é apagado; voltando à trilha anterior, os números reaparecem.`,
       "Trocar de trilha");
     /* Re-render devolve o <select> ao valor antigo — o seletor vive tanto no
        Dashboard quanto no Perfil, então volta para a view em que o usuário
@@ -3994,7 +4008,7 @@ function renderDesempenho() {
   const ultimaMed = med.conquistadas[0];
   const xpP = detalharXP({ desde: f.dias >= 3650 ? -Infinity : agora - f.dias * dia });
   const xpTotal = calcularXP();
-  const nivel = nivelAtual(xpTotal);
+  const nivel = patenteAtual();
   const R = XP_REGRA;
 
   const perguntaMelhorou = melhorou
@@ -4168,10 +4182,11 @@ function renderPerfil() {
       <div class="gami-badge lg">${atlasIcone("veterano")}</div>
       <div style="flex:1">
         <div class="gami-nome lg">${escapeHtml(gam.nivel.nome)}</div>
-        <div class="gami-xp">${gam.nivel.xp} XP total${gam.nivel.proximoNome ? ` · ${gam.nivel.xpProximo - gam.nivel.xp} XP até ${escapeHtml(gam.nivel.proximoNome)}` : " · patente máxima"}</div>
-        <div class="gami-bar"><i style="width:${gam.nivel.pct}%"></i></div>
+        <div class="gami-xp">${gam.nivel.xp} XP total${patenteLinhaHtml(gam.nivel)}</div>
+        ${gam.nivel.rebaixo ? "" : `<div class="gami-bar"><i style="width:${gam.nivel.pct}%"></i></div>`}
       </div>
     </div>
+    <p class="hint" style="margin-top:8px">A patente cai um posto a cada ${PATENTE_INATIVIDADE.dias} dias sem responder questões, e cada dia com ao menos uma questão respondida devolve um. O XP e as conquistas não se perdem.</p>
     <div style="font-size:12px;color:var(--muted);margin:14px 0 8px">${gam.desbloqueadas}/${gam.totalConquistas} conquistas desbloqueadas</div>
     <div class="conquistas-grid">
       ${gam.conquistas.map(c => `
@@ -4192,7 +4207,7 @@ function renderPerfil() {
   </div>
   <div style="font-size:12px;color:var(--muted);margin-top:14px">* Confiança calibrada: % de acerto nas questões em que você marcou confiança "alta". Abaixo de 85% indica excesso de confiança — o perfil de candidato que mais perde pontos líquidos no CEBRASPE.</div>
   <div style="margin-top:18px">
-    <button class="btn ghost small" onclick="confirmarResetarDados()">🗑 Zerar meu histórico</button>
+    <button class="btn ghost small" onclick="confirmarApagarSimulados()">🗑 Apagar histórico de simulados</button>
   </div>`;
 }
 

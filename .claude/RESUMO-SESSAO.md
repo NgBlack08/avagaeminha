@@ -8,6 +8,15 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**12/12/2026 — patente, conquistas e "apagar simulados" — v7.316, publicada com OK do usuário.**
+- O botão "Zerar meu histórico" apagou tudo do administrador. Recuperado da cópia local do Chrome: 1.542 respostas, 1.038 SRS, 19 simulados. Perdido só o simulado de 10 questões feito entre 19h09 e 19h25 de 12/12. Cópia em `../backup-progresso/` (fora do git). Supabase no plano gratuito = SEM backup.
+- Decisões do usuário: o botão apaga SÓ simulados; respostas, perfil, patente e conquistas ficam; patente decai sem atividade; conquista é permanente.
+- Código: `apagarSimulados`, `patenteAtual` (−1 posto a cada 7 dias completos sem responder, +1 por dia com resposta, vale desde 13/12/2026, XP intacto), `registrarConquistas` (grava em `profiles.conquistas`), conquistas com contagem global. Fila: item mesclado ganha id novo; item retirado não é enviado.
+- Migrações aplicadas em 12/12, nesta ordem: `20261212_conquistas_permanentes`, `20261212_profiles_colunas_protegidas` (fecha a falha em que aluno gravava `is_admin`/`plano`; testada como aluno comum), `20261212_eventos_tipo_check`.
+- **Coluna nova em `profiles` que o navegador grave precisa de `grant update (coluna) ... to authenticated`** na própria migração; sem isso a fila do aluno trava.
+- Pendente: o card "Falhas reportadas" do admin vai misturar eventos de motivação com falhas (admin.js sem rótulo para os tipos novos).
+- Três agentes aplicados. Fora do escopo: `gestao-branco` e XP do branco premiam o branco também em prova A–E sem desconto (professor).
+
 **No ar: v7.314 (`7ab211e`, publicada em 07/12/2026 com OK do usuário; sem migração; site = 7.314 e caderno no dados-base verificados por curl; API de Actions sem cota na hora) — caderno diagnóstico PC-PE 2023 (Agente).**
 - `js/data-pcpe2023-caderno-agente.js`: 53 questões A–E reais (60 − anuladas 4, 14, 25, 35, 40, 47, 54), gabarito DEFINITIVO (48 A→C, 49 B→C), `caderno: "PCPE2023-AGENTE"`, `ordemCaderno`. Gerado por `../material/PC-PE-2023-prova/caderno/` (extrair.py → agente.json; spec.py com comentários + bloco de ajustes do professor; gerar.py). Imagens/fórmulas (37, 55, 56, 57, 59) transcritas do PDF.
 - Reserva (`questaoReservada`, js/engine.js): caderno + 21 itens do banco que são a mesma prova (`EDITAIS.PCPE.cadernoDiagnostico.reservaTambem`, achados por n-gramas) ficam fora de escopo, filtrarQuestoes (inclusive todo o banco), listas de filtro, revisão e contagens do login/Banco. TI-243 (Q35, anulada) fica.
