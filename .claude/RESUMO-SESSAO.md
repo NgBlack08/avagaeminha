@@ -8,7 +8,7 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
-**15/12/2026 — Penal PC-PE comentado no padrão v2 — v7.319, NÃO commitada nem publicada (aguarda OK do usuário).**
+**15/12/2026 — Penal PC-PE comentado no padrão v2 — v7.319 PUBLICADA com OK do usuário (`d6a6748`; site = 7.319 e questões novas no dados-base verificados por curl).**
 - Pedido: rotina de extração com cópia do trecho essencial da lei no comentário e resoluções o mais completas possível. Padrão v2: resolução = gabarito + núcleo + "Alternativa por alternativa" (todas); fundamento = citação + trecho literal (só texto normativo).
 - Lotes `js/data-pcpe-lote208..211-penal-1..4.js` = 162 questões CEBRASPE de Direito Penal do RadarDSO (todo o Penal CEBRASPE do acervo sem duplicata). Pipeline em `../material/RadarDSO-PCPE/comentarios-piloto/` (selecionar.py, spec_dp*.py, gerar_piloto.py, gerar_lote.py com ATUAL/SUB/ASSUNTO_ID/FIX_ALT/TRANSCR, emitir_js.py). Lei conferida até a Lei 15.397/2026 (Planalto; notas em lei-15397-2026.md).
 - Exibição: `white-space: pre-line` no comentário (atlas.css), `<span class="pre">` na revisão do simulado, `.jn-ficha-b` e `.jn-erro-enun` com pre-line; Jornada `pontoChave` usa só o núcleo (ou nada, se remete a itens/opções) e esconde armadilha "Marcar X..." (teste `jornada-ficha.test.js`). Modo Prova: "erro vale 0, não desconta" quando a trilha não desconta.
