@@ -374,6 +374,8 @@
 [data-visual="atlas"] .comentario .por-que p { font-family: var(--f-texto); font-size: 17px; line-height: 1.6; }
 .q-fund { font-family: var(--f-texto, inherit); font-size: 15.5px; line-height: 1.55; margin: 10px 0 0;
   border-left: 3px solid var(--at-cobre, var(--accent)); background: var(--surface2); padding: 10px 14px; border-radius: 0 6px 6px 0; }
+/* Comentário v2 (15/12/2026): resolução por alternativa e trecho da lei em linhas próprias. */
+.comentario .por-que p, .comentario .pre, .q-fund { white-space: pre-line; }
 .q-fund .src { display: block; margin-top: 6px; font-family: var(--font); font-size: 12px; color: var(--muted); }
 [data-visual="atlas"] .comentario .pegadinha { background: var(--at-pegadinha); border-color: var(--at-cobre); }
 details.mais-item { border: 1px solid var(--at-linha, var(--border)); border-radius: 10px; background: var(--at-branco, var(--surface2)); }

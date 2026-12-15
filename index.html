@@ -14,7 +14,7 @@
     // Garante que a aplicação sempre inicie na versão mais recente:
     // consulta version.json sem cache e força reload se a página
     // carregada (possivelmente em cache do navegador/CDN) estiver desatualizada.
-    var APP_VERSION = "7.317";
+    var APP_VERSION = "7.319";
     // Exposto porque a telemetria de falhas carimba a versão em cada evento:
     // sem isso, um erro reportado não diz de qual release veio.
     window.APP_VERSION = APP_VERSION;
@@ -36,10 +36,10 @@
        requisição a terceiro fica no caminho crítico do primeiro pixel. -->
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=75dd13a3">
+  <link rel="stylesheet" href="css/styles.css?v=42dc5acc">
   <!-- Camada visual "Atlas de prova" (papel marfim, tinta petróleo). Vem
        depois do styles.css: redefine tokens e componentes sem reescrevê-lo. -->
-  <link rel="stylesheet" href="css/atlas.css?v=4e71df26">
+  <link rel="stylesheet" href="css/atlas.css?v=127924bb">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%234f8cff'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>QL</text></svg>">
   <link rel="manifest" href="manifest.json?v=6fc4fddd">
   <link rel="apple-touch-icon" href="icons/icon-180.png?v=95010e6a">
@@ -73,7 +73,7 @@
        momento sem nenhum commit aqui, e uma indisponibilidade dele derrubava o site
        inteiro. Atualizar é deliberado — ver js/vendor/LEIA-ME.md. -->
   <script src="js/vendor/supabase-2.112.1.min.js?v=b5c8b9db"></script>
-  <script src="js/gerado/dados-base.js?v=a822b114"></script>
+  <script src="js/gerado/dados-base.js?v=e9d07a27"></script>
   <script src="js/plano-gratis.js?v=0528461a"></script>
   <script src="js/supabase-client.js?v=72363d8a"></script>
   <script src="js/engine.js?v=a3f2d9b8"></script>
@@ -87,10 +87,10 @@
   <script src="js/mapa-piloto.js?v=9c8aeaa8"></script>
   <script src="js/mapa-missoes.js?v=5694ed8a"></script>
   <script src="js/envelope.js?v=4c436f23"></script>
-  <script src="js/app.js?v=74de785d"></script>
+  <script src="js/app.js?v=68118b7e"></script>
   <script src="js/motivacao.js?v=0ebe64ad"></script>
   <script src="js/desafios.js?v=a2bbab07"></script>
-  <script src="js/jornada.js?v=14466d22"></script>
+  <script src="js/jornada.js?v=8ccb7194"></script>
   <script src="js/admin.js?v=13460f60"></script>
   <script>
   if ("serviceWorker" in navigator) {

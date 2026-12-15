@@ -207,7 +207,18 @@ function topoFase(fase, sub) {
    citação desce para uma linha de fonte. O item da ficha nunca está no
    teste e itens parecidos com os do teste já foram excluídos. */
 const RE_CITACAO = /^(Edital|Base:)|Base: Estrat|Aula \d+/i;
+/* Armadilha que cita a letra ("Marcar E por...") não faz sentido sem a questão. */
+const RE_ARMADILHA_LETRA = /^\s*Marcar\s+[A-E]\b/;
 function pontoChave(c) {
+  /* Comentário v2 (15/12/2026): fundamento = citação + "\n\n" + trecho literal da lei, e a
+     resolução traz "Alternativa por alternativa". Na ficha vai só o núcleo; a citação é a fonte. */
+  const fund = String(c.fundamento || "");
+  if (fund.includes("\n\n")) {
+    const nucleo = String(c.resolucao || "").split("\n\nAlternativa por alternativa:")[0].replace(/^\s*[A-E]\.\s*/, "");
+    /* Núcleo que remete à questão (itens, opções, letras) não serve de ficha: fica só a fonte. */
+    const remeteQuestao = /\b(itens?|opç(ão|ões)|alternativas?|gabarito)\b|\b[IV]{1,3} e [IV]{1,3}\b|^Certos?:/i.test(nucleo);
+    return { texto: remeteQuestao ? "" : nucleo, fonte: fund.split("\n\n")[0] };
+  }
   if (c.fundamento && !RE_CITACAO.test(c.fundamento)) return { texto: c.fundamento, fonte: null };
   const res = String(c.resolucao || "").replace(/^\s*(CERTO|ERRADO|CORRETO|INCORRETO|Gabarito:?\s*[A-E])\s*[.:—–-]\s*/i, "");
   return { texto: res, fonte: c.fundamento || null };
@@ -228,7 +239,7 @@ function fichaHtml(q, n) {
     ${pc.texto ? `<div class="jn-ficha-b"><b>📌 Ponto-chave</b>${escapeHtml(pc.texto)}</div>` : ""}
     ${c.jurisprudencia ? `<div class="jn-ficha-b"><b>⚖ Jurisprudência</b>${escapeHtml(c.jurisprudencia)}</div>` : ""}
     ${c.macete ? `<div class="jn-ficha-b"><b>💡 Macete</b>${escapeHtml(c.macete)}</div>` : ""}
-    ${c.erroComum ? `<div class="jn-ficha-b"><b>⚠ Armadilha</b>${escapeHtml(c.erroComum)}</div>` : ""}
+    ${c.erroComum && !RE_ARMADILHA_LETRA.test(c.erroComum) ? `<div class="jn-ficha-b"><b>⚠ Armadilha</b>${escapeHtml(c.erroComum)}</div>` : ""}
     ${c.comoBancaPensa ? `<div class="jn-ficha-b"><b>🎯 Como a banca cobra</b>${escapeHtml(c.comoBancaPensa)}</div>` : ""}
     ${pc.fonte ? `<div class="jn-ficha-fonte">Fonte: ${escapeHtml(pc.fonte)}</div>` : ""}
   </div>`;

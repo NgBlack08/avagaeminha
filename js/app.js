@@ -2908,12 +2908,12 @@ function provaRevisaoHtml(d, i) {
     ${q.textoApoio ? textoBaseHtml(q) : ""}
     <div class="q-enunciado">${highlightPerigos(q.enunciado)}</div>
     <div class="resultado ${cls}">
-      Sua resposta: <b>${suaTxt}</b> · Gabarito: <b>${gabTxt}</b>${d.branco ? " (em branco não pontua nem desconta)" : d.correta ? " — você acertou" : " — este erro anulou um acerto"}
+      Sua resposta: <b>${suaTxt}</b> · Gabarito: <b>${gabTxt}</b>${d.branco ? " (em branco não pontua nem desconta)" : d.correta ? " — você acertou" : (editalDoFoco()?.descontoPorErro === false ? " — erro vale 0, não desconta" : " — este erro anulou um acerto")}
     </div>
     ${!c ? `<div class="comentario"><div class="bloco">Explicação indisponível — não foi possível carregar os comentários desta disciplina. Recarregue a página para tentar de novo.</div></div>` : `
     <div class="comentario">
-      <div class="bloco"><b>Resolução</b>${escapeHtml(c.resolucao)}</div>
-      <div class="bloco"><b>Fundamento legal</b>${escapeHtml(c.fundamento)}</div>
+      <div class="bloco"><b>Resolução</b><span class="pre">${escapeHtml(c.resolucao)}</span></div>
+      <div class="bloco"><b>Fundamento legal</b><span class="pre">${escapeHtml(c.fundamento)}</span></div>
       ${c.jurisprudencia ? `<div class="bloco"><b>Jurisprudência</b>${escapeHtml(c.jurisprudencia)}</div>` : ""}
       <div class="bloco"><b>Macete</b>${escapeHtml(c.macete)}</div>
       <div class="bloco"><b>Como a banca pensa</b>${escapeHtml(c.comoBancaPensa)}</div>

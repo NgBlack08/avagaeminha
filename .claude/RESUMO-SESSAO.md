@@ -1,4 +1,4 @@
-# QuestLab — Estado atual (07/12/2026)
+# QuestLab — Estado atual (15/12/2026)
 
 > **Arquivo de continuidade.** Num chat novo, leia SÓ este arquivo primeiro e
 > informe o estado antes de agir. Não releia `js/app.js` (190 KB) nem
@@ -7,6 +7,13 @@
 Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`).
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
+
+**15/12/2026 — Penal PC-PE comentado no padrão v2 — v7.319, NÃO commitada nem publicada (aguarda OK do usuário).**
+- Pedido: rotina de extração com cópia do trecho essencial da lei no comentário e resoluções o mais completas possível. Padrão v2: resolução = gabarito + núcleo + "Alternativa por alternativa" (todas); fundamento = citação + trecho literal (só texto normativo).
+- Lotes `js/data-pcpe-lote208..211-penal-1..4.js` = 162 questões CEBRASPE de Direito Penal do RadarDSO (todo o Penal CEBRASPE do acervo sem duplicata). Pipeline em `../material/RadarDSO-PCPE/comentarios-piloto/` (selecionar.py, spec_dp*.py, gerar_piloto.py, gerar_lote.py com ATUAL/SUB/ASSUNTO_ID/FIX_ALT/TRANSCR, emitir_js.py). Lei conferida até a Lei 15.397/2026 (Planalto; notas em lei-15397-2026.md).
+- Exibição: `white-space: pre-line` no comentário (atlas.css), `<span class="pre">` na revisão do simulado, `.jn-ficha-b` e `.jn-erro-enun` com pre-line; Jornada `pontoChave` usa só o núcleo (ou nada, se remete a itens/opções) e esconde armadilha "Marcar X..." (teste `jornada-ficha.test.js`). Modo Prova: "erro vale 0, não desconta" quando a trilha não desconta.
+- Três agentes aplicados (duas rodadas). 289/289 testes, validar sem erro, navegador conferido (10.258 questões).
+- Pendentes: decidir DSO-Inédita (Legislação PE); comentários longos no celular (recolher "Alternativa por alternativa" em `<details>`?); itens de 4 alternativas rotulados CEBRASPE 2023 com estilo de outra banca; `probReaparecer` sem fonte. Próximas disciplinas sugeridas: Legislação PE, Português, Processo Penal.
 
 **12/12/2026 — patente, conquistas e "apagar simulados" — v7.316, publicada com OK do usuário.**
 - O botão "Zerar meu histórico" apagou tudo do administrador. Recuperado da cópia local do Chrome: 1.542 respostas, 1.038 SRS, 19 simulados. Perdido só o simulado de 10 questões feito entre 19h09 e 19h25 de 12/12. Cópia em `../backup-progresso/` (fora do git). Supabase no plano gratuito = SEM backup.
