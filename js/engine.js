@@ -1018,7 +1018,7 @@ function registrarResposta(qid, resposta, tempoMs, confianca) {
   const registro = { qid, resposta, correta, branco, tempoMs, confianca: confianca || null, data: Date.now() };
   if (!APP_STATE.respostas[qid]) APP_STATE.respostas[qid] = [];
   APP_STATE.respostas[qid].push(registro);
-  atualizarSRS(qid, branco ? false : correta, branco);
+  atualizarSRS(qid, correta, branco, registro, q.tempoIdealSeg);
   if (MODO === "cloud" && CURRENT_USER) persistirRespostaNuvem(registro);
   else saveLocalState();
   /* A cada resposta: quem atinge 90% agora e erra a próxima já conquistou. */
@@ -1059,9 +1059,10 @@ function registrarSessao(sessao) {
   }
 }
 
-/* ---------------- Repetição espaçada (SM-2 simplificado) ----------------
-   Intervalos base em dias: erro→0 (revisar já), depois 1, 3, 7, 15, 30, 60 */
-const SRS_INTERVALOS = [1, 3, 7, 15, 30, 60];
+/* FSRS-6 em dias inteiros. O nível continua compatível com o servidor
+   e os backups antigos, mas já não determina a data da revisão. */
+const SRS_NIVEL_MAX = 6;
+const agendador = FSRS.fsrs({ enable_short_term: false, enable_fuzz: false, request_retention: 0.9 });
 
 /* Um erro NÃO devolve a questão à fila no mesmo instante, e um acerto obtido
    antes do vencimento não promove o nível. As duas regras atacam o mesmo
@@ -1081,24 +1082,39 @@ const SRS_INTERVALOS = [1, 3, 7, 15, 30, 60];
    reestudo deixa de ser contabilizado como retenção comprovada. */
 const SRS_LAG_ERRO_DIAS = 1;
 
-function atualizarSRS(qid, acertou, branco) {
-  const s = APP_STATE.srs[qid] || { nivel: 0, proxima: 0 };
-  const agora = Date.now();
-  const aindaNaoVenceu = s.proxima > agora;
-  if (branco) { /* branco não avança nem zera: revisa amanhã */
-    s.proxima = agora + 1 * 864e5;
-  } else if (acertou) {
-    /* Só promove quem acertou uma questão de fato vencida. Acertar de novo
-       o que ainda não venceu não é prova de retenção — e não pode empurrar
-       o intervalo para frente. */
-    if (!aindaNaoVenceu) {
-      s.nivel = Math.min(s.nivel + 1, SRS_INTERVALOS.length);
-      s.proxima = agora + SRS_INTERVALOS[Math.min(s.nivel - 1, SRS_INTERVALOS.length - 1)] * 864e5;
-    }
-  } else {
-    s.nivel = 0;
-    s.proxima = agora + SRS_LAG_ERRO_DIAS * 864e5;
+function notaFSRS(r, ideal) {
+  const { Again, Hard, Good, Easy } = FSRS.Rating;
+  if (r.branco || !r.correta || r.confianca === 1) return Again;
+  const medido = r.tempoMs > 0 && ideal > 0;
+  if (r.confianca === 2 || (medido && r.tempoMs > ideal * 1000)) return Hard;
+  return r.confianca === 3 && medido ? Easy : Good;
+}
+
+/* Reconstitui a memória da questão a partir das tentativas sincronizadas.
+   A data salva prevalece para decidir se a tentativa atual venceu. */
+function intervaloFSRS(qid, registro, ideal) {
+  const anteriores = (APP_STATE.respostas[qid] || [])
+    .filter(r => r !== registro && Number.isFinite(r.data) && r.data <= registro.data)
+    .sort((a,b) => a.data - b.data);
+  let card, vencimento = 0;
+  for (const r of [...anteriores, registro]) {
+    if (r !== registro && r.correta && !r.branco && r.data < vencimento) continue;
+    const data = new Date(r.data);
+    const nota = notaFSRS(r, ideal);
+    card = agendador.next(card || FSRS.createEmptyCard(data), data, nota).card;
+    const dias = nota === FSRS.Rating.Again ? SRS_LAG_ERRO_DIAS : card.scheduled_days;
+    vencimento = r.data + dias * 864e5;
+    card.due = new Date(vencimento);
   }
+  return vencimento;
+}
+
+function atualizarSRS(qid, acertou, branco, registro, ideal) {
+  const s = APP_STATE.srs[qid] || { nivel: 0, proxima: 0 };
+  const r = registro || { correta: acertou, branco, data: Date.now() };
+  if (acertou && !branco && s.proxima > r.data) return;
+  if (!branco) s.nivel = acertou && r.confianca !== 1 ? Math.min(s.nivel + 1, SRS_NIVEL_MAX) : 0;
+  s.proxima = intervaloFSRS(qid, r, ideal);
   APP_STATE.srs[qid] = s;
 }
 function questaoLiberada(q) {

@@ -27,7 +27,9 @@ const RAIZ = path.resolve(__dirname, "..", "..");
 const ARQUIVOS = [
   "js/gerado/dados-base.js",
   "js/plano-gratis.js",
+  "js/vendor/ts-fsrs-5.2.3.js",
   "js/engine.js",
+  "js/estudo.js",
   "js/alvo-engine.js",
   "js/alertas-engine.js",
   "js/jornada-engine.js",

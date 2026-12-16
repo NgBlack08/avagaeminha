@@ -379,6 +379,7 @@ function jornadaAposResponder({ qid, correta, branco }) {
 }
 
 function jornadaProxima() {
+  if (pendenciaEstudo()) return;
   const est = lerJornada();
   if (!est.run) { renderJornada(); return; }
   est.run.idx = est.run.respostas.length;

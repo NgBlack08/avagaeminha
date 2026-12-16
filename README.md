@@ -16,7 +16,7 @@ Abra o arquivo **`index.html`** em qualquer navegador (duplo clique). Não preci
 | M4 — Perfil da Banca (DNA) | **Raio-X**: 10 padrões com índice de incidência e gatilho mental |
 | M5 — Detector de Pegadinhas | Tela **Detector**: glossário de 21 palavras-perigosas + laboratório para colar qualquer enunciado; destaque automático nas questões |
 | M6 — IA Explicadora | Comentário completo por questão: resolução, fundamento legal, jurisprudência, macete, erro comum, como a banca pensa, tempo ideal |
-| M7 — Simulador Inteligente | **Simulado Adaptativo**: seleção ponderada por pontos fracos + repetição espaçada (intervalos 1/3/7/15/30/60 dias) + correção 1 líquida |
+| M7 — Simulador Inteligente | **Simulado Adaptativo**: seleção ponderada por pontos fracos + repetição espaçada (FSRS-6 com confiança e tempo) + correção 1 líquida |
 | M8 — Perfil do Estudante | **Meu Perfil**: evolução diária, fortes×fracas, tempo médio, confiança calibrada, histórico de simulados |
 | M9 — Predição de Cobrança | **Predição**: ranking de temas + radar de novidades legislativas/jurisprudenciais (sempre marcado como estimativa) |
 | M10 — Estratégias | **Estratégias**: 12 técnicas com link para questão-exemplo do banco |
@@ -25,6 +25,14 @@ Abra o arquivo **`index.html`** em qualquer navegador (duplo clique). Não preci
 | M13 — Inteligência Estatística | `js/engine.js`: heurísticas locais (peso adaptativo, SRS, calibração de confiança, estatística por padrão) |
 | M14 — Interface | Tema claro/escuro, responsiva (menu mobile), dashboards, heatmap, timeline, busca |
 | M15 — Tecnologias | Versão atual: HTML/CSS/JS puro (roda offline). Roadmap abaixo para a stack completa |
+
+## Estudo ativo
+
+- Em **Simulado Adaptativo**, escolha **Intercalado** para alternar entre 3 e 4 assuntos sem ver o tema antes da resposta. O relógio sugere uma pausa após 25 minutos ou a partir de 15 minutos quando os acertos caem pelo menos 2 pontos entre dois grupos de 5 itens. É uma sugestão de descanso. A pausa manual é descontada do tempo.
+- O **Diagnóstico relâmpago** sorteia de 5 a 10 questões de uma disciplina ainda sem treino. Ele mostra prioridades por subtópico e não registra resposta regular, XP, revisão ou sessão. A lista de itens vistos no pré-teste é local.
+- Nos treinos com correção imediata, explique erros, brancos e acertos no chute antes de avançar. No Modo Prova e nos duelos a explicação fica disponível após o encerramento. O **Caderno de Erros** inclui o histórico, guarda a explicação mais recente de cada questão e aceita uma comparação para trocas de conceito. Em literalidade e troca numérica, use **Praticar lacuna**. A extração automática usa a resolução ou uma afirmação correta.
+- As notas, comparações e tentativas de diagnóstico ficam neste navegador, separadas por conta. Limpar os dados do site remove esses registros. O histórico regular continua sincronizado.
+- O [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) executa o FSRS-6 localmente com retenção alvo de 90%. A próxima data é sincronizada no formato anterior. A memória é reconstruída a partir das tentativas, sem alterar vencimentos existentes ao carregar o app. Erro, branco e chute recebem Again e revisão em um dia. Dúvida ou tempo acima do ideal recebem Hard. Certeza dentro do tempo recebe Easy. Outros acertos recebem Good. Acertar antes do vencimento preserva a data.
 
 ## Arquitetura
 

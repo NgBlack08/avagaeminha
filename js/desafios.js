@@ -528,6 +528,12 @@ async function finalizarDuelo() {
     await mostrarAlerta("Não foi possível registrar o duelo: " + traduzErroDesafio(error ? error.message : ""));
     renderRanking(); return;
   }
+  const revisao = st.respostas.map((r,i) => {
+    if (!precisaExplicar(r)) return "";
+    const q = st.questoes[i];
+    return '<section class="card estudo-painel"><p>' + escapeHtml(q.enunciado) +
+      '</p><b>Gabarito · ' + escapeHtml(rotuloResposta(q,q.gabarito)) + '</b>' + microHtml(q,false) + '</section>';
+  }).join("");
   if (st.modo === "criar") {
     MAIN().innerHTML = topbar("Desafio enviado", "", `<button class="btn small" onclick="navigate('ranking')">Ver ranking</button>`) +
       `<div class="card" style="text-align:center">
@@ -536,12 +542,14 @@ async function finalizarDuelo() {
         <p style="color:var(--muted)">Placar fechado: ${escapeHtml(st.oponente)} só vê a sua marca quando terminar. O resultado aparece no seu histórico.</p>
         <button class="btn" style="margin-top:12px" onclick="navigate('ranking')">Voltar ao ranking</button>
       </div>`;
+    MAIN().insertAdjacentHTML("beforeend", revisao);
     return;
   }
   renderResultadoDuelo(data, {
     acertos: data.desafiado_acertos, erros: data.desafiado_erros, brancos: data.desafiado_brancos,
     tempo: data.desafiado_tempo, liquida: data.desafiado_liquida, oponente: st.oponente,
   });
+  MAIN().insertAdjacentHTML("beforeend", revisao);
 }
 
 function renderResultadoDuelo(d, meu) {

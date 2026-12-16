@@ -1059,7 +1059,12 @@ mark.trecho-estrategia {
 /* simulado */
 .sim-progress { height: 8px; background: var(--surface2); border-radius: var(--r-full); overflow: hidden; margin-bottom: 18px; }
 .sim-progress i { display: block; height: 100%; background: var(--accent-grad); transition: width var(--t-slow); }
-.sim-setup .opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 14px 0; }
+.sim-setup .opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 315px), 1fr)); gap: 14px; margin: 16px 0; }
+.sim-setup .opts > *, .sim-setup .msel { width: 100%; min-width: 0; }
+.sim-setup .formato-toggle { width: 100%; height: auto; min-height: var(--ctl-h); }
+.sim-setup .fmt-btn { flex: 1; padding: 3px 6px; justify-content: center; }
+.sim-setup > .btn { margin-top: 12px; }
+@media (max-width: 390px) { .sim-setup .fmt-n { display: none; } }
 
 /* ---------- Modo Prova ---------- */
 .prova-bar {
@@ -1923,4 +1928,37 @@ details.jn-regras summary, .jn-medalhas-box summary { cursor: pointer; }
   .jn-acende, .jn-medalha.nova, .jn-comemora-tit { animation: none; }
   .jn-confete { display: none; }
   .jn-no, .jn-barra i { transition: none; }
+}
+
+/* Estudo ativo */
+.estudo-painel { margin-block: 16px; overflow-wrap: anywhere; color: var(--text); text-align: left; }
+.estudo-painel > * + *, .estudo-painel details > * + * { margin-top: 10px; }
+.estudo-painel small, .faixa-foco { color: var(--muted); font-size: 13px; }
+.estudo-painel small, .estudo-painel label { display: block; }
+.estudo-painel p { line-height: 1.55; }
+.estudo-painel summary { cursor: pointer; font-weight: 600; }
+.estudo-painel label { font-size: 14px; min-width: 0; }
+.estudo-painel :is(input,textarea,select) { display: block; width: 100%; min-width: 0; padding: 10px; margin-top: 6px; font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
+.estudo-painel textarea { resize: vertical; min-height: 74px; }
+.estudo-painel [role="alert"] { color: var(--bad); }
+.estudo-painel [role="alert"]:empty { display: none; }
+.estudo-linha { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-block: 12px; }
+.estudo-linha label { flex: 1 1 240px; }
+.estudo-linha:has(select) { align-items: end; }
+.estudo-par { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.estudo-tabela { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.estudo-tabela :is(td,th) { padding: 10px; text-align: left; border: 1px solid var(--border); white-space: normal; }
+.micro { padding: 16px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface2); }
+.micro .estudo-linha { margin-block: 0 10px; }
+.micro .estudo-linha:last-of-type, .micro label + .estudo-linha, .micro .estudo-par + .estudo-linha { margin-block: 12px 0; }
+.estudo-item { padding-block: 10px; border-top: 1px solid var(--border); }
+.faixa-foco { font-variant-numeric: tabular-nums; }
+#foco-aviso { flex: 1; color: var(--warn); }
+#foco-pausa { margin: auto; width: min(92vw, 380px); }
+#foco-pausa::backdrop { background: rgba(10,26,32,.7); }
+@media (max-width: 540px) {
+  .estudo-par { grid-template-columns: 1fr; }
+  .estudo-painel :is(input,textarea,select) { font-size: 16px; }
+  #foco-aviso:not(:empty) { order: 3; flex-basis: 100%; }
+  .faixa-foco button { margin-left: auto; }
 }

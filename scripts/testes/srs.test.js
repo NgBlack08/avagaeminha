@@ -57,8 +57,7 @@ test("acertar item vencido promove e agenda o próximo intervalo", () => {
 
   const s = srsDe(app, qid);
   assert.equal(s.nivel, 1);
-  const intervalos = app.json("SRS_INTERVALOS");
-  assert.ok(s.proxima > Date.now() + intervalos[0] * DIA * 0.9);
+  assert.ok(s.proxima > Date.now() + DIA * 0.9);
 });
 
 test("item novo acertado é promovido (nunca venceu, logo está vencido)", () => {
@@ -81,7 +80,7 @@ test("branco não avança nem zera: revisa amanhã", () => {
 
 test("o nível não passa do último intervalo definido", () => {
   const { app, qid } = app1();
-  const maximo = app.json("SRS_INTERVALOS").length;
+  const maximo = app.get("SRS_NIVEL_MAX");
   for (let i = 0; i < maximo + 5; i++) {
     /* Vence o item antes de cada acerto: sem isso a promoção seria
        corretamente recusada e o teste nunca chegaria ao teto. */

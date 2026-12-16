@@ -61,3 +61,10 @@ Confira o *changelog* do Supabase antes de subir — este arquivo é
 carregado no boot de todos os usuários, e a autenticação depende dele.
 Vale testar login, cadastro e uma resposta de questão (que exercita a
 fila de escrita) antes de publicar.
+
+## Agendamento FSRS
+
+O arquivo `ts-fsrs-5.2.3.js` é o `dist/index.umd.js` do pacote
+[ts-fsrs 5.2.3](https://www.npmjs.com/package/ts-fsrs/v/5.2.3), com licença
+MIT em `ts-fsrs-LICENSE`. Para atualizar, extraia o pacote com `npm pack`
+e copie o UMD e a licença. Atualize o caminho no index e no harness de testes.

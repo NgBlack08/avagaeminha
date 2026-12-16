@@ -12,6 +12,7 @@ const VIEWS = [
   { id: "planoestudo",nome: "Plano de Estudo",       ico: "📅", secao: "Treinamento" },
   { id: "jornada",    nome: "Modo Campanha",         ico: "🎮", secao: "Treinamento" },
   { id: "banco",      nome: "Banco de Questões",     ico: "▤", secao: "Treinamento" },
+  { id: "caderno",    nome: "Caderno de Erros",       ico: "▤", secao: "Treinamento" },
   { id: "simulado",   nome: "Simulado Adaptativo",   ico: "▶", secao: "Treinamento" },
   { id: "prova",      nome: "Modo Prova",            ico: "◈", secao: "Treinamento" },
   { id: "desempenho", nome: "Desempenho",            ico: "◐", secao: "Treinamento" },
@@ -201,6 +202,7 @@ window.addEventListener("popstate", (e) => {
    tokens no hash em vez de nome de view — então não passa em viewsValidas e
    vai para o Dashboard sozinho, que é o comportamento desejado. */
 function iniciarApp({ novoAcesso = false } = {}) {
+  SIM = null;
   const root = document.getElementById("approot");
   if (root) root.classList.remove("no-sidebar");
   /* Redesenho "Atlas de prova" (v7.282): o tema claro passou a ser o papel
@@ -239,6 +241,7 @@ async function tratarRetornoMercadoPago() {
 }
 
 const ATLAS_ICONES = {
+  caderno: "M5 3h15v18H5z M9 3v18 M3 8h3 M3 16h3 M12 8h5 M12 12h5",
   "dashboard": "M3 4h7v8H3z M14 4h7v5h-7z M3 16h7v4H3z M14 13h7v7h-7z",
   "planoestudo": "M3 6h18v15H3z M3 10h18 M7 3v5m10-5v5 M7 14h3m3 0h3",
   "jornada": "M5 21V3m0 1c5-4 9 4 15 0l-2 6 2 3c-6 4-10-4-15 0",
@@ -302,6 +305,16 @@ function navBtn(v) {
 
 async function navigate(view, opts = {}) {
   const fromPopstate = !!opts.fromPopstate;
+  if ((opts.reteste || (view === currentView && view === "banco")) && pendenciaEstudo()) return;
+  if (SIM && currentView === "simulado" && !SIM.finalizado) {
+    if (pendenciaEstudo()) {
+      if (fromPopstate) history.pushState({ view: currentView }, "", "#" + currentView);
+      return;
+    }
+    if (view === "simulado") return;
+    if (SIM.respostas.length > SIM.idx) SIM.idx++;
+    SIM.saiu = Date.now();
+  }
   /* Proteção: sair de uma prova em andamento encerra e corrige. */
   if (PROVA && !PROVA.finalizada && view !== "prova") {
     const ok = await mostrarConfirm("Você está com uma prova em andamento. Sair agora vai ENCERRAR e corrigir a prova. Deseja sair?", "Encerrar prova em andamento?");
@@ -350,7 +363,7 @@ async function navigate(view, opts = {}) {
   renderSidebar();
   closeSidebar();
   const fn = {
-    dashboard: renderDashboard, planoestudo: renderPlanoEstudo, banco: renderBanco, simulado: renderSimulado,
+    dashboard: renderDashboard, planoestudo: renderPlanoEstudo, banco: renderBanco, caderno: renderCaderno, simulado: renderSimulado,
     prova: renderProva, ranking: renderRanking, raiox: renderRaioX, pegadinhas: renderPegadinhas,
     predicao: renderPredicao, estrategias: renderEstrategias, perfil: renderPerfil, admin: renderAdmin,
     planos: renderPlanos, jornada: renderJornada, desempenho: renderDesempenho,
@@ -1170,6 +1183,7 @@ let bancoPagina = 0;
    disparados por cada troca de filtro. */
 let bancoFiltrosAbertos = null;
 function irPaginaBanco(delta) {
+  if (pendenciaEstudo()) return;
   bancoPagina += delta;
   renderBanco();
   window.scrollTo(0, 0);
@@ -1218,6 +1232,7 @@ function setBancoModoVisual(modo) {
 }
 
 function irQuestaoBanco(delta) {
+  if (pendenciaEstudo()) return;
   bancoIndice += delta;
   renderBanco();
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1672,11 +1687,11 @@ function questaoCardHtml(q, opts) {
   const diff = "●".repeat(q.dificuldade) + "○".repeat(3 - q.dificuldade);
   /* onRespondido: gancho genérico chamado ao fim de responder(), depois de
      a explicação estar na tela — é por ele que o Modo Campanha avança. */
-  qUI[q.id] = { confianca: null, respondida: false, inicio: Date.now(), modo, origemReteste: opts.origemReteste,
+  qUI[q.id] = { confianca: null, respondida: false, inicio: Date.now(), modo, ocultarTema: opts.ocultarTema, origemReteste: opts.origemReteste,
     onRegistrado: opts.onRegistrado || null, onRespondido: opts.onRespondido || null };
   /* Reteste e questão do dia não mostram destaque de estratégia: seria dica
      ANTES da resposta, e ela entraria como primeira tentativa na medida do alvo. */
-  const dest = modo === "reteste" || modo === "dia" ? null : destaqueDaQuestao(q.id);
+  const dest = opts.ocultarTema || modo === "reteste" || modo === "dia" ? null : destaqueDaQuestao(q.id);
   const e = dest && dest.estrategia;
   /* Atlas de prova: com texto-base, nos contextos de uma questão por vez
      (Questão única, Simulado, Campanha), o item fica fixo ao lado do texto
@@ -1696,7 +1711,7 @@ function questaoCardHtml(q, opts) {
       </div>
       <p class="ef-why">${escapeHtml(e.porqueTrecho)}</p>
     </div>` : ""}
-    <div class="q-head">
+    <div class="q-head" ${opts.ocultarTema ? 'style="display:none"' : ""}>
       <span class="tag accent">${q.id}</span>
       <span class="tag" title="Provas em que este item cai, pelo conteúdo programático">${etiquetaAbrangencia(q)}</span>
       <span class="tag">${q.disciplina}</span>
@@ -1911,6 +1926,7 @@ function escolherResposta(qid, resposta) {
   ok.textContent = ui.escolha ? "Confirmar: " + rotuloEscolha(q, ui.escolha) : "Confirmar";
 }
 function confirmarResposta(qid) {
+  if (pendenciaEstudo()) return;
   const ui = qUI[qid];
   if (ui && ui.escolha && !ui.respondida) responder(qid, ui.escolha);
 }
@@ -2029,6 +2045,8 @@ let timerInterval = null;
 function iniciarTimersVisiveis() {
   clearInterval(timerInterval);
   timerInterval = setInterval(() => {
+    atualizarFoco();
+    if (SIM?.pausa) return;
     document.querySelectorAll(".q-timer").forEach(el => {
       const qid = el.id.slice(3);
       const ui = qUI[qid];
@@ -2045,8 +2063,10 @@ async function responder(qid, resposta) {
   if (!ui || ui.respondida) return;
   ui.respondida = true;
   const tempoMs = Date.now() - ui.inicio;
-  const res = registrarResposta(qid, resposta, tempoMs, ui.confianca);
   const q = QUESTOES.find(x => x.id === qid);
+  const diagnostico = ui.modo === "simulado" && SIM?.modo === "diagnostico";
+  const res = diagnostico ? { correta: resposta === q.gabarito, gabarito: q.gabarito }
+    : registrarResposta(qid, resposta, tempoMs, ui.confianca);
   /* onRegistrado roda JÁ, antes do await da explicação: se a página cair
      nesse intervalo, quem acompanha a sessão (Modo Campanha) não perde a
      resposta que o histórico global já gravou. */
@@ -2065,12 +2085,13 @@ async function responder(qid, resposta) {
 
   /* revela destaques de palavras perigosas no enunciado, preservando o
      recorte da estratégia quando o usuário veio da aba Estratégias */
-  const dest = ui.modo === "reteste" || ui.modo === "dia" ? null : destaqueDaQuestao(qid);
+  const dest = ui.ocultarTema || ui.modo === "reteste" || ui.modo === "dia" ? null : destaqueDaQuestao(qid);
   $("#qe-" + qid).innerHTML = ligarRefsTexto(q, dest
     ? highlightEnunciado(q.enunciado, dest.trecho, "Trecho que materializa a estratégia: " + dest.estrategia.nome)
     : highlightPerigos(q.enunciado));
   const cardQ = $("#qc-" + qid);
   if (cardQ) { cardQ.classList.add("respondida"); cardQ.classList.remove("escolheu"); }
+  if (ui.ocultarTema) cardQ.querySelector(".q-head").style.display = "";
   recolherItem(qid, false); /* reabre o item e acerta o botão (antes ficava "Abrir ▾" com o item aberto) */
   $("#qa-" + qid).style.display = "none";
   const blocoConf = $("#qcb-" + qid);
@@ -2102,12 +2123,12 @@ async function responder(qid, resposta) {
     : res.correta ? `Você acertou · gabarito: ${gabTxt}` : `Você errou · gabarito: ${gabTxt}`;
   /* XP desta tentativa, pela regra do engine (só a última tentativa entra no recorte) */
   const ultimaH = (APP_STATE.respostas[qid] || []).slice(-1)[0];
-  const xpGanho = ultimaH ? detalharXP({ qids: [qid], desde: ultimaH.data || 0 }).total : 0;
+  const xpGanho = !diagnostico && ultimaH ? detalharXP({ qids: [qid], desde: ultimaH.data || 0 }).total : 0;
   const xpTxt = ` No treino: +${xpGanho} XP.`;
   /* Na PM-BA (FCC/IBFC) errar não desconta: o "−1 ponto" da CEBRASPE
      ensinaria a deixar em branco numa prova em que o branco só perde. */
   const semDesconto = editalDoFoco()?.descontoPorErro === false;
-  const efeito = (branco
+  const efeito = diagnostico ? "Pré-teste sem pontuação." : (branco
       ? (semDesconto ? "Na prova, branco vale 0 — e como errar não desconta, chutar nunca é pior que deixar em branco." : "Na prova, branco vale 0: não soma nem desconta.")
     : res.correta ? `Você marcou ${marcou}. Na prova: +1 ponto.`
     : semDesconto ? `Você marcou ${marcou}. Na prova: 0 ponto (errar não desconta nesta banca).`
@@ -2119,6 +2140,8 @@ async function responder(qid, resposta) {
   const resultadoHtml = `<div class="resultado veredito ${cls}" role="status"><strong>${titulo}</strong>
       <span>${efeito} <span class="veredito-tempo">Seu tempo: ${tSeg} s (ideal: ${q.tempoIdealSeg} s).</span></span></div>`
     + notaCalibracaoHtml(ui.confianca, branco, res.correta)
+    + (precisaExplicar({ ...res, branco, confianca: ui.confianca }) ? microHtml(q,true) : "")
+    + (!diagnostico && APP_STATE.srs[qid] ? '<p class="hint">Revisão FSRS em ' + new Date(APP_STATE.srs[qid].proxima).toLocaleDateString("pt-BR") + '</p>' : "")
     + (ui.origemReteste ? `<section class="reteste-contexto"><h3>Compare as duas questões</h3><p>${branco
       ? "Você deixou o novo item em branco. Confira abaixo o que decide o gabarito."
       : res.correta ? "Você acertou a primeira tentativa em outro item do mesmo padrão."
@@ -2146,7 +2169,11 @@ async function responder(qid, resposta) {
      o aluno precisa do botão para seguir no simulado. insertAdjacentHTML,
      não innerHTML +=, que recriaria o veredito e tiraria o foco dele. */
   if (ui.modo === "simulado" && SIM) {
-    SIM.respostas.push({ qid, resposta, correta: res.correta, branco, tempoMs });
+    const tentativa = { qid, resposta, correta: res.correta, branco, tempoMs, confianca: ui.confianca, data: Date.now() };
+    SIM.respostas.push(tentativa);
+    if (diagnostico && !gravarEstudo("diagnosticos", qid, tentativa))
+      alvo.insertAdjacentHTML("beforeend", '<p role="alert">Não foi possível salvar o pré-teste neste navegador.</p>');
+    atualizarFoco();
     alvo.insertAdjacentHTML("beforeend", `<div style="margin-top:14px">
       <button class="btn" onclick="proximaSimulado()">${SIM.idx + 1 >= SIM.questoes.length ? "Ver resultado →" : "Próxima questão →"}</button></div>`);
   }
@@ -2200,7 +2227,17 @@ async function responder(qid, resposta) {
    SIMULADO ADAPTATIVO (Módulo 7)
    ================================================================ */
 function renderSimulado() {
-  if (SIM && !SIM.finalizado) { renderQuestaoSimulado(); return; }
+  if (SIM && !SIM.finalizado) {
+    if (SIM.saiu) {
+      const fora = Date.now() - SIM.saiu;
+      SIM.inicio += fora;
+      SIM.bloco += fora;
+      SIM.saiu = null;
+    }
+    if (SIM.idx >= SIM.questoes.length) return finalizarSimulado();
+    return renderQuestaoSimulado();
+  }
+  const modoAnterior = $("#sim-modo")?.value, nAnterior = $("#sim-n")?.value;
   const devidas = questoesDevidas().length;
   MAIN().innerHTML = topbar("Simulado Adaptativo",
     "Seleção inteligente: prioriza seus pontos fracos, revisões devidas e a dificuldade certa para o seu nível") +
@@ -2214,18 +2251,30 @@ function renderSimulado() {
       ${formatoToggleHtml(simFiltros, {}, "setFormatoSim", formatoPadraoSimulado())}
       ${mselHtml(simFiltros, "concurso", "sim:concurso", "Concurso", CONCURSOS.map(c => ({ v: c.id, t: c.id })), "toggleFiltroSimMulti")}
       ${mselHtml(simFiltros, "disciplina", "sim:disciplina", "Disciplina", listaDisciplinas().map(d => ({ v: d, t: d })), "toggleFiltroSimMulti")}
-      <label class="f">Modo<select id="sim-modo">
+      <label class="f">Modo<select id="sim-modo" onchange="dicaSimulado()">
         <option value="adaptativo" selected>Adaptativo (recomendado)</option>
+        <option value="intercalado">Intercalado · 3 a 4 assuntos</option>
         <option value="revisao">Revisão espaçada (${devidas} devidas)</option>
         <option value="erradas">Só questões que errei</option>
       </select></label>
     </div>
-    <div style="font-size:12px;color:var(--muted);margin-top:2px">Sem marcar concurso ou disciplina, o simulado sorteia entre todos${APP_STATE.config.concursoFoco ? ` (seu foco: ${APP_STATE.config.concursoFoco})` : ""} — priorizando adaptativamente seus pontos fracos.</div>
+    <div class="hint" id="sim-dica" aria-live="polite"></div>
     <button class="btn" onclick="iniciarSimulado()">▶ Começar</button>
     <div class="aviso">${editalDoFoco()?.descontoPorErro === false
       ? `Nesta prova o erro não desconta e o branco vale zero: <b>marque sempre</b>, como faria na prova.`
       : `Correção estilo CEBRASPE: <b>cada erro anula um acerto</b>; em branco não pontua. Use o botão "Em branco" estrategicamente, como faria na prova.`}</div>
-  </div>`;
+  </div>` + diagnosticoHtml();
+  if (modoAnterior) $("#sim-modo").value = modoAnterior;
+  if (nAnterior) $("#sim-n").value = nAnterior;
+  dicaSimulado();
+}
+function dicaSimulado() {
+  $("#sim-dica").textContent = {
+    adaptativo: "Prioriza pontos fracos e revisões. Deixe os filtros em branco para incluir toda a trilha.",
+    intercalado: "Alterne entre 3 e 4 assuntos prioritários. O tema só aparece após a resposta. A sessão pode ser menor se faltarem itens.",
+    erradas: "Refaça questões que você errou na última tentativa.",
+    revisao: "Inclui as revisões vencidas da sua trilha, independentemente dos filtros."
+  }[$("#sim-modo").value];
 }
 /* Filtros do Simulado (concurso/disciplina) — persistem entre renders,
    mesmo padrão de bancoFiltros; sem isto, marcar uma caixa no dropdown
@@ -2247,7 +2296,10 @@ async function iniciarSimulado() {
      mesmo efeito. */
   const filtros = { concurso: simFiltros.concurso, disciplina: simFiltros.disciplina, formato: simFiltros.formato || formatoPadraoSimulado() };
   let questoes;
-  if (modo === "revisao") {
+  if (modo === "intercalado") {
+    questoes = montarIntercalado(n, filtros);
+    if (!questoes.length) return mostrarAlerta("Amplie os filtros para incluir ao menos 5 questões de 3 assuntos diferentes.");
+  } else if (modo === "revisao") {
     questoes = embaralhar(questoesDevidas()).slice(0, n);
     if (!questoes.length) { await mostrarAlerta("Nenhuma revisão devida no momento. Bom sinal! Use o modo adaptativo."); return; }
   } else if (modo === "erradas") {
@@ -2257,31 +2309,36 @@ async function iniciarSimulado() {
     questoes = montarSimulado(n, filtros);
     if (!questoes.length) { await mostrarAlerta("Nenhuma questão encontrada com esses filtros."); return; }
   }
-  SIM = { questoes, idx: 0, respostas: [], inicio: Date.now(), finalizado: false };
+  SIM = { modo, questoes, idx: 0, respostas: [], inicio: Date.now(), finalizado: false };
   renderQuestaoSimulado();
 }
 function renderQuestaoSimulado() {
   const q = SIM.questoes[SIM.idx];
   const pct = (SIM.idx / SIM.questoes.length) * 100;
-  MAIN().innerHTML = topbar("Simulado Adaptativo",
+  const titulo = SIM.modo === "diagnostico" ? "Diagnóstico relâmpago" : SIM.modo === "intercalado" ? "Sessão intercalada" : "Simulado Adaptativo";
+  MAIN().innerHTML = topbar(titulo,
     `Questão ${SIM.idx + 1} de ${SIM.questoes.length}`,
     `<button class="btn ghost small" onclick="abandonarSimulado()">✕ Encerrar</button>`) +
   `<div class="sim-progress"><i style="width:${pct}%"></i></div>` +
-  questaoCardHtml(q, { modo: "simulado" });
+  focoHtml() + questaoCardHtml(q, { modo: "simulado", ocultarTema: ["intercalado","diagnostico"].includes(SIM.modo) });
+  atualizarFoco();
   iniciarTimersVisiveis();
 }
 function proximaSimulado() {
+  if (pendenciaEstudo()) return;
   SIM.idx++;
   if (SIM.idx >= SIM.questoes.length) { finalizarSimulado(); return; }
   renderQuestaoSimulado();
   window.scrollTo(0, 0);
 }
 function abandonarSimulado() {
+  if (pendenciaEstudo()) return;
   if (SIM && SIM.respostas.length) { finalizarSimulado(); }
   else { SIM = null; renderSimulado(); }
 }
 function finalizarSimulado() {
   SIM.finalizado = true;
+  if (SIM.modo === "diagnostico") return resultadoDiagnostico(SIM);
   const r = SIM.respostas;
   const acertos = r.filter(x => x.correta && !x.branco).length;
   const erros = r.filter(x => !x.correta && !x.branco).length;
@@ -2910,6 +2967,7 @@ function provaRevisaoHtml(d, i) {
     <div class="resultado ${cls}">
       Sua resposta: <b>${suaTxt}</b> · Gabarito: <b>${gabTxt}</b>${d.branco ? " (em branco não pontua nem desconta)" : d.correta ? " — você acertou" : (editalDoFoco()?.descontoPorErro === false ? " — erro vale 0, não desconta" : " — este erro anulou um acerto")}
     </div>
+    ${precisaExplicar(d) ? microHtml(q,false) : ""}
     ${!c ? `<div class="comentario"><div class="bloco">Explicação indisponível — não foi possível carregar os comentários desta disciplina. Recarregue a página para tentar de novo.</div></div>` : `
     <div class="comentario">
       <div class="bloco"><b>Resolução</b><span class="pre">${escapeHtml(c.resolucao)}</span></div>
