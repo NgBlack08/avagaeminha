@@ -96,3 +96,38 @@ test("aviso de pausa combina tempo e queda entre blocos de cinco respostas", () 
   assert.equal(aviso(20),"");
   assert.match(aviso(25),/25 minutos/);
 });
+
+test("sincronização importa a v7.320 e recupera o caderno e o pré-teste em outro aparelho", async () => {
+  const a = criarApp(), b = criarApp();
+  let nuvem;
+  for (const app of [a,b]) {
+    app.logar("aluno");
+    app.ctx.supa.rpc = async (nome, args) => {
+      assert.equal(nome,"sincronizar_estudo");
+      assert.equal(args.conta,"aluno");
+      nuvem ||= args.dados;
+      return {data:nuvem};
+    };
+  }
+  a.rodar('localStorage.setItem(chaveEstudo(),JSON.stringify({notas:{q:{texto:"Regra",data:2}},diagnosticos:{q:{correta:true,data:1}}}))');
+  await a.chamar("sincronizarEstudo");
+  await b.chamar("sincronizarEstudo");
+  assert.equal(b.get("lerEstudo().notas.q.texto"),"Regra");
+  assert.equal(b.get("lerEstudo().diagnosticos.q.correta"),true);
+  assert.deepEqual(b.json("APP_STATE.respostas"),{});
+  b.ctx.navigator.onLine = false;
+  b.chamar("gravarEstudo","notas","q",{texto:"Nova",data:3});
+  b.ctx.navigator.onLine = true;
+  await b.chamar("sincronizarEstudo");
+  assert.equal(b.get("lerEstudo().notas.q.texto"),"Nova");
+});
+
+test("retorno de uma conta anterior não grava na conta atual",async () => {
+  const app=criarApp();
+  app.logar("um");
+  app.ctx.supa.rpc=async()=>({data:{notas:{q:{data:2,texto:"privado"}}}});
+  const p=app.chamar("sincronizarEstudo");
+  app.logar("dois");
+  await p;
+  assert.deepEqual(app.json("lerEstudo().notas"),{});
+});

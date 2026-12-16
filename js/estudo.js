@@ -1,5 +1,67 @@
-/* Treino ativo. O caderno e o pré-teste são privados por conta e navegador,
-   separados dos registros de resposta, XP e revisão do servidor. */
+/* O cache por conta também conserva gravações feitas sem conexão.
+   No login e na reconexão reconciliamos inclusive os registros da v7.320. */
+let falhaEstudo = false;
+let repeticaoEstudo;
+let versaoSyncEstudo = 0;
+function statusEstudo() {
+  return falhaEstudo ? "Sincronização pendente. Tentaremos novamente quando houver conexão."
+    : "Sincronização com a sua conta ativa.";
+}
+
+async function sincronizarEstudo(alteracao) {
+  if (MODO !== "cloud" || !CURRENT_USER) return;
+  const dono = CURRENT_USER.id;
+  const versao = ++versaoSyncEstudo;
+  const mesmaConta = () => CURRENT_USER?.id === dono && MODO === "cloud";
+  if (!alteracao) clearTimeout(repeticaoEstudo);
+  try {
+    if (navigator.onLine === false) throw Error("offline");
+    const { data, error } = await supa.rpc("sincronizar_estudo", {
+      conta: dono, dados: alteracao || lerEstudo(), completo: !alteracao
+    });
+    if (!mesmaConta()) return;
+    if (error || !data) throw Error("sync");
+    // Releitura após o await protege edições locais feitas durante a chamada.
+    const local = lerEstudo();
+    for (const tipo of ["notas","diagnosticos"]) {
+      for (const [id,r] of Object.entries(data[tipo] || {})) {
+        if (Number.isFinite(r?.data) && (!local[tipo][id] || local[tipo][id].data <= r.data))
+          local[tipo][id] = r;
+      }
+    }
+    localStorage.setItem(chaveEstudo(),JSON.stringify(local));
+    if (!alteracao) falhaEstudo = false;
+  } catch {
+    if (!mesmaConta()) return;
+    falhaEstudo = true;
+    clearTimeout(repeticaoEstudo);
+    if (navigator.onLine !== false) repeticaoEstudo = setTimeout(() => {
+      if (mesmaConta()) sincronizarEstudo();
+    },60000);
+    repeticaoEstudo?.unref?.();
+  }
+  if (versao === versaoSyncEstudo || falhaEstudo) {
+    document.querySelectorAll?.(".status-estudo").forEach(el => el.textContent = statusEstudo());
+  }
+}
+window.addEventListener("online", () => sincronizarEstudo());
+
+function historicoPreHtml() {
+  const dados = lerEstudo().diagnosticos;
+  const qs = QUESTOES.filter(q => dados[q.id] && questaoLiberada(q));
+  if (!qs.length) return "";
+  return '<details class="card estudo-painel"><summary>Histórico de pré-testes · ' + qs.length + ' questões</summary>' +
+    agruparItens(qs,q => q.disciplina).map(g => '<details><summary>' + escapeHtml(g[0].disciplina) +
+      ' · ' + g.filter(q => dados[q.id].correta).length + '/' + g.length + ' acertos</summary>' +
+      g.sort((a,b) => dados[b.id].data - dados[a.id].data).map(q => {
+        const r = dados[q.id];
+        return '<div class="estudo-item">' + new Date(r.data).toLocaleDateString("pt-BR") + ' · ' +
+          escapeHtml(q.subassunto || q.assunto) + ' · ' + (r.branco ? "Em branco" : !r.correta ? "Erro" : r.confianca === 1 ? "Acerto no chute" : "Acerto") +
+          '<details><summary>' + escapeHtml(q.id) + '</summary><p>' + escapeHtml(q.enunciado) +
+          '</p>Resposta · ' + escapeHtml(rotuloResposta(q,r.resposta)) + ' · Gabarito · ' + escapeHtml(rotuloResposta(q,q.gabarito)) + '</details></div>';
+      }).join("") + '</details>').join("") + '</details>';
+}
+
 function chaveEstudo() {
   return "questlab.estudo.v1." + (CURRENT_USER?.id || "local");
 }
@@ -21,6 +83,7 @@ function gravarEstudo(campo, id, registro) {
   dados[campo][id] = registro;
   try {
     localStorage.setItem(chaveEstudo(), JSON.stringify(dados));
+    sincronizarEstudo({ [campo]: { [id]: registro } });
     return true;
   } catch { return false; }
 }
@@ -74,7 +137,7 @@ function diagnosticoHtml() {
         `<option value="${escapeHtml(g[0].disciplina)}">${escapeHtml(g[0].disciplina)} · ${Math.min(10,g.length)} questões</option>`).join("")}</select></label>
       <button class="btn ghost" onclick="iniciarDiagnostico()">Iniciar pré-teste</button></div>` :
       "<p>Nenhuma disciplina sem treino com pelo menos 5 questões novas nesta trilha.</p>"}
-    <small>O histórico do pré-teste fica neste navegador. <button class="link-btn" onclick="navigate('caderno')">Ver Caderno de Erros →</button></small>
+    <small><span class="status-estudo">${statusEstudo()}</span> <button class="link-btn" onclick="navigate('caderno')">Ver Caderno de Erros →</button></small>
   </section>`;
 }
 
@@ -139,7 +202,7 @@ function microHtml(q, obrigatorio, nota = {}) {
       <label>Conceito B ou exceção<input maxlength="140" placeholder="Qual a diferença?" value="${escapeHtml(nota.b || "")}"></label>
     </div>` : ""}
     <div class="estudo-linha"><button class="btn small">Salvar no caderno</button>
-    <small>${obrigatorio ? "Obrigatório para avançar. " : ""}Salvo neste navegador.</small></div>
+    <small>${obrigatorio ? "Obrigatório para avançar. " : ""}Salvo na sua conta após sincronizar.</small></div>
     <div role="alert"></div>
   </form>`;
 }
@@ -148,7 +211,7 @@ function notaHtml(nota) {
   return `<div class="micro estudo-painel" role="status"><strong>Minha explicação</strong><p>${escapeHtml(nota.texto)}</p>
     ${nota.a && nota.b ? `<table class="estudo-tabela"><thead><tr><th>Conceito A / regra</th><th>Conceito B / exceção</th></tr></thead>
     <tbody><tr><td>${escapeHtml(nota.a)}</td><td>${escapeHtml(nota.b)}</td></tr></tbody></table>` : ""}
-    <small>Salvo no Caderno de Erros deste navegador.</small></div>`;
+    <small>Salvo no Caderno de Erros. <span class="status-estudo">${statusEstudo()}</span></small></div>`;
 }
 
 function salvarMicro(form) {
@@ -246,7 +309,7 @@ function itensCaderno() {
 function renderCaderno() {
   const itens = itensCaderno();
   const disciplinas = [...new Set(itens.map(x => x.q.disciplina))].sort();
-  MAIN().innerHTML = topbar("Caderno de Erros", "Erros, itens em branco e acertos no chute. Suas explicações e comparações ficam neste navegador.") +
+  MAIN().innerHTML = topbar("Caderno de Erros", "Erros, itens em branco e acertos no chute. <span class='status-estudo'>" + statusEstudo() + "</span>") + historicoPreHtml() +
     `<section class="card estudo-painel"><div class="estudo-linha">
     <label class="f">Disciplina<select id="cad-disc" onchange="listarCaderno()"><option value="">Todas</option>
       ${disciplinas.map(d => `<option>${escapeHtml(d)}</option>`).join("")}</select></label>

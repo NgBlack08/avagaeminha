@@ -816,6 +816,7 @@ async function carregarEstadoNuvem(user) {
   }
 
   reaplicarPendentes(user.id);
+  await sincronizarEstudo();
 
   const houveFalha = leitura.some(falhou);
   if (houveFalha) {

@@ -157,7 +157,7 @@ function criarSupaFake() {
   }
 
   return {
-    cliente: { from: tabela, rpc: async () => ({ error: null, data: null }) },
+    cliente: { from: tabela, rpc: async (nome, args) => ({ error: null, data: nome === "sincronizar_estudo" ? args.dados : null }) },
     chamadas,
     controle,
     leitura,
