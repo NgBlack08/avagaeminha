@@ -4292,6 +4292,7 @@ function brierPerfilHtml(g) {
       <div class="brier-kpi"><span class="brier-rot">Brier Score</span><b class="brier-num tnum">${fmt(geral.brier)}</b><small class="hint">${geral.n} respostas${geral.nivel === "insuficiente" ? ` · mín. ${BRIER_MIN_RESPOSTAS}` : ""}</small></div>
     </div>
     <div class="brier-lista">${geral.faixas.map(faixa).join("")}</div>
+    ${errosCertezaHtml()}
     ${linhas.length > 1 ? `<details class="brier-detalhes"><summary>Brier por disciplina (${linhas.length})</summary><div class="brier-disc-lista">${linhas.map(x => `<div class="radar-linha"><span>${escapeHtml(x.d)}</span>
       <span class="pct tnum">${fmt(x.brier)} · ${x.n}</span></div>`).join("")}</div></details>` : ""}
     <p class="hint brier-nota">"Chute" equivale ao acerto ao acaso (50% em Certo/Errado; 20% ou 25% em A–E), "dúvida" a 70% e "certeza" a 95%. O traço vertical indica o percentual declarado; real bem abaixo na faixa "certeza" sinaliza excesso de confiança. O Brier (0 a 1, menor é melhor) também sobe com a incerteza.</p>
@@ -4335,6 +4336,27 @@ function quadrantesPerfilHtml() {
     ${poucos && comDados.length ? `<p class="hint quad-nota">${poucos} ${poucos === 1 ? "disciplina ainda tem" : "disciplinas ainda têm"} menos de ${QUADRANTE_MIN_RESPOSTAS} questões com tempo medido.</p>` : ""}
     <p class="hint quad-nota">"Rápido" é até o tempo ideal da questão, que é uma estimativa. Use a sugestão como orientação, não como diagnóstico.</p>
   </div>`;
+}
+
+/* Botão "Revisar erros com certeza" no cartão de calibração. */
+function errosCertezaHtml() {
+  const n = errosComCerteza().length;
+  if (!n) return "";
+  const sessao = Math.min(n, ERROS_CERTEZA_MAX_SESSAO);
+  return `<div class="quad-acao brier-erros-certeza">
+    <p><b>${n} ${n === 1 ? "erro marcado" : "erros marcados"} com certeza.</b> São os enganos que você não percebe na hora da prova: refaça e leia o comentário de cada um.</p>
+    <button type="button" class="btn small" onclick="revisarErrosComCerteza()">Revisar erros com certeza (${sessao === n ? sessao : `${sessao} de ${n}`})</button>
+  </div>`;
+}
+
+async function revisarErrosComCerteza() {
+  const fila = errosComCerteza().map(id => QUESTOES_POR_ID.get(id)).filter(Boolean).slice(0, ERROS_CERTEZA_MAX_SESSAO);
+  if (!fila.length) { await mostrarAlerta("Você não tem erros marcados com certeza nesta trilha."); return; }
+  if (typeof podeTrocarSimulado === "function" && !(await podeTrocarSimulado())) return;
+  await navigate("simulado");
+  if (currentView !== "simulado") return;
+  SIM = { questoes: embaralhar(fila), idx: 0, respostas: [], inicio: Date.now(), finalizado: false, titulo: "Erros com certeza" };
+  renderQuestaoSimulado();
 }
 
 async function acaoQuadrante(disciplina, quad) {

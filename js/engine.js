@@ -2320,6 +2320,20 @@ function quadrantesPorDisciplina() {
   }).sort((a, b) => b.n - a.n || a.disciplina.localeCompare(b.disciplina, "pt-BR"));
 }
 
+/* Erros com certeza: questões da trilha cuja ÚLTIMA tentativa respondida
+   (branco não conta) foi um erro marcado com confiança "certeza". São as
+   mais perigosas na prova, porque o aluno não desconfia do engano. Acertar
+   a questão depois tira ela da lista. Mais recentes primeiro. */
+const ERROS_CERTEZA_MAX_SESSAO = 15;
+function errosComCerteza() {
+  const out = [];
+  for (const [qid, hist] of Object.entries(respostasDoEscopo())) {
+    const ultima = [...(hist || [])].reverse().find(h => h && !h.branco);
+    if (ultima && !ultima.correta && ultima.confianca === 3) out.push({ qid, data: ultima.data || 0 });
+  }
+  return out.sort((a, b) => b.data - a.data).map(x => x.qid);
+}
+
 /* ---------------- Plano de Estudo Dirigido ----------------
    Cruza três coisas que já existiam isoladas no app: dias até a prova
    (config.dataProva), o quanto cada disciplina "pesa" na banca segundo
