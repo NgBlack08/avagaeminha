@@ -2389,7 +2389,7 @@ async function iniciarSimulado() {
 function renderQuestaoSimulado() {
   const q = SIM.questoes[SIM.idx];
   const pct = (SIM.idx / SIM.questoes.length) * 100;
-  const titulo = SIM.modo === "diagnostico" ? "Diagnóstico relâmpago" : SIM.modo === "intercalado" ? "Sessão intercalada" : "Simulado Adaptativo";
+  const titulo = SIM.titulo || (SIM.modo === "diagnostico" ? "Diagnóstico relâmpago" : SIM.modo === "intercalado" ? "Sessão intercalada" : "Simulado Adaptativo");
   MAIN().innerHTML = topbar(titulo,
     `Questão ${SIM.idx + 1} de ${SIM.questoes.length}`,
     `<button class="btn ghost small" onclick="abandonarSimulado()">✕ Encerrar</button>`) +
@@ -4278,6 +4278,71 @@ function brierPerfilHtml(g) {
   </div>`;
 }
 
+/* Quadrantes de tempo por disciplina (engine.js, quadrantesPorDisciplina)
+   com a ação do quadrante-problema mais frequente. Os botões levam a uma
+   prática concreta: refazer os erros rápidos, revisar os erros lentos no
+   Caderno ou um bloco cronometrado para os acertos lentos. */
+const QUADRANTE_CORES = { "rapido-certo": "ok", "lento-certo": "warn", "rapido-errado": "bad", "lento-errado": "bad" };
+const QUADRANTE_CURTO = { "rapido-certo": "rápido e certo", "lento-certo": "lento e certo", "rapido-errado": "rápido e errado", "lento-errado": "lento e errado" };
+function quadrantesPerfilHtml() {
+  const lista = quadrantesPorDisciplina();
+  if (!lista.length) return "";
+  const comDados = lista.filter(d => d.n >= QUADRANTE_MIN_RESPOSTAS);
+  const poucos = lista.length - comDados.length;
+  const linha = d => {
+    const pct = k => Math.round(d.contagem[k] / d.n * 100);
+    const acao = d.foco ? QUADRANTE_ACOES[d.foco] : null;
+    return `<div class="quad-disc" style="padding:10px 0;border-top:1px solid var(--line, rgba(0,0,0,.08))">
+      <div><b>${escapeHtml(d.disciplina)}</b> <span class="hint">${d.n} questões com tempo medido</span></div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0">${Object.keys(QUADRANTE_CURTO).map(k =>
+        `<span class="tag ${d.contagem[k] ? QUADRANTE_CORES[k] : ""}" title="${QUADRANTES_TEMPO[k]}">${QUADRANTE_CURTO[k]}: ${pct(k)}% (${d.contagem[k]})</span>`).join("")}</div>
+      ${acao ? `<p style="margin:4px 0"><b>${acao.titulo}:</b> ${acao.dica}</p>
+        <button type="button" class="btn small" data-disc="${escapeHtml(d.disciplina)}" data-quad="${d.foco}"
+          onclick="acaoQuadrante(this.dataset.disc, this.dataset.quad)">${acao.botao}</button>`
+        : `<p class="hint" style="margin:4px 0">Nenhum padrão de tempo pede ação agora.</p>`}
+    </div>`;
+  };
+  return `<div class="card" style="margin-bottom:16px">
+    <h3>⏱ Tempo × acerto por disciplina <span class="hint">trilha atual · última tentativa de cada questão</span></h3>
+    ${comDados.length ? comDados.map(linha).join("")
+      : `<p class="hint">Responda ao menos ${QUADRANTE_MIN_RESPOSTAS} questões de uma disciplina para ver o seu padrão de tempo.</p>`}
+    ${poucos && comDados.length ? `<p class="hint">${poucos} ${poucos === 1 ? "disciplina ainda tem" : "disciplinas ainda têm"} menos de ${QUADRANTE_MIN_RESPOSTAS} questões com tempo medido.</p>` : ""}
+    <p class="hint" style="margin-top:8px">"Rápido" é até o tempo ideal da questão, que é uma estimativa. Use a sugestão como orientação, não como diagnóstico.</p>
+  </div>`;
+}
+
+async function acaoQuadrante(disciplina, quad) {
+  const d = quadrantesPorDisciplina().find(x => x.disciplina === disciplina);
+  if (!d) return;
+  if (quad === "lento-errado") {
+    await navigate("caderno");
+    if (currentView !== "caderno") return;
+    const sel = $("#cad-disc");
+    if (sel && [...sel.options].some(o => o.value === disciplina)) { sel.value = disciplina; listarCaderno(); }
+    return;
+  }
+  let fila;
+  if (quad === "rapido-errado") {
+    fila = embaralhar(d.ids["rapido-errado"].map(id => QUESTOES_POR_ID.get(id)).filter(Boolean)).slice(0, 10);
+  } else if (quad === "lento-certo") {
+    /* Prioriza o formato da prova; se faltar item nele (o banco é quase todo
+       C/E), completa com o outro formato da mesma disciplina. */
+    fila = montarSimulado(10, { disciplina, formato: formatoPadraoSimulado() });
+    if (fila.length < 10) {
+      const ja = new Set(fila.map(q => q.id));
+      fila = fila.concat(montarSimulado(30, { disciplina }).filter(q => !ja.has(q.id)).slice(0, 10 - fila.length));
+    }
+  }
+  if (!fila?.length) { await mostrarAlerta("Não há questões disponíveis para esta ação agora."); return; }
+  if (typeof podeTrocarSimulado === "function" && !(await podeTrocarSimulado())) return;
+  await navigate("simulado");
+  if (currentView !== "simulado") return;
+  /* Título próprio: sem ele a sessão aparecia como "Simulado Adaptativo". */
+  const titulo = quad === "rapido-errado" ? `Erros rápidos · ${disciplina}` : `Bloco cronometrado · ${disciplina}`;
+  SIM = { questoes: fila, idx: 0, respostas: [], inicio: Date.now(), finalizado: false, titulo };
+  renderQuestaoSimulado();
+}
+
 function renderPerfil() {
   const g = statsGerais();
   const evo = evolucaoDiaria();
@@ -4319,6 +4384,7 @@ function renderPerfil() {
     <div class="card stat"><span class="num ${g.calibracao === null ? "" : g.calibracao >= .85 ? "ok" : "warn"}">${g.calibracao === null ? "—" : Math.round(g.calibracao * 100) + "%"}</span><span class="lbl">índice de confiança calibrada*</span></div>
   </div>
   ${brierPerfilHtml(g)}
+  ${quadrantesPerfilHtml()}
   <div class="grid cols-2">
     <div class="card">
       <h3>📈 Evolução diária</h3>

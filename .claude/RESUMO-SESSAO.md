@@ -12,7 +12,8 @@ A prova SESAU-AL (Fisioterapia) já passou (01/11).
 - Fase 1: export do Caderno de Erros para Gemini Notebook (.md). Fase 2: Brier com declarado × real por faixa no Meu Perfil (sem selo), quadrante de tempo no dossiê, cronômetro pausa com aba oculta (não no Modo Prova). Fase 3: `js/elo-engine.js` (Elo por tema subassunto→assunto→disciplina, piso = acaso do formato, só 1ª tentativa, bônus 85% com piso 0,2 só no termo de dificuldade de pesoAdaptativo). Fase 4: andaime no comentário (estratégias abertas só para iniciante que errou/branco/chutou; compacto para avançado com certeza) e `evitarNovatos` no intercalado.
 - Desvios da SPEC aprovados pelo usuário após crítico + estrategista (professor dispensado: nada de conteúdo). Detalhes na memória `motor-adaptativo-spec`. 332/332 testes.
 - Versionado num worktree a partir do commit do motor (com `core.autocrlf=false`: com CRLF, `jornada-ficha.test.js` falha por procurar "\n}\n"), porque outra sessão estava editando os lotes 212–215 (lógica, matemática, estatística, português) — esses lotes, `lotes.json` e `js/gerado/` seguem NÃO commitados na pasta.
-- Pendentes: quadrantes com ação no app; botão "revisar erros com certeza"; calibrar dificuldade por acerto agregado; teste do visibilitychange.
+- Depois (commit local): quadrantes de tempo com ação no Meu Perfil (`quadrantesPorDisciplina`, `acaoQuadrante`: refazer erros rápidos, Caderno filtrado para erros lentos, bloco cronometrado para acertos lentos); agentes dispensados pela regra proporcional.
+- Pendentes: botão "revisar erros com certeza"; calibrar dificuldade por acerto agregado; teste do visibilitychange.
 
 **15/12/2026 — Penal PC-PE comentado no padrão v2 — v7.319 PUBLICADA com OK do usuário (`d6a6748`; site = 7.319 e questões novas no dados-base verificados por curl).**
 - Pedido: rotina de extração com cópia do trecho essencial da lei no comentário e resoluções o mais completas possível. Padrão v2: resolução = gabarito + núcleo + "Alternativa por alternativa" (todas); fundamento = citação + trecho literal (só texto normativo).
@@ -52,7 +53,8 @@ Fase 2 do duelo APLICADA no Supabase em 28/11 (migração `duelo_fase2_remove_co
 Achados do crítico no duelo, **não corrigidos** (deixar para depois da prova): o desafiante escolhe os qids antes do relógio (servidor deveria sortear); gabaritos no bundle; `recusar_desafio` aceita recusa depois de iniciado; farm com n=1; sem expiração; grants amplos em `desafios`. Detalhes em `side-session-notes/.../critico-duelo-fase2.md`.
 Pendente: teste do duelo com duas contas reais.
 
-## Regra permanente (03/12/2026): três agentes ao fim de CADA etapa
+## Regra permanente (03/12/2026, proporcional desde 20/12/2026): agentes ao fim de etapa
+**Os três** em questões/comentários/gabaritos, plano de estudo, sorteio, pontuação, FSRS, motor adaptativo ou Supabase; **só o crítico** em mudança média de interface/lógica; **nenhum** em mudança pequena e aditiva com testes e navegador (avisar o usuário que foi dispensada).
 Crítico, estrategista e **professor-banca** (avaliador de banca de concurso). As definições estão em
 `QuestLab/.claude/agents/*.md`; se o tipo não estiver carregado, usar general-purpose mandando
 ler o arquivo. A memória do professor é `app/.claude/DOSSIE-PROFESSOR.md` (mapa das fontes,

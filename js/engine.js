@@ -2269,6 +2269,57 @@ function classificarQuadranteTempo(r, idealSeg) {
   return rapido ? "rapido-errado" : "lento-errado";
 }
 
+/* Quadrantes de tempo por disciplina, com uma ação recomendada.
+   Cada questão entra uma vez, pela tentativa mais recente respondida com
+   tempo medido (a que diz como o aluno está HOJE). A ação é sugerida para o
+   quadrante-problema mais frequente da disciplina, só com evidência mínima;
+   o aluno vê as contagens e decide. Como o tempo ideal é estimado, a ação é
+   orientação, não diagnóstico. */
+const QUADRANTE_MIN_RESPOSTAS = 10;   /* por disciplina, para sugerir ação */
+const QUADRANTE_MIN_FOCO = 3;         /* itens no quadrante-problema */
+const QUADRANTE_ACOES = {
+  "rapido-errado": {
+    titulo: "Erros rápidos",
+    dica: "Você erra dentro do tempo ideal: costuma ser leitura apressada ou a pegadinha do item. Antes de marcar, releia o comando até o fim e ache a palavra que decide o julgamento.",
+    botao: "Refazer estes erros com calma",
+  },
+  "lento-errado": {
+    titulo: "Erros lentos",
+    dica: "Você gasta tempo e ainda erra: sinal de que falta conteúdo, não atenção. Revise a explicação e o fundamento de cada erro antes de voltar a treinar.",
+    botao: "Revisar no Caderno de Erros",
+  },
+  "lento-certo": {
+    titulo: "Acertos lentos",
+    dica: "Você acerta, mas acima do tempo ideal. Na prova o tempo é limitado: faça um bloco curto mirando o relógio de cada questão.",
+    botao: "Bloco cronometrado (até 10 questões)",
+  },
+};
+const QUADRANTES_PROBLEMA = ["rapido-errado", "lento-errado", "lento-certo"];
+
+function quadrantesPorDisciplina() {
+  const porDisc = new Map();
+  for (const [qid, hist] of Object.entries(respostasDoEscopo())) {
+    const q = QUESTOES_POR_ID.get(qid);
+    const ultima = [...(hist || [])].reverse().find(h => classificarQuadranteTempo(h, q.tempoIdealSeg));
+    if (!ultima) continue;
+    const quad = classificarQuadranteTempo(ultima, q.tempoIdealSeg);
+    const d = porDisc.get(q.disciplina) || { disciplina: q.disciplina, n: 0,
+      contagem: { "rapido-certo": 0, "lento-certo": 0, "rapido-errado": 0, "lento-errado": 0 },
+      ids: { "rapido-certo": [], "lento-certo": [], "rapido-errado": [], "lento-errado": [] } };
+    d.n++; d.contagem[quad]++; d.ids[quad].push(qid);
+    porDisc.set(q.disciplina, d);
+  }
+  return [...porDisc.values()].map(d => {
+    let foco = null;
+    if (d.n >= QUADRANTE_MIN_RESPOSTAS) {
+      for (const quad of QUADRANTES_PROBLEMA) {
+        if (d.contagem[quad] >= QUADRANTE_MIN_FOCO && (!foco || d.contagem[quad] > d.contagem[foco])) foco = quad;
+      }
+    }
+    return { ...d, foco };
+  }).sort((a, b) => b.n - a.n || a.disciplina.localeCompare(b.disciplina, "pt-BR"));
+}
+
 /* ---------------- Plano de Estudo Dirigido ----------------
    Cruza três coisas que já existiam isoladas no app: dias até a prova
    (config.dataProva), o quanto cada disciplina "pesa" na banca segundo
