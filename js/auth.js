@@ -142,13 +142,13 @@ function renderAuthScreen(erro) {
 
   const fmt = n => n.toLocaleString("pt-BR");
 
-  /* Atlas de prova: respeita o tema salvo (Atlas Diurno por padrão,
-     Atlas Noturno quando o usuário optou pelo modo escuro). */
-  const temaEntrada = (typeof APP_STATE !== "undefined" && APP_STATE?.config?.tema === "dark") ? "dark" : "light";
-  document.documentElement.dataset.theme = temaEntrada;
+  /* Atlas de prova: a tela de entrada é sempre o papel marfim, também para
+     quem usa o Atlas Noturno (decisão do usuário em 20/12/2026: o painel
+     escuro tirava o destaque do formulário). iniciarApp aplica o tema salvo. */
+  document.documentElement.dataset.theme = "light";
   document.documentElement.dataset.visual = "atlas";
   const metaCor = document.querySelector('meta[name="theme-color"]');
-  if (metaCor) metaCor.setAttribute("content", temaEntrada === "dark" ? "#0A1618" : "#F3ECDD");
+  if (metaCor) metaCor.setAttribute("content", "#F3ECDD");
 
   MAIN().innerHTML = `
   <div class="atlas-login">
@@ -543,20 +543,10 @@ function montarPranchaLogin() {
     pausaCenario.textContent = pausado ? "Retomar cenário" : "Pausar cenário";
     if (pausado) centralizarCenario();
   };
-  prancha.addEventListener("pointermove", e => {
-    if (reduz.matches || prancha.classList.contains("al-cenario-pausado") ||
-      (e.pointerType !== "mouse" && !e.buttons)) return;
-    const caixa = prancha.getBoundingClientRect();
-    const x = (e.clientX - caixa.left) / caixa.width - .5;
-    const y = (e.clientY - caixa.top) / caixa.height - .5;
-    cenario.style.setProperty("--al-cenario-x", Math.max(-10, Math.min(10, x * -20)) + "px");
-    cenario.style.setProperty("--al-cenario-y", Math.max(-8, Math.min(8, y * -16)) + "px");
-  }, { passive: true });
-  prancha.addEventListener("pointerleave", centralizarCenario);
-  prancha.addEventListener("pointercancel", centralizarCenario);
-  prancha.addEventListener("pointerup", e => {
-    if (e.pointerType !== "mouse") centralizarCenario();
-  });
+  /* O cenário não acompanha mais o mouse (pedido do usuário em 20/12/2026):
+     o deslocamento da cena inteira distraía da leitura. Chama, poeira,
+     reflexo e a lupa sobre o pergaminho continuam; o botão acima segue
+     pausando esses efeitos. */
   area.addEventListener("pointermove", e => {
     if (julgado || reduz.matches) return;
     const caixa = area.getBoundingClientRect();

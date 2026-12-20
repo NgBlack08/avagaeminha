@@ -852,13 +852,14 @@ button.al-ir-julgamento:focus-visible { outline: 2px solid #113e40; outline-offs
     .al-efeitos-cenario::after, .al-chama, .al-reflexo-vela, .al-poeira-vela { position: absolute; }
     /* O recorte acompanha a geometria 16:9 de arquivo-pergaminho.webp em background-size: cover. */
     .al-chama {
-      left: 84.67%; top: 8.86%; width: 4.84%; height: 13.49%;
-      mask-image: radial-gradient(ellipse at 50% 54%, #000 48%, transparent 74%);
+      left: 85.714%; top: 8.995%; width: 2.976%; height: 9.524%;
+      mask-image: radial-gradient(ellipse 50% 55% at 50% 52%, #000 62%, transparent 100%);
     }
     .al-chama::before {
       content: ""; position: absolute; inset: 0;
-      background: var(--al-imagem) 88.976% 10.245% / 2067.69% 741.18% no-repeat;
-      transform-origin: center 92%;
+      background: var(--al-imagem) 88.343% 9.942% / 3360% 1050% no-repeat;
+      /* Só a chama (x 1152–1192, y 68–140 em 1344×756): a vela fica parada. */
+      transform-origin: center 100%;
       animation: al-chama-vela 3.8s ease-in-out infinite;
     }
     .al-efeitos-cenario::after {
