@@ -40,17 +40,56 @@
   --f-texto: "Source Serif 4", Georgia, serif;
   --at-cobre: #B0622F;        /* só traço: lente, medalha, realce, sublinhado de trecho */
   --at-cobre-txt: #8A4519;
-  /* valores do tema escuro; o claro (Atlas) redefine abaixo */
-  --at-branco: var(--surface2);
-  --at-linha: var(--border);
-  --at-borda-ctl: #6f7f9f;
-  --at-tinta-btn: #ffffff;
-  --at-realce: rgba(176,98,47,.24);
-  --at-pegadinha: rgba(176,98,47,.12);
-  --at-ok-bg: rgba(16,185,129,.14);
-  --at-bad-bg: rgba(239,68,68,.14);
-  --at-num: #9aa6bf;
 }
+/* Atlas Noturno: petróleo abissal, papel marfim quente e cobre luminoso.
+   Substitui o azul elétrico herdado de styles.css no modo escuro. */
+:root[data-theme="dark"][data-visual="atlas"] {
+  color-scheme: dark;
+  --bg: #0A1618;
+  --surface: #112224;
+  --surface2: #172D30;
+  --surface3: #203A3E;
+  --border: #2B474A;
+  --text: #F2E9D8;
+  --muted: #9DB2B0;
+  --muted-forte: #BDCEC9;
+
+  --accent: #D48A52;
+  --accent-2: #E29F6A;
+  --accent-grad: linear-gradient(135deg, #B0622F, #D48A52);
+  --accent-soft: rgba(212,138,82,.16);
+  --accent-texto: #F0B482;
+
+  --ok: #46B57A; --ok-texto: #68D39B;
+  --warn: #E0A24C; --warn-texto: #F2BE6D;
+  --bad: #E06A62; --bad-texto: #F58E86;
+  --dna-roxo: #C6A4EA;
+  --pred-ciano: #5EC9D1;
+
+  --mark-e: rgba(224,106,98,.22); --mark-c: rgba(70,181,122,.20); --mark-n: rgba(212,138,82,.24);
+  --shadow-sm: 0 1px 2px rgba(4,10,11,.35);
+  --shadow: 0 8px 28px rgba(4,10,11,.48);
+  --shadow-lg: 0 20px 56px rgba(4,10,11,.6);
+  --ring: 0 0 0 3px rgba(212,138,82,.45);
+  --glass: rgba(17,34,36,.88);
+  --hairline: transparent;
+  --ambiente: radial-gradient(960px 520px at 16% -10%, rgba(212,138,82,.07), transparent 62%);
+
+  --at-cobre: #D48A52;
+  --at-cobre-txt: #F0B482;
+  --at-branco: #172D30;
+  --at-linha: #2B474A;
+  --at-borda-ctl: #537174;
+  --at-tinta-btn: #101E20;
+  --at-realce: rgba(212,138,82,.22);
+  --at-pegadinha: rgba(212,138,82,.12);
+  --at-ok-bg: rgba(70,181,122,.16);
+  --at-bad-bg: rgba(224,106,98,.16);
+  --at-num: #8DA5A2;
+}
+:root[data-visual="atlas"] ::selection { background: rgba(17,62,64,.22); }
+:root[data-theme="dark"][data-visual="atlas"] ::selection { background: rgba(212,138,82,.32); color: #F2E9D8; }
+[data-visual="atlas"] .q-alt.escolhida { border-color: var(--accent); background: var(--accent-soft); }
 :root[data-theme="light"][data-visual="atlas"] {
   color-scheme: light;
   --bg: #F3ECDD;            /* papel marfim */
@@ -206,8 +245,10 @@
 [data-visual="atlas"] .btn.small {
   font-family: var(--font); font-weight: 600; font-size: 13px; letter-spacing: 0; text-transform: none; min-height: 40px;
 }
-:root[data-theme="dark"][data-visual="atlas"] .btn { background: var(--accent); color: #fff; }
-:root[data-theme="dark"][data-visual="atlas"] .btn.ghost { background: var(--surface2); color: var(--text); border-color: var(--border); }
+:root[data-theme="dark"][data-visual="atlas"] .btn { background: var(--accent); color: var(--at-tinta-btn); }
+:root[data-theme="dark"][data-visual="atlas"] .btn:hover { background: var(--accent-2); }
+:root[data-theme="dark"][data-visual="atlas"] .btn.ghost { background: var(--surface2); color: var(--text); border-color: var(--at-borda-ctl); }
+:root[data-theme="dark"][data-visual="atlas"] .btn.ghost:hover { background: var(--surface3); border-color: var(--accent); }
 
 /* ---------- Questão: texto-base ---------- */
 .q-rot { display: block; font-family: var(--f-titulo, var(--font)); font-weight: 700; font-size: 12px;
@@ -431,14 +472,43 @@ details.mais-item .bloco { border: 0 !important; background: var(--surface2) !im
 .atlas-login .auth-foot { color: #4E6165; font-size: 12.5px; }
 .al-numeros { margin-top: auto; padding-top: 24px; font-size: 12.5px; color: #4E6165; }
 
+/* Entrada — Atlas Noturno (tema escuro harmonizado com petróleo, marfim e cobre) */
+:root[data-theme="dark"] .atlas-login { background: var(--bg); color: var(--text); }
+:root[data-theme="dark"] .al-painel { background: var(--surface); border-right-color: var(--border); }
+:root[data-theme="dark"] .al-marca { color: var(--text); }
+:root[data-theme="dark"] .al-marca span { color: var(--at-cobre-txt); }
+:root[data-theme="dark"] .al-intro h1 { color: var(--text); }
+:root[data-theme="dark"] .al-lead { color: var(--muted-forte); }
+:root[data-theme="dark"] .atlas-login .auth-tabs { border-bottom-color: var(--border); }
+:root[data-theme="dark"] .atlas-login .auth-tab { color: var(--muted); }
+:root[data-theme="dark"] .atlas-login .auth-tab.active { color: var(--at-cobre-txt); box-shadow: inset 0 -3px 0 var(--at-cobre); }
+:root[data-theme="dark"] .atlas-login label.f { color: var(--muted-forte); }
+:root[data-theme="dark"] #approot .atlas-login .auth-card label.f input,
+:root[data-theme="dark"] #approot .atlas-login .auth-card label.f select {
+  border-color: var(--at-borda-ctl); background: var(--surface2); color: var(--text);
+}
+:root[data-theme="dark"] .atlas-login .auth-card label.f input::placeholder { color: var(--muted); }
+:root[data-theme="dark"] #approot .atlas-login label.f input:focus-visible,
+:root[data-theme="dark"] #approot .atlas-login label.f select:focus-visible { border-color: var(--at-cobre); outline-color: var(--at-cobre); }
+:root[data-theme="dark"] .atlas-login .pw-toggle { color: var(--muted-forte); }
+:root[data-theme="dark"] .atlas-login .link-btn { color: var(--at-cobre-txt); text-decoration-color: var(--at-cobre); }
+:root[data-theme="dark"] .atlas-login .auth-card .btn[type="submit"] { background: var(--accent); color: var(--at-tinta-btn); }
+:root[data-theme="dark"] .atlas-login .auth-card .btn[type="submit"]:hover { background: var(--accent-2); }
+:root[data-theme="dark"] .atlas-login .auth-divider { color: var(--muted); }
+:root[data-theme="dark"] .atlas-login .auth-divider span { background: var(--border); }
+:root[data-theme="dark"] .atlas-login .btn-google { background: var(--surface2); color: var(--text); border-color: var(--at-borda-ctl); }
+:root[data-theme="dark"] .atlas-login .btn-google:hover { background: var(--surface3); border-color: var(--at-cobre); }
+:root[data-theme="dark"] .atlas-login .auth-foot,
+:root[data-theme="dark"] .al-numeros { color: var(--muted); }
+
 /* Cenário do enigma. As camadas decorativas ficam atrás dos controles. */
 .al-prancha {
-  --al-cor-fundo: #120e0b;
+  --al-cor-fundo: #0A1618;
   min-width: 0; position: relative; isolation: isolate; display: grid; align-content: center;
   padding: clamp(28px, 5.2vw, 92px); overflow: hidden; background-color: var(--al-cor-fundo);
 }
 .al-cenario {
-  --al-imagem: url("../imagens/arquivo-pergaminho.webp?v=2d2f1e5b");
+  --al-imagem: url("../imagens/arquivo-pergaminho.webp?v=ef9b2842");
   --al-deslocamento-cenario-x: 0px;
   --al-posicao-cenario-y: 40%;
   position: absolute; inset: -12px; z-index: -2; pointer-events: none;
@@ -547,6 +617,8 @@ details.mais-item .bloco { border: 0 !important; background: var(--surface2) !im
     text-decoration: underline; text-underline-offset: 4px; cursor: pointer;
   }
   .al-atalho:focus-visible { outline: 2px solid #754323; outline-offset: 3px; }
+  :root[data-theme="dark"] .al-atalho { color: var(--at-cobre-txt); }
+  :root[data-theme="dark"] .al-atalho:focus-visible { outline-color: var(--at-cobre); }
 }
 
 /* =====================================================================
@@ -774,28 +846,28 @@ button.al-ir-julgamento:focus-visible { outline: 2px solid #113e40; outline-offs
     .al-efeitos-cenario {
       display: block; position: absolute;
       left: calc(88% + var(--al-deslocamento-cenario-x)); top: var(--al-posicao-cenario-y);
-      width: max(100cqw, 80cqh); aspect-ratio: 4 / 5;
+      width: max(100cqw, 177.78cqh); aspect-ratio: 16 / 9;
       translate: -88% calc(0% - var(--al-posicao-cenario-y));
     }
     .al-efeitos-cenario::after, .al-chama, .al-reflexo-vela, .al-poeira-vela { position: absolute; }
-    /* O recorte usa a mesma foto e acompanha a geometria de background-size: cover. */
+    /* O recorte acompanha a geometria 16:9 de arquivo-pergaminho.webp em background-size: cover. */
     .al-chama {
-      left: 85.25%; top: 19.5%; width: 5.75%; height: 5.4%;
-      mask-image: radial-gradient(ellipse at 50% 51%, #000 50%, transparent 75%);
+      left: 84.67%; top: 8.86%; width: 4.84%; height: 13.49%;
+      mask-image: radial-gradient(ellipse at 50% 54%, #000 48%, transparent 74%);
     }
     .al-chama::before {
       content: ""; position: absolute; inset: 0;
-      background: var(--al-imagem) 90.451% 20.613% / 1739.13% 1851.85% no-repeat;
-      transform-origin: center 96%;
+      background: var(--al-imagem) 88.976% 10.245% / 2067.69% 741.18% no-repeat;
+      transform-origin: center 92%;
       animation: al-chama-vela 3.8s ease-in-out infinite;
     }
     .al-efeitos-cenario::after {
-      content: ""; left: 88%; top: 22.8%; width: 19%; height: 16%; translate: -50% -50%;
-      background: radial-gradient(ellipse, #ffb34835, transparent 69%);
+      content: ""; left: 87.1%; top: 15.6%; width: 16%; height: 22%; translate: -50% -50%;
+      background: radial-gradient(ellipse, #ffb34838, transparent 69%);
       animation: al-reflexo-vela 3.8s ease-in-out infinite;
     }
     .al-reflexo-vela {
-      left: 76.5%; top: 66%; width: 36%; height: 13%; translate: -50% -50%;
+      left: 76%; top: 76%; width: 34%; height: 18%; translate: -50% -50%;
       background: radial-gradient(ellipse, #ffad4b39, #ec842c1a 42%, transparent 71%);
       mix-blend-mode: screen;
       animation: al-reflexo-vela 3.8s ease-in-out infinite;
@@ -961,4 +1033,116 @@ button.al-ir-julgamento:focus-visible { outline: 2px solid #113e40; outline-offs
     inset-inline: -24px;
   }
   .al-item-proposto { margin-inline-end: 12px; }
+}
+
+/* =====================================================================
+   MOTOR ADAPTATIVO (Fases 1–4) — Andaime compacto, Calibração Brier,
+   Quadrantes de tempo × acerto e Exportação do Caderno no padrão Atlas.
+   ===================================================================== */
+.andaime-compacto {
+  border-inline-start: 4px solid var(--ok);
+  background: var(--at-branco, var(--surface));
+  border-radius: 0 8px 8px 0;
+  padding: 14px 16px;
+}
+.andaime-cab {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 8px 14px; flex-wrap: wrap; margin-bottom: 10px;
+}
+.andaime-selo {
+  font: 700 12px/1.2 var(--f-titulo, var(--font));
+  letter-spacing: .09em; text-transform: uppercase;
+  color: var(--ok-texto, var(--ok));
+}
+.andaime-rodape {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; flex-wrap: wrap; margin-top: 12px;
+  padding-top: 10px; border-top: 1px solid var(--at-linha, var(--border));
+}
+
+.brier-card, .quad-card { margin-bottom: 16px; }
+.brier-topo {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  gap: 12px 20px; flex-wrap: wrap; margin-bottom: 12px;
+}
+.brier-topo h3 { margin-bottom: 0; }
+.brier-kpi {
+  display: flex; flex-direction: column; align-items: flex-end; gap: 2px;
+  padding: 8px 14px; border-radius: 8px;
+  background: var(--surface2); border: 1px solid var(--at-linha, var(--border));
+}
+.brier-rot {
+  font: 700 11px/1.1 var(--f-titulo, var(--font));
+  letter-spacing: .09em; text-transform: uppercase; color: var(--muted);
+}
+.brier-num {
+  font: 700 24px/1.1 var(--f-titulo, var(--font)); color: var(--accent);
+}
+:root[data-theme="dark"] .brier-num { color: var(--text); }
+.brier-lista { display: grid; gap: 12px; }
+.brier-faixa-cab {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 8px 14px; flex-wrap: wrap; font-size: 13.5px; margin-bottom: 5px;
+}
+.brier-faixa-cab .pct { color: var(--muted-forte, var(--muted)); font-size: 12.5px; }
+.brier-alerta .brier-faixa-cab .pct { color: var(--bad-texto, var(--bad)); font-weight: 600; }
+.brier-trilha {
+  position: relative; height: 8px; border-radius: 999px;
+  background: var(--surface3); overflow: visible;
+}
+.brier-real {
+  display: block; height: 100%; border-radius: 999px;
+  background: var(--accent); transition: width var(--t-med);
+}
+.brier-alerta .brier-real { background: var(--bad); }
+.brier-alvo {
+  position: absolute; top: -3px; bottom: -3px; width: 2.5px;
+  margin-left: -1px; border-radius: 2px;
+  background: var(--at-cobre, var(--warn));
+}
+.brier-detalhes {
+  margin-top: 14px; padding-top: 10px;
+  border-top: 1px solid var(--at-linha, var(--border));
+}
+.brier-detalhes summary {
+  cursor: pointer; font-weight: 600; font-size: 13.5px;
+  color: var(--accent-texto, var(--text));
+}
+.brier-disc-lista { margin-top: 8px; }
+.brier-nota, .quad-nota { margin-top: 10px; font-size: 12.5px; line-height: 1.5; }
+
+.quad-disc {
+  padding: 12px 0; border-top: 1px solid var(--at-linha, var(--border));
+}
+.quad-disc:first-of-type { border-top: 0; padding-top: 4px; }
+.quad-cab {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 8px; flex-wrap: wrap;
+}
+.quad-barra {
+  display: flex; gap: 2px; height: 8px; margin: 8px 0;
+  border-radius: 999px; overflow: hidden; background: var(--surface3);
+}
+.quad-seg { display: block; height: 100%; min-width: 3px; }
+.quad-seg.ok { background: var(--ok); }
+.quad-seg.warn { background: var(--warn); }
+.quad-seg.peg { background: var(--dna-roxo); }
+.quad-seg.bad { background: var(--bad); }
+.quad-tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+.tag.peg {
+  background: color-mix(in srgb, var(--dna-roxo) 13%, transparent);
+  color: var(--dna-roxo);
+  border: 1px dashed color-mix(in srgb, var(--dna-roxo) 55%, transparent);
+}
+.quad-acao {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px 16px; flex-wrap: wrap; margin-top: 8px;
+}
+.quad-acao p { margin: 0; flex: 1 1 28ch; font-size: 13.5px; line-height: 1.45; }
+.quad-neutro { margin: 4px 0 0; }
+
+.cad-export-btn { align-self: flex-end; white-space: nowrap; }
+@media (max-width: 640px) {
+  .brier-kpi { align-items: flex-start; width: 100%; }
+  .cad-export-btn, .quad-acao .btn { width: 100%; justify-content: center; }
 }

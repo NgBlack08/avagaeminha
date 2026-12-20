@@ -142,10 +142,13 @@ function renderAuthScreen(erro) {
 
   const fmt = n => n.toLocaleString("pt-BR");
 
-  /* Atlas de prova: a tela de entrada é sempre o papel marfim — quem usa o
-     tema escuro volta a ele ao entrar (iniciarApp aplica o tema salvo). */
-  document.documentElement.dataset.theme = "light";
+  /* Atlas de prova: respeita o tema salvo (Atlas Diurno por padrão,
+     Atlas Noturno quando o usuário optou pelo modo escuro). */
+  const temaEntrada = (typeof APP_STATE !== "undefined" && APP_STATE?.config?.tema === "dark") ? "dark" : "light";
+  document.documentElement.dataset.theme = temaEntrada;
   document.documentElement.dataset.visual = "atlas";
+  const metaCor = document.querySelector('meta[name="theme-color"]');
+  if (metaCor) metaCor.setAttribute("content", temaEntrada === "dark" ? "#0A1618" : "#F3ECDD");
 
   MAIN().innerHTML = `
   <div class="atlas-login">

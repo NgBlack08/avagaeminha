@@ -242,8 +242,11 @@ function iniciarApp({ novoAcesso = false } = {}) {
     APP_STATE.config.tema = "light";
     saveState();
   }
-  document.documentElement.dataset.theme = APP_STATE.config.tema || "light";
+  const temaInicial = APP_STATE.config.tema || "light";
+  document.documentElement.dataset.theme = temaInicial;
   document.documentElement.dataset.visual = "atlas";
+  const metaCor = document.querySelector('meta[name="theme-color"]');
+  if (metaCor) metaCor.setAttribute("content", temaInicial === "dark" ? "#0A1618" : "#F3ECDD");
   renderSidebar();
   iniciarMonitorInatividade();
   atualizarStatusRede(); /* pode haver fila herdada de uma sessão offline anterior */
@@ -672,6 +675,8 @@ async function confirmarApagarSimulados() {
 function toggleTheme() {
   const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = t;
+  const metaCor = document.querySelector('meta[name="theme-color"]');
+  if (metaCor) metaCor.setAttribute("content", t === "dark" ? "#0A1618" : "#F3ECDD");
   APP_STATE.config.tema = t; saveState();
 }
 function toggleSidebar() { $("#sidebar").classList.toggle("open"); $("#backdrop").classList.toggle("show"); }
@@ -2251,12 +2256,14 @@ async function responder(qid, resposta) {
       ${estrategiasDaQuestaoHtml(q, andaime.abrirEstrategias)}`;
     slot.innerHTML = (andaime.compacto ? `
       <div class="comentario andaime-compacto" data-andaime="avancado">
-        <p class="hint">Modo compacto: acerto com certeza num tema em que seu histórico já é forte.</p>
+        <div class="andaime-cab"><span class="andaime-selo">Domínio confirmado · Modo compacto</span><span class="hint">Acerto com certeza em tema forte</span></div>
         ${c.fundamento
           ? `<blockquote class="q-fund">${escapeHtml(c.fundamento)}<span class="src">Fundamento</span></blockquote>`
           : `<section class="bloco por-que"><b>Por quê</b><p>${escapeHtml(c.resolucao)}</p></section>`}
-        ${dna ? `<span class="tag warn" title="Padrão da banca neste item">Pegadinha: ${escapeHtml(dna.nome)}</span>` : ""}
-        <p><button type="button" class="btn ghost small" onclick="expandirAnaliseCompleta('${qid}', this)">Expandir análise completa</button></p>
+        <div class="andaime-rodape">
+          ${dna ? `<span class="tag warn" title="Padrão da banca neste item">Pegadinha: ${escapeHtml(dna.nome)}</span>` : ""}
+          <button type="button" class="btn ghost small" onclick="expandirAnaliseCompleta('${qid}', this)">Expandir análise completa</button>
+        </div>
       </div>
       <div class="andaime-completo" id="qcm-full-${qid}" hidden>${completo}</div>`
       : `<div data-andaime="${nivel}">${completo}</div>`) + feedbackHtml(q);
@@ -4259,22 +4266,35 @@ function brierPerfilHtml(g) {
   const fmt = b => b === null ? "—" : b.toFixed(3).replace(".", ",");
   const pct = v => Math.round(v * 100) + "%";
   const faixa = f => {
-    const dif = Math.round((f.real - f.declarado) * 100);
+    const realPct = Math.round(f.real * 100);
+    const declPct = Math.round(f.declarado * 100);
+    const dif = realPct - declPct;
+    const alerta = f.n >= 5 && f.confianca === 3 && dif <= -10;
     const comp = f.n < 5 ? "poucos dados" : dif === 0 ? "igual ao declarado"
       : `${Math.abs(dif)} p.p. ${dif < 0 ? "abaixo" : "acima"} do declarado`;
-    return `<div class="radar-linha"><span>Marcou <b>${escapeHtml(f.rotulo)}</b>: declarado ${pct(f.declarado)}</span>
-      <span class="pct">real ${pct(f.real)} · ${comp} · ${f.n}</span></div>`;
+    return `<div class="brier-faixa${alerta ? " brier-alerta" : ""}">
+      <div class="brier-faixa-cab">
+        <span>Marcou <b>${escapeHtml(f.rotulo)}</b> <span class="hint">(alvo ${pct(f.declarado)})</span></span>
+        <span class="pct tnum">real ${pct(f.real)} · ${comp} · ${f.n}</span>
+      </div>
+      <div class="brier-trilha" role="img" aria-label="${escapeHtml(f.rotulo)}: real ${realPct}%, declarado ${declPct}%">
+        <span class="brier-real" style="width:${realPct}%"></span>
+        <span class="brier-alvo" style="left:${declPct}%" title="Declarado: ${declPct}%"></span>
+      </div>
+    </div>`;
   };
   const linhas = g.porDisc.map(d => ({ d: d.disciplina, ...calcularBrierScore(d.disciplina) }))
     .filter(x => x.n > 0)
     .sort((a, b) => (b.brier ?? 0) - (a.brier ?? 0));
-  return `<div class="card" style="margin-bottom:16px">
-    <h3>🎯 Calibração da confiança <span class="hint">trilha atual</span></h3>
-    ${geral.faixas.map(faixa).join("")}
-    <p style="margin-top:10px">Brier Score: <b>${fmt(geral.brier)}</b> <span class="hint">${geral.n} respostas com confiança declarada${geral.nivel === "insuficiente" ? ` · poucos dados (mín. ${BRIER_MIN_RESPOSTAS})` : ""}</span></p>
-    ${linhas.length > 1 ? `<details><summary>Brier por disciplina</summary>${linhas.map(x => `<div class="radar-linha">${escapeHtml(x.d)}
-      <span class="pct">${fmt(x.brier)} · ${x.n}</span></div>`).join("")}</details>` : ""}
-    <p class="hint" style="margin-top:8px">"Chute" equivale ao acerto ao acaso (50% em Certo/Errado; 20% ou 25% em A–E), "dúvida" a 70% e "certeza" a 95%. Real bem abaixo do declarado na faixa "certeza" é o sinal de excesso de confiança. O Brier (0 a 1, menor é melhor) também sobe com a incerteza: muito "chute" e "dúvida" o elevam mesmo quando a confiança está correta.</p>
+  return `<div class="card brier-card">
+    <div class="brier-topo">
+      <div><h3>🎯 Calibração da confiança <span class="hint">trilha atual</span></h3></div>
+      <div class="brier-kpi"><span class="brier-rot">Brier Score</span><b class="brier-num tnum">${fmt(geral.brier)}</b><small class="hint">${geral.n} respostas${geral.nivel === "insuficiente" ? ` · mín. ${BRIER_MIN_RESPOSTAS}` : ""}</small></div>
+    </div>
+    <div class="brier-lista">${geral.faixas.map(faixa).join("")}</div>
+    ${linhas.length > 1 ? `<details class="brier-detalhes"><summary>Brier por disciplina (${linhas.length})</summary><div class="brier-disc-lista">${linhas.map(x => `<div class="radar-linha"><span>${escapeHtml(x.d)}</span>
+      <span class="pct tnum">${fmt(x.brier)} · ${x.n}</span></div>`).join("")}</div></details>` : ""}
+    <p class="hint brier-nota">"Chute" equivale ao acerto ao acaso (50% em Certo/Errado; 20% ou 25% em A–E), "dúvida" a 70% e "certeza" a 95%. O traço vertical indica o percentual declarado; real bem abaixo na faixa "certeza" sinaliza excesso de confiança. O Brier (0 a 1, menor é melhor) também sobe com a incerteza.</p>
   </div>`;
 }
 
@@ -4282,7 +4302,7 @@ function brierPerfilHtml(g) {
    com a ação do quadrante-problema mais frequente. Os botões levam a uma
    prática concreta: refazer os erros rápidos, revisar os erros lentos no
    Caderno ou um bloco cronometrado para os acertos lentos. */
-const QUADRANTE_CORES = { "rapido-certo": "ok", "lento-certo": "warn", "rapido-errado": "bad", "lento-errado": "bad" };
+const QUADRANTE_CORES = { "rapido-certo": "ok", "lento-certo": "warn", "rapido-errado": "peg", "lento-errado": "bad" };
 const QUADRANTE_CURTO = { "rapido-certo": "rápido e certo", "lento-certo": "lento e certo", "rapido-errado": "rápido e errado", "lento-errado": "lento e errado" };
 function quadrantesPerfilHtml() {
   const lista = quadrantesPorDisciplina();
@@ -4291,23 +4311,29 @@ function quadrantesPerfilHtml() {
   const poucos = lista.length - comDados.length;
   const linha = d => {
     const pct = k => Math.round(d.contagem[k] / d.n * 100);
+    const pctExato = k => (d.contagem[k] / d.n * 100).toFixed(2);
     const acao = d.foco ? QUADRANTE_ACOES[d.foco] : null;
-    return `<div class="quad-disc" style="padding:10px 0;border-top:1px solid var(--line, rgba(0,0,0,.08))">
-      <div><b>${escapeHtml(d.disciplina)}</b> <span class="hint">${d.n} questões com tempo medido</span></div>
-      <div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0">${Object.keys(QUADRANTE_CURTO).map(k =>
+    const barra = Object.keys(QUADRANTE_CURTO)
+      .filter(k => d.contagem[k] > 0)
+      .map(k => `<span class="quad-seg ${QUADRANTE_CORES[k]}" style="width:${pctExato(k)}%" title="${QUADRANTE_CURTO[k]}: ${pct(k)}% (${d.contagem[k]})"></span>`)
+      .join("");
+    return `<div class="quad-disc">
+      <div class="quad-cab"><b>${escapeHtml(d.disciplina)}</b> <span class="hint tnum">${d.n} questões com tempo medido</span></div>
+      <div class="quad-barra" aria-hidden="true">${barra}</div>
+      <div class="quad-tags">${Object.keys(QUADRANTE_CURTO).map(k =>
         `<span class="tag ${d.contagem[k] ? QUADRANTE_CORES[k] : ""}" title="${QUADRANTES_TEMPO[k]}">${QUADRANTE_CURTO[k]}: ${pct(k)}% (${d.contagem[k]})</span>`).join("")}</div>
-      ${acao ? `<p style="margin:4px 0"><b>${acao.titulo}:</b> ${acao.dica}</p>
+      ${acao ? `<div class="quad-acao"><p><b>${acao.titulo}:</b> ${acao.dica}</p>
         <button type="button" class="btn small" data-disc="${escapeHtml(d.disciplina)}" data-quad="${d.foco}"
-          onclick="acaoQuadrante(this.dataset.disc, this.dataset.quad)">${acao.botao}</button>`
-        : `<p class="hint" style="margin:4px 0">Nenhum padrão de tempo pede ação agora.</p>`}
+          onclick="acaoQuadrante(this.dataset.disc, this.dataset.quad)">${acao.botao}</button></div>`
+        : `<p class="hint quad-neutro">Nenhum padrão de tempo pede ação agora.</p>`}
     </div>`;
   };
-  return `<div class="card" style="margin-bottom:16px">
+  return `<div class="card quad-card">
     <h3>⏱ Tempo × acerto por disciplina <span class="hint">trilha atual · última tentativa de cada questão</span></h3>
     ${comDados.length ? comDados.map(linha).join("")
       : `<p class="hint">Responda ao menos ${QUADRANTE_MIN_RESPOSTAS} questões de uma disciplina para ver o seu padrão de tempo.</p>`}
-    ${poucos && comDados.length ? `<p class="hint">${poucos} ${poucos === 1 ? "disciplina ainda tem" : "disciplinas ainda têm"} menos de ${QUADRANTE_MIN_RESPOSTAS} questões com tempo medido.</p>` : ""}
-    <p class="hint" style="margin-top:8px">"Rápido" é até o tempo ideal da questão, que é uma estimativa. Use a sugestão como orientação, não como diagnóstico.</p>
+    ${poucos && comDados.length ? `<p class="hint quad-nota">${poucos} ${poucos === 1 ? "disciplina ainda tem" : "disciplinas ainda têm"} menos de ${QUADRANTE_MIN_RESPOSTAS} questões com tempo medido.</p>` : ""}
+    <p class="hint quad-nota">"Rápido" é até o tempo ideal da questão, que é uma estimativa. Use a sugestão como orientação, não como diagnóstico.</p>
   </div>`;
 }
 

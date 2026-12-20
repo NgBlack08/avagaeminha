@@ -469,7 +469,7 @@ function renderCaderno() {
       <option value="">Todos os itens</option><option value="pendente">Sem explicação</option>
       <option value="lacuna">Cartões de lacuna</option><option value="troca-conceito">Trocas de conceitos</option>
     </select></label>
-    <button class="btn ghost small" id="cad-export-nb" onclick="exportarCadernoNotebook(this)" ${itens.length ? "" : "disabled"}>Exportar para Gemini Notebook (.md)</button>
+    <button class="btn ghost small cad-export-btn" id="cad-export-nb" onclick="exportarCadernoNotebook(this)" ${itens.length ? "" : "disabled"}>↓ Exportar para Gemini Notebook (.md)</button>
     </div></section><div id="cad-lista"></div>`;
   listarCaderno(0,itens);
 }
