@@ -8,6 +8,13 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**20/12/2026 — v7.323 a v7.325 PUBLICADAS com OK do usuário (Pages success e versão no ar verificados em cada uma).**
+- v7.323 (`353edb0`): quadrantes de tempo com ação no Meu Perfil.
+- v7.324 (`2ea30ae` + `3e7d6a3`): tema escuro Atlas Noturno, visual dos cartões Brier/quadrantes. Corrigido `f.nivel` → `f.confianca` no alerta de excesso de confiança.
+- v7.325 (`b39cac5` + `2e2b35f`): login pedido pelo usuário — entrada SEMPRE marfim (mesmo com tema escuro salvo); cena não acompanha o mouse (parallax removido de `auth.js`; "Pausar cenário" mantido); só a chama anima (recorte x 1152–1192, y 68–140 da imagem 1344×756, origem na base); `arquivo-pergaminho.webp` 16:9 com cor quente (+R, −B, saturação 1,45); som `audio/pergaminho-abrir.wav` = recorte do áudio de referência do usuário (2,72–3,28 s + 3,98–4,78 s, 1,31 s, mono 32 kHz). Sons sintetizados por mim foram reprovados — usar áudio real.
+- **`versionar.js` NÃO atualiza o `?v=` de assets referenciados dentro de JS/CSS** (som em `auth.js`, imagem em `atlas.css`): ao trocar esses arquivos, atualizar à mão com os 8 primeiros hex do SHA-1 do arquivo e rodar o versionar de novo.
+- Publicação sempre por worktree isolado (`git -c core.autocrlf=false worktree add --detach`), porque os lotes 212–215 da outra sessão seguem não commitados na pasta.
+
 **20/12/2026 — Motor adaptativo (SPEC-ADAPTATIVO Fases 1–4) — v7.322 PUBLICADA com OK do usuário (`5495687` código + `4a6684c` versão; Pages success, site = 7.322 e elo-engine.js no ar verificados).**
 - Fase 1: export do Caderno de Erros para Gemini Notebook (.md). Fase 2: Brier com declarado × real por faixa no Meu Perfil (sem selo), quadrante de tempo no dossiê, cronômetro pausa com aba oculta (não no Modo Prova). Fase 3: `js/elo-engine.js` (Elo por tema subassunto→assunto→disciplina, piso = acaso do formato, só 1ª tentativa, bônus 85% com piso 0,2 só no termo de dificuldade de pesoAdaptativo). Fase 4: andaime no comentário (estratégias abertas só para iniciante que errou/branco/chutou; compacto para avançado com certeza) e `evitarNovatos` no intercalado.
 - Desvios da SPEC aprovados pelo usuário após crítico + estrategista (professor dispensado: nada de conteúdo). Detalhes na memória `motor-adaptativo-spec`. 332/332 testes.
