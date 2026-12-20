@@ -2197,6 +2197,78 @@ function orientacaoBranco() {
    faziam. */
 const CONFIANCA_ROTULOS = { 1: "chute", 2: "dúvida", 3: "certeza" };
 
+/* ---------------- Calibração: Brier Score (SPEC-ADAPTATIVO, Fase 2) ----------------
+   A confiança declarada vira uma probabilidade de acerto: "chute" é o acaso do
+   formato (50% em C/E, 1/k em A–E com k alternativas), "dúvida" 70% e
+   "certeza" 95%. O Brier Score é o erro quadrático médio entre essa
+   probabilidade e o resultado. Errar com "certeza" custa 0,9025; acertar com
+   "certeza", 0,0025. Branco e resposta sem confiança ficam fora: não houve
+   aposta para medir. Lê só o histórico da trilha atual (respostasDoEscopo).
+
+   O Brier mistura duas coisas: calibração e incerteza. Quem marca "chute" em
+   C/E e acerta exatamente 50% está perfeitamente calibrado e mesmo assim soma
+   0,25 por item. Por isso não há selo de "bom"/"ruim" (os cortes 0,15/0,22 da
+   SPEC não têm fonte): a interface mostra o número e, por faixa, a confiança
+   declarada contra o acerto real — esta, sim, é a calibração. */
+const BRIER_PROB_DECLARADA = { 2: 0.70, 3: 0.95 };
+const BRIER_MIN_RESPOSTAS = 15;
+
+function acasoDoFormato(q) {
+  if (formatoDaQuestao(q) !== "ME") return 0.5;
+  const k = Array.isArray(q?.alternativas) && q.alternativas.length >= 2 ? q.alternativas.length : 5;
+  return 1 / k;
+}
+
+function probabilidadeDeclarada(confianca, q) {
+  if (confianca === 1) return acasoDoFormato(q);
+  return BRIER_PROB_DECLARADA[confianca] ?? null;
+}
+
+function calcularBrierScore(disciplina = null) {
+  let soma = 0, n = 0;
+  const faixas = {};
+  for (const [qid, hist] of Object.entries(respostasDoEscopo())) {
+    const q = QUESTOES_POR_ID.get(qid);
+    if (disciplina && q.disciplina !== disciplina) continue;
+    for (const h of hist || []) {
+      if (!h || h.branco || !h.confianca) continue;
+      const f = probabilidadeDeclarada(h.confianca, q);
+      if (f === null) continue;
+      const o = h.correta ? 1 : 0;
+      soma += (f - o) ** 2;
+      n++;
+      const fx = faixas[h.confianca] ??= { confianca: h.confianca, rotulo: CONFIANCA_ROTULOS[h.confianca], n: 0, somaDeclarado: 0, acertos: 0 };
+      fx.n++; fx.somaDeclarado += f; fx.acertos += o;
+    }
+  }
+  const brier = n ? soma / n : null;
+  return {
+    brier, n,
+    nivel: n < BRIER_MIN_RESPOSTAS ? "insuficiente" : "medido",
+    faixas: Object.values(faixas).sort((a, b) => a.confianca - b.confianca)
+      .map(({ confianca, rotulo, n, somaDeclarado, acertos }) => ({ confianca, rotulo, n, declarado: somaDeclarado / n, real: acertos / n })),
+  };
+}
+
+/* Quadrante de fluência temporal de uma tentativa, contra o tempo ideal da
+   questão (60 s quando a questão não traz `tempoIdealSeg`, que é estimado,
+   não medido). Os rótulos descrevem, não diagnosticam: um único limiar de
+   tempo não prova impulsividade nem lacuna; sugere onde olhar. */
+const QUADRANTES_TEMPO = {
+  "rapido-certo":  "Rápido e certo (dentro do tempo ideal)",
+  "lento-certo":   "Lento e certo (acima do tempo ideal — candidato a treino de velocidade)",
+  "rapido-errado": "Rápido e errado (dentro do tempo ideal — reler o comando até o fim)",
+  "lento-errado":  "Lento e errado (acima do tempo ideal — candidato a revisão de teoria)",
+};
+
+function classificarQuadranteTempo(r, idealSeg) {
+  if (!r || !Number.isFinite(r.tempoMs) || r.tempoMs <= 0 || r.branco) return null;
+  const limiarMs = (idealSeg || 60) * 1000;
+  const rapido = r.tempoMs <= limiarMs;
+  if (r.correta) return rapido ? "rapido-certo" : "lento-certo";
+  return rapido ? "rapido-errado" : "lento-errado";
+}
+
 /* ---------------- Plano de Estudo Dirigido ----------------
    Cruza três coisas que já existiam isoladas no app: dias até a prova
    (config.dataProva), o quanto cada disciplina "pesa" na banca segundo
@@ -2497,10 +2569,18 @@ function pesoAdaptativo(q, ctx) {
   const srs = APP_STATE.srs[q.id];
   if (srs && srs.proxima <= Date.now()) w += 2.5;
   if (!s.tentativas) w += 2;
-  /* dificuldade-alvo: taxa alta → sobe dificuldade */
-  const taxaGeral = ctx.taxa ?? 0.5;
-  const alvo = taxaGeral >= 0.8 ? 3 : taxaGeral >= 0.6 ? 2 : 1;
-  w += 1 - Math.abs(q.dificuldade - alvo) * 0.4;
+  /* dificuldade-alvo. Com o rating Elo do subtópico disponível (ctx.eloSubtopicos,
+     ver elo-engine.js) e a questão inédita, o alvo passa a ser a zona de 85% de
+     acerto previsto no próprio subtópico (bônus 0–1,2). Sem Elo, ou em questão
+     já vista, vale a regra antiga pela taxa geral (taxa alta → sobe dificuldade).
+     Só este termo muda: edital, SRS e erro na disciplina ficam intactos. */
+  if (ctx.eloSubtopicos && !s.tentativas && typeof bonusEloQuestao === "function") {
+    w += bonusEloQuestao(q, ctx.eloSubtopicos);
+  } else {
+    const taxaGeral = ctx.taxa ?? 0.5;
+    const alvo = taxaGeral >= 0.8 ? 3 : taxaGeral >= 0.6 ? 2 : 1;
+    w += 1 - Math.abs(q.dificuldade - alvo) * 0.4;
+  }
   /* Peso pelo item que a disciplina vale na prova da trilha: uma disciplina
      de 12,5 itens merece mais sorteio que uma de 7,8. Substituiu o antigo
      "+1 se q.concurso == foco", que virou redundante quando o foco passou a
@@ -2539,12 +2619,33 @@ function embaralhar(arr) {
   return a;
 }
 
+/* Histórico restrito à trilha atual, só com questões que ainda existem no
+   banco: as métricas adaptativas (Brier, Elo, tentativas por assunto) leem
+   daqui para ficar no mesmo recorte de statsGerais(). */
+function respostasDoEscopo() {
+  const out = {};
+  for (const [qid, hist] of Object.entries(APP_STATE.respostas || {})) {
+    const q = QUESTOES_POR_ID.get(qid);
+    if (q && noEscopo(q)) out[qid] = hist;
+  }
+  return out;
+}
+
+/* Rating Elo do aluno por tema, reconstruído do histórico da trilha
+   (elo-engine.js). null se o módulo não estiver carregado: pesoAdaptativo
+   então usa o alvo antigo. */
+function eloDoAluno() {
+  return typeof calcularEloPorSubtopico === "function"
+    ? calcularEloPorSubtopico(respostasDoEscopo(), QUESTOES_POR_ID) : null;
+}
+
 /* O filtro é sempre respeitado: se não houver questões suficientes (ou
    nenhuma) dentro do filtro escolhido, o resultado vem menor (ou vazio) —
    nunca se recorre ao banco inteiro para completar a quantidade pedida. */
 function montarSimulado(n, filtros) {
   const pool = embaralhar(filtrarQuestoes(filtros || {}));
   const ctx = statsGerais();
+  ctx.eloSubtopicos = eloDoAluno();
   const pesos = pool.map(q => pesoAdaptativo(q, ctx));
   const escolhidas = [];
   const poolCopy = [...pool], pesosCopy = [...pesos];

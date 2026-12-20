@@ -98,9 +98,53 @@ function agruparItens(lista, chave) {
   return [...grupos.values()];
 }
 
-function montarIntercalado(n, filtros) {
+/* Tentativas já feitas (branco fora) por assunto, no histórico da trilha. */
+function tentativasPorAssunto() {
+  const mapa = new Map();
+  for (const [qid, hist] of Object.entries(respostasDoEscopo())) {
+    const q = QUESTOES_POR_ID.get(qid);
+    if (!q) continue;
+    const k = q.disciplina + "\n" + q.assunto;
+    mapa.set(k, (mapa.get(k) || 0) + (hist || []).filter(h => h && !h.branco).length);
+  }
+  return mapa;
+}
+
+/* Intercalar só rende quando o aluno já tem algum esquema do assunto
+   (efeito de reversão da experiência): misturar temas nunca vistos vira
+   carga extra, não discriminação. Com `evitarNovatos`, entram os assuntos
+   com 3+ tentativas, ou com 1+ tentativa e itens de troca de conceitos
+   (os pares que a banca faz confundir). Se sobrarem menos de 3 assuntos,
+   a regra é ignorada para não esvaziar a sessão. */
+const INTERCALADO_MIN_TENTATIVAS = 3;
+function assuntoPraticado(grupo, tentativas) {
+  const t = tentativas.get(grupo[0].disciplina + "\n" + grupo[0].assunto) || 0;
+  return t >= INTERCALADO_MIN_TENTATIVAS || (t >= 1 && grupo.some(q => q.pegadinha === "troca-conceito"));
+}
+
+function assuntosNovatos(filtros) {
+  const tentativas = tentativasPorAssunto();
+  return agruparItens(filtrarQuestoes(filtros), q => q.disciplina + "\n" + q.assunto)
+    .filter(g => !(tentativas.get(g[0].disciplina + "\n" + g[0].assunto) || 0))
+    .map(g => ({ disciplina: g[0].disciplina, assunto: g[0].assunto, n: g.length }));
+}
+
+/* Quantos assuntos o filtro de novatos manteria; abaixo de 3 a regra não se aplica. */
+function assuntosPraticados(filtros) {
+  const tentativas = tentativasPorAssunto();
+  return agruparItens(filtrarQuestoes(filtros), q => q.disciplina + "\n" + q.assunto)
+    .filter(g => assuntoPraticado(g, tentativas)).length;
+}
+
+function montarIntercalado(n, filtros, opcoes = {}) {
   const ctx = statsGerais();
-  const grupos = agruparItens(embaralhar(filtrarQuestoes(filtros)), q => q.disciplina + "\n" + q.assunto);
+  ctx.eloSubtopicos = typeof eloDoAluno === "function" ? eloDoAluno() : null;
+  let grupos = agruparItens(embaralhar(filtrarQuestoes(filtros)), q => q.disciplina + "\n" + q.assunto);
+  if (opcoes.evitarNovatos) {
+    const tentativas = tentativasPorAssunto();
+    const praticados = grupos.filter(g => assuntoPraticado(g, tentativas));
+    if (praticados.length >= 3) grupos = praticados;
+  }
   if (grupos.length < 3) return [];
   const pesos = new Map(grupos.flat().map(q => [q, pesoAdaptativo(q, ctx) + Math.random() * .6]));
   const prioridade = (a,b) => pesos.get(b) - pesos.get(a);
@@ -306,6 +350,114 @@ function itensCaderno() {
   return itens.sort((a,b) => b.data - a.data);
 }
 
+function prioridadeNotebook(item) {
+  const { q, r } = item;
+  const hist = APP_STATE.respostas[q.id] || [];
+  const erros = hist.filter(h => !h.correta && !h.branco).length;
+  if (r && !r.correta && !r.branco && r.confianca === 3) {
+    return { nivel: 1, rotulo: "Hipercorreção (Erro com certeza)", erros: Math.max(erros, 1) };
+  }
+  if (erros >= 2) return { nivel: 2, rotulo: `Erro recorrente (${erros}x)`, erros };
+  if (r && !r.correta && !r.branco) return { nivel: 3, rotulo: "Erro", erros: Math.max(erros, 1) };
+  if (r?.branco) return { nivel: 4, rotulo: "Em branco", erros };
+  if (r?.correta && r.confianca === 1) return { nivel: 5, rotulo: "Acerto no chute", erros };
+  return { nivel: 6, rotulo: "Nota de revisão", erros };
+}
+
+function gerarDossieNotebook(itens, opcoes = {}) {
+  if (!itens?.length) return "";
+  const limite = opcoes.limite || 80;
+  const hoje = new Date().toISOString().slice(0, 10);
+  const ordenados = itens
+    .map(item => ({ item, prio: prioridadeNotebook(item) }))
+    .sort((a, b) => a.prio.nivel - b.prio.nivel || b.item.data - a.item.data)
+    .slice(0, limite);
+  const discTitulo = opcoes.disciplina || "Todas as Disciplinas";
+  const hiper = ordenados.filter(x => x.prio.nivel === 1).length;
+  const trilha = editalDoFoco?.()?.curto || APP_STATE.config?.concursoFoco || "QuestLab";
+  const cabecalho = [
+    `# Caderno de Erros QuestLab — ${discTitulo}`,
+    "",
+    `- **Data_Export:** ${hoje}`,
+    `- **Trilha:** ${trilha}`,
+    `- **Total_Registros:** ${ordenados.length}${itens.length > limite ? ` (limitado aos ${limite} prioritários de ${itens.length})` : ""}`,
+    `- **Alvos_Hipercorrecao (Erro com certeza):** ${hiper}`,
+    `- **Uso_Recomendado_Gemini_Notebook:** Ative o chat em modo Custom/Socrático e peça para contrastar \`Minha_Hipotese_e_Explicacao\` com \`Resolucao_e_Fundamento\` citando o artigo de lei.`,
+    ""
+  ];
+  const blocos = ordenados.map(({ item, prio }) => {
+    const { q, nota, r, pre } = item;
+    const dna = DNA_BANCA.find(d => d.slug === q.pegadinha);
+    const dataReg = item.data ? new Date(item.data).toISOString().slice(0, 10) : hoje;
+    const conf = r?.confianca && CONFIANCA_ROTULOS?.[r.confianca] ? CONFIANCA_ROTULOS[r.confianca] : "não informada";
+    const tempo = Number.isFinite(r?.tempoMs) && r.tempoMs > 0 ? `${Math.round(r.tempoMs / 1000)}s` : "não medido";
+    const sub = q.subassunto || q.assunto || "Geral";
+    const quadrante = typeof classificarQuadranteTempo === "function" ? classificarQuadranteTempo(r, q.tempoIdealSeg) : null;
+    const linhas = [
+      `## [${q.id}] ${q.disciplina} — ${sub} (${prio.rotulo})`,
+      `- **ID_QuestLab:** ${q.id} | **Prioridade:** ${prio.rotulo} | **Origem:** ${pre ? "Pré-teste" : "Treino"} | **Data_Registro:** ${dataReg}`,
+      `- **Banca / Concurso / Ano:** ${q.banca || "CEBRASPE"} / ${q.concurso || trilha} / ${q.ano || "—"}`,
+      `- **Assunto / Subassunto:** ${q.assunto || "—"} / ${sub}`,
+      `- **DNA_Pegadinha:** ${dna ? dna.nome : (q.pegadinha || "não classificada")}`,
+      `- **Confianca_Declarada:** ${conf} | **Tempo_Resposta:** ${tempo}`,
+      `- **Quadrante_Tempo:** ${quadrante ? `${quadrante} — ${QUADRANTES_TEMPO[quadrante]}` : "não classificado"}`,
+      `- **Enunciado:** ${q.enunciado}`
+    ];
+    if (q.alternativas?.length) {
+      linhas.push(`- **Alternativas:** ${q.alternativas.map((v, i) => `${String.fromCharCode(65 + i)}) ${v}`).join(" | ")}`);
+    }
+    const gab = typeof rotuloResposta === "function" ? rotuloResposta(q, q.gabarito) : q.gabarito;
+    const resp = r ? (typeof rotuloResposta === "function" ? rotuloResposta(q, r.resposta) : r.resposta) : "—";
+    linhas.push(`- **Gabarito_Oficial:** ${gab} | **Minha_Resposta:** ${resp}`);
+    if (nota?.texto) {
+      linhas.push(`- **Minha_Hipotese_e_Explicacao:** ${nota.texto}`);
+      if (nota.a && nota.b) linhas.push(`- **Comparacao_Conceitos:** Conceito A: ${nota.a} | Conceito B: ${nota.b}`);
+    }
+    if (q.comentario?.resolucao) linhas.push(`- **Resolucao_e_Fundamento:** ${q.comentario.resolucao}`);
+    if (q.comentario?.fundamento) linhas.push(`- **Dispositivo_Legal:** ${q.comentario.fundamento}`);
+    if (q.comentario?.jurisprudencia) linhas.push(`- **Jurisprudencia:** ${q.comentario.jurisprudencia}`);
+    if (q.comentario?.comoBancaPensa) linhas.push(`- **Como_a_Banca_Pensa:** ${q.comentario.comoBancaPensa}`);
+    return linhas.join("\n");
+  });
+  return cabecalho.concat(blocos.join("\n\n")).join("\n");
+}
+
+function filtrarItensCaderno(itens = itensCaderno()) {
+  const disc = $("#cad-disc")?.value || "", tipo = $("#cad-tipo")?.value || "";
+  return {
+    disc, tipo,
+    lista: itens.filter(({ q, nota, r }) => (!disc || q.disciplina === disc) &&
+      (!tipo || (tipo === "pendente" && (!nota || nota.data < r?.data)) ||
+       (tipo === "lacuna" && permiteLacuna(q)) || q.pegadinha === tipo))
+  };
+}
+
+async function exportarCadernoNotebook(botao) {
+  const { disc, lista } = filtrarItensCaderno();
+  if (!lista.length) return;
+  const original = botao.textContent;
+  botao.disabled = true;
+  botao.textContent = "Preparando dossiê…";
+  try {
+    const discs = [...new Set(lista.slice(0, 80).map(x => x.q.disciplina))];
+    await Promise.all(discs.map(d => carregarDetalhes(d).catch(() => {})));
+    const md = gerarDossieNotebook(lista, { disciplina: disc || null, limite: 80 });
+    const slug = (disc ? slugDisciplina(disc) : "geral").replace(/[^a-z0-9-]+/g, "-");
+    const nome = `questlab-notebook-${slug}-${new Date().toISOString().slice(0, 10)}.md`;
+    const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url; a.download = nome;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    botao.textContent = `Exportado (${Math.min(lista.length, 80)} itens)`;
+  } catch {
+    botao.textContent = "Falha ao exportar — tentar novamente";
+  } finally {
+    setTimeout(() => { botao.disabled = false; botao.textContent = original; }, 2500);
+  }
+}
+
 function renderCaderno() {
   const itens = itensCaderno();
   const disciplinas = [...new Set(itens.map(x => x.q.disciplina))].sort();
@@ -316,7 +468,9 @@ function renderCaderno() {
     <label class="f">Revisar<select id="cad-tipo" onchange="listarCaderno()">
       <option value="">Todos os itens</option><option value="pendente">Sem explicação</option>
       <option value="lacuna">Cartões de lacuna</option><option value="troca-conceito">Trocas de conceitos</option>
-    </select></label></div></section><div id="cad-lista"></div>`;
+    </select></label>
+    <button class="btn ghost small" id="cad-export-nb" onclick="exportarCadernoNotebook(this)" ${itens.length ? "" : "disabled"}>Exportar para Gemini Notebook (.md)</button>
+    </div></section><div id="cad-lista"></div>`;
   listarCaderno(0,itens);
 }
 
@@ -325,10 +479,9 @@ function permiteLacuna(q) {
 }
 
 function listarCaderno(inicio = 0, itens = itensCaderno()) {
-  const disc = $("#cad-disc").value, tipo = $("#cad-tipo").value;
-  const lista = itens.filter(({ q,nota,r }) => (!disc || q.disciplina === disc) &&
-    (!tipo || (tipo === "pendente" && (!nota || nota.data < r?.data)) ||
-     (tipo === "lacuna" && permiteLacuna(q)) || q.pegadinha === tipo));
+  const { tipo, lista } = filtrarItensCaderno(itens);
+  const btnExp = $("#cad-export-nb");
+  if (btnExp) btnExp.disabled = !lista.length;
   const pagina = lista.slice(inicio,inicio+12);
   $("#cad-lista").innerHTML = (lista.length ? `<p>${inicio+1}–${inicio+pagina.length} de ${lista.length} questões</p>` :
     '<div class="card empty">Nenhum item para revisar com estes filtros.</div>') +

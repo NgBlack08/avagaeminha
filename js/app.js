@@ -129,6 +129,34 @@ window.addEventListener("online", () => { atualizarStatusRede(); flushFila(); })
    aparelho, troca de rede). */
 document.addEventListener("visibilitychange", () => { if (!document.hidden) flushFila(); });
 
+/* Cronômetro não conta tempo com a aba oculta (SPEC-ADAPTATIVO 2.2): sem isso,
+   trocar de aba no meio de uma questão inflava o tempoMs registrado e
+   distorcia o tempo médio e os quadrantes de fluência. O tempo oculto é
+   descontado do início das questões abertas e do simulado. A pausa manual de
+   foco já compensa o próprio intervalo em retomarFoco(), então a questão
+   atual do simulado não é ajustada de novo enquanto ela estiver ativa; a
+   saída por navegação (SIM.saiu) é compensada em renderSimulado(). O Modo
+   Prova fica de fora de propósito: na prova real o relógio não para. */
+let ocultoEm = null;
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) { ocultoEm = Date.now(); return; }
+  if (ocultoEm === null) return;
+  const delta = Date.now() - ocultoEm;
+  ocultoEm = null;
+  if (!(delta > 0)) return;
+  const simAtivo = typeof SIM !== "undefined" && SIM && !SIM.finalizado && !SIM.saiu;
+  const qidPausada = simAtivo && SIM.pausa ? SIM.questoes?.[SIM.idx]?.id : null;
+  for (const id in qUI) {
+    const ui = qUI[id];
+    if (!ui || ui.respondida || !Number.isFinite(ui.inicio) || id === qidPausada) continue;
+    ui.inicio += delta;
+  }
+  if (simAtivo && !SIM.pausa) {
+    if (Number.isFinite(SIM.inicio)) SIM.inicio += delta;
+    if (Number.isFinite(SIM.bloco)) SIM.bloco += delta;
+  }
+});
+
 /* ================================================================
    REDE DE SEGURANÇA PARA EXCEÇÕES NÃO TRATADAS
 
@@ -1951,14 +1979,16 @@ function alternativasHtml(q) {
    Em vez de reexplicar a questão — o que `comentario` já faz —, entrega a
    técnica que neutraliza o padrão daquele item, casada por `pegadinha`.
    Fica fechado por padrão: o candidato abre quando quiser treinar o
-   método, sem empurrar mais texto logo após o gabarito. */
-function estrategiasDaQuestaoHtml(q) {
+   método, sem empurrar mais texto logo após o gabarito. Exceção (andaime
+   adaptativo, `aberto`): aluno iniciante no tema que errou, deixou em
+   branco ou chutou. */
+function estrategiasDaQuestaoHtml(q, aberto = false) {
   const lista = estrategiasDaQuestao(q);
   const motivo = q.cognitivo && q.cognitivo.motivo;
   const palavra = q.cognitivo && q.cognitivo.palavraCritica;
   if (!lista.length && !motivo) return "";
 
-  return `<details class="cog"><summary>🎯 Como não cair nessa de novo (${lista.length} ${lista.length === 1 ? "estratégia" : "estratégias"})</summary>
+  return `<details class="cog"${aberto ? " open" : ""}><summary>🎯 Como não cair nessa de novo (${lista.length} ${lista.length === 1 ? "estratégia" : "estratégias"})</summary>
     <div class="estr-q">
       ${motivo ? `<div class="estr-q-motivo"><b>Por que esta questão existe</b>${escapeHtml(motivo)}</div>` : ""}
       ${palavra ? `<div class="estr-q-palavra"><b>Palavra que muda tudo</b><mark>${escapeHtml(palavra)}</mark></div>` : ""}
@@ -2190,6 +2220,16 @@ async function responder(qid, resposta) {
       `<div class="resultado bad">Não foi possível carregar a explicação desta questão. Verifique sua conexão e recarregue a página.</div>`;
   } else {
     const c = q.comentario;
+    /* Andaime adaptativo (elo-engine.js, configAndaime): a densidade do
+       comentário acompanha o rating Elo do tema já com esta resposta.
+       Iniciante que errou, deixou em branco ou chutou vê também "Como não
+       cair nessa de novo" aberto; nos demais casos vale o layout de sempre;
+       avançado que acertou com certeza vê só o fundamento e a pegadinha,
+       com a análise completa a um clique. */
+    const andaime = typeof configAndaime === "function" && typeof eloDoAluno === "function"
+      ? configAndaime(eloDoTema(eloDoAluno(), q), { correta: res.correta, branco, confianca: ui.confianca })
+      : { nivel: "intermediario", abrirEstrategias: false, compacto: false };
+    const nivel = andaime.nivel;
     /* Ordem do Atlas: por quê (com o fundamento citado) e a pegadinha à
        vista; o resto recolhido em "Mais sobre este item". Antes eram seis
        blocos com o mesmo peso, e o essencial se perdia entre eles. */
@@ -2199,7 +2239,7 @@ async function responder(qid, resposta) {
       c.jurisprudencia ? `<div class="bloco"><b>Jurisprudência</b>${escapeHtml(c.jurisprudencia)}</div>` : "",
       padraoDetectadoHtml(dna),
     ].join("");
-    slot.innerHTML = `
+    const completo = `
       <div class="comentario">
         ${vigenciaBlocoHtml(q)}
         <section class="bloco por-que"><b>Por quê</b><p>${escapeHtml(c.resolucao)}</p>
@@ -2208,8 +2248,18 @@ async function responder(qid, resposta) {
         ${c.erroComum ? `<section class="bloco pegadinha"><b>A pegadinha</b><p>${escapeHtml(c.erroComum)}</p></section>` : ""}
         ${mais.trim() ? `<details class="mais-item"><summary>Mais sobre este item</summary><div class="mais-corpo">${mais}</div></details>` : ""}
       </div>
-      ${estrategiasDaQuestaoHtml(q)}
-      ${feedbackHtml(q)}`;
+      ${estrategiasDaQuestaoHtml(q, andaime.abrirEstrategias)}`;
+    slot.innerHTML = (andaime.compacto ? `
+      <div class="comentario andaime-compacto" data-andaime="avancado">
+        <p class="hint">Modo compacto: acerto com certeza num tema em que seu histórico já é forte.</p>
+        ${c.fundamento
+          ? `<blockquote class="q-fund">${escapeHtml(c.fundamento)}<span class="src">Fundamento</span></blockquote>`
+          : `<section class="bloco por-que"><b>Por quê</b><p>${escapeHtml(c.resolucao)}</p></section>`}
+        ${dna ? `<span class="tag warn" title="Padrão da banca neste item">Pegadinha: ${escapeHtml(dna.nome)}</span>` : ""}
+        <p><button type="button" class="btn ghost small" onclick="expandirAnaliseCompleta('${qid}', this)">Expandir análise completa</button></p>
+      </div>
+      <div class="andaime-completo" id="qcm-full-${qid}" hidden>${completo}</div>`
+      : `<div data-andaime="${nivel}">${completo}</div>`) + feedbackHtml(q);
   }
   if (ui.modo === "banco" && !branco && !res.correta) {
     const par = sugerirReteste(qid);
@@ -2221,6 +2271,15 @@ async function responder(qid, resposta) {
   if (typeof ui.onRespondido === "function") {
     ui.onRespondido({ qid, resposta, correta: res.correta, branco, tempoMs, confianca: ui.confianca });
   }
+}
+
+function expandirAnaliseCompleta(qid, btn) {
+  const alvo = $("#qcm-full-" + qid);
+  if (!alvo) return;
+  alvo.hidden = false;
+  btn?.closest(".andaime-compacto")?.remove();
+  alvo.querySelector(".comentario")?.setAttribute("tabindex", "-1");
+  alvo.querySelector(".comentario")?.focus({ preventScroll: false });
 }
 
 /* ================================================================
@@ -2258,6 +2317,8 @@ function renderSimulado() {
         <option value="erradas">Só questões que errei</option>
       </select></label>
     </div>
+    <label id="sim-novatos-wrap" style="font-size:13px" hidden><input type="checkbox" id="sim-novatos" ${simEvitarNovatos ? "checked" : ""} onchange="simEvitarNovatos=this.checked;dicaSimulado()">
+      Só assuntos que já treinei</label>
     <div class="hint" id="sim-dica" aria-live="polite"></div>
     <button class="btn" onclick="iniciarSimulado()">▶ Começar</button>
     <div class="aviso">${editalDoFoco()?.descontoPorErro === false
@@ -2269,17 +2330,30 @@ function renderSimulado() {
   dicaSimulado();
 }
 function dicaSimulado() {
+  const modo = $("#sim-modo").value;
+  const wrap = $("#sim-novatos-wrap");
+  if (wrap) wrap.hidden = modo !== "intercalado";
+  let extra = "";
+  if (modo === "intercalado" && simEvitarNovatos) {
+    const f = { concurso: simFiltros.concurso, disciplina: simFiltros.disciplina, formato: simFiltros.formato || formatoPadraoSimulado() };
+    const zerados = assuntosNovatos(f).length;
+    if (assuntosPraticados(f) < 3) extra = " Você ainda tem menos de 3 assuntos treinados: a sessão usa todos os assuntos. Se preferir, comece pelo Diagnóstico relâmpago.";
+    else if (zerados) extra = ` Entram assuntos com 3 ou mais tentativas (ou 1, se o assunto tem itens de troca de conceitos). ${zerados} ${zerados === 1 ? "assunto ainda zerado fica" : "assuntos ainda zerados ficam"} de fora: comece por ${zerados === 1 ? "ele" : "eles"} no Diagnóstico relâmpago ou num bloco curto do Adaptativo.`;
+  }
   $("#sim-dica").textContent = {
     adaptativo: "Prioriza pontos fracos e revisões. Deixe os filtros em branco para incluir toda a trilha.",
     intercalado: "Alterne entre 3 e 4 assuntos prioritários. O tema só aparece após a resposta. A sessão pode ser menor se faltarem itens.",
     erradas: "Refaça questões que você errou na última tentativa.",
     revisao: "Inclui as revisões vencidas da sua trilha, independentemente dos filtros."
-  }[$("#sim-modo").value];
+  }[modo] + extra;
 }
 /* Filtros do Simulado (concurso/disciplina) — persistem entre renders,
    mesmo padrão de bancoFiltros; sem isto, marcar uma caixa no dropdown
    fecharia o próprio dropdown a cada re-render. */
 let simFiltros = {};
+/* Escolha da caixa "Só assuntos que já treinei" do Intercalado: sobrevive
+   aos re-renders da tela (trocar filtro ou formato redesenha tudo). */
+let simEvitarNovatos = true;
 function toggleFiltroSimMulti(campo, valor) {
   const atual = simFiltros[campo];
   const lista = Array.isArray(atual) ? atual : (valorFiltroAtivo(atual) ? [atual] : []);
@@ -2297,7 +2371,7 @@ async function iniciarSimulado() {
   const filtros = { concurso: simFiltros.concurso, disciplina: simFiltros.disciplina, formato: simFiltros.formato || formatoPadraoSimulado() };
   let questoes;
   if (modo === "intercalado") {
-    questoes = montarIntercalado(n, filtros);
+    questoes = montarIntercalado(n, filtros, { evitarNovatos: simEvitarNovatos });
     if (!questoes.length) return mostrarAlerta("Amplie os filtros para incluir ao menos 5 questões de 3 assuntos diferentes.");
   } else if (modo === "revisao") {
     questoes = embaralhar(questoesDevidas()).slice(0, n);
@@ -4175,6 +4249,35 @@ function renderDesempenho() {
   </section>`;
 }
 
+/* Brier Score no Meu Perfil, ao lado do índice de confiança calibrada.
+   Sem selo de "bom"/"ruim": o Brier mistura calibração com incerteza (quem
+   marca "chute" e acerta 50% está calibrado e soma 0,25). O que diz se a
+   confiança prevê o acerto é a comparação por faixa, declarado × real. */
+function brierPerfilHtml(g) {
+  const geral = calcularBrierScore();
+  if (!geral.n) return "";
+  const fmt = b => b === null ? "—" : b.toFixed(3).replace(".", ",");
+  const pct = v => Math.round(v * 100) + "%";
+  const faixa = f => {
+    const dif = Math.round((f.real - f.declarado) * 100);
+    const comp = f.n < 5 ? "poucos dados" : dif === 0 ? "igual ao declarado"
+      : `${Math.abs(dif)} p.p. ${dif < 0 ? "abaixo" : "acima"} do declarado`;
+    return `<div class="radar-linha"><span>Marcou <b>${escapeHtml(f.rotulo)}</b>: declarado ${pct(f.declarado)}</span>
+      <span class="pct">real ${pct(f.real)} · ${comp} · ${f.n}</span></div>`;
+  };
+  const linhas = g.porDisc.map(d => ({ d: d.disciplina, ...calcularBrierScore(d.disciplina) }))
+    .filter(x => x.n > 0)
+    .sort((a, b) => (b.brier ?? 0) - (a.brier ?? 0));
+  return `<div class="card" style="margin-bottom:16px">
+    <h3>🎯 Calibração da confiança <span class="hint">trilha atual</span></h3>
+    ${geral.faixas.map(faixa).join("")}
+    <p style="margin-top:10px">Brier Score: <b>${fmt(geral.brier)}</b> <span class="hint">${geral.n} respostas com confiança declarada${geral.nivel === "insuficiente" ? ` · poucos dados (mín. ${BRIER_MIN_RESPOSTAS})` : ""}</span></p>
+    ${linhas.length > 1 ? `<details><summary>Brier por disciplina</summary>${linhas.map(x => `<div class="radar-linha">${escapeHtml(x.d)}
+      <span class="pct">${fmt(x.brier)} · ${x.n}</span></div>`).join("")}</details>` : ""}
+    <p class="hint" style="margin-top:8px">"Chute" equivale ao acerto ao acaso (50% em Certo/Errado; 20% ou 25% em A–E), "dúvida" a 70% e "certeza" a 95%. Real bem abaixo do declarado na faixa "certeza" é o sinal de excesso de confiança. O Brier (0 a 1, menor é melhor) também sobe com a incerteza: muito "chute" e "dúvida" o elevam mesmo quando a confiança está correta.</p>
+  </div>`;
+}
+
 function renderPerfil() {
   const g = statsGerais();
   const evo = evolucaoDiaria();
@@ -4215,6 +4318,7 @@ function renderPerfil() {
     <div class="card stat"><span class="num">${g.tempoMedioSeg ? Math.round(g.tempoMedioSeg) + "s" : "—"}</span><span class="lbl">tempo médio por questão</span></div>
     <div class="card stat"><span class="num ${g.calibracao === null ? "" : g.calibracao >= .85 ? "ok" : "warn"}">${g.calibracao === null ? "—" : Math.round(g.calibracao * 100) + "%"}</span><span class="lbl">índice de confiança calibrada*</span></div>
   </div>
+  ${brierPerfilHtml(g)}
   <div class="grid cols-2">
     <div class="card">
       <h3>📈 Evolução diária</h3>

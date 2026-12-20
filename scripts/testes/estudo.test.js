@@ -131,3 +131,29 @@ test("retorno de uma conta anterior não grava na conta atual",async () => {
   await p;
   assert.deepEqual(app.json("lerEstudo().notas"),{});
 });
+
+test("dossiê para Gemini Notebook prioriza hipercorreção, preserva explicação e respeita o limite", () => {
+  const a = criarApp();
+  a.rodar(`
+    const qs = filtrarQuestoes({}).slice(0, 3);
+    qs[0].comentario = { resolucao: "Art. 5º da CF.", fundamento: "CF/88, art. 5º" };
+    APP_STATE.respostas[qs[0].id] = [{ correta: false, branco: false, confianca: 3, tempoMs: 12000, data: 100 }];
+    APP_STATE.respostas[qs[1].id] = [{ correta: true, branco: false, confianca: 1, tempoMs: 8000, data: 300 }];
+    APP_STATE.respostas[qs[2].id] = [
+      { correta: false, branco: false, confianca: 2, tempoMs: 25000, data: 150 },
+      { correta: false, branco: false, confianca: 2, tempoMs: 22000, data: 200 }
+    ];
+    gravarEstudo("notas", qs[0].id, { texto: "Confundi a exceção.", a: "Regra A", b: "Exceção B", data: 110 });
+  `);
+  const md = a.get('gerarDossieNotebook(itensCaderno(), { disciplina: "Teste", limite: 2 })');
+  assert.match(md, /# Caderno de Erros QuestLab — Teste/);
+  assert.match(md, /Alvos_Hipercorrecao \(Erro com certeza\):\*\* 1/);
+  assert.match(md, /Minha_Hipotese_e_Explicacao:\*\* Confundi a exceção\./);
+  assert.match(md, /Comparacao_Conceitos:\*\* Conceito A: Regra A \| Conceito B: Exceção B/);
+  assert.match(md, /Resolucao_e_Fundamento:\*\* Art\. 5º da CF\./);
+  const idxHiper = md.indexOf("Hipercorreção (Erro com certeza)");
+  const idxRec = md.indexOf("Erro recorrente (2x)");
+  assert.ok(idxHiper > 0 && idxRec > idxHiper);
+  assert.equal(md.includes("Acerto no chute"), false);
+  assert.equal(a.chamar("gerarDossieNotebook", []), "");
+});
