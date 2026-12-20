@@ -508,7 +508,7 @@ details.mais-item .bloco { border: 0 !important; background: var(--surface2) !im
   padding: clamp(28px, 5.2vw, 92px); overflow: hidden; background-color: var(--al-cor-fundo);
 }
 .al-cenario {
-  --al-imagem: url("../imagens/arquivo-pergaminho.webp?v=ef9b2842");
+  --al-imagem: url("../imagens/arquivo-pergaminho.webp?v=7c7adda4");
   --al-deslocamento-cenario-x: 0px;
   --al-posicao-cenario-y: 40%;
   position: absolute; inset: -12px; z-index: -2; pointer-events: none;

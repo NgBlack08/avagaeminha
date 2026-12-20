@@ -359,7 +359,7 @@ function montarPranchaLogin() {
   const explicacao = item.querySelector(".al-explicacao");
   const cadastrar = item.querySelector(".al-cadastrar");
   const reduz = matchMedia("(prefers-reduced-motion: reduce)");
-  const somAbertura = new Audio("audio/pergaminho-abrir.wav?v=6f4cb0fc");
+  const somAbertura = new Audio("audio/pergaminho-abrir.wav?v=599149d9");
   somAbertura.volume = .55;
   const irJulgamento = document.createElement("button");
   irJulgamento.type = "button";
