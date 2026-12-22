@@ -207,12 +207,33 @@ function lerJornada() {
     const v = raw ? JSON.parse(raw) : null;
     if (v && typeof v === "object" && !Array.isArray(v)) {
       const obj = x => (x && typeof x === "object" && !Array.isArray(x) ? x : {});
-      return { fases: obj(v.fases), vencidos: obj(v.vencidos), vistos: obj(v.vistos),
+      const lido = { fases: obj(v.fases), vencidos: obj(v.vencidos), vistos: obj(v.vistos),
         stats: obj(v.stats), medalhas: obj(v.medalhas), run: v.run || null };
+      return migrarJornadaAntiga(lido);
     }
   } catch (e) { /* estado corrompido: recomeça o cache, o domínio derivado segue valendo */ }
   return vazio;
 }
+/* A campanha fica só neste aparelho e também guarda ids de questão: os antigos
+   (PMBA-DSOn) são levados para os novos (qidAtual, em engine.js). */
+function migrarJornadaAntiga(est) {
+  const vistos = {};
+  for (const id in est.vistos) vistos[qidAtual(id)] = est.vistos[id];
+  est.vistos = vistos;
+  const run = est.run;
+  if (run) {
+    for (const campo of ["teste", "briefing", "usados", "reforcoDe", "reforcoBrancos"])
+      if (Array.isArray(run[campo])) run[campo] = run[campo].map(qidAtual);
+    if (Array.isArray(run.respostas)) run.respostas = run.respostas.map(r => ({ ...r, qid: qidAtual(r.qid) }));
+  }
+  return est;
+}
+
+/* Rodada salva que aponta para questão fora do banco não pode ser desenhada. */
+function rodadaValida(run) {
+  return Array.isArray(run.teste) && run.teste.every(id => questaoPorId(id));
+}
+
 function gravarJornada(estado) {
   /* poda vistos fora da janela: o objeto não cresce para sempre */
   const limite = Date.now() - JORNADA.recenteMs;

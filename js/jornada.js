@@ -22,7 +22,7 @@ const RARIDADE = {
 function renderJornada() {
   const est = lerJornada();
   if (est.run && !jornadaVerMapa) {
-    if (!indiceJornada().fasesPorId.get(est.run.faseId)) {
+    if (!indiceJornada().fasesPorId.get(est.run.faseId) || !rodadaValida(est.run)) {
       /* banco ou trilha mudou e a fase deixou de existir: o progresso por
          assunto continua salvo; só a rodada em curso é descartada */
       est.run = null; gravarJornada(est);
