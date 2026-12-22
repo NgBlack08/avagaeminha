@@ -1278,11 +1278,11 @@ const INTELIGENCIA = {
   },
 
   PMBA: {
-    /* O que dá para medir hoje: quantas questões FCC/IBFC o RadarDSO
+    /* O que dá para medir hoje: quantas questões FCC/IBFC o acervo
        seleciona para a carreira PM-BA, por tema (1.384 questões coletadas
        em 29/11/2026). É contagem real, mas do acervo selecionado — não da
        prova. Por isso `notaFreq` substitui a legenda padrão do Raio-X. */
-    notaFreq: "questões FCC/IBFC que o RadarDSO seleciona para a carreira PM-BA (1.384 coletadas em 29/11/2026) — contagem do acervo, não incidência medida em prova",
+    notaFreq: "questões FCC/IBFC selecionadas para a carreira PM-BA (1.384 coletadas em 29/11/2026) — contagem do acervo, não incidência medida em prova",
     frequenciaTemas: [
       { disciplina: "Língua Portuguesa", temas: [
         { tema: "Morfologia (classes de palavras)", freq: 190 },
@@ -2223,7 +2223,7 @@ const EDITAIS = {
        Informática reorganizada sob Microsoft 365. `itensPorDisciplina` é o
        do Agente; cargosDetalhe troca a tabela quando o cargo do aluno é
        Escrivão (ver editalDoCargo em js/engine.js). As disciplinas sem
-       questão no banco (Legislação Estadual de PE, Arquivologia) aparecem
+       questão no banco (como Legislação Estadual de PE) aparecem
        no plano como "estudar por material", nunca são escondidas.
        Legislação de PE: 5 normas no 22.2.3.1; em 2023, 4 questões e
        nenhuma da LC 317/2015. */

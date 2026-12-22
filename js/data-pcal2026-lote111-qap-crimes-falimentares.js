@@ -1,5 +1,5 @@
 /* =====================================================================
-   QUESTLAB — Lote 111: LEGISLAÇÃO ESPECIAL — CRIMES FALIMENTARES, QAPs DSO
+   QUESTLAB — Lote 111: LEGISLAÇÃO ESPECIAL — CRIMES FALIMENTARES, cadernos do curso
    (módulo 07 — Lei 11.101/2005)
 
    ORIGEM E MÉTODO: os do lote 100. Comentários escritos do zero contra a
@@ -8,7 +8,7 @@
    CONTAGEM: 16 itens CEBRASPE; 3 já estavam no banco com o mesmo texto
    (LE-353, LE-355 e LE-356, do caderno de Direitos) e não foram repetidos.
 
-   OBSERVAÇÕES (o gabarito do QAP foi mantido em todos)
+   OBSERVAÇÕES (o gabarito do caderno foi mantido em todos)
      - Vários itens são de provas anteriores à Lei 11.101/2005 ou do ano de
        sua entrada em vigor; o comentário explica o ponto à luz da lei atual
        e indica quando o gabarito dependia da lei revogada.
@@ -29,7 +29,7 @@ const QUESTOES_PCAL_LOTE111 = [
     concurso: "PCDF", ano: 2026,
     id: "LE-404", assunto: "Crimes Falimentares",
     subassunto: "Denunciado pode exercer empresa",
-    origem: "CEBRASPE PC-DF 2026 (cargo não informado) — caderno: CEBRASPE - PC DF/2026 — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE PC-DF 2026 (cargo não informado) — caderno: CEBRASPE - PC DF/2026 — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "Com base nos institutos jurídicos que regem a atividade do empresário e das sociedades empresárias, os denunciados por crime falimentar podem exercer atividade empresarial e atuar como administradores de sociedade empresária.",
     gabarito: "C",
@@ -52,7 +52,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-405", assunto: "Crimes Falimentares",
     subassunto: "Omissão de documentos contábeis — crime próprio",
-    origem: "CEBRASPE - CAM DEP/2014 — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - CAM DEP/2014 — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "Acerca da legislação falimentar em vigor, apenas o devedor falido pode ser sujeito ativo do crime de omissão de elaboração, escrituração ou autenticação do livro diário e do livro de duplicatas, se optar por emiti-las no exercício de sua empresa.",
     gabarito: "C",
@@ -75,7 +75,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-406", assunto: "Crimes Falimentares",
     subassunto: "ME e EPP — substituição da pena",
-    origem: "CEBRASPE - EMBRAPA/2005 — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - EMBRAPA/2005 — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 3, tempoIdealSeg: 70,
     enunciado: "Considere que a pessoa jurídica Luna Comércio de Gêneros Alimentícios Ltda. – ME, uma microempresa, após a prolação da sentença que decretou sua falência, tenha praticado ato fraudulento em prejuízo de seus credores. Nessa situação, por se tratar de microempresa e não sendo constatada prática habitual de condutas fraudulentas por parte da pessoa jurídica falida, poderá o juízo da falência substituir a pena aplicável ao caso por prestação de serviços à comunidade.",
     gabarito: "C",
@@ -98,7 +98,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-407", assunto: "Crimes Falimentares",
     subassunto: "Declarações com títulos falsos — sem forma culposa",
-    origem: "CEBRASPE - SEFAZ MT — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - SEFAZ MT — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "Admite a modalidade culposa a conduta do falido que apresenta, na falência ou na concordata preventiva, declarações acompanhadas de títulos falsos ou simulados.",
     gabarito: "E",
@@ -121,7 +121,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-408", assunto: "Crimes Falimentares",
     subassunto: "Crimes antefalimentares",
-    origem: "CEBRASPE - SEFAZ MT — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - SEFAZ MT — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 2, tempoIdealSeg: 45,
     enunciado: "Segundo a doutrina, são considerados crimes antefalimentares aqueles cujo tipo penal descreve comportamento anterior à decretação da falência e somente por força desta é considerado crime.",
     gabarito: "C",
@@ -144,7 +144,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-409", assunto: "Crimes Falimentares",
     subassunto: "Dolo eventual",
-    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 3, tempoIdealSeg: 55,
     enunciado: "O crime falimentar pode ser punido a título de dolo eventual, quando o agente assumiu o risco de resultado lesivo.",
     gabarito: "C",
@@ -167,7 +167,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-410", assunto: "Crimes Falimentares",
     subassunto: "Competência — juízo criminal",
-    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "Com a declaração da quebra, o ilícito penal, previsto na lei falimentar, é atraído para a competência do juízo falimentar.",
     gabarito: "E",
@@ -190,7 +190,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-411", assunto: "Crimes Falimentares",
     subassunto: "Prescrição — regras do CP",
-    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 3, tempoIdealSeg: 60,
     enunciado: "A prescrição extintiva da punibilidade de crime falimentar ocorre em dois anos, ou em cinco anos, a contar, respectivamente, da data em que transitou em julgado a sentença que encerrar a falência ou que julgar cumprida a concordata.",
     gabarito: "E",
@@ -213,7 +213,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-412", assunto: "Crimes Falimentares",
     subassunto: "Concurso de pessoas",
-    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 1, tempoIdealSeg: 40,
     enunciado: "Aos crimes falimentares é inaplicável a regra da co-autoria.",
     gabarito: "E",
@@ -236,7 +236,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-413", assunto: "Crimes Falimentares",
     subassunto: "Aquisição de bens da massa por perito",
-    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "O perito que, direta ou indiretamente, adquire bens da massa comete crime próprio.",
     gabarito: "C",
@@ -259,7 +259,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-414", assunto: "Crimes Falimentares",
     subassunto: "Sem falência, sem crime — condição objetiva",
-    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "O empresário individual ou societário que promove a sucessiva reforma de títulos de crédito para obter recursos e retardar a declaração da quebra, ainda que a falência não ocorra, comete crime falimentar.",
     gabarito: "E",
@@ -282,7 +282,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-415", assunto: "Crimes Falimentares",
     subassunto: "Unidade do crime falimentar",
-    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 3, tempoIdealSeg: 60,
     enunciado: "Aplica-se a regra do concurso formal se com a falência ocorrer adulteração de livro mercantil.",
     gabarito: "C",
@@ -305,7 +305,7 @@ const QUESTOES_PCAL_LOTE111 = [
     ...BASE111,
     id: "LE-416", assunto: "Crimes Falimentares",
     subassunto: "Prisão preventiva",
-    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — QAP DSO (Legislação — Crimes Falimentares), gabarito do material",
+    origem: "CEBRASPE - CAM DEP/Consultor Legislativo — caderno do curso (Legislação — Crimes Falimentares), gabarito do material",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "Na ocorrência das hipóteses legalmente capituladas como crimes falimentares, o juiz pode decretar a prisão preventiva do agente.",
     gabarito: "C",

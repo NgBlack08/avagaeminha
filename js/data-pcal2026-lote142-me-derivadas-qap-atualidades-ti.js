@@ -1,5 +1,5 @@
 /* =====================================================================
-   QUESTLAB — Lote 142: MÚLTIPLA ESCOLHA DERIVADA DOS QAPs DE ATUALIDADES E TI
+   QUESTLAB — Lote 142: MÚLTIPLA ESCOLHA DERIVADA DOS cadernos DE ATUALIDADES E TI
 
    MÉTODO E REGRAS: os dos lotes 98, 106, 112, 117, 129 e 134. Cada item
    reúne quatro afirmativas I–IV que já existem no banco como itens
@@ -13,7 +13,7 @@
 const BASE142 = {
   concurso: "PCAL", cargo: ["Escrivão", "Agente"], ano: 2026,
   tipo: "ME", probReaparecer: 0.8,
-  origem: "Autoral QuestLab — múltipla escolha derivada de itens C/E dos QAPs DSO já no banco (lotes 135 a 141); IDs de origem no subassunto",
+  origem: "Autoral QuestLab — múltipla escolha derivada de itens C/E dos cadernos do curso já no banco (lotes 135 a 141); IDs de origem no subassunto",
 };
 
 const QUESTOES_PCAL_LOTE142 = [

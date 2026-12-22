@@ -1,5 +1,5 @@
 /* =====================================================================
-   QUESTLAB — Lote 112: MÚLTIPLA ESCOLHA DERIVADA DOS QAPs DE LEGISLAÇÃO
+   QUESTLAB — Lote 112: MÚLTIPLA ESCOLHA DERIVADA DOS cadernos DE LEGISLAÇÃO
 
    MÉTODO E REGRAS: os dos lotes 98 e 106. Cada item reúne quatro
    afirmativas I–IV que já existem no banco como itens CERTO/ERRADO dos
@@ -15,7 +15,7 @@
 const BASE112 = {
   concurso: "PCAL", cargo: ["Escrivão", "Agente"], ano: 2026,
   tipo: "ME", probReaparecer: 0.8,
-  origem: "Autoral QuestLab — múltipla escolha derivada de itens C/E dos QAPs DSO já no banco (lotes 107 a 111); IDs de origem no subassunto",
+  origem: "Autoral QuestLab — múltipla escolha derivada de itens C/E dos cadernos do curso já no banco (lotes 107 a 111); IDs de origem no subassunto",
 };
 
 const QUESTOES_PCAL_LOTE112 = [

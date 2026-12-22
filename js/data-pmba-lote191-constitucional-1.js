@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE191 = [
   {
-    id: "PMBA-DSO63269", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Separação de poderes",
+    id: "PMBA-63269", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Separação de poderes",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO63269), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A República Federativa Brasileira tem como fundamento ou característica, dentre outras,",
     alternativas: [
@@ -39,9 +39,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO2060", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Funções dos Poderes",
+    id: "PMBA-2060", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Funções dos Poderes",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO2060), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Leia as afirmações abaixo sobre os três poderes e assinale a alternativa correta.\nI. Poder legislativo é o que tem a responsabilidade de administrar o bem público.\nII. Poder judiciário é constituído por um congresso, parlamento, assembleias e câmaras.\nIII. Poder executivo está vinculado a dirimir conflitos de interesses.",
     alternativas: [
@@ -65,9 +65,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5795", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Art. 1º e art. 2º",
+    id: "PMBA-5795", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Art. 1º e art. 2º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO5795), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com base na Constituição Federal de 1988, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Autoritário de Direito.\n( ) São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Congresso Nacional e a Câmara dos Deputados.\n( ) Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos da Constituição.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -91,9 +91,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63274", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Dignidade da pessoa humana",
+    id: "PMBA-63274", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Dignidade da pessoa humana",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO63274), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere o seguinte trecho de ementa de acórdão proferido pelo Supremo Tribunal Federal:\nA duração prolongada, abusiva e irrazoável da prisão cautelar de alguém ofende, de modo frontal, o postulado da dignidade da pessoa humana, que representa - considerada a centralidade desse princípio essencial (CF, art. 1o , III) - significativo vetor interpretativo, verdadeiro valor-fonte que conforma e inspira todo o ordenamento constitucional vigente em nosso país e que traduz, de modo expressivo, um dos fundamentos em que se assenta, entre nós, a ordem republicana e democrática consagrada pelo sistema de direito constitucional positivo.\n(HC 85237/DF, Relator Ministro Celso de Mello, julgamento em 17/03/2005)\nNesse caso, afirmou o Tribunal que a duração abusiva da prisão cautelar ofende",
     alternativas: [
@@ -117,9 +117,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63273", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
+    id: "PMBA-63273", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO63273), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um desembargador do Tribunal Regional do Trabalho da 5ª Região - TRT/BA, no seu discurso de posse, explicou que a República Federativa do Brasil, formada pela união indissolúvel dos Estados, dos Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como um de seus fundamentos a",
     alternativas: [
@@ -143,9 +143,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63272", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Arts. 1º a 5º",
+    id: "PMBA-63272", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Arts. 1º a 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO63272), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em relação à República Federativa do Brasil, considere:\nI. A dignidade da pessoa humana é um dos seus fundamentos.\nII. A promoção do bem de todos - sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação - constitui um de seus objetivos fundamentais.\nIII. O repúdio ao racismo deverá reger as suas relações internacionais.\nIV. A igualdade de todos perante a lei é um dos seus princípios sociais.\nEstá correto o que se afirma APENAS em",
     alternativas: [
@@ -169,9 +169,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63271", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
+    id: "PMBA-63271", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO63271), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Segundo a literalidade da Constituição Federal de 1988, a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo politico são:",
     alternativas: [
@@ -195,9 +195,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63270", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Forma federativa",
+    id: "PMBA-63270", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Forma federativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO63270), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Dentre os fundamentos e características da República Brasileira, está a",
     alternativas: [
@@ -221,9 +221,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63267", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Titularidade do poder",
+    id: "PMBA-63267", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Titularidade do poder",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO63267), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Ao dispor sobre a titularidade e forma de exercício do poder político, a Constituição Federal estabelece que todo poder emana",
     alternativas: [
@@ -247,9 +247,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63266", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
+    id: "PMBA-63266", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO63266), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Constituição Federal de 1988 tem, como uma de suas características mais marcantes, a preocupação com a tutela dos direitos humanos, não sendo exagero afirmar que, dentre todas as constituições brasileiras, a vigente é a que mais se destacou nesse tópico. Nesse contexto, a Constituição elenca, como fundamentos da República Federativa do Brasil:",
     alternativas: [
@@ -273,9 +273,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63264", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Forma federativa",
+    id: "PMBA-63264", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Forma federativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "FCC - 2019 — questão do acervo RadarDSO (DSO63264), gabarito conferido na plataforma",
+    origem: "FCC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Segundo disposição expressa da Constituição da República, a República Federativa do Brasil é formada",
     alternativas: [
@@ -299,9 +299,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63262", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos x objetivos",
+    id: "PMBA-63262", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos x objetivos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO63262), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "São, respectivamente, fundamento e objetivo fundamental da República:",
     alternativas: [
@@ -325,9 +325,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63261", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Democracia participativa",
+    id: "PMBA-63261", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Democracia participativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO63261), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em ação direta de inconstitucionalidade, determinado partido político questiona decreto federal que institui instâncias permanentes de diálogo com organizações da sociedade civil e movimentos sociais para acompanhamento de políticas públicas, argumentando que tais mecanismos implicariam transferência indevida de poder decisório a atores não eleitos. Considerando o modelo constitucional vigente e a teoria geral do Estado, a",
     alternativas: [
@@ -351,9 +351,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63260", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Relações internacionais (art. 4º)",
+    id: "PMBA-63260", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Relações internacionais (art. 4º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO63260), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em fevereiro de 2023, a Assembleia-Geral da ONU adotou uma resolução que pede o fim da guerra na Ucrânia, ressaltando as consequências humanitárias do conflito, bem como propugnando a retirada das tropas russas do território ucraniano e que a comunidade internacional busque formas de mediar a paz. O voto brasileiro foi favorável à resolução da ONU, o que está de acordo com a Constituição Federal, segundo a qual a República Federativa do Brasil rege-se nas suas relações internacionais, dentre outros, pelos princípios de",
     alternativas: [
@@ -377,9 +377,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO6042", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
+    id: "PMBA-6042", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO6042), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Conforme o disposto no artigo 1º da Constituição Federal de 1988, assinale a alternativa que apresenta corretamente um dos fundamentos da República Federativa do Brasil:",
     alternativas: [
@@ -402,9 +402,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5794", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos x objetivos",
+    id: "PMBA-5794", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos x objetivos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5794), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Observando o que dispõe a Constituição da República Federativa do Brasil de 1988 acerca dos princípios fundamentais, assinale a alternativa incorreta.",
     alternativas: [
@@ -428,9 +428,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO50007", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Arts. 1º e 4º",
+    id: "PMBA-50007", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Arts. 1º e 4º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO50007), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Constituição Federal, a República Federativa do Brasil",
     alternativas: [
@@ -454,9 +454,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO50003", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Relações internacionais (art. 4º)",
+    id: "PMBA-50003", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Relações internacionais (art. 4º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO50003), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em conformidade com a Constituição Federal, a República Federativa do Brasil rege-se nas suas relações internacionais, pelos seguintes princípios, dentre outros:",
     alternativas: [
@@ -480,9 +480,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO50001", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Objetivos (art. 3º)",
+    id: "PMBA-50001", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Objetivos (art. 3º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO50001), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Constituição Federal, a República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito,",
     alternativas: [
@@ -506,9 +506,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49993", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Relações internacionais (art. 4º)",
+    id: "PMBA-49993", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Relações internacionais (art. 4º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO49993), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em conformidade com a Constituição Federal de 1988, o Brasil rege-se nas suas relações internacionais, dentre outros, pelos seguintes princípios:",
     alternativas: [
@@ -532,9 +532,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49992", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
+    id: "PMBA-49992", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO49992), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Constituição Federal de 1988, a República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal,",
     alternativas: [
@@ -558,9 +558,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46224", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
+    id: "PMBA-46224", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO46224), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como um de seus fundamentos:",
     alternativas: [
@@ -584,9 +584,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO4591", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
+    id: "PMBA-4591", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO4591), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito. Assinale a alternativa que apresenta um dos seus fundamentos.",
     alternativas: [
@@ -610,9 +610,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO10459", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Objetivos (art. 3º)",
+    id: "PMBA-10459", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Objetivos (art. 3º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10459), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Nos termos da Constituição Federal, constitui um dos objetivos fundamentais da República Federativa do Brasil",
     alternativas: [
@@ -636,9 +636,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO10455", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Objetivos (art. 3º)",
+    id: "PMBA-10455", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Objetivos (art. 3º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10455), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "São objetivos fundamentais da República Federativa do Brasil:\nI. promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.\nII. permitir a livre manifestação do pensamento, sendo permitido o anonimato.\nIII. erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.\nEstá correto o que consta de",
     alternativas: [
@@ -662,9 +662,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46219", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Relações internacionais (art. 4º)",
+    id: "PMBA-46219", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Relações internacionais (art. 4º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO46219), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "Considere o seguinte trecho de acórdão do Supremo Tribunal Federal (STF), proferido em sede de processo envolvendo pedido de extradição formulado por Estado estrangeiro:\nA essencialidade da cooperação internacional na repressão penal aos delitos comuns não exonera o Estado brasileiro - e, em particular, o STF - de velar pelo respeito aos direitos fundamentais do súdito estrangeiro que venha a sofrer, em nosso pais, processo extra-dicional instaurado por iniciativa de qualquer Estado estrangeiro. ( .. . ) [O] STF não pode nem deve revelar indiferença diante de transgressões ao regime das garantias processuais fundamentais. É que o Estado brasileiro - que deve obediência irrestrita à própria Constituição que lhe rege a vida institucional - assumiu, nos termos desse mesmo estatuto político, o gravíssimo dever de sempre conferir prevalência aos direitos humanos[...].",
     enunciado: "O dever assumido pelo Estado brasileiro a que se refere o acórdão é consagrado na Constituição Federal vigente como um",
@@ -689,9 +689,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46218", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Objetivos (art. 3º)",
+    id: "PMBA-46218", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Objetivos (art. 3º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO46218), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "Considere o seguinte trecho de acórdão do Supremo Tribunal Federal, relativo ao julgamento de pedido de medida cautelar formulado em ação direta de inconstitucionalidade, proposta em face de dispositivos de lei federal que regulamenta a reserva de 20% das vagas oferecidas em concursos públicos federais para candidatos negros:\nO fim da vigência da ação afirmativa sem que haja avaliação dos seus efeitos, das consequências da sua descontinuidade e dos resultados alcançados [ ... ] não se coaduna com as promessas constantes na nossa Constituição relativas à construção de uma sociedade justa e solidária, com erradicação das desigualdades sociais e sem preconceito de raça, cor e outras formas de discriminação[ ... ].",
     enunciado: "As promessas acima referidas estão consignadas na Constituição Federal como",
@@ -716,9 +716,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46217", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
+    id: "PMBA-46217", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Fundamentos (art. 1º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46217), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "Considere o seguinte trecho, extraído de decisão do Supremo Tribunal Federal:\n“O art. [...] da Constituição assenta como um dos [...] do Estado brasileiro a [...] – que significa o poder político supremo dentro do território, e, no plano internacional, no tocante às relações da República Federativa do Brasil com outros Estados soberanos [...]. A [...], dicotomizada em interna e externa, tem na primeira a exteriorização da vontade popular [...] através dos representantes do povo no parlamento e no governo; na segunda, a sua expressão no plano internacional, por meio do presidente da República.”",
     enunciado: "À luz da Constituição Federal, o texto em destaque refere-se à",
@@ -743,9 +743,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO6041", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Arts. 2º a 4º",
+    id: "PMBA-6041", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Arts. 2º a 4º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO6041), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Observando o que dispõe a Constituição da República Federativa do Brasil de 1988 acerca dos princípios fundamentais, assinale a alternativa correta.",
     alternativas: [
@@ -769,9 +769,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO12311", disciplina: "Direito Constitucional", assunto: "CF/88 — Teoria geral dos direitos fundamentais", subassunto: "Gerações de direitos",
+    id: "PMBA-12311", disciplina: "Direito Constitucional", assunto: "CF/88 — Teoria geral dos direitos fundamentais", subassunto: "Gerações de direitos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO12311), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Nos estudos de direito constitucional hodiernos, os direitos fundamentais são divididos em dimensões e/ou gerações. Sobre essa questão, assinale a alternativa correta:",
     alternativas: [
@@ -794,9 +794,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO12307", disciplina: "Direito Constitucional", assunto: "CF/88 — Teoria geral dos direitos fundamentais", subassunto: "Gerações de direitos",
+    id: "PMBA-12307", disciplina: "Direito Constitucional", assunto: "CF/88 — Teoria geral dos direitos fundamentais", subassunto: "Gerações de direitos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO12307), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Observando os direitos fundamentais em perspectiva histórico-evolutiva e as denominadas dimensões ou gerações de direitos fundamentais, analise as afirmativas abaixo.\nI. Os direitos fundamentais da terceira geração são também denominados direitos de fraternidade ou de solidariedade.\nII. São exemplos de direitos de segunda geração o direito à paz e à autodeterminação dos povos.\nIII. Os direitos fundamentais de primeira geração são caracterizados como direitos de caráter negativo e exemplificados, entre outros, pelo direito à vida, à liberdade de expressão, à saúde e à educação.\nIV. A posição doutrinária que busca utilizar o termo “dimensões”, em substituição ao termo “gerações”, visa, entre outros, afastar a falsa impressão de substituição de uma geração por outra.\nAssinale a alternativa correta.",
     alternativas: [
@@ -819,9 +819,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO12272", disciplina: "Direito Constitucional", assunto: "CF/88 — Teoria geral dos direitos fundamentais", subassunto: "Gerações de direitos",
+    id: "PMBA-12272", disciplina: "Direito Constitucional", assunto: "CF/88 — Teoria geral dos direitos fundamentais", subassunto: "Gerações de direitos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO12272), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Nos estudos de Direito Constitucional os Direitos Fundamentais são divididos em dimensões e/ou gerações. Sobre esse contexto, assinale a alternativa correta.",
     alternativas: [
@@ -836,7 +836,7 @@ const QUESTOES_PMBA_LOTE191 = [
       palavraCritica: "segunda geração",
     },
     comentario: {
-      resolucao: "D. Mesma lógica da DSO12311: a 2ª geração cuida de direitos sociais prestacionais, ligados à igualdade material e à Revolução Industrial. B erra: genética e cibernética são associadas à 4ª geração; C põe a fraternidade na 1ª; A põe o pós-guerra na 2ª.",
+      resolucao: "D. Mesma lógica de outra questão do lote: a 2ª geração cuida de direitos sociais prestacionais, ligados à igualdade material e à Revolução Industrial. B erra: genética e cibernética são associadas à 4ª geração; C põe a fraternidade na 1ª; A põe o pós-guerra na 2ª.",
       fundamento: "Doutrina (Bonavides).",
       macete: "Liberdade, Igualdade, Fraternidade = 1ª, 2ª, 3ª.",
       erroComum: "Escolher B por achar que temas tecnológicos ficam fora da classificação.",
@@ -844,9 +844,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO12312", disciplina: "Direito Constitucional", assunto: "CF/88 — Teoria geral dos direitos fundamentais", subassunto: "Aplicabilidade",
+    id: "PMBA-12312", disciplina: "Direito Constitucional", assunto: "CF/88 — Teoria geral dos direitos fundamentais", subassunto: "Aplicabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO12312), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considerando as normas da Constituição Federal sobre as garantias fundamentais, assinale a alternativa correta.",
     alternativas: [
@@ -870,9 +870,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO12309", disciplina: "Direito Constitucional", assunto: "CF/88 — Teoria geral dos direitos fundamentais", subassunto: "Destinatários",
+    id: "PMBA-12309", disciplina: "Direito Constitucional", assunto: "CF/88 — Teoria geral dos direitos fundamentais", subassunto: "Destinatários",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO12309), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Quem deve respeitar os direitos e garantias fundamentais? Essa questão refere-se aos sujeitos passivos ou destinatários das obrigações de observância e proteção ativa que decorrem dos direitos e garantias, por mais abstratos e indefinidos que sejam. Sobre os destinatários dos direitos fundamentais, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Os direitos fundamentais, em regra, destinam-se a proteção dos estrangeiros residentes no país e, também, dos de passagem pelo País.\n( ) Os direitos fundamentais destinam-se à proteção dos apátridas.\n( ) Os direitos fundamentais destinam-se à proteção das pessoas jurídicas, observadas suas particularidades.\n( ) O destinatário principal do dever de respeitar os direitos dos indivíduos é o Estado no sentido mais amplo do termo. Sendo, também, atualmente possível ter como destinatário um particular a partir do reconhecimento do efeito horizontal dos direitos fundamentais.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -896,9 +896,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO67047", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Inviolabilidade do domicílio",
+    id: "PMBA-67047", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Inviolabilidade do domicílio",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO67047), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "Atenção: Para responder à questão, considere a Constituição federal de 1988.",
     enunciado: "Matias, médico, fazia sua caminhada noturna quando, ao passar na frente de uma residência, viu o morador dessa casa caído no chão se debatendo, tendo uma crise convulsiva. Imediatamente Matias arrombou o portão e entrou no imóvel para prestar-lhe socorro, mesmo sem o consentimento do morador. Nessa situação, Matias",
@@ -923,9 +923,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO67041", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Igualdade",
+    id: "PMBA-67041", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Igualdade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO67041), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Quanto ao direito de igualdade é INCORRETO:",
     alternativas: [
@@ -949,9 +949,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO67040", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Escusa de consciência",
+    id: "PMBA-67040", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Escusa de consciência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO67040), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "O exercício da escusa de consciência",
     alternativas: [
@@ -975,9 +975,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO67037", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Liberdade de expressão e reunião",
+    id: "PMBA-67037", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Liberdade de expressão e reunião",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO67037), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Lei que disciplina os direitos e deveres dos policiais civis de determinado Estado da federação estabelece ser transgressão disciplinar, punível com pena de suspensão, manifestar-se ou participar de manifestações contra atos da Administração Pública em geral. Nos termos da Constituição Federal e da jurisprudência do Supremo Tribunal Federal, a referida lei versa sobre matéria para a qual o Estado",
     alternativas: [
@@ -1001,9 +1001,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO67035", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Inviolabilidade do domicílio",
+    id: "PMBA-67035", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Inviolabilidade do domicílio",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO67035), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "Atenção: Para responder à questão, considere a Constituição Federal de 1988.",
     enunciado: "Em uma noite, Elzah, que é enfermeira, passeava na rua com o seu cachorro, quando viu um de seus vizinhos caído, desacordado, na garagem da casa dele. Elzah tocou diversas vezes a campainha mas, sem retorno, arrombou o portão do imóvel e penetrou na casa para prestar socorro ao seu vizinho.\nDiante dessa situação, Elzah",
@@ -1028,9 +1028,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO67031", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Requisição administrativa",
+    id: "PMBA-67031", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Requisição administrativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO67031), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "Atenção: Para responder à questão , considere a Constituição Federal de 1988.",
     enunciado: "Priscila, contadora, é proprietária do imóvel em que reside com sua família. Com base apenas nas informações fornecidas, no caso de iminente perigo público, a autoridade competente",
@@ -1055,9 +1055,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO64596", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Inviolabilidade do domicílio",
+    id: "PMBA-64596", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Inviolabilidade do domicílio",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO64596), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre o direito à inviolabilidade do domicílio:",
     alternativas: [
@@ -1081,9 +1081,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO64094", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Direitos do preso",
+    id: "PMBA-64094", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Direitos do preso",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO64094), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Constituição Federal, o preso será informado de seus direitos, entre os quais, o",
     alternativas: [
@@ -1107,9 +1107,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO64093", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Associação",
+    id: "PMBA-64093", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Associação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO64093), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Os moradores de determinado bairro em uma pequena cidade do Estado de Santa Catarina se uniram para formar a “Associação Amigos do Bairro”, com o objetivo de defender os interesses de todos que ali residem.\nEm conformidade com a Constituição Federal, a criação dessa associação",
     alternativas: [
@@ -1133,9 +1133,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO64092", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Prisão civil",
+    id: "PMBA-64092", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Prisão civil",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO64092), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Flávio não paga, ha 2 meses, pensão alimentícia fixada em juízo para seu filho, menor de idade. Laila, sua atual esposa, possui uma dívida civil, em razão de não ter pagado alguns produtos alimentícios que adquiriu no supermercado, sem qualquer justificativa.\nDe acordo com a Constituição Federal, a prisão civil, por esses motivos, será possível para:",
     alternativas: [
@@ -1159,9 +1159,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO64091", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Sigilo da fonte",
+    id: "PMBA-64091", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Sigilo da fonte",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO64091), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um renomado jornalista recebeu um pen drive com provas incontroversas de corrupção, fraude e direcionamento de concorrência, revelando organização criminosa formada por agentes públicos estaduais e agentes privados com vistas ao desvio de recursos públicos e enriquecimento ilícito. O conteúdo do dispositivo eletrônico foi noticiado em jornais e enviado aos órgãos de investigação. O caso ganhou repercussão internacional em diversos periódicos especializados em tecnologia e vigilância. Diante disso, à Procuradoria Geral de Justiça requisitou a instauração de inquérito à Polícia Civil do estado contra o órgão de imprensa para apurar “Como o pen drive caiu nas mãos do noticiante” requerendo a intimação do jornalista para revelar a informação.\nDiante da situação acima apresentada, e com base no que estabelece a Constituição Federal, o jornalista",
     alternativas: [
@@ -1185,9 +1185,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO64090", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Inviolabilidade do domicílio",
+    id: "PMBA-64090", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Inviolabilidade do domicílio",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO64090), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Suzana, enfermeira, estava praticando sua caminhada noturna, quando, ao passar na frente de uma residência, viu uma moradora passar mal e desmaiar no jardim. Imediatamente, mesmo sem o consentimento da moradora, que se encontrava desmaiada, e verificando que não havia mais ninguém na casa após tocar diversas vezes a campainha e não ser atendida, Suzana pulou o portão e adentrou no imóvel para prestar-lhe socorro.\nEm conformidade com a Constituição Federal, Suzana",
     alternativas: [
@@ -1211,9 +1211,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO61055", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
+    id: "PMBA-61055", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO61055), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com o que estabelece a Constituição Federal acerca dos direitos e garantias fundamentais,",
     alternativas: [
@@ -1237,9 +1237,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO6000", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
+    id: "PMBA-6000", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO6000), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com as disposições da Constituição Federal sobre os direitos e deveres individuais e coletivos, analise as afirmativas abaixo e dê valores de Verdadeiro (V) ou Falso (F).\n( ) É assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de internação coletiva.\n( ) É assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem.\n( ) É livre a manifestação do pensamento, sendo fomentado o anonimato.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1263,9 +1263,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5998", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
+    id: "PMBA-5998", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5998), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considerando o que dispõe a Constituição Federal de 1988, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei.\n( ) Haverá juízo ou tribunal de exceção em caso de guerra declarada.\n( ) Nenhum brasileiro, incluindo o naturalizado, será extraditado.\n( ) São inadmissíveis, no processo, as provas obtidas por meios ilícitos.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1289,9 +1289,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5997", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Comunicação e informação",
+    id: "PMBA-5997", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Comunicação e informação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5997), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Nos termos da Declaração dos Direitos do Homem e do Cidadão de 1789, a liberdade consiste em poder fazer tudo aquilo que não prejudique outrem: assim, o exercício dos direitos naturais de cada homem não tem por limites senão os que asseguram aos outros membros da sociedade o gozo dos mesmos direitos. Estes limites apenas podem ser determinados pela Lei. A Constituição Brasileira, no mesmo sentido, procura garantir a liberdade como um direito fundamental. Sobre as liberdades da comunicação social, assinale a alternativa incorreta.",
     alternativas: [
@@ -1315,9 +1315,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO52462", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Identificação criminal",
+    id: "PMBA-52462", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Identificação criminal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO52462), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "NÃO se trata de direito individual e coletivo previsto na Constituição Federal:",
     alternativas: [
@@ -1341,9 +1341,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5095", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Acesso à justiça",
+    id: "PMBA-5095", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Acesso à justiça",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5095), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O acesso à justiça é um direito fundamental que deve ser garantido a todas as pessoas. Assinale a alternativa incorreta sobre o dever dos estados de promover o acesso à justiça.",
     alternativas: [
@@ -1367,9 +1367,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO47382", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Extradição",
+    id: "PMBA-47382", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Extradição",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO47382), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Bautista é brasileiro naturalizado; Juan é brasileiro naturalizado e Frederico é brasileiro nato. Todos têm mais de 35 anos de idade e comprovadamente se envolveram em tráfico ilícito de entorpecentes e drogas afins, na forma da lei. Sabendo-se que Bautista se naturalizou antes do referido envolvimento e Juan se naturalizou após o referido envolvimento, com base apenas nas informações fornecidas, será concedida extradição de:",
     alternativas: [
@@ -1393,9 +1393,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO47378", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Associação",
+    id: "PMBA-47378", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Associação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO47378), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere a Constituição Federal de 1988 para responder à questão.\nOs moradores do bairro \"X\" na cidade do Rio de Janeiro pretendem criar uma associação chamada \"Associação Amigos do Bairro X\" para fins lícitos, sem caráter paramilitar, com o intuito de defender os seus interesses. A criação dessa associação",
     alternativas: [
@@ -1419,9 +1419,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46554", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Escusa de consciência",
+    id: "PMBA-46554", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Escusa de consciência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46554), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Domitilo invocou motivo de convicção filosófica para eximir-se de obrigação legal a todos imposta, enquanto Dorival invocou motivo de crença religiosa também para eximir-se de obrigação legal a todos imposta.\nConsiderando que ambos são brasileiros residentes no Brasil e maiores de idade, com base apenas nas informações fornecidas, de acordo com a Constituição Federal de 1988, NÃO será(ão) privado(s) de direitos pelos motivos apresentados:",
     alternativas: [
@@ -1445,9 +1445,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46336", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Pequena propriedade rural",
+    id: "PMBA-46336", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Pequena propriedade rural",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO46336), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere a ConstituiçãoFederal de 1988 para responder à questão.\nFernando possui uma pequena propriedade rural, assim definida em lei. Considerando que Fernando tenha débitos decorrentes de sua atividade produtiva, com base apenas nas informações fornecidas, seria proeminente que",
     alternativas: [
@@ -1471,9 +1471,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46332", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Sigilo da fonte",
+    id: "PMBA-46332", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Sigilo da fonte",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO46332), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O resguardo ao sigilo da fonte, quando necessário ao exercício profissional, está diretamente relacionado, na Constituição da República Federativa do Brasil, de forma expressa:",
     alternativas: [
@@ -1497,9 +1497,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46325", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Requisição administrativa",
+    id: "PMBA-46325", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Requisição administrativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO46325), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Solange é proprietária de um imóvel urbano, onde reside. Em caso de iminente perigo público, a autoridade competente poderá usar de referida propriedade particular,",
     alternativas: [
@@ -1523,9 +1523,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46305", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Associação",
+    id: "PMBA-46305", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Associação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46305), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Os moradores do bairro X desejam criar a associação “Amigos do Bairro X” para defender os seus interesses comuns com relação a esse bairro.\nEm conformidade com a Constituição Federal de 1988, considerando apenas as informações fornecidas, a criação dessa associação",
     alternativas: [
@@ -1549,9 +1549,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO42106", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
+    id: "PMBA-42106", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO42106), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com base na Constituição Federal de 1988, analise as afirmativas a seguir e dê valores Verdadeiro (V) ou Falso (F).\n( ) Homens e mulheres são iguais em direitos e obrigações, nos termos da Constituição Federal Brasileira.\n( ) É livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença.\n( ) São invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1575,9 +1575,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO42105", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
+    id: "PMBA-42105", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO42105), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O artigo 5º da Constituição Federal compõe todo o capítulo dos direitos e deveres individuais e coletivos do Título II (dos direitos e garantias fundamentais) da Constituição Federal de 1988. Em consonância com esse artigo, analise as afirmativas a seguir e dê valores Verdadeiro (V) ou Falso (F).\n( ) É assegurado a todos o acesso à informação e resguardado o sigilo da fonte, quando necessário ao exercício profissional.\n( ) Às presidiárias, não são asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação.\n( ) É plena a liberdade de associação para fins lícitos, inclusive a de caráter paramilitar.\n( ) A pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado.\n( ) XX - ninguém poderá ser compelido a associar-se ou a permanecer associado.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1601,9 +1601,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO42104", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
+    id: "PMBA-42104", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO42104), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O artigo 5º da Constituição Federal compõe todo o capítulo dos direitos e deveres individuais e coletivos do Título II (dos direitos e garantias fundamentais) da Constituição Federal de 1988. Em consonância com esse artigo, analise as afirmativas a seguir e dê valores Verdadeiro (V) ou Falso (F).\n( ) Homens e mulheres são iguais em direitos, mas não em obrigações.\n( ) As normas definidoras dos direitos e garantias fundamentais têm aplicação 30 (trinta) dias depois de oficialmente publicadas.\n( ) Ninguém será submetido a tortura nem a tratamento desumano ou degradante.\n( ) As ações de \"habeas-corpus\" e \"habeas-data\" são gratuitas.\n( ) É livre a manifestação do pensamento e autorizado o anonimato.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1627,9 +1627,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO42103", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
+    id: "PMBA-42103", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO42103), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O artigo 5º da Constituição Federal compõe todo o capítulo dos direitos e deveres individuais e coletivos do Título II (dos direitos e garantias fundamentais) da Constituição Federal de 1988. Em consonância com esse artigo, analise as afirmativas a seguir.\nI. Será concedida extradição de estrangeiro por crime político ou de opinião.\nII. São gratuitos para os reconhecidamente pobres, na forma da lei, o registro civil de nascimento e a certidão de óbito.\nIII. Não haverá pena de suspensão ou interdição de direitos.\nIV. Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal;\nAssinale a alternativa correta.",
     alternativas: [
@@ -1653,9 +1653,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO42101", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
+    id: "PMBA-42101", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO42101), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O artigo 5º da Constituição Federal compõe todo o capítulo dos direitos e deveres individuais e coletivos do Título II (dos direitos e garantias fundamentais) da Constituição Federal de 1988. Em consonância com esse artigo, analise as afirmativas a seguir e dê valores Verdadeiro (V) ou Falso (F).\n( ) São a todos assegurados, desde que recolhidas as respectivas taxas, a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal.\n( ) A prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei.\n( ) A lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito.\n( ) A lei penal não retroagirá, seja para beneficiar ou para prejudicar o réu.\n( ) Não haverá juízo ou tribunal de exceção, salvo em caso de guerra declarada.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1679,9 +1679,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO42099", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
+    id: "PMBA-42099", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO42099), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com o que estabelece a Constituição Federal, acerca dos direitos e garantias fundamentais,",
     alternativas: [
@@ -1705,9 +1705,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO42097", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
+    id: "PMBA-42097", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO42097), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Sobre os direitos e deveres individuais e coletivos previstos na Constituição Cidadã, assinale a alternativa correta.",
     alternativas: [
@@ -1731,9 +1731,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO42049", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Disposições gerais do art. 5º",
+    id: "PMBA-42049", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Disposições gerais do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO42049), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com relação aos direitos e deveres individuais e coletivos, considere:\nI. É garantido apenas aos brasileiros residentes no país o livre exercício de qualquer trabalho, ofício ou profissão, não podendo a lei estabelecer qualificações profissionais.\nII. As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata\nIII. Os direitos e garantias expressos na Constituição Federal não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.\nIV. O Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos.\nEstá correto o que se afirma em:",
     alternativas: [
@@ -1757,9 +1757,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO12444", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Caput do art. 5º",
+    id: "PMBA-12444", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Caput do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO12444), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acerca dos Direitos e Deveres Individuais e Coletivos previstos na Constituição Federal de 1988, assinale a alternativa correta.",
     alternativas: [
@@ -1782,9 +1782,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO12443", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Escusa de consciência",
+    id: "PMBA-12443", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Escusa de consciência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "IBFC - 2016 — questão do acervo RadarDSO (DSO12443), gabarito conferido na plataforma",
+    origem: "IBFC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta quanto às previsões da Constituição Federal sobre os direitos e deveres individuais e coletivos.",
     alternativas: [
@@ -1807,9 +1807,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO12442", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
+    id: "PMBA-12442", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Incisos do art. 5º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12442), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa incorreta referente aos direitos e garantias fundamentais previstos na Constituição Federal",
     alternativas: [
@@ -1832,9 +1832,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO10457", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Prisão civil",
+    id: "PMBA-10457", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Prisão civil",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10457), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Virgulino tem uma dívida civil vencida de R$ 5.000,00 e está com receio de ser preso, caso não faça a respectiva quitação. Após consulta a um advogado, o profissional respondeu a ele que, nos termos da Constituição Federal, é",
     alternativas: [
@@ -1858,9 +1858,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46304", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Inviolabilidade do domicílio",
+    id: "PMBA-46304", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Inviolabilidade do domicílio",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46304), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Eram 22h30 quando Rosemary, estudante de biomedicina, fazia seu treino de corrida. Ao passar em frente a uma residência na rua paralela à da sua casa, Rosemary viu uma pessoa passando mal, sozinha, caída no jardim, tentando se levantar e se locomover, mas sem conseguir. Rosemary, então, sem o consentimento de nenhum morador da referida residência, invadiu o imóvel para prestar socorro à pessoa que estava ali caída.\nNessa situação, considerando apenas as informações fornecidas, em conformidade com a Constituição Federal de 1988, Rosemary",
     alternativas: [
@@ -1884,9 +1884,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46297", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Domicílio e comunicações telefônicas",
+    id: "PMBA-46297", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Domicílio e comunicações telefônicas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46297), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A fim de colher elementos para instruir inquérito criminal em andamento, a autoridade policial pretende realizar, no período diurno, buscas na casa de um suspeito investigado pela prática de crime de roubo, bem como obter acesso às comunicações telefônicas presentes e futuras do investigado.\nNesse caso, em conformidade com a Constituição Federal, a autoridade policial",
     alternativas: [
@@ -1910,9 +1910,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5999", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Disposições diversas",
+    id: "PMBA-5999", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos e deveres individuais e coletivos", subassunto: "Disposições diversas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5999), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Considerando o que dispõe a Constituição Federal de 1988 acerca dos direitos e garantias fundamentais, analise as afirmativas abaixo:\nI. O mandado de segurança coletivo pode ser impetrado, entre outros, por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos três anos, em defesa dos interesses de seus membros ou associados.\nII. Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais.\nIII. A prisão ilegal será imediatamente relaxada pela autoridade judiciária.\nIV. Não haverá penas de trabalhos forçados, salvo em caso de guerra declarada.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1936,9 +1936,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO64095", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Ação popular",
+    id: "PMBA-64095", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Ação popular",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO64095), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Atenção: Para responder à questão, considere a Constituição Federal de 1988.\nJoão, cidadão brasileiro, encontra-se em pleno gozo de seus direitos políticos. Porém, sua irmã Maria, brasileira, não é eleitora e, não estando em pleno gozo dos direitos políticos, não é considerada cidadã. Nessas condições, baseando-se apenas nas informações fornecidas, com relação à propositura de ação popular que vise anular ato lesivo ao meio ambiente,",
     alternativas: [
@@ -1962,9 +1962,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5598", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Mandado de segurança coletivo",
+    id: "PMBA-5598", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Mandado de segurança coletivo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO5598), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com as disposições contidas na Constituição Federal, assinale a alternativa incorreta.",
     alternativas: [
@@ -1988,9 +1988,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49989", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Ação popular",
+    id: "PMBA-49989", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Ação popular",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO49989), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Alexandre, engenheiro, cidadão brasileiro no gozo dos seus direitos políticos, pretende propor ação popular que vise a anular ato lesivo ao patrimônio de entidade de que o Estado participe.\nCom base apenas nas informações fornecidas,",
     alternativas: [
@@ -2014,9 +2014,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49972", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Ação popular",
+    id: "PMBA-49972", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Ação popular",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO49972), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acauã, cidadão brasileiro, 40 anos de idade, jornalista, teve conhecimento de que o Prefeito de sua cidade praticou um ato lesivo ao meio ambiente. Como ele faz parte de uma associação denominada \"Associação Protetores do Meio Ambiente\", levou a ela essa situação para que pudessem tomar as medidas judiciais cabíveis, tendo sido informado por um de seus membros, que é advogado, que seria possível a propositura de ação popular com a finalidade de anular referido ato lesivo. Nessa situação hipotética, com base apenas nas informações fornecidas, levando em consideração que tanto Acauã quanto a mencionada Associação estão de boa-fé, de acordo com a Constituição Federal de 1988, a ação popular",
     alternativas: [
@@ -2040,9 +2040,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49938", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Ação popular",
+    id: "PMBA-49938", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Ação popular",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO49938), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere a Constituição Federal de 1988 para responder à questão.\nO estrangeiro que, embora residente no Brasil, não seja cidadão brasileiro e que deseja, através de advogado legalmente constituído, propor ação popular para anular ato do Prefeito de determinado Município que seja lesivo ao patrimônio público",
     alternativas: [
@@ -2066,9 +2066,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49937", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Mandado de segurança coletivo",
+    id: "PMBA-49937", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Mandado de segurança coletivo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO49937), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Maria e José pretendem impetrar, em conjunto, mandado de segurança coletivo em razão de abuso de poder praticado por agente de pessoa jurídica no exercício de atribuições do Poder Público, visando proteger direito líquido e certo de ambos e, com ele, também defender os interesses de determinada categoria, atingidos pela mesma violação. De acordo com a Constituição Federal de 1988, com base apenas nas informações fornecidas, Maria e José",
     alternativas: [
@@ -2092,9 +2092,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO47384", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Mandado de segurança",
+    id: "PMBA-47384", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Mandado de segurança",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO47384), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O mandado de segurança",
     alternativas: [
@@ -2118,9 +2118,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46556", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Mandado de segurança coletivo",
+    id: "PMBA-46556", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Mandado de segurança coletivo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46556), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O Partido Político \"XY\", com representação no Congresso Nacional, pretende impetrar remédio constitucional para proteger direito líquido certo de seus filiados, pertinentes às suas finalidades partidárias, em face de agente de pessoa jurídica no exercício de atribuições do Poder Público, que é o responsável pela ilegalidade.\nCom base apenas nas informações fornecidas, de acordo com a Constituição Federal de 1988, o Partido Político \"XY\"",
     alternativas: [
@@ -2144,9 +2144,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46553", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Ação popular",
+    id: "PMBA-46553", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Ação popular",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46553), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Caleb é cidadão brasileiro e, estando de boa-fé, pretende propor ação para anular ato lesivo ao patrimônio de entidade de que o Estado participa.\nDe acordo com a Constituição Federal de 1988, com base apenas nessas informações, com relação ao cabimento de ação popular, Caleb",
     alternativas: [
@@ -2170,9 +2170,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46306", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Mandado de segurança coletivo",
+    id: "PMBA-46306", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Mandado de segurança coletivo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46306), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Constituição Federal de 1988, o mandado de segurança coletivo:",
     alternativas: [
@@ -2196,9 +2196,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO41925", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Remédios constitucionais",
+    id: "PMBA-41925", disciplina: "Direito Constitucional", assunto: "CF/88 — Remédios constitucionais", subassunto: "Remédios constitucionais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO41925), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Constituição Federal,",
     alternativas: [
@@ -2222,9 +2222,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5942", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Unicidade sindical",
+    id: "PMBA-5942", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Unicidade sindical",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO5942), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considerando as normas da Constituição Federal, assinale a alternativa correta sobre a liberdade de associação profissional ou sindical.",
     alternativas: [
@@ -2248,9 +2248,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5941", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Direitos dos trabalhadores",
+    id: "PMBA-5941", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Direitos dos trabalhadores",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO5941), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma Constituição Federal de 1988 (CF/88). Visando a melhoria de sua condição social, a CF/88 garante ao trabalhador, exceto:",
     alternativas: [
@@ -2274,9 +2274,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5940", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Rol do art. 6º",
+    id: "PMBA-5940", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Rol do art. 6º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO5940), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Considerando os direitos sociais, elencados na Constituição Federal de 1988, assinale a alternativa correta.",
     alternativas: [
@@ -2300,9 +2300,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5841", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Rol do art. 6º",
+    id: "PMBA-5841", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Rol do art. 6º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO5841), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Os direitos sociais, como direitos fundamentais de segunda geração, são aqueles que reclamam do Estado um papel prestacional de minoração das desigualdades sociais. Acerca dos direitos sociais, assinale a alternativa correta.",
     alternativas: [
@@ -2325,9 +2325,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO5840", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Direitos sociais",
+    id: "PMBA-5840", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Direitos sociais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5840), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A respeito do que dispõe a Constituição Federal de 1988 acerca dos direitos sociais, analise as afirmativas abaixo.\nI. São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social, duração do trabalho normal não superior a oito horas diárias e quarenta semanais, facultada a compensação de horários e a redução da jornada, mediante acordo ou convenção coletiva de trabalho.\nII. O lazer é direito social expressamente previsto na Constituição Federal.\nIII. É vedada a criação de mais de uma organização sindical, em qualquer grau, representativa de categoria profissional ou econômica, na mesma base territorial, que será definida pelos trabalhadores ou empregadores interessados, não podendo ser inferior à área de um Município.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -2350,9 +2350,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49971", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Sindicato e trabalho do menor",
+    id: "PMBA-49971", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Sindicato e trabalho do menor",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO49971), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Para responder a questão, considere a Constituição Federal de 1988.\nGilberto é aposentado filiado à organização sindical de sua categoria profissional e deseja votar nas eleições sindicais. Seus filhos, Mariah, que tem 25 anos de idade, e João Miguel, que tem 17 anos de idade, buscam emprego registrado em uma empresa no período noturno, a fim de conciliarem o trabalho com os estudos realizados no período diurno.\nNessa situação, com base apenas nas informações fornecidas, Gilberto",
     alternativas: [
@@ -2376,9 +2376,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49931", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Aposentado no sindicato",
+    id: "PMBA-49931", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Aposentado no sindicato",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO49931), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Wagner, aposentado há um ano, é filiado ao sindicato de sua categoria e pretende se candidatar a cargo de direção em sua organização sindical.\nConsiderando apenas as informações fornecidas, em conformidade com a Constituição Federal de 1988, nessa situação, Wagner, na organização sindical,",
     alternativas: [
@@ -2402,9 +2402,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49930", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Liberdade sindical",
+    id: "PMBA-49930", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Liberdade sindical",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO49930), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Constituição Federal de 1988, é livre a associação profissional ou sindical, sendo",
     alternativas: [
@@ -2428,9 +2428,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49929", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Trabalho do menor",
+    id: "PMBA-49929", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Trabalho do menor",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO49929), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Aline foi demitida, há um mês, sem justa causa, da empresa privada em que trabalhava. Como ela vive apenas com seus dois filhos, Luan, de 15 anos de idade, e Cauan, que acabou de fazer 17 anos de idade, quer que eles arrumem imediatamente um emprego. Ocorre que os dois estudam durante o dia, podendo, somente, realizar trabalho noturno.\nNessa situação, considerando apenas as informações fornecidas, de acordo com a Constituição Federal de 1988, Luan",
     alternativas: [
@@ -2454,9 +2454,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO47388", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Direitos do servidor",
+    id: "PMBA-47388", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Direitos do servidor",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO47388), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Em dúvida sobre o que fazer depois que terminar o ensino médio e atingir a maioridade, uma jovem procurou se informar a respeito das condições gerais para ingresso e trabalho formal na iniciativa privada e no serviço público.\nChegou à conclusão de que, como empregada na iniciativa privada ou como servidora concursada para ocupar cargo público, alguns direitos seriam os mesmos, dentre os quais:\nI. remuneração do trabalho noturno superior, no mínimo, em cinquenta por cento à do diurno;\nII. salário-família pago em razão do dependente do trabalhador de baixa renda nos termos da lei;\nIII. gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal;\nIV. proibição de diferença de critério de admissão por motivo de sexo, idade, cor ou estado civil, observado, em relação ao serviço público, que a lei poderá estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.\nNos termos da Constituição Federal, as conclusões alcançadas pela jovem estão corretas APENAS em relação a:",
     alternativas: [
@@ -2480,9 +2480,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46557", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Direitos coletivos do trabalho",
+    id: "PMBA-46557", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos sociais", subassunto: "Direitos coletivos do trabalho",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46557), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com relação aos direitos sociais, em conformidade com a Constituição Federal de 1988,",
     alternativas: [
@@ -2506,9 +2506,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49933", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato (critério do solo)",
+    id: "PMBA-49933", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato (critério do solo)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO49933), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Osvald e Lilly, ingleses, estavam residindo no Brasil a serviço da Itália, quando Nicole nasceu.\nNessa situação, com base apenas nas informações fornecidas, de acordo com a Constituição Federal de 1988, Nicole",
     alternativas: [
@@ -2532,9 +2532,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO49932", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato",
+    id: "PMBA-49932", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO49932), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Izaú nasceu no Brasil, quando seus pais, alemães, aqui estavam para visitar seus parentes que moravam no Brasil. Erica nasceu no Chile, quando seus pais, brasileiros, lá residiam, pois seu pai estava ali a serviço do Brasil. Alessandra nasceu no Brasil, quando seus pais, italianos, aqui estavam a serviço da Itália.\nNessa situação, considerando apenas as informações fornecidas, em conformidade com a Constituição Federal de 1988,",
     alternativas: [
@@ -2558,9 +2558,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO47391", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos de brasileiro nato",
+    id: "PMBA-47391", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos de brasileiro nato",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO47391), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Matt, filho de canadenses, nasceu no Brasil quando seus pais estavam a serviço da Venezuela e pretende, um dia, seguir carreira diplomática no Brasil; Ana Paula, filha de pai brasileiro e mãe chilena, nasceu na Espanha quando seu pai lá estava a serviço do Brasil e pretende, um dia, ser Ministra de Estado de Defesa no Brasil; Ralph, filho de ingleses, nasceu no Brasil quando seus pais aqui estavam passando as férias e pretende, um dia, ser Presidente da Câmara dos Deputados no Brasil.\nCom base apenas nas informações fornecidas, em conformidade com a Constituição Federal de 1988,",
     alternativas: [
@@ -2584,9 +2584,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO46310", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Perda da nacionalidade",
+    id: "PMBA-46310", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Perda da nacionalidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46310), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Atenção: Para responder à questão, considere a Constituição Federal de 1988.\nAlfred e Frida são alemães, mas optaram por morar no Brasil, onde sempre trabalharam como vendedores de roupas, aqui nascendo o único filho do casal, Murilo. Murilo, ainda criança, foi morar na Alemanha, e hoje, já adulto, continua lá residindo, possuindo a nacionalidade alemã. Sem intenção de voltar para o Brasil, Murilo está confuso com relação a sua nacionalidade brasileira.\nCom base apenas nas informações fornecidas, Murilo",
     alternativas: [
@@ -2610,9 +2610,9 @@ const QUESTOES_PMBA_LOTE191 = [
     },
   },
   {
-    id: "PMBA-DSO63263", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Princípios e decisão política",
+    id: "PMBA-63263", disciplina: "Direito Constitucional", assunto: "CF/88 — Princípios fundamentais", subassunto: "Princípios e decisão política",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO63263), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Considere:\nI - O Brasil deveria copiar a Alemanha, onde o sistema de bem-estar concede seguro-desemprego por tempo indeterminado.\nII - Aconselhamos o Prefeito a atender parcialmente a demanda dos professores, oferecendo um aumento do piso da categoria, mas atrelado ao estabelecimento de um sistema de avaliação de desempenho, para que se encerre a greve e os alunos voltem ás aulas com melhor qualidade docente.\nIII - Vamos investir RS 1,3 bilhão para alterar a rota da estrada municipal X para melhorar a mobilidade, gerar emprego e renda, além de valorizar as terras do chefe de um grupo político Iocal com influência no legislativo, o que nos permitira aprovar outros projetos.\nIV - Recomendamos a redução de 14,5% da alíquota do imposto sobre Produtos industrializados (IPI) sobre materiais de construção para que seja estimulado o consumo. Estima-se que a renúncia fiscal será devidamente compensada pelo aumento de consumo e geração de 20 mil empregos diretos e indiretos.\nConsiderando que os métodos de decisão política se baseiam em análise consistente e sofisticada do problema público e da política pública, á luz dos princípios constitucionais que orientam a República está correto o que se afirma APENAS em",
     alternativas: [

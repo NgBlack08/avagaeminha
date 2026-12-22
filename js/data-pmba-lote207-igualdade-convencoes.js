@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE207 = [
   {
-    id: "PMBA-DSO22910", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Conceito de discriminação racial",
+    id: "PMBA-22910", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Conceito de discriminação racial",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO22910), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "É qualquer distinção, exclusão, restrição ou preferência baseadas em raça, cor, descendência ou origem nacional ou étnica que tem por objetivo ou efeito anular ou restringir o reconhecimento, gozo ou exercício, em um mesmo plano (em igualdade de condição), de direitos humanos e liberdades fundamentais no domínio político, econômico, social, cultural ou em qualquer outro domínio de vida pública.\nTrata-se da definição de:",
     alternativas: [
@@ -39,9 +39,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO22907", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Alcance da Convenção e ações afirmativas",
+    id: "PMBA-22907", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Alcance da Convenção e ações afirmativas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO22907), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "De acordo com a Convenção Internacional sobre a Eliminação de todas as Formas de Discriminação Racial, é correto afirmar:",
     alternativas: [
@@ -65,9 +65,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO21046", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Alcance e Comitê",
+    id: "PMBA-21046", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Alcance e Comitê",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO21046), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O Decreto nº 65.810, de 8 de dezembro de 1969, promulga a Convenção Internacional sobre a Eliminação de todas as Formas de Discriminação Racial. A respeito do mencionado decreto, assinale a alternativa correta.",
     alternativas: [
@@ -91,9 +91,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO59736", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Apartheid e exceções",
+    id: "PMBA-59736", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Apartheid e exceções",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO59736), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O Decreto Federal n° 65.810/1969 promulgou a Convenção internacional sobre a eliminação de todas as formas de discriminação racial.\nSobre as disposições desta Convenção, analise as afirmativas abaixo.\nI. Os Estados Partes que ratificaram a Convenção condenam a segregação racial e o apartheid e comprometem-se a proibir e a eliminar nos territórios sob sua jurisdição todas as práticas dessa natureza.\nII. Os mandamentos da Convenção deverão ser interpretadas de modo a contrariar as disposições legais dos Estados Partes, relativas à nacionalidade, cidadania e naturalização, mesmo que tais disposições não discriminem contra qualquer nacionalidade particular.\nIII. Deverá ser aplicada a Convenção para as distinções, exclusões, restrições e preferências entre cidadãos e não cidadãos feitas por um Estado Parte.\nAssinale a alternativa correta.",
     alternativas: [
@@ -117,9 +117,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO58934", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Propaganda racista",
+    id: "PMBA-58934", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Propaganda racista",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO58934), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Convenção sobre a Eliminação de Todas as Formas de Discriminação Racial estabelece que os Estados-partes condenem toda propaganda e todas as organizações que se inspirem em ideias ou teorias baseadas na superioridade de uma raça ou de um grupo de pessoas de uma certa cor ou de uma certa origem étnica ou que pretendem justificar ou encorajar qualquer forma de ódio e de discriminação raciais, prevendo expressamente a adoção das seguintes medidas positivas expressamente destinadas a eliminar qualquer incitação à discriminação:",
     alternativas: [
@@ -143,9 +143,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO22909", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Obrigações dos Estados",
+    id: "PMBA-22909", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Obrigações dos Estados",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO22909), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Convenção Internacional sobre a eliminação de todas as formas de discriminação racial considera todos os homens iguais perante a lei e têm o direito à igual proteção contra qualquer discriminação e contra qualquer incitamento à discriminação. Sobre o papel dos Estados Partes, assinale a alternativa incorreta.",
     alternativas: [
@@ -169,9 +169,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO21057", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Direitos assegurados (art. 5º)",
+    id: "PMBA-21057", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação Racial (Decreto 65.810/1969)", subassunto: "Direitos assegurados (art. 5º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO21057), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Convenção Internacional sobre a Eliminação de todas as Formas de Discriminação Racial, os Estados Partes comprometem-se a proibir e a eliminar a discriminação racial em todas suas formas e a garantir o direito de cada um à igualdade perante a lei sem distinção de raça, de cor ou de origem nacional ou étnica. Sobre o assunto, assinale a alternativa que apresenta incorretamente um direito assegurado pela Convenção.",
     alternativas: [
@@ -194,9 +194,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO59740", disciplina: "Igualdade Racial e de Gênero", assunto: "Constituição Federal — igualdade (arts. 1º, 3º, 4º e 5º)", subassunto: "Igualdade e discriminação na CF",
+    id: "PMBA-59740", disciplina: "Igualdade Racial e de Gênero", assunto: "Constituição Federal — igualdade (arts. 1º, 3º, 4º e 5º)", subassunto: "Igualdade e discriminação na CF",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO59740), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "O Decreto 65.810/69, foi o responsável por promulgar a Convenção Internacional sobre a Eliminação de todas as Formas de Discriminação Racial. Acerca da citada Convenção Internacional, é preciso destacar que em seu texto normativo, expressamente aparece descrito que “Nesta Convenção, a expressão “discriminação racial” significará qualquer distinção, exclusão, restrição ou preferência baseadas em raça, cor, descendência ou origem nacional ou étnica que tem por objetivo ou efeito anular ou restringir o reconhecimento, gozo ou exercício num mesmo plano, (em igualdade de condição), de direitos humanos e liberdades fundamentais no domínio político econômico, social, cultural ou em qualquer outro domínio de vida pública”.\nSendo assim, e compreendendo que a Constituição Federal de 1988 traz consigo uma preocupação semelhante em combater quaisquer condutas discriminatórias, especialmente, em decorrência da questão racial, analise as afirmativas abaixo e assinale a alternativa correta.",
     alternativas: [
@@ -219,9 +219,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO55511", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Conceito de desigualdade racial",
+    id: "PMBA-55511", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Conceito de desigualdade racial",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "IBFC - 2015 — questão do acervo RadarDSO (DSO55511), gabarito conferido na plataforma",
+    origem: "IBFC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Considerando as disposições da lei federal nº 12.288, de 20/07/2010, que institui o Estatuto da Igualdade Racial, assinale a alternativa correta sobre o que a referida lei considera de forma precisa, desigualdade racial.",
     alternativas: [
@@ -244,9 +244,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO10287", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Obrigações gerais (art. 2º)",
+    id: "PMBA-10287", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Obrigações gerais (art. 2º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10287), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com a Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher, os Estados Partes se comprometem a:\nI. tomar as medidas apropriadas para eliminar a discriminação contra a mulher praticada por qualquer pessoa ou órgãos públicos, mas não em relação às empresas.\nII. adotar todas as medidas adequadas, inclusive de caráter legislativo, para modificar ou derrogar leis, regulamentos, usos e práticas que constituam discriminação contra a mulher.\nIII. derrogar todas as disposições penais nacionais que constituam discriminação contra a mulher.\nEstá correto o que consta em:",
     alternativas: [
@@ -270,9 +270,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO58940", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Cotas de candidaturas e ações afirmativas",
+    id: "PMBA-58940", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Cotas de candidaturas e ações afirmativas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "FCC - 2019 — questão do acervo RadarDSO (DSO58940), gabarito conferido na plataforma",
+    origem: "FCC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Desde a década de 1990, o Brasil estabeleceu uma política de ação afirmativa para aumentar o número de mulheres no Poder Legislativo. Na ADI 5617 o STF decidiu que a distribuição de recursos do Fundo Partidário destinado ao financiamento das campanhas eleitorais direcionadas às candidaturas de mulheres deve ser feita na exata proporção das candidaturas de ambos os sexos, respeitado o patamar mínimo de 30% de candidatas mulheres previsto no art. 10, parágrafo 3º , da Lei nº 9.504/97. Em meio à polêmica causada pelas chamadas \"candidaturas-laranjas\" de mulheres nas eleições de 2018, foi proposto no Senado Federal projeto de lei que revoga a obrigatoriedade de os partidos preencherem 30% de suas candidaturas com um dos sexos. Sobre a política de cotas para as candidaturas de mulheres, é correto afirmar que:\nI. encontra suporte na Convenção para Eliminação de Todas as Formas de Discriminação contra a Mulher (Convenção CEDAW) que determina a adoção pelos Estados-Partes de medidas especiais de caráter temporário destinadas a acelerar a igualdade de fato entre o homem e a mulher e na Constituição Federal de 1988 ao prever a igualdade entre mulheres e homens.\nII. a Constituição Federal de 1988 prevê a igualdade entre mulheres e homens, e não há nela ou na legislação infraconstitucional nenhum impeditivo para a candidatura de mulheres, portanto, seria desnecessária para aumentar o número de mulheres parlamentares.\nIII. a destinação de recursos financeiros equivalentes às mulheres para as campanhas eleitorais, respeitado o patamar mínimo de 30%, foi um aperfeiçoamento na política de ação afirmativa para aumentar a participação das mulheres, pois sem recursos equivalentes não seria atingido o objetivo de acelerar a igualdade material.\nIV. o Brasil ocupa a 133ª posição em ranking mundial de representatividade feminina na Câmara dos Deputados, segundo pesquisa produzida pela Inter-Parlamentary Union. No Senado, dos 54 senadores eleitos em 2018, apenas 7 são mulheres. A política de cotas para mulheres seria mais efetiva se houvesse reserva de assentos.\nEstá correto o que se afirma APENAS em:",
     alternativas: [
@@ -296,9 +296,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO58945", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Reservas e denúncia",
+    id: "PMBA-58945", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Reservas e denúncia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO58945), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     textoApoio: "O Brasil ratificou a Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW) e seu Protocolo Facultativo. Após 20 anos, o governo posterior passou a discutir a possibilidade de formular reserva restritiva à atuação do Comitê da CEDAW ou de denunciar o Protocolo Facultativo, respeitando-se os prazos estabelecidos no texto dessas normas internacionais.",
     enunciado: "Considerando o Direito Internacional dos Direitos Humanos e a situação descrita, é correto afirmar que",
@@ -323,9 +323,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO59661", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Educação (art. 10)",
+    id: "PMBA-59661", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Educação (art. 10)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO59661), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O Decreto federal n° 4.377/2002 promulga a Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher que, em seu texto, com o fim de assegurar-lhe a igualdade de direitos com o homem na esfera da educação, prevê expressamente",
     alternativas: [
@@ -349,9 +349,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO55512", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Educação (art. 10)",
+    id: "PMBA-55512", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Educação (art. 10)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO55512), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Nos termos da Convenção sobre a eliminação de todas as formas de discriminação contra a mulher (1979), preocupados com o fato de que, em situações de pobreza, a mulher tem um acesso mínimo à alimentação, à saúde, à educação, à capacitação e as oportunidades de emprego, assim como à satisfação de outras necessidades, assinale a alternativa correta no que tange a educação.",
     alternativas: [
@@ -375,9 +375,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO59660", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Saúde, residência e capacidade jurídica",
+    id: "PMBA-59660", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Saúde, residência e capacidade jurídica",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO59660), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Acerca da Convenção sobre a eliminação de todas as formas de discriminação contra a mulher, promulgada pelo Decreto n° 4.377/2002, analise as afirmativas abaixo.\nI. Os Estados Partes adotarão todas as medidas apropriadas para eliminar a discriminação contra a mulher na esfera dos cuidados médicos a fim de assegurar, em condições de igualdade entre homens e mulheres, o acesso a serviços médicos, inclusive os referentes ao planejamento familiar.\nII. Os Estados Partes concederão ao homem e à mulher os mesmos direitos no que respeita à legislação relativa ao direito das pessoas à liberdade de movimento e à liberdade de escolha de residência e domicílio.\nIII. Os Estados Partes admitem que todo contrato ou outro instrumento privado de efeito jurídico que tenda a restringir a capacidade jurídica da mulher será passível de validação.\nAssinale a alternativa correta",
     alternativas: [
@@ -401,9 +401,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO20906", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Representação, tráfico e maternidade",
+    id: "PMBA-20906", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Representação, tráfico e maternidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO20906), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O Decreto n° 4.377/2002 promulga a Convenção sobre a eliminação de todas as formas de discriminação contra a mulher. Sobre as disposições da Convenção, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Os Estados-Partes tomarão todas as medidas apropriadas para garantir, à mulher, em igualdade de condições com o homem e sem discriminação alguma, a oportunidade de representar seu governo no plano internacional e de participar no trabalho das organizações internacionais.\n( ) Os Estados-Partes tomarão todas as medidas apropriadas, inclusive de caráter legislativo, para suprimir todas as formas de tráfico de mulheres e exploração da prostituição da mulher.\n( ) Será considerada discriminatória a adoção pelos Estados-Partes de medidas especiais, inclusive as contidas na presente Convenção, destinadas a proteger a maternidade.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -427,9 +427,9 @@ const QUESTOES_PMBA_LOTE207 = [
     },
   },
   {
-    id: "PMBA-DSO20858", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Representação, tráfico e maternidade",
+    id: "PMBA-20858", disciplina: "Igualdade Racial e de Gênero", assunto: "Convenção sobre a Eliminação da Discriminação contra a Mulher (Decreto 4.377/2002)", subassunto: "Representação, tráfico e maternidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO20858), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Acerca da Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher, assinale a alternativa correta.",
     alternativas: [
@@ -448,7 +448,7 @@ const QUESTOES_PMBA_LOTE207 = [
       fundamento: "CEDAW, arts. 4.2, 6º, 8º e 12.",
       macete: "CEDAW: proteger a maternidade não discrimina; tráfico combatido inclusive por lei; saúde inclui planejamento familiar.",
       erroComum: "Marcar C por achar planejamento familiar tema sensível.",
-      comoBancaPensa: "Mesmos artigos da DSO20906, agora com 'exceto' e 'mas não' inventados.",
+      comoBancaPensa: "Mesmos artigos de outra questão do lote, agora com 'exceto' e 'mas não' inventados.",
     },
   },
 ];

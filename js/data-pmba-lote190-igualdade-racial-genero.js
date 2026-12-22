@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE190 = [
   {
-    id: "PMBA-DSO6402", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Exigência de aparência em recrutamento",
+    id: "PMBA-6402", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Exigência de aparência em recrutamento",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO6402), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Relativamente ao previsto na Lei nº 7.716/1989 (crimes resultantes de preconceitos de raça ou de cor), assinale a alternativa incorreta.",
     alternativas: [
@@ -39,9 +39,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO6401", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Tipos penais da lei",
+    id: "PMBA-6401", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Tipos penais da lei",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO6401), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Constituição Federal afirma que, dentre outros, constituem objetivos fundamentais da República Federativa do Brasil (art. 3º): “Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade, e quaisquer outras formas de discriminação.” (inc IV). Mais adiante no inciso XLII do artigo 5º, dispõe que: “a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei;” Nesse sentido, a Lei nº 7.716, de 05 de janeiro de 1989, alterada pelas Leis 9.459/97 e 12.288/2010, define uma série de crimes resultantes de preconceito de raça ou de cor. Quanto à prática de crimes que podem ser resultantes de preconceito de raça e cor, analise as afirmativas e assinale a alternativa correta.\nI. Obstar a promoção funcional.\nII. Negar ou obstar emprego em empresa privada.\nIII. Recusar ou impedir acesso a estabelecimento comercial, negando-se a servir, atender ou receber cliente ou comprador.\nIV. Impedir o acesso ou uso de transportes públicos, como aviões, navios barcas, barcos, ônibus, trens, metrô ou qualquer outro meio de transporte concedido.",
     alternativas: [
@@ -64,9 +64,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO5433", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Exigência de aparência em recrutamento",
+    id: "PMBA-5433", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Exigência de aparência em recrutamento",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO5433), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Leia as alternativas a seguir e assinale a que está em conformidade com a Lei 7.716/89, que trata dos crimes resultantes de preconceito de raça ou de cor.",
     alternativas: [
@@ -89,9 +89,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42386", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Art. 20 — medidas cautelares",
+    id: "PMBA-42386", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Art. 20 — medidas cautelares",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO42386), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com a Lei nº 7716/1988, que define os crimes resultantes de preconceito de raça e cor, se os crimes de praticar, induzir ou incitar a discriminação ou o preconceito de raça, cor, etnia, religião ou procedência nacional forem cometidos por intermédio dos meios de comunicação social, de publicação em redes sociais, da rede mundial de computadores ou de publicação de qualquer natureza, O juiz poderá determinar, ouvido o Ministério Público ou a pedido deste, ainda antes do inquérito policial, sob pena de desobediência:\nI. o recolhimento imediato ou a busca e apreensão dos exemplares do material respectivo.\nII. a cessação das respectivas transmissões radiofônicas, televisivas, eletrônicas ou da publicação por qualquer meio .\nIII. a interdição das respectivas mensagens ou páginas de informação na rede mundial de computadores.\nIV. a destruição do material físico apreendido .\nEstá coreto o que se afirma APENAS em",
     alternativas: [
@@ -115,9 +115,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42384", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Art. 20 — discriminação religiosa",
+    id: "PMBA-42384", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Art. 20 — discriminação religiosa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO42384), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "José, síndico do prédio, ofendeu João, proprietário de um dos apartamentos, em razão de sua convicção religiosa que é de matrizes africanas, impedindo-o de comparecer às reuniões condominiais por utilizar adereços típicos daquela religião. Tal conduta, de acordo com a Lei nº 7.716/1989, que define os crimes resultantes de preconceito de raça ou de cor é:",
     alternativas: [
@@ -141,9 +141,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO48741", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Art. 4º — discriminação no emprego",
+    id: "PMBA-48741", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Art. 4º — discriminação no emprego",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO48741), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com a Lei nº 7.716/1989, que define os crimes resultantes de preconceito de raça ou de cor, incorre na mesma pena de negar ou obstar emprego em empresa privada (reclusão de dois a cinco anos) aquele que, por motivo de raça ou de cor ou práticas resultantes do preconceito de descendência ou origem nacional ou étnica:\nI. deixar de conceder os equipamentos necessários ao empregado em igualdade de condições aos demais trabalhadores.\nII. impedir a ascensão funcional do empregado ou obstar outra forma de benefício profissional.\nIII. proporcionar ao empregado tratamento diferenciado no ambiente de trabalho, exceto quanto ao salário.\nEstá correto o que se afirma em:",
     alternativas: [
@@ -167,9 +167,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO47681", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Art. 3º — acesso a cargo público",
+    id: "PMBA-47681", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Art. 3º — acesso a cargo público",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO47681), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta de acordo com as previsões expressas da Lei Federal nº 7.716, de 5 de janeiro de 1989, que define os crimes resultantes de preconceito de raça ou de cor.",
     alternativas: [
@@ -192,9 +192,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO47675", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Efeitos da condenação",
+    id: "PMBA-47675", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Efeitos da condenação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO47675), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "João é funcionário público em uma escola estadual e, no exercício de seu cargo público, impediu o ingresso de um aluno no estabelecimento de ensino público em que trabalhava, em função de preconceito religioso.\nJoão foi punido na forma da Lei n° 7.716/1989 e, como efeito da sua condenação, perdeu seu cargo público, o que ocorre de forma:",
     alternativas: [
@@ -218,9 +218,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42382", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Injúria racial e discriminação no emprego",
+    id: "PMBA-42382", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Injúria racial e discriminação no emprego",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42382), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A dignidade humana é incompatível com a tentativa de setorizar grupos de pessoas. Separar o inseparável é a essência do racismo. Os seres humanos pertencem à raça humana e, a partir daí, nenhuma separação ou agrupamento é essencial, senão no caso de vivências comunitárias. Em atenção à Lei n° 7.716, de 5 de janeiro de 1989, analise as afirmativas abaixo.\nI. Impedir a ascensão funcional do empregado em razão de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional é crime.\nII. Injúria, em razão de raça, cor, etnia ou procedência nacional, é crime previsto no Código Penal e a ação penal depende de representação da vítima.\nIII. Proporcionar ao empregado tratamento diferenciado no ambiente de trabalho, ainda que em razão de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional, é questão de ordem moral, desde que não repercuta em prejuízos físicos ou materiais à vítima.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -243,9 +243,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO5430", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Disposições da Lei 14.532/2023",
+    id: "PMBA-5430", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Disposições da Lei 14.532/2023",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO5430), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "De acordo com a Lei nº 7.716/1989, que define os crimes resultantes de preconceito de raça ou cor, analise as afirmativas abaixo.\nI. Em todos os atos processuais, cíveis e criminais, a vítima dos crimes de racismo deverá estar acompanhada de advogado ou defensor público.\nII. Na interpretação desta Lei, o juiz deve considerar como discriminatória qualquer atitude ou tratamento dado à pessoa ou a grupos minoritários que cause constrangimento, humilhação, vergonha, medo ou exposição indevida, e que usualmente não se dispensaria a outros grupos em razão da cor, etnia, religião ou procedência.\nIII. Os crimes previstos na Lei nº 7.716/1989 terão as penas aumentadas de 1/3 (um terço) até a metade, quando ocorrerem em contexto ou com intuito de descontração, diversão ou recreação.\nAssinale a alternativa correta.",
     alternativas: [
@@ -268,9 +268,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO5427", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Efeitos da condenação e majorantes",
+    id: "PMBA-5427", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Efeitos da condenação e majorantes",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5427), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Quanto à Lei n° 7.716 de 1989 (Crimes de preconceito de raça ou cor), assinale a alternativa correta.",
     alternativas: [
@@ -293,9 +293,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO47670", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Art. 5º — estabelecimento comercial",
+    id: "PMBA-47670", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Art. 5º — estabelecimento comercial",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO47670), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta quanto às previsões da Lei Federal n° 7.716, de 05/01/1989 que prevê os crimes resultantes de preconceito de raça ou de cor.",
     alternativas: [
@@ -319,9 +319,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO4541", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Penas e disposições gerais",
+    id: "PMBA-4541", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 7.716/1989 — crimes de preconceito", subassunto: "Penas e disposições gerais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO4541), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre os crimes de preconceito de raça ou de cor, assinale a alternativa incorreta, de acordo com a Lei n° 7.716/1989.",
     alternativas: [
@@ -345,9 +345,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO48738", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Causas de aumento",
+    id: "PMBA-48738", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Causas de aumento",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "IBFC - 2026 — questão do acervo RadarDSO (DSO48738), gabarito conferido na plataforma",
+    origem: "IBFC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No Brasil, o crime de tortura é previsto e reprimido nos termos da Lei Federal nº 9.455/1997. A esse respeito, assinale a alternativa correta.",
     alternativas: [
@@ -371,9 +371,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42350", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Regime inicial",
+    id: "PMBA-42350", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Regime inicial",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO42350), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Assinale a alternativa incorreta, de acordo com Lei de Tortura (Lei nº 9.455/97):",
     alternativas: [
@@ -397,9 +397,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42346", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Tortura-discriminação",
+    id: "PMBA-42346", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Tortura-discriminação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO42346), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A prática de constranger alguém com emprego de violência ou grave ameaça, causando-lhe sofrimento físico ou mental, em razão de discriminação racial ou religiosa, constitui crime de:",
     alternativas: [
@@ -423,9 +423,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42343", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Omissão",
+    id: "PMBA-42343", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Omissão",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42343), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com a Lei n° 9.455/1997, que define os crimes de tortura, assinale a alternativa incorreta.",
     alternativas: [
@@ -449,9 +449,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42336", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Causas de aumento",
+    id: "PMBA-42336", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Causas de aumento",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO42336), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Assinale a alternativa que apresenta hipótese não prevista como causa de aumento em relação ao crime de tortura, nos moldes previstos na Lei 9.455/1997.",
     alternativas: [
@@ -475,9 +475,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO1990", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Preso submetido a ato ilegal",
+    id: "PMBA-1990", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Preso submetido a ato ilegal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO1990), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Assinale a alternativa incorreta sobre as previsões expressas da Lei Federal n° 9.455, de 07 de abril de 1997 que define os crimes de tortura e dá outras providências.",
     alternativas: [
@@ -500,9 +500,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO1977", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Causas de aumento",
+    id: "PMBA-1977", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Causas de aumento",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO1977), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta. No crime de tortura, a pena aumenta de um sexto até um terço se o crime é cometido:",
     alternativas: [
@@ -526,9 +526,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO1975", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Tortura-castigo",
+    id: "PMBA-1975", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Tortura-castigo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO1975), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que diz respeito ao crime de tortura, assinale a alternativa correta.",
     alternativas: [
@@ -552,9 +552,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO1893", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Vedações constitucionais",
+    id: "PMBA-1893", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Vedações constitucionais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO1893), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A tortura é proibida pela Constituição de 1988, sendo essa proibição, inclusive, um direito fundamental. Sua prática é considerada como crime, sendo disciplinada pela Lei nº 9455/1977. Sobre os crimes de tortura, assinale a alternativa incorreta.",
     alternativas: [
@@ -578,9 +578,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO1880", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Formas qualificadas",
+    id: "PMBA-1880", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Formas qualificadas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1880), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "\"Constranger alguém com emprego de violência ou grave ameaça, causando-lhe sofrimento físico ou mental ou submeter alguém, sob sua guarda, poder ou autoridade, com emprego de violência ou grave ameaça, a intenso sofrimento físico ou mental, como forma de aplicar castigo pessoal ou medida de caráter preventivo”, constitui crime de tortura. Sobre o crime de tortura, assinale a alternativa INCORRETA.",
     alternativas: [
@@ -604,9 +604,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO1877", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Disposições gerais",
+    id: "PMBA-1877", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Disposições gerais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1877), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Analise as afirmativas a seguir, de acordo com a Lei nº 9.455/1997 e suas alterações (Lei de Tortura).\nI. O crime de tortura é afiançável e suscetível de graça ou anistia.\nII. Aquele que se omite em face das condutas que tipificam o crime de tortura, quando seu dever é de evitá-las ou apurá-las, não responde pelo crime de tortura, mas apenas por infração administrativa.\nIII. A condenação pelo crime de tortura não acarretará a perda do cargo, função ou emprego público e a interdição para seu exercício pelo dobro do prazo da pena aplicada.\nIV. Constitui crime de tortura constranger alguém com emprego de violência ou grave ameaça, causando-lhe sofrimento físico ou mental em razão de discriminação racial ou religiosa.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -629,9 +629,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO1874", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Causas de aumento",
+    id: "PMBA-1874", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Causas de aumento",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1874), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com a Lei nº 9.455/1997 (e suas alterações), que define os crimes de tortura, assinale a alternativa incorreta.",
     alternativas: [
@@ -654,9 +654,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO10355", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Regime, efeitos e vedações",
+    id: "PMBA-10355", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 9.455/1997 — tortura", subassunto: "Regime, efeitos e vedações",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10355), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Analise as assertivas abaixo:\nI. O cumprimento da pena do crime de tortura se dará integralmente em regime fechado, vedando-se a progressão.\nII. A condenação no crime de tortura acarretará a perda do cargo, função ou emprego público e a interdição para seu exercício pelo dobro do prazo da pena aplicada.\nIII. O crime de tortura é inafiançável e insuscetível de graça ou anistia.\nIV. Aumenta-se a pena do crime de tortura até o dobro se ele for cometido mediante sequestro.\nDe acordo com o que estabelece a Lei no 9.455/1997, que define os crimes de tortura e dá outras providências, está correto APENAS o que se afirma em",
     alternativas: [
@@ -680,9 +680,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO46902", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 5º — âmbitos da violência",
+    id: "PMBA-46902", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 5º — âmbitos da violência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO46902), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Segundo expressamente disposto na Lei federal nº 11.340/2006, configura violência doméstica e familiar contra a mulher qualquer ação ou omissão, baseada no gênero e ocorrida:",
     alternativas: [
@@ -706,9 +706,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO46899", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 7º — formas de violência",
+    id: "PMBA-46899", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 7º — formas de violência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO46899), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "São formas de violência doméstica e familiar contra a mulher, segundo a Lei Maria da Penha, a violência:",
     alternativas: [
@@ -732,9 +732,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO46897", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 7º — violência psicológica",
+    id: "PMBA-46897", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 7º — violência psicológica",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO46897), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Nos termos da Lei nº 11.340/2006 (Lei Maria da Penha), a violência psicológica é",
     alternativas: [
@@ -758,9 +758,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO46894", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 7º — formas de violência",
+    id: "PMBA-46894", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 7º — formas de violência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46894), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Lei Maria da Penha (Lei nº 11.340/2006) criou mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher, tendo estabelecido cinco tipos de violência.\nEntre eles está a violência:",
     alternativas: [
@@ -784,9 +784,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO45786", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 5º — âmbitos da violência",
+    id: "PMBA-45786", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 5º — âmbitos da violência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO45786), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Lei “Maria da Penha” (Lei nº 11.340/2006) configura violência doméstica e familiar contra a mulher, qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial e ocorre:\nI. no âmbito da família, compreendida como a comunidade formada por indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa.\nII. em qualquer relação íntima de afeto, na qual o agressor, necessariamente coabite e conviva com a ofendida.\nIII. no âmbito da unidade doméstica, compreendida como o espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas.\nEstá correto o que se afirma em",
     alternativas: [
@@ -810,9 +810,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO45768", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 5º — âmbitos da violência",
+    id: "PMBA-45768", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 5º — âmbitos da violência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO45768), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com a Lei Maria da Penha, configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial,",
     alternativas: [
@@ -836,9 +836,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO45763", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 5º — unidade doméstica",
+    id: "PMBA-45763", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 5º — unidade doméstica",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO45763), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Lei Maria da Penha considera violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial,",
     alternativas: [
@@ -862,9 +862,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO45756", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 5º, parágrafo único",
+    id: "PMBA-45756", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 5º, parágrafo único",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO45756), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considera-se violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte. lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial. Para fins de aplicação da Lei n° 11.340/2006 (Lei -Maria da Penha), as relações pessoais",
     alternativas: [
@@ -888,9 +888,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO45730", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 7º — formas de violência",
+    id: "PMBA-45730", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 7º — formas de violência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO45730), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere as formas de violência indicadas nos itens abaixo:\nI. física;\nII. psicológica;\nIII. sexual;\nIV. moral.\nSão formas de violência doméstica e familiar contra a mulher, entre outras, aquelas indicadas nos itens:",
     alternativas: [
@@ -914,9 +914,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42407", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Equipe multidisciplinar",
+    id: "PMBA-42407", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Equipe multidisciplinar",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42407), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Lei Maria da Penha (Lei nº. 11.340/2006) indica a necessidade de constituição de equipes interdisciplinares. Considerando o disposto na lei, analise as afirmativas abaixo.\nI. Os Juizados de Violência Doméstica e Familiar contra a Mulher que vierem a ser criados poderão contar com uma equipe de atendimento multidisciplinar, a ser integrada por profissionais especializados nas áreas psicossocial, jurídica e de saúde.\nII. Não compete à equipe de atendimento multidisciplinar fornecer subsídios por escrito ao juiz, ao Ministério Público e à Defensoria Pública.\nIII. O Poder Judiciário, na elaboração de sua proposta orçamentária, não poderá prever recursos para a criação e manutenção da equipe de atendimento multidisciplinar, nos termos da Lei de Diretrizes Orçamentárias.\nIV. Quando a complexidade do caso exigir avaliação mais aprofundada, o juiz poderá determinar a manifestação de profissional especializado, mediante a indicação da equipe de atendimento multidisciplinar.\nV. Quando a complexidade do caso exigir avaliação mais aprofundada, o juiz não poderá determinar a manifestação de profissional especializado, mediante a indicação da equipe de atendimento multidisciplinar.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -940,9 +940,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42405", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Medidas protetivas que obrigam o agressor",
+    id: "PMBA-42405", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Medidas protetivas que obrigam o agressor",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42405), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Lei Maria da Penha (Lei nº. 11.340/2006) indica no artigo 22º. medidas protetivas de urgência destinadas ao agressor e visando a proteção de mulheres. Dentre essas medidas podem ser citadas:\nI. Afastamento do lar, domicílio ou local de convivência com a ofendida.\nII. Encaminhar a ofendida e seus dependentes a programa oficial ou comunitário de proteção ou de atendimento.\nIII. Prestação de alimentos provisionais ou provisórios.\nIV. Determinar a recondução da ofendida e a de seus dependentes ao respectivo domicílio, após afastamento do agressor.\nV. Acompanhamento psicossocial do agressor, por meio de atendimento individual e/ou em grupo de apoio.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -966,9 +966,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42404", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Suspensão de visitas",
+    id: "PMBA-42404", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Suspensão de visitas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO42404), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Feliciano tem contra si, registrado, boletim de ocorrência que o acusa de ter agredido fisicamente a esposa, Clara, causando-lhe lesões corporais. Durante a fase processual, Clara solicita ao juiz competente a decretação da medida protetiva de urgência de suspensão de visitas aos filhos comuns. A medida protetiva processual buscada:",
     alternativas: [
@@ -992,9 +992,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42401", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Atendimento pela autoridade policial",
+    id: "PMBA-42401", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Atendimento pela autoridade policial",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42401), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O Art. 11 (Lei Maria da Penha) dispõe sobre o atendimento à mulher em situação de violência doméstica e familiar. Nesse sentido, assinale a alternativa correta levando em consideração o referido artigo da Lei.",
     alternativas: [
@@ -1018,9 +1018,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42400", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Assistência à mulher (art. 9º)",
+    id: "PMBA-42400", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Assistência à mulher (art. 9º)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42400), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Recorrendo a Lei Maria da Penha (Lei nº 11.340/2006) analise as afirmativas abaixo selecionando as corretas:\nI. A assistência à mulher em situação de violência doméstica e familiar será prestada de forma articulada e conforme os princípios e as diretrizes previstos na Lei Orgânica da Assistência Social, no Sistema Único de Saúde, no Sistema Único de Segurança Pública, entre outras normas e políticas públicas de proteção, e emergencialmente quando for o caso.\nII. Os dispositivos de segurança destinados ao uso em caso de perigo iminente e disponibilizados para o monitoramento das vítimas de violência doméstica ou familiar amparadas por medidas protetivas não terão seus custos ressarcidos pelo agressor.\nIII. A mulher em situação de violência doméstica e familiar não tem prioridade para matricular seus dependentes em instituição de educação básica mais próxima de seu domicílio, nem para transferi-los para essa instituição, mediante a apresentação dos documentos comprobatórios do registro da ocorrência policial ou do processo de violência doméstica e familiar em curso.\nIV. Não serão sigilosos os dados da ofendida e de seus dependentes matriculados ou transferidos em unidade escolar, e o acesso às informações não será reservado ao juiz, ao Ministério Público e aos órgãos competentes do poder público.\nV. A assistência à mulher em situação de violência doméstica e familiar compreenderá o acesso aos benefícios decorrentes do desenvolvimento científico e tecnológico, incluindo os serviços de contracepção de emergência, a profilaxia das Doenças Sexualmente Transmissíveis (DST) e da Síndrome da Imunodeficiência Adquirida (AIDS) e outros procedimentos médicos necessários e cabíveis nos casos de violência sexual.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1044,9 +1044,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42398", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 7º — formas de violência",
+    id: "PMBA-42398", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Art. 7º — formas de violência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42398), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Lei de nº 11.340/2006 e também conhecida como Lei Maria da Penha busca coibir ou prevenir a violência doméstica e familiar cometida contra a mulher. Nesse sentido, a lei define no artigo 7º. As formas de violência existentes e que afetam mulheres. Isso posto, assinale a alternativa correta.",
     alternativas: [
@@ -1070,9 +1070,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42396", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Disposições gerais",
+    id: "PMBA-42396", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Disposições gerais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42396), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Observando-se o que dispõe a Lei n. 11.340, de 7 de agosto de 2006, conhecida como Lei Maria da Penha, analise as afirmativas abaixo:\nI. Compreende-se como unidade doméstica a comunidade formada por indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa.\nII. A violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos.\nIII. São formas de violência doméstica e familiar contra a mulher, entre outras, a violência psicológica, entendida como qualquer conduta que configure calúnia, difamação ou injúria.\nIV. O juiz determinará, por prazo certo, a inclusão da mulher em situação de violência doméstica e familiar no cadastro de programas assistenciais do governo federal, estadual e municipal.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1096,9 +1096,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42395", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Objetivo da lei",
+    id: "PMBA-42395", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Objetivo da lei",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42395), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Lei nº 11.340/2006, denominada Lei Maria da Penha, tem como principal objetivo:",
     alternativas: [
@@ -1122,9 +1122,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO30716", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Medidas protetivas que obrigam o agressor",
+    id: "PMBA-30716", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Medidas protetivas que obrigam o agressor",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO30716), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Lei Maria da Penha (Lei nº 11.340/2006), assinale a alternativa que apresenta as medidas protetivas de urgência que podem ser aplicadas pelo juiz para garantir a segurança da mulher vítima de violência doméstica e familiar.",
     alternativas: [
@@ -1148,9 +1148,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO10362", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Inquirição da ofendida (art. 10-A)",
+    id: "PMBA-10362", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Inquirição da ofendida (art. 10-A)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10362), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre a inquirição da mulher em situação de violência doméstica e familiar, avalie as assertivas abaixo:\nI. O depoimento não poderá ser registrado em meio eletrônico ou magnético.\nII. A mulher em situação de violência doméstica e familiar poderá ser inquirida sucessivas vezes sobre o mesmo fato nos âmbitos criminal, cível e administrativo, bem como ser questionada sobre a vida privada.\nIII. Deve-se garantir que, em nenhuma hipótese, a mulher em situação de violência doméstica e familiar terá contato direto com investigados ou suspeitos e pessoas a eles relacionadas.\nEstá correto o que consta APENAS de",
     alternativas: [
@@ -1174,9 +1174,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42402", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Descumprimento de medida e competência",
+    id: "PMBA-42402", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 11.340/2006 — Maria da Penha", subassunto: "Descumprimento de medida e competência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42402), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A respeito da Lei Maria da Penha, Lei n. 11.340, de 7 de agosto de 2006, assinale a alternativa correta.",
     alternativas: [
@@ -1200,9 +1200,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42393", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Art. 1º — definições",
+    id: "PMBA-42393", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Art. 1º — definições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO42393), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O Estatuto da Igualdade Racial traz algumas definições importantes para o tema da igualdade racial. Sobre o assunto, assinale a alternativa que apresenta corretamente a definição de ações afirmativas.",
     alternativas: [
@@ -1225,9 +1225,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42392", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Art. 1º — definições",
+    id: "PMBA-42392", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Art. 1º — definições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO42392), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com o Estatuto da Igualdade Racial (Lei federal nº 12.288/2010), a assimetria existente no âmbito da sociedade que acentua a distância social entre mulheres negras e os demais segmentos sociais é considerada desigualdade:",
     alternativas: [
@@ -1251,9 +1251,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42391", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Liberdade de crença",
+    id: "PMBA-42391", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Liberdade de crença",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42391), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Considera-se discriminação racial ou étnico- racial toda distinção, exclusão, restrição ou preferência baseada em raça, cor, descendência ou origem nacional ou étnica que tenha por objeto anular ou restringir o reconhecimento, gozo ou exercício, em igualdade de condições, de direitos humanos e liberdades fundamentais nos campos político, econômico, social, cultural ou em qualquer outro campo da vida pública ou privada. Sobre essa proteção, assinale a alternativa correta.",
     alternativas: [
@@ -1277,9 +1277,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42390", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Art. 1º — definições",
+    id: "PMBA-42390", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Art. 1º — definições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42390), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Para efeito da Lei n. 12.288, de 20 de julho de 2010 (Estatuto da Igualdade Racial), considera-se:\nI. ______: toda distinção, exclusão, restrição ou preferência baseada em raça, cor, descendência ou origem nacional ou étnica que tenha por objeto anular ou restringir o reconhecimento, gozo ou exercício, em igualdade de condições, de direitos humanos e liberdades fundamentais nos campos político, econômico, social, cultural ou em qualquer outro campo da vida pública ou privada.\nII. ______: toda situação injustificada de diferenciação de acesso e fruição de bens, serviços e oportunidades, nas esferas pública e privada, em virtude de raça, cor, descendência ou origem nacional ou étnica.\nIII. ______: as ações, iniciativas e programas adotados pelo Estado no cumprimento de suas atribuições institucionais.\nIV. ______: os programas e medidas especiais adotados pelo Estado e pela iniciativa privada para a correção das desigualdades raciais e para a promoção da igualdade de oportunidades.\nAssinale a alternativa que preencha correta e respectivamente as lacunas.",
     alternativas: [
@@ -1303,9 +1303,9 @@ const QUESTOES_PMBA_LOTE190 = [
     },
   },
   {
-    id: "PMBA-DSO42389", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Art. 1º — definições",
+    id: "PMBA-42389", disciplina: "Igualdade Racial e de Gênero", assunto: "Lei 12.288/2010 — Estatuto da Igualdade Racial", subassunto: "Art. 1º — definições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO42389), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Raquel foi preterida em processo seletivo realizado para contratação de vendedora de famosa loja de joias, pelo simples fato de ser negra e nordestina. De acordo com os conceitos expressos no Estatuto da Igualdade Racial, Raquel foi vítima de ______. Assinale a alternativa que preencha corretamente a lacuna.",
     alternativas: [

@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE200 = [
   {
-    id: "PMBA-DSO5073", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Ordem crescente",
+    id: "PMBA-5073", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Ordem crescente",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO5073), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em uma prova de Matemática em uma escola indígena, havia a seguinte questão: Dado o conjunto {8, 5, 2, 3, 6, 7, 9, 12, 45, 47, 23, 22, 15} escolha cinco números e os apresente em ordem crescente. Das alternativas abaixo, assinale a incorreta.",
     alternativas: [
@@ -39,9 +39,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO5072", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Subtração com multiplicação",
+    id: "PMBA-5072", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Subtração com multiplicação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO5072), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Para encher um tanque vazio que comporta 900 litros de água, Marcela usou baldes de 20 litros. Após despejar dez desses baldes no tanque, podemos afirmar que para o tanque estar completamente cheio faltam:",
     alternativas: [
@@ -64,9 +64,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO5071", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Divisão exata",
+    id: "PMBA-5071", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Divisão exata",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO5071), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Solange vende bombons em caixas que cabem oito unidades. Num domingo ela fez 960 unidades do bombom. Assinale a alternativa que apresenta a quantidade de caixas que Solange irá precisar para armazenar toda sua produção de domingo.",
     alternativas: [
@@ -89,9 +89,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO47709", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Achar o fator digitado errado",
+    id: "PMBA-47709", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Achar o fator digitado errado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO47709), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Maria usou sua calculadora para multiplicar 53 por 17 e apareceu como resultado o número 1431, incorretamente. Isso aconteceu porque ela digitou uma tecla errada. Qual foi o número da tecla que ela apertou erradamente?",
     alternativas: [
@@ -115,9 +115,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12049", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Total menos os que praticam",
+    id: "PMBA-12049", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Total menos os que praticam",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12049), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em uma escola, há quatro turmas de primeiro ano: A, B, C e D. Cada turma tem 25 alunos. Sabe-se que:\n10 alunos da turma A praticam futebol.\n8 alunos da turma B praticam vôlei.\n12 alunos da turma C praticam basquete.\n15 alunos da turma D praticam natação.\nNenhum aluno pratica mais de um esporte.\nAssinale alternativa que apresenta a quantidade de alunos do primeiro ano que não praticam nenhum esporte.",
     alternativas: [
@@ -140,9 +140,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO47715", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Produto e soma de naturais distintos",
+    id: "PMBA-47715", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Produto e soma de naturais distintos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO47715), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Alguns números naturais distintos entre si e maiores do que 1 foram escritos na lousa. O produto dos menores é 8 e o produto dos maiores é 45. A soma dos números escritos na lousa é",
     alternativas: [
@@ -166,9 +166,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO47713", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Múltiplos com soma fixa",
+    id: "PMBA-47713", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Múltiplos com soma fixa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO47713), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Marcos pensou em 3 números inteiros positivos, somou-os e obteve 100. Um dos números é múltiplo de 11 e os outros dois são múltiplos de 8. O número múltiplo de 11 pensado por Marcos foi",
     alternativas: [
@@ -192,9 +192,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO47711", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Divisibilidade pelos algarismos",
+    id: "PMBA-47711", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Divisibilidade pelos algarismos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO47711), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Um número inteiro e positivo é chamado de bidivisível se ele é divisível por sua unidade e por sua dezena, por exemplo, 36 é bidivisível, pois é divisível por 3 e por 6. A quantidade de números bidivisíveis entre 10 e 30 é",
     alternativas: [
@@ -218,9 +218,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12752", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC: cortar sem sobra",
+    id: "PMBA-12752", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC: cortar sem sobra",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO12752), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um carpinteiro possui duas tábuas cujas medidas são 48 cm e 72 cm e quer dividi-las em pedaços iguais, cujas medidas tenham o maior tamanho possível sem que haja sobra. Nessas condições, assinale a alternativa que apresenta o total de pedaços que ele terá.",
     alternativas: [
@@ -243,9 +243,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12751", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC: coincidência de ciclos",
+    id: "PMBA-12751", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC: coincidência de ciclos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO12751), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Num caminhão do corpo de Bombeiros, a manutenção dos equipamentos é feita da seguinte forma:\nEscada: a cada dois dias.\nExtintores: a cada três dias.\nMangueiras: a cada cinco dias.\nHoje, todos esses equipamentos estão sendo revisados ao mesmo tempo. Podemos afirmar que isso irá ocorrer novamente em _____ dias. Assinale a alternativa que preenche corretamente a lacuna.",
     alternativas: [
@@ -268,9 +268,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12750", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC: reencontro",
+    id: "PMBA-12750", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC: reencontro",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO12750), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Uma determinada empresa realiza rodízio de locais de trabalho entre os funcionários do setor de transporte. Em uma determinada unidade da empresa:\nJoão opera a cada 6 dias.\nJosé opera a cada 5 dias.\nJonas opera a cada 4 dias.\nOs três funcionários se encontram durante o expediente em um determinado dia. Assinale a alternativa que representa o menor número de dias para que os três voltem a se encontrar.",
     alternativas: [
@@ -294,9 +294,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12732", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC: escolher o terceiro ciclo",
+    id: "PMBA-12732", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC: escolher o terceiro ciclo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO12732), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Três amigos de infância costumam voltar à cidade natal em intervalos regulares distintos. Alberto regressa a cada 3 meses, Joana a cada 5 meses. Roberta pode estar decidindo qual deve ser o período de volta que pode adotar. Dentre as alternativas, assinale a que levaria ao menor período de encontro regular entre eles.",
     alternativas: [
@@ -319,9 +319,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12725", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC em intervalo de tempo",
+    id: "PMBA-12725", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC em intervalo de tempo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO12725), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Dois ciclistas partem de um mesmo ponto para percorrer o mesmo circuito. O primeiro ciclista completa uma volta do circuito em 5 minutos e o segundo, em 6 minutos. Se eles derem voltas no circuito durante 1 hora e meia, passarão pelo ponto de partida ao mesmo tempo somente",
     alternativas: [
@@ -345,9 +345,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12724", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC e MMC na mesma conta",
+    id: "PMBA-12724", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC e MMC na mesma conta",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO12724), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considerando A o MDC (maior divisor comum) entre os números 24 e 60 e B o MMC (menor múltiplo comum) entre os números 12 e 20, então o valor de 2A + 3B é igual a:",
     alternativas: [
@@ -370,9 +370,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12712", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC: quantidade mínima",
+    id: "PMBA-12712", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC: quantidade mínima",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO12712), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um comerciante vende balas em pacotinhos, sempre com a mesma quantidade. Ao fazer isso, percebeu que dentre as balas que possuía poderia colocar 8, 12 ou 20 balas em cada pacote. Nessas condições, assinale a alternativa que apresenta o número mínimo de balas que o comerciante dispunha:",
     alternativas: [
@@ -395,9 +395,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12711", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC: composição de cada grupo",
+    id: "PMBA-12711", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC: composição de cada grupo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO12711), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Os veículos de uma empresa serão realocados entre as diferentes filiais. Dispõem-se da seguinte frota:\n9 carros do modelo A\n12 carros do modelo B\n15 carros do modelo C\nSe deseja separar esses veículos em alguns conjuntos iguais que contenham a maior quantidade de veículos possível, para então enviar esses lotes de carros às unidades com maior demanda.\nA alternativa que apresenta corretamente a composição de cada conjunto será:",
     alternativas: [
@@ -421,9 +421,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12710", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC: distribuição máxima",
+    id: "PMBA-12710", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC: distribuição máxima",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "FCC - 2019 — questão do acervo RadarDSO (DSO12710), gabarito conferido na plataforma",
+    origem: "FCC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Uma editora fará uma campanha distribuindo livros e canetas em estações de metrô. Serão distribuídos 1.620 livros e 2.940 canetas, de modo que cada estação de metrô participante da campanha receba a mesma quantidade de livros para distribuição e receba a mesma quantidade de canetas para distribuição. Para atingir o maior número de estações possível, a quantidade de canetas que cada estação deve receber é",
     alternativas: [
@@ -447,9 +447,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12709", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC: número de grupos",
+    id: "PMBA-12709", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC: número de grupos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO12709), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em uma escola de basquete há 40 rapazes e 32 moças. Para um treino a professora quer formar grupos com todos os rapazes e moças. Os grupos deverão ter a mesma composição em relação ao número de moças e de rapazes. O maior número de grupos com essas condições é:",
     alternativas: [
@@ -473,9 +473,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12708", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC: menor número de caixas",
+    id: "PMBA-12708", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC: menor número de caixas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO12708), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Cento e oitenta bombons, sendo noventa e seis de chocolate meio amargo e oitenta e quatro de chocolate ao leite, devem ser colocados em caixas. As caixas devem ter o mesmo número de bombons, e cada caixa deve ter apenas bombons de um mesmo sabor. O menor número de caixas a serem compradas é:",
     alternativas: [
@@ -499,9 +499,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12707", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC dentro de um intervalo",
+    id: "PMBA-12707", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC dentro de um intervalo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO12707), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em um auditório, sabe-se que há entre 300 e 400 cadeiras e que elas podem ser arrumadas tanto em 24 fileiras com o mesmo número de cadeiras em cada uma delas, como em 30 fileiras, também com o mesmo número de cadeiras em cada uma. A soma dos algarismos do número total de cadeiras no auditório é igual a:",
     alternativas: [
@@ -525,9 +525,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12706", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC com calendário",
+    id: "PMBA-12706", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MMC com calendário",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO12706), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Luciana é professora de italiano e dá aula de 14 em 14 dias, Domingos é professor de espanhol e dá aulas de 4 em 4 dias, e Ana é professora de francês e dá aulas de 7 em 7 dias. Os três dão aulas na mesma escola de línguas. Sabendo que deram aula no dia 29 de junho de 2022, a próxima data em que se encontrarão na escola para dar aula é",
     alternativas: [
@@ -551,9 +551,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12705", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Resto comum e múltiplo",
+    id: "PMBA-12705", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Resto comum e múltiplo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO12705), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "O professor de educação física divide os alunos de uma turma em equipes de 7 alunos cada uma e não sobra nenhum aluno, mas quando divide essa mesma turma em equipes de 3 ou de 4 ou de 6 alunos sempre sobra 1 aluno. Considere o menor número de alunos em uma turma que salisfaz essas divisões por equipes. À soma dos algarismos do menor número de alunos dessa turma é",
     alternativas: [
@@ -577,9 +577,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12704", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC com três quantidades",
+    id: "PMBA-12704", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC com três quantidades",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO12704), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Uma confecção produziu três tipos de roupas de praia: 120 maiôs, 96 sungas e 84 bermudas. As roupas devem ser colocadas em caixas com o mesmo número de peças cada uma. Além disso, cada caixa só pode conter um tipo de roupa. O menor número de caixas a serem compradas é",
     alternativas: [
@@ -599,13 +599,13 @@ const QUESTOES_PMBA_LOTE200 = [
       fundamento: "MDC.",
       macete: "O MDC tem duas faces. (1) 'Maior quantidade em cada caixa/pedaço' → MDC = conteúdo de cada parte; o número de partes é a soma de cada quantidade ÷ MDC. (2) 'Maior número de grupos/estações com a mesma composição' → MDC = número de grupos; cada quantidade ÷ MDC dá a composição de cada grupo.",
       erroComum: "Marcar 12 (o MDC) em vez de 25 (as caixas).",
-      comoBancaPensa: "Mesmo molde da DSO12708: o MDC é o distrator e a resposta é a soma dos quocientes.",
+      comoBancaPensa: "Mesmo molde de outra questão do lote: o MDC é o distrator e a resposta é a soma dos quocientes.",
     },
   },
   {
-    id: "PMBA-DSO12703", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC com quatro quantidades",
+    id: "PMBA-12703", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "MDC com quatro quantidades",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO12703), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Um programa de pós-graduação comprou para seus estudantes 140 marcadores de texto, 120 borrachas, 148 cadernos e 160 lapiseiras. Esse material foi dividido em saquinhos contendo apenas um dos itens comprados, porém todos com o mesmo número de objetos e com a maior quantidade possível em cada saquinho. Sabendo-se que tudo que foi comprado foi embalado em saquinhos, então o número de saquinhos utilizados foi:",
     alternativas: [
@@ -629,9 +629,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12699", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Múltiplo com condição de falta",
+    id: "PMBA-12699", disciplina: "Matemática", assunto: "Matemática — Números naturais: operações, divisibilidade, MMC e MDC", subassunto: "Múltiplo com condição de falta",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO12699), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Uma fábrica produz sacos de balas com menos do que 180 balas. As balas dos sacos podem ser divididas igualmente por 2, por 3, por 4 ou por 7 crianças, mas não por 9, pois para isso ser possível faltariam 3 balas. O número de balas no pacote é",
     alternativas: [
@@ -655,9 +655,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO5075", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração de quantidade",
+    id: "PMBA-5075", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração de quantidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO5075), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Joana comprou uma caixa contendo 30 bombons. Sabe-se que ela já comeu 1/3 deles. A quantidade de bombons que Joana comeu foi:",
     alternativas: [
@@ -680,9 +680,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12790", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração do resto",
+    id: "PMBA-12790", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração do resto",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO12790), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Ubirajara saiu para caçar e levou com ele um arco e 25 flechas. Como ele é um bom caçador usou apenas 1/5 de suas flechas. No retorno para aldeia, das flechas que sobraram, ele emprestou 1/4 delas para outro caçador. Podemos dizer que Ubirajara retornou para aldeia com:",
     alternativas: [
@@ -706,9 +706,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12789", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração do total recebida",
+    id: "PMBA-12789", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração do total recebida",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO12789), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sérgio, Renato e Luciano ganham um prêmio em uma rifa no valor de R$ 6.000,00. A divisão deste valor foi de tal modo que Sérgio recebeu R$ 1.100,00 e Luciano recebeu 2/5 do valor total do prêmio. Após os pagamentos de Sérgio e Luciano, o que sobrou foi dado à Renato. A razão que representa o quanto do valor total Renato recebeu é:",
     alternativas: [
@@ -732,9 +732,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12787", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração de fração",
+    id: "PMBA-12787", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração de fração",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO12787), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O artilheiro do time de futebol teve um terço de aproveitamento dos chutes ao gol que realizou durante uma partida, para a alegria da torcida. Sabendo que o time realizou 45 chutes ao gol e que o artilheiro do time foi responsável por um quinto destes chutes, assinale a alternativa que contém o número de gols que esse jogador marcou durante a partida.",
     alternativas: [
@@ -757,9 +757,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12786", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração restante",
+    id: "PMBA-12786", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração restante",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12786), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Um tanque possui 3/4 de sua capacidade preenchida com água. Se 2/3 da água é retirada do tanque, a fração que representa a quantidade de água restante em relação à capacidade total do tanque é:",
     alternativas: [
@@ -783,9 +783,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12785", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração que falta",
+    id: "PMBA-12785", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração que falta",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12785), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Um entregador de uma empresa de e-commerce precisa percorrer uma determinada rota diariamente. Após as primeiras entregas, ele já havia percorrido 2/5 da rota. No período da tarde, completou mais 1/3 do percurso total. Sabendo que ainda faltavam 4,8 km para finalizar sua jornada, assinale a alternativa que apresenta o tamanho total da rota em quilômetros.",
     alternativas: [
@@ -808,9 +808,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO10385", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Máximo com restrição",
+    id: "PMBA-10385", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Máximo com restrição",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO10385), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Em um fórum há processos trabalhistas, tributários, ambientais e regulatórios. Nesse fórum, 1/5 dos processos são trabalhistas, 1/7 são ambientais e os restantes são regulatórios ou tributários. Sabe-se que há 260 processos ambientais e que há, pelo menos, 100 processos tributários. A quantidade máxima de processos regulatórios é:",
     alternativas: [
@@ -834,9 +834,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO10379", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração restante dá o total",
+    id: "PMBA-10379", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração restante dá o total",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO10379), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em uma fábrica de produção de robôs, registrou-se o número total de robôs produzidos em 3 anos. No primeiro ano foram produzidos 2/5 do total, no segundo ano foram produzidos 1/3 do total e no terceiro ano foram produzidos 8 robôs. O número de robôs produzidos no primeiro ano foi",
     alternativas: [
@@ -860,9 +860,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO10377", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Divisibilidade exigida pelas frações",
+    id: "PMBA-10377", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Divisibilidade exigida pelas frações",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "FCC - 2020 — questão do acervo RadarDSO (DSO10377), gabarito conferido na plataforma",
+    origem: "FCC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Para que um montante de laranjas possa ser dividido em 7 grupos, com um deles contendo 1/2 do total de laranjas, outro contendo 1/3 do total de laranjas e os 5 restantes contendo cada um deles a mesma quantidade de laranjas, é necessário, e suficiente, que o montante total de laranjas seja múltiplo de",
     alternativas: [
@@ -886,9 +886,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO10375", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração do dia",
+    id: "PMBA-10375", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Fração do dia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "FCC - 2019 — questão do acervo RadarDSO (DSO10375), gabarito conferido na plataforma",
+    origem: "FCC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A avó de João dormiu exatamente por 1/4 de um dia e João dormiu duas horas a mais do que sua avó. A fração do dia que João dormiu é:",
     alternativas: [
@@ -912,9 +912,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO47712", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Combinar decimais sem sobra",
+    id: "PMBA-47712", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Combinar decimais sem sobra",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO47712), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Lourdes tem uma fita de 4,40 metros. Ela quer cortar a fita em pedaços de 0,5 metro e 0,7 metro de forma que reste o menor comprimento de fita possível. O número de pedaços de 0,7 metro que Lourdes deve cortar é",
     alternativas: [
@@ -938,9 +938,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO10383", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Potência de expoente −1",
+    id: "PMBA-10383", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Potência de expoente −1",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10383), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O valor da expressão (1/3)⁻¹ + (2/3)⁻¹ + (3/3)⁻¹ + (4/3)⁻¹ é:",
     alternativas: [
@@ -964,9 +964,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO31772", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Regra de três inversa",
+    id: "PMBA-31772", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Regra de três inversa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO31772), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Caminhando em intensidade leve, você dá 80 passos por minuto e chega ao seu local de trabalho em 20 minutos. Hoje você se atrasou para sair, e tem só 16 minutos para chegar ao local de trabalho. Você terá que dar:",
     alternativas: [
@@ -989,9 +989,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO16419", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Ponto de equilíbrio de preços",
+    id: "PMBA-16419", disciplina: "Matemática", assunto: "Matemática — Frações, números racionais e regra de três", subassunto: "Ponto de equilíbrio de preços",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO16419), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um restaurante opera com duas modalidades de preços. Cobra R$ 5,00 cada 100 gramas de comida, e oferece também a cobrança de valor fixo de R$ 25,00 para “comer à vontade” (sem pesagem e quantidade livre de comida consumida). Assinale a partir de qual quantidade de comida é preferível a segunda opção.",
     alternativas: [
@@ -1014,9 +1014,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO4872", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Combinação com dois grupos",
+    id: "PMBA-4872", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Combinação com dois grupos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO4872), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um capitão deve escolher um grupo de 4 soldados, para fazer uma diligência, dentre 4 homens e 5 mulheres. Se esse grupo for composto por 2 mulheres e 2 homens, então o total de possibilidades de formação desse grupo é igual a:",
     alternativas: [
@@ -1040,9 +1040,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO4720", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Números com o zero",
+    id: "PMBA-4720", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Números com o zero",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO4720), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Com os algarismos do conjunto {0, 2, 3, 4, 5} podemos formar números de três algarismos distintos. A quantidade de número formados nestas condições é:",
     alternativas: [
@@ -1066,9 +1066,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO4712", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Prêmios iguais = combinação",
+    id: "PMBA-4712", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Prêmios iguais = combinação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO4712), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Uma empresa irá contemplar três de seus funcionários que mais venderem seus produtos no mês de outubro. Se o prêmio para cada um dos três ganhadores for o mesmo e se oito funcionários irão participar, então o total de resultados possíveis para os três premiados é igual a:",
     alternativas: [
@@ -1092,9 +1092,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO4711", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Senha sem repetição",
+    id: "PMBA-4711", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Senha sem repetição",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO4711), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Temos um cadeado com segredo de três dígitos. Se quisermos que não haja nenhuma repetição de números, assinale a alternativa que apresenta quantas combinações possíveis teremos.",
     alternativas: [
@@ -1117,9 +1117,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO4709", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Senha por equações",
+    id: "PMBA-4709", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Senha por equações",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO4709), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um cofre possui uma senha de 3 (três) dígitos, cuja soma é 6 (seis), sendo o primeiro dígito o dobro do segundo e o terceiro dígito o triplo do segundo. Assinale a alternativa que apresenta a senha correta para abrir esse cofre.",
     alternativas: [
@@ -1143,9 +1143,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO4707", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Pares ordenados de dados",
+    id: "PMBA-4707", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Pares ordenados de dados",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO4707), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Dois dados, de seis lados, são lançados ao mesmo tempo. Assinale a alternativa que apresenta a quantidade de combinações possíveis que resultam em uma soma de 7(sete).",
     alternativas: [
@@ -1169,9 +1169,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO4705", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Combinação com elementos fixos",
+    id: "PMBA-4705", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Combinação com elementos fixos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO4705), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De um grupo de 10 funcionários de uma empresa, entre eles Isabel e Laura, será formada uma comissão de 5 funcionários, que ficarão responsáveis pela organização da festa de fim de ano da empresa. Isabel e Laura devem necessariamente participar da comissão, pois são da área de eventos. Assinale a alternativa que apresenta a quantidade correta de comissões que podem ser formadas de acordo com as condições colocadas.",
     alternativas: [
@@ -1195,9 +1195,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO4701", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Anagrama com vogais em ordem",
+    id: "PMBA-4701", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Anagrama com vogais em ordem",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO4701), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Assinale a alternativa que apresenta o número de anagramas formados com as letras da palavra PERITO em que as vogais estão em ordem alfabética.",
     alternativas: [
@@ -1221,9 +1221,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO4665", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Prêmios diferentes = arranjo",
+    id: "PMBA-4665", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Prêmios diferentes = arranjo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO4665), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Numa corrida de rua serão distribuídos três prêmios diferentes. Nessas condições, o total de resultados possíveis para distribuição desses prêmios para os três primeiros colocados é igual a:",
     alternativas: [
@@ -1247,9 +1247,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO4664", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Combinação de cartas",
+    id: "PMBA-4664", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Combinação de cartas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO4664), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De um baralho comum contendo 52 cartas, 13 de cada naipe (ouro e copas, paus e espadas) assinale a alternativa que apresenta quantas combinações possíveis de duas cartas pretas (Espadas ou Paus) podem ser formadas.",
     alternativas: [
@@ -1273,9 +1273,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO68942", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Anagrama com repetição e letra fixa",
+    id: "PMBA-68942", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Anagrama com repetição e letra fixa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "IBFC - 2015 — questão do acervo RadarDSO (DSO68942), gabarito conferido na plataforma",
+    origem: "IBFC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O total de anagramas, que começam com a letra O, que podem ser formados com a palavra “CONCURSO” é:",
     alternativas: [
@@ -1298,9 +1298,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO68941", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Anagrama com letra repetida",
+    id: "PMBA-68941", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Anagrama com letra repetida",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO68941), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a palavra BATERIA, a quantidade de possíveis anagramas (palavras com ou sem sentido) dessa palavra corresponde a:",
     alternativas: [
@@ -1323,9 +1323,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO68940", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Anagrama terminado em consoante",
+    id: "PMBA-68940", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Anagrama terminado em consoante",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "FCC - 2016 — questão do acervo RadarDSO (DSO68940), gabarito conferido na plataforma",
+    origem: "FCC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O número de anagramas que podem ser obtidos utilizando as letras da palavra VITÓRIA, e que terminam com uma consoante é igual a",
     alternativas: [
@@ -1349,9 +1349,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO68935", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Anagrama começado por vogal",
+    id: "PMBA-68935", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Anagrama começado por vogal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO68935), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere anagrama como sendo a transposição de letras de uma palavra para formar uma outra palavra “com” ou “sem sentido”. O número de anagramas possíveis, que começam com uma vogal, que podem ser formados com a palavra FÁCIL, é:",
     alternativas: [
@@ -1374,9 +1374,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO68933", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Letras juntas = bloco",
+    id: "PMBA-68933", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Letras juntas = bloco",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO68933), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com a palavra SOFTWARE, a quantidade de anagramas (palavras com ou sem sentido) que apresentam as letras FTW juntas e em qualquer ordem corresponde a:",
     alternativas: [
@@ -1399,9 +1399,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO31575", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Princípio multiplicativo com combinação",
+    id: "PMBA-31575", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Princípio multiplicativo com combinação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO31575), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Num restaurante você monta sua refeição escolhendo 1 proteína, 3 acompanhamentos, 1 sobremesa e 1 bebida. As opções são:\nProteína: carne, peixe, frango, ovo.\nAcompanhamentos: arroz, feijão, salada, farofa, purê de batata, polenta frita, legumes grelhados, escarola refogada.\nSobremesa: abacaxi, gelatina, pudim de leite. Bebida: água mineral, suco de laranja, refrigerante.\nAssinale a alternativa que apresenta a quantidade de diferentes refeições que você pode montar.",
     alternativas: [
@@ -1424,9 +1424,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO59980", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Senha com posições",
+    id: "PMBA-59980", disciplina: "Matemática", assunto: "Matemática — Análise combinatória", subassunto: "Senha com posições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO59980), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Uma pessoa decidiu criar uma senha com dois algarismos ímpares diferentes e uma vogal, em qualquer ordem. O número total de senhas diferentes que ela pode criar é igual a",
     alternativas: [
@@ -1450,9 +1450,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO46206", disciplina: "Matemática", assunto: "Matemática — Probabilidade", subassunto: "Probabilidade da união",
+    id: "PMBA-46206", disciplina: "Matemática", assunto: "Matemática — Probabilidade", subassunto: "Probabilidade da união",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO46206), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Ao lançar um dado de 6 faces com números de 1 a 6 ao chão, a probabilidade de o número da face voltada para cima ser par ou maior que 3 é aproximadamente igual a:",
     alternativas: [
@@ -1476,9 +1476,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO57229", disciplina: "Matemática", assunto: "Matemática — Probabilidade", subassunto: "Sorteio sem reposição",
+    id: "PMBA-57229", disciplina: "Matemática", assunto: "Matemática — Probabilidade", subassunto: "Sorteio sem reposição",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO57229), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em uma urna há cartões idênticos ao tato e numerados de 1 a 9. Retiram-se, ao acaso e sem reposição, três cartões dessa uma. A probabilidade de que os três cartões sorteados estejam numerados com números pares é de",
     alternativas: [
@@ -1502,9 +1502,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO57230", disciplina: "Matemática", assunto: "Matemática — Probabilidade", subassunto: "Eventos independentes",
+    id: "PMBA-57230", disciplina: "Matemática", assunto: "Matemática — Probabilidade", subassunto: "Eventos independentes",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO57230), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Arnaldo, Bruno, Cláudio, Danilo, Elisa, Fabiana e Heloisa serão sorteados para compor uma comissão de 4 pessoas da seguinte forma: serão sorteados 2 dentre os quatro homens, e 2 dentre as três mulheres.\nA chance de Bruno ser sorteado para compor a comissão com Elisa é igual a",
     alternativas: [
@@ -1528,9 +1528,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO57231", disciplina: "Matemática", assunto: "Matemática — Probabilidade", subassunto: "Interseção de três eventos",
+    id: "PMBA-57231", disciplina: "Matemática", assunto: "Matemática — Probabilidade", subassunto: "Interseção de três eventos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO57231), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Seja Ω = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9} um espaço amostral equiprovável. Os eventos A, B e C são definidos por A = {1, 2, 3, 4, 5}, B = {4, 5, 6, 7, 8} e C = {0, 2, 4, 6, 8}. O valor da probabilidade P(A∩B∩C) é",
     alternativas: [
@@ -1554,9 +1554,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO57128", disciplina: "Matemática", assunto: "Matemática — Probabilidade", subassunto: "Probabilidade condicional",
+    id: "PMBA-57128", disciplina: "Matemática", assunto: "Matemática — Probabilidade", subassunto: "Probabilidade condicional",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO57128), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Considere um dado piramidal com 4 faces numeradas de 1 a 4. A face 2 é duas vezes mais provável do que a 1. A face 3 é 3 vezes mais provável que a face 2 e a face 4 é 4 vezes mais provável que a face 3. A probabilidade condicional de sair a face 1 ou a face 3 sabendo-se que saiu a face 1 ou a face 4 é de",
     alternativas: [
@@ -1580,9 +1580,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO29252", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Valor numérico",
+    id: "PMBA-29252", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Valor numérico",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO29252), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considerando x = 3 e y = 4, o valor da expressão 6x² + 5xy² + y é",
     alternativas: [
@@ -1606,9 +1606,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO16416", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Isolar a incógnita",
+    id: "PMBA-16416", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Isolar a incógnita",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO16416), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere a equação 2 + 5 • m = n + 3. Assinale a alternativa que indica o correto valor de m, em função de n:",
     alternativas: [
@@ -1631,9 +1631,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO16415", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Igualar dois planos",
+    id: "PMBA-16415", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Igualar dois planos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "IBFC - 2021 — questão do acervo RadarDSO (DSO16415), gabarito conferido na plataforma",
+    origem: "IBFC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um buffet fará o aniversário de 15 anos de Marina e para isso eles contratarão uma banda para animar a festa. Duas bandas foram selecionadas e suas condições de trabalho foram:\nBanda Sputinik: R$ 900,00 fixos e um valor de R$ 350,00 por hora trabalhada.\nBanda Magister: R$ 750,00 fixos e um valor de R$ 450,00 por hora trabalhada.\nAssinale a alternativa que apresenta quanto tempo, em horas de festa, o valor pago independe da banda escolhida.",
     alternativas: [
@@ -1656,9 +1656,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO16414", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Triplo mais 6",
+    id: "PMBA-16414", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Triplo mais 6",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO16414), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um eletricista vai usar uma certa medida linear, em metros, de fio para um trabalho que está executando. Para concluir este trabalho, ele percebeu que terá que triplicar o tamanho do fio e acrescentar mais 6 metros para atingir um total de 42 metros de fio. Assinale a alternativa que apresenta o tamanho de fio que inicialmente o eletricista tinha.",
     alternativas: [
@@ -1681,9 +1681,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO16413", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Equivalência de pesos",
+    id: "PMBA-16413", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Equivalência de pesos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO16413), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Se 10 bananas pesam o mesmo que 6 maçãs, e 2 abacaxis pesam o mesmo que 10 bananas, assinale a alternativa que apresenta quantas maçãs equivalem a um abacaxi.",
     alternativas: [
@@ -1707,9 +1707,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO16412", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Triplo e soma",
+    id: "PMBA-16412", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Triplo e soma",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO16412), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa que corresponda ao maior número. Leve em consideração que esse número é o triplo do outro e que a soma de ambos é igual a 16 (dezesseis).",
     alternativas: [
@@ -1733,9 +1733,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO16411", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Equação com incógnita dos dois lados",
+    id: "PMBA-16411", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Equação com incógnita dos dois lados",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO16411), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Dada a equação linear 3x - 2 = 5 - 2x, assinale a alternativa que apresenta o único valor da incógnita x que satisfaça a igualdade.",
     alternativas: [
@@ -1759,9 +1759,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO16409", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Mesmo número de adultos e estudantes",
+    id: "PMBA-16409", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Mesmo número de adultos e estudantes",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO16409), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um grupo de amigos foi ao cinema e comprou ingressos para um filme de ação. O preço do ingresso era de R$100,00 para adultos e R$50,00 para estudantes. Considerando que o grupo gastou um total de R$450,00 e havia o mesmo número de estudantes e adultos, assinale a alternativa que apresenta quantas pessoas foram ao cinema.",
     alternativas: [
@@ -1785,9 +1785,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO16407", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Dobro e soma",
+    id: "PMBA-16407", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Dobro e soma",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO16407), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Carlos, José e Ricardo fizeram, cada um isoladamente, uma prova valendo 100 pontos. Carlos obteve a nota máxima. José tirou o dobro da nota de Ricardo. As notas de José e Ricardo, somadas, resultou em 90 pontos. Assinale a alternativa que apresenta as notas obtidas, respectivamente, por Carlos, José e Ricardo.",
     alternativas: [
@@ -1811,9 +1811,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO11274", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Diferença de preços",
+    id: "PMBA-11274", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Diferença de preços",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO11274), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Quatro barras de chocolate custam R$ 46,50 a mais do que uma barra. O preço de duas barras de chocolate é",
     alternativas: [
@@ -1837,9 +1837,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO11272", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Porcentagem — partes de um número",
+    id: "PMBA-11272", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Porcentagem — partes de um número",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO11272), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sabe-se que 10% da metade de um número mais 80% do dobro desse mesmo número vale 33. Esse número é:",
     alternativas: [
@@ -1863,9 +1863,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO11266", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Balança em equilíbrio",
+    id: "PMBA-11266", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Balança em equilíbrio",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO11266), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em uma balança de pratos, foram colocados 4 pacotes de açúcar e 2 pacotes de aveia em um dos pratos e 3 pacotes de açúcar e 6 pacotes de aveia no outro prato deixando a balança em equilíbrio, pois o peso em ambos os pratos ficou igual. Se cada pacote de aveia pesa 300 g, o peso de cada pacote de açúcar, em gramas, é",
     alternativas: [
@@ -1889,9 +1889,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO11265", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Compra do dia com dobro",
+    id: "PMBA-11265", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Compra do dia com dobro",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO11265), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Pedro tinha 18 figurinhas no sábado. No domingo e na segunda-feira, ele comprou 10 figurinhas em cada dia. Comprou algumas figurinhas na terça-feira e na quarta-feira comprou o dobro de figurinhas do que havia comprado na terça-feira. Na quinta-feira, não comprou figurinhas, ficando com um total de 74 figurinhas. Pedro comprou na quarta-feira",
     alternativas: [
@@ -1915,9 +1915,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO11263", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Porcentagem — diferença entre acertos",
+    id: "PMBA-11263", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Porcentagem — diferença entre acertos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO11263), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em um exame, o candidato A acertou 85% das questões e o candidato B acertou 90% das questões. Se B acertou duas questões a mais do que A, o número total de questões desse exame é",
     alternativas: [
@@ -1941,9 +1941,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12964", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Divisão de conta",
+    id: "PMBA-12964", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Divisão de conta",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO12964), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Ao dividir a conta de R$ 780,00 de uma confraternização, um grupo de amigos decidiu que dois dos participantes, aniversariantes na ocasião, não participariam da divisão. Consequentemente, os demais participantes pagariam R$ 13,00 a mais. O número de participantes da confraternização é:",
     alternativas: [
@@ -1967,9 +1967,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12962", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Raiz e definição nova",
+    id: "PMBA-12962", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Raiz e definição nova",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "FCC - 2019 — questão do acervo RadarDSO (DSO12962), gabarito conferido na plataforma",
+    origem: "FCC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Definem-se Números Amigos Quadráticos como sendo dois números tais que a soma dos algarismos do quadrado de um deles é igual ao outro e vice-versa. Considerando-se a maior solução da equação 2x² − 25x − 13 = 0, seu número amigo quadrático será",
     alternativas: [
@@ -1993,9 +1993,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12960", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Quadrado da metade",
+    id: "PMBA-12960", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Quadrado da metade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO12960), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O dobro do quadrado da metade de um número positivo vale 8. O número é:",
     alternativas: [
@@ -2019,9 +2019,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12961", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Montar a equação da área",
+    id: "PMBA-12961", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Montar a equação da área",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO12961), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A tela retangular de uma TV possui 18 cm a mais de comprimento do que de largura. Sabe-se que a área dessa tela é igual a 3888 cm². Denotando por x, em centímetros, a medida do comprimento dessa tela, uma equação na incógnita x que, quando resolvida corretamente para valores positivos de x, fornece a medida do comprimento da tela, em centímetros, é",
     alternativas: [
@@ -2045,9 +2045,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12959", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Média de quadrados",
+    id: "PMBA-12959", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Média de quadrados",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO12959), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Seja x um número positivo. Se a média aritmética de (x + 1)² e (x − 1)² é igual a 10, então o valor de x é:",
     alternativas: [
@@ -2071,9 +2071,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO16418", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Sistema: total e diferença",
+    id: "PMBA-16418", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Sistema: total e diferença",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO16418), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Alípio foi ao hortifruti e comprou laranjas e limões, no total de 22 unidades. O número de laranjas é igual ao número de limões diminuído de 6 unidades. Desse modo, o número de limões comprados por Alípio foi:",
     alternativas: [
@@ -2097,9 +2097,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO16417", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Sistema por substituição",
+    id: "PMBA-16417", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Sistema por substituição",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO16417), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sabe-se que o triplo de um número X somado ao quádruplo de um número Y é igual a 68 e que a diferença entre o dobro de X e o triplo de Y é igual a 0. Nessas condições, a soma entre X e Y é igual a:",
     alternativas: [
@@ -2122,9 +2122,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO11291", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Presente que iguala valores",
+    id: "PMBA-11291", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Presente que iguala valores",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO11291), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Dois irmãos possuem, ao todo, R$ 54.000,00 em duas contas poupança. Um deles presenteou o outro com 1/4 do que tem em sua conta e ambos ficaram com o mesmo valor. O valor do presente, em reais, foi de",
     alternativas: [
@@ -2148,9 +2148,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO11279", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Sistema com pesos",
+    id: "PMBA-11279", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Sistema com pesos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO11279), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "José subiu na balança com seu filho no colo e o peso aferido foi de 101 kg. Em seguida, José fez o mesmo com sua filha e a balança marcou 93 kg. Sabendo-se que as duas crianças pesam juntas 38 kg, o peso de José é",
     alternativas: [
@@ -2174,9 +2174,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO11270", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Três gavetas",
+    id: "PMBA-11270", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Três gavetas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO11270), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em uma loja de ferragens, há três gavetas com parafusos do mesmo tamanho. Na segunda gaveta, há o dobro de parafusos que há na primeira gaveta e, na terceira gaveta, há 35 parafusos a mais do que na segunda gaveta. Se, ao todo, há 685 parafusos, a quantidade na segunda gaveta é de",
     alternativas: [
@@ -2200,9 +2200,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO11264", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Contagem de compras no ano",
+    id: "PMBA-11264", disciplina: "Matemática", assunto: "Matemática — Equações e sistemas do 1º grau", subassunto: "Contagem de compras no ano",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO11264), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Ana compra uma revista por mês e um livro a cada dois meses. Em janeiro de 2021, ela comprou uma revista e um livro. O preço de um livro é 5 vezes o preço de uma revista. No final de dezembro, Ana constatou que gastou R$ 546,00 em livros e revistas. Ao comprar um livro e uma revista, Ana gasta",
     alternativas: [
@@ -2226,9 +2226,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12939", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Raízes da trajetória",
+    id: "PMBA-12939", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Raízes da trajetória",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO12939), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Uma bala de canhão é lançada a partir do solo, descrevendo um arco de parábola com altura h (em metros) expressa em função do tempo t (em segundos) decorrido após o lançamento, pela lei: h(t) = 40t -5t². Nessas condições, está correto afirmar que o tempo decorrido desde o lançamento até ela tocar novamente o solo é, em segundos, igual a",
     alternativas: [
@@ -2251,9 +2251,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12937", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Valor máximo da parábola",
+    id: "PMBA-12937", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Valor máximo da parábola",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO12937), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Uma indústria fabrica determinada peça e consegue vender todas as unidades produzidas. Um modelo foi elaborado para estimar o lucro (y), em R$ 1.000,00, em função da quantidade de peças produzidas (x), sendo o modelo uma função quadrática tal que y = −0,25x² + 20x. Conforme o modelo, existe uma quantidade produzida xm tal que o lucro atinge o seu valor máximo. O valor deste lucro máximo é igual a",
     alternativas: [
@@ -2277,9 +2277,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12929", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Retorno ao solo",
+    id: "PMBA-12929", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Retorno ao solo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2008,
-    origem: "FCC - 2008 — questão do acervo RadarDSO (DSO12929), gabarito conferido na plataforma",
+    origem: "FCC - 2008 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Durante um treinamento da guarda municipal, uma bola foi lançada verticalmente para cima a partir do solo. A relação entre a altura h da bola em relação ao solo (em metros) e o tempo t (em segundos) respeita a equação h(t) = −5t² + 10t. Depois de quantos segundos, contados a partir do lançamento, a bola retorna ao solo?",
     alternativas: [
@@ -2303,9 +2303,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO12926", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Altura máxima",
+    id: "PMBA-12926", disciplina: "Matemática", assunto: "Matemática — Equações e funções do 2º grau", subassunto: "Altura máxima",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2010,
-    origem: "FCC - 2010 — questão do acervo RadarDSO (DSO12926), gabarito conferido na plataforma",
+    origem: "FCC - 2010 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A altura h de um projétil em função do tempo t decorrido após o lançamento é dada pela expressão h(t) = −t² + 200.t, sendo t medido em segundos e h em metros. A altura máxima atingida por esse projétil é",
     alternativas: [
@@ -2329,9 +2329,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO13790", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Perímetro do quadrado",
+    id: "PMBA-13790", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Perímetro do quadrado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO13790), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em um quadrado, ao acrescentar 1 cm ao comprimento de cada lado, o perímetro resultante é 16 cm. Assinale a alternativa que apresenta o comprimento do lado do quadrado original.",
     alternativas: [
@@ -2355,9 +2355,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO13789", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Área total do cubo",
+    id: "PMBA-13789", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Área total do cubo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO13789), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um cubo é um sólido tridimensional com todos os lados de igual comprimento. Um cubo tem cada lado medindo 3 cm. Assinale a alternativa que apresenta a área total da superfície desse cubo em centímetros quadrados (cm²).",
     alternativas: [
@@ -2381,9 +2381,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO18683", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Volume do paralelepípedo",
+    id: "PMBA-18683", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Volume do paralelepípedo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "IBFC - 2015 — questão do acervo RadarDSO (DSO18683), gabarito conferido na plataforma",
+    origem: "IBFC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A caixa de um aparelho de celular tem o formato aproximado de um paralelepípedo, suas dimensões são de 15,2 centímetros (cm) de comprimento, 12,8 centímetros (cm) de largura e 5 centímetros (cm)de espessura. Assinale a alternativa que apresenta o volume dessa caixa de celular em cm³.",
     alternativas: [
@@ -2406,9 +2406,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO18681", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Volume do cone",
+    id: "PMBA-18681", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Volume do cone",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "IBFC - 2016 — questão do acervo RadarDSO (DSO18681), gabarito conferido na plataforma",
+    origem: "IBFC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O volume de um cone de altura 12 cm e cuja medida do diâmetro da base é igual a metade da altura do cone, é igual a:",
     alternativas: [
@@ -2431,9 +2431,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO18677", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Volume com conversão de unidade",
+    id: "PMBA-18677", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Volume com conversão de unidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO18677), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Num posto de coleta, um agente censitário verificou que haviam chegado 12 notebooks idênticos e estavam todos fora da embalagem e empilhados numa única pilha. Se cada notebook tem espessura de 5 cm, comprimento de 24 cm e largura de 18 cm, então o volume total dessa pilha é, em dm³, igual a:",
     alternativas: [
@@ -2457,9 +2457,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO18674", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Prisma de base triangular",
+    id: "PMBA-18674", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Prisma de base triangular",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO18674), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Um prisma reto possui uma base triangular de medida de lados 10 cm, 10 cm e 16 cm. A altura desse prisma equivale a 12 cm. O volume do prisma, em centímetros cúbicos, é igual a:",
     alternativas: [
@@ -2483,9 +2483,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO18670", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Altura de reservatório",
+    id: "PMBA-18670", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Altura de reservatório",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO18670), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um reservatório em forma de paralelepípedo tem a base com as dimensões 1,2 m de largura e 1,5 m de comprimento. Para este reservatório conter 1.980 litros de água, sua altura deve ser no mínimo de:",
     alternativas: [
@@ -2509,9 +2509,9 @@ const QUESTOES_PMBA_LOTE200 = [
     },
   },
   {
-    id: "PMBA-DSO26355", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Cosseno no triângulo retângulo",
+    id: "PMBA-26355", disciplina: "Matemática", assunto: "Matemática — Geometria e trigonometria", subassunto: "Cosseno no triângulo retângulo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "FCC - 2016 — questão do acervo RadarDSO (DSO26355), gabarito conferido na plataforma",
+    origem: "FCC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Uma escada de 3,4 m está encostada em uma parede, perpendicular ao solo, formando um ângulo de 30° com solo. A distância entre o pé da escada, junto ao solo, e a parede é, aproximadamente, igual a:\nDados: sen 30° = 0,50; cos 30° = 0,87; tg 30° = 0,58.",
     alternativas: [

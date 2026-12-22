@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE192 = [
   {
-    id: "PMBA-DSO46309", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Nato, naturalizado e cargos privativos",
+    id: "PMBA-46309", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Nato, naturalizado e cargos privativos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46309), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Alessandra nasceu no Brasil, quando seus pais, espanhóis, aqui estavam a serviço da Espanha. Matheus nasceu na Inglaterra, quando seus país, brasileiros, lá residiam, pois seu pai estava a serviço do Brasil. Valentim, argentino, naturalizou-se brasileiro após 17 anos ininterruptos vivendo no Brasil. Todos residem no Brasil e Alessandra e Matheus têm o sonho de um dia aqui seguir carreira diplomática, enquanto Valentim deseja, no futuro, também aqui no Brasil, ser oficial das Forças Armadas. Considerando exclusivamente as informações fornecidas, apenas",
     alternativas: [
@@ -39,9 +39,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO46307", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Naturalização extraordinária",
+    id: "PMBA-46307", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Naturalização extraordinária",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46307), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Eugênio é estrangeiro, originário de país que não é de língua portuguesa e vive no Brasil há 18 anos ininterruptos, onde sempre trabalhou como auxiliar de limpeza em uma empresa privada e não tem condenação penal. Ele tem uma filha, Eva, que nasceu no Brasil e é estudante. Giovanna, mãe de Eva, também é estrangeira e estava no Brasil fazendo faculdade quando Eva nasceu. Eugênio pretende requerer a nacionalidade brasileira e Eva pretende, no futuro, tornar-se Senadora no Brasil. Nessa situação, considerando apenas as informações fornecidas, Eugênio",
     alternativas: [
@@ -65,9 +65,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO4314", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
+    id: "PMBA-4314", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "IBFC - 2014 — questão do acervo RadarDSO (DSO4314), gabarito conferido na plataforma",
+    origem: "IBFC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Segundo a Constituição Federal, no capítulo “Da Nacionalidade”, são cargos privativos de brasileiro nato, exceto:",
     alternativas: [
@@ -90,9 +90,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO4313", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Nacionalidade",
+    id: "PMBA-4313", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Nacionalidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "IBFC - 2014 — questão do acervo RadarDSO (DSO4313), gabarito conferido na plataforma",
+    origem: "IBFC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Com relação aos direitos de nacionalidade, previstos na Constituição Federal, assinale a alternativa CORRETA:",
     alternativas: [
@@ -115,9 +115,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO4311", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
+    id: "PMBA-4311", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "IBFC - 2014 — questão do acervo RadarDSO (DSO4311), gabarito conferido na plataforma",
+    origem: "IBFC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "NÃO é privativo de brasileiro nato, o cargo de:",
     alternativas: [
@@ -140,9 +140,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO4301", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato",
+    id: "PMBA-4301", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "IBFC - 2015 — questão do acervo RadarDSO (DSO4301), gabarito conferido na plataforma",
+    origem: "IBFC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta sobre o tema da nacionalidade conforme as regras da Constituição Federal brasileira de 1988.",
     alternativas: [
@@ -166,9 +166,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO4300", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato",
+    id: "PMBA-4300", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO4300), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considerando as normas da Constituição Federal, assinale a alternativa correta sobre os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que eles não estejam a serviço de seu país.",
     alternativas: [
@@ -192,9 +192,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO4299", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Natos e naturalizados",
+    id: "PMBA-4299", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Natos e naturalizados",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO4299), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Constituição Federal do Brasil diferencia a nacionalidade brasileira, dividindo-as como brasileiros natos, brasileiros naturalizados, ou quase nacionalidade. Desta forma, analise as afirmativas abaixo, e assinale a alternativa correta:\nI. Os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país, são brasileiros natos;\nII. São brasileiros naturalizados os que, na forma da lei, adquiram a nacionalidade brasileira, exigidas aos originários de países de língua portuguesa apenas residência por um ano ininterrupto e idoneidade moral;\nIII. São brasileiros natos os nascidos no estrangeiro, de pai brasileiro ou de mãe brasileira, desde que qualquer deles esteja a serviço da República Federativa do Brasil;\nIV. São brasileiros naturalizados os nascidos no estrangeiro, de pai brasileiro ou de mãe brasileira, desde que sejam registrados em repartição brasileira competente ou venham a residir na República Federativa do Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira;",
     alternativas: [
@@ -218,9 +218,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1770", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
+    id: "PMBA-1770", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO1770), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com as disposições da Constituição Federal sobre a nacionalidade, assinale a alternativa que apresente corretamente uma hipótese de cargo privativo de brasileiro nato:",
     alternativas: [
@@ -244,9 +244,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1210", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato",
+    id: "PMBA-1210", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO1210), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que diz respeito à nacionalidade, assinale a alternativa correta:",
     alternativas: [
@@ -269,9 +269,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1114", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
+    id: "PMBA-1114", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "IBFC - 2021 — questão do acervo RadarDSO (DSO1114), gabarito conferido na plataforma",
+    origem: "IBFC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A lei não poderá estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos na Constituição Federal. Assinale a alternativa que apresenta cargo privativo de brasileiro nato, conforme as disposições constitucionais:",
     alternativas: [
@@ -294,9 +294,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1113", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
+    id: "PMBA-1113", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1113), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "São privativos de brasileiro nato os cargos:",
     alternativas: [
@@ -319,9 +319,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1112", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato",
+    id: "PMBA-1112", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Brasileiro nato",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1112), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Constituição Federal da República reconhece como “brasileiros natos”:",
     alternativas: [
@@ -344,9 +344,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1110", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
+    id: "PMBA-1110", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Cargos privativos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1110), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A lei não poderá estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos nesta Constituição Federal (CF). A CF prevê cargos privativos de brasileiro nato.\nSobre o assunto, assinale a alternativa que apresente um cargo que não seja privativo de brasileiro nato.",
     alternativas: [
@@ -370,9 +370,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1109", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Naturalização",
+    id: "PMBA-1109", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Naturalização",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1109), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com relação às disposições constitucionais sobre a nacionalidade, assinale a alternativa que apresenta uma hipótese de brasileiro naturalizado.",
     alternativas: [
@@ -395,9 +395,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1108", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Nacionalidade",
+    id: "PMBA-1108", disciplina: "Direito Constitucional", assunto: "CF/88 — Nacionalidade", subassunto: "Nacionalidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO1108), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Observando o que dispõe a Constituição Federal de 1988 acerca da nacionalidade, assinale a alternativa correta.",
     alternativas: [
@@ -420,9 +420,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO5848", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Condições de elegibilidade",
+    id: "PMBA-5848", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Condições de elegibilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO5848), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Constituição Federal (CF/88) traz algumas condições de elegibilidade. Assinale a alternativa que não apresenta uma das condições de elegibilidade estabelecidas pela CF:",
     alternativas: [
@@ -445,9 +445,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO5847", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Elegibilidade x inelegibilidade",
+    id: "PMBA-5847", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Elegibilidade x inelegibilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO5847), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Os direitos políticos, ou de cidadania, resumem o conjunto de direitos que regulam a forma de intervenção popular no governo. Acerca das condições de elegibilidade e inelegibilidade, assinale a alternativa correta que contenha condições de elegibilidade.",
     alternativas: [
@@ -470,9 +470,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO5667", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Direitos políticos",
+    id: "PMBA-5667", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Direitos políticos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO5667), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Acerca das disposições constitucionais sobre direitos políticos, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Serão realizadas concomitantemente às eleições municipais as consultas populares sobre questões locais aprovadas pelas Câmaras Municipais e encaminhadas à Justiça Eleitoral até 90 (noventa) dias antes da data das eleições, observados os limites operacionais relativos ao número de quesitos.\n( ) O militar alistável é elegível e, se contar com menos de dez anos de serviço, será agregado pela autoridade superior e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade.\n( ) A ação de impugnação de mandato tramitará em segredo de justiça, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -496,9 +496,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO5666", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Direitos políticos",
+    id: "PMBA-5666", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Direitos políticos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO5666), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com relação aos direitos políticos previsto na Constituição da República Federativa do Brasil, assinale a alternativa correta.",
     alternativas: [
@@ -521,9 +521,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO5665", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Consultas populares",
+    id: "PMBA-5665", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Consultas populares",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5665), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com as disposições constitucionais sobre os direitos políticos, assinale a alternativa incorreta.",
     alternativas: [
@@ -547,9 +547,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO46558", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Anterioridade eleitoral",
+    id: "PMBA-46558", disciplina: "Direito Constitucional", assunto: "CF/88 — Direitos políticos", subassunto: "Anterioridade eleitoral",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO46558), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Ao disciplinar os direitos políticos, a Constituição Federal estabelece que",
     alternativas: [
@@ -573,9 +573,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO63381", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Fidelidade partidária",
+    id: "PMBA-63381", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Fidelidade partidária",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO63381), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Pedro, eleito Deputado Federal pelo partido “PNP”, deseja se desligar do referido partido. Em conformidade com a Constituição Federal, caso isso ocorra, Pedro",
     alternativas: [
@@ -599,9 +599,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO63363", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Recursos e cotas",
+    id: "PMBA-63363", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Recursos e cotas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO63363), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com a Constituição Federal de 1988, os partidos políticos",
     alternativas: [
@@ -625,9 +625,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO63362", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Fidelidade partidária",
+    id: "PMBA-63362", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Fidelidade partidária",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO63362), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Joana, Deputada Estadual eleita nas últimas eleições gerais pelo partido \"Para Frente Mulheres - PFM\", pretende se desligar desse partido. Se Joana se desligar do partido \"PFM\",",
     alternativas: [
@@ -651,9 +651,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO63361", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Partidos políticos",
+    id: "PMBA-63361", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Partidos políticos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO63361), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     textoApoio: "Atenção: Considere a Constituição Federal de 1988 para responder à questão.",
     enunciado: "Considere:\nI. É assegurada aos partidos políticos autonomia para definir sua estrutura interna e estabelecer regras sobre escolha, formação e duração de seus órgãos permanentes e provisórios e sobre sua organização e funcionamento e para adotar os critérios de escolha e o regime de suas coligações nas eleições majoritárias, vedada a sua celebração nas eleições proporcionais, sem obrigatoriedade de vinculação entre as candidaturas em âmbito nacional, estadual, distrital ou municipal, devendo seus estatutos estabelecer normas de disciplina e fidelidade partidária.\nII. Os Vereadores que se desligarem do partido pelo qual tenham sido eleitos perderão o mandato, salvo nos casos de anuência do partido ou de outras hipóteses de justa causa estabelecidas em lei, não computada, em qualquer caso, a migração de partido para fins de distribuição de recursos do fundo partidário ou de outros fundos públicos e de acesso gratuito ao rádio e à televisão.\nIII. Os partidos políticos devem aplicar no mínimo 15°/o dos recursos do fundo partidário na criação e na manutenção de programas de promoção e difusão da participação política dos homens e das mulheres, de acordo com os interesses intrapartidários.\nCom relação aos partidos políticos, está correto o que se afirma em",
@@ -678,9 +678,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO63359", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Fidelidade partidária",
+    id: "PMBA-63359", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Fidelidade partidária",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO63359), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Cândida é Vereadora eleita pelo partido político \"X\" e, supondo-se que, um ano após sua eleição como Vereadora, deseje dele se desligar para filiar-se ao partido político \"Y\", tendo, para isso, obtido a anuência expressa do partido \"X\". Nesse caso, de acordo com a Constituição Federal, considerando apenas as informações fornecidas, Cândida",
     alternativas: [
@@ -704,9 +704,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO63358", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Recursos e cotas",
+    id: "PMBA-63358", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Recursos e cotas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO63358), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "É livre a criação, fusão, incorporação e extinção de partidos políticos, resguardados a soberania nacional, o regime democrático, o pluripartidarismo e os direitos fundamentais da pessoa humana. De acordo com a Constituição Federal de 1988, os partidos políticos",
     alternativas: [
@@ -730,9 +730,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO63357", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Partidos políticos",
+    id: "PMBA-63357", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Partidos políticos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO63357), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Com relação aos partidos políticos, em conformidade com a Constituição Federal de 1988,",
     alternativas: [
@@ -756,9 +756,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO5704", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Autonomia partidária",
+    id: "PMBA-5704", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Autonomia partidária",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5704), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Democracia tem sido um termo corrente. Na chamada democracia eleitoral, os partidos políticos desempenham papel fundamental na construção de um Estado Democrático de Direito. Sobre os partidos políticos, nos termos da Constituição Brasileira de 1988, assinale a alternativa correta.",
     alternativas: [
@@ -781,9 +781,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO5701", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Criação de partidos",
+    id: "PMBA-5701", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Criação de partidos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5701), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Na democracia representativa, os partidos políticos reúnem pessoas em torno de um mesmo programa político e se situam entre o indivíduo e o Estado. De acordo com a Constituição Brasileira de 1988, para a formação de um novo partido político, deve-se respeitar:",
     alternativas: [
@@ -806,9 +806,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO55421", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Partidos políticos",
+    id: "PMBA-55421", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Partidos políticos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "IBFC - 2016 — questão do acervo RadarDSO (DSO55421), gabarito conferido na plataforma",
+    origem: "IBFC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Analise cada um dos itens a seguir e assinale a alternativa correta sobre as normas da Constituição Federal sobre os Partidos Políticos.",
     alternativas: [
@@ -831,9 +831,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42015", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Partidos políticos",
+    id: "PMBA-42015", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Partidos políticos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO42015), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Consoante às disposições relativas aos partidos políticos, a Constituição Federal estabelece:",
     alternativas: [
@@ -857,9 +857,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42013", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Partidos políticos",
+    id: "PMBA-42013", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Partidos políticos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO42013), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que se refere às disposições constitucionais sobre partidos políticos, analise as afirmativas abaixo.\nI. Os partidos políticos devem aplicar no mínimo 5% (cinco por cento) dos recursos do fundo partidário na criação e na manutenção de programas de promoção e difusão da participação política das mulheres, de acordo com os interesses intrapartidários.\nII. É vedada a utilização pelos partidos políticos de organização paramilitar.\nIII. Os partidos políticos, após adquirirem personalidade jurídica, na forma da lei civil, registrarão seus estatutos no Tribunal Superior Eleitoral.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -883,9 +883,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42009", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Autonomia partidária",
+    id: "PMBA-42009", disciplina: "Direito Constitucional", assunto: "CF/88 — Partidos políticos", subassunto: "Autonomia partidária",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO42009), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Com relação aos partidos políticos, considere:\nI. Após adquirirem personalidade jurídica, na forma da lei civil, eles registrarão seus estatutos no Tribunal Superior Eleitoral.\nII. É a eles assegurada autonomia para estabelecer regras sobre escolha, formação e duração de seus órgãos provisórios, sendo vedado, por expressa disposição constitucional, o estabelecimento sobre escolha, formação e duração de seus órgãos permanentes.\nIII. É a eles assegurada autonomia para estabelecer regras sobre sua organização e para adotar os critérios de escolha e o regime de suas coligações nas eleições majoritárias e proporcionais.\nDe acordo com a Constituição Federal, está correto o que se afirma APENAS em:",
     alternativas: [
@@ -909,9 +909,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO69670", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência concorrente",
+    id: "PMBA-69670", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência concorrente",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO69670), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O Estado “A”, diante da ausência de lei complementar federal sobre normas gerais de determinado imposto estadual, edita lei estadual disciplinando integralmente o imposto. Decorrido um ano, a União edita lei complementar estabelecendo normas gerais sobre o referido imposto, com algumas disposições diversas da lei do Estado “A”. Diante da superveniência da lei federal, a eficácia da lei do Estado “A” deverá ser",
     alternativas: [
@@ -935,9 +935,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42109", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Bens da União",
+    id: "PMBA-42109", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Bens da União",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO42109), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "São bens da União, conforme dispõe expressamente a Constituição Federal de 1988:\nI. Os recursos minerais, inclusive os do subsolo.\nII. As ilhas oceânicas e costeiras, mesmo que estiverem no domínio dos Estados, Municípios ou terceiros.\nIII. As terras tradicionalmente ocupadas pelas comunidades quilombolas.\nIV. As cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos.\nEstá correto o que se afirma APENAS em:",
     alternativas: [
@@ -961,9 +961,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42108", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Bens da União",
+    id: "PMBA-42108", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Bens da União",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO42108), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com a Constituição Federal, são bens da União, entre outros,",
     alternativas: [
@@ -987,9 +987,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO63265", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Federação",
+    id: "PMBA-63265", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Federação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO63265), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "À luz da organização político-administrativa do Estado brasileiro, na qual prevalece a autonomia das entidades federativas,",
     alternativas: [
@@ -1013,9 +1013,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO49966", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
+    id: "PMBA-49966", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO49966), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Diante do crescimento do consumo de roupas populares importadas pela população local, determinado município decide regulamentar a importação de produtos têxteis da China, por meio de lei. Diante do que estabelece a Constituição Federal, acerca da competência legislativa, lei municipal com essas características seria",
     alternativas: [
@@ -1039,9 +1039,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO49964", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
+    id: "PMBA-49964", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO49964), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com a Constituição Federal, compete privativamente à União, dentre outras atribuições,",
     alternativas: [
@@ -1065,9 +1065,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO49936", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Direito penal",
+    id: "PMBA-49936", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Direito penal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO49936), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Suponha que lei estadual tipifique como crime a conduta de causar incêndio em florestas, matas e demais formas de vegetação e fixe hipótese de inafiançabilidade ao delito em referência. Em conformidade com a Constituição Federal e a Jurisprudência do Supremo Tribunal Federal, sob o aspecto da competência legislativa, referida lei será",
     alternativas: [
@@ -1091,9 +1091,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO49935", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência comum",
+    id: "PMBA-49935", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência comum",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO49935), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com a Constituição de 1988, o Estado brasileiro é organizado pela União, por Estados e Municípios, e pelo Distrito Federal. Cada ente federativo possui autonomia político-administrativa, e também competências em comum. Entre elas:\nI. proteger os documentos, as obras e outros bens de valor histórico, artístico e cultural, os monumentos, as paisagens naturais notáveis e os sítios arqueológicos.\nII. responsabilização por dano ao meio ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico.\nIII. promover programas de construção de moradias e melhoria das condições habitacionais e de saneamento básico.\nIV. conceder à iniciativa privada florestas, caça, pesca, fauna, conservação da natureza, defesa do solo e dos recursos naturais, proteção do meio ambiente e controle da poluição.\nV. legislar sobre direito tributário, financeiro, penitenciário, econômico e urbanístico, orçamento, juntas comerciais, custas dos serviços forenses, produção e consumo.\nEstá correto o que se afirma APENAS em",
     alternativas: [
@@ -1117,9 +1117,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO49934", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Diretrizes e bases da educação",
+    id: "PMBA-49934", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Diretrizes e bases da educação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO49934), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Determinado Estado da federação instituiu, por meio de lei, política pública educacional denominada “Escola Livre”, alicerçada, entre outras, nas seguintes bases: I - neutralidade política, ideológica e religiosa do Estado; II - reconhecimento da vulnerabilidade do educando como parte mais fraca na relação de aprendizado; III - direito dos pais a que seus filhos menores recebam a educação moral livre de doutrinação política, religiosa ou ideológica. Dispôs, ainda, serem vedadas, em sala de aula, no âmbito do ensino regular do Estado, a prática de doutrinação política e ideológica, bem como quaisquer outras condutas por parte do corpo docente ou da administração escolar que imponham ou induzam aos alunos opiniões político-partidárias, religiosa ou filosófica. Essa política pública, à luz da Constituição Federal,",
     alternativas: [
@@ -1143,9 +1143,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO49166", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Vedações aos entes",
+    id: "PMBA-49166", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Vedações aos entes",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO49166), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito. Sobre a União, os Estados, o Distrito Federal e os Territórios, assinale a alternativa correta.",
     alternativas: [
@@ -1169,9 +1169,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO49165", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Criação de Municípios",
+    id: "PMBA-49165", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Criação de Municípios",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO49165), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Acerca da organização política-administrativa da República Federativa do Brasil, assinale a alternativa correta.",
     alternativas: [
@@ -1194,9 +1194,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO49163", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Organização político-administrativa",
+    id: "PMBA-49163", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Organização político-administrativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO49163), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que se refere à organização político-administrativa brasileira, analise as afirmativas abaixo.\nI. É vedado à União, aos Estados, ao Distrito Federal e aos Municípios recusar fé aos documentos públicos.\nII. A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal, os Territórios e os Municípios, todos autônomos.\nIII. É vedado à União, aos Estados, ao Distrito Federal e aos Municípios criar distinções entre brasileiros ou preferências entre si.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1220,9 +1220,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42198", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência comum",
+    id: "PMBA-42198", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência comum",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO42198), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere as seguintes competências dos entes da federação:\nI. Cuidar da saúde e assistência pública, da proteção e garantia das pessoas portadoras de deficiência.\nII. Proporcionar os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação.\nIII. Preservar as florestas, a fauna e a flora.\nIV. Legislar sobre nacionalidade, cidadania e naturalização.\nV. Legislar sobre organização do sistema nacional de emprego e condições para o exercício de profissões.\nDe acordo com a Constituição Federal, é competência comum da União, dos Estados, do Distrito Federal e dos Municípios o que consta APENAS em:",
     alternativas: [
@@ -1246,9 +1246,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42197", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competências da União",
+    id: "PMBA-42197", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competências da União",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO42197), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Constituição Federal, compete à União, dentre outras possibilidades,",
     alternativas: [
@@ -1272,9 +1272,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42196", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
+    id: "PMBA-42196", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO42196), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Considere:\nI. Direito civil, processual, tributário e financeiro.\nII. Proteção à infância e à juventude.\nIII. Sistemas de poupança, captação e garantia da poupança popular.\nIV. Organização do sistema nacional de emprego e sobre custas dos serviços forenses.\nV. Desapropriação.\nCompete privativamente à União legislar, dentre outras matérias, sobre o contido APENAS nos itens",
     alternativas: [
@@ -1298,9 +1298,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42195", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
+    id: "PMBA-42195", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO42195), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Constituição Federal, dentre outras competências, cabe privativamente à União:",
     alternativas: [
@@ -1324,9 +1324,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42194", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
+    id: "PMBA-42194", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO42194), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Constituição federal de 1988, compete privativamente à União, dentre outras atribuições, legislar sobre:",
     alternativas: [
@@ -1350,9 +1350,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42192", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Organização político-administrativa",
+    id: "PMBA-42192", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Organização político-administrativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO42192), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com relação à organização político-administrativa do Estado, analise as afirmativas a seguir.\nI. A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos e soberanos, nos termos desta Constituição.\nII. Os Territórios Federais integram a União, e sua criação, transformação em Estado ou reintegração ao Estado de origem serão reguladas em lei complementar.\nIII. Os Estados podem incorporar-se entre si, subdividir-se ou desmembrar-se para se anexarem a outros, ou formarem novos Estados ou Territórios Federais, mediante aprovação da população diretamente interessada, através de plebiscito, e do Congresso Nacional, por lei complementar.",
     alternativas: [
@@ -1375,9 +1375,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42189", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Organização político-administrativa",
+    id: "PMBA-42189", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Organização político-administrativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO42189), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Conforme a Constituição Federal de 1988, quanto à organização político-administrativa do Estado, capítulo que compõe título próprio referente à organização do Estado, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Os Territórios Federais integram a União.\n( ) A União, os Estados, o Distrito Federal e os Municípios poderão estabelecer cultos religiosos ou igrejas, além de subvencioná-los e manter com eles ou seus representantes relações de dependência ou aliança.\n( ) É lícito que a União, os Estados, o Distrito Federal e os Municípios criem preferências entre brasileiros.\n( ) A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos, nos termos da Constituição.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1400,9 +1400,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42185", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência comum",
+    id: "PMBA-42185", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência comum",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO42185), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere:\nI. Legislar sobre direito civil, penal, processual e do trabalho.\nII. Impedir a evasão, a destruição e a descaracterização de obras de arte e de outros bens de valor histórico, artístico ou cultural.\nIII. Preservar as florestas, a fauna e a flora.\nDe acordo com a Constituição Federal de 1988, é competência comum da União, dos Estados, do Distrito Federal e dos Municípios o que se afirma em:",
     alternativas: [
@@ -1426,9 +1426,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12375", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Seguridade e previdência",
+    id: "PMBA-12375", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Seguridade e previdência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12375), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "As competências legislativas em matéria de seguridade social e de previdência social foram conferidas:",
     alternativas: [
@@ -1452,9 +1452,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12372", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência comum",
+    id: "PMBA-12372", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência comum",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12372), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa que apresenta uma competência comum aos entes federativos.",
     alternativas: [
@@ -1478,9 +1478,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12368", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência comum",
+    id: "PMBA-12368", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência comum",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12368), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos, nos termos da Constituição de 1988. Ao dispor sobre as competências dos entes federativos, prevê competências comuns entre a União, os Estados, o Distrito Federal e os Municípios. Assinale a alternativa que apresenta competências comuns.",
     alternativas: [
@@ -1503,9 +1503,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12270", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência concorrente",
+    id: "PMBA-12270", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência concorrente",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO12270), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Constituição Federal de 1988 trata da repartição de competências entre os entes federativos. No que se refere à competência concorrente, analise as afirmativas abaixo e dê valores de Verdadeiro (V) ou Falso (F).\n( ) No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais.\n( ) A superveniência de lei federal sobre normas gerais extingue a lei estadual que for contrária às novas disposições.\n( ) A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1528,9 +1528,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12265", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
+    id: "PMBA-12265", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Competência privativa da União",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO12265), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com base na Constituição Federal de 1988, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\nCompete privativamente à União legislar sobre:\n( ) trânsito e transporte.\n( ) direito tributário, financeiro, penitenciário, econômico e urbanístico.\n( ) desapropriação.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1554,9 +1554,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO42190", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Criação de Estados",
+    id: "PMBA-42190", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Criação de Estados",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO42190), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A população de determinado Estado da federação tem discutido uma proposta pela qual parte do território seria desmembrada do todo, para formar um novo Estado-membro.\nNesse caso, de acordo com a Constituição Federal, a formação do novo Estado:",
     alternativas: [
@@ -1580,9 +1580,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12276", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Criação de Estados",
+    id: "PMBA-12276", disciplina: "Direito Constitucional", assunto: "CF/88 — Organização do Estado", subassunto: "Criação de Estados",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO12276), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acerca do procedimento para incorporação, subdivisão ou desmembramento dos Estados, assinale a alternativa correta.",
     alternativas: [
@@ -1606,9 +1606,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12386", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Acumulação de cargos",
+    id: "PMBA-12386", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Acumulação de cargos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO12386), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Tratando-se das diretrizes constitucionais aplicáveis aos agentes públicos, assinale a alternativa incorreta.",
     alternativas: [
@@ -1631,9 +1631,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12385", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Disposições gerais",
+    id: "PMBA-12385", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Disposições gerais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO12385), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que concerne à administração pública na Constituição da República Federativa do Brasil de 1988, assinale a alternativa correta.",
     alternativas: [
@@ -1656,9 +1656,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12384", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Servidor em mandato eletivo",
+    id: "PMBA-12384", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Servidor em mandato eletivo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO12384), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplica-se a seguinte disposição:",
     alternativas: [
@@ -1682,9 +1682,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12383", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Princípios expressos",
+    id: "PMBA-12383", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Princípios expressos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12383), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O artigo 37, caput, da Constituição Federal (CF), traz princípios expressos aplicáveis à Administração Pública. Sobre o assunto, assinale a alternativa que apresente corretamente um princípio expresso da Administração Pública previsto na CF:",
     alternativas: [
@@ -1708,9 +1708,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12382", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Acumulação de cargos",
+    id: "PMBA-12382", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Acumulação de cargos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12382), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Observando o que dispõe a Constituição Federal de 1988 acerca da acumulação remunerada de cargos públicos, assinale a alternativa correta.",
     alternativas: [
@@ -1733,9 +1733,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12323", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Funções de confiança",
+    id: "PMBA-12323", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Funções de confiança",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12323), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que concerne ao tema da “Administração Pública”, assinale a alternativa incorreta.",
     alternativas: [
@@ -1759,9 +1759,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12317", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Requisitos constitucionais",
+    id: "PMBA-12317", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Requisitos constitucionais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12317), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Constituição Federal de 1988 estabelece que a Administração Pública direta e indireta de qualquer dos Poderes da União, dos Estados-membros, do Distrito Federal e dos Municípios deve respeitar os cinco princípios da Administração previstos explicitamente na Constituição e a alguns requisitos. Assinale a alternativa que contém expressamente requisitos constitucionais que devem ser observados pela Administração Pública.",
     alternativas: [
@@ -1784,9 +1784,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12322", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Impessoalidade",
+    id: "PMBA-12322", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Impessoalidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12322), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Gilberto é um servidor público responsável pela contratação de serviços de limpeza para um órgão governamental. Durante o processo de licitação, Gilberto descobre que uma das empresas que participarão do procedimento é de propriedade de um amigo próximo, chamado Paulo. Para evitar problemas, Gilberto resolve não informar essa relação aos seus superiores e continua com o processo normalmente, sem considerar a possibilidade de conflito de interesses. Ao final do processo licitatório, Paulo consagrou-se vencedor da licitação. Diante do caso apresentado, assinale a alternativa que contém um princípio da Administração Pública, previsto na Constituição Federal, que foi violado.",
     alternativas: [
@@ -1809,9 +1809,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12319", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Concurso público",
+    id: "PMBA-12319", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Concurso público",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12319), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa incorreta quanto às normas constitucionais que disciplinam a Administração Pública.",
     alternativas: [
@@ -1834,9 +1834,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12315", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Princípios",
+    id: "PMBA-12315", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Princípios",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO12315), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Os princípios fundamentais que regem a administração pública no Brasil são apresentados no artigo 37 da Constituição Federal de 1988. Analise as afirmativas abaixo.\nI. Os princípios fundamentais da administração pública são: legalidade, impessoalidade, moralidade e publicidade.\nII. O princípio da legalidade exige que a administração pública atue em estrita conformidade com a lei e só faça o que a lei permite. Porém, em situações de urgência, é admissível que os agentes públicos atuem em desconformidade com a legislação vigente, desde que justificado pelo interesse público.\nIII. O princípio da moralidade obriga a administração pública a seguir padrões éticos, mesmo quando a lei permite atos que, embora legais, possam ser considerados imorais ou contrários ao interesse público.\nIV. O princípio da publicidade impõe à administração pública a obrigação de divulgar todos os atos administrativos, sem exceção, para garantir a transparência e o controle social.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1859,9 +1859,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO10456", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Princípios expressos",
+    id: "PMBA-10456", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Princípios expressos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10456), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Nos termos da Constituição Federal, a Administração Pública é regida, dentre outros, pelos princípios da",
     alternativas: [
@@ -1885,9 +1885,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO7403", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Servidores públicos",
+    id: "PMBA-7403", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Servidores públicos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO7403), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Quanto aos Servidores Públicos consoante a Constituição Federal de 1988 (CF/88), analise as afirmativas a seguir.\nI. A União, os Estados e o Distrito Federal manterão escolas de governo para a formação e o aperfeiçoamento dos servidores públicos, constituindo-se a participação nos cursos um dos requisitos para a promoção na carreira.\nII. Os Poderes Executivo, Legislativo e Judiciário publicarão anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos.\nIII. É permitida a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de função de confiança ou de cargo em comissão à remuneração do cargo efetivo.\nIV. O servidor abrangido por regime próprio de previdência social será aposentado compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 65 (sessenta e cinco) anos de idade.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1911,9 +1911,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO7400", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Regime próprio de previdência",
+    id: "PMBA-7400", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Regime próprio de previdência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO7400), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Observando-se o que dispõe a Constituição Federal de 1988 a respeito do regime próprio de previdência social, assinale a alternativa correta.",
     alternativas: [
@@ -1936,9 +1936,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO59885", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Regime próprio de previdência",
+    id: "PMBA-59885", disciplina: "Direito Constitucional", assunto: "CF/88 — Administração Pública", subassunto: "Regime próprio de previdência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO59885), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Os servidores públicos podem ser titulares de cargo efetivo ou ocupantes de cargos comissionados, a depender do modo de ingresso na Administração Pública. Nos termos da Constituição Federal de 1988, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F):\n( ) O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.\n( ) O servidor abrangido por regime próprio de previdência social será aposentado por invalidez, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações anuais para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei do respectivo ente federativo.\n( ) O servidor abrangido por regime próprio de previdência social será aposentado no âmbito da União, aos 60 (sessenta) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo.\n( ) É vedada a incorporação de vantagens de caráter permanente ou desvinculadas ao exercício de função de confiança ou de cargo em comissão à remuneração do cargo efetivo.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1961,9 +1961,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO67162", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Militares dos Estados",
+    id: "PMBA-67162", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Militares dos Estados",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO67162), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Considere as seguintes situações à luz da Constituição da República:\nI. Membro de Corpo de Bombeiros Militar que, com doze anos de serviço, é eleito para exercer mandato de Deputado Estadual, passando, no ato da diplomação, automaticamente para a inatividade.\nII. Pensionista de membro de Corpo de Bombeiros Militar que percebe o benefício previdenciário em conformidade com o quanto fixado em lei específica do Estado respectivo.\nIII. Membro de Polícia Militar que impetra habeas corpus contra a imposição de punição disciplinar militar, com vistas a questionar-lhe os pressupostos de legalidade.\nIV. Lei estadual específica que dispõe sobre ingresso, limites de idade, estabilidade e condições de transferência para a inatividade, em relação aos membros da Polícia Militar do Estado, prevendo, ainda, que compete ao Governador conferir as patentes de seus oficiais.\nEstá correto o quanto se afirma em",
     alternativas: [
@@ -1987,9 +1987,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO67174", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Órgãos e atribuições",
+    id: "PMBA-67174", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Órgãos e atribuições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO67174), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considerando as normas constitucionais a respeito da segurança pública é correto dizer que",
     alternativas: [
@@ -2013,9 +2013,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO63119", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Órgãos e atribuições",
+    id: "PMBA-63119", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Órgãos e atribuições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "FCC - 2019 — questão do acervo RadarDSO (DSO63119), gabarito conferido na plataforma",
+    origem: "FCC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Segundo o que dispõe a Constituição Federal acerca da segurança pública,",
     alternativas: [
@@ -2039,9 +2039,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO49962", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
+    id: "PMBA-49962", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO49962), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Considere as seguintes atividades:\nI. Policiamento ostensivo e preservação da ordem pública.\nII. Apuração de crime de furto de equipamentos de propriedade da União.\nIII. Proteção de esculturas instaladas em parques municipais.\nIV. Prevenção à prática de crimes de contrabando e descaminho.\nDe acordo com a Constituição Federal, essas atividades são atribuições das",
     alternativas: [
@@ -2065,9 +2065,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO49959", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícia Federal",
+    id: "PMBA-49959", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícia Federal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO49959), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se a\nI. apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União ou de suas entidades autárquicas e empresas públicas.\nII. exercer as funções de polícia marítima, aeroportuária e de fronteiras.\nIII. polícia ostensiva e a preservação da ordem pública; aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbindo, ainda, a execução de atividades de defesa civil.\nIV. prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho, sem prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência.\nEstá correto o que se afirma APENAS em",
     alternativas: [
@@ -2091,9 +2091,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO49956", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
+    id: "PMBA-49956", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO49956), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Considere as seguintes atribuições, à luz da disciplina constitucional da segurança pública:\nI. Funções de polícia judiciária e apuração de infrações penais, exceto as militares;\nII. Polícia ostensiva e preservação da ordem pública;\nIII. Prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho, sem prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência.\nReferidas atribuições incumbem, respectivamente,",
     alternativas: [
@@ -2117,9 +2117,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO46262", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Segurança viária",
+    id: "PMBA-46262", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Segurança viária",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO46262), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A segurança viária, nos termos da Constituição Federal:",
     alternativas: [
@@ -2143,9 +2143,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO46256", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícias penais",
+    id: "PMBA-46256", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícias penais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO46256), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Às polícias penais compete a:",
     alternativas: [
@@ -2169,9 +2169,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO46253", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Greve de policiais",
+    id: "PMBA-46253", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Greve de policiais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO46253), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Suponha que, com a ausência de reajustes salariais há mais de três anos, policiais militares de determinado Estado pretendam entrar em greve, a fim de forçar o governo estadual a atender o pleito dos grevistas.\nÀ luz da Constituição Federal,",
     alternativas: [
@@ -2195,9 +2195,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO46246", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícia civil",
+    id: "PMBA-46246", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícia civil",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO46246), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Para o exercício da função de agente polícia judiciária é necessário o conhecimento do funcionamento dos órgãos de segurança pública que atuam no contexto do Tribunal Regional do Trabalho, com intuito de compartilhar informações e adotar as medidas necessárias para cada caso de forma abrangente e legitima. As atividades decorrentes do exercício da polícia judiciária realizadas pela Policia Civil incluem a apuração de infrações penais dentro de sua esfera de atribuição. Ao exercício de tais atividades, a Constituição Federal de 1988 fixa duas condições em que NÃO se aplica: A primeira é a ressalva das funções de polícia judiciária de competência:",
     alternativas: [
@@ -2221,9 +2221,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1956", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícia civil",
+    id: "PMBA-1956", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícia civil",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO1956), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que se refere às disposições sobre segurança pública na Constituição Federal de 1988, assinale a alternativa correta.",
     alternativas: [
@@ -2246,9 +2246,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1944", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
+    id: "PMBA-1944", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO1944), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A CF/88 afirma que a segurança pública é dever do Estado e deve ser exercida para a preservação da ordem pública, evitando o risco das pessoas e do patrimônio, por meio da Polícia Federal, Civil, Rodoviária, Militar, entre outras. Nesse sentido, analise algumas funções dos órgãos e assinale a alternativa incorreta.",
     alternativas: [
@@ -2271,9 +2271,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1940", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Órgãos do art. 144",
+    id: "PMBA-1940", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Órgãos do art. 144",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO1940), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "(ADAPTADA)",
     enunciado: "A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio. Considerando sua estrutura, assinale a alternativa que não contém um de seus órgãos.",
@@ -2298,9 +2298,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1939", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícia Federal",
+    id: "PMBA-1939", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícia Federal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO1939), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Polícia Federal, instituída por lei como órgão permanente, é organizada e mantida pela União e estruturada em carreira. Sobre suas atribuições, assinale a alternativa correta.",
     alternativas: [
@@ -2324,9 +2324,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1937", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
+    id: "PMBA-1937", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1937), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Relativamente à segurança pública, como tal prevista na Constituição Federal da República, assinale a alternativa incorreta.",
     alternativas: [
@@ -2349,9 +2349,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1936", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
+    id: "PMBA-1936", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1936), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "À respeito das disposições constitucionais sobre segurança pública, analise as afirmativas abaixo e dê valores de Verdadeiro (V) ou Falso (F).\n( ) A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais.\n( ) Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais.\n( ) Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais e infrações penais militares.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -2375,9 +2375,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1928", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Segurança pública",
+    id: "PMBA-1928", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Segurança pública",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1928), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acerca da Constituição Federal de 1988, especialmente em seu Título V –Da Defesa do Estado e das Instituições Democráticas, de seu Capítulo III – da Segurança Pública, analise as afirmativas abaixo.\nI. Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações.\nII. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio.\nIII. A segurança viária, exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas, compete, no âmbito dos Estados, do Distrito Federal e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito.\nIV. A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais, estaduais, distritais e municipais, sendo que, nesse último caso, somente quando as rodovias federais atravessem os grandes centros urbanos do país (aquelas cidades identificadas pelo IBGE como metrópoles).\nAssinale a alternativa correta.",
     alternativas: [
@@ -2400,9 +2400,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1907", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Segurança pública",
+    id: "PMBA-1907", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Segurança pública",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1907), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio. Nesses termos, assinale a alternativa que está de acordo com o art. 144, da Constituição Federal brasileira.",
     alternativas: [
@@ -2425,9 +2425,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1860", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
+    id: "PMBA-1860", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1860), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com o disposto na Constituição Federal sobre Segurança Pública, analise as afirmativas a seguir e dê valores Verdadeiro (V) ou Falso (F).\n( ) A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, dentre outras atribuições, a prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho, sem prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência.\n( ) A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais.\n( ) Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -2450,9 +2450,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1782", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Segurança pública",
+    id: "PMBA-1782", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Segurança pública",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1782), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Observando o que a Constituição Federal de 1988 dispõe acerca da Segurança Pública, analise as afirmativas abaixo.\nI. Apenas a Constituição Federal pode disciplinar a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades.\nII. A segurança viária, exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas compete, no âmbito dos Estados, do Distrito Federal e dos Municípios, às suas respectivas Polícias Militares, estruturadas em Carreira, na forma da lei.\nIII. A polícia federal destina-se, entre outros, a prevenir e reprimir o descaminho.\nIV. Aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.\nAssinale a alternativa correta.",
     alternativas: [
@@ -2476,9 +2476,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1781", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Órgãos do art. 144",
+    id: "PMBA-1781", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Órgãos do art. 144",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1781), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com o artigo 144 da Constituição Federal de 1988, “a segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio”. A respeito deste tema, assinale a alternativa que indica órgão não contemplado pela Carta Magna para o exercício da segurança pública.",
     alternativas: [
@@ -2502,9 +2502,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO1779", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
+    id: "PMBA-1779", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Atribuições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1779), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A respeito da segurança pública na Constituição Federal de 1988, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios.\n( ) Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais e dos tribunais e fóruns de justiça.\n( ) Às polícias militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.\n( ) Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, inclusive as militares.\n( ) A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, entre outros, a exercer, com exclusividade, as funções de polícia judiciária da União.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -2528,9 +2528,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO12390", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícias militares",
+    id: "PMBA-12390", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Polícias militares",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO12390), gabarito conferido na plataforma",
+    origem: "IBFC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acerca do capítulo “Da Segurança Pública”, assinale a alternativa que está de acordo com o que dispõe o texto constitucional.",
     alternativas: [
@@ -2554,9 +2554,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO10458", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Órgãos do art. 144",
+    id: "PMBA-10458", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Órgãos do art. 144",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10458), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Constituição Federal, são órgãos responsáveis pela segurança pública, dentre outros,",
     alternativas: [
@@ -2580,9 +2580,9 @@ const QUESTOES_PMBA_LOTE192 = [
     },
   },
   {
-    id: "PMBA-DSO46244", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Guardas municipais",
+    id: "PMBA-46244", disciplina: "Direito Constitucional", assunto: "CF/88 — Segurança pública", subassunto: "Guardas municipais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO46244), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acerca da Guarda Civil Municipal na Constituição Federal:",
     alternativas: [

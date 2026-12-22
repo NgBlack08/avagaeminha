@@ -1,5 +1,5 @@
 /* =====================================================================
-   QUESTLAB — Lote 134: MÚLTIPLA ESCOLHA DERIVADA DOS QAPs DE PORTUGUÊS
+   QUESTLAB — Lote 134: MÚLTIPLA ESCOLHA DERIVADA DOS cadernos DE PORTUGUÊS
 
    MÉTODO E REGRAS: os dos lotes 98, 106, 112, 117 e 129. Cada item reúne
    quatro afirmativas I–IV que já existem no banco como itens CERTO/ERRADO
@@ -14,7 +14,7 @@
 const BASE134 = {
   concurso: "PCAL", cargo: ["Escrivão", "Agente"], ano: 2026,
   tipo: "ME", probReaparecer: 0.8,
-  origem: "Autoral QuestLab — múltipla escolha derivada de itens C/E dos QAPs DSO já no banco (lotes 130 a 133); IDs de origem no subassunto",
+  origem: "Autoral QuestLab — múltipla escolha derivada de itens C/E dos cadernos do curso já no banco (lotes 130 a 133); IDs de origem no subassunto",
 };
 
 const QUESTOES_PCAL_LOTE134 = [

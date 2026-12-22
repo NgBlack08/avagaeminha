@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE203 = [
   {
-    id: "PMBA-DSO905", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a autoridade ou disciplina militar", subassunto: "Omissão de lealdade militar",
+    id: "PMBA-905", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a autoridade ou disciplina militar", subassunto: "Omissão de lealdade militar",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO905), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acerca dos crimes contra a autoridade ou disciplina militar, assinale a alternativa que apresenta corretamente a definição do crime de omissão de lealdade militar.",
     alternativas: [
@@ -38,9 +38,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO872", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a autoridade ou disciplina militar", subassunto: "Motim — incisos do art. 149",
+    id: "PMBA-872", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a autoridade ou disciplina militar", subassunto: "Motim — incisos do art. 149",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO872), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Assinale a alternativa que preencha corretamente a lacuna.\nO delito de motim pode ser praticado quando se reunirem militares ou assemelhados ______.",
     alternativas: [
@@ -64,9 +64,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO70188", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra o serviço e o dever militar", subassunto: "Embriaguez, dormir em serviço, descumprimento de missão e abandono de posto",
+    id: "PMBA-70188", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra o serviço e o dever militar", subassunto: "Embriaguez, dormir em serviço, descumprimento de missão e abandono de posto",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO70188), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com o que estabelece o Código Penal Militar,",
     alternativas: [
@@ -90,9 +90,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO65532", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a Administração Militar", subassunto: "Peculato-furto",
+    id: "PMBA-65532", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a Administração Militar", subassunto: "Peculato-furto",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO65532), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que se refere ao crime de peculato-furto, como previsto no Código Penal Militar, assinale a alternativa correta.",
     alternativas: [
@@ -116,9 +116,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO37092", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra o serviço e o dever militar", subassunto: "Insubmissão e crimes vizinhos",
+    id: "PMBA-37092", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra o serviço e o dever militar", subassunto: "Insubmissão e crimes vizinhos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO37092), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Assinale a alternativa que apresenta conduta e o crime correspondente.",
     alternativas: [
@@ -142,9 +142,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO35847", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra o serviço e o dever militar", subassunto: "Abandono de posto — tipo",
+    id: "PMBA-35847", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra o serviço e o dever militar", subassunto: "Abandono de posto — tipo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO35847), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta sobre a conduta que consiste no crime de abandono de posto.",
     alternativas: [
@@ -168,9 +168,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO1080", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra o serviço e o dever militar", subassunto: "Crime militar que admite forma culposa",
+    id: "PMBA-1080", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra o serviço e o dever militar", subassunto: "Crime militar que admite forma culposa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1080), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Dentre os crimes militares abaixo enunciados, assinale aquele que admite conduta culposa:",
     alternativas: [
@@ -193,9 +193,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO10382", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a Administração Militar", subassunto: "Peculato culposo — viatura furtada",
+    id: "PMBA-10382", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a Administração Militar", subassunto: "Peculato culposo — viatura furtada",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10382), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Ronaldo, soldado da polícia militar, em patrulhamento pelas ruas de determinado município do Estado da Bahia, decidiu, durante o seu horário de trabalho, estacionar a viatura que conduzia, em via pública, para fazer um lanche em um estabelecimento comercial no centro da cidade, deixando as chaves no interior do veículo. Distraído, não percebeu que um indivíduo não identificado, aproveitando-se da situação, ingressou no interior da viatura e a subtraiu do local. Diante dos fatos hipotéticos acima mencionados, Ronaldo praticou, em tese, o crime de",
     alternativas: [
@@ -219,9 +219,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO10381", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a Administração Militar", subassunto: "Desacato a superior, desacato a militar e desobediência",
+    id: "PMBA-10381", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a Administração Militar", subassunto: "Desacato a superior, desacato a militar e desobediência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10381), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Analise as assertivas abaixo:\nI. A pena de desacato a superior é agravada, se o superior é oficial general ou comandante da unidade a que pertence o agente .\nII. As penas previstas em abstrato para os crimes de desacato a superior e desacato a militar são idênticas.\nIII. Haverá o crime de desobediência mesmo que a ordem da autoridade militar seja ilegal.\nDe acordo com o que estabelece o Código Penal Militar, está correto o que se afirma APENAS em",
     alternativas: [
@@ -245,9 +245,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO10380", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a Administração Militar", subassunto: "Prevaricação por sentimento pessoal",
+    id: "PMBA-10380", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a Administração Militar", subassunto: "Prevaricação por sentimento pessoal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10380), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Emerson, policial militar, presenciou dois colegas da corporação, também militares, embriagados, deixando, em razão do sentimento de amizade que nutria por eles, de comunicar tal fato ao seu superior. Agindo dessa forma, Emerson, em tese, praticou",
     alternativas: [
@@ -271,9 +271,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO10378", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a autoridade ou disciplina militar", subassunto: "Resistência mediante ameaça ou violência",
+    id: "PMBA-10378", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a autoridade ou disciplina militar", subassunto: "Resistência mediante ameaça ou violência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10378), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Opor-se à execução de ato legal, mediante ameaça ou violência ao executor, ou a quem esteja prestando auxílio, configura, nos termos do que dispõe o Código Penal Militar, o crime de",
     alternativas: [
@@ -297,9 +297,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO10376", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a autoridade ou disciplina militar", subassunto: "Violência contra superior — §§ do art. 157",
+    id: "PMBA-10376", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a autoridade ou disciplina militar", subassunto: "Violência contra superior — §§ do art. 157",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10376), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "De acordo com o que estabelece o Código Penal Militar sobre o crime de violência contra superior (art. 157),",
     alternativas: [
@@ -323,9 +323,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO1031", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a autoridade ou disciplina militar", subassunto: "Omissão de lealdade — crime contra a autoridade",
+    id: "PMBA-1031", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra a autoridade ou disciplina militar", subassunto: "Omissão de lealdade — crime contra a autoridade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1031), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Assinale a alternativa que preencha corretamente a lacuna.\nConfigura crime contra a autoridade ou disciplina militar, a conduta típica de ______.",
     alternativas: [
@@ -349,9 +349,9 @@ const QUESTOES_PMBA_LOTE203 = [
     },
   },
   {
-    id: "PMBA-DSO1017", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra o serviço e o dever militar", subassunto: "Deserção — definição legal",
+    id: "PMBA-1017", disciplina: "Direito Penal Militar", assunto: "CPM — Crimes contra o serviço e o dever militar", subassunto: "Deserção — definição legal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1017), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O Código Penal Militar (Decreto-Lei nº 1.001/1969) trata dos crimes contra o serviço militar e o dever militar e, entre eles, o crime de deserção. Assinale a alternativa que apresente corretamente a definição legal do crime de deserção.",
     alternativas: [

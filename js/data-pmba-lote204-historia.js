@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE204 = [
   {
-    id: "PMBA-DSO44498", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Capitanias hereditárias",
+    id: "PMBA-44498", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Capitanias hereditárias",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO44498), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No início da colonização portuguesa no Brasil, o emprego do sistema de Capitanias Hereditárias teve como objetivo:",
     alternativas: [
@@ -39,9 +39,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15770", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Governo-geral",
+    id: "PMBA-15770", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Governo-geral",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "IBFC - 2021 — questão do acervo RadarDSO (DSO15770), gabarito conferido na plataforma",
+    origem: "IBFC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A instituição do governo-geral foi importante para o processo administrativo da colônia, era necessário um representante de respeito para ocupar o cargo de Governador-Geral. Sobre o exposto, assinale a alternativa correta.",
     alternativas: [
@@ -64,9 +64,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15954", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Jesuítas e catequese",
+    id: "PMBA-15954", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Jesuítas e catequese",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "IBFC - 2021 — questão do acervo RadarDSO (DSO15954), gabarito conferido na plataforma",
+    origem: "IBFC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Sobre o processo de colonização do Brasil, o papel da catequese foi fundamental para o sucesso português. Assinale a alternativa que corresponde a Ordem Religiosa responsável pela conversão dos gentios.",
     alternativas: [
@@ -89,9 +89,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO47956", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Jesuítas e catequese",
+    id: "PMBA-47956", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Jesuítas e catequese",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO47956), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     textoApoio: "A religião católica, controladora do tempo e do espaço, ditava as normas para a ação do homem no mundo natural. A transformação do indígena de uma “gente tão indômita e bestial” para um rebanho de ovelhas era necessária e implicava uma alteração do aborígene em relação à natureza.\nASSUNÇÃO, Paulo de. A terra dos Brasis: a natureza da América portuguesa vista pelos primeiros jesuítas (1549-1596). São Paulo: Annablume, 2000, p. 142.",
     enunciado: "Sobre a ação dos jesuítas no processo de colonização do Brasil, assinale a alternativa incorreta.",
@@ -115,9 +115,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48547", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Indígenas e trabalho",
+    id: "PMBA-48547", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Indígenas e trabalho",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "IBFC - 2021 — questão do acervo RadarDSO (DSO48547), gabarito conferido na plataforma",
+    origem: "IBFC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A migração de populações indígenas para o interior da colônia brasileira gerou uma escassez de sua mão de obra, sobre as consequências desse movimento migratório, assinale a alternativa correta.",
     alternativas: [
@@ -140,9 +140,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO47954", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Pau-brasil e relações de produção",
+    id: "PMBA-47954", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Pau-brasil e relações de produção",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO47954), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     textoApoio: "“A indispensável participação do indígena na empresa exploradora do pau-brasil fez com que se apresentasse, já de início, uma primeira amostra e como que modelo em miniatura do padrão da futura organização das relações de produção e da estrutura socioeconômica básica da sociedade brasileira\".\nPRADO JÚNIOR, Caio. História e desenvolvimento: a contribuição da historiografia para a teoria e prática do desenvolvimento brasileiro. São Paulo: Brasiliense, 1999, p. 46.",
     enunciado: "Sobre o contexto histórico a que o excerto faz referência, assinale a alternativa que apresenta o “modelo do padrão da futura organização” da estrutura socioeconômica brasileira a que Caio Prado Júnior faz referência.",
@@ -167,9 +167,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15777", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Economia açucareira",
+    id: "PMBA-15777", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Economia açucareira",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "IBFC - 2021 — questão do acervo RadarDSO (DSO15777), gabarito conferido na plataforma",
+    origem: "IBFC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O processo de colonização português no Brasil, em um segundo momento foi caracterizado pela produção rural, após um primeiro momento onde a extração foi o principal meio de exploração. A respeito desse tema, assinale a alternativa correta.",
     alternativas: [
@@ -192,9 +192,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15963", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Engenhos de açúcar",
+    id: "PMBA-15963", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Engenhos de açúcar",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO15963), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A maior parte dos engenhos aninhava-se na mata, não muito distante dos centros portuários, o que se explica pela maior fertilidade dos terrenos e pela abundância de lenha, necessárias às fornalhas famintas, alimentadas por um trabalho, que às vezes ocupava o dia e a noite, de oito a nove meses, normalmente de julho/agosto de um ano a abril/maio do ano seguinte (DELPRIORI; VENANCIO, 2010).\nA respeito dos engenhos de açúcar, leia as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) As primeiras mudas de cana de açúcar foram trazidas da ilha da Madeira para o Brasil por Martim Afonso de Souza que instalou o primeiro engenho da colônia em São Vicente.\n( ) A multiplicação dos engenhos pela costa brasileira foi bastante rápida, chegando a mais de 60 em 1570 e 200 no final do século XVI.\n( ) Coube a região Nordeste, destacadamente o litoral de Pernambuco e Bahia, o papel de principal produtora de açúcar da colônia.\n( ) O engenho, que em alguns casos chegava a ter perto de 5.000 moradores, era constituído por área extensas de florestas, fornecedoras de madeira; plantações de cana; a residência do proprietário conhecida como casa grande, a capela e a senzala.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -218,9 +218,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO44501", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Escravidão",
+    id: "PMBA-44501", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Escravidão",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO44501), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A escravidão no Brasil:",
     alternativas: [
@@ -244,9 +244,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO47959", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Quilombo dos Palmares",
+    id: "PMBA-47959", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Quilombo dos Palmares",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO47959), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     textoApoio: "Onde houve escravidão houve resistência. E de vários tipos. Mesmo sob a ameaça do chicote, o escravo negociava espaços de autonomia com os senhores ou fazia corpo mole no trabalho, quebrava ferramentas, incendiava plantações, agredia senhores e feitores, rebelava-se individual e coletivamente. (...) Houve um tipo de resistência que poderíamos caracterizar como a mais típica da escravidão – e de outras formas de trabalho forçado. Trata-se da fuga e da formação de grupos de escravos fugidos.\nREIS, João José; GOMES, Flávio dos Santos (orgs.). Liberdade por um fio: história dos quilombos no Brasil. São Paulo: Companhia das Letras, 2006, p. 9.",
     enunciado: "O Quilombo dos Palmares chegou a reunir 20 mil habitantes, o que representava 20% da população total de Pernambuco à época. Com 100 anos de resistência, este local foi o epicentro de uma aguerrida luta contra a escravidão no Brasil. Sobre esta afirmação, assinale a alternativa incorreta.",
@@ -271,9 +271,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO16456", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Guerra dos Emboabas",
+    id: "PMBA-16456", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Guerra dos Emboabas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO16456), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A descoberta do ouro em Minas Gerais pelos bandeirantes paulistas, em finais do século XVII, atraiu para a região milhares de colonos de outras províncias, além de um grande número de europeus. Julgando-se com direito exclusivo de exploração das minas, os paulistas hostilizaram os forasteiros, que apelidaram de emboabas (em tupi, amô-abá significa “estrangeiro”) (GIANPAOLO, 1997).\nA respeito da Guerra dos Emboabas, assinale a alternativa correta.",
     alternativas: [
@@ -297,9 +297,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO13523", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Mineração no século XVIII",
+    id: "PMBA-13523", disciplina: "História do Brasil", assunto: "Brasil Colônia", subassunto: "Mineração no século XVIII",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO13523), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     textoApoio: "“Foi sempre fama constante que no Brasil havia minas de ferro, ouro e prata. Mas também houve sempre bastante descuido de as descobrir e de aproveitar-se delas, ou porque contentando-se os moradores com os frutos que dá a terra abundantemente na sua superfície e com os peixes que se pescam nos rios grandes e aprazíveis, não trataram de divertir o curso natural destes para lhes examinarem o fundo, nem de abrir àquela as entranhas, como persuadiu a ambição insaciável a outras nações, ou porque o gênio de buscar índios nos matos os desviou desta diligência menos escrupulosa e mais útil”.\nANTONIL, André João. Cultura e opulência do Brasil por suas drogas e minas. São Paulo: Editora da Universidade de São Paulo, 2007, p. 213.",
     enunciado: "Sobre a mineração no Brasil, sobretudo a partir de princípios do século XVIII, assinale a alternativa incorreta.",
@@ -324,9 +324,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO47969", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Abertura dos portos (1808)",
+    id: "PMBA-47969", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Abertura dos portos (1808)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO47969), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     textoApoio: "Leia atentamente o trecho a seguir: “Conde da Ponte, do meu Conselho, Governador e Capitão-General da Capitania da Bahia, Amigo. Eu, o Príncipe-Regente, vos envio muito saudar, como àquele que amo. Atendendo à representação que fez subir à minha Real presença, sobre se achar interrompido e suspenso o comércio desta Capitania, com grave prejuízo de meus vassalos e da minha Real Fazenda, em razão das críticas e públicas circunstâncias da Europa...” (Abertura dos Portos às Nações Amigas, 1808).",
     enunciado: "Para muitos dos pesquisadores da História do Brasil, nesse momento inicia-se a independência do Brasil, assinale a alternativa correta a este respeito:",
@@ -351,9 +351,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO47973", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Período joanino e República",
+    id: "PMBA-47973", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Período joanino e República",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO47973), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A vinda da família real ao Brasil, em 1808, trouxe grandes transformações à então colônia. Da mesma forma, no fim desse mesmo século, em 1889, a queda da Monarquia e a proclamação da República, transformaram o Brasil de então. Sobre essas mudanças, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) A vinda da família e a corte real em 1808 necessitou melhorias na colônia Brasil para melhor recebê-los. Com isso, foram construídos diversos edifícios públicos, ruas e estradas foram abertas; fundou-se o Banco do Brasil e também se criou o Jardim Botânico, a Academia Real da Marinha, a Imprensa Régia e a Biblioteca Real.\n( ) A presença da corte real no Brasil incentivou o desenvolvimento de várias cidades costeiras, estimulou o comércio e promoveu a abertura dos portos às nações amigas.\n( ) Uma vez que a corte real se instalou no Brasil, sua influência direta na colônia acabou atrasando em vários anos o seu processo de independência.\n( ) A proclamação da República trouxe uma nova forma de governo, com a separação entre Estado e Igreja e a adoção do Federalismo, ou seja, as antigas províncias se tornaram Estados, com mais autonomia.\n( ) A queda da monarquia se deu por ação das classes agrárias dominantes insatisfeitas no País, sem qualquer intervenção das forças armadas e comerciantes urbanos.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -377,9 +377,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48473", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Constituição de 1824",
+    id: "PMBA-48473", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Constituição de 1824",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "IBFC - 2012 — questão do acervo RadarDSO (DSO48473), gabarito conferido na plataforma",
+    origem: "IBFC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "(...) Não restava, pois, mais que uma de duas resoluções a tomar: ou proclamar de todo a independência, para ser herói, ou submeter-se (...) a cumprir e fazer cumprir os novos decretos das Côrtes (...) Não era mais possível contemporizar. E, inspirado pelo gênio da Glória (...) não tardou nem mais um instante: e passou a lançar, dessa mesma província (...) o brado resoluto de \"independência ou morte\".\nCom esta resolução, acabava de salvar o Brasil, propondo-se a formar todo ele unido uma só nação americana.\nVARNHAGEN, História da Independência do Brasil. Rio de Janeiro: Imprensa Nacional, 1917.",
     enunciado: "A Independência do Brasil, a partir da visão do historiador oficial do Império Francisco Adolfo Varnhagen, apresenta uma imagem gloriosa da atuação de D. Pedro I, no entanto os problemas com vários setores do novo País aconteceram durante a elaboração da Carta Magna. Sobre a atuação de D. Pedro I na construção da Constituição de 1824 é correto afirmar que:",
@@ -403,9 +403,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO37510", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Cabanagem",
+    id: "PMBA-37510", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Cabanagem",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO37510), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Como parte do contexto imediato que causou a revolta conhecida como Cabanagem, que atingiu a região Amazônica do Império do Brasil no século XIX, pode-se citar:",
     alternativas: [
@@ -429,9 +429,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO49365", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Guerra do Paraguai",
+    id: "PMBA-49365", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Guerra do Paraguai",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO49365), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Durante o segundo Reinado do Império brasileiro, ocorreu um fato que interferiria de várias formas na sociedade da época, não só no Brasil, mas em toda a América Latina. Vale dizer que tal acontecimento influiu na conscientização acerca da escravidão (enquanto um problema social), no fortalecimento do exercito brasileiro e na economia do Império. A região Centro-Oeste, por exemplo, se aproximou da capital e expandiu a economia local, além de mudanças demográficas que ali ocorreram. Diante destas informações, assinale a alternativa que apresenta qual evento seria esse:",
     alternativas: [
@@ -455,9 +455,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO13525", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Lei de Terras (1850)",
+    id: "PMBA-13525", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Lei de Terras (1850)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO13525), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A respeito da Lei de Terras, promulgada no Brasil em 1850, analise as afirmativas abaixo.\nI. A supracitada lei proibia a aquisição de terras por outro meio que não a compra e, por conseguinte, intencionava extinguir o regime de posse.\nII. Tratou-se também de um mecanismo de elevação dos preços das terras, dificultando sua aquisição.\nIII. As determinações da lei que dificultavam o acesso à terra por meio da posse ou da compra a baixo preço estavam em harmonia com o objetivo imediato da classe latifundiária.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -481,9 +481,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48492", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Abolição",
+    id: "PMBA-48492", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Abolição",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "IBFC - 2012 — questão do acervo RadarDSO (DSO48492), gabarito conferido na plataforma",
+    origem: "IBFC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "Leitor, se não tens desprezo\nDe vir descer às senzalas,\nTrocar tapetes e salas\nPor um alcouce cruel,\nVem comigo, mas... cuidado...\nQue o teu vestido bordado\nNão fique no chão manchado,\nNo chão do imundo bordel.",
     enunciado: "Este é um trecho do poema “tragédia no lar” do poeta romântico Castro Alves. Conhecido como poeta dos escravos. Castro Alves se destacou por combater a escravidão no Brasil inspirando muitos abolicionistas. Sobre a Abolição no século XIX é possível afirmar que:",
@@ -507,9 +507,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15068", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Pensamento antiescravista",
+    id: "PMBA-15068", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Pensamento antiescravista",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO15068), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "“Incompatibilidade da escravidão com a moral cristã, caráter antieconômico e aviltamento do trabalho servil, desagregação da sociedade, insegurança do Estado, o paradoxo representado por “um sistema social tão contrário aos interesses de toda a ordem de um povo moderno” [...] Todos esses argumentos já estavam contidos no pensamento antiescravista da primeira metade do século XIX”.\nSobre o pensamento antiescravista brasileiro do século XIX, assinale a alternativa incorreta.",
     alternativas: [
@@ -533,9 +533,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48263", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Proclamação da República",
+    id: "PMBA-48263", disciplina: "História do Brasil", assunto: "Período joanino, Independência e Império", subassunto: "Proclamação da República",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO48263), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Leia o trecho a seguir:\n“Tratava-se da primeira grande mudança de regime político após a independência. Mais ainda: tratava-se da implantação de um sistema de governo que se propunha, exatamente, trazer o povo para o proscênio da atividade pública.”\n(Carvalho, José Murilo. “Os bestializados”.p.11)\nDe acordo com o autor, e seus conhecimentos sobre o assunto, assinale a alternativa que contenha a afirmação correta sobre a proclamação da República em 1889:",
     alternativas: [
@@ -559,9 +559,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO39201", disciplina: "História do Brasil", assunto: "História da Bahia — revoltas e conflitos", subassunto: "Sabinada",
+    id: "PMBA-39201", disciplina: "História do Brasil", assunto: "História da Bahia — revoltas e conflitos", subassunto: "Sabinada",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "IBFC - 2014 — questão do acervo RadarDSO (DSO39201), gabarito conferido na plataforma",
+    origem: "IBFC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta sobre o nome da revolta feita por militares e integrantes da classe média e rica da Bahia que pretendia implementar uma república. Em 7 de novembro de 1837, os revoltosos tomaram o poder em Salvador e decretaram a República Bahiense. Cercados pelo exército governista, o movimento resistiu até meados de março de 1838. A repressão foi violenta e milhares foram mortos ou feitos prisioneiros.",
     alternativas: [
@@ -584,9 +584,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO37518", disciplina: "História do Brasil", assunto: "História da Bahia — revoltas e conflitos", subassunto: "Sabinada",
+    id: "PMBA-37518", disciplina: "História do Brasil", assunto: "História da Bahia — revoltas e conflitos", subassunto: "Sabinada",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO37518), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Sabinada foi uma revolta que eclodiu em Salvador e:",
     alternativas: [
@@ -610,9 +610,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO39200", disciplina: "História do Brasil", assunto: "História da Bahia — revoltas e conflitos", subassunto: "Revolta dos Malês",
+    id: "PMBA-39200", disciplina: "História do Brasil", assunto: "História da Bahia — revoltas e conflitos", subassunto: "Revolta dos Malês",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO39200), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Considere as afirmações sobre a Revolta dos Malês, ocorrida em Salvador.\nI. Essa revolta contou com ampla participação de escravizados africanos e afrodescendentes, de diferentes procedências e crenças, que se insubordinaram em função de sua condição de vida.\nII. O termo malê provém de uma palavra de origem iorubá que significa muçulmano, e os escravizados que professavam essa crença lideraram o levante.\nIII. A revolta ocorreu durante o Primeiro Reinado e foi reprimida com extrema violência pelo Imperador, sendo derrotada em cerca de 24 horas, graças a uma denúncia notificando o planejamento da insurreição.\nIV. Irmandades de negros, a Igreja católica e profissionais liberais simpáticos à abolição apoiaram essa revolta, que se valeu da estratégia de provocar alguns incêndios para distrair a atenção das forças de segurança.\nSão corretas APENAS as afirmações:",
     alternativas: [
@@ -636,9 +636,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15961", disciplina: "História do Brasil", assunto: "História da Bahia — revoltas e conflitos", subassunto: "Guerra de Canudos",
+    id: "PMBA-15961", disciplina: "História do Brasil", assunto: "História da Bahia — revoltas e conflitos", subassunto: "Guerra de Canudos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO15961), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Ao contrário de Euclides que, antes de rumar para Canudos, permaneceu o mês de agosto praticamente inteiro em Salvador (aí chegou em 7 de agosto de 1897 e só partiu para o sertão no dia 31 do mesmo mês), Manuel Benício parece ter sido enviado diretamente para o campo da batalha. Pelo menos é o que se conclui com base na carta de 4 de julho, a primeira enviada de Canudos, e publicada a 3 de agosto no Jornal do Comércio. Nela, Benício informa que já se encontrava no sertão da Bahia desde 25 de junho, no combate em Cocorobó, entre as forças da 2ª Coluna e os jagunços (AZEVEDO, 2002).\nA respeito da Guerra de Canudos, assinale a alternativa correta.",
     alternativas: [
@@ -662,9 +662,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15771", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Projetos republicanos",
+    id: "PMBA-15771", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Projetos republicanos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "IBFC - 2021 — questão do acervo RadarDSO (DSO15771), gabarito conferido na plataforma",
+    origem: "IBFC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre a passagem do Império para a República no Brasil, vários grupos políticos disputavam o poder e com interesses diferentes, cada um sustentando propostas e modelos econômicos diferentes, assinale a alternativa correta:",
     alternativas: [
@@ -687,9 +687,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO44499", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Tenentismo e Coluna Prestes",
+    id: "PMBA-44499", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Tenentismo e Coluna Prestes",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO44499), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O surgimento da Coluna Prestes se deu no contexto:",
     alternativas: [
@@ -713,9 +713,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48507", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Coronelismo",
+    id: "PMBA-48507", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Coronelismo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO48507), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre o período da República Velha no Brasil (1889-1930), assinale a alternativa incorreta no que se refere às Oligarquias e ao Coronelismo.",
     alternativas: [
@@ -739,9 +739,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48510", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "República das Oligarquias",
+    id: "PMBA-48510", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "República das Oligarquias",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO48510), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A República Velha também foi nomeada “República das Oligarquias”, porque era comandada pela aristocracia dos fazendeiros. A respeito deste período da história brasileira, assinale a alternativa incorreta.",
     alternativas: [
@@ -765,9 +765,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48506", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Ciclo do café",
+    id: "PMBA-48506", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Ciclo do café",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO48506), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "Sua importância para a história brasileira, entre o século XIX e início do XX, não se restringe ao viés econômico, alcançando também os aspectos políticos e socioculturais. Seu cultivo consolidou o sistema capitalista através da substituição de mão de obra escrava pela assalariada, estimulou e assegurou o êxito do processo de imigração, sobretudo de trabalhadores europeus que vieram para as lavouras no Brasil (MEDEIROS; RODRIGUES, 2017).",
     enunciado: "Assinale a alternativa que apresenta o ciclo econômico descrito no texto acima.",
@@ -792,9 +792,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15773", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Movimentos sociais na Primeira República",
+    id: "PMBA-15773", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Movimentos sociais na Primeira República",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "IBFC - 2021 — questão do acervo RadarDSO (DSO15773), gabarito conferido na plataforma",
+    origem: "IBFC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "O período conhecido como Primeira República no Brasil foi marcado por movimentos sociais que podem ser divididos em três grandes grupos. Assinale a alternativa que apresenta os três grandes grupos em questão:",
     alternativas: [
@@ -817,9 +817,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15992", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Tratado de Petrópolis (Acre)",
+    id: "PMBA-15992", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Tratado de Petrópolis (Acre)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO15992), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em 17 de novembro de 1903 foi assinado o Tratado de Petrópolis, no qual a Bolívia consentiu com a incorporação do Acre ao território brasileiro. Em contrapartida, o Brasil se comprometeu a indenizá-la (ANDRADE; LIMOEIRO, 2003).\nA respeito desta indenização, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) O Brasil se comprometeu a pagar uma indenização de 2 milhões de Libras Esterlinas.\n( ) O Brasil construiu a Estrada de Ferro do Norte, permitindo o acesso da Bolívia ao litoral.\n( ) A Bolívia recebeu, em troca, áreas do território do Sergipe, Pernambuco e Alagoas.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -842,9 +842,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48513", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Cangaço e banditismo social",
+    id: "PMBA-48513", disciplina: "História do Brasil", assunto: "Primeira República (1889-1930)", subassunto: "Cangaço e banditismo social",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "IBFC - 2012 — questão do acervo RadarDSO (DSO48513), gabarito conferido na plataforma",
+    origem: "IBFC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     textoApoio: "É verdade que ele (Lampião) fizera uma romaria ao famoso Messias de Juazeiro, o Padre Cícero, pedindo sua benção antes de abraçar o cangaço, e é também verdade que o santo, embora debalde o exortasse a renunciar à vida marginal, dera-lhe um documento em que o nomeava capitão, e tenentes a seus dois irmãos. Contudo, a balada de onde extraí a maior parte desse relato não menciona qualquer desagravo de ofensas (exceto no seio do próprio bando), nenhum ato de tirar dos ricos para dar aos pobres, nenhuma dispensação de justiça. Registra batalhas, ferimentos, ataques a cidades (ou contra o que passava por cidades no sertão nordestino), sequestros, assaltos a ricos, combates com os soldados, aventuras com mulheres, episódios de fome e de sede, mas nada que lembre os Robin Hoods. Pelo contrário, registra “horrores”: como Lampião assassinou um prisioneiro, embora sua mulher o tivesse resgatado, como ele massacrava trabalhadores, como torturou uma velha que o amaldiçoara (sem saber de quem se tratava) fazendo-a dançar com um pé de mandacaru até morrer, como matou sadicamente um de seus homens, que o ofendera, obrigando-o a comer um litro de sal, e incidentes semelhantes. Causar terror e ser impiedoso é um atributo mais importante para esse bandido do que ser amigo dos pobres.\nHobsbawm, Eric. Bandidos. Rio de Janeiro, Forense Universitária, 1969.",
     enunciado: "A tese do banditismo social foi bastante utilizada no Brasil para explicar o surgimento do cangaço. Para o historiador Eric Hobsbawm, Lampião não pode ser considerado um bandido social, pois:",
@@ -868,9 +868,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15769", disciplina: "História do Brasil", assunto: "Revolução de 1930 e Era Vargas", subassunto: "Revolução de 1930",
+    id: "PMBA-15769", disciplina: "História do Brasil", assunto: "Revolução de 1930 e Era Vargas", subassunto: "Revolução de 1930",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO15769), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Pode-se afirmar que entre 1930 e 1970 o poder Executivo possuía maior hegemonia no Estado brasileiro, porque dispunha das bases constitucionais, recursos financeiros, condições organizatórias e pessoal especializado para atuar. Sobre o contexto da pós-Revolução de 1930, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F) para cada uma delas.\n( ) A revolução criou condições para o desenvolvimento do Estado burguês, a partir de valores sociais e culturais e também representou, em certo sentido, a derrota do Estado oligárquico.\n( ) A política dos anos 1930 a 1945 representou interesses de grupos econômicos e políticos em reformular a dependência estrutural do sistema econômico brasileiro.\n( ) A Revolução de 1930 e a reestruturação das relações com o próprio capitalismo ocorreram simultaneamente, quando passaram a existir possibilidades de redefinição das relações do país com o capitalismo mundial.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -894,9 +894,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO44500", disciplina: "História do Brasil", assunto: "Revolução de 1930 e Era Vargas", subassunto: "Estado Novo",
+    id: "PMBA-44500", disciplina: "História do Brasil", assunto: "Revolução de 1930 e Era Vargas", subassunto: "Estado Novo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO44500), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O período conhecido como Estado Novo, durante a Era Vargas, foi marcado:",
     alternativas: [
@@ -920,9 +920,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15994", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Repressão e Doutrina de Segurança Nacional",
+    id: "PMBA-15994", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Repressão e Doutrina de Segurança Nacional",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO15994), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Leia o trecho da música abaixo.\nGente Fina É Outra Coisa Por que você diz que vai fazer e não faz Assim não dá mais E eu não posso deixar Se alguma coisa está errada eu preciso falar A verdade A verdade E eu sei que você está com medo de dar E o que vão pensar Não vá se misturar com esses meninos cabeludos Que só pensam em tocar E você escuta o papa dizendo Que gente fina é outra coisa Mas gente fina é outra coisa. (Rita Lee)\nA música foi produzida em 1973, ano que foi marcado pela Ditadura Militar no Brasil e que durou desde 1964 até 1985.\nA respeito do período militar, assinale a alternativa correta.",
     alternativas: [
@@ -945,9 +945,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48538", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Milagre econômico",
+    id: "PMBA-48538", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Milagre econômico",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "IBFC - 2026 — questão do acervo RadarDSO (DSO48538), gabarito conferido na plataforma",
+    origem: "IBFC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "No período de 1968 a 1974, o Brasil viveu um acelerado crescimento econômico, nomeado pelos militares de Milagre Econômico. Esse crescimento, ocorrido no governo do presidente Emílio Médici, foi garantido, entre outros fatores, pelos volumosos investimentos estrangeiros no setor industrial, sobretudo, na indústria de bens de consumo duráveis (CERRI, 2002).\n\nCOMPARAÇÃO DA DISTRIBUIÇÃO DA RENDA NO BRASIL – 1960-1970-1976 (participação na renda, em %)\nPopulação economicamente ativa | 1960 | 1970 | 1976\n50% mais pobres | 18 | 15 | 12\n30% seguintes | 28 | 23 | 21\n15% seguintes | 27 | 27 | 28\n5% mais ricos | 27 | 35 | 39\n(Fonte: GUIMARÃES, Alberto P., 1981.)",
     enunciado: "A respeito do Milagre Econômico e com base na tabela acima, assinale a alternativa correta.",
@@ -972,9 +972,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48537", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Modernização conservadora no campo",
+    id: "PMBA-48537", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Modernização conservadora no campo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO48537), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Uma das consequências do chamado milagre brasileiro foi a “reconcentração” de renda no período de 1960-70 (especialmente entre 1967- 72, quando o crescimento se tornou mais acentuado). Essa concentração de renda derivou da política de compressão salarial do período, que derrubou o valor do salário-mínimo e, consequentemente, o poder aquisitivo dos grupos de mais baixa renda. Durante esse período, a agricultura do país aumentou a utilização de fertilizantes e defensivos, aumentou as exportações e a dependência de crédito rural, mas não trouxe melhoras significativas nos índices de renda para a maior parte de trabalhadores e trabalhadoras do campo. Esse fenômeno já foi chamado de modernização conservadora ou modernização sem mudança. Sobre esse fenômeno, analise as afirmativas a seguir.\nI. A dificuldade do capital em transformar a agricultura do país deveu-se, dentre outros fatores, ao papel determinante que a propriedade de terra assumia por vezes como mera reserva de valor.\nII. A persistência e recriação da pequena produção, por meio de pequenas e pequenos proprietárias (os), posseiras (os), arrendatárias (os), parceiras (os), dentre outras categorias, mostrava como a mobilização das pessoas que não eram assimiladas no processo de modernização do campo tornava possível a sua manutenção econômica e social.\nIII. A exploração da mão de obra familiar no período diminuiu.\nIV. Os instrumentos de política agrícola conseguiram superar o privilégio de regiões e cultivos como a cana-de-açúcar, algodão e soja.\nAssinale a alternativa correta.",
     alternativas: [
@@ -998,9 +998,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48536", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Igreja católica e ditadura",
+    id: "PMBA-48536", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Igreja católica e ditadura",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO48536), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O Concílio Vaticano II, realizado entre 1962 e 1965, estimulou a igreja católica a buscar novas formas de relacionamento social em sua prática cotidiana, a partir de um olhar que se constituía de elementos da ciência, da cultura e das experiências concretas dos seres humanos em suas relações sociais. Sobre a influência desse posicionamento, e considerando-se o contexto histórico do Brasil à época, analise as afirmativas abaixo.\nI. A Igreja passava a refletir sobre como várias de suas ações, até então, tinham sido voltadas aos setores dominantes da sociedade.\nII. Ia se consolidando, ao menos em parte do setor católico, uma busca por formas de diálogo, sobretudo a partir dos problemas que emergiam no contexto, como a violência, a censura e a própria ditadura militar.\nIII. Enquanto um setor conservador da igreja católica via a posição do presidente João Goulart muito próxima ao discurso comunista, outro setor, mais progressista, era profundamente apoiador do movimento comunista, sobretudo exaltando os defensores da revolução proletária.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1024,9 +1024,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15990", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Abertura e governo Figueiredo",
+    id: "PMBA-15990", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Abertura e governo Figueiredo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO15990), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "De 1974 em diante, nas condições relativamente favoráveis criadas pela distensão lenta, segura e gradual, comandada pelo general Geisel, haveria um reflorescimento lento das esquerdas moderadas e democráticas na sociedade. A mudança da ditadura não fora em uma noite. Mas, triunfaria algum dia pela manhã confirmando a profecia do poeta Thiago de Melo: “Faz escuro, mas eu canto, porque amanhã vai chegar.”\nEm 1979 a manhã chegou, finalmente (REIS, 2005). Em relação ao período citado acima, atribua valores Verdadeiro (V) ou Falso (F).\n( ) Em 1979, já na administração Figueiredo, o Congresso aprovou a anistia, que, embora limitada, permitiu a reintegração à vida pública de políticos exilados e de ativistas de esquerda punidos pelo Regime Militar.\n( ) A Reforma Partidária ocorrida nesse período, fim do bipartidarismo, representou importante avanço no processo de liberalização, mas foi também uma estratégia do Governo para dividir a oposição e assim manter a transição sob controle.\n( ) Entre diversas decisões de natureza econômica, podemos citar o AI-8 que estabeleceu uma liberdade aos Estados, Distritos Federais e Municípios, com mais de 200.000 habitantes, para fazer reformas administrativas por Decreto-Lei.\n( ) O agravamento dos problemas externos deixados pelo governo de Geisel obrigou a equipe econômica de Figueiredo, seu sucessor, a mudar radicalmente a política econômica. Uma tentativa de reajuste econômico foi pela primeira vez implementada.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1049,9 +1049,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO15067", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Presidentes do regime militar",
+    id: "PMBA-15067", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Presidentes do regime militar",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO15067), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Aprovada pela Assembleia Nacional Constituinte em 22 de setembro de 1988 e promulgada em 5 de outubro de 1988, a Constituição da República Federativa do Brasil de 1988 é a lei fundamental e suprema do Brasil, servindo de parâmetro de validade a todas as demais espécies normativas, situando-se no topo do ordenamento jurídico. Ficou conhecida como “Constituição Cidadã”, por ter sido concebida no processo de redemocratização, iniciado com o encerramento da ditadura militar no Brasil (1964–1985). O último presidente do regime militar no Brasil foi:",
     alternativas: [
@@ -1075,9 +1075,9 @@ const QUESTOES_PMBA_LOTE204 = [
     },
   },
   {
-    id: "PMBA-DSO48544", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Redemocratização",
+    id: "PMBA-48544", disciplina: "História do Brasil", assunto: "Ditadura militar e redemocratização", subassunto: "Redemocratização",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "IBFC - 2012 — questão do acervo RadarDSO (DSO48544), gabarito conferido na plataforma",
+    origem: "IBFC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Durante o período da Ditadura Militar no Brasil, muitos eram os que julgavam que a população não tivesse maturidade política para decidir os destinos da nação. Apenas com muita luta que se conseguiu que um regime mais democrático fosse instalado no País, no entanto frases como: “brasileiro não sabe votar”, “político é tudo igual” são comumente ditas ainda por uma parte da população brasileira.\nSobre a difícil construção da democracia no Brasil é correto afirmar que:",
     alternativas: [

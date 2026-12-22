@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE205 = [
   {
-    id: "PMBA-DSO16299", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Clima da Bahia",
+    id: "PMBA-16299", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Clima da Bahia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO16299), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Entre as alternativas abaixo, assinale aquela que corresponde a tipos de clima que ocorrem no estado da Bahia, de forma correta.",
     alternativas: [
@@ -39,9 +39,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16290", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Biomas da Bahia",
+    id: "PMBA-16290", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Biomas da Bahia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO16290), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "“Bioma é um conjunto de vida vegetal e animal, constituído pelo agrupamento de tipos de vegetação que são próximos e que podem ser identificados em nível regional, com condições de geologia e clima semelhantes e que, historicamente, sofreram os mesmos processos de formação da paisagem, resultando em uma diversidade de flora e fauna própria” (IBGE, 2019).",
     enunciado: "No que concerne aos biomas que estão presentes no estado da Bahia, assinale a alternativa correta.",
@@ -66,9 +66,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16291", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Relevo e hidrografia da Bahia",
+    id: "PMBA-16291", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Relevo e hidrografia da Bahia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO16291), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que se refere aos aspectos físicos do estado da Bahia, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F):\n( ) O estado possui relevos com altitudes que podem variar de 0 a 630 metros, sendo que as maiores elevações estão localizadas no Recôncavo Baiano.\n( ) A Serra do Espinhaço, a Serra da Canastra, a Chapada Diamantina e a Chapada dos Veadeiros são exemplos de acidentes geográficos localizados no estado.\n( ) Grande parte do território do estado é banhado por cursos d’água pertencentes a bacia hidrográfica do rio São Francisco.\n( ) A capital do estado, Salvador, está localizada na bacia hidrográfica do rio Jequitinhonha, e Feira de Santana, na bacia do rio Paraná.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -92,9 +92,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16298", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "População urbana da Bahia",
+    id: "PMBA-16298", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "População urbana da Bahia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO16298), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Um levantamento do IBGE, divulgado em 27 de agosto de 2021, estimou a população atual da Bahia em 14.985.284 habitantes (adaptado de G1, 2021). No que se refere à população residente na Bahia por situação domiciliar e com base no Censo demográfico de 2010, assinale a alternativa correta.",
     alternativas: [
@@ -118,9 +118,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16296", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Cor ou raça na Bahia",
+    id: "PMBA-16296", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Cor ou raça na Bahia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO16296), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "“Entre 2012 e 2018, a Bahia foi o único estado em que a população que se declarava preta cresceu (+35,5%) ao mesmo tempo em que os números de pardos (-3,9%) e brancos (-6,9%) diminuíram. No país como um todo e na maior parte dos estados, as pessoas que se declaravam pretas e pardas cresceram numericamente, enquanto o total dos que se declaravam brancos diminuiu” (G1, 2019).",
     enunciado: "Assinale a alternativa correta que apresenta a cor ou raça predominantemente autodeclarada pela população do estado da Bahia, de acordo com o Censo Demográfico realizado em 2010 pelo Instituto Brasileiro de Geografia e Estatística (IBGE).",
@@ -145,9 +145,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16297", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Indicadores sociais da Bahia",
+    id: "PMBA-16297", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Indicadores sociais da Bahia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO16297), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em relação aos aspectos econômicos e sociais do estado da Bahia, assinale a alternativa correta.",
     alternativas: [
@@ -171,9 +171,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16289", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Economia da Bahia — setores",
+    id: "PMBA-16289", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Economia da Bahia — setores",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO16289), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "“De acordo com os dados divulgados pela Superintendência de Estudos Econômicos e Sociais da Bahia (SEI), o nível de atividade econômica – Produto Interno Bruto (PIB) – cresceu 4,8 % no segundo trimestre de 2022 em comparação ao mesmo período do ano anterior” (SEI, 2022).",
     enunciado: "Assinale a alternativa correspondente ao setor com maior contribuição no PIB da Bahia no período indicado, de forma correta.",
@@ -198,9 +198,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16288", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Polo Industrial de Camaçari",
+    id: "PMBA-16288", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Polo Industrial de Camaçari",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO16288), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "É o primeiro complexo petroquímico planejado do Brasil, cuja operação começou em 1978. Com a chegada da Ford, em 2001, o local mudou de nome e passou a ser denominado Polo Industrial. Atualmente funcionam mais de 90 empresas químicas, petroquímicas e de outros ramos, como de pneus, celulose solúvel, metalurgia do cobre, têxtil, fertilizantes, energia eólica, fármacos, bebidas e serviços. Em 44 anos, o maior complexo industrial integrado do Hemisfério Sul transformou a economia baiana, que antes tinha uma base econômica essencialmente agrária (adaptado de CORREIO, 2022).",
     enunciado: "Assinale a alternativa correspondente ao nome do Polo Industrial citado no texto, de forma correta.",
@@ -225,9 +225,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16287", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Mesorregiões da Bahia",
+    id: "PMBA-16287", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Mesorregiões da Bahia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO16287), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O IBGE divide geograficamente o estado da Bahia em sete Mesorregiões (SEI, 2022). Assinale a alternativa que associa a Mesorregião e um município localizado nela, respectivamente, de maneira incorreta.",
     alternativas: [
@@ -251,9 +251,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16295", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Cultura baiana — blocos afro",
+    id: "PMBA-16295", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Cultura baiana — blocos afro",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO16295), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "“São três vozes de uma gente\nQue assim solta a garganta\nQuando triste ou se contente\nBate o seu tambor e canta.\nOlodum, te amo! Ilê, te amo!\nO seu som e a sua cor\nDidá, te amo! Neguinho, te amo!\nAmor, amor.”\nDaniela Mercury/Marcelo Quintana",
     enunciado: "A canção acima homenageia entidades carnavalescas que são patrimônio da cultura baiana. Assinale a alternativa correta que indica, respectivamente, um termo que é utilizado para nomear essas entidades e qual sua representatividade.",
@@ -278,9 +278,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16280", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Pelourinho e gentrificação",
+    id: "PMBA-16280", disciplina: "Geografia do Brasil", assunto: "Geografia da Bahia", subassunto: "Pelourinho e gentrificação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO16280), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A partir da década de 1990, tem início no centro histórico do Pelourinho o processo de gentrificação que",
     alternativas: [
@@ -304,9 +304,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO14153", disciplina: "Geografia do Brasil", assunto: "Fontes de energia e problemas ambientais", subassunto: "Biomassa",
+    id: "PMBA-14153", disciplina: "Geografia do Brasil", assunto: "Fontes de energia e problemas ambientais", subassunto: "Biomassa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO14153), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     textoApoio: "Face ao crescimento acentuado do consumo de energia no Brasil nos últimos anos, torna-se cada vez mais necessária a busca por fontes alternativas de geração de energia elétrica. O conceito de desenvolvimento sustentável emerge na busca de se associar a eficiência econômica com a prudência ecológica. Dentre as fontes de energia sustentável, a biomassa, que pode ser caracterizada como qualquer matéria orgânica que possa ser transformada em energia térmica, mecânica ou elétrica, é utilizada desde os primórdios da civilização humana.\n(adaptado de SANTOS; NASCIMENTO; ALVES, 2017).",
     enunciado: "No que se refere ao uso da biomassa como fonte de energia, assinale a alternativa correta.",
@@ -331,9 +331,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16293", disciplina: "Geografia do Brasil", assunto: "Fontes de energia e problemas ambientais", subassunto: "Impactos de grandes barragens",
+    id: "PMBA-16293", disciplina: "Geografia do Brasil", assunto: "Fontes de energia e problemas ambientais", subassunto: "Impactos de grandes barragens",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO16293), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "“O homem chega, já desfaz a natureza\nTira gente, põe represa, diz que tudo vai mudar\nO São Francisco lá pra cima da Bahia\nDiz que dia menos dia vai subir bem devagar\nVai ter barragem do salto do Sobradinho\nE o povo vai-se embora com medo de se afogar\nO sertão vai virar mar, dá no coração\nO medo que algum dia o mar também vire Sertão”\nSá e Guarabyra",
     enunciado: "A canção Sobradinho, cantada por Sá e Guarabyra, protesta contra a construção da Usina Hidrelétrica de Sobradinho, que foi instalada na década de 70 no rio São Francisco, no estado da Bahia. Sobre os impactos negativos causados pela construção de grandes barragens, que afetam a sociedade e o meio ambiente, assinale a alternativa incorreta.",
@@ -358,9 +358,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO16294", disciplina: "Geografia do Brasil", assunto: "Fontes de energia e problemas ambientais", subassunto: "Vazamento de óleo no litoral (2019)",
+    id: "PMBA-16294", disciplina: "Geografia do Brasil", assunto: "Fontes de energia e problemas ambientais", subassunto: "Vazamento de óleo no litoral (2019)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO16294), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A charge acima é uma crítica ao vazamento de óleo que ocorreu no litoral nordestino e atingiu praias do estado da Bahia, no segundo semestre de 2019.\nEm relação às possíveis consequências deste vazamento para o meio ambiente, analise as afirmativas abaixo.\nI. O óleo pode causar a morte de animais marinhos, como tartarugas e peixes.\nII. O óleo pode alterar a qualidade da água, deixando-a inclusive imprópria para banho.\nIII. O óleo pode ocasionar a formação de processos erosivos em áreas de mangue, como ravinas e voçorocas.\nIV. O óleo pode reduzir as emissões de dióxido de carbono na atmosfera, contribuindo assim com o aquecimento global.\nAssinale a alternativa correta.\n\n[Nota do QuestLab: A charge citada no enunciado não aparece aqui, mas não é necessária: as afirmativas se resolvem sem ela.]",
     alternativas: [
@@ -384,9 +384,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO13964", disciplina: "Geografia do Brasil", assunto: "Urbanização e população", subassunto: "Metrópoles brasileiras",
+    id: "PMBA-13964", disciplina: "Geografia do Brasil", assunto: "Urbanização e população", subassunto: "Metrópoles brasileiras",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO13964), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     textoApoio: "“Dados sobre a situação global das metrópoles, consolidados pelo Programa das Nações Unidas para Assentamentos Urbanos (UNHabitat), revelam que, em 2020, havia 2,59 bilhões de pessoas vivendo em metrópoles, cerca de um terço da população mundial”.\n(BAPTISTA; DIAS, 2021).",
     enunciado: "No que se refere às características das metrópoles brasileiras, assinale alternativa correta.",
@@ -411,9 +411,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO13922", disciplina: "Geografia do Brasil", assunto: "Urbanização e população", subassunto: "Movimentos populacionais",
+    id: "PMBA-13922", disciplina: "Geografia do Brasil", assunto: "Urbanização e população", subassunto: "Movimentos populacionais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO13922), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "Analise as duas situações propostas.\nI. Um funcionário dos Correios mora na cidade X. Ele, porém, se desloca todos os dias para a cidade Y, município vizinho onde trabalha.\nII. Um candidato foi aprovado no concurso dos Correios e foi alocado no extremo norte da mesma cidade em que reside. Sua moradia encontra-se no extremo sul desta mesma cidade e todos os dias ele se desloca entre os dois extremos.",
     enunciado: "Assinale a alternativa que apresenta, correta e respectivamente, os movimentos migratórios descritos nas duas situações.",
@@ -437,9 +437,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO13923", disciplina: "Geografia do Brasil", assunto: "Espaço econômico e regionalização", subassunto: "Agronegócio e agricultura familiar",
+    id: "PMBA-13923", disciplina: "Geografia do Brasil", assunto: "Espaço econômico e regionalização", subassunto: "Agronegócio e agricultura familiar",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO13923), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "“A produção do (a) ______ corresponde ao conjunto de atividades envolvidas na produção agropecuária, sob o comando de grandes grupos agroindustriais e financeiros, também comercializava insumos (sementes, fertilizantes, máquinas e equipamentos) [...] No Brasil, o(a) ______ produz 70% dos alimentos consumidos pelos brasileiros”.\n(SAMPAIO; MEDEIROS, 2019, pp. 73-74)",
     enunciado: "Assinale a alternativa que preencha correta e respectivamente as lacunas.",
@@ -464,9 +464,9 @@ const QUESTOES_PMBA_LOTE205 = [
     },
   },
   {
-    id: "PMBA-DSO31177", disciplina: "Geografia do Brasil", assunto: "Espaço econômico e regionalização", subassunto: "Meio técnico-científico-informacional",
+    id: "PMBA-31177", disciplina: "Geografia do Brasil", assunto: "Espaço econômico e regionalização", subassunto: "Meio técnico-científico-informacional",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO31177), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     textoApoio: "Quanto ao meio técnico-científico-informacional, é o meio geográfico do período atual, onde os objetos mais proeminentes são elaborados a partir dos mandamentos da ciência e se servem de uma técnica informacional da qual lhes vem o alto coeficiente de intencionalidade com que servem às diversas modalidades e às diversas etapas da produção. A produção do meio técnico-científico obriga a uma reinterpretação qualitativa do investimento público, em função dos círculos de cooperação que, desse modo, se instalam em um nível superior de complexidade e em uma escala geográfica de ação bem mais ampla. O investimento público pode aumentar em uma dada região, ao mesmo tempo que os fluxos de mais-valia irão beneficiar a algumas firmas ou pessoas, que não são obrigatoriamente locais. Essa contradição entre fluxo de investimentos públicos e fluxo de mais-valia consagra a possibilidade de ver acrescida a dotação regional de capital constante, ao mesmo tempo que a sociedade local se descapitaliza. Da mesma forma, a vulnerabilidade ambiental pode aumentar com o crescimento econômico local.\nSANTOS, M. A natureza do espaço: técnica e tempo, razão e emoção. São Paulo: Edusp, 2006 (adaptado)",
     enunciado: "De acordo com o texto, o meio técnico-científico-informacional fomenta processos de regionalização",

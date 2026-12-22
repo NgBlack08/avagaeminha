@@ -1015,7 +1015,7 @@ function validar({ quieto = false } = {}) {
   const discNoBanco = new Map();
   for (const q of QUESTOES) discNoBanco.set(q.disciplina, (discNoBanco.get(q.disciplina) || 0) + 1);
 
-  const trilhas = Object.values(EDITAIS);
+  const trilhas = visoesDeCargo();
   const comPesoEmAlguma = new Set(trilhas.flatMap(e => Object.keys(e.itensPorDisciplina)));
   const semPesoNenhum = [...discNoBanco.keys()].filter(d => !comPesoEmAlguma.has(d));
   if (semPesoNenhum.length) {

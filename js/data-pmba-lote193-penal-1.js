@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE193 = [
   {
-    id: "PMBA-DSO6265", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime e contravenção",
+    id: "PMBA-6265", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime e contravenção",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO6265), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere as regras básicas aplicáveis ao Direito Penal e ao Direito Processual Penal para assinalar a alternativa correta sobre as espécies de infração penal.",
     alternativas: [
@@ -39,9 +39,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50216", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Conduta",
+    id: "PMBA-50216", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Conduta",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "FCC - 2014 — questão do acervo RadarDSO (DSO50216), gabarito conferido na plataforma",
+    origem: "FCC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Não há crime sem",
     alternativas: [
@@ -65,9 +65,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40951", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Iter criminis",
+    id: "PMBA-40951", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Iter criminis",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO40951), gabarito conferido na plataforma",
+    origem: "IBFC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Na análise do caminho percorrido para a realização do delito, a doutrina penalista construiu o conceito de iter criminis, identificando as fases que o compõem e os seus reflexos na responsabilidade penal do agente. Diante desse conceito, podemos afirmar corretamente que:",
     alternativas: [
@@ -91,9 +91,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO32979", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Coação física irresistível",
+    id: "PMBA-32979", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Coação física irresistível",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO32979), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A coação física irresistível, também denominada vis absoluta ou vis corporalis, não traz responsabilização penal ao autor direto. Isso se dá por tratar-se de ______. Assinale a alternativa que preencha corretamente a lacuna.",
     alternativas: [
@@ -116,9 +116,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40954", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Excludentes supralegais da tipicidade",
+    id: "PMBA-40954", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Excludentes supralegais da tipicidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO40954), gabarito conferido na plataforma",
+    origem: "IBFC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Levando em conta o que sustenta a teoria tripartida do conceito analítico de crime, o fato típico, a antijuridicidade e a culpabilidade são tidos como elementos componentes da figura delituosa, sem os quais este ente jurídico-penal não se aperfeiçoa. Com fundamento na referida conceituação e em seus desdobramentos no direito penal, podemos afirmar corretamente que são causas supralegais de exclusão da tipicidade:",
     alternativas: [
@@ -142,9 +142,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO60894", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo e culpa",
+    id: "PMBA-60894", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo e culpa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO60894), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A respeito do dolo e da culpa, é certo que",
     alternativas: [
@@ -168,9 +168,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50213", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo",
+    id: "PMBA-50213", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO50213), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "São elementos do crime doloso:",
     alternativas: [
@@ -194,9 +194,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40913", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Culpa",
+    id: "PMBA-40913", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Culpa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO40913), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A culpa é elemento constituidor do crime, ou seja, sua presença se faz essencial para avaliação da responsabilidade penal do agente por ato considerado ilícito. Nesse sentido, a culpa apresenta diversas nuances capazes de serem identificadas a partir do estudo minucioso dos termos contidos na legislação pátria. Sobre o tema, assinale a alternativa que não contém descrição de ato culposo relevante aos olhos do Direito Penal:",
     alternativas: [
@@ -220,9 +220,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40850", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Teorias do dolo",
+    id: "PMBA-40850", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Teorias do dolo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO40850), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O Direito Penal brasileiro admite, basicamente, duas espécies de dolo: os denominados dolos direto e dolo eventual. Assinale a alternativa correta no que diz respeito às teorias que correspondem, respectivamente, a tais espécies.",
     alternativas: [
@@ -245,9 +245,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50204", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo direto de segundo grau",
+    id: "PMBA-50204", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo direto de segundo grau",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO50204), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "O dolo direto de segundo grau",
     alternativas: [
@@ -271,9 +271,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71281", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime culposo",
+    id: "PMBA-71281", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime culposo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2006,
-    origem: "FCC - 2006 — questão do acervo RadarDSO (DSO71281), gabarito conferido na plataforma",
+    origem: "FCC - 2006 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A respeito do dolo e da culpa, é correto afirmar que",
     alternativas: [
@@ -297,9 +297,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71276", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo eventual e culpa em concurso",
+    id: "PMBA-71276", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo eventual e culpa em concurso",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2010,
-    origem: "FCC - 2010 — questão do acervo RadarDSO (DSO71276), gabarito conferido na plataforma",
+    origem: "FCC - 2010 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "José, sabendo que seu desafeto Paulo estava andando de bicicleta numa estrada estreita, instiga João, motorista do veículo em que se encontrava, a imprimir ao veículo velocidade elevada, na esperança de que Paulo venha a ser atropelado. João passa a correr em alta velocidade e atropela Paulo, mais adiante, ocasionado-lhe a morte.\nNesse caso, ambos responderão pelo crime, sendo que",
     alternativas: [
@@ -323,9 +323,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71275", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Modalidades de culpa",
+    id: "PMBA-71275", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Modalidades de culpa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO71275), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No tocante à culpa, considere:\nI. Conduta arriscada, caracterizada pela intempestividade, precipitação, insensatez ou imoderação.\nII. Falta de capacidade, despreparo ou insuficiência de conhecimentos técnicos para o exercício de arte, profissão ou ofício.\nIII. Displicência, falta de precaução, indiferença do agente, que, podendo adotar as cautelas necessárias, não o faz.\nAs situações descritas caracterizam, respectivamente, a",
     alternativas: [
@@ -349,9 +349,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71273", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime preterdoloso",
+    id: "PMBA-71273", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime preterdoloso",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO71273), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Se diante de um determinado fato delitivo, verificar-se que há dolo na conduta inicial e culpa no resultado final, pode-se dizer que se configurou crime:",
     alternativas: [
@@ -375,9 +375,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71269", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime culposo",
+    id: "PMBA-71269", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime culposo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2011,
-    origem: "FCC - 2011 — questão do acervo RadarDSO (DSO71269), gabarito conferido na plataforma",
+    origem: "FCC - 2011 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No tocante ao crime culposo, é possível assegurar que",
     alternativas: [
@@ -401,9 +401,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71266", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime qualificado pelo resultado",
+    id: "PMBA-71266", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime qualificado pelo resultado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "FCC - 2014 — questão do acervo RadarDSO (DSO71266), gabarito conferido na plataforma",
+    origem: "FCC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O Código Penal, em seu art. 19, prevê que pelo resultado que agrava especialmente a pena só responde o agente que o houver causado ao menos culposamente. NÃO se verifica a existência de crime agravado pelo resultado quando",
     alternativas: [
@@ -427,9 +427,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71258", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo e culpa",
+    id: "PMBA-71258", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Dolo e culpa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO71258), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A respeito do dolo e da culpa, é correto afirmar que",
     alternativas: [
@@ -453,9 +453,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO60893", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime culposo",
+    id: "PMBA-60893", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Crime culposo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2006,
-    origem: "FCC - 2006 — questão do acervo RadarDSO (DSO60893), gabarito conferido na plataforma",
+    origem: "FCC - 2006 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Os crimes culposos",
     alternativas: [
@@ -479,9 +479,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71272", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Culpa consciente",
+    id: "PMBA-71272", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Culpa consciente",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO71272), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Na culpa consciente, o agente",
     alternativas: [
@@ -505,9 +505,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71268", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Plano subjetivo",
+    id: "PMBA-71268", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Plano subjetivo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO71268), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Com relação ao plano subjetivo do crime,",
     alternativas: [
@@ -531,9 +531,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO71259", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Culpa imprópria",
+    id: "PMBA-71259", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Culpa imprópria",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO71259), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "O elemento subjetivo derivado por extensão ou assimilação decorrente do erro de tipo evitável nas descriminantes putativas ou do excesso nas causas de justificação amolda-se ao conceito de",
     alternativas: [
@@ -557,9 +557,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50209", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Nexo causal",
+    id: "PMBA-50209", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Nexo causal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO50209), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A respeito da relação de causalidade, é INCORRETO afirmar que",
     alternativas: [
@@ -583,9 +583,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50208", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Nexo causal",
+    id: "PMBA-50208", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Nexo causal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "FCC - 2016 — questão do acervo RadarDSO (DSO50208), gabarito conferido na plataforma",
+    origem: "FCC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O Código Penal, ao tratar da relação de causalidade do crime, considera causa a",
     alternativas: [
@@ -609,9 +609,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO20863", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Causalidade e tentativa",
+    id: "PMBA-20863", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Causalidade e tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO20863), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acerca das disposições do Código Penal sobre crime, analise as afirmativas abaixo.\nI. O resultado, de que depende a existência do crime, somente é imputável a quem lhe deu causa. Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.\nII. A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado; os fatos anteriores, entretanto, imputam-se a quem os praticou.\nIII. Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -634,9 +634,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50215", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Tipicidade",
+    id: "PMBA-50215", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Tipicidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO50215), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A tipicidade",
     alternativas: [
@@ -660,9 +660,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50214", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Exclusão da tipicidade",
+    id: "PMBA-50214", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Exclusão da tipicidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "FCC - 2014 — questão do acervo RadarDSO (DSO50214), gabarito conferido na plataforma",
+    origem: "FCC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "É causa de exclusão da tipicidade,",
     alternativas: [
@@ -686,9 +686,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50212", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Elementos do crime",
+    id: "PMBA-50212", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Elementos do crime",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO50212), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que concerne aos elementos do crime, é correto afirmar que",
     alternativas: [
@@ -712,9 +712,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50210", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Tipicidade",
+    id: "PMBA-50210", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Tipicidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "FCC - 2014 — questão do acervo RadarDSO (DSO50210), gabarito conferido na plataforma",
+    origem: "FCC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A adequação perfeita entre o fato natural, concreto, e a descrição abstrata contida na lei denomina-se",
     alternativas: [
@@ -738,9 +738,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO50207", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Omissão imprópria",
+    id: "PMBA-50207", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Omissão imprópria",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO50207), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O Código Penal estabelece que a omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. Sobre a relevância da omissão, o dever de agir incumbe a quem\nI. tenha por lei obrigação de cuidado, proteção ou vigilância.\nII. tenha assumido a responsabilidade de impedir o resultado.\nIII. criou, com seu comportamento anterior, o risco da ocorrência do resultado.\nIV. impede que o resultado se produza.\nEstá correto o que se afirma APENAS em",
     alternativas: [
@@ -764,9 +764,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63078", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-63078", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO63078), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Inclui-se, dentre outras causas excludentes da ilicitude,",
     alternativas: [
@@ -790,9 +790,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63071", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade",
+    id: "PMBA-63071", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO63071), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Considere:\nI. Não provocação voluntária do perigo.\nII. Exigibilidade de sacrifício do bem salvo.\nIII. Inexistência do dever legal de enfrentar o perigo.\nIV. Conhecimento da situação justificante.\nV. Agressão atual ou pretérita.\nSão requisitos do estado de necessidade o que se afirma APENAS em",
     alternativas: [
@@ -816,9 +816,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO45802", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade",
+    id: "PMBA-45802", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO45802), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Maria Angélica foi casada com Marcos por 2 anos. Eles tiveram um filho, atualmente com 3 meses de vida. Após inúmeras agressões físicas e psicológicas, Maria Angélica procura a Delegacia da Mulher e consegue medidas protetivas em seu favor, previstas na Lei Maria da Penha, como a da proibição de contato por parte do agressor. Marcos, ao tomar ciência do deferimento das medidas, fica extremamente revoltado e, chegando nas redondezas da casa de Maria Angélica, sente forte cheiro de fumaça e vê a casa incendiando. Sai correndo, entra na casa e salva Maria Angélica e seu filho.\nA conduta de Marcos é caracterizada como:",
     alternativas: [
@@ -842,9 +842,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO44338", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade x legítima defesa",
+    id: "PMBA-44338", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade x legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO44338), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Lucas e Rodrigo são irmãos e ambos possuem porte de arma por serem donos de uma empresa de segurança. Durante uma discussão sobre a empresa, Lucas sacou sua arma e a engatilhou para atirar em Rodrigo. Para se defender da agressão do irmão, Rodrigo também sacou sua arma, único instrumento de que dispunha para sua defesa, e efetuou um disparo na direção de Lucas, acreditando que o tiro não atingiria o funcionário da empresa que estava ao lado do seu alvo. O disparo atingiu somente o funcionário, que teve ferimento no braço. Rodrigo foi denunciado por lesão corporal dolosa contra o funcionário. Na defesa de Rodrigo seria correto alegar:",
     alternativas: [
@@ -860,7 +860,7 @@ const QUESTOES_PMBA_LOTE193 = [
       palavraCritica: "funcionário",
     },
     comentario: {
-      resolucao: "D, conforme o gabarito. Contra Lucas, Rodrigo agia em legítima defesa; o funcionário, porém, não agrediu ninguém. A banca adotou a corrente de que a lesão ao terceiro inocente, sacrificado para salvar a própria vida, se justifica pelo estado de necessidade. Há corrente que aplica o art. 73 (aberratio ictus) e mantém a legítima defesa; a FCC ficou com a primeira. Atenção: em 2009 (DSO59641) a própria FCC estendeu a legítima defesa ao terceiro atingido por erro na execução. As duas leituras existem; leia o que o enunciado pede.",
+      resolucao: "D, conforme o gabarito. Contra Lucas, Rodrigo agia em legítima defesa; o funcionário, porém, não agrediu ninguém. A banca adotou a corrente de que a lesão ao terceiro inocente, sacrificado para salvar a própria vida, se justifica pelo estado de necessidade. Há corrente que aplica o art. 73 (aberratio ictus) e mantém a legítima defesa; a FCC ficou com a primeira. Atenção: em 2009 a própria FCC estendeu a legítima defesa ao terceiro atingido por erro na execução. As duas leituras existem; leia o que o enunciado pede.",
       fundamento: "CP, arts. 24, 25 e 73.",
       macete: "Terceiro inocente atingido ao se defender: a FCC já aceitou as duas teses (estado de necessidade, ou art. 73 + legítima defesa).",
       erroComum: "Marcar legítima defesa real sem notar que a vítima é terceiro.",
@@ -868,9 +868,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41974", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-41974", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "FCC - 2019 — questão do acervo RadarDSO (DSO41974), gabarito conferido na plataforma",
+    origem: "FCC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com o ordenamento jurídico e o posicionamento dos tribunais superiores acerca das excludentes de antijuridicidade.",
     alternativas: [
@@ -894,9 +894,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41973", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-41973", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "FCC - 2019 — questão do acervo RadarDSO (DSO41973), gabarito conferido na plataforma",
+    origem: "FCC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acerca do que dispõe o Código Penal sobre as excludentes de ilicitude,",
     alternativas: [
@@ -920,9 +920,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41969", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade",
+    id: "PMBA-41969", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Estado de necessidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO41969), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se, considera-se em",
     alternativas: [
@@ -946,9 +946,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40878", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
+    id: "PMBA-40878", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "IBFC - 2026 — questão do acervo RadarDSO (DSO40878), gabarito conferido na plataforma",
+    origem: "IBFC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere as regras básicas aplicáveis ao Direito Penal e ao Direito Processual Penal para assinalar a alternativa correta sobre a legítima defesa.",
     alternativas: [
@@ -972,9 +972,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1932", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-1932", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1932), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que se refere à exclusão da ilicitude, assinale a alternativa incorreta.",
     alternativas: [
@@ -998,9 +998,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40937", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Teoria do crime",
+    id: "PMBA-40937", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Teoria do crime",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO40937), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Ainda no que se refere à Teoria do Crime, assinale a alternativa incorreta.",
     alternativas: [
@@ -1024,9 +1024,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63074", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Requisitos da legítima defesa",
+    id: "PMBA-63074", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Requisitos da legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "FCC - 2014 — questão do acervo RadarDSO (DSO63074), gabarito conferido na plataforma",
+    origem: "FCC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere:\nI. Cícerus aceitou desafio para lutar.\nII. Marcus atingiu o agressor após uma agressão finda.\nIII. Lícius reagiu a uma agressão iminente.\nPresentes os demais requisitos legais, a excludente da legítima defesa pode ser reconhecida em favor de",
     alternativas: [
@@ -1050,9 +1050,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63070", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa — atualidade",
+    id: "PMBA-63070", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa — atualidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO63070), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Jorge, delegado de polícia, sacava dinheiro em uma agência bancária, ocasião em que foi abordado por Ronaldo que, fazendo uso de uma faca, anunciou o assalto, subtraiu o valor sacado por Jorge e fugiu do local com sua motocicleta. Jorge, armado de um revólver, o perseguiu, localizando-o cerca de duas horas após os fatos, há cinco quilômetros do local, quando então efetuou dois disparos contra Ronaldo que, ferido, caiu da motocicleta e morreu no local. Nesse caso, Jorge",
     alternativas: [
@@ -1076,9 +1076,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41976", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
+    id: "PMBA-41976", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO41976), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A legítima defesa",
     alternativas: [
@@ -1102,9 +1102,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41972", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
+    id: "PMBA-41972", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO41972), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre a legítima defesa, é correto afirmar:",
     alternativas: [
@@ -1128,9 +1128,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41971", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa da honra",
+    id: "PMBA-41971", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa da honra",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO41971), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Segundo o Supremo Tribunal Federal, a legítima defesa da honra nos crimes contra a vida",
     alternativas: [
@@ -1154,9 +1154,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41970", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
+    id: "PMBA-41970", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO41970), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considera-se em legítima defesa aquele que",
     alternativas: [
@@ -1180,9 +1180,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40871", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
+    id: "PMBA-40871", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO40871), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "José e Luana tinham saído juntos para jantar e, ao final, José se ofereceu para levá-la em casa. No caminho, levou Luana para outra casa, dizendo que ia beber água. Chegando ao local, José teria agredido Luana e tentado violentá-la sexualmente. Para se defender, Luana teria conseguido derrubar José e o esganado. Ao perceber que José havia desmaiado, Luana fugiu e se apresentou na Delegacia de Polícia, onde deu depoimento no sentido de que não tinha intenção de tirar a vida de José. Nesse cenário, considerando as disposições do Código Penal, é correto afirmar que Luana não responderá por qualquer crime em razão do/da:",
     alternativas: [
@@ -1206,9 +1206,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO10354", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa — atualidade",
+    id: "PMBA-10354", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Legítima defesa — atualidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10354), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Adriano, soldado da polícia militar, sacava uma certa quantia em dinheiro no caixa eletrônico existente em uma praça do município, ocasião em que foi abordado por Flávio que, fazendo uso de um estilete, anunciou o assalto, subtraindo o valor sacado por Adriano naquele instante. Na sequência, Flávio foge do local em sua bicicleta, ocasião em que Adriano, armado de um revólver, passa a persegui-lo, localizando-o, aproximadamente, uma hora depois dos fatos, há três quilômetros do local, quando então efetua um disparo contra Adriano que, ferido, cai de sua bicicleta, vindo a falecer no local.\nDiante da situação acima descrita, Adriano",
     alternativas: [
@@ -1232,9 +1232,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO69707", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Ilicitude e imputabilidade",
+    id: "PMBA-69707", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Ilicitude e imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2006,
-    origem: "FCC - 2006 — questão do acervo RadarDSO (DSO69707), gabarito conferido na plataforma",
+    origem: "FCC - 2006 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Excluem a ilicitude e a imputabilidade, respectivamente,",
     alternativas: [
@@ -1258,9 +1258,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO69705", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Descriminante putativa",
+    id: "PMBA-69705", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Descriminante putativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO69705), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Um oficial de justiça, em cumprimento a mandado judicial, recolhe à prisão o irmão gêmeo da pessoa que deveria ser presa. Preenchidos os demais requisitos legais, poderá ser reconhecida em favor do oficial de justiça a ocorrência de",
     alternativas: [
@@ -1284,9 +1284,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO69701", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-69701", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO69701), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Não há crime quando o agente pratica o fato:\nI. Em estado de necessidade.\nII. Em estado de embriaguez culposa pelo álcool.\nIII. Em estrito cumprimento de dever legal.\nIV. No exercício regular de direito.\nV. Sob o efeito de emoção ou paixão.\nEstá correto o que se afirma APENAS em",
     alternativas: [
@@ -1310,9 +1310,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41876", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Disposições gerais",
+    id: "PMBA-41876", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Disposições gerais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO41876), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com o que estabelece o Código Penal,",
     alternativas: [
@@ -1336,9 +1336,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40875", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-40875", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO40875), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Não há de se falar em crime quando o autor pratica a conduta:",
     alternativas: [
@@ -1362,9 +1362,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63072", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Causas supralegais",
+    id: "PMBA-63072", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Causas supralegais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO63072), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Consideram-se causas supralegais de exclusão da antijuridicidade:",
     alternativas: [
@@ -1388,9 +1388,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63080", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Ilicitude",
+    id: "PMBA-63080", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2010,
-    origem: "FCC - 2010 — questão do acervo RadarDSO (DSO63080), gabarito conferido na plataforma",
+    origem: "FCC - 2010 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A licitude da conduta",
     alternativas: [
@@ -1414,9 +1414,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63079", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Abate de animal",
+    id: "PMBA-63079", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Abate de animal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "FCC - 2016 — questão do acervo RadarDSO (DSO63079), gabarito conferido na plataforma",
+    origem: "FCC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O abate de animal para proteger lavouras, ou pomares e rebanhos, da ação predatória, desde que autorizado pela autoridade competente, caracteriza",
     alternativas: [
@@ -1440,9 +1440,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63077", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-63077", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "FCC - 2016 — questão do acervo RadarDSO (DSO63077), gabarito conferido na plataforma",
+    origem: "FCC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "NÃO há crime quando o agente pratica o fato típico descrito na lei penal",
     alternativas: [
@@ -1466,9 +1466,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63075", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Ilicitude",
+    id: "PMBA-63075", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "FCC - 2014 — questão do acervo RadarDSO (DSO63075), gabarito conferido na plataforma",
+    origem: "FCC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com relação à exclusão de ilicitude é correto afirmar:",
     alternativas: [
@@ -1492,9 +1492,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40876", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
+    id: "PMBA-40876", disciplina: "Direito Penal", assunto: "Código Penal — Ilicitude", subassunto: "Excludentes de ilicitude",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO40876), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa que não contempla uma das excludentes de antijuridicidade dispostas no Código Penal Brasileiro",
     alternativas: [
@@ -1518,9 +1518,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41979", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Culpabilidade",
+    id: "PMBA-41979", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Culpabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO41979), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A culpabilidade",
     alternativas: [
@@ -1544,9 +1544,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO47689", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Critério biopsicológico",
+    id: "PMBA-47689", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Critério biopsicológico",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO47689), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em relação aos conceitos de imputabilidade e responsabilidade, analise as afirmativas abaixo.\nI. Uma das características que o agente deve apresentar para que seja responsabilizado e sofra sanção, segundo o critério biopsicológico, é o desenvolvimento mental completo com alcance da maturidade psíquica.\nII. Uma das características que o agente deve apresentar para que seja responsabilizado e sofra sanção, segundo o critério biopsicológico, é a ausência de doença ou transtorno mental.\nIII. Ao infrator considerado inimputável por apresentar transtorno mental será aplicada medida de segurança.\nAssinale a alternativa correta.",
     alternativas: [
@@ -1570,9 +1570,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40890", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Medida de segurança",
+    id: "PMBA-40890", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Medida de segurança",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO40890), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Durante a fase de instrução processual, ficou comprovado que Gustavo praticou fato típico e antijurídico previsto no art. 129, § 9º, do Código Penal (Lesão corporal em decorrência de violência doméstica). Entretanto, o laudo pericial constatou que, ao tempo da ação, Gustavo era inteiramente incapaz de entender o caráter ilícito do fato, por sofrer de transtorno mental grave e permanente. Diante disso, ao proferir a sentença, o juiz reconheceu a inimputabilidade de Gustavo, absolvendo-o, mas aplicando medida de segurança. Diante do exposto, assinale a alternativa correta.",
     alternativas: [
@@ -1595,9 +1595,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41977", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Excludentes de culpabilidade",
+    id: "PMBA-41977", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Excludentes de culpabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "FCC - 2020 — questão do acervo RadarDSO (DSO41977), gabarito conferido na plataforma",
+    origem: "FCC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com o que estabelece o Código Penal, bem como o entendimento doutrinário, é causa excludente de culpabilidade",
     alternativas: [
@@ -1621,9 +1621,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40923", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
+    id: "PMBA-40923", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO40923), gabarito conferido na plataforma",
+    origem: "IBFC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Assinale a alternativa CORRETA:",
     alternativas: [
@@ -1647,9 +1647,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40921", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Embriaguez",
+    id: "PMBA-40921", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Embriaguez",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO40921), gabarito conferido na plataforma",
+    origem: "IBFC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A embriaguez completa e fortuita é:",
     alternativas: [
@@ -1673,9 +1673,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40918", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
+    id: "PMBA-40918", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "IBFC - 2014 — questão do acervo RadarDSO (DSO40918), gabarito conferido na plataforma",
+    origem: "IBFC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa incorreta:",
     alternativas: [
@@ -1698,9 +1698,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40911", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
+    id: "PMBA-40911", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO40911), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que diz respeito à imputabilidade penal, assinale a alternativa incorreta.",
     alternativas: [
@@ -1724,9 +1724,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40891", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Menoridade e tempo do crime",
+    id: "PMBA-40891", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Menoridade e tempo do crime",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO40891), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A pessoa “A”, mentalmente sã, na data anterior ao dia de seu aniversário de 18 anos de idade, com intenção de matar, atira em seu vizinho “B” e o fere gravemente. “B” é socorrido, mas falece no hospital dois dias depois, em razão do disparo sofrido. De acordo com o Código Penal brasileiro, assinale a alternativa correta.",
     alternativas: [
@@ -1749,9 +1749,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO26041", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
+    id: "PMBA-26041", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO26041), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Sobre a imputabilidade penal,",
     alternativas: [
@@ -1775,9 +1775,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO25170", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
+    id: "PMBA-25170", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO25170), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa que apresenta o estado de ânimo que exclui a imputabilidade penal.",
     alternativas: [
@@ -1801,9 +1801,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1929", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Embriaguez preordenada",
+    id: "PMBA-1929", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Embriaguez preordenada",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO1929), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Indivíduo com a pretensão de assaltar um supermercado, no entanto falta-lhe coragem para tal, e resolve se embriagar para cometer o ato, logo em seguida é preso e conduzido à delegacia. Assinale a alternativa que apresenta a forma de embriaguez a que está submetido e sua influência na futura pena imposta a ele.",
     alternativas: [
@@ -1827,9 +1827,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1437", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Menoridade",
+    id: "PMBA-1437", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Menoridade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1437), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Relativamente à imputabilidade penal, assinale a alternativa correta.",
     alternativas: [
@@ -1852,9 +1852,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1435", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
+    id: "PMBA-1435", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1435), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com as disposições sobre culpabilidade no Código Penal, assinale a alternativa correta.",
     alternativas: [
@@ -1878,9 +1878,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1431", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Excludentes de culpabilidade",
+    id: "PMBA-1431", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Excludentes de culpabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO1431), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "São isentos de pena os agentes que detém determinadas condições especiais ou que realizam o fato tido como crime em situações extraordinárias. Sobre o tema, assinale a alternativa que não contempla uma causa excludente de culpabilidade.",
     alternativas: [
@@ -1904,9 +1904,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40916", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Súmulas do STJ",
+    id: "PMBA-40916", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Súmulas do STJ",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "IBFC - 2014 — questão do acervo RadarDSO (DSO40916), gabarito conferido na plataforma",
+    origem: "IBFC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A respeito das penas, assinale a alternativa que NÃO corresponde ao entendimento sumulado pelo Superior Tribunal de Justiça:",
     alternativas: [
@@ -1930,9 +1930,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1433", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
+    id: "PMBA-1433", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Imputabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1433), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que concerne ao tema da imputabilidade penal, assinale a alternativa incorreta.",
     alternativas: [
@@ -1956,9 +1956,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63277", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Erro de tipo e de proibição",
+    id: "PMBA-63277", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Erro de tipo e de proibição",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO63277), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em matéria de erro, correto afirmar que",
     alternativas: [
@@ -1982,9 +1982,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41982", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Espécies de erro",
+    id: "PMBA-41982", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Espécies de erro",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO41982), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No Direito Penal, o erro",
     alternativas: [
@@ -2008,9 +2008,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41992", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Erro de proibição indireto",
+    id: "PMBA-41992", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Erro de proibição indireto",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "FCC - 2019 — questão do acervo RadarDSO (DSO41992), gabarito conferido na plataforma",
+    origem: "FCC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Daniel, com 18 anos de idade, conhece Rebeca, com 13 anos de idade, em uma festa e a convida para sair. Os dois começam a namorar e, cerca de 6 meses depois, Rebeca decide perder a virgindade com Daniel. O rapaz, mesmo sabendo da idade da jovem e da proibição legal de praticar conjunção carnal ou outro ato libidinoso com menor de 14 anos, ainda que com seu consentimento, mantém relação sexual com Rebeca, acreditando que o fato de namorarem seria uma causa de justificação que tornaria a sua conduta permitida, causa essa que, na verdade, não existe. Ocorre que os pais de Rebeca, ao descobrirem sobre o relacionamento de sua filha com Daniel, comunicaram os fatos à polícia. Daniel é denunciado pelo delito de estupro de vulnerável e a defesa alega que ele agiu em erro. De acordo com a teoria limitada da culpabilidade, Daniel incorreu em erro",
     alternativas: [
@@ -2034,9 +2034,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO66059", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Inexigibilidade de conduta diversa",
+    id: "PMBA-66059", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Inexigibilidade de conduta diversa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO66059), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Há exclusão da culpabilidade em função de não se poder exigir conduta diversa do agente no caso de",
     alternativas: [
@@ -2060,9 +2060,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO44323", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Obediência hierárquica",
+    id: "PMBA-44323", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Obediência hierárquica",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO44323), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O Auditor Fiscal Jeremias, recém-empossado, recebeu ordem direta e urgente de seu superior hierárquico para alterar dados de uma certidão fiscal, inserindo informações que ele sabia serem falsas, com o objetivo de viabilizar a concessão indevida de benefício tributário a determinado contribuinte. O superior afirmou que “a determinação vinha da alta cúpula da administração” e insinuou que o descumprimento poderia trazer “consequências” para Jeremias. Jeremias, temendo represálias, adulterou o documento e o juntou regularmente aos autos do procedimento fiscal, apresentando-o como verdadeiro.\nConsiderando os elementos do enunciado, Jeremias agiu",
     alternativas: [
@@ -2086,9 +2086,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41995", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Coação moral irresistível",
+    id: "PMBA-41995", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Coação moral irresistível",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO41995), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A coação moral irresistível",
     alternativas: [
@@ -2112,9 +2112,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO1430", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Excludentes de culpabilidade",
+    id: "PMBA-1430", disciplina: "Direito Penal", assunto: "Código Penal — Culpabilidade", subassunto: "Excludentes de culpabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1430), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Apresentam-se como causas excludentes da culpabilidade:",
     alternativas: [
@@ -2138,9 +2138,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO63279", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
+    id: "PMBA-63279", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO63279), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Se o agente oferece propina a um empregado de uma sociedade de economia mista, supondo ser funcionário de empresa privada com interesse exclusivamente particular, incide em",
     alternativas: [
@@ -2164,9 +2164,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41896", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
+    id: "PMBA-41896", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO41896), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O erro de tipo, no Direito Penal,",
     alternativas: [
@@ -2190,9 +2190,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41877", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
+    id: "PMBA-41877", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO41877), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O erro sobre elementos do tipo, previsto no artigo 20 do Código Penal,",
     alternativas: [
@@ -2216,9 +2216,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41870", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
+    id: "PMBA-41870", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO41870), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "César é açougueiro e está trabalhando regulamente no freezer do açougue, quando uma pessoa, fugindo da Polícia, se esconde atrás de algumas peças de carne, sem que César tenha percebido. Ao terminar seu turno, cansado, César acaba jogando uma enorme faca em direção a um armário, momento em que a faca acaba por acertar fatalmente o fugitivo. Sobre a conduta de César, trata-se de caso de exclusão",
     alternativas: [
@@ -2242,9 +2242,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40869", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
+    id: "PMBA-40869", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO40869), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A teoria do erro detém grande importância para avaliação da responsabilidade penal de indivíduo acusado do cometimento de delito. Sobre o erro de tipo, assinale a alternativa correta:",
     alternativas: [
@@ -2268,9 +2268,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41873", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erros acidentais",
+    id: "PMBA-41873", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erros acidentais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO41873), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O erro",
     alternativas: [
@@ -2294,9 +2294,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO40851", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Teoria do crime",
+    id: "PMBA-40851", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Teoria do crime",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO40851), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Ainda no que diz respeito à teoria do crime, assinale a alternativa incorreta.",
     alternativas: [
@@ -2320,9 +2320,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO46494", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro na execução",
+    id: "PMBA-46494", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro na execução",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO46494), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Após uma discussão em um bar, Pedro decide matar Roberto. Para tanto, dirige-se até sua residência onde arma-se de um revólver. Ato contínuo, retorna ao estabelecimento e efetua um disparo em direção a Roberto. Contudo, erra o alvo, atingindo Antonio, balconista que ali trabalhava, ferindo-o levemente no ombro. Diante do caso hipotético, Pedro praticou, em tese, o(s) crime(s) de:",
     alternativas: [
@@ -2346,9 +2346,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41899", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Espécies de erro",
+    id: "PMBA-41899", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Espécies de erro",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO41899), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No Direito Penal brasileiro, o erro",
     alternativas: [
@@ -2372,9 +2372,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO60385", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Teoria do erro",
+    id: "PMBA-60385", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Teoria do erro",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO60385), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Quanto ao \"erro sobre elementos do tipo\" e \"erro sobre a ilicitude do fato\", analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F):\n( ) Não cabe a incidência de erro de tipo nos crimes omissivos espúrios, em face do dever de agir para evitar o resultado, levando-se em conta a relação de normalidade ou perigo do caso concreto.\n( ) O erro relativo à existência de uma causa de exclusão de ilicitude consiste em descriminante putativa por erro de proibição. Nesse caso, se inescusável o erro, afasta-se o dolo, subsistindo a responsabilidade por crime culposo, se previsto em lei.\n( ) Ao agente provocador que atua dolosamente deverá ser imputado, na forma dolosa, o crime cometido pelo provocado. Já o agente provocado ficará impune, desde que escusável o seu erro.\n( ) Incide sobre o ³error in persona´ a teoria da equivalência do bem jurídico atingido. Nesse caso, o agente responderá pelo crime praticado, porém, no momento da aplicação da pena, serão consideradas as condições da vítima virtual.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -2397,9 +2397,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO5130", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Descriminantes putativas",
+    id: "PMBA-5130", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Descriminantes putativas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO5130), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que diz respeito a aspectos relacionados à Teoria do Crime, assinale a alternativa incorreta.",
     alternativas: [
@@ -2423,9 +2423,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO51191", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Excludentes de culpabilidade",
+    id: "PMBA-51191", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Excludentes de culpabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO51191), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     textoApoio: "(ADAPTADA)",
     enunciado: "A respeito das causas excludentes da culpabilidade, é correto afirmar que:",
@@ -2450,9 +2450,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41998", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de proibição indireto",
+    id: "PMBA-41998", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de proibição indireto",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO41998), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Um cidadão americano residente no Estado da Califórnia, onde o uso medicinal de Cannabis é permitido, vem ao Brasil para um período de férias em Santa Catarina e traz em sua bagagem uma certa quantidade da substância, conforme sua receita médica, ele sabe que é proibido, mas acredita ser possível o uso medicinal. Ao ser revistado no aeroporto é preso pelo delito de tráfico internacional de drogas. Neste caso, considerando-se que seja possível a não imputação do crime, seria possível alegar erro de",
     alternativas: [
@@ -2476,9 +2476,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO41872", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo permissivo",
+    id: "PMBA-41872", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Erro de tipo permissivo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO41872), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "“Ao cometer o crime, o autor erra sobre uma situação fática e imagina que está protegido por uma causa excludente que, se existisse, tornaria sua ação em lícita”. A assertiva se refere a erro de",
     alternativas: [
@@ -2502,9 +2502,9 @@ const QUESTOES_PMBA_LOTE193 = [
     },
   },
   {
-    id: "PMBA-DSO36477", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Descriminantes putativas",
+    id: "PMBA-36477", disciplina: "Direito Penal", assunto: "Código Penal — Erro de tipo e descriminantes putativas", subassunto: "Descriminantes putativas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO36477), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O agente que, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima,",
     alternativas: [

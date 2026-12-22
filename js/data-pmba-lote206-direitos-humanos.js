@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE206 = [
   {
-    id: "PMBA-DSO63157", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Natureza jurídica da DUDH",
+    id: "PMBA-63157", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Natureza jurídica da DUDH",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2010,
-    origem: "FCC - 2010 — questão do acervo RadarDSO (DSO63157), gabarito conferido na plataforma",
+    origem: "FCC - 2010 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "É INCORRETO afirmar que a Declaração Universal dos Direitos do Homem (ONU)",
     alternativas: [
@@ -39,9 +39,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO63159", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Concepção contemporânea de direitos humanos",
+    id: "PMBA-63159", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Concepção contemporânea de direitos humanos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO63159), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Ao introduzir a concepção contemporânea de direitos humanos, a Declaração Universal de Direitos Humanos de 1948 afirma que",
     alternativas: [
@@ -65,9 +65,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO63153", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Características — universalidade",
+    id: "PMBA-63153", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Características — universalidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO63153), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Todos os seres humanos nascem livres e iguais em dignidade e em direitos. Dotados de razão e de consciência, devem agir uns para com os outros em espírito de fraternidade.\nO artigo 1° da Declaração Universal dos Direitos Humanos, transcrito acima, representa a seguinte característica:",
     alternativas: [
@@ -91,9 +91,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO63151", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Fundamento filosófico do art. 1º",
+    id: "PMBA-63151", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Fundamento filosófico do art. 1º",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO63151), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Todas as pessoas nascem livres e iguais em dignidade e direitos. São dotadas de razão e consciência e devem agir em relação umas às outras com espírito de fraternidade.\nTal afirmação, contida no art. 1° da Declaração Universal dos Direitos Humanos",
     alternativas: [
@@ -117,9 +117,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO63156", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Art. 1º — princípios",
+    id: "PMBA-63156", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Art. 1º — princípios",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2010,
-    origem: "FCC - 2010 — questão do acervo RadarDSO (DSO63156), gabarito conferido na plataforma",
+    origem: "FCC - 2010 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "São princípios fundamentais proclamados no artigo I da Declaração Universal dos Direitos Humanos, de 1948:",
     alternativas: [
@@ -143,9 +143,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO55514", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Art. 1º — texto",
+    id: "PMBA-55514", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Art. 1º — texto",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "IBFC - 2014 — questão do acervo RadarDSO (DSO55514), gabarito conferido na plataforma",
+    origem: "IBFC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Complete as lacunas, de acordo com a alternativa que reflete o texto da Declaração Universal dos Direitos Humanos:\n“Artigo I - Todas as pessoas nascem livres e iguais em ___________ . São dotadas de razão e ___________ e devem agir em relação umas às outras com espírito de ___________.”",
     alternativas: [
@@ -168,9 +168,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO60075", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Preâmbulo — dignidade",
+    id: "PMBA-60075", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Preâmbulo — dignidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO60075), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere as disposições da Declaração Universal dos Direitos Humanos/1948 sobre dignidade e assinale a alternativa correta.",
     alternativas: [
@@ -194,9 +194,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO64217", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Preâmbulo — cooperação",
+    id: "PMBA-64217", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Preâmbulo — cooperação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO64217), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere as disposições da Declaração Universal dos Direitos Humanos/1948 sobre cooperação e assinale a alternativa correta.",
     alternativas: [
@@ -220,9 +220,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO63154", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Preâmbulo — liberdades",
+    id: "PMBA-63154", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Preâmbulo — liberdades",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO63154), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Declaração Universal dos Direitos Humanos - DUDH, adotada e proclamada pela Resolução 217 A (III) da Assembleia Geral da ONU em 10/12/1948 e assinada pelo Brasil na mesma data, representou o repúdio direto das ideologias que tinham por princípio “o desprezo e o desrespeito pelos direitos do homem”. As liberdades consideradas “como a mais alta aspiração do homem comum”, no preâmbulo da DUDH são:",
     alternativas: [
@@ -246,9 +246,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO63147", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Preâmbulo — império da lei",
+    id: "PMBA-63147", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Preâmbulo — império da lei",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO63147), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Declaração Universal dos Direitos Humanos, em seu preâmbulo, de forma expressa,",
     alternativas: [
@@ -272,9 +272,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO55515", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Alcance e conteúdo da DUDH",
+    id: "PMBA-55515", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Alcance e conteúdo da DUDH",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO55515), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em 10 de dezembro de 1948, em Paris, a Assembleia Geral das Nações Unidas proclamou solenemente a Declaração Universal dos Direitos Humanos, documento que enumerou os direitos e liberdades fundamentais a que a Carta de São Francisco apenas havia feito referência genérica. Sobre a Declaração, assinale a alternativa incorreta.",
     alternativas: [
@@ -298,9 +298,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO62206", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Deveres para com a comunidade",
+    id: "PMBA-62206", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Deveres para com a comunidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO62206), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Declaração Universal dos Direitos Humanos, ainda que, como diz o nome, proclame direitos, também estabelece expressamente que todos os seres humanos têm deveres para com",
     alternativas: [
@@ -324,9 +324,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO60074", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Vida, personalidade e julgamento justo",
+    id: "PMBA-60074", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Vida, personalidade e julgamento justo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO60074), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Declaração Universal dos Direitos Humanos, adotada e proclamada pela Assembleia Geral das Nações Unidas (Resolução 217 A III) em 10 de dezembro 1948, destaca:\nI. Todo ser humano tem direito à vida, à liberdade e à segurança pessoal.\nII. Todo ser humano tem o direito de ser, em todos os lugares, reconhecido como pessoa perante a lei.\nIII. Todo ser humano acusado de um ato delituoso tem o direito de ser presumido culpado até que a sua inocência tenha sido provada de acordo com a lei.\nIV. Todo ser em julgamento público pode ter asseguradas todas as garantias necessárias à sua defesa dependendo do delito praticado.\nV. Todo ser humano tem direito, em plena igualdade, a uma justa e pública audiência por parte de um tribunal independente e imparcial, para decidir seus direitos e deveres ou fundamento de qualquer acusação criminal contra ele.\nAssinale a alternativa correta:",
     alternativas: [
@@ -350,9 +350,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO49655", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Tribunal independente e imparcial",
+    id: "PMBA-49655", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Tribunal independente e imparcial",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO49655), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com as disposições da Declaração Universal dos Direitos Humanos, assinale a alternativa incorreta.",
     alternativas: [
@@ -376,9 +376,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO1163", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Proibição da tortura",
+    id: "PMBA-1163", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Proibição da tortura",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1163), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assim dispõe a Declaração Universal dos Direitos Humanos, proclamada pela Resolução nº 217A (III) da Assembleia Geral das Nações Unidas, de 10 de dezembro de 1948:",
     alternativas: [
@@ -402,9 +402,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO10281", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Escravidão, tortura e asilo",
+    id: "PMBA-10281", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Escravidão, tortura e asilo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10281), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Nos termos da Declaração Universal dos Direitos Humanos, de 1948:",
     alternativas: [
@@ -428,9 +428,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO63152", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "DUDH e matéria penal",
+    id: "PMBA-63152", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "DUDH e matéria penal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO63152), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Declaração Universal dos Direitos Humanos",
     alternativas: [
@@ -454,9 +454,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO1157", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Voto e eleições",
+    id: "PMBA-1157", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Voto e eleições",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1157), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Na conformidade com a Resolução nº 217 da 3ª Assembleia Geral da ONU, de 10 de dezembro de 1948 (Declaração Universal dos Direitos Humanos), é incorreto afirmar que:",
     alternativas: [
@@ -480,9 +480,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO63160", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Vida privada, nacionalidade, religião e expressão",
+    id: "PMBA-63160", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Vida privada, nacionalidade, religião e expressão",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO63160), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Considere as seguintes assertivas:\nI. Ninguém será sujeito à interferência em sua vida privada, em sua família, em seu lar ou em sua correspondência, nem a ataque à sua honra e reputação.\nII. Ninguém será arbitrariamente privado de sua nacionalidade, mas poderá, a critério de cada Nação, ser privado do direito de mudar de nacionalidade.\nIII. Todo ser humano tem direito à liberdade de religião; este direito inclui a liberdade de manifestar essa religião ou crença, pelo ensino, pela prática, pelo culto e pela observância, em público ou em particular.\nIV. Todo ser humano tem direito à liberdade de opinião e expressão; este direito inclui a liberdade de, sem interferência, ter opiniões e de procurar, receber e transmitir informações e ideias por quaisquer meios e independentemente de fronteiras.\nDe acordo com a Declaração Universal dos Direitos Humanos está correto o que se afirma APENAS em",
     alternativas: [
@@ -506,9 +506,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO1213", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Liberdade de religião",
+    id: "PMBA-1213", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Liberdade de religião",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1213), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Assinale a alternativa em que se encontra uma asserção contrária às disposições constantes da Declaração Universal dos Direitos Humanos, proclamada pela Resolução nº 217A (III) da Assembleia Geral das Nações Unidas, de 10 de dezembro de 1948.",
     alternativas: [
@@ -532,9 +532,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO63155", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Associação, educação e férias",
+    id: "PMBA-63155", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Associação, educação e férias",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO63155), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Conforme a Declaração Universal dos Direitos Humanos da ONU,",
     alternativas: [
@@ -558,9 +558,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO53086", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Propriedade",
+    id: "PMBA-53086", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Propriedade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO53086), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Para a Declaração Universal dos Direitos Humanos, há o reconhecimento",
     alternativas: [
@@ -584,9 +584,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO49657", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Proteção da infância",
+    id: "PMBA-49657", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Proteção da infância",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO49657), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Declaração Universal dos Direitos Humanos foi adotada em 1948 no âmbito da Organização das Nações Unidas e prevê que as crianças nascidas dentro ou fora do matrimônio:",
     alternativas: [
@@ -610,9 +610,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO63150", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Educação — objetivos",
+    id: "PMBA-63150", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Educação — objetivos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO63150), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Segundo a Declaração Universal dos Direitos do Homem,",
     alternativas: [
@@ -636,9 +636,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO55516", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Educação — gratuidade e acesso",
+    id: "PMBA-55516", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Educação — gratuidade e acesso",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO55516), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A partir de 1945, com a criação das Nações Unidas, após a Segunda Guerra Mundial, normas e tratados têm conferido uma forma legal à prática dos direitos humanos para todos. A Declaração Universal dos Direitos Humanos, adotada e proclamada pela Assembleia Geral das Nações Unidas (Resolução 217 A III) em 10 de dezembro 1948, dispõem em seus artigos: “Todo ser humano tem direito à instrução. A instrução será __________, pelo menos nos graus elementares e fundamentais. A instrução elementar será obrigatória. A instrução técnico-profissional será __________ a todos, bem como a instrução superior, esta baseada no mérito.\nAssinale a alternativa que completa correta e respectivamente as lacunas.",
     alternativas: [
@@ -662,9 +662,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO1156", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Educação e igualdade",
+    id: "PMBA-1156", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Educação e igualdade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1156), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre a Resolução nº 217 da 3ª Assembleia Geral da ONU, de 10 de dezembro de 1948 (Declaração Universal dos Direitos Humanos), é incorreto afirmar que:",
     alternativas: [
@@ -688,9 +688,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO25212", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Educação — escolha dos pais",
+    id: "PMBA-25212", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Educação — escolha dos pais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO25212), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em conformidade com a Declaração Universal dos Direitos Humanos:",
     alternativas: [
@@ -714,9 +714,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO62204", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Trabalho",
+    id: "PMBA-62204", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Trabalho",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO62204), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Declaração Universal dos Direitos Humanos",
     alternativas: [
@@ -740,9 +740,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO63149", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Direito à alimentação",
+    id: "PMBA-63149", disciplina: "Direitos Humanos", assunto: "Declaração Universal dos Direitos Humanos (1948)", subassunto: "Direito à alimentação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO63149), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O direito humano à alimentação adequada está contemplado no artigo 25 da Declaração Universal dos Direitos Humanos de 1948. Para garantir a realização do direito humano à alimentação adequada, o Estado brasileiro tem a obrigação de",
     alternativas: [
@@ -766,9 +766,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO61610", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Direitos do capítulo II",
+    id: "PMBA-61610", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Direitos do capítulo II",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO61610), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Dispõe a Convenção Americana sobre Direitos Humanos que os Estados americanos signatários reconheçam que os direitos essenciais do homem não derivam do fato de ser ele nacional de determinado Estado, mas sim do fato de ter como fundamento os atributos da pessoa humana, razão por que justificam uma proteção internacional, de natureza convencional, coadjuvante ou complementar da que oferece o direito interno dos Estados americanos.\nSobre os deveres dos Estados e direitos protegidos, assinale a alternativa correta.",
     alternativas: [
@@ -792,9 +792,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO59681", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Liberdade pessoal",
+    id: "PMBA-59681", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Liberdade pessoal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO59681), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica de 1969) estabelece diversos direitos.\nAssinale a alternativa que não se refere a esses direitos.",
     alternativas: [
@@ -817,9 +817,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO59684", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Integridade pessoal",
+    id: "PMBA-59684", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Integridade pessoal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO59684), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acerca da Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica de 1969), analise as afirmativas abaixo e dê valores de Verdadeiro (V) ou Falso (F).\n( ) Toda pessoa tem o direito de que se respeite sua integridade física, psíquica e moral.\n( ) Ninguém deve ser submetido a torturas, nem a penas ou tratos cruéis, desumanos ou degradantes. Toda pessoa privada da liberdade deve ser tratada com o respeito devido à dignidade inerente ao ser humano.\n( ) A pena abrange a pessoa do infrator e seus sucessores, via de regra.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -843,9 +843,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO59677", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Integridade, liberdade e direitos políticos",
+    id: "PMBA-59677", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Integridade, liberdade e direitos políticos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO59677), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "De acordo com a Convenção Americana sobre Direitos Humanos,",
     alternativas: [
@@ -869,9 +869,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO59739", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Indenização por erro judiciário",
+    id: "PMBA-59739", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Indenização por erro judiciário",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO59739), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "De acordo com a Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica, de 1969), assinale a alternativa correta.",
     alternativas: [
@@ -895,9 +895,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO59735", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Garantias judiciais do acusado",
+    id: "PMBA-59735", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Garantias judiciais do acusado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO59735), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Segundo a Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica), toda pessoa acusada de delito tem direito a que se presuma sua inocência enquanto não se comprove legalmente sua culpa, sendo que durante o processo, toda pessoa acusada de delito possui direitos a garantias mínimas.\nSobre essas garantias mínimas asseguradas pela referida Convenção, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Direito ao acusado de ser assistido por tradutor ou intérprete, se não compreender ou não falar o idioma do juízo ou tribunal, desde que arque com os custos dessa assistência.\n( ) Comunicação prévia e pormenorizada ao acusado da acusação formulada.\n( ) Concessão ao acusado do tempo e dos meios adequados para a preparação de sua defesa.\n( ) Direito do acusado de defender-se apenas por um defensor de sua escolha e de comunicar-se, livremente e em particular, com seu defensor.\n( ) Direito irrenunciável de ser assistido por um defensor proporcionado pelo Estado, remunerado ou não, segundo a legislação interna, se o acusado não se defender por ele mesmo e nem nomear defensor dentro do prazo estabelecido pela lei.\n( ) Direito da defesa de inquirir as testemunhas presentes no tribunal e de obter o comparecimento, como testemunhas ou peritos, de outras pessoas que possam lançar luz sobre os fatos.\n( ) Direito de não ser obrigado a depor contra si mesma, nem a declarar-se culpada.\n( ) Direito de recorrer da sentença para juiz ou tribunal superior.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -920,9 +920,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO10284", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Circulação e residência",
+    id: "PMBA-10284", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Circulação e residência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10284), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Ao dispor sobre os direitos de circulação e residência, a Convenção Americana sobre Direitos Humanos (Pacto de San José da Costa Rica, de 1969) estabelece que:",
     alternativas: [
@@ -946,9 +946,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO10283", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Direitos da criança",
+    id: "PMBA-10283", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Direitos da criança",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10283), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Constituição brasileira estabelece que é dever da família, da sociedade e do Estado, em relação à criança, ao adolescente e ao jovem, colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão. Entre outras regras consagradas em tratados e convenções internacionais de que o Estado brasileiro é partícipe, referida norma constitucional guarda relação com previsão contida na Convenção Americana sobre Direitos Humanos (Pacto de San José da Costa Rica, de 1969), segundo a qual:",
     alternativas: [
@@ -972,9 +972,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO61609", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Âmbito de proteção e deveres",
+    id: "PMBA-61609", disciplina: "Direitos Humanos", assunto: "Convenção Americana — Pacto de San José (arts. 1 a 32)", subassunto: "Âmbito de proteção e deveres",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO61609), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Convenção Americana de Direitos Humanos, também chamado de Pacto de San José da Costa Rica, foi assinado em 22 de novembro de 1969 e ratificado pelo Brasil em setembro de 1992. Ela busca consolidar entre os países americanos um regime de liberdade pessoal e justiça pessoal, fundado no respeito aos direitos humanos essenciais, independentemente do país onde a pessoa resida ou tenha nascido. Assim, quanto ao seu âmbito de proteção, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Não existe nenhuma relação entre o Pacto de San Jose da Costa Rica e a Declaração Universal dos Direitos Humanos.\n( ) Sobre os deveres das pessoas, determina que toda pessoa tem deveres para com a família, a comunidade e a humanidade.\n( ) Toda pessoa tem direito a um recurso simples e rápido ou a qualquer outro recurso efetivo, perante os juízes ou tribunais competentes, que a proteja contra atos que violem seus direitos fundamentais reconhecidos pela constituição, pela lei ou pela presente Convenção, mesmo quando tal violação seja cometida por pessoas que estejam atuando no exercício de suas funções oficiais.\n( ) Algumas disposições do Pacto de San José da Costa Rica podem excluir outros direitos e garantias que são inerentes ao ser humano ou que decorrem da forma democrática representativa de governo.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -998,9 +998,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO58921", disciplina: "Direitos Humanos", assunto: "Pacto Internacional dos Direitos Econômicos, Sociais e Culturais", subassunto: "Condições de trabalho justas",
+    id: "PMBA-58921", disciplina: "Direitos Humanos", assunto: "Pacto Internacional dos Direitos Econômicos, Sociais e Culturais", subassunto: "Condições de trabalho justas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO58921), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais reconhece o direito ao gozo de condições de trabalho justas e favoráveis que assegurem, entre outros aspectos expressamente previstos,",
     alternativas: [
@@ -1024,9 +1024,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO10285", disciplina: "Direitos Humanos", assunto: "Pacto Internacional dos Direitos Econômicos, Sociais e Culturais", subassunto: "Educação e cultura",
+    id: "PMBA-10285", disciplina: "Direitos Humanos", assunto: "Pacto Internacional dos Direitos Econômicos, Sociais e Culturais", subassunto: "Educação e cultura",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10285), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Relativamente à educação e à cultura, de acordo com o Pacto Internacional dos Direitos Econômicos, Sociais e Culturais, os Estados Parte reconhecem que\nI. a educação deverá capacitar todas as pessoas a participar efetivamente de uma sociedade livre, favorecer a compreensão, a tolerância e a amizade entre todas as nações e entre todos os grupos raciais, étnicos ou religiosos.\nII. cada indivíduo tem o direito de participar da vida cultural, de desfrutar o progresso científico e suas aplicações, e de beneficiar-se da proteção dos interesses morais e materiais decorrentes de toda a produção científica, literária ou artística de que seja autor.\nIII. indivíduos e entidades têm liberdade de criar e dirigir instituições de ensino, desde que respeitados os princípios estabelecidos no Pacto e que essas instituições observem os padrões mínimos prescritos pelo Estado.\nEstá correto o que se afirma em:",
     alternativas: [
@@ -1050,9 +1050,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO24490", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Compromissos da Declaração",
+    id: "PMBA-24490", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Compromissos da Declaração",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO24490), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que se refere à Declaração de Pequim Adotada pela Quarta Conferência Mundial sobre as Mulheres: Ação para Igualdade, Desenvolvimento e Paz, analise as afirmativas abaixo:\nI. O fortalecimento e o avanço das mulheres, incluindo o direito à liberdade de pensamento, consciência, religião e crença, o que contribui para a satisfação das necessidades morais, éticas, espirituais e intelectuais de mulheres e homens, individualmente ou em comunidade, de forma a garantir-lhes a possibilidade de realizar seu pleno potencial na sociedade e organizar suas vidas de acordo com as suas próprias aspirações.\nII. O fortalecimento das mulheres e sua plena participação, em condições de igualdade, em todas as esferas sociais, incluindo a participação nos processos de decisão e acesso ao poder, são fundamentais para o alcance da igualdade, desenvolvimento e paz.\nIII. Os direitos das mulheres são direitos humanos.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1076,9 +1076,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO24488", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Compromissos da Declaração",
+    id: "PMBA-24488", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Compromissos da Declaração",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO24488), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A respeito da Declaração de Pequim, adotada pela Quarta Conferência Mundial sobre a Mulher em 1995, assinale a alternativa correta.",
     alternativas: [
@@ -1102,9 +1102,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO24495", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Compromissos — saúde e fertilidade",
+    id: "PMBA-24495", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Compromissos — saúde e fertilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO24495), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Declaração de Pequim adotada pela Quarta Conferência Mundial sobre as mulheres, reconheceu as aspirações de todas as mulheres do mundo inteiro e levaram em consideração a diversidade das mulheres, suas funções e circunstâncias. Sobre sua apresentação, assinale a alternativa incorreta.",
     alternativas: [
@@ -1128,9 +1128,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO24491", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Paz e avanço das mulheres",
+    id: "PMBA-24491", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Paz e avanço das mulheres",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO24491), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Determinada a promover os objetivos da igualdade, desenvolvimento e paz para todas as mulheres, em todos os lugares do mundo, no interesse de toda a humanidade, foi adotada pela Quarta Conferência Mundial sobre as Mulheres a Declaração de Pequim. Sobre esta, assinale a alternativa incorreta.",
     alternativas: [
@@ -1154,9 +1154,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO24492", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Violência, direito humanitário e autonomia econômica",
+    id: "PMBA-24492", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Violência, direito humanitário e autonomia econômica",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO24492), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     textoApoio: "De acordo com a ONU Mulheres, em todo o mundo, cerca de 35% das mulheres já passaram por alguma situação de violência física ou sexual. Entre as mulheres e meninas que estão em regiões de conflito ou emergência humanitária, esse índice pode chegar a 70%, de acordo com o Escritório das Nações Unidas para a Coordenação de Assuntos Humanitários. Em situações de crise, as mulheres e meninas são as que mais sofrem com abusos, exploração e violência sexual, além de serem também a maioria das vítimas de tráfico de pessoas. Nesse cenário, o empoderamento econômico tem sido uma importante ferramenta para quebrar os ciclos de violência contra mulheres e meninas, em especial as refugiadas e migrantes.\n(Disponível em: http://www.onumulheres.org.br)",
     enunciado: "A notícia acima transcrita relaciona-se a pressupostos e compromissos assumidos na Declaração de Pequim, adotada pela Quarta Conferência Mundial sobre as Mulheres, dentre os quais:\nI. Prevenir e eliminar todas as formas de violência contra mulheres e meninas.\nII. Assegurar o respeito ao Direito Internacional, incluído o Direito Humanitário, no sentido de proteger as mulheres e as meninas em particular.\nIII. Promover a independência econômica das mulheres, incluindo o emprego, e assegurar às mulheres a igualdade de acesso aos recursos econômicos, como meio de promover o avanço e o fortalecimento das mulheres e meninas, inclusive através da promoção de sua capacidade de exercer os benefícios do acesso igualitário a estes recursos.\nEstá correto o que se afirma em:",
@@ -1181,9 +1181,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO28862", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Áreas críticas de preocupação",
+    id: "PMBA-28862", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Áreas críticas de preocupação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO28862), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A Conferência de Pequim, intitulada “Ação para a Igualdade, o Desenvolvimento e a Paz”, partiu de uma avaliação dos avanços obtidos desde as conferências anteriores (Nairobi, 1985; Copenhague, 1980; e México, 1975) e de uma análise dos obstáculos a superar para que as mulheres possam exercer plenamente seus direitos e alcançar seu desenvolvimento integral como pessoas. Sobre as áreas de preocupação identificadas na Declaração de Pequim, analise as afirmativas a seguir.\nI. Peso persistente e crescimento da pobreza sobre a mulher e a ausência de mecanismos suficientes, em todos os níveis, para promover o avanço das mulheres, além do desrespeito de todos os direitos humanos das mulheres e sua promoção e proteção insuficiente, bem como a persistência da discriminação contra a menina e violação de seus direitos.\nII. Desigualdades, inadequações e acesso desigual, na educação e na formação profissional e em matéria de serviços de saúde e outros afins.\nIII. Todas as formas de violência contra a mulher, incluindo as constantes imagens estereotipadas das mulheres nos meios de comunicação e na mídia e, desigualdade de seu acesso aos mesmos e de participação neles.\nIV. Desigualdade nas estruturas e políticas econômicas em todas as atividades produtivas e no acesso aos recursos, bem como as consequências para as mulheres, principalmente, as que vivem em áreas sob ocupação estrangeira, de conflitos armados ou outros tipos de conflitos.\nV. Desigualdade entre mulheres e homens no exercício do poder e na tomada de decisões em todos os níveis, além das desigualdades de gênero na gestão dos recursos naturais e na proteção do meio ambiente.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1206,9 +1206,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO28850", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Inovações de Pequim",
+    id: "PMBA-28850", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Inovações de Pequim",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO28850), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Na apresentação à Declaração e Plataforma de Ação da IV Conferência Mundial sobre a Mulher, a Diplomata, Ministra e Diretora-geral do Departamento de Direitos Humanos e Temas Sociais do Ministério das Relações Exteriores, Maria Luiza Ribeiro Viotti, afirma que as Nações Unidas têm desempenhado papel fundamental na promoção da situação e dos direitos da mulher em todo o mundo. Sobre três inovações de cunho transformador na luta pela promoção da situação e dos direitos da mulher constante da referida Declaração, assinale a alternativa incorreta.",
     alternativas: [
@@ -1231,9 +1231,9 @@ const QUESTOES_PMBA_LOTE206 = [
     },
   },
   {
-    id: "PMBA-DSO10286", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Pequim × PIDESC",
+    id: "PMBA-10286", disciplina: "Direitos Humanos", assunto: "Declaração de Pequim (1995)", subassunto: "Pequim × PIDESC",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10286), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Considere os seguintes compromissos, extraídos de instrumentos internacionais de proteção dos direitos humanos, dos quais a República Federativa do Brasil é signatária:\nI. Encorajar os homens a participar plenamente de todas as ações orientadas à busca da igualdade.\nII. Promover um desenvolvimento sustentado centrado na pessoa, incluindo o crescimento econômico sustentado através da educação básica, educação durante toda a vida, alfabetização e capacitação e atenção primária à saúde das meninas e das mulheres.\nIII. Assegurar um salário equitativo e uma remuneração igual por um trabalho de igual valor, sem qualquer distinção; em particular, as mulheres deverão ter a garantia de condições de trabalho não inferiores às dos homens e perceber a mesma remuneração que eles por trabalho igual.\nReferidos compromissos integram:",
     alternativas: [

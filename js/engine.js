@@ -82,6 +82,38 @@ function estadoInicial() {
   };
 }
 
+/* Ids renomeados em 21/12/2026: as siglas DSO saíram do banco
+   (PMBA-DSO6402 virou PMBA-6402; PCPE-DSO60660 virou PCPE-60660). Quem já
+   respondeu essas questões guardou o histórico e a revisão espaçada pelo
+   id antigo, no aparelho e na nuvem. Esta conversão leva o que está sob o
+   id antigo para o novo ao carregar, sem apagar nada: se as duas chaves
+   existem, juntam-se as respostas e vale a revisão do id novo. */
+const RE_QID_ANTIGO = /^(PMBA|PCPE)-DSO(\d+)$/;
+function qidAtual(qid) {
+  const m = typeof qid === "string" ? RE_QID_ANTIGO.exec(qid) : null;
+  return m ? m[1] + "-" + m[2] : qid;
+}
+function migrarQidsAntigos(estado) {
+  if (!estado) return estado;
+  const respostas = estado.respostas || {};
+  for (const antigo of Object.keys(respostas)) {
+    const novo = qidAtual(antigo);
+    if (novo === antigo) continue;
+    const lista = (respostas[antigo] || []).map(r => ({ ...r, qid: novo }));
+    const atuais = respostas[novo] || [];
+    const vistos = new Set(atuais.map(r => r.data));
+    respostas[novo] = atuais.concat(lista.filter(r => !vistos.has(r.data))).sort((a, b) => a.data - b.data);
+    delete respostas[antigo];
+  }
+  const srs = estado.srs || {};
+  for (const antigo of Object.keys(srs)) {
+    const novo = qidAtual(antigo);
+    if (novo === antigo) continue;
+    if (!srs[novo]) srs[novo] = srs[antigo];
+    delete srs[antigo];
+  }
+  return estado;
+}
 /* O try/catch sozinho só cobria JSON inválido. Um JSON VÁLIDO porém
    malformado passava direto e derrubava o app no boot: `null`, `[]` ou
    `{"respostas":null,"config":null}` viravam APP_STATE, e a primeira
@@ -104,12 +136,12 @@ function loadLocalState() {
   if (!salvo || typeof salvo !== "object" || Array.isArray(salvo)) return padrao;
 
   const ehObjeto = v => v && typeof v === "object" && !Array.isArray(v);
-  return {
+  return migrarQidsAntigos({
     respostas: ehObjeto(salvo.respostas) ? salvo.respostas : padrao.respostas,
     srs: ehObjeto(salvo.srs) ? salvo.srs : padrao.srs,
     sessoes: Array.isArray(salvo.sessoes) ? salvo.sessoes : padrao.sessoes,
     config: { ...padrao.config, ...(ehObjeto(salvo.config) ? salvo.config : {}) },
-  };
+  });
 }
 /* Sem try/catch, um QuotaExceededError (storage cheio, modo privado do
    Safari, extensão que bloqueia storage) estourava para quem chamou e
@@ -787,7 +819,7 @@ async function carregarEstadoNuvem(user) {
 
   if (!falhou(rFeedback)) {
     FEEDBACK_ENVIADO.clear();
-    for (const f of (rFeedback.data || [])) FEEDBACK_ENVIADO.set(f.questao_id, { motivo: f.motivo, comentario: f.comentario, resolvido: !!f.resolvido });
+    for (const f of (rFeedback.data || [])) FEEDBACK_ENVIADO.set(qidAtual(f.questao_id), { motivo: f.motivo, comentario: f.comentario, resolvido: !!f.resolvido });
   }
 
   /* --- plano e permissões: o ponto mais sensível ---
@@ -816,6 +848,7 @@ async function carregarEstadoNuvem(user) {
   }
 
   reaplicarPendentes(user.id);
+  migrarQidsAntigos(APP_STATE);
   await sincronizarEstudo();
 
   const houveFalha = leitura.some(falhou);

@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE194 = [
   {
-    id: "PMBA-DSO66098", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Iter criminis e consumação",
+    id: "PMBA-66098", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Iter criminis e consumação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO66098), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Sobre o iter criminis é correto afirmar que",
     alternativas: [
@@ -39,9 +39,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66084", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Atos preparatórios",
+    id: "PMBA-66084", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Atos preparatórios",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO66084), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Gervásio, funcionário público, pensou em subtrair um computador da repartição pública em que trabalhava, para vender e obter recursos. No dia em que havia se programado para praticar o ato, desistiu, sem dar início à execução do delito. Nesse caso,",
     alternativas: [
@@ -65,9 +65,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66058", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Arrependimento eficaz",
+    id: "PMBA-66058", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Arrependimento eficaz",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO66058), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Sobre as disposições da parte geral do Código Penal,",
     alternativas: [
@@ -91,9 +91,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO51193", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Atos preparatórios",
+    id: "PMBA-51193", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Atos preparatórios",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO51193), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sofia, planejando aplicar um golpe, vai até o Banco X e espera, em frente aos caixas eletrônicos, por uma possível vítima. Charlote, uma senhora de 85 anos, que quase não escuta direito, chega à mesma agência bancária. Sofia a escolhe para ser sua vítima. Para tanto, aproxima-se de Charlote, enquanto ela está tentando sacar dinheiro, e começa a abordá-la com um simples “bom-dia”. Acontece que Charlote, sem entender o que estava acontecendo, só responde que não precisa de ajuda e chama o segurança, que prende Sofia em flagrante. Nesse contexto, a ação é considerada",
     alternativas: [
@@ -117,9 +117,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO41874", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Dolo na tentativa",
+    id: "PMBA-41874", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Dolo na tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO41874), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre o iter criminis é correto afirmar que",
     alternativas: [
@@ -143,9 +143,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO40942", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Espécies de tentativa",
+    id: "PMBA-40942", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Espécies de tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO40942), gabarito conferido na plataforma",
+    origem: "IBFC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com relação à tentativa, assinale a alternativa INCORRETA:",
     alternativas: [
@@ -169,9 +169,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO41871", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa",
+    id: "PMBA-41871", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO41871), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Jeferson decide praticar um crime de roubo, sozinho, em uma farmácia. Para tanto, vai até o local, rende os funcionários e, de repente, antes mesmo de se apossar de algum bem, após o alarme tocar, é surpreendido pela Polícia, momento em que sai correndo para tentar fugir, mas é alcançado e preso em flagrante. De acordo com essas informações, a defesa de Jeferson deverá pleitear o reconhecimento de",
     alternativas: [
@@ -195,9 +195,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66105", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Consumação de crime formal",
+    id: "PMBA-66105", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Consumação de crime formal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO66105), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "João, dirigindo uma motocicleta sem capacete, foi interceptado por um policial em serviço de trânsito, o qual lhe deu ordem para parar o veículo. João, no entanto, desobedecendo a ordem recebida, fugiu em alta velocidade. Cerca de uma hora depois, arrependeu-se de sua conduta e voltou ao local, submetendo-se à fiscalização. Nesse caso, em relação ao crime de desobediência, ocorreu",
     alternativas: [
@@ -221,9 +221,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66062", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Latrocínio com várias vítimas",
+    id: "PMBA-66062", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Latrocínio com várias vítimas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO66062), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Dois agentes ingressam em uma agencia bancaria, ambos portando armas de fogo, e subtraem, mediante grave ameaça, todo o dinheiro existente no caixa. Logo após, na saída do banco, ao se depararem com uma guarnição policial composta por dois policiais, para garantirem o sucesso da empreitada criminosa, efetuam disparos de arma de fogo contra estes, visando atingi-los intencionalmente, o que não ocorre por erro de pontaria, e acabam sendo presos em flagrante. Condenados por latrocínio tentado, em concurso formal improprio, as instancias ordinárias aplicaram o cúmulo material na fixação da dosimetria. Em irresignação defensiva para as Cortes Superiores, observada a jurisprudência consolidada sobre o tema no âmbito do Supremo Tribunal Federal e do Superior Tribunal de Justiça, as condenações acima explicitadas deverão ser:",
     alternativas: [
@@ -247,9 +247,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60395", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes materiais e omissivos impróprios",
+    id: "PMBA-60395", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes materiais e omissivos impróprios",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO60395), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Consumam-se com o resultado os crimes",
     alternativas: [
@@ -273,9 +273,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60392", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Momento consumativo",
+    id: "PMBA-60392", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Momento consumativo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO60392), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A consumação se dá nos crimes",
     alternativas: [
@@ -299,9 +299,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66135", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Elementos da tentativa",
+    id: "PMBA-66135", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Elementos da tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2008,
-    origem: "FCC - 2008 — questão do acervo RadarDSO (DSO66135), gabarito conferido na plataforma",
+    origem: "FCC - 2008 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre o crime tentado, considere:\nI. Na tentativa há prática de ato de execução, mas o agente não chega à consumação por circunstâncias independentes da sua vontade.\nII. Pune-se a cogitação se constituir, de per si, um fato típico.\nIII. Dentre os elementos da tentativa não se inclui o dolo.\nIV. Em regra, pune-se a tentativa com a pena do crime consumado diminuída de um terço a metade.\nV. Há tentativa imperfeita quando o agente, iniciada a prática dos atos executórios, interrompe-a, por vontade própria.\nEstá correto o que consta SOMENTE em",
     alternativas: [
@@ -325,9 +325,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66106", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa e dolo",
+    id: "PMBA-66106", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa e dolo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2008,
-    origem: "FCC - 2008 — questão do acervo RadarDSO (DSO66106), gabarito conferido na plataforma",
+    origem: "FCC - 2008 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A tentativa",
     alternativas: [
@@ -351,9 +351,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66103", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa",
+    id: "PMBA-66103", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO66103), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere:\nI. Tício resolveu matar seu desafeto. Elaborou um plano de ação, apanhou uma faca e o atacou, desferindo- lhe golpes. Este, no entanto, conseguiu desviar-se e, utilizando técnicas de defesa pessoal, dominou e desarmou o agressor.\nII. Caio resolveu matar seu desafeto. Adquiriu uma arma e efetuou diversos disparos em sua direção, errando o alvo e acabou sendo preso por policiais que acorreram ao local.\nNas situações indicadas, deve ser reconhecida a ocorrência de",
     alternativas: [
@@ -377,9 +377,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66086", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa como norma de extensão",
+    id: "PMBA-66086", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa como norma de extensão",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO66086), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Na estrutura do Direito Penal, a tentativa é instituto que diz respeito mais diretamente à ideia de",
     alternativas: [
@@ -403,9 +403,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66077", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa punível",
+    id: "PMBA-66077", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa punível",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO66077), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A respeito da tentativa, considere:\nI. o meio empregado é absolutamente ineficaz para a obtenção do resultado.\nII. o agente suspende espontaneamente a execução do delito após tê-la iniciado.\nIII. o meio empregado é relativamente inidôneo para a obtenção do resultado.\nIV. o agente suspende a execução do delito em razão da resistência oposta pela vítima.\nV. o agente, após ter esgotado os meios de que dispunha para a prática do crime, impede que o resultado se produza.\nHá crime tentado nas situações indicadas APENAS em",
     alternativas: [
@@ -429,9 +429,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66071", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Conceito de tentativa",
+    id: "PMBA-66071", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Conceito de tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO66071), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta considerando os preceitos normativos e doutrinários básicos sobre consumação e tentativa do crime.",
     alternativas: [
@@ -455,9 +455,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO51199", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Conceito de tentativa",
+    id: "PMBA-51199", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Conceito de tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO51199), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Diz-se crime tentado quando:",
     alternativas: [
@@ -481,9 +481,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO6255", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Classificações da tentativa",
+    id: "PMBA-6255", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Classificações da tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO6255), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Os itens abaixo dizem respeito à figura da tentativa em Direito Penal. Analise as afirmativas abaixo e assinale a alternativa correta.\nI. Tentativa branca é aquela que ocorre quando o agente, embora tendo empregado os meios ao seu alcance, não consegue atingir a coisa ou a pessoa.\nII. Constitui-se como sendo o único elemento constituidor da tentativa a interrupção da execução por circunstâncias alheias à vontade do agente.\nIII. Nos crimes preterdolosos não se admite a tentativa.\nIV. A pena por crimes tentados é a mesma do consumado, mas diminuída em ¼ (um quarto).\nAssinale a alternativa correta.",
     alternativas: [
@@ -507,9 +507,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66108", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Redução da pena na tentativa",
+    id: "PMBA-66108", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Redução da pena na tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2008,
-    origem: "FCC - 2008 — questão do acervo RadarDSO (DSO66108), gabarito conferido na plataforma",
+    origem: "FCC - 2008 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O critério utilizado pela jurisprudência para fixar o quantum de redução da pena pela tentativa considera, basicamente,",
     alternativas: [
@@ -533,9 +533,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66097", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Redução da pena na tentativa",
+    id: "PMBA-66097", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Redução da pena na tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "FCC - 2014 — questão do acervo RadarDSO (DSO66097), gabarito conferido na plataforma",
+    origem: "FCC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Na tentativa punível, o correspondente abatimento na pena intensifica-se segundo",
     alternativas: [
@@ -559,9 +559,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60393", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Redução da pena na tentativa",
+    id: "PMBA-60393", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Redução da pena na tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO60393), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O art. 14, § único, do Código Penal dispõe que \"salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços\". O percentual de diminuição de pena a ser considerado levará em conta",
     alternativas: [
@@ -585,9 +585,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66101", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes que não admitem tentativa",
+    id: "PMBA-66101", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes que não admitem tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO66101), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que concerne aos crimes consumado e tentado, é correto afirmar:",
     alternativas: [
@@ -611,9 +611,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66081", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes que admitem tentativa",
+    id: "PMBA-66081", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes que admitem tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2011,
-    origem: "FCC - 2011 — questão do acervo RadarDSO (DSO66081), gabarito conferido na plataforma",
+    origem: "FCC - 2011 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Admite-se a tentativa",
     alternativas: [
@@ -637,9 +637,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66075", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes que não admitem tentativa",
+    id: "PMBA-66075", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crimes que não admitem tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO66075), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em relação às fases de execução do crime, pode-se assegurar que",
     alternativas: [
@@ -663,9 +663,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66069", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa em crime formal",
+    id: "PMBA-66069", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa em crime formal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "FCC - 2020 — questão do acervo RadarDSO (DSO66069), gabarito conferido na plataforma",
+    origem: "FCC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "No tocante à tentativa, acertado afirmar que",
     alternativas: [
@@ -689,9 +689,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO45809", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa x desistência",
+    id: "PMBA-45809", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Tentativa x desistência",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO45809), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em uma mesma situação fática NÃO podem coexistir:",
     alternativas: [
@@ -715,9 +715,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO1815", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Desistência voluntária",
+    id: "PMBA-1815", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Desistência voluntária",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO1815), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que se refere à teoria do crime, assinale a alternativa incorreta.",
     alternativas: [
@@ -741,9 +741,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO41892", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Arrependimento posterior",
+    id: "PMBA-41892", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Arrependimento posterior",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "FCC - 2019 — questão do acervo RadarDSO (DSO41892), gabarito conferido na plataforma",
+    origem: "FCC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O arrependimento posterior se configura quando",
     alternativas: [
@@ -767,9 +767,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO10351", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Arrependimento posterior — coautor",
+    id: "PMBA-10351", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Arrependimento posterior — coautor",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10351), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Pedro e Paulo praticaram crime de furto em concurso de pessoas, tendo o delito chegado ao conhecimento das autoridades. Após o oferecimento da denúncia pelo Ministério Público, Pedro, sem o conhecimento de Paulo, restituiu o objeto furtado. O juiz da comarca ainda não analisou a denúncia. Diante da situação hipotética acima mencionada:",
     alternativas: [
@@ -793,9 +793,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60427", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crime impossível",
+    id: "PMBA-60427", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crime impossível",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO60427), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta considerando os preceitos normativos e doutrinários básicos sobre a figura jurídica específica que denomina a situação em que não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime.",
     alternativas: [
@@ -819,9 +819,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60426", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crime impossível x tentativa",
+    id: "PMBA-60426", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crime impossível x tentativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO60426), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O agente iniciou a execução de um delito, cuja consumação não ocorreu pela:\nI. Ineficácia relativa do meio empregado.\nII. Impropriedade absoluta do objeto.\nIII. Reação da vítima.\nIV. Ineficácia absoluta do meio empregado.\nV. Impropriedade relativa do objeto.\nHaverá tentativa punível na(s) hipótese(s) indicada(s) SOMENTE em",
     alternativas: [
@@ -845,9 +845,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO51195", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crime impossível",
+    id: "PMBA-51195", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Crime impossível",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO51195), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O crime impossível ocorre quando:",
     alternativas: [
@@ -871,9 +871,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO44336", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Falsificação grosseira",
+    id: "PMBA-44336", disciplina: "Direito Penal", assunto: "Código Penal — Consumação e tentativa", subassunto: "Falsificação grosseira",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO44336), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Ao ser abordado por policiais militares, Jasão apresentou sua carteira de identidade, sendo que os policiais verificaram a grosseira adulteração do documento, no qual havia uma fotografia de Jasão colada em cima da fotografia original do RG pertencente a outra pessoa. Ao ser questionado, já naquele momento, Jasão esclareceu que, de fato, o documento pertencia a terceira pessoa. Foi então registrada a ocorrência policial e, após a conclusão do inquérito policial e do processo, em que se constatou a desnecessidade de produção de laudo pericial, Jasão foi absolvido, por entender o Juízo tratar-se da hipótese de",
     alternativas: [
@@ -897,9 +897,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO63908", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Homicídio qualificado — agentes de segurança",
+    id: "PMBA-63908", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Homicídio qualificado — agentes de segurança",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO63908), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Não se considera o homicídio qualificado quando cometido:",
     alternativas: [
@@ -922,9 +922,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60892", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Homicídio qualificado-privilegiado",
+    id: "PMBA-60892", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Homicídio qualificado-privilegiado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO60892), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre o crime de homicídio:",
     alternativas: [
@@ -948,9 +948,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60891", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Homicídio — privilégio e qualificadoras",
+    id: "PMBA-60891", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Homicídio — privilégio e qualificadoras",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO60891), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em relação ao homicÍdio, é correto afirmar que",
     alternativas: [
@@ -974,9 +974,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO45818", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Homicídio mercenário",
+    id: "PMBA-45818", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Homicídio mercenário",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO45818), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O homicídio",
     alternativas: [
@@ -1000,9 +1000,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO45828", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Homicídio culposo no trânsito",
+    id: "PMBA-45828", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Homicídio culposo no trânsito",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO45828), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O crime de homicídio",
     alternativas: [
@@ -1026,9 +1026,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO6337", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão corporal culposa — perdão judicial",
+    id: "PMBA-6337", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão corporal culposa — perdão judicial",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO6337), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre o delito de lesão corporal previsto no Código Penal e suas alterações, assinale a alternativa correta.",
     alternativas: [
@@ -1051,9 +1051,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60675", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão gravíssima",
+    id: "PMBA-60675", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão gravíssima",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO60675), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em relação ao Art. 129 do Código Penal, as lesões descritas no §2º (enfermidade incurável), prevendo pena de de reclusão de 2 a 8 anos, são consideradas lesões de natureza:",
     alternativas: [
@@ -1077,9 +1077,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59648", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesões recíprocas",
+    id: "PMBA-59648", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesões recíprocas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "FCC - 2016 — questão do acervo RadarDSO (DSO59648), gabarito conferido na plataforma",
+    origem: "FCC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Sobre o crime de lesão corporal e sua disciplina no Código Penal e na legislação correlata, assinale a opção correta.",
     alternativas: [
@@ -1103,9 +1103,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO46500", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão grave",
+    id: "PMBA-46500", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão grave",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO46500), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Lesão corporal de natureza grave é aquela da qual resulta:",
     alternativas: [
@@ -1129,9 +1129,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO20280", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão grave",
+    id: "PMBA-20280", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão grave",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO20280), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em relação às lesões corporais tipificadas no Artigo 129 do Código Penal, assinale a alternativa correta.",
     alternativas: [
@@ -1155,9 +1155,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO20274", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão grave",
+    id: "PMBA-20274", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão grave",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO20274), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considerando um jovem de 20 anos de idade, que no decorrer de uma confraternização envolveu-se em uma briga e em consequência disso permaneceu afastado de suas atividades sociais e esportivas por 40 dias, a tipificação penal prevista do Código Penal Brasileiro para tal lesão é:",
     alternativas: [
@@ -1181,9 +1181,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO20277", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão corporal",
+    id: "PMBA-20277", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Lesão corporal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO20277), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere o seguinte caso: o Ministério Público do Estado “Y” apresenta denúncia contra João por ter privado a liberdade de sua esposa, por ter a ameaçado com palavras, por ter causado mal injusto e por ter ofendido sua integridade física. Foi realizado exame de corpo de delito comprando que João desferiu tapas no rosto da mulher, socos na barriga, chutes na face, além de jogá-la com o rosto no asfalto. A vítima sobreviveu, mas com o rosto todo lesionado. Não se sabe sobre as motivações para João ter agido assim. Assinale a alternativa que apresenta o tipo de crime pela qual João pode ser condenado.",
     alternativas: [
@@ -1207,9 +1207,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO46499", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Calúnia contra os mortos",
+    id: "PMBA-46499", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Calúnia contra os mortos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO46499), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Adriano, ciente da morte de seu grande inimigo, Roger, passou a falar para todos os moradores de sua pequena cidade que Roger era um grande bandido, pois era responsável pela receptação de todos os veículos furtados na região.\nNeste caso:",
     alternativas: [
@@ -1233,9 +1233,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO63284", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto mediante fraude eletrônica",
+    id: "PMBA-63284", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto mediante fraude eletrônica",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO63284), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Pedro praticou furto mediante fraude cometido por meio de dispositivo informático. Durante a instrução ficou provado que o crime foi praticado mediante a utilização de servidor mantido fora do território nacional. Em relação à pena a ser aplicada, o Ministério Público deverá requerer",
     alternativas: [
@@ -1259,9 +1259,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO63282", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Imunidade absoluta — ascendente",
+    id: "PMBA-63282", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Imunidade absoluta — ascendente",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO63282), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Fernando, jovem de 19 anos, aproveitando-se do fato de que seu pai, Ronaldo, com 48 anos, tirava um cochilo durante a tarde, subtraiu de sua carteira, sem que ele percebesse, a quantia de R$ 200,00 em dinheiro, para gastar no sábado à noite com seus amigos do colégio. Diante da situação hipotética apresentada,",
     alternativas: [
@@ -1285,9 +1285,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59694", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Repouso noturno no furto qualificado",
+    id: "PMBA-59694", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Repouso noturno no furto qualificado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO59694), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Camila foi denunciada pelo delito de furto qualificado por concurso de agentes e rompimento de obstáculo, praticado durante repouso noturno (artigo 155, §§ 1º e 4º, inciso II, do CP). Segundo a denúncia, no dia 14 de abril de 2024, por volta das duas horas da manhã, Camila e um segundo agente não identificado, agindo com unidade de desígnios, teriam subtraído, mediante arrombamento do portão de entrada da loja, uma escada de R$ 1.800,00, pertencente ao estabelecimento comercial. O arrombamento foi atestado por laudo pericial. Após a instrução, foi proferida sentença condenando Camila como incursa no artigo 155, §§ 1º e 4º, incisos I e IV, do Código Penal. A pena-base foi exasperada em 1/6, em razão do concurso de agentes.\nAusentes agravantes e atenuantes. Na terceira fase, a pena foi aumentada em 1/3 em razão da majorante do repouso noturno, totalizando 3 anos, 1 mês e 10 dias de reclusão, no regime inicial semiaberto. A juíza justificou a fixação do regime intermediário no fato de que a ré teria sido condenada em definitivo por delito idêntico ao ora apurado durante o curso do presente processo.\nDe acordo com jurisprudência majoritária do Superior Tribunal de Justiça, o erro da sentença deve-se ao fato de que",
     alternativas: [
@@ -1311,9 +1311,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59690", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto qualificado",
+    id: "PMBA-59690", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto qualificado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2007,
-    origem: "FCC - 2007 — questão do acervo RadarDSO (DSO59690), gabarito conferido na plataforma",
+    origem: "FCC - 2007 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considera-se furto qualificado o cometido mediante:",
     alternativas: [
@@ -1337,9 +1337,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59647", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Concurso no furto — auxílio posterior prometido",
+    id: "PMBA-59647", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Concurso no furto — auxílio posterior prometido",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "FCC - 2015 — questão do acervo RadarDSO (DSO59647), gabarito conferido na plataforma",
+    origem: "FCC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "No que concerne aos crimes contra o patrimônio,",
     alternativas: [
@@ -1363,9 +1363,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59646", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto de coisa comum",
+    id: "PMBA-59646", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto de coisa comum",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO59646), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Sobre os crimes contra o patrimônio, assinale a alternativa que apresenta a conduta que não é incriminada.",
     alternativas: [
@@ -1388,9 +1388,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59641", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Aberratio ictus na legítima defesa",
+    id: "PMBA-59641", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Aberratio ictus na legítima defesa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2009,
-    origem: "FCC - 2009 — questão do acervo RadarDSO (DSO59641), gabarito conferido na plataforma",
+    origem: "FCC - 2009 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Considere as seguintes afirmações:\nI. Presume-se a ciência da origem criminosa da coisa pelo agente, no crime de receptação dolosa própria.\nII. Saque de dinheiro por meio de cartão de crédito previamente clonado, configura os crimes de furto e estelionato.\nIII. No homicídio cometido em legítima defesa com duplo resultado em razão de aberratio ictus, a excludente de ilicitude se estende à pessoa não visada, mas, também, atingida.\nConclui-se que está correto o que se afirma SOMENTE em",
     alternativas: [
@@ -1406,7 +1406,7 @@ const QUESTOES_PMBA_LOTE194 = [
       palavraCritica: "aberratio ictus",
     },
     comentario: {
-      resolucao: "C. Só III está correta: se, em legítima defesa, o agente atinge também um terceiro por erro na execução (art. 73), a excludente se estende a ele. Atenção: em 2025 (DSO44338) a FCC preferiu o estado de necessidade para o terceiro inocente. I erra porque não se presume o dolo na receptação; II erra porque o saque com cartão clonado é furto mediante fraude, não furto e estelionato.",
+      resolucao: "C. Só III está correta: se, em legítima defesa, o agente atinge também um terceiro por erro na execução (art. 73), a excludente se estende a ele. Atenção: em 2025 a FCC preferiu o estado de necessidade para o terceiro inocente. I erra porque não se presume o dolo na receptação; II erra porque o saque com cartão clonado é furto mediante fraude, não furto e estelionato.",
       fundamento: "CP, arts. 73, 155, §4º, II, e 180.",
       macete: "Erro na execução (art. 73): responde como se tivesse atingido a vítima visada, inclusive para as excludentes.",
       erroComum: "Ver dois crimes no cartão clonado.",
@@ -1414,9 +1414,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59620", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto privilegiado",
+    id: "PMBA-59620", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto privilegiado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "FCC - 2019 — questão do acervo RadarDSO (DSO59620), gabarito conferido na plataforma",
+    origem: "FCC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que se refere aos crimes contra o patrimônio, assinale a alternativa correta.",
     alternativas: [
@@ -1440,9 +1440,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO4816", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Energia elétrica como coisa móvel",
+    id: "PMBA-4816", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Energia elétrica como coisa móvel",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO4816), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "(ADAPTADA)\nO título II, do Código Penal, trata dos crimes contra o patrimônio. Nesses termos, assinale a alternativa que está em sintonia com as prescrições contidas no Código Penal referente aos crimes de furto, dano e estelionato.",
     alternativas: [
@@ -1465,9 +1465,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO4757", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto qualificado",
+    id: "PMBA-4757", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto qualificado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO4757), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Apresenta-se como hipótese de furto qualificado aquele que é cometido:",
     alternativas: [
@@ -1490,9 +1490,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO46364", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto com abuso de confiança",
+    id: "PMBA-46364", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto com abuso de confiança",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO46364), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Leonardo encontra uma cédula de R$ 50,00 sob a poltrona da sala da casa de seu amigo Fausto, lugar que habitualmente frequenta e, sem que o dono da casa perceba, dela se apodera. Diante do caso hipotético apresentado, Leonardo pratica o crime de:",
     alternativas: [
@@ -1516,9 +1516,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO46363", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto mediante fraude x estelionato",
+    id: "PMBA-46363", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Furto mediante fraude x estelionato",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO46363), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "José aproximou-se de um turista estrangeiro e, dizendo falsamente ser funcionário da companhia de aviação, se dispôs a tomar conta da sua bagagem, enquanto o mesmo dirigia-se ao balcão de informações, aproveitando-se disso para apossar-se de alguns valores que estavam no interior da mala. Nesse caso, ficou configurado o delito de:",
     alternativas: [
@@ -1542,9 +1542,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO30753", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Explosivo no furto",
+    id: "PMBA-30753", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Explosivo no furto",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO30753), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     textoApoio: "(ADAPTADA)",
     enunciado: "Acerca dos crimes contra o patrimônio, assinale a alternativa correta.",
@@ -1568,9 +1568,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO63286", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Cooperação dolosamente distinta",
+    id: "PMBA-63286", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Cooperação dolosamente distinta",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO63286), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "João e Mário se ajustaram previamente para subtrair, mediante grave ameaça exercida com emprego de arma de fogo, bens do interior da residência das vítimas Ana e Bianca. João desejava apenas subtrair os bens para pagar dívidas. No decorrer do assalto, Mário desferiu tiros em Ana que lhe causaram a morte. No caso de condenação, deverão ser aplicadas a João as penas do delito de",
     alternativas: [
@@ -1594,9 +1594,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO63283", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Latrocínio sem subtração",
+    id: "PMBA-63283", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Latrocínio sem subtração",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO63283), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Porfírio encontrava-se em um ponto de ônibus aguardando a condução para retornar à sua residência, quando foi abordado por Flávio e Eduardo que, armados, anunciaram o assalto. No momento em que Flávio começa a subtrair os pertences de Porfírio, este reage, entrando em luta corporal com os criminosos, ocasião em que é alvejado por um disparo de arma de fogo disparado por Eduardo, morrendo no local. Flávio e Eduardo fogem na sequência sem nada subtraírem da vítima. Diante do caso hipotético acima mencionado, Flávio e Eduardo praticaram, em tese, o(s) crime(s) de",
     alternativas: [
@@ -1620,9 +1620,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO63281", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Extorsão mediante sequestro — delação",
+    id: "PMBA-63281", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Extorsão mediante sequestro — delação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO63281), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O crime de extorsão mediante sequestro:",
     alternativas: [
@@ -1646,9 +1646,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO6169", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Crimes funcionais x extorsão",
+    id: "PMBA-6169", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Crimes funcionais x extorsão",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO6169), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Um dos Títulos mais importantes do Código Penal, especialmente nos últimos anos em nosso País, é o Título XI que disciplina os Crimes cometidos contra a Administração Pública. A partir da importância de tal disciplinamento, tanto para regrar penalmente o modo como o particular se relacionará com a administração pública e seus agentes, quanto para estabelecer as diretrizes para o relacionamento também dos próprios servidores públicos frente a coisa pública, analise os tipos penais abaixo e assinale aquele que não diz respeito a uma conduta descrita pelo Código Penal como um Crime contra a Administração Pública.",
     alternativas: [
@@ -1671,9 +1671,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60396", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Consumação do roubo",
+    id: "PMBA-60396", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Consumação do roubo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO60396), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Considera-se o crime como consumado “quando nele se reúnem todos os elementos de sua definição legal” (art. 14, I do CP).\nCom base no texto legal e na tipicidade do crime de roubo que exige a subtração da coisa móvel “para si ou para outrem”, o crime de roubo:",
     alternativas: [
@@ -1697,9 +1697,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59643", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Roubo impróprio",
+    id: "PMBA-59643", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Roubo impróprio",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO59643), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Sobre os crimes contra o patrimônio:",
     alternativas: [
@@ -1723,9 +1723,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59618", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Majorante da arma de fogo no roubo",
+    id: "PMBA-59618", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Majorante da arma de fogo no roubo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO59618), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que se refere ao crime de roubo,",
     alternativas: [
@@ -1749,9 +1749,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO4759", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Crimes contra a pessoa",
+    id: "PMBA-4759", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a pessoa", subassunto: "Crimes contra a pessoa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO4759), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere as regras básicas aplicáveis ao Direito Penal e ao Direito Processual Penal para assinalar a alternativa em que não conste crime contra a pessoa.",
     alternativas: [
@@ -1775,9 +1775,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO4758", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Natureza do latrocínio",
+    id: "PMBA-4758", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Natureza do latrocínio",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO4758), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta sobre o latrocínio.",
     alternativas: [
@@ -1800,9 +1800,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO46367", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Latrocínio tentado",
+    id: "PMBA-46367", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Latrocínio tentado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO46367), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Brutus, mediante violência e grave ameaça exercida com emprego de arma de fogo, tentou subtrair para si o veículo da vítima César, bem como seus bens pessoais e de sua esposa, Agripina. Na data dos fatos, Brutus efetuou disparo com sua arma de fogo em direção ao veículo das vítimas quando estas escapavam da ação criminosa, apontando em direção à cabeça da vítima Agripina que ficou ferida com estilhaços de vidro da janela do automóvel e foi atingida de raspão em seu queixo pelo projétil. Diante do caso hipotético acima narrado, levando em consideração tão somente as informações apresentadas, Brutus praticou, em tese, o crime de:",
     alternativas: [
@@ -1826,9 +1826,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO46368", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Elemento comum ao furto e ao roubo",
+    id: "PMBA-46368", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Elemento comum ao furto e ao roubo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO46368), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Maria, servidora de um TRT, teve o carro subtraído ao parar no semáforo quando se deslocava ao Tribunal, sendo abordada por um individuo que lhe apontou uma arma de fogo subtraindo-lhe à veiculo mediante emprego de violência. O caso descrito caracteriza-se crime de roubo, sendo que o elemento do tipo penal contido na prática criminal acima e que também é encontrado no crime de furto é a:",
     alternativas: [
@@ -1852,9 +1852,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO4809", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Roubo impróprio",
+    id: "PMBA-4809", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Roubo impróprio",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO4809), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta, de acordo com o disposto no Código Penal, acerca dos crimes contra o patrimônio.",
     alternativas: [
@@ -1878,9 +1878,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO64610", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Apropriação indébita previdenciária",
+    id: "PMBA-64610", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Apropriação indébita previdenciária",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2008,
-    origem: "FCC - 2008 — questão do acervo RadarDSO (DSO64610), gabarito conferido na plataforma",
+    origem: "FCC - 2008 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Mario deixou de recolher contribuições devidas à previdência social que integraram custos relativos à venda de produtos ou à prestação de serviços. Neste caso, de acordo com o Código Penal, em regra, Mário",
     alternativas: [
@@ -1904,9 +1904,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO64607", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Apropriação indébita previdenciária — perdão judicial",
+    id: "PMBA-64607", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Apropriação indébita previdenciária — perdão judicial",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO64607), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No crime de apropriação indébita previdenciária, a possibilidade de o juiz deixar de aplicar a pena, se presentes determinadas situações expressamente previstas em lei, constitui hipótese de",
     alternativas: [
@@ -1930,9 +1930,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO64606", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Consumação da apropriação indébita",
+    id: "PMBA-64606", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Consumação da apropriação indébita",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO64606), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Para que haja consumação do crime de apropriação indébita, a coisa necessariamente precisa ser",
     alternativas: [
@@ -1956,9 +1956,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO64604", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Sonegação previdenciária — empregador pessoa física",
+    id: "PMBA-64604", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Sonegação previdenciária — empregador pessoa física",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO64604), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No crime de sonegação de contribuição previdenciária, se o empregador não é pessoa jurídica e sua folha de pagamento mensal não ultrapassa determinado valor fixado em lei, reajustado pelos mesmos índices dos benefícios da previdência social, o juiz poderá",
     alternativas: [
@@ -1982,9 +1982,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO4710", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Apropriação indébita previdenciária — pagamento",
+    id: "PMBA-4710", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Apropriação indébita previdenciária — pagamento",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "IBFC - 2014 — questão do acervo RadarDSO (DSO4710), gabarito conferido na plataforma",
+    origem: "IBFC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em relação ao crime de apropriação indébita previdenciária (art.168-A do Código Penal), assinale a alternativa incorreta:",
     alternativas: [
@@ -2007,9 +2007,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO63224", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Receptação culposa",
+    id: "PMBA-63224", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Receptação culposa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO63224), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Admite realização também sob a modalidade estritamente culposa a figura legal de",
     alternativas: [
@@ -2033,9 +2033,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59645", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Receptação — produto de qualquer crime",
+    id: "PMBA-59645", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Receptação — produto de qualquer crime",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "FCC - 2014 — questão do acervo RadarDSO (DSO59645), gabarito conferido na plataforma",
+    origem: "FCC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que concerne aos crimes contra o patrimônio,",
     alternativas: [
@@ -2059,9 +2059,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59638", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Tipo anormal",
+    id: "PMBA-59638", disciplina: "Direito Penal", assunto: "Código Penal — Fato típico", subassunto: "Tipo anormal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2010,
-    origem: "FCC - 2010 — questão do acervo RadarDSO (DSO59638), gabarito conferido na plataforma",
+    origem: "FCC - 2010 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "O crime de receptação descrito no art. 180, caput, do Código Penal (adquirir, receber, transportar, conduzir ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime, ou influir para que terceiro de boa-fé, a adquira, receba ou oculte), no que concerne aos elementos do fato típico, é um",
     alternativas: [
@@ -2085,9 +2085,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59637", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Receptação — influir",
+    id: "PMBA-59637", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Receptação — influir",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "FCC - 2021 — questão do acervo RadarDSO (DSO59637), gabarito conferido na plataforma",
+    origem: "FCC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O crime de receptação",
     alternativas: [
@@ -2111,9 +2111,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO4813", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Correspondência conduta-crime",
+    id: "PMBA-4813", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra o patrimônio", subassunto: "Correspondência conduta-crime",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO4813), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa que apresenta corretamente a conduta e o crime correspondente.",
     alternativas: [
@@ -2136,9 +2136,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO63392", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Estupro de vulnerável",
+    id: "PMBA-63392", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Estupro de vulnerável",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO63392), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "De acordo com o entendimento do Supremo Tribunal Federal e do Superior Tribunal de Justiça, sobre os crimes contra a dignidade sexual, e relativos à violência doméstica e familiar contra a mulher,",
     alternativas: [
@@ -2162,9 +2162,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60602", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Estupro de vulnerável por equiparação",
+    id: "PMBA-60602", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Estupro de vulnerável por equiparação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO60602), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "De acordo com as disposições vigentes do Código Penal e da Lei nº 8.072/1990 acerca do crime de estupro de vulnerável, assinale a alternativa CORRETA.",
     alternativas: [
@@ -2188,9 +2188,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66209", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Lei 12.845/2013",
+    id: "PMBA-66209", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Lei 12.845/2013",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO66209), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A Lei n° 12.845/2013, que dispõe sobre o atendimento integral a pessoas em situação de violência sexual, garante à vítima",
     alternativas: [
@@ -2214,9 +2214,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO6025", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Importunação sexual",
+    id: "PMBA-6025", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Importunação sexual",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO6025), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Sobre a definição de crime de importunação sexual, assinale a alternativa correta.",
     alternativas: [
@@ -2240,9 +2240,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO10361", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Importunação sexual",
+    id: "PMBA-10361", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Importunação sexual",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10361), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Marina pedalava sua bicicleta em via pública, ocasião em que Carlos, pilotando sua motocicleta no mesmo local, aproximou-se da ciclista. Aproveitando-se da distração de Marina, Carlos passou sua mão nas nádegas da vítima, empreendendo, na sequência, fuga do local. Diante da situação hipotética acima mencionada, Carlos praticou em tese o crime de",
     alternativas: [
@@ -2266,9 +2266,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO66210", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Causas de aumento nos crimes sexuais",
+    id: "PMBA-66210", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Causas de aumento nos crimes sexuais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO66210), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Nas infrações contra a dignidade sexual:\nI. Induzir ou atrair alguém à prostituição ou outra forma de exploração sexual, facilitá-la, impedir ou dificultar que alguém a abandone é crime punido com detenção.\nII. O estupro de vulnerável é descrito como ter conjunção carnal ou praticar outro ato libidinoso com menor de 16 anos.\nIII. A pena é aumentada de quarta parte se o crime é cometido com o concurso de 2 ou mais pessoas.\nIV. A pena é aumentada de metade, se o agente é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tem autoridade sobre ela.\nEstá correto o que se afirma APENAS em",
     alternativas: [
@@ -2292,9 +2292,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO48038", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Importunação sexual — ato dirigido a alguém",
+    id: "PMBA-48038", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a dignidade sexual", subassunto: "Importunação sexual — ato dirigido a alguém",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO48038), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Paulo foi denunciado como incurso no delito de importunação sexual (artigo 215-A, do Código Penal) porque, no dia 05 de março de 2026, teria sido flagrado se masturbando, dentro da cabine do banheiro masculino da loja onde trabalha, por uma funcionária que era sua subordinada. A funcionária contou que estava na área de acesso restrito quando ouviu um barulho vindo de dentro do banheiro masculino. Decidiu entrar ali para ver o que estava acontecendo e quando abriu a porta de uma das cabines do banheiro flagrou seu gerente Paulo se masturbando. Como não havia mais ninguém na loja, a funcionária temerosa ligou para a polícia. Comprovados os fatos relatados, a juíza condenou Paulo nos termos da denúncia. A decisão está ERRADA, porque a conduta de Paulo:",
     alternativas: [
@@ -2318,9 +2318,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO69761", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Corrupção passiva privilegiada",
+    id: "PMBA-69761", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Corrupção passiva privilegiada",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO69761), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Renato, fiscal da prefeitura, flagra Rogério, pessoa que até então não conhecia, cometendo determinada irregularidade. Ao abordá-lo, deixa, contudo, de aplicar-lhe a devida multa em razão de insistentes pedidos de Rogério. Renato, com sua conduta",
     alternativas: [
@@ -2344,9 +2344,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO64613", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Crimes funcionais",
+    id: "PMBA-64613", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Crimes funcionais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2006,
-    origem: "FCC - 2006 — questão do acervo RadarDSO (DSO64613), gabarito conferido na plataforma",
+    origem: "FCC - 2006 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere as seguintes assertivas:\nI. Desviar o funcionário público dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, em proveito próprio ou alheio.\nII. Exigir, para si ou para outrem direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida.\nIII. Exigir tributo ou contribuição social que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso, que a lei não autoriza.\nIV. Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem.\nA descrição das condutas típicas acima, correspondem, respectivamente, aos crimes de",
     alternativas: [
@@ -2370,9 +2370,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60619", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Correlação tipo-conduta",
+    id: "PMBA-60619", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Correlação tipo-conduta",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO60619), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere os seguintes tipos penais praticados contra a Administração Pública:\nTipos penais\n1. Desobediência\n2. Resistência\n3. Corrupção passiva\n4. Corrupção ativa\n5. Concussão\nAção\na. Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem.\nb. Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida.\nc. Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio.\nd. Desobedecer a ordem legal de funcionário público.\ne. Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício.\nA correta correlação entre o tipo penal e a sua ação é:",
     alternativas: [
@@ -2396,9 +2396,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO60121", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Corrupção ativa — oferta posterior",
+    id: "PMBA-60121", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Corrupção ativa — oferta posterior",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2011,
-    origem: "FCC - 2011 — questão do acervo RadarDSO (DSO60121), gabarito conferido na plataforma",
+    origem: "FCC - 2011 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O crime de corrupção ativa",
     alternativas: [
@@ -2422,9 +2422,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO59954", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Corrupção ativa — simples pedido",
+    id: "PMBA-59954", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Corrupção ativa — simples pedido",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "FCC - 2013 — questão do acervo RadarDSO (DSO59954), gabarito conferido na plataforma",
+    origem: "FCC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O crime de corrupção ativa",
     alternativas: [
@@ -2448,9 +2448,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO56413", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Corrupção ativa e passiva — casos",
+    id: "PMBA-56413", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Corrupção ativa e passiva — casos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO56413), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O maltrato da coisa pública é dos maiores males no Brasil. Acerca de crimes contra a Administração Pública, analise as afirmativas abaixo.\nI. Seu João conduzia veículo automotor de maneira irregular e gerando diversas infrações de trânsito. Parado pela Polícia Rodoviária Federal, ofereceu aos agentes R$500,00 para “olharem para o outro lado”. Seu João, que iniciou os tratos ilícitos, cometeu o crime de corrupção ativa.\nII. Seu Zé, grande devedor na praça, teve cumprido mandado de busca em sua residência, onde foram encontrados diversos artigos de luxo, que deveriam ser apreendidos. Vendo a oportunidade de benefício mútuo, os executores da busca inquiriram Seu Zé se ele gostaria de ficar com metade dos bens em troca de uma bela televisão que guarnecia a casa. Mesmo chateado, Seu Zé aceitou, permanecendo com vários itens que deveriam ser apreendidos, mas dando seu querido televisor aos funcionários públicos. Estes cometeram corrupção passiva, enquanto aquele cometeu corrupção ativa.\nIII. Seu Mané, funcionário público responsável pela guarda de objetos apreendidos, esqueceu seu armário de apreensões aberto na sexta-feira. Ao retornar, percebeu o extravio de vários bens de valor. Seu Mané cometeu crime de peculato mediante erro de outrem.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -2473,9 +2473,9 @@ const QUESTOES_PMBA_LOTE194 = [
     },
   },
   {
-    id: "PMBA-DSO10357", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Corrupção ativa e passiva",
+    id: "PMBA-10357", disciplina: "Direito Penal", assunto: "Código Penal — Crimes contra a Administração Pública", subassunto: "Corrupção ativa e passiva",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10357), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Arthur mantinha um estabelecimento no centro da cidade onde explorava a prática ilegal de jogos de azar. Tomando ciência desse fato, os policiais civis Bruno e Cândido dirigiram-se até o local, ocasião em que lhes foi oferecida, por parte de Arthur, determinada quantia em dinheiro para que não fossem apreendidos os equipamentos de jogo ilegal, o que foi por eles prontamente aceito. Diante da situação hipotética acima mencionada,",
     alternativas: [

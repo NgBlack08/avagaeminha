@@ -8,6 +8,11 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**21/12/2026 — v7.327: lotes PC-PE 212 a 295 e fim das siglas DSO/QAP no site (commit e push pedidos pelo usuário).**
+- 1.307 questões PC-PE (lotes 208–295); lote 296 ficou de fora, sem auditoria. Ids `PMBA-DSOn`/`PCPE-DSOn` viraram `PMBA-n`/`PCPE-n`; `migrarQidsAntigos` em `js/engine.js` converte o histórico local e o da nuvem.
+- Correções do professor-banca aplicadas nos specs por `../material/RadarDSO-PCPE/comentarios-piloto/revisao_professor_banca.py`; 8 questões bloqueadas.
+- Pendentes: trecho literal da lei no Fundamento dos lotes 212–295; reaplicar `scripts/gerar-gabaritos-sql.js` no Supabase (duelo); conferências na fonte listadas em `../analises/CODEX-correcoes-*.md`.
+
 **20/12/2026 — v7.323 a v7.325 PUBLICADAS com OK do usuário (Pages success e versão no ar verificados em cada uma).**
 - v7.323 (`353edb0`): quadrantes de tempo com ação no Meu Perfil.
 - v7.324 (`2ea30ae` + `3e7d6a3`): tema escuro Atlas Noturno, visual dos cartões Brier/quadrantes. Corrigido `f.nivel` → `f.confianca` no alerta de excesso de confiança.

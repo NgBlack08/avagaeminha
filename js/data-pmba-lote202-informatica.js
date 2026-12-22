@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE202 = [
   {
-    id: "PMBA-DSO5965", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Buscadores — Google e Bing",
+    id: "PMBA-5965", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Buscadores — Google e Bing",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5965), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Quanto às principais Ferramentas de busca e pesquisa, analise as afirmativas abaixo.\n(1) A fatia do mercado de buscadores é dividida igualmente entre o GOOGLE e o BING.\n(2) Criado pela Microsoft, o BING possui um diferencial como uma ferramenta de busca.\nAssinale a alternativa correta.\n\n[Nota do QuestLab: a afirmação (2) é vaga ('possui um diferencial'); a IBFC a deu como verdadeira.]",
     alternativas: [
@@ -38,9 +38,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO5962", disciplina: "Informática", assunto: "Informática — Apresentações (PowerPoint e Impress)", subassunto: "Modos de exibição do PowerPoint",
+    id: "PMBA-5962", disciplina: "Informática", assunto: "Informática — Apresentações (PowerPoint e Impress)", subassunto: "Modos de exibição do PowerPoint",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5962), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O PowerPoint oferece vários modos de exibição, cada um projetado para atender a diferentes necessidades durante o processo de criação e apresentação de slides. Assinale a alternativa que apresenta o nome do modo de exibição do PowerPoint que permite visualizar os slides em miniatura e reorganizá-los facilmente.",
     alternativas: [
@@ -63,9 +63,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO5929", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Como reconhecer HTTPS",
+    id: "PMBA-5929", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Como reconhecer HTTPS",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5929), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Para garantir a segurança na transmissão de dados entre um navegador web e um servidor é usado o protocolo HTTPS. Assinale a alternativa que apresenta como o usuário pode saber se um site usa HTTPS.",
     alternativas: [
@@ -88,9 +88,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO5928", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Referência de célula",
+    id: "PMBA-5928", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Referência de célula",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5928), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "As células em uma planilha eletrônica são identificadas por um sistema de coordenadas composto de uma letra e um número. Assinale a alternativa que apresenta qual é a célula localizada na terceira coluna e na quarta linha.",
     alternativas: [
@@ -113,9 +113,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO5927", disciplina: "Informática", assunto: "Informática — Editores de texto (Word e Writer)", subassunto: "Quebra de página no Word",
+    id: "PMBA-5927", disciplina: "Informática", assunto: "Informática — Editores de texto (Word e Writer)", subassunto: "Quebra de página no Word",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5927), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No editor de texto Word do Microsoft Office muitas vezes é necessário inserir uma nova página em um documento. Assinale a alternativa que apresenta o atalho de teclado que permite inserir uma nova página.",
     alternativas: [
@@ -138,9 +138,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO5921", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Navegadores — Edge, Firefox e Chrome",
+    id: "PMBA-5921", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Navegadores — Edge, Firefox e Chrome",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5921), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F), sobre os principais browsers:\n( ) A próxima versão do Microsoft Edge será denominada Internet Explorer.\n( ) O Mozilla Firefox é um navegador web gratuito e de código aberto.\n( ) Microsoft Edge é baseado no Chromium, o mesmo código-fonte do Google Chrome.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -163,9 +163,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO5906", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Armazenamento em nuvem",
+    id: "PMBA-5906", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Armazenamento em nuvem",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO5906), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Referente a definição de \"Armazenamento de Dados na Nuvem (cloud storage)\", assinale a alternativa que apresenta a definição adequada, tecnicamente.",
     alternativas: [
@@ -189,9 +189,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO54298", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Área de transferência — atalhos",
+    id: "PMBA-54298", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Área de transferência — atalhos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO54298), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A área de transferência é um recurso do sistema operacional que permite armazenar temporariamente dados copiados ou recortados de um aplicativo como o Microsoft Word, Excel e PowerPoint, e colá-los em outro. Existem alguns atalhos de teclado que usam a área de transferência para facilitar essas operações tais como:\n1. Ctrl+V 2. Ctrl+X 3. Ctrl+B 4. Ctrl+C\nDa relação apresentada:",
     alternativas: [
@@ -214,9 +214,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO52694", disciplina: "Informática", assunto: "Informática — Editores de texto (Word e Writer)", subassunto: "Controle de alterações no Word",
+    id: "PMBA-52694", disciplina: "Informática", assunto: "Informática — Editores de texto (Word e Writer)", subassunto: "Controle de alterações no Word",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO52694), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O Microsoft Word é um software de processamento de texto desenvolvido pela Microsoft, ele é parte integrante do pacote Microsoft Office. O Microsoft Word possui uma ferramenta que permite aos usuários revisar e colaborar em documentos, rastreando mudanças feitas por diferentes editores. Assinale a alternativa que apresenta esta ferramenta.",
     alternativas: [
@@ -240,9 +240,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO52693", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Filtro de spam no Outlook",
+    id: "PMBA-52693", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Filtro de spam no Outlook",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO52693), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O Microsoft Outlook é um software de gerenciamento de informações pessoais desenvolvido pela Microsoft, amplamente utilizado como cliente de e-mail, para envio de correio eletrônico. O Microsoft Outlook possui uma funcionalidade que permite que os usuários filtrem automaticamente e-mails indesejados em suas caixas de entrada. Assinale a alternativa que apresenta essa funcionalidade.",
     alternativas: [
@@ -266,9 +266,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO52692", disciplina: "Informática", assunto: "Informática — Redes e protocolos", subassunto: "Protocolo HTTP",
+    id: "PMBA-52692", disciplina: "Informática", assunto: "Informática — Redes e protocolos", subassunto: "Protocolo HTTP",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO52692), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A internet é uma rede global de computadores interconectados que permite comunicação e troca de dados entre dispositivos em todo o mundo. Essa rede é composta por várias redes menores que são conectadas entre si, usando um conjunto de protocolos padronizados. Entre estes protocolos, um dos mais utilizados é o protocolo HTTP. Assinale a alternativa que apresenta a definição do protocolo HTTP.",
     alternativas: [
@@ -292,9 +292,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO50234", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Funções de texto do Excel",
+    id: "PMBA-50234", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Funções de texto do Excel",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO50234), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Uma equipe de tratamento de dados da ARTESP está revisando regras de padronização textual utilizadas em planilhas do Microsoft Excel, na versão mais recente em português brasileiro, para organizar códigos de linhas, nomes de estações e descrições operacionais. As regras definidas pela equipe estão descritas abaixo.\nI. Extrai a parte interna de um texto ao definir posição inicial e quantidade de caracteres.\nII. Retorna a quantidade total de caracteres de um texto, incluindo espaços.\nIII. Une textos de diferentes células em uma única célula, sem inserir separadores automaticamente.\nIV. Retorna os caracteres finais de um texto conforme o número informado pelo usuário.\nV. Retorna os caracteres iniciais de um texto conforme a quantidade desejada.\nVI. Identifica a posição de um caractere dentro de um texto e pode iniciar a busca a partir de uma posição específica.\nAs funções que executam as regras de I a VI são, correta e respectivamente:",
     alternativas: [
@@ -318,9 +318,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO50233", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Formatação condicional",
+    id: "PMBA-50233", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Formatação condicional",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO50233), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Uma equipe de planejamento está analisando uma planilha de desempenho mensal no Microsoft Excel, na versão mais recente em português brasileiro, contendo uma coluna com resultados numéricos referentes à produtividade. Para facilitar a visualização dos valores que ultrapassam um limite previamente definido pela gestão, o analista deve aplicar um recurso que preencha em vermelho claro todas as células da coluna cujos valores estejam acima desse parâmetro. A ação que executa adequadamente essa necessidade é",
     alternativas: [
@@ -344,9 +344,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO50232", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Pesquisa no Explorador de Arquivos",
+    id: "PMBA-50232", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Pesquisa no Explorador de Arquivos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO50232), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um técnico administrativo precisa encontrar rapidamente em seu computador um relatório importante chamado MP-SE.docx que ele salvou na pasta Documentos. Considerando que ele já está com uma janela do Explorador de Arquivos do Windows 11 aberta em sua área de trabalho, o procedimento para localizar esse arquivo consiste em",
     alternativas: [
@@ -370,9 +370,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO50230", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "IaaS, PaaS e SaaS",
+    id: "PMBA-50230", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "IaaS, PaaS e SaaS",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO50230), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Uma Secretaria da Fazenda de um estado brasileiro está planejando modernizar sua infraestrutura de TI para melhorar a eficiência dos serviços fiscais, como emissão e validação de notas fiscais eletrônicas (NF-e), processamento de declarações e armazenamento de dados sigilosos. A equipe de TI precisa escolher a abordagem de computação em nuvem mais adequada para diferentes necessidades: desde a hospedagem de um sistema crítico com dados sensíveis até o fornecimento de um ambiente de desenvolvimento ágil para novos aplicativos. A Secretaria identificou três necessidades distintas:\nNecessidade A: Fornecer aos desenvolvedores uma plataforma padrão para criar e implantar rapidamente novos microsserviços para a API pública de consulta de débitos, sem que a equipe se preocupe com o gerenciamento de servidores, sistemas operacionais ou runtime de software.\nNecessidade B: Hospedar seu Sistema de Processamento Tributário, que contém dados fiscais confidenciais dos contribuintes. O sistema deve obedecer a rígidas normas de segurança e residência de dados, exigindo controle absoluto sobre o sistema operacional, middleware, máquinas virtuais e quaisquer aplicativos e dados.\nNecessidade C: Utilizar um software de gestão de contratos e licitações baseado na web, pago por usuário/mês, que seja totalmente gerenciado e atualizado por um fornecedor externo especializado.\nOs modelos de serviço de computação em nuvem que atendem corretamente as necessidades A, B e C são, respectivamente,",
     alternativas: [
@@ -396,9 +396,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO4456", disciplina: "Informática", assunto: "Informática — Redes e protocolos", subassunto: "Sigla TCP/IP",
+    id: "PMBA-4456", disciplina: "Informática", assunto: "Informática — Redes e protocolos", subassunto: "Sigla TCP/IP",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO4456), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta sobre a abreviatura TCP/IP em termos de redes de computadores.",
     alternativas: [
@@ -422,9 +422,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO44282", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Navegador padrão no Windows 11",
+    id: "PMBA-44282", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Navegador padrão no Windows 11",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO44282), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No Windows 11, aberto e funcionando em condições ideais, um Técnico Administrativo precisa alterar o navegador web padrão para o Google Chrome. Para isso, ele acessou a seção Configurações e na sequência clicou em",
     alternativas: [
@@ -448,9 +448,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO41618", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Firewall do Windows",
+    id: "PMBA-41618", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Firewall do Windows",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO41618), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Sobre a função do Windows Defender Firewall do Windows 10 e o combate a vírus, worms e outras pragas virtuais, ele",
     alternativas: [
@@ -474,9 +474,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO35470", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Diretórios do Linux",
+    id: "PMBA-35470", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Diretórios do Linux",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "FCC - 2014 — questão do acervo RadarDSO (DSO35470), gabarito conferido na plataforma",
+    origem: "FCC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O sistema operacional Linux, em todas as suas distribuições (versões), utiliza uma estrutura de diretórios (pastas) padronizada, na qual diferentes tipos de arquivos são armazenados em diferentes diretórios. O diretório para a instalação de programas não oficiais da distribuição é o:",
     alternativas: [
@@ -500,9 +500,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO34896", disciplina: "Informática", assunto: "Informática — Editores de texto (Word e Writer)", subassunto: "Extensão padrão do Word",
+    id: "PMBA-34896", disciplina: "Informática", assunto: "Informática — Editores de texto (Word e Writer)", subassunto: "Extensão padrão do Word",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO34896), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Arquivos em geral possuem extensões, desta forma, assinale a alternativa que apresenta qual é o formato de arquivo padrão para documentos criados no Microsoft Word.",
     alternativas: [
@@ -526,9 +526,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO21430", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Navegação anônima",
+    id: "PMBA-21430", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Navegação anônima",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO21430), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa que apresenta a função do de navegação anônima nos navegadores.",
     alternativas: [
@@ -551,9 +551,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO20926", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Função MÁXIMO e intervalo",
+    id: "PMBA-20926", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Função MÁXIMO e intervalo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO20926), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Ao utilizamos o Microsoft Excel, é comum estar em contato com tabelas com grande volume de dados e ter a necessidade de verificar qual o maior valor em um intervalo de células. Analise a tabela de dados numéricos a seguir, sendo A (segunda coluna da tabela) a representação da coluna de dados:\nCom relação a obtenção do maior valor da coluna A, assinale a alternativa que apresenta a função correta.\n\n[Nota do QuestLab: a tabela de dados do original é uma imagem e foi omitida. A resposta depende só da forma de escrever o intervalo, não dos valores.]",
     alternativas: [
@@ -576,9 +576,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO20909", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Prioridade de operadores",
+    id: "PMBA-20909", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Prioridade de operadores",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO20909), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Se a célula A1 contém o valor 10 e a célula A2 contém o valor 20, assinale a alternativa que apresenta o resultado da fórmula =A1+(A2*2).",
     alternativas: [
@@ -601,9 +601,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO15818", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Função do motor de busca",
+    id: "PMBA-15818", disciplina: "Informática", assunto: "Informática — Internet, navegadores, e-mail e nuvem", subassunto: "Função do motor de busca",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO15818), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa que apresenta a principal função de um motor de busca, como o Google.",
     alternativas: [
@@ -627,9 +627,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO15787", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Barra de fórmulas",
+    id: "PMBA-15787", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Barra de fórmulas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO15787), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No programa Microsoft Excel, assinale a alternativa que apresenta a finalidade da barra de fórmulas.",
     alternativas: [
@@ -653,9 +653,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO10445", disciplina: "Informática", assunto: "Informática — Editores de texto (Word e Writer)", subassunto: "Alt + F4",
+    id: "PMBA-10445", disciplina: "Informática", assunto: "Informática — Editores de texto (Word e Writer)", subassunto: "Alt + F4",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10445), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Imediatamente após salvar um documento no Microsoft Word, um policial pressionou simultaneamente as teclas ALT F4 para",
     alternativas: [
@@ -679,9 +679,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO10443", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Comando mkdir no Linux",
+    id: "PMBA-10443", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Comando mkdir no Linux",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10443), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Para criar, em um terminal Linux, uma pasta chamada polmil, um policial deverá digitar a instrução",
     alternativas: [
@@ -705,9 +705,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO10440", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "SOMA e MÉDIA com intervalos",
+    id: "PMBA-10440", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "SOMA e MÉDIA com intervalos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10440), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Utilizando o Excel da suíte de aplicativos do Office 365, em português, um policial precisa dividir a soma do intervalo de células de A3 até A6 pela média do intervalo de células de B3 até B6. Na célula que vai receber o resultado, deve utilizar a fórmula:",
     alternativas: [
@@ -731,9 +731,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO10439", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Abrir o Gerenciador de Tarefas",
+    id: "PMBA-10439", disciplina: "Informática", assunto: "Informática — Sistemas operacionais (Windows e Linux)", subassunto: "Abrir o Gerenciador de Tarefas",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10439), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um policial está utilizando um computador com o Windows 10 em português, e, após abrir um software, a janela congelou, indicando que o software parou de responder, mas outros recursos continuam acessíveis. Ao fazer contato com o suporte, foi orientado a encerrar o processo do software na memória, por meio da opção Finalizar Tarefa do Gerenciador de Tarefas do Windows.\nRapidamente o policial lembrou-se que o Gerenciador de Tarefas pode ser acessado após",
     alternativas: [
@@ -757,9 +757,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO10438", disciplina: "Informática", assunto: "Informática — Editores de texto (Word e Writer)", subassunto: "Níveis de lista no Writer",
+    id: "PMBA-10438", disciplina: "Informática", assunto: "Informática — Editores de texto (Word e Writer)", subassunto: "Níveis de lista no Writer",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10438), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Na ferramenta Writer do LibreOffice 7.4.2, em português, é possível criar uma lista de elementos dispostos em vários níveis. Após criar uma lista, um usuário escreveu o elemento de primeiro nível em uma linha e pressionou a tecla Enter.\nNa nova linha, para avançar para o próximo nível (segundo nível) da lista este usuário deverá pressiona",
     alternativas: [
@@ -783,9 +783,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO10437", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Texto para colunas no Calc",
+    id: "PMBA-10437", disciplina: "Informática", assunto: "Informática — Planilhas eletrônicas (Excel e Calc)", subassunto: "Texto para colunas no Calc",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10437), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Na ferramenta Calc do LibreOffice 7.4.2, em português, um usuário possui na célula A1 os valores 1,2,3,4,5 e deseja separar automaticamente esses números, colocando o número 1 na célula A1, 2 na célula B1, 3 na célula C1, 4 na célula D1 e 5 na célula E1.\nApós selecionar a célula A1, este usuário conseguirá fazer essa distribuição, a partir de configurações que aparecerão na janela que será exibida após clicar no menu",
     alternativas: [
@@ -809,9 +809,9 @@ const QUESTOES_PMBA_LOTE202 = [
     },
   },
   {
-    id: "PMBA-DSO10436", disciplina: "Informática", assunto: "Informática — Apresentações (PowerPoint e Impress)", subassunto: "Slide mestre no Impress",
+    id: "PMBA-10436", disciplina: "Informática", assunto: "Informática — Apresentações (PowerPoint e Impress)", subassunto: "Slide mestre no Impress",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10436), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Na ferramenta Impress do LibreOffice 7.4.2, em português, para definir o plano de fundo e outras características de todos os slides na apresentação é necessário criar um slide com um conjunto específico de características que atuam como um modelo que é utilizado como o ponto inicial para criar outros slides. Este slide é chamado de",
     alternativas: [

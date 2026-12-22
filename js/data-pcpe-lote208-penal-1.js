@@ -1,20 +1,9 @@
-/* =====================================================================
-   QUESTLAB — Lote 208: PC-PE · Direito Penal CEBRASPE 1 (piloto)
-
-   Origem: acervo RadarDSO da carreira PC-PE, banca CEBRASPE (prova não
-   identificada pela plataforma). Enunciado, alternativas e gabarito como na
-   plataforma; o gabarito foi obtido respondendo na conta. Comentários no
-   padrão QuestLab v2 (15/12/2026): núcleo do raciocínio, análise de TODAS
-   as alternativas e, no Fundamento, o trecho literal da lei/súmula. Nenhum
-   comentário do RadarDSO foi copiado. Lei conferida até a Lei 15.397/2026.
-
-   Spec: material/RadarDSO-PCPE/comentarios-piloto/spec_dp.py + spec_dp_v2.py · gerado por
-   gerar_lote.py / gerar_piloto.py + emitir_js.py.
-   ===================================================================== */
+/* QuestLab v2 · PC-PE · Lote 208 · Direito Penal CEBRASPE 1 (piloto)
+   Banca e ano por questão. Comentários QuestLab. */
 
 const QUESTOES_PCPE_LOTE208 = [
   {
-    "id": "PCPE-DSO60660",
+    "id": "PCPE-60660",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Concussão e Corrupção Passiva",
@@ -24,7 +13,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2026,
-    "origem": "CEBRASPE 2026, prova não identificada (acervo RadarDSO, DSO60660); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2026, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 120,
@@ -53,7 +42,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO57833",
+    "id": "PCPE-57833",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -63,7 +52,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2025,
-    "origem": "CEBRASPE 2025, prova não identificada (acervo RadarDSO, DSO57833); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2025, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -92,7 +81,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO5254",
+    "id": "PCPE-5254",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -102,7 +91,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada (acervo RadarDSO, DSO5254); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 150,
@@ -131,7 +120,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO46259",
+    "id": "PCPE-46259",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -141,7 +130,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada (acervo RadarDSO, DSO46259); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -170,7 +159,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO2769",
+    "id": "PCPE-2769",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Tráfico de Influência",
@@ -180,7 +169,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada (acervo RadarDSO, DSO2769); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 90,
@@ -209,7 +198,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO2746",
+    "id": "PCPE-2746",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Crimes funcionais diversos",
@@ -219,7 +208,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada (acervo RadarDSO, DSO2746); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 150,
@@ -248,7 +237,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO6130",
+    "id": "PCPE-6130",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Resistência e Desobediência",
@@ -258,7 +247,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO6130); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 150,
@@ -287,7 +276,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO46268",
+    "id": "PCPE-46268",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Concussão e Corrupção Passiva",
@@ -297,7 +286,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO46268); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 90,
@@ -326,7 +315,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO2812",
+    "id": "PCPE-2812",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -336,7 +325,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO2812); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -365,7 +354,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO2802",
+    "id": "PCPE-2802",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Concussão e Corrupção Passiva",
@@ -375,7 +364,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO2802); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 90,
@@ -404,7 +393,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO2798",
+    "id": "PCPE-2798",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -414,7 +403,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO2798); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -442,7 +431,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO2789",
+    "id": "PCPE-2789",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -452,7 +441,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO2789); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -480,7 +469,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO43962",
+    "id": "PCPE-43962",
     "disciplina": "Direito Penal",
     "assunto": "Princípios penais",
     "subassunto": "Princípio da Anterioridade e Legalidade",
@@ -490,7 +479,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2026,
-    "origem": "CEBRASPE 2026, prova não identificada (acervo RadarDSO, DSO43962); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2026, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 90,
@@ -519,7 +508,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO60034",
+    "id": "PCPE-60034",
     "disciplina": "Direito Penal",
     "assunto": "Princípios penais",
     "subassunto": "Princípio da Insignificância",
@@ -529,7 +518,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2025,
-    "origem": "CEBRASPE 2025, prova não identificada (acervo RadarDSO, DSO60034); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2025, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -558,7 +547,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO804",
+    "id": "PCPE-804",
     "disciplina": "Direito Penal",
     "assunto": "Princípios penais",
     "subassunto": "Princípio da Insignificância",
@@ -568,7 +557,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada (acervo RadarDSO, DSO804); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 90,
@@ -597,7 +586,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO64212",
+    "id": "PCPE-64212",
     "disciplina": "Direito Penal",
     "assunto": "Aplicação da lei penal",
     "subassunto": "Extraterritorialidade",
@@ -607,7 +596,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2025,
-    "origem": "CEBRASPE 2025, prova não identificada (acervo RadarDSO, DSO64212); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2025, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -636,7 +625,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO43971",
+    "id": "PCPE-43971",
     "disciplina": "Direito Penal",
     "assunto": "Aplicação da lei penal",
     "subassunto": "Extraterritorialidade",
@@ -646,7 +635,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2025,
-    "origem": "CEBRASPE 2025, prova não identificada (acervo RadarDSO, DSO43971); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2025, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -675,7 +664,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO56557",
+    "id": "PCPE-56557",
     "disciplina": "Direito Penal",
     "assunto": "Aplicação da lei penal",
     "subassunto": "Tempo do Crime e Irretroatividade da Lei Penal",
@@ -685,7 +674,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada (acervo RadarDSO, DSO56557); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 120,
@@ -714,7 +703,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO56615",
+    "id": "PCPE-56615",
     "disciplina": "Direito Penal",
     "assunto": "Aplicação da lei penal",
     "subassunto": "Extraterritorialidade",
@@ -724,7 +713,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO56615); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 150,
@@ -753,7 +742,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO43952",
+    "id": "PCPE-43952",
     "disciplina": "Direito Penal",
     "assunto": "Aplicação da lei penal",
     "subassunto": "Tempo do Crime e Irretroatividade da Lei Penal",
@@ -763,7 +752,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO43952); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 90,
@@ -792,7 +781,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO59609",
+    "id": "PCPE-59609",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Furto",
@@ -802,7 +791,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada (acervo RadarDSO, DSO59609); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 180,
@@ -831,7 +820,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO59608",
+    "id": "PCPE-59608",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Roubo e Extorsão",
@@ -841,7 +830,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada (acervo RadarDSO, DSO59608); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 90,
@@ -870,7 +859,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO59625",
+    "id": "PCPE-59625",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Receptação",
@@ -880,7 +869,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO59625); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -909,7 +898,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO59613",
+    "id": "PCPE-59613",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Roubo e Extorsão",
@@ -919,7 +908,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO59613); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 180,
@@ -948,7 +937,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO2795",
+    "id": "PCPE-2795",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Estelionato",
@@ -958,7 +947,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO2795); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 90,
@@ -986,7 +975,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO5991",
+    "id": "PCPE-5991",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Escusas Absolutórias",
@@ -996,7 +985,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO5991); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -1025,7 +1014,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO59697",
+    "id": "PCPE-59697",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Roubo e Extorsão",
@@ -1035,7 +1024,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO59697); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -1064,7 +1053,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO4696",
+    "id": "PCPE-4696",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Estelionato",
@@ -1074,7 +1063,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO4696); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -1103,7 +1092,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO34123",
+    "id": "PCPE-34123",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Roubo e Extorsão",
@@ -1113,7 +1102,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO34123); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -1142,7 +1131,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO34122",
+    "id": "PCPE-34122",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Roubo e Extorsão",
@@ -1152,7 +1141,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO34122); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 180,
@@ -1181,7 +1170,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO34121",
+    "id": "PCPE-34121",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Furto",
@@ -1191,7 +1180,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO34121); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 90,
@@ -1220,7 +1209,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO34119",
+    "id": "PCPE-34119",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra o patrimônio",
     "subassunto": "Roubo e Extorsão",
@@ -1230,7 +1219,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO34119); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 90,
@@ -1259,7 +1248,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO5557",
+    "id": "PCPE-5557",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Corrupção de menores (art. 218)",
@@ -1269,7 +1258,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada (acervo RadarDSO, DSO5557); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 90,
@@ -1298,7 +1287,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO6017",
+    "id": "PCPE-6017",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Violação sexual mediante fraude",
@@ -1308,7 +1297,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO6017); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 90,
@@ -1337,7 +1326,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO6015",
+    "id": "PCPE-6015",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Estupro e Estupro de Vulnerável",
@@ -1347,7 +1336,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO6015); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -1376,7 +1365,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO66253",
+    "id": "PCPE-66253",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Lenocínio e ação penal",
@@ -1386,7 +1375,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO66253); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -1415,7 +1404,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO60605",
+    "id": "PCPE-60605",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Estupro e Estupro de Vulnerável",
@@ -1425,7 +1414,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO60605); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -1454,7 +1443,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO3687",
+    "id": "PCPE-3687",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a pessoa",
     "subassunto": "Homicídio",
@@ -1464,7 +1453,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada (acervo RadarDSO, DSO3687); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 120,
@@ -1493,7 +1482,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO57966",
+    "id": "PCPE-57966",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a pessoa",
     "subassunto": "Feminicídio",
@@ -1503,7 +1492,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO57966); gabarito conferido na plataforma; comentário QuestLab; opções adaptadas pela plataforma de origem à Lei 14.994/2024 (o item original de 2023 era diferente)",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab; opções adaptadas à Lei 14.994/2024 (o item original de 2023 era diferente)",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -1532,7 +1521,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO5385",
+    "id": "PCPE-5385",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a pessoa",
     "subassunto": "Calúnia, Difamação e Injúria",
@@ -1542,7 +1531,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO5385); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 45,
@@ -1570,7 +1559,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO4950",
+    "id": "PCPE-4950",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a pessoa",
     "subassunto": "Crimes contra a Liberdade Pessoal",
@@ -1580,7 +1569,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO4950); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -1609,7 +1598,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO44895",
+    "id": "PCPE-44895",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a pessoa",
     "subassunto": "Lesão: Leve, Grave e Gravíssima",
@@ -1619,7 +1608,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO44895); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -1647,7 +1636,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO44887",
+    "id": "PCPE-44887",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a pessoa",
     "subassunto": "Homicídio",
@@ -1657,7 +1646,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO44887); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -1686,7 +1675,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO3693",
+    "id": "PCPE-3693",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a pessoa",
     "subassunto": "Homicídio",
@@ -1696,7 +1685,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO3693); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -1724,7 +1713,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO2198",
+    "id": "PCPE-2198",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a pessoa",
     "subassunto": "Induzimento, Instigação ou Auxílio a Suicídio ou a Automutilação",
@@ -1734,7 +1723,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO2198); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -1763,7 +1752,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO5972",
+    "id": "PCPE-5972",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a pessoa",
     "subassunto": "Calúnia, Difamação e Injúria",
@@ -1773,7 +1762,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO5972); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 120,
@@ -1802,7 +1791,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO5404",
+    "id": "PCPE-5404",
     "disciplina": "Direito Penal",
     "assunto": "Concurso de pessoas",
     "subassunto": "Autoria colateral",
@@ -1812,7 +1801,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO5404); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -1841,7 +1830,7 @@ const QUESTOES_PCPE_LOTE208 = [
     }
   },
   {
-    "id": "PCPE-DSO5388",
+    "id": "PCPE-5388",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a pessoa",
     "subassunto": "Exceção da Verdade e Retratação",
@@ -1851,7 +1840,7 @@ const QUESTOES_PCPE_LOTE208 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO5388); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,

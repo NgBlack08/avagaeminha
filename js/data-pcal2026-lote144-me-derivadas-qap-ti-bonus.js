@@ -1,5 +1,5 @@
 /* =====================================================================
-   QUESTLAB — Lote 144: MÚLTIPLA ESCOLHA DERIVADA DO BÔNUS DE TI (QAPs DSO)
+   QUESTLAB — Lote 144: MÚLTIPLA ESCOLHA DERIVADA DO BÔNUS DE TI (cadernos do curso)
 
    MÉTODO E REGRAS: os dos lotes 98, 106, 112, 117, 129, 134 e 142. Cada
    item reúne quatro afirmativas I–IV que já existem no banco como itens
@@ -12,7 +12,7 @@
 const BASE144 = {
   concurso: "PCAL", cargo: ["Escrivão", "Agente"], ano: 2026,
   tipo: "ME", probReaparecer: 0.8,
-  origem: "Autoral QuestLab — múltipla escolha derivada de itens C/E do bônus de TI dos QAPs DSO já no banco (lote 143); IDs de origem no subassunto",
+  origem: "Autoral QuestLab — múltipla escolha derivada de itens C/E do bônus de TI dos cadernos do curso já no banco (lote 143); IDs de origem no subassunto",
 };
 
 const QUESTOES_PCAL_LOTE144 = [

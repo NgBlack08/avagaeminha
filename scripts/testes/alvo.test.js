@@ -92,8 +92,20 @@ test("Beta: sanidade da função de distribuição", () => {
   assert.ok(Math.abs(app.json("betaCdf(0.9, 30, 10)") - (1 - 0.0) ) < 0.001 || app.json("betaCdf(0.9, 30, 10)") > 0.99);
 });
 
+test("Legislação Estadual tem questões de treino para os dois cargos da PC-PE", () => {
+  for (const cargo of ["Agente", "Escrivão"]) {
+    const leg = disc(appPCPE(cargo), "Legislação Estadual (PE)");
+    assert.equal(leg.statusId, "naoIniciada");
+    assert.ok(leg.novas >= 12);
+  }
+});
+
 test("disciplina sem questão no banco aparece como 'sem questões', não some", () => {
   const app = appPCPE();
+  // Simula o edital sem questões de treino, apenas neste contexto isolado.
+  app.rodar(`for (const q of QUESTOES) {
+    if (!q.caderno && q.disciplina === "Legislação Estadual (PE)") q.disciplina = "Disciplina de teste";
+  }`);
   const leg = disc(app, "Legislação Estadual (PE)");
   assert.equal(leg.statusId, "semQuestoes");
   assert.equal(leg.itens, 4);
@@ -101,7 +113,9 @@ test("disciplina sem questão no banco aparece como 'sem questões', não some",
   assert.ok(plano.semQuestoes.some(d => d.disciplina === "Legislação Estadual (PE)"));
 
   const esc = appPCPE("Escrivão");
-  assert.equal(disc(esc, "Arquivologia").statusId, "semQuestoes");
+  assert.equal(disc(app, "Arquivologia"), undefined);
+  assert.equal(disc(esc, "Arquivologia").statusId, "naoIniciada");
+  assert.ok(disc(esc, "Arquivologia").novas >= 7);
   assert.equal(disc(esc, "Arquivologia").itens, 10);
   assert.equal(disc(esc, "Contabilidade e Análise Financeira"), undefined);
 });

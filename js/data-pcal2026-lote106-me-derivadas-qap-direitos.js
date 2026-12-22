@@ -1,9 +1,9 @@
 /* =====================================================================
-   QUESTLAB — Lote 106: MÚLTIPLA ESCOLHA DERIVADA DOS QAPs DE DIREITOS
+   QUESTLAB — Lote 106: MÚLTIPLA ESCOLHA DERIVADA DOS cadernos DE DIREITOS
 
    MÉTODO: o do lote 98. Cada item reúne, sob um enunciado comum, quatro
    afirmativas I–IV que já existem no banco como itens CERTO/ERRADO dos
-   lotes 100 a 105 (itens de prova dos QAPs do curso DSO), com cinco
+   lotes 100 a 105 (itens de prova dos cadernos do curso DSO), com cinco
    alternativas combinatórias. O valor de verdade de cada afirmativa NÃO
    foi redigido agora: o gerador o lê do gabarito do item de origem e
    monta a alternativa correta a partir dele. `subassunto` lista os IDs.
@@ -36,7 +36,7 @@
 const BASE106 = {
   concurso: "PCAL", cargo: ["Escrivão", "Agente"], ano: 2026,
   tipo: "ME", probReaparecer: 0.8,
-  origem: "Autoral QuestLab — múltipla escolha derivada de itens C/E dos QAPs DSO já no banco (lotes 100 a 105); IDs de origem no subassunto",
+  origem: "Autoral QuestLab — múltipla escolha derivada de itens C/E dos cadernos do curso já no banco (lotes 100 a 105); IDs de origem no subassunto",
 };
 
 const QUESTOES_PCAL_LOTE106 = [

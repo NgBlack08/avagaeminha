@@ -13,9 +13,9 @@
 
 const QUESTOES_PMBA_LOTE201 = [
   {
-    id: "PMBA-DSO7333", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Acumulação de cargos — alcance da vedação",
+    id: "PMBA-7333", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Acumulação de cargos — alcance da vedação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO7333), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acerca das disposições constitucionais sobre agentes públicos, assinale a alternativa incorreta.",
     alternativas: [
@@ -39,9 +39,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO7214", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Associação sindical do servidor",
+    id: "PMBA-7214", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Associação sindical do servidor",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO7214), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Considere as regras básicas aplicáveis no Direito Administrativo para assinalar a alternativa correta sobre a associação sindical.",
     alternativas: [
@@ -65,9 +65,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO67064", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Fundação de direito privado e delegação do poder de polícia",
+    id: "PMBA-67064", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Fundação de direito privado e delegação do poder de polícia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "FCC - 2025 — questão do acervo RadarDSO (DSO67064), gabarito conferido na plataforma",
+    origem: "FCC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Lei do Estado X autoriza a instituição de fundação voltada a proteção e defesa do consumidor, com poderes para exercicio do poder de policia relativo ao tema. O Governador do Estado, por meio de Decreto, aprova o Estatuto da referida fundação, que é instituida por meio de escritura pública, registrada no cartório competente. Na situação narrada,",
     alternativas: [
@@ -91,9 +91,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO65157", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder disciplinar x poder regulamentar",
+    id: "PMBA-65157", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder disciplinar x poder regulamentar",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO65157), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O poder disciplinar é o poder que a administração tem de apurar e punir infrações. Trata-se, portanto, de poder conferido à Administração Pública, com o intuito de responsabilizar aqueles que cometem faltas em detrimento do interesse público, visando, dessa forma, à proteção da efetiva realização do interesse público. Para tanto, assinale a alternativa incorreta:",
     alternativas: [
@@ -117,9 +117,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO65156", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder regulamentar e decreto autônomo",
+    id: "PMBA-65156", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder regulamentar e decreto autônomo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO65156), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Os poderes da Administração Pública consistem em prerrogativas especiais e instrumentos que o ordenamento jurídico confere ao Estado para que este cumpra suas finalidades institucionais para a busca do interesse público.\nSobre esse tema, assinale a alternativa correta.",
     alternativas: [
@@ -142,9 +142,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO65151", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Fonte do poder normativo",
+    id: "PMBA-65151", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Fonte do poder normativo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO65151), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Os poderes da Administração Pública consistem em prerrogativas especiais e instrumentos que o ordenamento jurídico confere ao Estado para que este cumpra suas finalidades institucionais para a busca do interesse público. Diante desta afirmativa, assinale a alternativa incorreta.",
     alternativas: [
@@ -168,9 +168,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO63816", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Descentralização e ausência de hierarquia",
+    id: "PMBA-63816", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Descentralização e ausência de hierarquia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "IBFC - 2016 — questão do acervo RadarDSO (DSO63816), gabarito conferido na plataforma",
+    origem: "IBFC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Leia as afirmações abaixo e assinale a alternativa correta.\nI. A Administração Pública Indireta ou Descentralizada é a atuação estatal de forma indireta na prestação dos serviços públicos que se dá por meio de outras pessoas jurídicas, distintas da própria entidade política.\nII. Na descentralização dos poderes não há vínculo hierárquico entre a Administração Central e as Entidades que recebem a titularidade e a execução destes poderes, portanto as entidades são subordinadas ao Estado.",
     alternativas: [
@@ -193,9 +193,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO63815", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Administração direta — titularidade e execução",
+    id: "PMBA-63815", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Administração direta — titularidade e execução",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "IBFC - 2016 — questão do acervo RadarDSO (DSO63815), gabarito conferido na plataforma",
+    origem: "IBFC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Administração Pública Centralizada ou Direta existe em todos os níveis das Esferas do Governo. É em si a própria Administração Pública. Na Administração Pública Direta a atividade administrativa é exercida pelo próprio governo que atua diretamente por meio de seus órgãos, isto é, das unidades que são simples repartições interiores de sua pessoa e que por isso dele não se distinguem.\nSobre esse assunto assinale a alternativa incorreta.",
     alternativas: [
@@ -218,9 +218,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61678", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Poder normativo das agências reguladoras",
+    id: "PMBA-61678", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Poder normativo das agências reguladoras",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO61678), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "O poder normativo exercido pelas agências reguladoras",
     alternativas: [
@@ -244,9 +244,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61677", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Agência executiva — características",
+    id: "PMBA-61677", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Agência executiva — características",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "FCC - 2014 — questão do acervo RadarDSO (DSO61677), gabarito conferido na plataforma",
+    origem: "FCC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O status de “agência executiva” constitui uma qualificação criada pela chamada “reforma gerencial” da Administração pública federal.\nNÃO é característica típica de tal figura jurídica,",
     alternativas: [
@@ -270,9 +270,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61676", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Poder normativo técnico e secundário",
+    id: "PMBA-61676", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Poder normativo técnico e secundário",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO61676), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "As agências reguladoras surgiram no Brasil a partir da década de 1990, inspiradas nó modelo norte-americano de independent regulatory agencies. Seu propósito é garantir regulação técnica, estável e menos sujeita a oscilações políticas imediatas, sobretudo em setores complexos ou com características de monopólio natural. De acordo com o ordenamento jurídico brasileiro e na forma consolidada pela doutrina e jurisprudência sobre o tema, tem-se que",
     alternativas: [
@@ -296,9 +296,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61675", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Regulamento x regulação",
+    id: "PMBA-61675", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Regulamento x regulação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "FCC - 2017 — questão do acervo RadarDSO (DSO61675), gabarito conferido na plataforma",
+    origem: "FCC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Sobre os conceitos de poder regulamentar ou regulamento e regulação, considere as assertivas abaixo:\nI. A regulação, em sentido estrito, pode ser definida como atividade estatal que controla o comportamento dos agentes econômicos para alinhá-lo ao interesse público, primário e secundário, de acordo com as políticas vigentes.\nII. O poder regulamentar é atribuição privativa do Chefe do Executivo, exercida por meio da edição de decretos que visam à explicitar e viabilizar a execução das leis editadas, não podendo, salvo as exceções expressas no texto constitucional, possuir conteúdo que inove o conteúdo do diploma regulamentado.\nIII. A atividade de regulação no ordenamento brasileiro envolve a delegação do poder regulamentar às agências reguladoras, de natureza autárquica ou fundacional, que cuidam de dar execução e o detalhamento técnico necessário à execução das leis que regulam o setor, mas cujo conteúdo demasiado genérico não é suficiente para tanto.\nEstá correto o que consta em",
     alternativas: [
@@ -322,9 +322,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61674", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Natureza jurídica das agências reguladoras",
+    id: "PMBA-61674", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Natureza jurídica das agências reguladoras",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO61674), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "As agências reguladoras, enquanto entidades integrantes da Administração indireta, são constituídas na forma de",
     alternativas: [
@@ -348,9 +348,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61673", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Agência reguladora x agência executiva",
+    id: "PMBA-61673", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Agência reguladora x agência executiva",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2014,
-    origem: "FCC - 2014 — questão do acervo RadarDSO (DSO61673), gabarito conferido na plataforma",
+    origem: "FCC - 2014 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A propósito das semelhanças e distinções entre as agências executivas e as agências reguladoras, é correto destacar que",
     alternativas: [
@@ -374,9 +374,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61672", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Agência executiva, autarquia e estatais",
+    id: "PMBA-61672", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Agência executiva, autarquia e estatais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "FCC - 2012 — questão do acervo RadarDSO (DSO61672), gabarito conferido na plataforma",
+    origem: "FCC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "As características\nI. qualificação conferida por decreto a autarquia ou fundação que celebre contrato de gestão para melhoria de eficiência e redução de custos.\nII. criação por lei, personalidade jurídica pública e capacidade de autoadministração.\nIII. criação autorizada por lei e personalidade jurídica de direito privado.\nReferem-se, respectivamente, às entidades",
     alternativas: [
@@ -400,9 +400,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61671", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Graus de autonomia: reguladora x executiva",
+    id: "PMBA-61671", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Graus de autonomia: reguladora x executiva",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO61671), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No âmbito da Reforma do Aparelho do Estado e da busca por maior eficiência e especialização na Administração Pública brasileira, surgiram os modelos de Agências Executivas e Agências Reguladoras. Ambas possuem naturezas jurídicas, finalidades e, principalmente, graus de autonomia distintos em relação à Administração Direta, já que",
     alternativas: [
@@ -426,9 +426,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61669", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Quem é e quem não é agência reguladora",
+    id: "PMBA-61669", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Quem é e quem não é agência reguladora",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "FCC - 2020 — questão do acervo RadarDSO (DSO61669), gabarito conferido na plataforma",
+    origem: "FCC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "As Agências Reguladoras têm por finalidade regular a prestação de serviços públicos com o intuito de garantirem o direito do cidadão-usuário à qualidade desses serviços. Elas diferem das agências executivas no que tange, principalmente, à autonomia.\nNÃO é considerada uma Agência Reguladora:",
     alternativas: [
@@ -452,9 +452,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61668", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Finalidade das agências reguladoras",
+    id: "PMBA-61668", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Finalidade das agências reguladoras",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "IBFC - 2015 — questão do acervo RadarDSO (DSO61668), gabarito conferido na plataforma",
+    origem: "IBFC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     textoApoio: "A Administração Pública descentralizada ou indireta é exercida por pessoas jurídicas que não se confundem com os entes federados, criadas pelos mesmos, a saber:\nautarquias, fundações públicas, empresas públicas, sociedades de economia mista, associações publicas.\nCom a reforma do Estado empreendida ao longo da década de 90, o instituto da autarquia foi revisitado, com a criação das agências reguladoras, as quais possuem natureza jurídica de autarquias em regime especial.",
     enunciado: "Leia as afirmativas a seguir e assinale a alternativa correta:\nI. As agências reguladoras foram criadas para fiscalizar a prestação de serviços públicos praticados pela iniciativa privada.\nII. As agências reguladoras foram criadas para controlar a qualidade na prestação dos serviços públicos praticados pela iniciativa privada.\nIII. As agências reguladoras foram criadas para estabelecerem regras dos serviços públicos praticados pela iniciativa privada.\nIV. As agências reguladoras foram criadas para receberem as normas e regras da iniciativa privada nos serviços públicos à serem praticados.",
@@ -478,9 +478,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61667", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Audiência pública — decisão colegiada",
+    id: "PMBA-61667", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Audiência pública — decisão colegiada",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO61667), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Relativamente às agências reguladoras, classificadas doutrinariamente como autarquias especiais, assinale a alternativa incorreta.",
     alternativas: [
@@ -503,9 +503,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61666", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Lei 13.848/2019 — processo decisório",
+    id: "PMBA-61666", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Lei 13.848/2019 — processo decisório",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO61666), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Recentemente foi publicada a Lei n° 13.848 de 25 de junho de 2019 que dispõe sobre a gestão, a organização, o processo decisório e o controle social das agências reguladoras.\nSobre o assunto, analise as afirmativas abaixo.\nI. A agência reguladora deverá observar, em suas atividades, a devida adequação entre meios e fins, vedada a imposição de obrigações, restrições e sanções em medida superior àquela necessária ao atendimento do interesse público.\nII. O processo de decisão da agência reguladora referente a regulação terá caráter individual e discricionário.\nIII. A agência reguladora deverá indicar os pressupostos de fato e de direito que determinarem suas decisões, inclusive a respeito da edição ou não de atos normativos.\nAssinale a alternativa correta.",
     alternativas: [
@@ -528,9 +528,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61665", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Conceito de agência executiva",
+    id: "PMBA-61665", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Conceito de agência executiva",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2012,
-    origem: "IBFC - 2012 — questão do acervo RadarDSO (DSO61665), gabarito conferido na plataforma",
+    origem: "IBFC - 2012 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "É a denominação dada à qualificação concedida, por decreto específico, a autarquias ou fundações que celebrem contrato de gestão com a Administração a que se achem vinculadas, para melhorar a eficiência e reduzir custos:",
     alternativas: [
@@ -554,9 +554,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61664", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Quarentena e vedações dos dirigentes",
+    id: "PMBA-61664", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Quarentena e vedações dos dirigentes",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO61664), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A criação de Agências Reguladoras se deu com o Programa Nacional de Desestatização.\nSendo assim, analise as afirmativas abaixo:\nI. A natureza especial conferida à agência reguladora é caracterizada pela ausência de tutela ou de subordinação hierárquica, pela autonomia funcional, decisória, administrativa e financeira e pela investidura a termo de seus dirigentes e estabilidade durante os mandatos.\nII. Os membros do Conselho Diretor ou da Diretoria Colegiada ficam impedidos de exercer atividade ou de prestar qualquer serviço no setor regulado pela respectiva agência, por período de 4 (quatro) meses, contados da exoneração ou do término de seu mandato, assegurada a remuneração compensatória.\nIII. É vedada a indicação para o Conselho Diretor ou a Diretoria Colegiada de pessoa que tenha atuado, nos últimos 30 (trinta) meses, como participante de estrutura decisória de partido político ou em trabalho vinculado a organização, estruturação e realização de campanha eleitoral.\nIV. O Conselho Administrativo de Defesa Econômica notificará a agência reguladora do teor da decisão sobre condutas potencialmente anticompetitivas cometidas no exercício das atividades reguladas, bem como das decisões relativas a atos de concentração julgados por aquele órgão, no prazo máximo de 24 (vinte e quatro) horas após a publicação do respectivo acórdão.\nAssinale a alternativa correta.",
     alternativas: [
@@ -579,9 +579,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61662", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Competências das agências federais",
+    id: "PMBA-61662", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Competências das agências federais",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO61662), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "As agências reguladoras são pessoas jurídicas de direito público que servem como um instrumento do Estado para regular e fiscalizar a atividade privada em alguns setores específicos da economia. Sobre as agências reguladoras existentes no Brasil, assinale a alternativa incorreta:",
     alternativas: [
@@ -605,9 +605,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61661", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Entidades da Administração indireta — V ou F",
+    id: "PMBA-61661", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Entidades da Administração indireta — V ou F",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO61661), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Analise as afirmativas abaixo, dê valores Verdadeiro (V) ou Falso (F).\n( ) Fundação é um patrimônio personalizado afetado a um fim. Sua personalização ocorre porque sobre o patrimônio incide normas jurídicas que o torna sujeito de direitos e obrigações. Seu objetivo é perseguir um interesse, sempre público, pré-determinado no ato de instituição.\n( ) Empresa pública é Pessoa Jurídica de Direito Privado, constituída por capital exclusivamente público, aliás, sua denominação decorre justamente da origem de seu capital, isto é, público, e poderá ser constituída em qualquer uma das modalidades empresariais.\n( ) Sociedade de Economia Mista é Pessoa Jurídica de Direito Privado, constituída por capital público e privado, por isso ser denominada como mista. A parte do capital público deve ser maior, pois a maioria das ações devem estar sob o controle do Poder Público.\nSomente poderá ser constituída na forma de S/A.\n( ) As autarquias e fundações públicas responsáveis por atividades e serviços exclusivos do Estado são chamadas agências executivas. Elas são a nova figura jurídica na administração pública indireta.\n( ) As agências reguladoras são entes administrativos cuja missão é regular e fiscalizar as atividades de um determinado setor.",
     alternativas: [
@@ -631,9 +631,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO61660", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Qualificação como agência executiva — quem concede",
+    id: "PMBA-61660", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agências reguladoras e executivas", subassunto: "Qualificação como agência executiva — quem concede",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO61660), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que diz respeito às mudanças institucionais, em especial com relação às agências executivas, analise as afirmativas abaixo.\nI. Agência executiva é a qualificação dada à autarquia ou fundação que celebre contrato de gestão com o órgão da Administração Direta a que se acha vinculada, para a melhoria da eficiência e redução de custos.\nII. O Poder Executivo poderá qualificar como Agência Executiva a autarquia ou fundação que tenha cumprido os seguintes requisitos: I - ter um plano estratégico de reestruturação e de desenvolvimento institucional em andamento; II - ter celebrado contrato de gestão com o respectivo Ministério supervisor.\nIII. A qualificação como Agência Executiva será feita em ato do Ministro da Justiça.\nAssinale a alternativa correta.",
     alternativas: [
@@ -656,9 +656,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60815", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder disciplinar — alcance e devido processo",
+    id: "PMBA-60815", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder disciplinar — alcance e devido processo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO60815), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que tange aos Poderes Administrativos, especialmente sobre o Poder Disciplinar, analise as afirmativas abaixo.\nI. Poder Disciplinar é o que cabe à Administração Pública para apurar infrações e aplicar penalidades aos servidores públicos e demais pessoas sujeitas à disciplina administrativa.\nII. O Poder Disciplinar não abrange as sanções impostas a particulares não sujeitos à disciplina interna da Administração, porque, nesse caso, as medidas punitivas encontram seu fundamento no Poder de Polícia do Estado.\nIII. Nenhuma penalidade pode ser aplicada sem prévia apuração por meio de procedimento legal, em que sejam assegurados o contraditório e a ampla defesa, com os meios e recursos a ela inerentes.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -681,9 +681,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60814", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Princípios explícitos e implícitos",
+    id: "PMBA-60814", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Princípios explícitos e implícitos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO60814), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Direito Administrativo é o conjunto harmônico de princípios e normas que regem os órgãos, os agentes e as atividades públicas tendentes a realizar os fins do Estado e a atender o interesse público. O Direito Administrativo impõe as regras jurídicas de organização e funcionamento do complexo estatal.\nAlguns princípios regem o Direito Administrativo: os princípios explícitos e os princípios implícitos. A esse respeito, analise as afirmativas a seguir:\nI. Nos princípios explícitos, a legalidade significa que o administrador público está, em toda a sua atividade funcional, sujeito aos mandamentos da lei e às exigências do bem comum, e deles não se pode afastar ou desviar, sob pena de praticar ato inválido e expor-se a responsabilidade disciplinar, civil e criminal, conforme o caso.\nII. Nos princípios explícitos, a moralidade administrativa constitui um pressuposto de validade de todo ato da Administração Pública e o gestor público, como ser humano dotado da capacidade de atuar, não poderá desprezar o elemento ético de sua conduta.\nIII. Nos princípios implícitos, a razoabilidade prevê a opção de um agente público, ao praticar um ato discricionário, não pode anular os atos anteriores em casos concretos sob pretexto de que foram praticados com base em errônea interpretação.\nIV. Nos princípios implícitos, a autotutela é um item importante pois, defrontando-se com seus erros, a Administração Pública deve revê-los para restaurar a situação de regularidade. Trata-se, antes de tudo, de um dever, não necessitando a Administração ser provocada para rever seus atos.\nAssinale a alternativa correta:",
     alternativas: [
@@ -707,9 +707,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60811", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder discricionário — conceito",
+    id: "PMBA-60811", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder discricionário — conceito",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "IBFC - 2016 — questão do acervo RadarDSO (DSO60811), gabarito conferido na plataforma",
+    origem: "IBFC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Pode-se conceituar os poderes administrativos como o conjunto de prerrogativas de direito público que a ordem jurídica confere aos agentes administrativos para o fim de permitir que o Estado alcance seus fins. Dentre as modalidades de poderes administrativos aquele que é a prerrogativa concedida aos agentes administrativos de elegerem, entre várias condutas possíveis, a que traduz maior conveniência e oportunidade para o interesse público sendo seu objetivo maior o atendimento aos interesses da coletividade.\nTrata-se do poder:",
     alternativas: [
@@ -732,9 +732,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60809", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder normativo x disciplinar",
+    id: "PMBA-60809", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder normativo x disciplinar",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO60809), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Analisados os princípios que estão na base de toda a função administrativa do Estado, é necessário examinar alguns dos poderes que deles decorrem para as autoridades administrativas; tais poderes são inerentes à Administração Pública pois, sem eles, ela não conseguiria fazer sobrepor-se a vontade da lei à vontade individual, o interesse público ao interesse privado. Embora o vocábulo poder dê a impressão de que se trata de faculdade da Administração, na realidade trata-se de poderdever, já que reconhecido ao poder público para que o exerça em benefício da coletividade; os poderes são, pois, irrenunciáveis.\nDentre os poderes administrativos citamos, o poder normativo, o disciplinar e os decorrentes da hierarquia. Assinale a alternativa incorreta sobre as características do poder normativo.",
     alternativas: [
@@ -757,9 +757,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60704", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Intranscendência, impessoalidade e autotutela",
+    id: "PMBA-60704", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Intranscendência, impessoalidade e autotutela",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO60704), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "Em relação aos princípios que regem o regime jurídico administrativo, analise as afirmativas abaixo:\nI. Em razão do Princípio da Intranscendência Subjetiva das Sanções, não pode ocorrer ou permanecer a inscrição do município em cadastros restritivos fundada em irregularidades na gestão anterior quando, na gestão sucessora, são tomadas as providências cabíveis à reparação dos danos eventualmente cometidos.\nII. O limite de idade para a inscrição em concurso público só se legitima em face do artigo 7º, inciso XXX, da Constituição, quando possa ser justificado pela natureza das atribuições do cargo a ser preenchido, sendo este um reflexo do Princípio da Impessoalidade.\nIII. A administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial. Este enunciado trata, sobretudo, do Princípio da Legalidade.\nIV. A Administração Pública pode anular seus próprios atos quando estes forem ilegais. No entanto, se a invalidação do ato administrativo repercute no campo de interesses individuais, faz-se necessária a instauração de procedimento administrativo, em respeito aos princípios do devido processo legal e da ampla defesa.\nAssinale a alternativa correta.",
     alternativas: [
@@ -782,9 +782,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60703", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Legalidade e moralidade — V ou F",
+    id: "PMBA-60703", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Legalidade e moralidade — V ou F",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "IBFC - 2015 — questão do acervo RadarDSO (DSO60703), gabarito conferido na plataforma",
+    origem: "IBFC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "As sentenças abaixo discorrem sobre alguns princípios básicos da Administração Pública. Baseado no tema, analise as sentenças, atribua valores verdadeiro (V) ou falso (F) e assinale a alternativa que representa a sequência correta de cima para baixo:\n( ) O princípio da legalidade, significa que somente nas atividades funcionais dentro das entidades privadas estamos sujeitos aos mandamentos da lei e às exigências do bem comum. Na administração pública este princípio legalmente não se aplica, não constituindo ato inválido, que exponha à responsabilidade disciplinar, civil ou criminal conforme o caso.\n( ) O princípio da moralidade assegura que, o administrador, ao agir, não deverá decidir somente pelo que é legal , conveniente, oportuno, mas também entre o honesto e o desonesto.",
     alternativas: [
@@ -807,9 +807,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60702", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Princípio da especialidade",
+    id: "PMBA-60702", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Princípio da especialidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO60702), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Analise o texto abaixo, adaptado da obra de Maria Sylvia Zanella Di Pietro.\n“Dos princípios da legalidade e da indisponibilidade do interesse público decorre, dentre outros, o da ______, concernente à ideia de descentralização administrativa.\nQuando o Estado cria pessoas jurídicas públicas administrativas – as autarquias – como forma de descentralizar a prestação de serviços públicos, a lei que cria a entidade estabelece com precisão as finalidades que lhe incumbe atender, de tal modo que não cabe aos seus administradores afastar-se dos objetivos definidos na lei; isto precisamente pelo fato de não terem a livre disponibilidade dos interesses públicos.\nEmbora esse princípio seja normalmente referido às autarquias, não há razão para negar a sua aplicação quanto às demais pessoas jurídicas, instituídas por lei, para integrarem a Administração Pública Indireta.”\n(DI PIETRO, Maria Sylvia Zanella. Direito administrativo. 30.ed. Rev., atual. e ampl. Rio de Janeiro: Forense, 2017, p. 108, adaptado).\nAssinale a alternativa que preencha corretamente a lacuna.",
     alternativas: [
@@ -832,9 +832,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60217", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Cargo público — elementos definidos em lei",
+    id: "PMBA-60217", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Cargo público — elementos definidos em lei",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO60217), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A Constituição Federal, em vários dispositivos, emprega os vocábulos cargo, emprego e função para designar realidades diversas, que existem paralelamente na Administração. Cumpre, pois, distingui‑las. Para bem compreender o sentido dessas expressões, é preciso partir da ideia de que na Administração Pública todas as competências são definidas na lei e distribuídas em três níveis diversos: pessoas jurídicas (União, Estados e Municípios), órgãos (Ministérios, Secretarias e suas subdivisões) e servidores públicos; estes ocupam cargos ou empregos ou exercem função. Daí a observação de Celso Antônio Bandeira de Mello (1975a:17):\n“cargo é a denominação dada à mais simples unidade de poderes e deveres estatais a serem expressos por um agente”.\nA respeito das várias competências previstas na Constituição para a União, Estados e Municípios, assinale alternativa incorreta.",
     alternativas: [
@@ -857,9 +857,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60216", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Deveres e indenizações do servidor (Lei 8.112)",
+    id: "PMBA-60216", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Deveres e indenizações do servidor (Lei 8.112)",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO60216), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Sobre os direitos, deveres e responsabilidades dos servidores, analise as afirmativas abaixo.\nI. O servidor público responde civil, penal e administrativamente pelo exercício irregular de suas atribuições.\nII. É facultativo ao servidor público representar contra ilegalidade, omissão ou abuso de poder.\nIII. Conceder-se-á indenização de transporte ao servidor que realizar despesas com a utilização de meio próprio de locomoção para a execução de serviços externos, por força das atribuições próprias do cargo, conforme se dispuser em regulamento.\nAssinale a alternativa correta.",
     alternativas: [
@@ -883,9 +883,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60215", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Agente público, cargo e função",
+    id: "PMBA-60215", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Agente público, cargo e função",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO60215), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Agentes públicos são todas as pessoas físicas incumbidas de exercer alguma função estatal, definitiva ou transitoriamente. A esse respeito, assinale a alternativa correta.",
     alternativas: [
@@ -909,9 +909,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60214", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Princípios expressos do art. 37 — V ou F",
+    id: "PMBA-60214", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Princípios expressos do art. 37 — V ou F",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO60214), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Os Princípios Constitucionais Expressos estão previstos no artigo 37, caput, da Constituição da República de 1988, os quais são aplicáveis a todos os institutos do Direito Administrativo. Sobre o assunto supracitado, analise as afirmativas abaixo, dê valores Verdadeiro (V) ou Falso (F).\n( ) Moralidade: obrigação de honestidade e de probidade.\nSer honesto quer dizer ser fiel ao interesse público definido na lei. É exigido da Administração como um todo, de cada agente público e também dos particulares que se relacionam com a Administração.\n( ) Publicidade: como a Administração não é titular do interesse público, o qual pertence ao povo, tudo aquilo que acontece na esfera administrativa deve ser publicizado. É o dever de clareza e de transparência que a Administração deve ter em relação aos titulares do interesse público.\n( ) Legalidade: também chamado de princípio da juridicidade, exige adequação de toda e qualquer conduta administrativa a todo o ordenamento jurídico, nele estando incluídos todas as normas e todos os princípios. Enquanto o particular é livre para fazer tudo o que não seja proibido, a Administração só pode agir se a lei ordenar, nos termos que a lei traz, no condicionamento da lei e no tempo que a lei determina.\nSe a lei não traz qualquer comando, a Administração não pode agir.\n( ) Eficiência: foi tornado expresso no caput do art. 37 da CR/88, por meio da Emenda Constitucional nº 19/98. Antes da emenda esse princípio não estava escrito na Constituição, pois era implícito, no entanto, a Administração já tinha o dever de ser eficiente, independente da ordem estar escrita ou não.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -934,9 +934,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60197", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Deveres do servidor — V ou F",
+    id: "PMBA-60197", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Deveres do servidor — V ou F",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO60197), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Quanto aos Direitos e Deveres dos servidores públicos, os regimes jurídicos modernos salientam uma série de deveres aos servidores públicos como requisitos para o bom desempenho de suas atividades, regulando o funcionamento dos serviços públicos. Analise as afirmações que apresentam alguns deveres dos servidores públicos e dê valores Verdadeiro (V) ou Falso (F).\n( ) O dever de lealdade exige do servidor maior dedicação ao serviço e o integral respeito às leis e as instituições.\n( ) O dever de obediência impõe ao servidor o acatamento às ordens legais de seus superiores e sua fiel execução.\n( ) O dever da ilicitude dos atos praticados de forma imparcial que constituem o ato de improbidade administrativa.\n( ) O dever de conduta ética que decorre do princípio constitucional da moralidade administrativa e impõe ao servidor sua conduta.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -960,9 +960,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO60118", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Responsabilidade civil, penal e administrativa",
+    id: "PMBA-60118", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Responsabilidade civil, penal e administrativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO60118), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O servidor público sujeita-se à responsabilidade civil, penal e administrativa decorrente do exercício do cargo, emprego ou função. Acerca dessas formas de responsabilização, assinale a alternativa incorreta.",
     alternativas: [
@@ -985,9 +985,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO59978", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Prazo da estabilidade",
+    id: "PMBA-59978", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Prazo da estabilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2015,
-    origem: "IBFC - 2015 — questão do acervo RadarDSO (DSO59978), gabarito conferido na plataforma",
+    origem: "IBFC - 2015 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa correta quanto ao tempo de efetivo exercício para que os servidores nomeados para cargo de provimento efetivo em virtude de concurso público adquiram estabilidade.",
     alternativas: [
@@ -1010,9 +1010,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO59970", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Acumulação permitida",
+    id: "PMBA-59970", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Acumulação permitida",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2017,
-    origem: "IBFC - 2017 — questão do acervo RadarDSO (DSO59970), gabarito conferido na plataforma",
+    origem: "IBFC - 2017 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Assinale a alternativa que apresenta exceção à vedação de acumulação remunerada de cargos públicos:",
     alternativas: [
@@ -1035,9 +1035,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO59969", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Regras remuneratórias do art. 37",
+    id: "PMBA-59969", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Regras remuneratórias do art. 37",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO59969), gabarito conferido na plataforma",
+    origem: "IBFC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Analise as seguintes afirmações, referentes à Administração Pública:\nI. É vedado ao servidor público civil o direito à livre associação sindical.\nII. Os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário deverão ser superiores aos pagos pelo Poder Executivo.\nIII. É vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para efeito de remuneração de pessoal do serviço público.\nIV. Os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores.\nEstá CORRETO, apenas, o que se afirma em:",
     alternativas: [
@@ -1061,9 +1061,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO59966", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Acumulação — professor, saúde e vereador",
+    id: "PMBA-59966", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Acumulação — professor, saúde e vereador",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "IBFC - 2016 — questão do acervo RadarDSO (DSO59966), gabarito conferido na plataforma",
+    origem: "IBFC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Quanto à acumulação de cargos, empregos e funções públicas, analise os itens abaixo e a seguir, assinale a alternativa correta:\nI. É hipótese de acumulação constitucionalmente autorizada a de dois cargos de professor.\nII. É hipótese de acumulação constitucionalmente autorizada a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas\nIII. A de um cargo de vereador com outro cargo, emprego ou função pública",
     alternativas: [
@@ -1086,9 +1086,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO59949", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Hipóteses de perda do cargo pelo estável",
+    id: "PMBA-59949", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Hipóteses de perda do cargo pelo estável",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO59949), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O servidor efetivo e estável não possui uma garantia contra qualquer forma de demissão. A Constituição Federal (CF) apresenta hipóteses em que o servidor estável poderá perder o cargo de forma não voluntária. Sobre isso, analise as afirmativas abaixo e dê valores Verdadeiros (V) ou Falso (F).\n( ) Sentença judicial transitada em julgado.\n( ) Processo administrativo com ampla defesa.\n( ) Insuficiência de desempenho, verificada mediante avaliação periódica, na forma de lei complementar, assegurada ampla defesa.\n( ) Excesso de despesa com pessoal, nos termos do art. 169, §4º.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1111,9 +1111,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO59948", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Estabilidade — prazo e avaliação especial",
+    id: "PMBA-59948", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Estabilidade — prazo e avaliação especial",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO59948), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A estabilidade como o direito de permanência no serviço público, destinado aos servidores detentores de cargo de provimento efetivo. As regras sobre a estabilidade estão disciplinadas no art. 41 da Constituição Federal, com a redação dada pela Emenda Constitucional.\nAssinale a alternativa que apresenta qual o tempo necessário de efetivo exercício para aquisição da estabilidade.",
     alternativas: [
@@ -1136,9 +1136,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO59947", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Estabilidade e disponibilidade",
+    id: "PMBA-59947", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Estabilidade e disponibilidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2016,
-    origem: "IBFC - 2016 — questão do acervo RadarDSO (DSO59947), gabarito conferido na plataforma",
+    origem: "IBFC - 2016 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A respeito das disposições da Constituição da República concernentes aos servidores públicos, leia as afirmativas a seguir e assinale a alternativa correta:\nI. São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.\nII. Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.\nIII. Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em readaptação, com remuneração integral ao tempo de serviço, até seu adequado aproveitamento em outra função.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1161,9 +1161,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO59595", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Alcance do teto remuneratório",
+    id: "PMBA-59595", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Alcance do teto remuneratório",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "FCC - 2018 — questão do acervo RadarDSO (DSO59595), gabarito conferido na plataforma",
+    origem: "FCC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Integram o universo de agentes alcançados pelo teto remuneratório constitucional, previsto no artigo 37, XI, da Constituição Federal, os servidores públicos ocupantes de cargos,",
     alternativas: [
@@ -1187,9 +1187,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO59590", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Teto remuneratório — regras",
+    id: "PMBA-59590", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Teto remuneratório — regras",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO59590), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O teto remuneratório dos servidores públicos previstos no inciso XI do art. 37 da Constituição Federal de 1988",
     alternativas: [
@@ -1213,9 +1213,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO59390", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Conceitos dos poderes administrativos",
+    id: "PMBA-59390", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Conceitos dos poderes administrativos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO59390), gabarito conferido na plataforma",
+    origem: "IBFC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com relação aos Poderes da Administração Pública, analise as assertivas abaixo.\nI. Poder Hierárquico tem por objetivo ordenar, coordenar, controlar e corrigir as atividades administrativas, no âmbito interno da Administração Pública.\nII. Poder Disciplinar é aquele de que dispõe a Administração Pública para controlar o desempenho das funções e das condutas internas de seus servidores, responsabilizando-os pelas infrações que cometer.\nIII. Poder Regulamentar é a faculdade que permite ao Chefe do Executivo de aclarar a lei para sua correta execução.\nIV. Poder de Polícia é a faculdade de que dispõe a Administração Pública para condicionar e restringir o uso e gozo de bens, atividades e direitos individuais, em benefício da coletividade ou do próprio Estado.\nEstá correto o que se afirma em:",
     alternativas: [
@@ -1238,9 +1238,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO58776", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Probidade, improbidade e discricionariedade",
+    id: "PMBA-58776", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Probidade, improbidade e discricionariedade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO58776), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Probidade e discricionariedade são conceitos fundamentais no direito administrativo, especialmente no contexto da administração pública. Ambos desempenham um papel crucial na atuação dos agentes públicos e na gestão dos recursos públicos A Constituição Federal de 1988, em seu artigo 37, estabelece a probidade como um dos princípios fundamentais da administração pública. Analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Probidade: refere-se à honestidade, integridade e lealdade no exercício da função pública. É um princípio fundamental da administração pública e está intimamente ligado à moralidade e à ética no serviço público.\n( ) Improbidade administrativa: refere-se a atos que violam o princípio da probidade administrativa incluem enriquecimento ilícito, danos aos cofres públicos e violação de princípios da administração pública.\n( ) Discricionariedade é o poder conferido à administração pública para escolher, dentro dos limites da lei, a melhor solução para atender ao interesse público em situações em que a lei permite margem de liberdade na tomada de decisões.\n( ) A discricionariedade oferece liberdade de escolha, mas essa liberdade deve ser exercida em conformidade com os princípios da administração pública. O desvio de poder ou a utilização inadequada da discricionariedade pode ser objeto de controle judicial e resultar em anulação do ato administrativo.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1263,9 +1263,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO58775", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Mérito administrativo",
+    id: "PMBA-58775", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Mérito administrativo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO58775), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Para Celso Antônio Bandeira de Mello \"Mérito é o campo de liberdade suposto na lei que, efetivamente, venha a remanescer no caso concreto, para que o administrador, segundo critérios de conveniência e oportunidade, se decida entre duas ou mais soluções admissível perante ele, tendo em vista o exato atendimento da finalidade legal, dada a impossibilidade de ser objetivamente reconhecida qual delas seria a única adequada.\"\nEm relação a afirmação acima, assinale a alternativa correta quanto ao fato do mérito ser um ato administrativo que se relaciona:",
     alternativas: [
@@ -1289,9 +1289,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO58749", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Poder de polícia — conceito legal",
+    id: "PMBA-58749", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Poder de polícia — conceito legal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2019,
-    origem: "IBFC - 2019 — questão do acervo RadarDSO (DSO58749), gabarito conferido na plataforma",
+    origem: "IBFC - 2019 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que diz respeito ao Poder de Polícia Administrativa, analise as afirmativas abaixo e assinale a alternativa correta.\nI. O exercício do Poder de Polícia Administrativa, quando desempenhado pelo órgão competente nos limites da lei aplicável, é considerado regular.\nII. A Administração Pública pode limitar e disciplinar direito, interesse ou liberdade quando exercer o Poder de Polícia Administrativa.\nIII. Não há definição expressa de Poder de Polícia na legislação brasileira.",
     alternativas: [
@@ -1314,9 +1314,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO58748", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Poder de polícia — fundamentos e delegação",
+    id: "PMBA-58748", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Poder de polícia — fundamentos e delegação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO58748), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O Estado precisa ter mecanismos próprios que lhe permitam atingir os fins que colima, mecanismos esses inseridos no direito positivo e qualificados como verdadeiros ³poderes´ ou prerrogativas especiais de direito público. Sobre o Poder de Polícia, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) O poder de polícia pode ser conceituado como a prerrogativa de direito público que, calcada na lei, autoriza a Administração Pública a restringir o uso e o gozo da liberdade e da propriedade em favor do interesse da coletividade.\n( ) A Constituição Federal autoriza a União, os Estados, o Distrito Federal e os Municípios a instituírem taxas em razão do exercício do poder de polícia.\n( ) A competência para exercer o poder de polícia é, em princípio, da pessoa federativa à qual a Constituição Federal conferiu o poder de regular a matéria.\n( ) A delegação não pode ser outorgada a pessoas de iniciativa privada, desprovidas de vinculação oficial com os entes públicos, visto que, por maior que seja a parceria que tenham com estes, jamais serão dotadas da potestade (ius imperii) necessária ao desempenho da atividade de polícia.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -1340,9 +1340,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO58746", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Atributos do poder de polícia",
+    id: "PMBA-58746", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Atributos do poder de polícia",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2013,
-    origem: "IBFC - 2013 — questão do acervo RadarDSO (DSO58746), gabarito conferido na plataforma",
+    origem: "IBFC - 2013 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Conforme tradicional classificação doutrinária, consideram-se atributos do poder de polícia:",
     alternativas: [
@@ -1366,9 +1366,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO58745", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Autoexecutoriedade",
+    id: "PMBA-58745", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Autoexecutoriedade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO58745), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O poder de polícia é importante instrumento de atuação estatal, visando a preservar os direitos da coletividade. Acerca desse tema, assinale a alternativa correta.",
     alternativas: [
@@ -1391,9 +1391,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO58743", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Poder de polícia — licença, atributos e espécies",
+    id: "PMBA-58743", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Poder de polícia — licença, atributos e espécies",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO58743), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "A respeito do Poder de Polícia, analise as afirmativas abaixo.\nI. O exemplo mais comum do ato de polícia vinculado é o da licença.\nII. Costuma-se apontar como atributos do poder de polícia a discricionariedade, a autoexecutoriedade e a exigibilidade.\nIII. O fundamento do poder de polícia é o princípio da predominância do interesse público sobre o particular, que dá à Administração posição de supremacia sobre os administrados.\nIV. O poder de polícia que o Estado exerce pode incidir em duas áreas de atuação estatal: na administrativa e na judiciária. A principal diferença que se costuma apontar entre as duas está no caráter repressivo da polícia administrativa e no preventivo da polícia judiciária.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1416,9 +1416,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO56637", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Responsabilidade civil, administrativa e penal",
+    id: "PMBA-56637", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Responsabilidade civil, administrativa e penal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO56637), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Com relação ao Direito Administrativo, especificamente sobre a responsabilidade dos agentes públicos em praticar um ato, leia as afirmações abaixo e assinale a alternativa correta.\nI. Responsabilidade civil é de ordem patrimonial e impõe a aquele que causa dano a outrem a obrigação de repará-lo. Para se configurar exige-se ação ou omissão antijurídica, culpa ou dolo, relação de causalidade entre a ação ou omissão e o dano verificado e a ocorrência de um dano material ou moral.\nII. Responsabilidade administrativa é a que o servidor responde administrativamente pelos ilícitos administrativos definidos na legislação estatutária.\nIII. Responsabilidade penal é a que o servidor responde penalmente quando pratica crime ou contravenção que tem como requisitos: a ação ou omissão antijurídica e típica, ou seja, corresponder ao tipo; dolo ou culpa, sem possibilidade de haver hipóteses de responsabilidade objetiva; relação de causalidade; dano ou perigo de dano; nem sempre é necessário que o dano se concretize.",
     alternativas: [
@@ -1441,9 +1441,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO5146", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder normativo — atos gerais e abstratos",
+    id: "PMBA-5146", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder normativo — atos gerais e abstratos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO5146), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Os poderes legalmente conferidos à Administração estão disponíveis para consecução do interesse público e em função de finalidades específicas previstas em lei e na Constituição. O poder que trata da função da Administração Pública de editar atos com efeitos gerais e abstratos, compreendendo a edição de decretos regulamentares, instruções normativas, regimentos, resoluções e deliberações, está descrito a seguir. Assinale a alternativa correta.",
     alternativas: [
@@ -1466,9 +1466,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO48798", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Avocação",
+    id: "PMBA-48798", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Avocação",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2026,
-    origem: "FCC - 2026 — questão do acervo RadarDSO (DSO48798), gabarito conferido na plataforma",
+    origem: "FCC - 2026 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O ato administrativo conhecido como \"avocação\" é manifestação típica do poder",
     alternativas: [
@@ -1492,9 +1492,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO42107", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Supremacia, indisponibilidade e impessoalidade",
+    id: "PMBA-42107", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Supremacia, indisponibilidade e impessoalidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42107), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A respeito dos princípios regentes da Administração Pública, analise as afirmativas abaixo.\nI. A despeito do princípio da supremacia do interesse público, os contratos administrativos não diferem daqueles firmados entre particulares, sendo vedada à administração pública incluir cláusulas de modificação ou rescisão unilateral em seus contratos.\nII. O princípio da indisponibilidade do interesse público serve para limitar a atuação do agente público, revelando-se um contrapeso à superioridade derivada do princípio da supremacia do interesse público.\nIII. O princípio da impessoalidade estabelece que a atuação do agente público deve basear-se na ausência de subjetividade, ficando esse impedido de considerar quaisquer inclinações e interesses pessoais, próprios ou de terceiros.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1517,9 +1517,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO42061", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder hierárquico — delegar e avocar",
+    id: "PMBA-42061", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder hierárquico — delegar e avocar",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO42061), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A respeito do poder hierárquico no âmbito da Administração Pública, é correto afirmar que:",
     alternativas: [
@@ -1542,9 +1542,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO42060", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Decreto regulamentar de programa social",
+    id: "PMBA-42060", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Decreto regulamentar de programa social",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO42060), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Editada lei instituindo programa de regularização fundiária para atendimento de famílias de baixa renda instaladas em núcleos habitacionais informais, foi elaborada minuta de decreto estabelecendo os critérios de identificação dos ocupantes, dimensão das unidades e procedimento para solicitação do benefício.\nA edição do decreto expressa manifestação do poder:",
     alternativas: [
@@ -1568,9 +1568,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO42059", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Decreto que detalha programa fiscal",
+    id: "PMBA-42059", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Decreto que detalha programa fiscal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO42059), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A edição de um decreto para disciplinar e detalhar programa de auxílio e anistia fiscais implementado por um Município por meio de lei, com vistas a estabelecer os percentuais de desconto dos encargos financeiros em proporção aos valores de entrada e número de parcelas de pagamento do saldo remanescente caracteriza exercício do poder",
     alternativas: [
@@ -1594,9 +1594,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO42054", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Discricionariedade x arbitrariedade",
+    id: "PMBA-42054", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Discricionariedade x arbitrariedade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO42054), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Sobre discricionariedade, vinculação e os elementos do ato administrativo, analise as afirmativas abaixo.\nI. Discricionariedade é sinônimo de arbitrariedade.\nII. A discricionariedade é verificada quando a lei deixa certa margem de liberdade de decisão diante do caso concreto, de tal modo que a autoridade poderá optar por uma dentre várias soluções possíveis, todas validas perante o direito.\nIII. O exercício da discricionariedade comumente é verificado nos elementos motivo e objeto do ato administrativo.\nAssinale a alternativa correta.",
     alternativas: [
@@ -1620,9 +1620,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO42048", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder vinculado",
+    id: "PMBA-42048", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder vinculado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO42048), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Quanto aos poderes administrativos é:",
     alternativas: [
@@ -1646,9 +1646,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO42047", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder discricionário — definição",
+    id: "PMBA-42047", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder discricionário — definição",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO42047), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O poder em que o administrador fica preso ao enunciado da lei, mas esta NÃO estabelece um único comportamento a ser adotado por ele em situações concretas corresponde ao poder da Administração Pública conhecido como:",
     alternativas: [
@@ -1672,9 +1672,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO42044", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Discricionariedade — prerrogativa",
+    id: "PMBA-42044", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Discricionariedade — prerrogativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO42044), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "O poder da Administração Pública reconhecido como discricionário é aquele que gera prerrogativa de:",
     alternativas: [
@@ -1698,9 +1698,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO42004", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Agentes credenciados",
+    id: "PMBA-42004", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Agentes credenciados",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2021,
-    origem: "IBFC - 2021 — questão do acervo RadarDSO (DSO42004), gabarito conferido na plataforma",
+    origem: "IBFC - 2021 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Na classificação dos agentes públicos, são definidos como agentes credenciados aqueles que:",
     alternativas: [
@@ -1724,9 +1724,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO42000", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Art. 37 — cargos em comissão e funções de confiança",
+    id: "PMBA-42000", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Art. 37 — cargos em comissão e funções de confiança",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2025,
-    origem: "IBFC - 2025 — questão do acervo RadarDSO (DSO42000), gabarito conferido na plataforma",
+    origem: "IBFC - 2025 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O ordenamento jurídico brasileiro, ao tratar da Administração Pública Direta e Indireta, bem como das regras afetas ao regime jurídico dos servidores e o acesso destes a estrutura administrativa, previu que ______.\nAssinale a alternativa que preencha corretamente a lacuna.",
     alternativas: [
@@ -1749,9 +1749,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41993", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Cargo, emprego e função",
+    id: "PMBA-41993", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Cargo, emprego e função",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO41993), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Em relação à Administração Pública, analise as afirmativas abaixo.\nI. O servidor público que ocupa um cargo na Administração quer dizer que ela passou pelo processo de aprovação de um concurso público.\nII. No cargo efetivo o servidor será convidado a funções de direção, assessoramento ou chefia a critério da Administração.\nIII. O emprego público vai ser ocupado por um servidor celetista ou denominado também como empregado público, ou seja, seguirá as normas e preceitos da Consolidação das Leis do Trabalho (CLT).\nIV. Função pública se refere às atividades empregadas pelos agentes públicos. São os servidores contratados de forma temporária, de acordo com o art. 37, inciso IX da CF/88.\nAssinale a alternativa correta.",
     alternativas: [
@@ -1774,9 +1774,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41978", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Servidores temporários",
+    id: "PMBA-41978", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Servidores temporários",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO41978), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "São servidores públicos, em sentido amplo, as pessoas físicas que prestam serviços ao Estado e às entidades da Administração Indireta, com vínculo empregatício e mediante remuneração paga pelos cofres públicos. A respeito dos servidores públicos, assinale a alternativa incorreta.",
     alternativas: [
@@ -1799,9 +1799,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41975", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Regimes jurídicos dos servidores",
+    id: "PMBA-41975", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Agentes públicos", subassunto: "Regimes jurídicos dos servidores",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO41975), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "A respeito dos servidores públicos, analise as afirmativas abaixo.\nI. Os empregados públicos estão sujeitos ao regime estatutário\nII. Os servidores das empresas públicas, sociedades de economia mista e fundações privadas regem-se pela legislação trabalhista\nIII. Quando nomeados, os servidores estatutários ingressam numa situação jurídica previamente definida, à qual se submetem com o ato da posse e há possibilidade de modificação das normas vigentes por meio de contrato, desde que com a concordância da Administração e do servidor, porque se trata de normas derrogáveis pelas partes\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1824,9 +1824,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41950", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Entidade sempre de direito público",
+    id: "PMBA-41950", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Entidade sempre de direito público",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO41950), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Compõem a Administração Indireta, no direito positivo brasileiro, as autarquias, as fundações instituídas pelo Poder Público, as sociedades de economia mista, as empresas públicas, as subsidiárias dessas empresas e os consórcios públicos.\nDessas entidades citadas assinale a alternativa correta sobre qual é exclusiva da pessoa jurídica de direito público.",
     alternativas: [
@@ -1849,9 +1849,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41947", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Autarquias na Administração indireta",
+    id: "PMBA-41947", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Autarquias na Administração indireta",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO41947), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Integram a Administração Pública:",
     alternativas: [
@@ -1875,9 +1875,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41946", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Administração direta e indireta — conceitos",
+    id: "PMBA-41946", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Administração direta e indireta — conceitos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO41946), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Sobre a Administração Pública no Brasil, analise as afirmativas abaixo.\nI. Administração Direta refere-se aos órgãos que integram diretamente o poder executivo, como os ministérios e secretarias estaduais e municipais.\nII. Administração Indireta é composta por entidades que têm personalidade jurídica própria, como as autarquias e empresas estatais.\nIII. A Administração Direta refere-se a entidades com personalidade jurídica própria para executar atividades específicas.\nIV. As entidades da Administração Indireta não possuem personalidade jurídica e estão subordinadas diretamente aos ministérios e secretarias que integram a Administração Direta.\nEstão corretas as afirmativas:",
     alternativas: [
@@ -1900,9 +1900,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41945", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Autarquia — conceito do Decreto-Lei 200",
+    id: "PMBA-41945", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Autarquia — conceito do Decreto-Lei 200",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO41945), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Um dos principais objetivos do Centro de Educação Tecnológica do Amazonas (CETAM) é a execução das políticas públicas de educação profissional. Como forma de descentralização da Administração Pública, este órgão caracteriza-se por ser um serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios, voltado para executar funções típicas do Estado.\nSendo assim, o CETAM enquadra-se na Administração Pública Indireta como:",
     alternativas: [
@@ -1926,9 +1926,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41936", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Autarquia — descentralização por serviços",
+    id: "PMBA-41936", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Autarquia — descentralização por serviços",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO41936), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A autarquia pertence à Administração Pública",
     alternativas: [
@@ -1952,9 +1952,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41881", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Administração direta",
+    id: "PMBA-41881", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Administração direta",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO41881), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Acerca da organização do Estado, integra a Administração Pública Direta a:",
     alternativas: [
@@ -1978,9 +1978,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41878", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Criação de órgãos, entidades e extinção de cargos",
+    id: "PMBA-41878", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Criação de órgãos, entidades e extinção de cargos",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "FCC - 2022 — questão do acervo RadarDSO (DSO41878), gabarito conferido na plataforma",
+    origem: "FCC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 150, probReaparecer: 0.55,
     enunciado: "No que concerne à organização da Administração direta e indireta da União, tem-se que\nI. a criação de órgãos públicos é matéria de reserva da Administração, sendo, portanto, privativa do Chefe do Executivo, a quem cabe dispor mediante decreto.\nII. as autarquias são instituídas por lei, enquanto as empresas públicas e sociedades de economia mista devem contar com autorização legislativa para sua criação.\nIII. a extinção de cargos públicos depende de lei, salvo em relação aos vagos, cuja extinção pode ser feita por decreto presidencial.\nIV. o consórcio, quando constituído com personalidade de direito público, integra a Administração indireta dos entes da Federação consorciados.\nEstá correto o afirmado, APENAS, em:",
     alternativas: [
@@ -2004,9 +2004,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41875", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Órgãos públicos — conceito",
+    id: "PMBA-41875", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Órgãos públicos — conceito",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO41875), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Sobre o conceito de órgãos públicos, assinale a alternativa correta.",
     alternativas: [
@@ -2029,9 +2029,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41825", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Publicidade e proibição de promoção pessoal",
+    id: "PMBA-41825", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Publicidade e proibição de promoção pessoal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO41825), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Quando a Constituição, no artigo 37, §1º, diz que “a publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos”, ela está manifestação um dos princípios da Administração Pública.\nAssinale a alternativa que apresenta esse princípio.",
     alternativas: [
@@ -2055,9 +2055,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41818", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Nepotismo cruzado",
+    id: "PMBA-41818", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Nepotismo cruzado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO41818), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Maria, Deputada Estadual, e João, Prefeito de determinado município do Estado do Amazonas, teriam praticado nepotismo cruzado, na medida em que Maria teria nomeado Júnior, filho de João, para exercer as funções de Assistente Técnico Parlamentar em seu gabinete na Assembleia Legislativa. João, por sua vez, teria nomeado Enzo, sobrinho da Deputada Estadual Maria, como Assessor na Secretaria de Administração da Prefeitura.\nA conduta dos agentes públicos, na situação hipotética acima descrita, fere, dentre outros, o princípio",
     alternativas: [
@@ -2081,9 +2081,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41805", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Moralidade — boa-fé, lealdade e probidade",
+    id: "PMBA-41805", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Moralidade — boa-fé, lealdade e probidade",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO41805), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A exigência de que a atividade administrativa seja pautada não só pela lei, mas pela boa-fé, lealdade e probidade representa o princípio da",
     alternativas: [
@@ -2107,9 +2107,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO41751", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Princípios expressos no art. 37",
+    id: "PMBA-41751", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Princípios expressos no art. 37",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "FCC - 2024 — questão do acervo RadarDSO (DSO41751), gabarito conferido na plataforma",
+    origem: "FCC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Trata-se de princípio(s) da Administração Pública expressamente previsto(s) na Constituição Federal:",
     alternativas: [
@@ -2133,9 +2133,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO3517", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Empresas estatais — Lei 13.303/2016",
+    id: "PMBA-3517", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Empresas estatais — Lei 13.303/2016",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO3517), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que se refere às Empresas Públicas e Sociedades de Economia Mista, também denominas de Empresas Estatais, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) A constituição de empresa pública ou de sociedade de economia mista dependerá de prévia autorização legal que indique, de forma clara, relevante interesse coletivo ou imperativo de segurança nacional, nos termos do caput do art. 173 da Constituição Federal.\n( ) Não é possível a participação de outras pessoas jurídicas de direito público interno, bem como de entidades da administração indireta da União, dos Estados, do Distrito Federal e dos Municípios, no capital da empresa pública.\n( ) A Empresa Pública e a Sociedade de Economia Mista são entidades dotadas de personalidade jurídica de direito privado.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -2158,9 +2158,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO3514", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Características das autarquias",
+    id: "PMBA-3514", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Características das autarquias",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO3514), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No que diz respeito às autarquias no direito brasileiro, analise as alternativas abaixo e assinale a que não traz uma característica das autarquias.",
     alternativas: [
@@ -2184,9 +2184,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO3512", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Administração direta municipal",
+    id: "PMBA-3512", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Administração direta municipal",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2024,
-    origem: "IBFC - 2024 — questão do acervo RadarDSO (DSO3512), gabarito conferido na plataforma",
+    origem: "IBFC - 2024 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "A respeito da Administração Pública Direta e Indireta, assinale a alternativa correta.",
     alternativas: [
@@ -2209,9 +2209,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO3147", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Princípios do art. 37 — sentido correto",
+    id: "PMBA-3147", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Princípios do art. 37 — sentido correto",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO3147), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Com base nos princípios constitucionais na Administração Pública, assinale a alternativa correta.",
     alternativas: [
@@ -2235,9 +2235,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO2682", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Abuso de poder — desvio e excesso",
+    id: "PMBA-2682", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Abuso de poder — desvio e excesso",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2018,
-    origem: "IBFC - 2018 — questão do acervo RadarDSO (DSO2682), gabarito conferido na plataforma",
+    origem: "IBFC - 2018 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "No que se refere ao abuso de poder, tal como posicionado no âmbito do Direito Administrativo, assinale a alternativa incorreta:",
     alternativas: [
@@ -2260,9 +2260,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO2681", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Excesso e desvio — elemento viciado",
+    id: "PMBA-2681", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Excesso e desvio — elemento viciado",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO2681), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "O abuso de poder é o gênero que possui como espécies o desvio de poder e o excesso de poder. Sobre o assunto, analise as afirmativas abaixo e dê valores de Verdadeiro (V) ou Falso (F).\n( ) O excesso de poder ocorre quando o agente público excede os limites de sua competência.\n( ) O desvio de poder ocorre quando o agente público pratica o ato com finalidade diversa da que decorre implícita ou explicitamente da lei.\n( ) Tanto o excesso como o desvio do poder são vícios relativos ao objeto do ato administrativo.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -2285,9 +2285,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO2679", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Polícia administrativa x judiciária",
+    id: "PMBA-2679", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Polícia administrativa x judiciária",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO2679), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 120, probReaparecer: 0.65,
     enunciado: "Acerca dos Poderes da Administração Pública, em especial o Poder de Polícia, analise as afirmativas abaixo.\nI. A polícia administrativa rege-se pelo Direito Administrativo, incidindo sobre bens, direitos ou atividades.\nII . Costuma-se apontar como atributos do poder de polícia a discricionariedade, a autoexecutoriedade e a coercibilidade.\nIII . A polícia judiciária rege-se pelo Direito Processual Penal, incidindo sobre pessoas.\nAssinale a alternativa correta.",
     alternativas: [
@@ -2311,9 +2311,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO2677", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder disciplinar — definição",
+    id: "PMBA-2677", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder disciplinar — definição",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "IBFC - 2023 — questão do acervo RadarDSO (DSO2677), gabarito conferido na plataforma",
+    origem: "IBFC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Toda Administração necessita de instrumentos para que o seu objetivo seja alcançado. Os poderes administrativos têm esse caráter instrumental. Assinale a alternativa que apresenta o poder administrativo que pode punir internamente as infrações funcionais dos servidores e pessoas sujeitas à relação especial com Administração Pública.",
     alternativas: [
@@ -2337,9 +2337,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO2675", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder vinculado — descrição",
+    id: "PMBA-2675", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder vinculado — descrição",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2022,
-    origem: "IBFC - 2022 — questão do acervo RadarDSO (DSO2675), gabarito conferido na plataforma",
+    origem: "IBFC - 2022 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Os Poderes Administrativos são instrumentos que a Administração Pública dispõe para consecução do interesse público. Assinale a alternativa que descreve o poder vinculado.",
     alternativas: [
@@ -2362,9 +2362,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO2592", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder disciplinar x polícia; poder normativo",
+    id: "PMBA-2592", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Poder disciplinar x polícia; poder normativo",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2020,
-    origem: "IBFC - 2020 — questão do acervo RadarDSO (DSO2592), gabarito conferido na plataforma",
+    origem: "IBFC - 2020 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Sobre os poderes da Administração Pública e as diretrizes do Direito Administrativo, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F).\n( ) Poder disciplinar é o que cabe à Administração Pública para apurar infrações e aplicar penalidades aos servidores públicos e demais pessoas sujeitas à disciplina administrativa.\n( ) O poder disciplinar é idêntico ao poder de polícia, não havendo diferenças.\n( ) O poder normativo pode ser caracterizado como a emanação de atos com efeitos gerais e abstratos, que não podem contrariar a lei.\nAssinale a alternativa que apresenta a sequência correta de cima para baixo.",
     alternativas: [
@@ -2388,9 +2388,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO10462", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Abuso de poder — conceito",
+    id: "PMBA-10462", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poderes administrativos", subassunto: "Abuso de poder — conceito",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10462), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Na hipótese de o administrador público praticar conduta fora dos limites da lei, expressa ou implicitamente, produzindo resultado ilegítimo, haverá",
     alternativas: [
@@ -2414,9 +2414,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO10461", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Legalidade administrativa",
+    id: "PMBA-10461", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Princípios da Administração Pública", subassunto: "Legalidade administrativa",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10461), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Em virtude do princípio constitucional da legalidade que rege a Administração Pública,",
     alternativas: [
@@ -2440,9 +2440,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO10460", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Poder de polícia — conceito e espécies",
+    id: "PMBA-10460", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Poder de polícia", subassunto: "Poder de polícia — conceito e espécies",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10460), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "Relativamente ao poder de polícia da Administração Pública,",
     alternativas: [
@@ -2466,9 +2466,9 @@ const QUESTOES_PMBA_LOTE201 = [
     },
   },
   {
-    id: "PMBA-DSO10441", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Finalidade da Administração Pública",
+    id: "PMBA-10441", disciplina: "Direito Administrativo", assunto: "Direito Administrativo — Organização da Administração: direta e indireta", subassunto: "Finalidade da Administração Pública",
     concurso: "PMBA", cargo: ["Soldado PM-BA"], ano: 2023,
-    origem: "FCC - 2023 — questão do acervo RadarDSO (DSO10441), gabarito conferido na plataforma",
+    origem: "FCC - 2023 — gabarito conferido",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 90, probReaparecer: 0.6,
     enunciado: "No exercício de suas atividades, a Administração Pública",
     alternativas: [

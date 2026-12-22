@@ -1,20 +1,9 @@
-/* =====================================================================
-   QUESTLAB — Lote 211: PC-PE · Direito Penal CEBRASPE 4 (dignidade sexual, Administração Pública)
-
-   Origem: acervo RadarDSO da carreira PC-PE, banca CEBRASPE (prova não
-   identificada pela plataforma). Enunciado, alternativas e gabarito como na
-   plataforma; o gabarito foi obtido respondendo na conta. Comentários no
-   padrão QuestLab v2 (15/12/2026): núcleo do raciocínio, análise de TODAS
-   as alternativas e, no Fundamento, o trecho literal da lei/súmula. Nenhum
-   comentário do RadarDSO foi copiado. Lei conferida até a Lei 15.397/2026.
-
-   Spec: material/RadarDSO-PCPE/comentarios-piloto/spec_dp2c.py · gerado por
-   gerar_lote.py / gerar_piloto.py + emitir_js.py.
-   ===================================================================== */
+/* QuestLab v2 · PC-PE · Lote 211 · Direito Penal CEBRASPE 4 (dignidade sexual, Administração Pública)
+   Banca e ano por questão. Comentários QuestLab. */
 
 const QUESTOES_PCPE_LOTE211 = [
   {
-    "id": "PCPE-DSO30743",
+    "id": "PCPE-30743",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Estupro e Estupro de Vulnerável",
@@ -24,7 +13,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO30743); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -53,7 +42,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO30741",
+    "id": "PCPE-30741",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Estupro e Estupro de Vulnerável",
@@ -63,7 +52,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO30741); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -92,7 +81,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO30719",
+    "id": "PCPE-30719",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Estupro e Estupro de Vulnerável",
@@ -102,7 +91,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2018,
-    "origem": "CEBRASPE 2018, prova não identificada (acervo RadarDSO, DSO30719); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2018, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -131,7 +120,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57202",
+    "id": "PCPE-57202",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Estupro e Estupro de Vulnerável",
@@ -141,7 +130,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2013,
-    "origem": "CEBRASPE 2013, prova não identificada (acervo RadarDSO, DSO57202); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2013, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -170,7 +159,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO30736",
+    "id": "PCPE-30736",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Importunação Sexual",
@@ -180,7 +169,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO30736); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 45,
@@ -209,7 +198,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO6019",
+    "id": "PCPE-6019",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Outros Temas",
@@ -219,7 +208,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO6019); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -248,7 +237,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO6013",
+    "id": "PCPE-6013",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Violação sexual mediante fraude",
@@ -258,7 +247,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO6013); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 75,
@@ -287,7 +276,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO59955",
+    "id": "PCPE-59955",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a dignidade sexual",
     "subassunto": "Outros Temas",
@@ -297,7 +286,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2019,
-    "origem": "CEBRASPE 2019, prova não identificada (acervo RadarDSO, DSO59955); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2019, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 180,
@@ -325,7 +314,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO46263",
+    "id": "PCPE-46263",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -335,7 +324,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO46263); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -364,7 +353,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO46261",
+    "id": "PCPE-46261",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -374,7 +363,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO46261); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -403,7 +392,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO2814",
+    "id": "PCPE-2814",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -413,7 +402,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO2814); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 75,
@@ -442,7 +431,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57972",
+    "id": "PCPE-57972",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -452,7 +441,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2019,
-    "origem": "CEBRASPE 2019, prova não identificada (acervo RadarDSO, DSO57972); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2019, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 45,
@@ -481,7 +470,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57830",
+    "id": "PCPE-57830",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -491,7 +480,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2019,
-    "origem": "CEBRASPE 2019, prova não identificada (acervo RadarDSO, DSO57830); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2019, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -520,7 +509,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO42008",
+    "id": "PCPE-42008",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -530,7 +519,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2018,
-    "origem": "CEBRASPE 2018, prova não identificada (acervo RadarDSO, DSO42008); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2018, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -559,7 +548,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO59724",
+    "id": "PCPE-59724",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -569,7 +558,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2011,
-    "origem": "CEBRASPE 2011, prova não identificada (acervo RadarDSO, DSO59724); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2011, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -598,7 +587,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO59706",
+    "id": "PCPE-59706",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Peculato",
@@ -608,7 +597,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2011,
-    "origem": "CEBRASPE 2011, prova não identificada (acervo RadarDSO, DSO59706); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2011, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -637,7 +626,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO2815",
+    "id": "PCPE-2815",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Concussão e Corrupção Passiva",
@@ -647,7 +636,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO2815); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 90,
@@ -676,7 +665,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO46270",
+    "id": "PCPE-46270",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Concussão e Corrupção Passiva",
@@ -686,7 +675,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2020,
-    "origem": "CEBRASPE 2020, prova não identificada (acervo RadarDSO, DSO46270); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2020, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -715,7 +704,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57829",
+    "id": "PCPE-57829",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Prevaricação",
@@ -725,7 +714,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO57829); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 75,
@@ -754,7 +743,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO69758",
+    "id": "PCPE-69758",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Prevaricação",
@@ -764,7 +753,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2017,
-    "origem": "CEBRASPE 2017, prova não identificada (acervo RadarDSO, DSO69758); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2017, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -793,7 +782,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57831",
+    "id": "PCPE-57831",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Prevaricação",
@@ -803,7 +792,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2017,
-    "origem": "CEBRASPE 2017, prova não identificada (acervo RadarDSO, DSO57831); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2017, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -832,7 +821,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57832",
+    "id": "PCPE-57832",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Funcionário Público",
@@ -842,7 +831,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2021,
-    "origem": "CEBRASPE 2021, prova não identificada (acervo RadarDSO, DSO57832); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2021, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 120,
@@ -871,7 +860,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57942",
+    "id": "PCPE-57942",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Funcionário Público",
@@ -881,7 +870,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2018,
-    "origem": "CEBRASPE 2018, prova não identificada (acervo RadarDSO, DSO57942); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2018, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 75,
@@ -910,7 +899,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57941",
+    "id": "PCPE-57941",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Funcionário Público",
@@ -920,7 +909,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2018,
-    "origem": "CEBRASPE 2018, prova não identificada (acervo RadarDSO, DSO57941); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2018, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -949,7 +938,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO59722",
+    "id": "PCPE-59722",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Funcionário Público",
@@ -959,7 +948,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2013,
-    "origem": "CEBRASPE 2013, prova não identificada (acervo RadarDSO, DSO59722); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2013, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -988,7 +977,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57943",
+    "id": "PCPE-57943",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Funcionário Público",
@@ -998,7 +987,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2005,
-    "origem": "CEBRASPE 2005, prova não identificada (acervo RadarDSO, DSO57943); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2005, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 240,
@@ -1027,7 +1016,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO2780",
+    "id": "PCPE-2780",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Outros Temas",
@@ -1037,7 +1026,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO2780); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -1065,7 +1054,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO2813",
+    "id": "PCPE-2813",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Condescendência criminosa",
@@ -1075,7 +1064,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO2813); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 75,
@@ -1104,7 +1093,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO2784",
+    "id": "PCPE-2784",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Resistência e Desobediência",
@@ -1114,7 +1103,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada (acervo RadarDSO, DSO2784); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 60,
@@ -1142,7 +1131,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO66904",
+    "id": "PCPE-66904",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Resistência e Desobediência",
@@ -1152,7 +1141,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2011,
-    "origem": "CEBRASPE 2011, prova não identificada (acervo RadarDSO, DSO66904); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2011, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -1181,7 +1170,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57808",
+    "id": "PCPE-57808",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Desacato",
@@ -1191,7 +1180,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2017,
-    "origem": "CEBRASPE 2017, prova não identificada (acervo RadarDSO, DSO57808); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2017, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 210,
@@ -1220,7 +1209,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57897",
+    "id": "PCPE-57897",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Tráfico de Influência",
@@ -1230,7 +1219,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada (acervo RadarDSO, DSO57897); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 45,
@@ -1259,7 +1248,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57806",
+    "id": "PCPE-57806",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Tráfico de Influência",
@@ -1269,7 +1258,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2021,
-    "origem": "CEBRASPE 2021, prova não identificada (acervo RadarDSO, DSO57806); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2021, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 90,
@@ -1298,7 +1287,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57810",
+    "id": "PCPE-57810",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Tráfico de Influência",
@@ -1308,7 +1297,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2017,
-    "origem": "CEBRASPE 2017, prova não identificada (acervo RadarDSO, DSO57810); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2017, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 150,
@@ -1337,7 +1326,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57925",
+    "id": "PCPE-57925",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Tráfico de Influência",
@@ -1347,7 +1336,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2013,
-    "origem": "CEBRASPE 2013, prova não identificada (acervo RadarDSO, DSO57925); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2013, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 1,
     "tempoIdealSeg": 75,
@@ -1376,7 +1365,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57809",
+    "id": "PCPE-57809",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Corrupção Ativa",
@@ -1386,7 +1375,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2012,
-    "origem": "CEBRASPE 2012, prova não identificada (acervo RadarDSO, DSO57809); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2012, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 120,
@@ -1415,7 +1404,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57807",
+    "id": "PCPE-57807",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Corrupção Ativa",
@@ -1425,7 +1414,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2006,
-    "origem": "CEBRASPE 2006, prova não identificada (acervo RadarDSO, DSO57807); gabarito conferido na plataforma; comentário QuestLab",
+    "origem": "CEBRASPE 2006, prova não identificada; gabarito conferido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 90,
@@ -1453,7 +1442,7 @@ const QUESTOES_PCPE_LOTE211 = [
     }
   },
   {
-    "id": "PCPE-DSO57812",
+    "id": "PCPE-57812",
     "disciplina": "Direito Penal",
     "assunto": "Crimes contra a Administração Pública",
     "subassunto": "Descaminho e Contrabando",
@@ -1463,7 +1452,7 @@ const QUESTOES_PCPE_LOTE211 = [
       "Escrivão"
     ],
     "ano": 2017,
-    "origem": "CEBRASPE 2017, prova não identificada (acervo RadarDSO, DSO57812); gabarito conferido na plataforma; comentário QuestLab; opções adaptadas pela plataforma de origem à tese do STJ no Tema 1.143 (julgado em 2023) (o item original de 2017 era diferente)",
+    "origem": "CEBRASPE 2017, prova não identificada; gabarito conferido; comentário QuestLab; opções adaptadas à tese do STJ no Tema 1.143 (julgado em 2023) (o item original de 2017 era diferente)",
     "tipo": "ME",
     "dificuldade": 3,
     "tempoIdealSeg": 210,

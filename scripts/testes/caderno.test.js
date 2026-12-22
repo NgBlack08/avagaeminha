@@ -39,12 +39,21 @@ test("as questões do caderno ficam fora do escopo, do Banco (até com todo o ba
   assert.equal(app.json(`questoesDoEscopo().filter(q => q.caderno).length`), 0);
   assert.equal(app.json(`filtrarQuestoes({}).filter(q => q.caderno).length`), 0);
   assert.equal(app.json(`filtrarQuestoes({ todoOBanco: true }).filter(q => q.caderno).length`), 0);
-  assert.equal(app.json(`listaDisciplinas({ todoOBanco: true }).includes("Legislação Estadual (PE)")`), false);
+  assert.equal(app.json(`listaDisciplinas({ todoOBanco: true }).includes("Legislação Estadual (PE)")`), true);
   /* revisão vencida de uma questão do caderno não aparece */
   app.rodar(`APP_STATE.srs["PCPE23A-01"] = { nivel: 0, proxima: Date.now() - 1000 };`);
   assert.equal(app.json(`questoesDevidas().some(q => q.id === "PCPE23A-01")`), false);
   /* a prova oficial sorteada também não usa o caderno */
   assert.equal(app.json(`(montarProvaOficial()?.questoes || []).filter(q => q.caderno).length`), 0);
+});
+
+test("uma disciplina exclusiva do caderno não aparece na lista do Banco", () => {
+  const app = criarApp();
+  pcpe(app);
+  // O banco real já tem questões de treino de Legislação Estadual desde o lote 229.
+  app.rodar(`for (const q of questoesDoCaderno("${ID}")) q.disciplina = "Exclusiva do caderno";`);
+  assert.ok(app.json(`QUESTOES.some(q => q.caderno && q.disciplina === "Exclusiva do caderno")`));
+  assert.equal(app.json(`listaDisciplinas({ todoOBanco: true }).includes("Exclusiva do caderno")`), false);
 });
 
 test("as questões do banco que repetem o caderno também ficam reservadas, e quem já as viu é avisado", () => {
