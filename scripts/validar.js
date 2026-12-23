@@ -63,7 +63,7 @@ const CAMPOS_COGNITIVO = ["motivo", "palavraCritica"];
    exceção é estreita de propósito — cobre só os qualificadores que
    transformam "texto" em referência normativa. */
 const PADRAO_EXIGE_TEXTO_APOIO =
-  /\b(primeiro|segundo|terceiro|quarto|quinto|último|penúltimo)\s+par[aá]grafo\b|\b(no|do|ao)\s+texto\b(?!\s+(constitucional|legal|normativo|da lei|da norma|da CF))|predomina no texto|período final do texto|início do texto|ao longo do texto/i;
+  /\b(primeiro|segundo|terceiro|quarto|quinto|último|penúltimo)\s+par[aá]grafo\b|(?<!artigos definidos )\b(no|do|ao)\s+texto\b(?!\s+(constitucional|legal|normativo|da lei|da norma|da CF|da Constituiç[aã]o|contrariava o interesse))|predomina no texto|período final do texto|início do texto|ao longo do texto/i;
 
 /* Limiares dos avisos. Não são leis da natureza — são o ponto em que um
    desequilíbrio deixa de ser ruído e passa a ensinar o reflexo errado. */

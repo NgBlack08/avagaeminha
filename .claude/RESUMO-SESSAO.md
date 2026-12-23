@@ -8,6 +8,10 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**23/12/2026 — v7.330: lotes PC-PE 296 a 482 (commit e push pedidos pelo usuário).** Lotes 462–468 e 481 sem arquivo de dados. Feito por worktree a partir de origin/main (v7.329); a pasta local segue atrás do origin. Sem auditoria do professor-banca nos lotes 296–482; bloqueadas e itens a conferir nas notas LOTES-passagem.md e em lotes/parecer-N.json. PENDENTE: gerar-gabaritos-sql.js no Supabase (duelo).
+
+**21/12/2026 — v7.328 (`bc4f568`): trechos literais da lei nos comentários da PC-PE (398 alterados, lotes 212 a 295).** Leis oficiais e ferramentas em `material/leis-oficiais`. Gabaritos PCPE-/PMBA- gravados no Supabase. Pendente: 33 questões de Direito/Legislação sem trecho literal, julgados não conferidos na fonte, lote 296 sem auditoria (só na pasta local), PCPE-45561 bloqueada, modo offline a testar no Chrome.
+
 **21/12/2026 — v7.327: lotes PC-PE 212 a 295 e fim das siglas DSO/QAP no site (commit e push pedidos pelo usuário).**
 - 1.307 questões PC-PE (lotes 208–295); lote 296 ficou de fora, sem auditoria. Ids `PMBA-DSOn`/`PCPE-DSOn` viraram `PMBA-n`/`PCPE-n`; `migrarQidsAntigos` em `js/engine.js` converte o histórico local e o da nuvem.
 - Correções do professor-banca aplicadas nos specs por `../material/RadarDSO-PCPE/comentarios-piloto/revisao_professor_banca.py`; 8 questões bloqueadas.
