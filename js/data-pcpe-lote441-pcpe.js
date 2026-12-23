@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "organização de suas ideias, assinale a alternativa correta"
     },
     "comentario": {
-      "resolucao": "D. A distração virou produto de alto valor comercial.\n\nAlternativa por alternativa:\nA) Errada: Errada: o texto não atribui tudo à força de vontade individual.\nB) Errada: Errada: a engenharia comportamental age sem plena consciência do usuário.\nC) Errada: Errada: não se discutem falhas técnicas de aparelhos.\nD) Certa: Correta: resume a lógica comercial que converte atenção em mercadoria.\nE) Errada: Errada: “mas” é adversativo e não equivale a “porque”.",
+      "resolucao": "D. A distração virou produto de alto valor comercial.\n\nAlternativa por alternativa:\nA) Errada: O texto não atribui tudo à força de vontade individual.\nB) Errada: A engenharia comportamental age sem plena consciência do usuário.\nC) Errada: Não se discutem falhas técnicas de aparelhos.\nD) Certa: Resume a lógica comercial que converte atenção em mercadoria.\nE) Errada: “mas” é adversativo e não equivale a “porque”.",
       "fundamento": "Tese e conector\n\nO texto sustenta que, na economia da atenção, o foco se tornou o recurso mais escasso e cobiçado, e que empresas lucram capturando o olhar do usuário. Logo, a distração é matéria de comércio. A opção que joga o problema no autocontrole ignora a crítica ao modelo de negócios, e a que troca o “mas” por explicação confunde oposição com causa, contrariando o sentido do parágrafo. Repare ainda que o segundo parágrafo desloca a culpa da tecnologia para o modelo que a sustenta.",
       "macete": "Procure quem lucra com o problema descrito.",
       "erroComum": "Reduzir a crítica a falta de disciplina pessoal.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "mecanismos linguísticos que retomam termos anteriores"
     },
     "comentario": {
-      "resolucao": "C. I e II: o demonstrativo resume a informação anterior e “a” retoma “tecnologia”.\n\nAlternativa por alternativa:\nA) Errada: Errada: a II também está correta, pois o pronome retoma “tecnologia”.\nB) Errada: Errada: a I também está correta, já que há encapsulamento.\nC) Certa: Correta: as duas descrevem retomadas anafóricas do texto.\nD) Errada: Errada: a III é falsa e a II foi deixada de fora.\nE) Errada: Errada: a III não procede. Por isso, não serve.",
+      "resolucao": "C. I e II: o demonstrativo resume a informação anterior e “a” retoma “tecnologia”.\n\nAlternativa por alternativa:\nA) Errada: A II também está correta, pois o pronome retoma “tecnologia”.\nB) Errada: A I também está correta, já que há encapsulamento.\nC) Certa: As duas descrevem retomadas anafóricas do texto.\nD) Errada: A III é falsa e a II foi deixada de fora.\nE) Errada: A III não procede. Por isso, não serve.",
       "fundamento": "Anáfora resumitiva e pronominal\n\nUma expressão com demonstrativo e nome geral, como “esse modelo de negócios”, retoma toda uma ideia já exposta. Em “a lógica comercial que a financia”, o pronome oblíquo “a” aponta para o que é financiado, a tecnologia citada antes. Já “commodity” quer dizer mercadoria e não funciona como sinônimo de “infraestrutura bilionária”, pois os termos designam coisas diferentes, o que torna falsa a III. Para conferir cada item, localize no parágrafo a palavra que o termo substitui ou resume.",
       "macete": "Pergunte: a lógica financia o quê?",
       "erroComum": "Ligar “a” a “lógica” em vez de ao objeto.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "partir da leitura atenta do sexto parágrafo"
     },
     "comentario": {
-      "resolucao": "C. Preservar o folclore pede ação conjunta de poder público e sociedade.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se isenta a sociedade civil.\nB) Errada: Errada: a preservação não é apresentada como impossível.\nC) Certa: Correta: une instrumentos públicos e participação popular.\nD) Errada: Errada: não se pede a eliminação de tecnologias.\nE) Errada: Errada: não se restringe a tarefa aos artistas.",
+      "resolucao": "C. Preservar o folclore pede ação conjunta de poder público e sociedade.\n\nAlternativa por alternativa:\nA) Errada: Não se isenta a sociedade civil.\nB) Errada: A preservação não é apresentada como impossível.\nC) Certa: Une instrumentos públicos e participação popular.\nD) Errada: Não se pede a eliminação de tecnologias.\nE) Errada: Não se restringe a tarefa aos artistas.",
       "fundamento": "Inferência de parágrafo\n\nInferir é concluir com base no que o parágrafo afirma. O músico entrevistado aponta que a resistência cultural depende das ferramentas do poder público e, ao mesmo tempo, da participação da população. Opções com “exclusivamente” ou “unicamente” estreitam o conjunto de responsáveis, e as que falam em impossibilidade ou em banir a tecnologia trazem conteúdo que o trecho não sugere. A ideia de parceria é o que amarra o parágrafo, unindo instituições e comunidade em torno da mesma tarefa.",
       "macete": "Desconfie de responsáveis únicos.",
       "erroComum": "Ignorar a parceria entre Estado e povo.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "argumento central defendido sobre o folclore potiguar"
     },
     "comentario": {
-      "resolucao": "B. O folclore é força viva que constrói comunidade e identidade diante da modernidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: o texto o mostra dinâmico, e não isolado e estático.\nB) Certa: Correta: sintetiza a abertura e o desenvolvimento do autor.\nC) Errada: Errada: não há declínio após Cascudo.\nD) Errada: Errada: não se limita ao turismo. Por isso, não serve.\nE) Errada: Errada: não se descreve esquecimento total.",
+      "resolucao": "B. O folclore é força viva que constrói comunidade e identidade diante da modernidade.\n\nAlternativa por alternativa:\nA) Errada: O texto o mostra dinâmico, e não isolado e estático.\nB) Certa: Sintetiza a abertura e o desenvolvimento do autor.\nC) Errada: Não há declínio após Cascudo.\nD) Errada: Não se limita ao turismo. Por isso, não serve.\nE) Errada: Não se descreve esquecimento total.",
       "fundamento": "Ideia central\n\nA tese aparece logo no início: o folclore não é reflexo do passado, mas expressão vibrante da identidade cultural que segue viva. Os parágrafos seguintes confirmam isso com manifestações e depoimentos. Alternativas que falam em estagnação, fim ou finalidade turística contrariam o texto, e a que o concentra num só período ou lugar reduz o alcance da afirmação central. O vocabulário de vida e pulsação confirma que o autor vê a tradição como algo em movimento.",
       "macete": "A frase inicial costuma conter a tese.",
       "erroComum": "Escolher detalhe citado como se fosse o argumento.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "informações e nos argumentos apresentados no texto"
     },
     "comentario": {
-      "resolucao": "B. A coesão entre matrizes negra e indígena nasce das trajetórias comuns de opressão e resistência.\n\nAlternativa por alternativa:\nA) Errada: Errada: as matrizes não anulam o catolicismo, há sincretismo.\nB) Certa: Correta: liga a união cultural à experiência de opressão e contestação.\nC) Errada: Errada: os sotaques não se definem só pelo município.\nD) Errada: Errada: há variações entre grupos, sem padrão uniforme.\nE) Errada: Errada: os instrumentos não vêm da tradição bíblica.",
+      "resolucao": "B. A coesão entre matrizes negra e indígena nasce das trajetórias comuns de opressão e resistência.\n\nAlternativa por alternativa:\nA) Errada: As matrizes não anulam o catolicismo, há sincretismo.\nB) Certa: Liga a união cultural à experiência de opressão e contestação.\nC) Errada: Os sotaques não se definem só pelo município.\nD) Errada: Há variações entre grupos, sem padrão uniforme.\nE) Errada: Os instrumentos não vêm da tradição bíblica.",
       "fundamento": "Conclusão a partir do texto\n\nO texto apresenta o Bumba meu Boi como mistura de culturas negra e indígena e relaciona essa aproximação à história de grupos marginalizados que encontraram na festa um espaço de expressão e contestação. Os santos católicos convivem com encantados e caboclos, sem exclusão. Afirmações que fixam um único critério para os sotaques ou que impõem uniformidade a brincantes extrapolam o que o autor diz. A conclusão só é válida quando se apoia na ligação histórica que o próprio texto estabelece entre os grupos.",
       "macete": "Sincretismo soma, não apaga.",
       "erroComum": "Ler “sobrepõem” como sinônimo de convivência.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "comportamento do zelador ao sentido global do texto"
     },
     "comentario": {
-      "resolucao": "C. O zelador mantém o relógio para conservar o instante da ruptura.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há intenção de reativar a estação.\nB) Errada: Errada: não se denuncia falsificação.\nC) Certa: Correta: dá corda para que continue parado no lugar certo.\nD) Errada: Errada: a corda não desmente os visitantes.\nE) Errada: Errada: não se pretende corrigir a hora no futuro.",
+      "resolucao": "C. O zelador mantém o relógio para conservar o instante da ruptura.\n\nAlternativa por alternativa:\nA) Errada: Não há intenção de reativar a estação.\nB) Errada: Não se denuncia falsificação.\nC) Certa: Dá corda para que continue parado no lugar certo.\nD) Errada: A corda não desmente os visitantes.\nE) Errada: Não se pretende corrigir a hora no futuro.",
       "fundamento": "Paradoxo com sentido\n\nA frase final explica o gesto aparentemente contraditório: o zelador dá corda não para o relógio avançar, mas para que continue parando no lugar certo. O mecanismo é mantido para guardar a memória de 6h17, quando o último trem partiu, momento de interrupção da vida da estação. Trata-se de preservação deliberada, e não de conserto, denúncia ou expectativa de retorno. O advérbio “Não para que avance” antecipa a explicação e nega a leitura mais óbvia do gesto.",
       "macete": "Leia a fala final como chave do paradoxo.",
       "erroComum": "Imaginar que ele quer consertar o relógio.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "sentidos construídos no texto"
     },
     "comentario": {
-      "resolucao": "E. “Honesto” julga a fidelidade à história, e “lugar certo” faz do instante uma referência.\n\nAlternativa por alternativa:\nA) Errada: Errada: honestidade ali não é precisão mecânica.\nB) Errada: Errada: “prova do tempo” é metáfora da passagem histórica.\nC) Errada: Errada: “dar corda” é literal, sem incentivo a fotos.\nD) Errada: Errada: a falha foi conservada por decisão humana.\nE) Certa: Correta: descreve os dois sentidos figurados.",
+      "resolucao": "E. “Honesto” julga a fidelidade à história, e “lugar certo” faz do instante uma referência.\n\nAlternativa por alternativa:\nA) Errada: Honestidade ali não é precisão mecânica.\nB) Errada: “prova do tempo” é metáfora da passagem histórica.\nC) Errada: “dar corda” é literal, sem incentivo a fotos.\nD) Errada: A falha foi conservada por decisão humana.\nE) Certa: Descreve os dois sentidos figurados.",
       "fundamento": "Linguagem figurada\n\nA conservação da falha é descrita como honesta por respeitar o que aconteceu, e não por marcar a hora exata. “Lugar certo” transforma o horário parado em ponto de memória, como se o tempo tivesse um endereço. A expressão “dar corda” mantém o sentido literal, porque o zelador efetivamente maneja o mecanismo. O texto mistura, portanto, o concreto e o simbólico. Em questões assim, leia a palavra dentro do período inteiro antes de atribuir um sentido de dicionário.",
       "macete": "Teste se a palavra é literal ou moral.",
       "erroComum": "Ler “honesto” como “preciso”.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "argumentação do texto conduz à conclusão"
     },
     "comentario": {
-      "resolucao": "A. Guardar tudo pode atrapalhar o acesso; memória útil exige seleção.\n\nAlternativa por alternativa:\nA) Certa: Correta: conserva o raciocínio sobre critérios de recuperação.\nB) Errada: Errada: não se diz que esquecer é sempre preferível.\nC) Errada: Errada: o problema não é só técnico.\nD) Errada: Errada: a memória não diminui, fica difícil achar.\nE) Errada: Errada: a seleção não elimina toda perda.",
+      "resolucao": "A. Guardar tudo pode atrapalhar o acesso; memória útil exige seleção.\n\nAlternativa por alternativa:\nA) Certa: Conserva o raciocínio sobre critérios de recuperação.\nB) Errada: Não se diz que esquecer é sempre preferível.\nC) Errada: O problema não é só técnico.\nD) Errada: A memória não diminui, fica difícil achar.\nE) Errada: A seleção não elimina toda perda.",
       "fundamento": "Conclusão argumentativa\n\nO texto parte de uma aparência, a de que arquivar tudo se opõe a esquecer, e a contesta: quando nada se descarta, localizar o importante fica mais difícil. Daí a necessidade de selecionar e organizar. A conclusão correta é moderada. Opções com “sempre”, “apenas” e “toda” exageram, e a que fala em encolhimento da memória contradiz o acúmulo descrito. O conector “No entanto” marca a virada em que o autor passa a problematizar o arquivo total.",
       "macete": "Arquivo demais também esconde.",
       "erroComum": "Aceitar a versão extrema da tese.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "estratégia argumentativa central do texto"
     },
     "comentario": {
-      "resolucao": "A. O autor admite a reorganização do passado sem concluir que toda lembrança é falsa.\n\nAlternativa por alternativa:\nA) Certa: Correta: concede a mediação e redefine a fidelidade.\nB) Errada: Errada: não iguala esquecer a falsificar.\nC) Errada: Errada: não exige relatos imutáveis.\nD) Errada: Errada: não se trata de narrativa cronológica.\nE) Errada: Errada: a falta de clareza não se atribui só ao tempo.",
+      "resolucao": "A. O autor admite a reorganização do passado sem concluir que toda lembrança é falsa.\n\nAlternativa por alternativa:\nA) Certa: Concede a mediação e redefine a fidelidade.\nB) Errada: Não iguala esquecer a falsificar.\nC) Errada: Não exige relatos imutáveis.\nD) Errada: Não se trata de narrativa cronológica.\nE) Errada: A falta de clareza não se atribui só ao tempo.",
       "fundamento": "Concessão e redefinição\n\nO autor reconhece que, ao narrar, mudamos ênfases e esquecemos margens, mas não deduz disso que a memória engane sempre. Propõe compreender a fidelidade como reconhecimento dessa mediação. É uma estratégia de concessão seguida de reformulação, que evita os dois extremos: o relato intacto e a falsidade total. As alternativas que absolutizam um lado não representam o raciocínio. Note como o autor desfaz a oposição simples entre lembrança verdadeira e lembrança inventada.",
       "macete": "Concede um ponto e nega a conclusão extrema.",
       "erroComum": "Ler a mediação como mentira.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "recursos que sustentam a relevância do problema"
     },
     "comentario": {
-      "resolucao": "E. Não há narração de reparos concluídos para mostrar eficácia.\n\nAlternativa por alternativa:\nA) Afirmação correta: Errada: os números de viagens e falhas sustentam o problema.\nB) Afirmação correta: Errada: o “mas” impede a leitura só positiva.\nC) Afirmação correta: Errada: a terceira pessoa favorece a objetividade.\nD) Afirmação correta: Errada: o compromisso da prefeitura aparece como fala institucional.\nE) Gabarito (afirmação errada): Correta: essa narração de reparos não está no texto.",
+      "resolucao": "E. Não há narração de reparos concluídos para mostrar eficácia.\n\nAlternativa por alternativa:\nA) Afirmação correta: Os números de viagens e falhas sustentam o problema.\nB) Afirmação correta: O “mas” impede a leitura só positiva.\nC) Afirmação correta: A terceira pessoa favorece a objetividade.\nD) Afirmação correta: O compromisso da prefeitura aparece como fala institucional.\nE) Gabarito (afirmação errada): Essa narração de reparos não está no texto.",
       "fundamento": "Recursos argumentativos\n\nA questão pede a exceção. O texto usa dados numéricos para dimensionar o uso e a falha do sistema, contraste com “mas”, impessoalidade e um compromisso da prefeitura. Não há relato cronológico de consertos já feitos comprovando que a manutenção funciona, e o conteúdo da alternativa E contraria o problema que se quer evidenciar. Por isso ela é o item que não pertence. Vale listar o que o texto efetivamente apresenta antes de decidir qual recurso está ausente.",
       "macete": "Em “exceto”, procure o que o texto não tem.",
       "erroComum": "Marcar um recurso presente por parecer fraco.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "sobre a significação e a estrutura do texto"
     },
     "comentario": {
-      "resolucao": "C. “Antes” corrige a ideia de substituição, e “assim” introduz conclusão.\n\nAlternativa por alternativa:\nA) Errada: Errada: “acompanha” é supervisionar, e “reunindo” não indica ação posterior.\nB) Errada: Errada: “antes” tem valor argumentativo de retificação.\nC) Certa: Correta: descreve os dois conectores conforme o papel no texto.\nD) Errada: Errada: nem todo “que” é relativo, há conjunção em “para que”.\nE) Errada: Errada: “se necessário” é condição, e não causa certa.",
+      "resolucao": "C. “Antes” corrige a ideia de substituição, e “assim” introduz conclusão.\n\nAlternativa por alternativa:\nA) Errada: “acompanha” é supervisionar, e “reunindo” não indica ação posterior.\nB) Errada: “antes” tem valor argumentativo de retificação.\nC) Certa: Descreve os dois conectores conforme o papel no texto.\nD) Errada: Nem todo “que” é relativo, há conjunção em “para que”.\nE) Errada: “se necessário” é condição, e não causa certa.",
       "fundamento": "Operadores argumentativos\n\nNa frase em que o painel não substitui a fiscalização, mas permite, antes, selecionar casos, “antes” equivale a “na verdade” ou “em vez disso”, reorientando o leitor. “Assim” extrai uma consequência do papel atribuído ao painel. A locução “para que” forma conjunção final, diferente do relativo em “casos que exigem”, e “se necessário” apenas condiciona a ação. Testar a troca por “na verdade” ajuda a perceber o valor corretivo do advérbio no período.",
       "macete": "“Antes” nem sempre é tempo.",
       "erroComum": "Ler todo “que” como relativo.",
@@ -486,7 +486,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "O conselho implícito nessa frase é"
     },
     "comentario": {
-      "resolucao": "D. Convicções devem encarar perguntas capazes de contrariá-las.\n\nAlternativa por alternativa:\nA) Errada: Errada: a frase não manda fortalecer antes de discutir.\nB) Errada: Errada: evitar conhecedores seria o contrário do sentido.\nC) Errada: Errada: a quantidade de apoios não mede a consistência.\nD) Certa: Correta: sem adversário, a vitória é vazia.\nE) Errada: Errada: não se pede o abandono diante de qualquer objeção.",
+      "resolucao": "D. Convicções devem encarar perguntas capazes de contrariá-las.\n\nAlternativa por alternativa:\nA) Errada: A frase não manda fortalecer antes de discutir.\nB) Errada: Evitar conhecedores seria o contrário do sentido.\nC) Errada: A quantidade de apoios não mede a consistência.\nD) Certa: Sem adversário, a vitória é vazia.\nE) Errada: Não se pede o abandono diante de qualquer objeção.",
       "fundamento": "Inferência de conselho\n\nA frase diz que submeter uma convicção só a perguntas de resposta conhecida é dar-lhe vitória sem adversário. A ironia mostra que isso não testa nada. O conselho subentendido é o de enfrentar questões que possam de fato abalar a ideia. Aprofundar argumentos sem expô-los, contar respostas favoráveis ou evitar interlocutores só repetiria o teste vazio criticado. O raciocínio se aproxima da ideia de que só o confronto com objeções revela a força de um argumento.",
       "macete": "Vitória sem adversário não prova nada.",
       "erroComum": "Tirar conclusão radical de abandonar a ideia.",

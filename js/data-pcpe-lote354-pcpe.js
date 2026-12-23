@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "aspectos linguísticos do texto CB1A1-I"
     },
     "comentario": {
-      "resolucao": "A. Em “limitação do trabalho remoto a apenas um dia”, a preposição “a” é exigida pelo nome “limitação” (limitar algo a algo).\n\nAlternativa por alternativa:\nA) Certa: Correta: “limitação” rege a preposição que introduz o limite imposto.\nB) Errada: Errada: trocar “e” por “com” destrói a coordenação entre as orações e altera o sentido.\nC) Errada: Errada: com “claro”, a oração subjetiva não admite a preposição “de”.\nD) Errada: Errada: “onde” indica lugar e não retoma “momentos felizes”.\nE) Errada: Errada: “para a produtividade” indica finalidade, diferente de “viver de produtividade”.",
+      "resolucao": "A. Em “limitação do trabalho remoto a apenas um dia”, a preposição “a” é exigida pelo nome “limitação” (limitar algo a algo).\n\nAlternativa por alternativa:\nA) Certa: “limitação” rege a preposição que introduz o limite imposto.\nB) Errada: Trocar “e” por “com” destrói a coordenação entre as orações e altera o sentido.\nC) Errada: Com “claro”, a oração subjetiva não admite a preposição “de”.\nD) Errada: “onde” indica lugar e não retoma “momentos felizes”.\nE) Errada: “para a produtividade” indica finalidade, diferente de “viver de produtividade”.",
       "fundamento": "Nomes também têm regência\n\nA regência nominal é a relação entre um nome e o termo que ele exige. Assim como se limita algo a alguma coisa, fala-se em limitação de algo a alguma coisa: “do trabalho remoto” diz o que é limitado e “a apenas um dia” diz até onde. Antes de “apenas um dia” não há artigo feminino, por isso não se usa crase. Já “está claro que” introduz oração que funciona como sujeito, e sujeito não se preposiciona.",
       "macete": "Limitar algo A algo: o nome herda a preposição.",
       "erroComum": "Inserir “de” antes de oração subjetiva (queísmo ao contrário).",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "Estariam mantidos os sentidos e a correção gramatical"
     },
     "comentario": {
-      "resolucao": "B. Em “não confundir juízos de valor com julgamentos moralizadores”, trocar “com” por “e” mantém o sentido, pois o verbo admite dois objetos coordenados.\n\nAlternativa por alternativa:\nA) Errada: Errada: “atribui a causa ao fato” pede “a”; “no fato” muda a relação.\nB) Certa: Correta: “confundir X com Y” equivale a “confundir X e Y”.\nC) Errada: Errada: “relação entre a linguagem e a violência” não aceita “com” nessa estrutura com “e”.\nD) Errada: Errada: trocar “das” por “nas” rompe a regência do termo anterior.\nE) Errada: Errada: “entre” não substitui o instrumento expresso por “com”.",
+      "resolucao": "B. Em “não confundir juízos de valor com julgamentos moralizadores”, trocar “com” por “e” mantém o sentido, pois o verbo admite dois objetos coordenados.\n\nAlternativa por alternativa:\nA) Errada: “atribui a causa ao fato” pede “a”; “no fato” muda a relação.\nB) Certa: “confundir X com Y” equivale a “confundir X e Y”.\nC) Errada: “relação entre a linguagem e a violência” não aceita “com” nessa estrutura com “e”.\nD) Errada: Trocar “das” por “nas” rompe a regência do termo anterior.\nE) Errada: “entre” não substitui o instrumento expresso por “com”.",
       "fundamento": "Regência de confundir\n\nO verbo confundir pode ser construído com objeto direto seguido de complemento com “com” (confundir alhos com bugalhos) ou com dois núcleos ligados por “e” (confundir alhos e bugalhos). Nas demais opções a preposição participa de uma estrutura fixa: atribuir algo a alguém, relação entre uma coisa e outra, pensar em termos de algo. Testar a frase inteira com a troca, e não só o trecho, revela a quebra.",
       "macete": "Confundir A com B = confundir A e B.",
       "erroComum": "Trocar preposição regida sem reler a frase completa.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "seriam mantidos caso fosse"
     },
     "comentario": {
-      "resolucao": "A. “Há milhares de anos” equivale a “faz milhares de anos”, com o verbo sempre no singular por ser impessoal.\n\nAlternativa por alternativa:\nA) Certa: Correta: “faz” indicando tempo decorrido é impessoal e fica no singular.\nB) Errada: Errada: “fazem” no plural fere a impessoalidade do verbo.\nC) Errada: Errada: não há crase antes de “a” seguido de “origem” nesse ponto, pois o termo é objeto direto.\nD) Errada: Errada: sem a crase em “às transações”, perde-se a regência de atribuir algo a algo.\nE) Errada: Errada: “têm” indicando tempo é informal e, no plural, incorreto.",
+      "resolucao": "A. “Há milhares de anos” equivale a “faz milhares de anos”, com o verbo sempre no singular por ser impessoal.\n\nAlternativa por alternativa:\nA) Certa: “faz” indicando tempo decorrido é impessoal e fica no singular.\nB) Errada: “fazem” no plural fere a impessoalidade do verbo.\nC) Errada: Não há crase antes de “a” seguido de “origem” nesse ponto, pois o termo é objeto direto.\nD) Errada: Sem a crase em “às transações”, perde-se a regência de atribuir algo a algo.\nE) Errada: “têm” indicando tempo é informal e, no plural, incorreto.",
       "fundamento": "Verbos impessoais de tempo\n\nHaver e fazer indicando tempo decorrido não têm sujeito e ficam na 3ª pessoa do singular: há anos, faz anos, fazia meses. O número plural da expressão de tempo não altera o verbo. No mesmo trecho, o verbo atribuir pede dois complementos: atribui-se algo (a origem, sem preposição) a alguma coisa (às transações, com crase pela soma de preposição e artigo).",
       "macete": "Fazer de tempo nunca vai ao plural.",
       "erroComum": "Concordar “fazem” com “milhares”.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "emprego do sinal indicativo de crase no texto CG2A1"
     },
     "comentario": {
-      "resolucao": "B. Só o item II está certo: “à mão” e “às vezes” são locuções femininas com acento grave.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item II se sustenta, logo existe item certo.\nB) Certa: Correta: apenas o item II está certo.\nC) Errada: Errada: o item III é falso, pois não há crase antes de “ti”.\nD) Errada: Errada: o item I é falso, pois a crase em “à esferográfica” é obrigatória.\nE) Errada: Errada: os itens I e III estão errados.",
+      "resolucao": "B. Só o item II está certo: “à mão” e “às vezes” são locuções femininas com acento grave.\n\nAlternativa por alternativa:\nA) Errada: O item II se sustenta, logo existe item certo.\nB) Certa: Apenas o item II está certo.\nC) Errada: O item III é falso, pois não há crase antes de “ti”.\nD) Errada: O item I é falso, pois a crase em “à esferográfica” é obrigatória.\nE) Errada: Os itens I e III estão errados.",
       "fundamento": "Crase em locuções femininas e antes de pronomes\n\nUsa-se o acento grave em locuções adverbiais, prepositivas e conjuntivas de base feminina: à mão, às vezes, à medida que, à tarde. Antes de pronomes pessoais, como “ti”, não há artigo, logo não há fusão nem opção. Em “chegar ao papel e à esferográfica”, o verbo chegar pede “a” e o substantivo feminino pede artigo, em paralelo com “ao papel”: a crase é obrigatória.",
       "macete": "À mão e às vezes: mesma família de locuções.",
       "erroComum": "Chamar de facultativo o que é obrigatório ou proibido.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "vinculam a receita a uma determinada despesa específica"
     },
     "comentario": {
-      "resolucao": "E. “Vinculam à receita determinada despesa específica” mantém a ligação entre receita e despesa, correta na regência de vincular algo a algo.\n\nAlternativa por alternativa:\nA) Errada: Errada: a crase em “à receita” deixa a frase com dois complementos preposicionados.\nB) Errada: Errada: sem a preposição, perde-se o complemento indireto.\nC) Errada: Errada: trocar “a receita” por “uma receita” altera a determinação do sentido.\nD) Errada: Errada: não cabe crase antes de “determinada” usado como indefinido.\nE) Certa: Correta: inverte os complementos e conserva o vínculo entre os dois elementos.",
+      "resolucao": "E. “Vinculam à receita determinada despesa específica” mantém a ligação entre receita e despesa, correta na regência de vincular algo a algo.\n\nAlternativa por alternativa:\nA) Errada: A crase em “à receita” deixa a frase com dois complementos preposicionados.\nB) Errada: Sem a preposição, perde-se o complemento indireto.\nC) Errada: Trocar “a receita” por “uma receita” altera a determinação do sentido.\nD) Errada: Não cabe crase antes de “determinada” usado como indefinido.\nE) Certa: Inverte os complementos e conserva o vínculo entre os dois elementos.",
       "fundamento": "Vincular algo a algo\n\nO verbo vincular pede um objeto direto e um complemento com “a”. Na reescrita E, “determinada despesa específica” passa a objeto direto, sem artigo, e “à receita” vira o complemento com preposição e artigo. Como vínculo é relação mútua, ligar a receita à despesa ou a despesa à receita exprime o mesmo. A crase só aparece onde há preposição mais artigo feminino definido.",
       "macete": "Vínculo vale nos dois sentidos, mas a crase marca quem é o complemento.",
       "erroComum": "Marcar crase nos dois complementos.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "que reserva às pessoas negras 20% das vagas"
     },
     "comentario": {
-      "resolucao": "D. “Destina a todas as pessoas negras 20% das vagas” respeita a regência de destinar algo a alguém e o sentido de reserva.\n\nAlternativa por alternativa:\nA) Errada: Errada: falta o acento grave em “a população negra”.\nB) Errada: Errada: não há crase antes de “toda” nesse emprego.\nC) Errada: Errada: não se usa crase antes do indefinido “cada”.\nD) Certa: Correta: preposição sem crase antes de “todas” e sentido preservado.\nE) Errada: Errada: falta a crase em “às pessoas”, exigida por garantir algo a alguém.",
+      "resolucao": "D. “Destina a todas as pessoas negras 20% das vagas” respeita a regência de destinar algo a alguém e o sentido de reserva.\n\nAlternativa por alternativa:\nA) Errada: Falta o acento grave em “a população negra”.\nB) Errada: Não há crase antes de “toda” nesse emprego.\nC) Errada: Não se usa crase antes do indefinido “cada”.\nD) Certa: Preposição sem crase antes de “todas” e sentido preservado.\nE) Errada: Falta a crase em “às pessoas”, exigida por garantir algo a alguém.",
       "fundamento": "Crase antes de indefinidos\n\nAntes de pronomes indefinidos como toda, cada, qualquer e alguma não há artigo definido, portanto não se emprega o acento grave: destina a todas as pessoas, e não “à todas”. Já em “reservar algo às pessoas” há preposição do verbo mais artigo “as” do substantivo. A reescrita deve manter também o sentido: destinar, assegurar e garantir aproximam-se de reservar, desde que a regência esteja correta.",
       "macete": "Todas e cada recusam o artigo, e por isso recusam a crase.",
       "erroComum": "Acentuar antes de “toda” e “cada”.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "desde a otimização de serviços públicos até a formulação"
     },
     "comentario": {
-      "resolucao": "B. A correlação “desde a ... à ...” é admitida: o primeiro termo mantém só o artigo após “desde” e o segundo recebe preposição e artigo.\n\nAlternativa por alternativa:\nA) Errada: Errada: “desde da” é construção incorreta.\nB) Certa: Correta: “desde a otimização ... à formulação”.\nC) Errada: Errada: “desde da” e “até à” não formam a correlação adequada.\nD) Errada: Errada: não se põe crase logo após “desde”, que já é preposição.\nE) Errada: Errada: “de a” não se contrai corretamente nem mantém o artigo exigido.",
+      "resolucao": "B. A correlação “desde a ... à ...” é admitida: o primeiro termo mantém só o artigo após “desde” e o segundo recebe preposição e artigo.\n\nAlternativa por alternativa:\nA) Errada: “desde da” é construção incorreta.\nB) Certa: “desde a otimização ... à formulação”.\nC) Errada: “desde da” e “até à” não formam a correlação adequada.\nD) Errada: Não se põe crase logo após “desde”, que já é preposição.\nE) Errada: “de a” não se contrai corretamente nem mantém o artigo exigido.",
       "fundamento": "Correlação de intervalo\n\nPara indicar um intervalo, empregam-se pares como de... a, desde... a ou desde... até. “Desde” é preposição e não se junta a outra preposição, por isso “desde a” traz apenas o artigo. No segundo termo, a preposição “a” da correlação encontra o artigo feminino de “formulação” e se funde com ele: à formulação. A forma “até a” do original é equivalente e também correta.",
       "macete": "Desde já é preposição: não aceita “de” nem crase.",
       "erroComum": "Escrever “desde de” ou “desde da” por analogia com a fala.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "emprego do sinal indicativo de crase no texto CG1A1"
     },
     "comentario": {
-      "resolucao": "C. I e III estão certos: “remontar à época” e “à tarde” exigem acento; antes de “mim” não há crase possível.\n\nAlternativa por alternativa:\nA) Errada: Errada: existem itens certos neste conjunto.\nB) Errada: Errada: o item II, incluído aqui, é falso.\nC) Certa: Correta: estão certos os itens I e III.\nD) Errada: Errada: inclui o item II, falso, e omite o I.\nE) Errada: Errada: o item II impede aceitar os três.",
+      "resolucao": "C. I e III estão certos: “remontar à época” e “à tarde” exigem acento; antes de “mim” não há crase possível.\n\nAlternativa por alternativa:\nA) Errada: Existem itens certos neste conjunto.\nB) Errada: O item II, incluído aqui, é falso.\nC) Certa: Estão certos os itens I e III.\nD) Errada: Inclui o item II, falso, e omite o I.\nE) Errada: O item II impede aceitar os três.",
       "fundamento": "Crase por regência e por locução\n\nEm “remontando à época”, o verbo remontar pede a preposição “a” e o substantivo feminino determinado “época” aceita artigo. “Pela manhã e à tarde” é locução adverbial feminina de tempo, com acento obrigatório. Já “mim” é pronome pessoal oblíquo, que não admite artigo: “coube a mim” traz só a preposição, de modo que o acento ali seria erro, e não opção.",
       "macete": "Antes de pronome pessoal não há crase, nem facultativa.",
       "erroComum": "Marcar como facultativo tudo que não leva acento.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "é correto afirmar que é facultativo o emprego"
     },
     "comentario": {
-      "resolucao": "A. A opção A é a que admite a forma sem acento, pois o artigo antes de “inovação tecnológica” pode ser omitido em sentido genérico.\n\nAlternativa por alternativa:\nA) Certa: Correta: sem artigo, “estímulo a inovação” fica gramatical, ainda que perca definição.\nB) Errada: Errada: antes de plural sem artigo (“a atividades”) não há crase alguma.\nC) Errada: Errada: antes de substantivo masculino plural não se usa crase.\nD) Errada: Errada: tirar o acento de “às” exigiria também tirar o plural do artigo.\nE) Errada: Errada: o paralelismo com “ao uso” e “à redução” exige o artigo.",
+      "resolucao": "A. A opção A é a que admite a forma sem acento, pois o artigo antes de “inovação tecnológica” pode ser omitido em sentido genérico.\n\nAlternativa por alternativa:\nA) Certa: Sem artigo, “estímulo a inovação” fica gramatical, ainda que perca definição.\nB) Errada: Antes de plural sem artigo (“a atividades”) não há crase alguma.\nC) Errada: Antes de substantivo masculino plural não se usa crase.\nD) Errada: Tirar o acento de “às” exigiria também tirar o plural do artigo.\nE) Errada: O paralelismo com “ao uso” e “à redução” exige o artigo.",
       "fundamento": "Presença do artigo definido\n\nA crase resulta da preposição “a” mais o artigo feminino. Quando o artigo é dispensável, a forma sem acento continua correta. É o que sustenta o gabarito em “estímulo à inovação”, por exclusão das demais; o caso não está entre os três facultativos tradicionais (antes de possessivo, de nome próprio feminino e depois de “até”) e a omissão do artigo muda levemente o sentido, ressalva que vale levar para a prova.",
       "macete": "Sem artigo, sem crase: veja se o artigo é dispensável.",
       "erroComum": "Procurar somente os três casos facultativos clássicos.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "enquanto ele assistia distraidamente a sua série favorita"
     },
     "comentario": {
-      "resolucao": "D. II e III estão certos: antes do possessivo “sua” a crase é facultativa e o nome de “ele” (Alceu) aparece no quinto período.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item I altera o tempo e o sentido.\nB) Errada: Errada: o item III também está certo.\nC) Errada: Errada: o item I, isolado aqui, é falso.\nD) Certa: Correta: estão certos apenas os itens II e III.\nE) Errada: Errada: o item I impede aceitar todos.",
+      "resolucao": "D. II e III estão certos: antes do possessivo “sua” a crase é facultativa e o nome de “ele” (Alceu) aparece no quinto período.\n\nAlternativa por alternativa:\nA) Errada: O item I altera o tempo e o sentido.\nB) Errada: O item III também está certo.\nC) Errada: O item I, isolado aqui, é falso.\nD) Certa: Estão certos apenas os itens II e III.\nE) Errada: O item I impede aceitar todos.",
       "fundamento": "Crase antes de possessivo e mais-que-perfeito\n\nAssistir no sentido de ver pede a preposição “a”. Antes de pronome possessivo feminino singular, o artigo é opcional, e por isso o acento também o é: assistia a sua série ou à sua série. “Tinha começado” é mais-que-perfeito, ação anterior a outra passada, e muda a relação de tempo com “enquanto ele assistia”. A catáfora antecipa o pronome e revela o referente depois.",
       "macete": "Possessivo feminino singular: crase facultativa.",
       "erroComum": "Aceitar a troca de tempo verbal sem comparar a cronologia.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "uso facultativo o sinal indicativo de crase"
     },
     "comentario": {
-      "resolucao": "C. Só o trecho III é facultativo, porque o acento precede o possessivo feminino “sua”.\n\nAlternativa por alternativa:\nA) Errada: Errada: antes de “segurança pessoal” o artigo é próprio e o acento é obrigatório.\nB) Errada: Errada: em “quanto à melhor nomenclatura” há artigo definido necessário.\nC) Certa: Correta: antes de “sua efetividade” o artigo é opcional.\nD) Errada: Errada: em “com relação à segurança pública” o acento é obrigatório.\nE) Errada: Errada: apenas o item III admite as duas formas.",
+      "resolucao": "C. Só o trecho III é facultativo, porque o acento precede o possessivo feminino “sua”.\n\nAlternativa por alternativa:\nA) Errada: Antes de “segurança pessoal” o artigo é próprio e o acento é obrigatório.\nB) Errada: Em “quanto à melhor nomenclatura” há artigo definido necessário.\nC) Certa: Antes de “sua efetividade” o artigo é opcional.\nD) Errada: Em “com relação à segurança pública” o acento é obrigatório.\nE) Errada: Apenas o item III admite as duas formas.",
       "fundamento": "Crase antes de possessivo\n\nCom pronomes possessivos femininos no singular, o artigo pode aparecer ou não: quanto a sua efetividade ou quanto à sua efetividade, ambas corretas. Nas demais passagens o substantivo determinado pede artigo (a segurança, a melhor nomenclatura), e a locução “em relação a” traz a preposição; a fusão é então obrigatória. Teste trocando por masculino: “em relação ao bem-estar” mostra preposição mais artigo.",
       "macete": "Troque por masculino: se der “ao”, é crase.",
       "erroComum": "Achar facultativo todo “à” depois de “quanto”.",
@@ -486,7 +486,7 @@ const QUESTOES_PCPE_LOTE354 = [
       "palavraCritica": "aspectos gramaticais do texto"
     },
     "comentario": {
-      "resolucao": "D. Em “mundo à sua volta”, o acento é facultativo antes do possessivo, e a supressão mantém sentido e correção.\n\nAlternativa por alternativa:\nA) Errada: Errada: chegar pede a preposição “a” na norma padrão.\nB) Errada: Errada: com “a cidadania” o particípio deve ficar no feminino.\nC) Errada: Errada: “os” retoma os participantes do processo educacional.\nD) Certa: Correta: “a sua volta” continua correto e com o mesmo sentido.\nE) Errada: Errada: o sujeito de “é” é a oração “aumentar o número de matrículas”.",
+      "resolucao": "D. Em “mundo à sua volta”, o acento é facultativo antes do possessivo, e a supressão mantém sentido e correção.\n\nAlternativa por alternativa:\nA) Errada: Chegar pede a preposição “a” na norma padrão.\nB) Errada: Com “a cidadania” o particípio deve ficar no feminino.\nC) Errada: “os” retoma os participantes do processo educacional.\nD) Certa: “a sua volta” continua correto e com o mesmo sentido.\nE) Errada: O sujeito de “é” é a oração “aumentar o número de matrículas”.",
       "fundamento": "Crase facultativa e sujeito oracional\n\nAntes de possessivo feminino singular o artigo é livre, portanto o acento também: à sua volta e a sua volta. Verbos de movimento como chegar pedem “a”, e não “em”, no registro formal. Quando o sujeito é uma oração reduzida de infinitivo, como “aumentar o número de matrículas”, o verbo fica na 3ª pessoa do singular e o número “matrículas” não manda na concordância.",
       "macete": "A sua volta ou à sua volta: as duas valem.",
       "erroComum": "Tomar o núcleo interno da oração pelo sujeito.",

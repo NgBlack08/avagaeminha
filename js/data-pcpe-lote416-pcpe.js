@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "palavras destacadas classificam-se morfologicamente"
     },
     "comentario": {
-      "resolucao": "A. Não é advérbio de negação e mas, na correlação, é conjunção aditiva.\n\nAlternativa por alternativa:\nA) Certa: Correta: não nega e mas acrescenta o segundo elemento ao primeiro.\nB) Errada: Errada: não não é pronome e mas não é concessivo.\nC) Errada: Errada: a ideia do primeiro termo é de negação, não de modo.\nD) Errada: Errada: as palavras não são preposição nem conjunção integrante.\nE) Errada: Errada: não há sentido de tempo nem de explicação.",
+      "resolucao": "A. Não é advérbio de negação e mas, na correlação, é conjunção aditiva.\n\nAlternativa por alternativa:\nA) Certa: Não nega e mas acrescenta o segundo elemento ao primeiro.\nB) Errada: Não não é pronome e mas não é concessivo.\nC) Errada: A ideia do primeiro termo é de negação, não de modo.\nD) Errada: As palavras não são preposição nem conjunção integrante.\nE) Errada: Não há sentido de tempo nem de explicação.",
       "fundamento": "Correlação não apenas... mas\n\nNa construção não é apenas um reflexo do passado, mas uma vibrante expressão, a palavra não modifica o verbo com ideia de negação e é advérbio. O mas, que sozinho costuma ser adversativo, integra aqui um par correlativo equivalente a não só... mas também: o autor não descarta que o folclore reflita o passado, apenas acrescenta que ele é expressão viva. Por isso a classificação pedida é de conjunção aditiva. O sentido depende sempre da estrutura inteira, e não da palavra isolada.",
       "macete": "Não apenas... mas: soma, não oposição.",
       "erroComum": "Marcar adversidade automaticamente ao ver mas.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "No terceiro parágrafo, o autor afirma: “O"
     },
     "comentario": {
-      "resolucao": "B. Na medida da habilidade equivale a à proporção de.\n\nAlternativa por alternativa:\nA) Errada: Errada: à medida que pede oração com verbo, e aqui vem substantivo.\nB) Certa: Correta: à proporção de introduz o substantivo e mantém a gradação.\nC) Errada: Errada: conquanto haja traz concessão.\nD) Errada: Errada: contanto que tenha traz condição.\nE) Errada: Errada: em virtude da indica causa e muda o sentido.",
+      "resolucao": "B. Na medida da habilidade equivale a à proporção de.\n\nAlternativa por alternativa:\nA) Errada: À medida que pede oração com verbo, e aqui vem substantivo.\nB) Certa: À proporção de introduz o substantivo e mantém a gradação.\nC) Errada: Conquanto haja traz concessão.\nD) Errada: Contanto que tenha traz condição.\nE) Errada: Em virtude da indica causa e muda o sentido.",
       "fundamento": "Proporcionalidade\n\nA locução na medida da indica que a valorização varia conforme a habilidade: quanto maior uma, maior a outra. O termo seguinte é um substantivo, a sua habilidade, e a locução prepositiva à proporção de conserva a ideia de gradação sem exigir verbo. À medida que também indica proporção, porém é conjuntiva e precisaria de uma oração. Conquanto exprime concessão, contanto que exprime condição e em virtude de exprime causa. Ao substituir, verifique o sentido e também o que vem depois da expressão, que decide a construção.",
       "macete": "Antes de substantivo: à proporção de.",
       "erroComum": "Trocar por à medida que sem acrescentar verbo.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "elementos de ligação empregados no texto"
     },
     "comentario": {
-      "resolucao": "C. Embora é concessivo e pode ser trocado por conquanto.\n\nAlternativa por alternativa:\nA) Errada: Errada: pois antes do verbo é explicativo, e não conclusivo.\nB) Errada: Errada: na medida em que é causal e não equivale a à proporção que.\nC) Certa: Correta: as duas conjunções são concessivas e pedem subjuntivo.\nD) Errada: Errada: mas opõe o lucro mantido à perda de empregos.\nE) Errada: Errada: ao contrário de indica contraste, e não conformidade.",
+      "resolucao": "C. Embora é concessivo e pode ser trocado por conquanto.\n\nAlternativa por alternativa:\nA) Errada: Pois antes do verbo é explicativo, e não conclusivo.\nB) Errada: Na medida em que é causal e não equivale a à proporção que.\nC) Certa: As duas conjunções são concessivas e pedem subjuntivo.\nD) Errada: Mas opõe o lucro mantido à perda de empregos.\nE) Errada: Ao contrário de indica contraste, e não conformidade.",
       "fundamento": "Conjunções concessivas\n\nEmbora e conquanto pertencem ao grupo das concessivas, ao lado de ainda que e mesmo que: admitem um fato contrário que não impede a afirmação principal e levam o verbo ao subjuntivo. A troca preserva o modo verbal e o sentido. À medida que expressa proporção, enquanto na medida em que indica causa, confusão muito cobrada. O pois só é conclusivo quando vem depois do verbo. O mas, na frase dos lucros, contrapõe duas consequências, e a locução ao contrário de assinala diferença entre importações e exportações.",
       "macete": "Embora = conquanto; na medida em que = porque.",
       "erroComum": "Tratar à medida que e na medida em que como iguais.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "vocábulo"
     },
     "comentario": {
-      "resolucao": "C. Apenas restringe e separa a vulnerabilidade de uma ameaça real.\n\nAlternativa por alternativa:\nA) Errada: Errada: a palavra não intensifica nem iguala as situações.\nB) Errada: Errada: não há referência a tempo recente.\nC) Certa: Correta: o advérbio focaliza e limita a condição descrita.\nD) Errada: Errada: é invariável e não concorda com o substantivo.\nE) Errada: Errada: o texto não recomenda ignorar a situação.",
+      "resolucao": "C. Apenas restringe e separa a vulnerabilidade de uma ameaça real.\n\nAlternativa por alternativa:\nA) Errada: A palavra não intensifica nem iguala as situações.\nB) Errada: Não há referência a tempo recente.\nC) Certa: O advérbio focaliza e limita a condição descrita.\nD) Errada: É invariável e não concorda com o substantivo.\nE) Errada: O texto não recomenda ignorar a situação.",
       "fundamento": "Palavra denotativa de restrição\n\nEm uma situação apenas vulnerável, apenas limita o alcance do adjetivo: a situação é vulnerável e nada além disso, o que a distingue de uma ameaça real citada na mesma frase. Palavras como só, somente e apenas são invariáveis e expressam exclusão ou restrição; a gramática as trata como palavras denotativas, e muitas bancas as chamam de advérbios. Não há noção de tempo, como em cheguei apenas agora, nem de intensidade. O texto defende respostas proporcionais, o que afasta a ideia de ignorar quem está vulnerável.",
       "macete": "Apenas: só isso, não mais.",
       "erroComum": "Confundir restrição com intensidade.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "termo destacado funciona como um qualificador"
     },
     "comentario": {
-      "resolucao": "B. Suficientemente marca o grau de seriedade considerado necessário.\n\nAlternativa por alternativa:\nA) Errada: Errada: o termo não traz certeza. Por isso, não serve.\nB) Certa: Correta: indica a medida de intensidade exigida.\nC) Errada: Errada: não se trata de estimativa aproximada.\nD) Errada: Errada: não há ideia de frequência.\nE) Errada: Errada: não se impõe limite proibitivo ao comportamento.",
+      "resolucao": "B. Suficientemente marca o grau de seriedade considerado necessário.\n\nAlternativa por alternativa:\nA) Errada: O termo não traz certeza. Por isso, não serve.\nB) Certa: Indica a medida de intensidade exigida.\nC) Errada: Não se trata de estimativa aproximada.\nD) Errada: Não há ideia de frequência.\nE) Errada: Não se impõe limite proibitivo ao comportamento.",
       "fundamento": "Advérbio de intensidade\n\nSuficientemente é advérbio formado de suficiente e mede o grau: levar o trabalho suficientemente a sério é levá-lo com a seriedade bastante, a quantidade necessária. Na frase negada, sugere o receio de que o sorriso mostre seriedade abaixo do esperado. A expressão não indica quando nem quantas vezes se trabalha, o que afasta a frequência, e não aproxima valores, como faria cerca de. Também não exprime certeza, função de certamente, nem restringe o comportamento, função de apenas ou somente.",
       "macete": "Suficientemente: o grau bastante.",
       "erroComum": "Associar o sufixo mente sempre a modo.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "dois vocábulos destacados classificam-se"
     },
     "comentario": {
-      "resolucao": "D. Somente é palavra de restrição e inclusive é palavra de inclusão.\n\nAlternativa por alternativa:\nA) Errada: Errada: somente não é de modo e inclusive não liga orações.\nB) Errada: Errada: somente não é tratado aqui como exclusão pura seguida de advérbio.\nC) Errada: Errada: não são intensidade nem preposição.\nD) Certa: Correta: uma restringe e a outra acrescenta.\nE) Errada: Errada: nenhum dos dois indica tempo.",
+      "resolucao": "D. Somente é palavra de restrição e inclusive é palavra de inclusão.\n\nAlternativa por alternativa:\nA) Errada: Somente não é de modo e inclusive não liga orações.\nB) Errada: Somente não é tratado aqui como exclusão pura seguida de advérbio.\nC) Errada: Não são intensidade nem preposição.\nD) Certa: Uma restringe e a outra acrescenta.\nE) Errada: Nenhum dos dois indica tempo.",
       "fundamento": "Palavras denotativas\n\nAlgumas palavras não se encaixam bem entre os advérbios e são chamadas denotativas, pelo sentido que acrescentam. Somente, só e apenas marcam restrição ou limitação: ter bom humor não é somente ser engraçado. Inclusive, até e mesmo marcam inclusão: em qualquer situação, inclusive no trabalho. Elas não modificam necessariamente um verbo, não ligam orações como conjunções e não variam. A classificação dupla pedida aparece na opção que nomeia os dois valores exatos, restrição e inclusão.",
       "macete": "Somente restringe; inclusive acrescenta.",
       "erroComum": "Chamar toda palavra terminada em mente de advérbio de modo.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "Sobre a estruturação sintática e os efeitos de sentido"
     },
     "comentario": {
-      "resolucao": "B. É que apenas realça o sujeito e pode ser retirada.\n\nAlternativa por alternativa:\nA) Errada: Errada: a expressão não introduz causa.\nB) Certa: Correta: sem ela, a frase continua correta e perde só a ênfase.\nC) Errada: Errada: o abominável teatro também é sujeito de deve, subentendido o verbo.\nD) Errada: Errada: teatro é metáfora do espetáculo da punição.\nE) Errada: Errada: de ser punido completa o nome certeza.",
+      "resolucao": "B. É que apenas realça o sujeito e pode ser retirada.\n\nAlternativa por alternativa:\nA) Errada: A expressão não introduz causa.\nB) Certa: Sem ela, a frase continua correta e perde só a ênfase.\nC) Errada: O abominável teatro também é sujeito de deve, subentendido o verbo.\nD) Errada: Teatro é metáfora do espetáculo da punição.\nE) Errada: De ser punido completa o nome certeza.",
       "fundamento": "Expressão de realce\n\nNa frase a certeza de ser punido é que deve desviar o homem do crime, a sequência é que não tem função sintática: retirada, resta a certeza de ser punido deve desviar o homem do crime, correta e com o mesmo sentido básico. Seu papel é dar ênfase ao sujeito, contraposto a e não mais o abominável teatro. A oração de ser punido completa o substantivo certeza, sendo completiva nominal reduzida. Teatro está em sentido figurado, referindo-se à execução pública exibida como espetáculo.",
       "macete": "É que de realce: apagar e reler.",
       "erroComum": "Ver conjunção explicativa em é que.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "três ocorrências da palavra"
     },
     "comentario": {
-      "resolucao": "C. São corretas I e III: dois relativos sujeitos e uma conjunção integrante.\n\nAlternativa por alternativa:\nA) Errada: Errada: a III também está certa. Por isso, não serve.\nB) Errada: Errada: a II está errada, pois o termo seria sujeito.\nC) Certa: Correta: as assertivas I e III descrevem bem as ocorrências.\nD) Errada: Errada: a II não se sustenta. Por isso, não serve.\nE) Errada: Errada: a II impede considerar as três corretas.",
+      "resolucao": "C. São corretas I e III: dois relativos sujeitos e uma conjunção integrante.\n\nAlternativa por alternativa:\nA) Errada: A III também está certa. Por isso, não serve.\nB) Errada: A II está errada, pois o termo seria sujeito.\nC) Certa: As assertivas I e III descrevem bem as ocorrências.\nD) Errada: A II não se sustenta. Por isso, não serve.\nE) Errada: A II impede considerar as três corretas.",
       "fundamento": "Pronome relativo e conjunção integrante\n\nEm tendências que moldarão o futuro e em políticas públicas que incentivem investimentos, que retoma o substantivo anterior e é sujeito do verbo, o que confirma a I. Trocar o segundo por as quais mantém a função de sujeito, pois a substituição não altera a sintaxe, e por isso a II erra ao falar em objeto direto. Na terceira, garantindo que essas soluções beneficiem, a palavra introduz o complemento do verbo garantir, pode ser trocada a oração por isso e não exerce função interna: conjunção integrante, o que confirma a III.",
       "macete": "Troca por isso: integrante; retoma nome: relativo.",
       "erroComum": "Imaginar que as quais muda a função sintática.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "função diferente das demais"
     },
     "comentario": {
-      "resolucao": "E. Em o que fortalece, que é relativo; nas outras, conjunção integrante.\n\nAlternativa por alternativa:\nA) Errada: Errada: introduz o objeto de afirmam, como integrante.\nB) Errada: Errada: introduz o objeto de reconhece, como integrante.\nC) Errada: Errada: introduz o objeto de espera, como integrante.\nD) Errada: Errada: introduz o sujeito oracional de é necessário.\nE) Certa: Correta: retoma o pronome o e funciona como sujeito.",
+      "resolucao": "E. Em o que fortalece, que é relativo; nas outras, conjunção integrante.\n\nAlternativa por alternativa:\nA) Errada: Introduz o objeto de afirmam, como integrante.\nB) Errada: Introduz o objeto de reconhece, como integrante.\nC) Errada: Introduz o objeto de espera, como integrante.\nD) Errada: Introduz o sujeito oracional de é necessário.\nE) Certa: Retoma o pronome o e funciona como sujeito.",
       "fundamento": "Distinção entre integrante e relativo\n\nO teste da integrante é substituir a oração inteira por isso: especialistas afirmam isso, o governo reconhece isso, a população espera isso, isso é necessário. Nesses casos, que não retoma termo nem exerce função na oração que abre. Já em isso é o que fortalece a segurança, o é pronome demonstrativo equivalente a aquilo, e que o retoma, atuando como sujeito de fortalece. Trata-se de pronome relativo. A diferença está no antecedente: o relativo sempre tem um, a integrante nunca.",
       "macete": "O que = aquilo que: relativo.",
       "erroComum": "Achar que o sujeito oracional muda a classe do que.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "duas ocorrências de"
     },
     "comentario": {
-      "resolucao": "B. O primeiro que é integrante completivo nominal; o segundo, relativo objeto de revela.\n\nAlternativa por alternativa:\nA) Errada: Errada: a classificação está invertida.\nB) Certa: Correta: descreve a integrante e o relativo com sua função.\nC) Errada: Errada: não há valor causal e o relativo não é sujeito.\nD) Errada: Errada: o primeiro que não retoma indícios.\nE) Errada: Errada: o segundo que é relativo, retomando resultados.",
+      "resolucao": "B. O primeiro que é integrante completivo nominal; o segundo, relativo objeto de revela.\n\nAlternativa por alternativa:\nA) Errada: A classificação está invertida.\nB) Certa: Descreve a integrante e o relativo com sua função.\nC) Errada: Não há valor causal e o relativo não é sujeito.\nD) Errada: O primeiro que não retoma indícios.\nE) Errada: O segundo que é relativo, retomando resultados.",
       "fundamento": "Análise das duas ocorrências\n\nEm indícios de que a política alcançou resultados, a oração completa o sentido do nome indícios, vem preposicionada por de e pode ser resumida em indícios disso: é substantiva completiva nominal, aberta por conjunção integrante. Em resultados que a simples produtividade policial não revela, que retoma resultados e, como o sujeito é a produtividade policial, o relativo ocupa a posição de objeto direto: ela não revela os resultados. Reconstrua a oração relativa trocando o que pelo antecedente para descobrir a função.",
       "macete": "Nome pede de que: integrante; retoma: relativo.",
       "erroComum": "Ler o primeiro que como relativo de indícios.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "ocorrência da palavra"
     },
     "comentario": {
-      "resolucao": "C. Em não se resume, o pronome integra o verbo resumir-se.\n\nAlternativa por alternativa:\nA) Errada: Errada: ninguém resume a comunicação como paciente de ação alheia.\nB) Errada: Errada: o sujeito comunicar-se está expresso.\nC) Certa: Correta: resumir-se a é usado com o pronome ligado ao verbo.\nD) Errada: Errada: não introduz oração substantiva.\nE) Errada: Errada: retirá-lo deixaria a frase sem sentido.",
+      "resolucao": "C. Em não se resume, o pronome integra o verbo resumir-se.\n\nAlternativa por alternativa:\nA) Errada: Ninguém resume a comunicação como paciente de ação alheia.\nB) Errada: O sujeito comunicar-se está expresso.\nC) Certa: Resumir-se a é usado com o pronome ligado ao verbo.\nD) Errada: Não introduz oração substantiva.\nE) Errada: Retirá-lo deixaria a frase sem sentido.",
       "fundamento": "Verbo pronominal\n\nResumir-se a significa consistir apenas em e é empregado com o pronome, que faz parte da forma verbal e não representa outro termo. O sujeito é a oração comunicar-se, explícita antes do verbo, o que afasta a indeterminação. O complemento vem com a preposição a, a transmitir informações, de modo que o verbo não é transitivo direto e não admite passiva sintética. O se também não é realce, porque sua retirada altera a construção, nem conjunção, porque não liga orações.",
       "macete": "Resumir-se a: pronome do próprio verbo.",
       "erroComum": "Marcar apassivador em verbo com complemento preposicionado.",
@@ -486,7 +486,7 @@ const QUESTOES_PCPE_LOTE416 = [
       "palavraCritica": "termo introduzido pela preposição \"de\""
     },
     "comentario": {
-      "resolucao": "C. Do contrato é paciente da anulação; nos demais, o termo é agente.\n\nAlternativa por alternativa:\nA) Errada: Errada: o relator produz o parecer, como agente.\nB) Errada: Errada: o colegiado toma a decisão, como agente.\nC) Certa: Correta: o contrato sofre a anulação.\nD) Errada: Errada: o técnico pratica a chegada.\nE) Errada: Errada: os técnicos fazem a recomendação.",
+      "resolucao": "C. Do contrato é paciente da anulação; nos demais, o termo é agente.\n\nAlternativa por alternativa:\nA) Errada: O relator produz o parecer, como agente.\nB) Errada: O colegiado toma a decisão, como agente.\nC) Certa: O contrato sofre a anulação.\nD) Errada: O técnico pratica a chegada.\nE) Errada: Os técnicos fazem a recomendação.",
       "fundamento": "Agente ou paciente do nome\n\nDiante de substantivo abstrato derivado de verbo, o termo com de pode praticar ou sofrer a ação. Se pratica, é adjunto adnominal: o parecer do relator, a decisão do colegiado, a chegada do técnico, a recomendação dos técnicos. Se sofre, é complemento nominal: a anulação do contrato equivale a anular o contrato, pois o contrato é anulado. O teste é transformar o nome em verbo e observar se o termo vira sujeito ou objeto. Só em um caso ele vira objeto, e é essa a opção diferente.",
       "macete": "Praticou: adjunto; sofreu: complemento.",
       "erroComum": "Classificar pela preposição, que é a mesma em todas.",

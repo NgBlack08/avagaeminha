@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE387 = [
       "palavraCritica": "manifestações internas da administração pública"
     },
     "comentario": {
-      "resolucao": "D. Atos que organizam o funcionamento interno e a conduta dos agentes são ordinatórios.\n\nAlternativa por alternativa:\nA) Errada: Errada: enunciativos certificam, atestam ou opinam, sem disciplinar condutas.\nB) Errada: Errada: ordinário não é espécie reconhecida de ato administrativo.\nC) Errada: Errada: normativos trazem comandos gerais que alcançam também os administrados.\nD) Certa: Correta: ordens de serviço, instruções e circulares são atos ordinatórios.\nE) Errada: Errada: negociais atendem pretensão do particular com concordância da Administração.",
+      "resolucao": "D. Atos que organizam o funcionamento interno e a conduta dos agentes são ordinatórios.\n\nAlternativa por alternativa:\nA) Errada: Enunciativos certificam, atestam ou opinam, sem disciplinar condutas.\nB) Errada: Ordinário não é espécie reconhecida de ato administrativo.\nC) Errada: Normativos trazem comandos gerais que alcançam também os administrados.\nD) Certa: Ordens de serviço, instruções e circulares são atos ordinatórios.\nE) Errada: Negociais atendem pretensão do particular com concordância da Administração.",
       "fundamento": "Classificação de Hely Lopes Meirelles\n\nA doutrina clássica divide os atos em normativos, ordinatórios, negociais, enunciativos e punitivos. Os ordinatórios, como instruções, circulares, avisos, portarias e ordens de serviço, disciplinam o funcionamento da Administração e a conduta funcional de seus agentes, com base no poder hierárquico. Só alcançam os subordinados de quem os expede e não obrigam particulares. A palavra ordinário, parecida no som, é armadilha que não designa espécie de ato.",
       "macete": "Interno e hierárquico: ordinatório.",
       "erroComum": "Marcar ordinário pela semelhança da palavra.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE387 = [
       "palavraCritica": "a respeito das espécies de ato administrativo"
     },
     "comentario": {
-      "resolucao": "D. Licença é o ato vinculado que reconhece a quem cumpre os requisitos o direito de exercer a atividade.\n\nAlternativa por alternativa:\nA) Errada: Errada: a manifestação sobre outro ato é aprovação ou homologação, não autorização.\nB) Errada: Errada: o ato vinculado que confere a regularidade de outro é a homologação.\nC) Errada: Errada: esse conteúdo é o da autorização, e concessão é contrato.\nD) Certa: Correta: a licença é vinculada, pois cumpridos os requisitos há direito à outorga.\nE) Errada: Errada: a descrição corresponde à permissão, e adjudicação atribui o objeto ao vencedor.",
+      "resolucao": "D. Licença é o ato vinculado que reconhece a quem cumpre os requisitos o direito de exercer a atividade.\n\nAlternativa por alternativa:\nA) Errada: A manifestação sobre outro ato é aprovação ou homologação, não autorização.\nB) Errada: O ato vinculado que confere a regularidade de outro é a homologação.\nC) Errada: Esse conteúdo é o da autorização, e concessão é contrato.\nD) Certa: A licença é vinculada, pois cumpridos os requisitos há direito à outorga.\nE) Errada: A descrição corresponde à permissão, e adjudicação atribui o objeto ao vencedor.",
       "fundamento": "Atos negociais\n\nA licença é a resposta porque a alternativa reúne os dois traços definidores: vinculação e direito do interessado que satisfaz as exigências legais. As demais descrições estão trocadas. A autorização é o consentimento discricionário para atividade ou uso de bem; a homologação confirma a legalidade de um ato já praticado; a permissão, na doutrina clássica, faculta prestação de serviço ou uso privativo; e a adjudicação entrega o objeto da licitação ao vencedor.",
       "macete": "Requisitos cumpridos, direito à licença.",
       "erroComum": "Ler a definição e guardar só o nome do ato.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE387 = [
       "palavraCritica": "atendimento exclusivo ao seu próprio interesse"
     },
     "comentario": {
-      "resolucao": "C. Uso privativo de bem público no interesse exclusivo do particular se consente por autorização de uso.\n\nAlternativa por alternativa:\nA) Errada: Errada: a permissão de uso pressupõe interesse da coletividade junto ao do particular.\nB) Errada: Errada: a concessão de uso é contrato, e não simples consentimento unilateral.\nC) Certa: Correta: o critério do interesse exclusivo do particular aponta para a autorização.\nD) Errada: Errada: a expressão não altera o critério, que continua sendo o da autorização.\nE) Errada: Errada: a concessão de direito real cria direito real sobre terreno público.",
+      "resolucao": "C. Uso privativo de bem público no interesse exclusivo do particular se consente por autorização de uso.\n\nAlternativa por alternativa:\nA) Errada: A permissão de uso pressupõe interesse da coletividade junto ao do particular.\nB) Errada: A concessão de uso é contrato, e não simples consentimento unilateral.\nC) Certa: O critério do interesse exclusivo do particular aponta para a autorização.\nD) Errada: A expressão não altera o critério, que continua sendo o da autorização.\nE) Errada: A concessão de direito real cria direito real sobre terreno público.",
       "fundamento": "Instrumentos de uso de bem público\n\nA autorização de uso é ato unilateral, discricionário e precário, em que a Administração consente o uso privativo no interesse predominantemente privado, como o fechamento de rua para uma festa particular. A permissão de uso atende também ao interesse público. A concessão de uso é ajuste contratual, em regra precedido de licitação, com prazo. Já a concessão de direito real de uso transfere direito real, usada para urbanização, industrialização e outras finalidades sociais.",
       "macete": "Interesse só privado: autorização.",
       "erroComum": "Escolher permissão por julgar que todo uso de bem é permitido.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE387 = [
       "palavraCritica": "unilateral e vinculado"
     },
     "comentario": {
-      "resolucao": "E. Ato unilateral e vinculado que reconhece direito de exercer atividade é a licença.\n\nAlternativa por alternativa:\nA) Errada: Errada: homologação confirma a legalidade de um ato anterior da Administração.\nB) Errada: Errada: admissão dá acesso a serviço público, como matrícula em escola.\nC) Errada: Errada: permissão é discricionária, sem vincular a Administração.\nD) Errada: Errada: autorização também é discricionária e precária, sem direito subjetivo.\nE) Certa: Correta: preenchidos os requisitos, a licença deve ser concedida.",
+      "resolucao": "E. Ato unilateral e vinculado que reconhece direito de exercer atividade é a licença.\n\nAlternativa por alternativa:\nA) Errada: Homologação confirma a legalidade de um ato anterior da Administração.\nB) Errada: Admissão dá acesso a serviço público, como matrícula em escola.\nC) Errada: Permissão é discricionária, sem vincular a Administração.\nD) Errada: Autorização também é discricionária e precária, sem direito subjetivo.\nE) Certa: Preenchidos os requisitos, a licença deve ser concedida.",
       "fundamento": "Definição clássica\n\nA licença é o exemplo principal de ato negocial vinculado: a lei fixa os requisitos e, uma vez cumpridos, o particular tem direito subjetivo a exercer a atividade, como a licença para construir ou para dirigir. A Administração não pode negar por conveniência. A admissão também é vinculada, mas dá acesso a um serviço ou estabelecimento público, e não ao exercício de atividade particular. Autorização e permissão são discricionárias, e homologação é controle.",
       "macete": "Atividade do particular por direito: licença.",
       "erroComum": "Confundir com admissão, também vinculada.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE387 = [
       "palavraCritica": "na ordem em que estão"
     },
     "comentario": {
-      "resolucao": "A. A sequência certa traz certidões, regulamentos, ordens de serviço, autorizações e destruição de coisas apreendidas.\n\nAlternativa por alternativa:\nA) Certa: Correta: cada item corresponde, na ordem, a uma das cinco espécies.\nB) Errada: Errada: pareceres são enunciativos, e não exemplo de ato normativo.\nC) Errada: Errada: avisos são ordinatórios e averbações são enunciativas, fora da ordem.\nD) Errada: Errada: instruções normativas são normativas e licenças são negociais, fora de posição.\nE) Errada: Errada: atestados são enunciativos, e não ato normativo como a ordem exige.",
+      "resolucao": "A. A sequência certa traz certidões, regulamentos, ordens de serviço, autorizações e destruição de coisas apreendidas.\n\nAlternativa por alternativa:\nA) Certa: Cada item corresponde, na ordem, a uma das cinco espécies.\nB) Errada: Pareceres são enunciativos, e não exemplo de ato normativo.\nC) Errada: Avisos são ordinatórios e averbações são enunciativas, fora da ordem.\nD) Errada: Licenças são negociais e aparecem no lugar do ato ordinatório.\nE) Errada: Atestados são enunciativos, e não ato normativo como a ordem exige.",
       "fundamento": "Espécies de atos\n\nA ordem pedida é enunciativos, normativos, ordinatórios, negociais e punitivos. Certidão é enunciativa; regulamento é normativo; ordem de serviço é ordinatória; autorização é negocial; e a destruição de coisas apreendidas é medida punitiva ou de polícia. O método é conferir posição por posição: basta um elemento fora do lugar para descartar a opção. Pareceres também são enunciativos, o que faz a segunda alternativa falhar logo na posição normativa.",
       "macete": "Confira posição por posição.",
       "erroComum": "Aceitar a opção pelo primeiro e último item apenas.",
@@ -228,7 +228,7 @@ const QUESTOES_PCPE_LOTE387 = [
       "palavraCritica": "autorização de uso de bem público por particular"
     },
     "comentario": {
-      "resolucao": "C. A autorização de uso é unilateral, discricionária, precária e de interesse predominantemente particular.\n\nAlternativa por alternativa:\nA) Errada: Errada: ela não é bilateral nem se formaliza por contrato com a Administração.\nB) Errada: Errada: o interesse é predominantemente particular e não exige licitação.\nC) Certa: Correta: reúne os atributos clássicos do instituto.\nD) Errada: Errada: é discricionária, unilateral e, em regra, revogável sem indenização.",
+      "resolucao": "C. A autorização de uso é unilateral, discricionária, precária e de interesse predominantemente particular.\n\nAlternativa por alternativa:\nA) Errada: Ela não é bilateral nem se formaliza por contrato com a Administração.\nB) Errada: O interesse é predominantemente particular e não exige licitação.\nC) Certa: Reúne os atributos clássicos do instituto.\nD) Errada: É discricionária, unilateral e, em regra, revogável sem indenização.",
       "fundamento": "Uso privativo de bem público\n\nA autorização de uso tem os traços do ato precário: a Administração decide sozinha, por conveniência, e pode desfazê-lo a qualquer tempo, em regra sem indenizar. Atende sobretudo ao interesse de quem pede, como no uso temporário de uma área para evento privado. Quando há contrato, licitação e prazo, fala-se em concessão de uso. A permissão de uso fica no meio, com interesse público mais marcante. Vinculado e indenizatório são traços que não pertencem ao instituto.",
       "macete": "Unilateral, discricionária, precária, privada.",
       "erroComum": "Atribuir licitação e interesse público à autorização.",
@@ -266,7 +266,7 @@ const QUESTOES_PCPE_LOTE387 = [
       "palavraCritica": "atesta a legitimidade formal de outro ato"
     },
     "comentario": {
-      "resolucao": "C. O ato que atesta a legitimidade formal de outro ato é o visto.\n\nAlternativa por alternativa:\nA) Errada: Errada: licença reconhece direito de exercer atividade.\nB) Errada: Errada: permissão faculta uso de bem ou prestação de serviço.\nC) Certa: Correta: o visto verifica só a forma do ato, sem julgar o mérito.\nD) Errada: Errada: parecer opina tecnicamente sobre matéria submetida.",
+      "resolucao": "C. O ato que atesta a legitimidade formal de outro ato é o visto.\n\nAlternativa por alternativa:\nA) Errada: Licença reconhece direito de exercer atividade.\nB) Errada: Permissão faculta uso de bem ou prestação de serviço.\nC) Certa: O visto verifica só a forma do ato, sem julgar o mérito.\nD) Errada: Parecer opina tecnicamente sobre matéria submetida.",
       "fundamento": "Ato de controle formal\n\nO visto é ato unilateral pelo qual a autoridade competente atesta a legitimidade formal de outro ato. Ele não significa concordância com o conteúdo nem aprovação do mérito: apenas confirma que as formalidades foram observadas, como requisito para que o ato siga. Distingue-se da aprovação, que envolve juízo de conveniência, e da homologação, que examina a legalidade do ato já praticado. O parecer é manifestação opinativa, de natureza enunciativa.",
       "macete": "Visto confere forma, não mérito.",
       "erroComum": "Trocar pelo parecer, que opina sobre o conteúdo.",
@@ -305,7 +305,7 @@ const QUESTOES_PCPE_LOTE387 = [
       "palavraCritica": "manifestação de vontade privativa dos chefes do Poder Executivo"
     },
     "comentario": {
-      "resolucao": "E. Atos privativos do chefe do Executivo para a fiel execução das leis são os decretos.\n\nAlternativa por alternativa:\nA) Errada: Errada: circulares transmitem orientação uniforme a subordinados.\nB) Errada: Errada: portarias são atos de chefes de órgãos, e não privativos do chefe do Executivo.\nC) Errada: Errada: resoluções vêm de colegiados ou de altas autoridades.\nD) Errada: Errada: ofícios são comunicações escritas entre autoridades.\nE) Certa: Correta: decreto é o ato privativo do Presidente, governador e prefeito.",
+      "resolucao": "E. Atos privativos do chefe do Executivo para a fiel execução das leis são os decretos.\n\nAlternativa por alternativa:\nA) Errada: Circulares transmitem orientação uniforme a subordinados.\nB) Errada: Portarias são atos de chefes de órgãos, e não privativos do chefe do Executivo.\nC) Errada: Resoluções vêm de colegiados ou de altas autoridades.\nD) Errada: Ofícios são comunicações escritas entre autoridades.\nE) Certa: Decreto é o ato privativo do Presidente, governador e prefeito.",
       "fundamento": "CF, art. 84, IV\n\nO art. 84, IV, atribui ao Presidente da República “sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução”. Por simetria, governadores e prefeitos fazem o mesmo. O decreto é a forma exclusiva do chefe do Executivo, podendo ser regulamentar, geral, ou individual, como o que declara a utilidade pública de um imóvel. Circular, portaria, resolução e ofício são formas usadas por outras autoridades.",
       "macete": "Decreto é do chefe do Executivo.",
       "erroComum": "Marcar resolução, que é de colegiado.",
@@ -344,7 +344,7 @@ const QUESTOES_PCPE_LOTE387 = [
       "palavraCritica": "Os atos administrativos enunciativos são"
     },
     "comentario": {
-      "resolucao": "C. O parecer é exemplo de ato enunciativo, que declara ou opina sem criar direito.\n\nAlternativa por alternativa:\nA) Errada: Errada: autorização é ato negocial, que atende pretensão do particular.\nB) Errada: Errada: instrução é ato ordinatório dirigido aos subordinados.\nC) Certa: Correta: parecer é manifestação enunciativa de órgão técnico.\nD) Errada: Errada: decreto é ato normativo ou geral do chefe do Executivo.\nE) Errada: Errada: portaria é ato ordinatório ou de efeito interno.",
+      "resolucao": "C. O parecer é exemplo de ato enunciativo, que declara ou opina sem criar direito.\n\nAlternativa por alternativa:\nA) Errada: Autorização é ato negocial, que atende pretensão do particular.\nB) Errada: Instrução é ato ordinatório dirigido aos subordinados.\nC) Certa: Parecer é manifestação enunciativa de órgão técnico.\nD) Errada: Decreto é ato normativo ou geral do chefe do Executivo.\nE) Errada: Portaria é ato ordinatório ou de efeito interno.",
       "fundamento": "Espécies enunciativas\n\nOs atos enunciativos são certidões, atestados, pareceres e apostilas. Em sentido estrito, enunciam uma situação ou uma opinião sem impor obrigação nem constituir direito. O enunciado os descreve como declarações de situação preexistente a pedido do interessado, e o parecer é a espécie listada entre eles. Autorização, instrução, decreto e portaria pertencem, respectivamente, às categorias negocial, ordinatória, normativa e ordinatória.",
       "macete": "Certidão, atestado, parecer: enunciam.",
       "erroComum": "Escolher portaria por parecer formal.",
@@ -382,7 +382,7 @@ const QUESTOES_PCPE_LOTE387 = [
       "palavraCritica": "averbação do referido direito"
     },
     "comentario": {
-      "resolucao": "A. A averbação nos assentamentos de um direito já adquirido chama-se apostila.\n\nAlternativa por alternativa:\nA) Certa: Correta: apostilar é registrar no assentamento situação já reconhecida por lei.\nB) Errada: Errada: atesto certifica um fato, sem averbar o direito no assentamento.\nC) Errada: Errada: visto confere a forma de outro ato, sem registrar direito.\nD) Errada: Errada: incorporação é o efeito de somar parcela, não o nome do registro.",
+      "resolucao": "A. A averbação nos assentamentos de um direito já adquirido chama-se apostila.\n\nAlternativa por alternativa:\nA) Certa: Apostilar é registrar no assentamento situação já reconhecida por lei.\nB) Errada: Atesto certifica um fato, sem averbar o direito no assentamento.\nC) Errada: Visto confere a forma de outro ato, sem registrar direito.\nD) Errada: Incorporação é o efeito de somar parcela, não o nome do registro.",
       "fundamento": "Ato enunciativo\n\nA apostila é o ato enunciativo pelo qual se registra, nos assentamentos do servidor, uma situação anterior criada por lei ou por outro ato. Ela não cria o direito, que nasceu quando o curso foi concluído e os requisitos foram cumpridos; apenas o declara e anota, por exemplo para fins de pagamento. Atestado certifica fato que o órgão conhece; visto controla a forma; e incorporação se refere à parcela que passa a integrar a remuneração.",
       "macete": "Apostila: anota o que já existe.",
       "erroComum": "Confundir o registro com o direito à parcela incorporada.",
@@ -420,52 +420,12 @@ const QUESTOES_PCPE_LOTE387 = [
       "palavraCritica": "revogação, anulação e convalidação"
     },
     "comentario": {
-      "resolucao": "D. Defeitos sanáveis sem lesão ao interesse público permitem convalidar em vez de anular.\n\nAlternativa por alternativa:\nA) Errada: Errada: a Administração anula os próprios atos ilegais pelo poder de autotutela.\nB) Errada: Errada: a decadência de cinco anos não protege quem agiu de má-fé.\nC) Errada: Errada: nos efeitos patrimoniais contínuos o prazo conta do primeiro pagamento.\nD) Certa: Correta: é a regra do art. 55 da Lei 9.784/1999.",
+      "resolucao": "D. Defeitos sanáveis sem lesão ao interesse público permitem convalidar em vez de anular.\n\nAlternativa por alternativa:\nA) Errada: A Administração anula os próprios atos ilegais pelo poder de autotutela.\nB) Errada: A decadência de cinco anos não protege quem agiu de má-fé.\nC) Errada: Nos efeitos patrimoniais contínuos o prazo conta do primeiro pagamento.\nD) Certa: É a regra do art. 55 da Lei 9.784/1999.",
       "fundamento": "Lei 9.784/1999, arts. 54 e 55\n\nO art. 55 diz: “Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração”. Já o art. 54 fixa o prazo decadencial de cinco anos para anular atos favoráveis, salvo comprovada má-fé, e o § 1º conta esse prazo, nos efeitos patrimoniais contínuos, da percepção do primeiro pagamento, e não da descoberta da ilegalidade. O art. 53 confirma que a própria Administração anula seus atos ilegais, sem precisar do Judiciário, embora este também possa fazê-lo.",
       "macete": "Sanável e sem prejuízo: convalida.",
       "erroComum": "Esquecer a ressalva da má-fé na decadência.",
       "comoBancaPensa": "Cada alternativa errada muda um elemento da lei federal."
     }
-  },
-  {
-    "id": "PCPE-57496",
-    "disciplina": "Direito Administrativo",
-    "assunto": "Anulação, revogação e convalidação",
-    "subassunto": "Vício de competência",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão"
-    ],
-    "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "A partir da situação hipotética e da teoria da convalidação dos atos administrativos, julgue os próximos itens.\n\nI O ato praticado por José não pode ser convalidado, devido à ausência de conformidade entre ele, o ato concreto e o modelo normativo abstrato.\n\nII O ato de José poderá ser convalidado de ofício por Eduardo.\n\nIII A preservação da ordem jurídica e social, dado o interesse público envolvido, é fundamento para a convalidação do ato praticado por José.\n\nIV A convalidação opera efeitos retroativos, desde o momento em que foi editado o ato.\n\nAssinale a opção correta.",
-    "alternativas": [
-      "Nenhum item está certo.",
-      "Apenas o item I está certo.",
-      "Apenas os itens I e IV estão certos.",
-      "Apenas os itens II e III estão certos.",
-      "Apenas os itens II, III e IV estão certos."
-    ],
-    "gabarito": "E",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "teoria da convalidação",
-    "cognitivo": {
-      "motivo": "O item I soa técnico, mas nega a própria razão da convalidação.",
-      "palavraCritica": "teoria da convalidação"
-    },
-    "comentario": {
-      "resolucao": "E. O vício de competência não exclusiva é sanável: os itens II, III e IV estão certos.\n\nAlternativa por alternativa:\nA) Errada: Errada: há itens corretos, como a ratificação pela autoridade competente.\nB) Errada: Errada: o item I é falso, pois o defeito de competência admite convalidação.\nC) Errada: Errada: o item I é falso, e os itens II e III também são corretos.\nD) Errada: Errada: falta o item IV, que descreve o efeito retroativo da convalidação.\nE) Certa: Correta: os itens II, III e IV se sustentam, e apenas o I é falso.",
-      "fundamento": "Teoria da convalidação\n\nJosé praticou ato de competência de Eduardo, vício no elemento competência que não é exclusiva, por isso pode ser ratificado pelo titular, de ofício. O interesse público na continuidade das obras, que evita novos deslizamentos, recomenda manter o ato, e a convalidação retroage à data em que foi praticado (efeito ex tunc). O item I erra ao tratar a desconformidade com a norma como impedimento absoluto: ela é justamente o defeito que a convalidação corrige.",
-      "macete": "Competência não exclusiva se ratifica.",
-      "erroComum": "Concluir que todo ato ilegal deve ser anulado.",
-      "comoBancaPensa": "O item I soa técnico, mas nega a própria razão da convalidação."
-    },
-    "textoApoio": "Situação hipotética\n\nJosé é servidor do estado do Paraná e exerce a função de coordenador-geral da Secretaria do Estado de Infraestrutura, situada na capital paranaense, não possuindo competência para assinar ordens bancárias de pagamento, que constitui atribuição de Eduardo, diretor na citada secretaria. Em uma segunda-feira, após a ocorrência de intensas chuvas que interromperam o funcionamento do aeroporto de Curitiba, Eduardo, que estava em viagem, não conseguiu retornar para trabalhar. José, no mesmo dia (segunda-feira), assinou ordens bancárias para o imediato início de obras fundamentais para a contenção de encostas, visando mitigar o agravamento de deslizamentos de terra decorrentes da chuva."
   }
 ];
 

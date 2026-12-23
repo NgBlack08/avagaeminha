@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE475 = [
       "palavraCritica": "interpretação correta das medidas"
     },
     "comentario": {
-      "resolucao": "A. A média é 16,12 e a mediana é 15,2: média maior que a mediana, com três dos cinco municípios abaixo da média.\n\nAlternativa por alternativa:\nA) Certa: Correta: mediana menor que a média sugere cauda à direita.\nB) Errada: Errada: 15,2 e 16,12 são diferentes, logo não há igualdade nem simetria perfeita.\nC) Errada: Errada: desvio padrão baixo significa pouca dispersão, o contrário do afirmado.\nD) Errada: Errada: a média está certa, mas valores de 12,4 a 20,3 não mostram pouca variação.\nE) Errada: Errada: desvio padrão elevado indica heterogeneidade, e não homogeneidade.",
+      "resolucao": "A. A média é 16,12 e a mediana é 15,2: média maior que a mediana, com três dos cinco municípios abaixo da média.\n\nAlternativa por alternativa:\nA) Certa: Mediana menor que a média sugere cauda à direita.\nB) Errada: 15,2 e 16,12 são diferentes, logo não há igualdade nem simetria perfeita.\nC) Errada: Desvio padrão baixo significa pouca dispersão, o contrário do afirmado.\nD) Errada: A média está certa, mas valores de 12,4 a 20,3 não mostram pouca variação.\nE) Errada: Desvio padrão elevado indica heterogeneidade, e não homogeneidade.",
       "fundamento": "Estatística descritiva — média, mediana e assimetria\n\nA média é (12,4 + 15,2 + 18,0 + 14,7 + 20,3)/5 = 80,6/5 = 16,12 milhões. Em ordem (12,4; 14,7; 15,2; 18,0; 20,3), a mediana é o terceiro valor, 15,2. Quando a média supera a mediana, os valores altos puxam a média e é comum a assimetria positiva, à direita; três municípios ficam abaixo da média. A relação é um indício, não uma prova de forma, e com cinco dados deve ser lida com cautela. Quanto à dispersão, desvio padrão pequeno indica dados concentrados em torno da média, e grande indica dados espalhados; as alternativas invertem essa leitura.",
       "macete": "Média acima da mediana: puxada por valores altos.",
       "erroComum": "Trocar o sentido do desvio padrão.",
@@ -74,7 +74,7 @@ const QUESTOES_PCPE_LOTE475 = [
       "palavraCritica": "desvio-padrão da variável número de prestações"
     },
     "comentario": {
-      "resolucao": "D. A média é 30, a soma dos quadrados dos desvios é 2.016 e o desvio padrão amostral é √224 ≈ 14,97.\n\nAlternativa por alternativa:\nA) Errada: Errada: 14,97 é menor que 17. Por isso, não serve.\nB) Errada: Errada: não chega a 16. Por isso, não serve.\nC) Errada: Errada: fica um pouco abaixo de 15.\nD) Certa: Correta: 14,97 (ou 14,2 pelo populacional) está entre 14 e 15.\nE) Errada: Errada: supera 14 nos dois cálculos.",
+      "resolucao": "D. A média é 30, a soma dos quadrados dos desvios é 2.016 e o desvio padrão amostral é √224 ≈ 14,97.\n\nAlternativa por alternativa:\nA) Errada: 14,97 é menor que 17. Por isso, não serve.\nB) Errada: Não chega a 16. Por isso, não serve.\nC) Errada: Fica um pouco abaixo de 15.\nD) Certa: 14,97 (ou 14,2 pelo populacional) está entre 14 e 15.\nE) Errada: Supera 14 nos dois cálculos.",
       "fundamento": "Estatística descritiva — desvio padrão\n\nOs valores são 24, 12, 36, 48, 18, 36, 24, 60, 18 e 24, com soma 300 e média 30. Os quadrados dos desvios são 36, 324, 36, 324, 144, 36, 36, 900, 144 e 36, somando 2.016. Dividindo por n – 1 = 9, obtém-se a variância amostral 224, e o desvio é √224 ≈ 14,97. Se a divisão fosse por n = 10, a variância seria 201,6 e o desvio 14,2; os dois resultados caem na mesma faixa, o que torna o item seguro. Como √196 = 14 e √225 = 15, basta saber que 224 está entre esses quadrados.",
       "macete": "Compare a variância com os quadrados dos limites.",
       "erroComum": "Esquecer a raiz quadrada ou errar a média.",
@@ -114,7 +114,7 @@ const QUESTOES_PCPE_LOTE475 = [
       "palavraCritica": "coeficiente de variação"
     },
     "comentario": {
-      "resolucao": "C. CV = desvio padrão/média ≈ 633,5/3.807,5 ≈ 16,6%.\n\nAlternativa por alternativa:\nA) Errada: Errada: 14% a 15% fica abaixo do resultado.\nB) Errada: Errada: 16,6% está acima de 16%. Por isso, não serve.\nC) Certa: Correta: 16,6% está entre 16% e 17%.\nD) Errada: Errada: com o divisor populacional não chega a 17%.\nE) Errada: Errada: supera o valor obtido. Por isso, não serve.",
+      "resolucao": "C. CV = desvio padrão/média ≈ 633,5/3.807,5 ≈ 16,6%. Atenção: o coeficiente populacional é 16,6% (opção C); o amostral seria cerca de 17,45%, que levaria à D.\n\nAlternativa por alternativa:\nA) Errada: 14% a 15% fica abaixo do resultado.\nB) Errada: 16,6% está acima de 16%. Por isso, não serve.\nC) Certa: 16,6% está entre 16% e 17%.\nD) Errada: Com o divisor populacional não chega a 17%.\nE) Errada: Supera o valor obtido. Por isso, não serve.",
       "fundamento": "Estatística descritiva — coeficiente de variação\n\nO coeficiente de variação mede a dispersão relativa: CV = s/média. A média dos onze anos é 41.882/11 ≈ 3.807,5. A soma dos quadrados dos desvios é cerca de 4.414.600. Dividida por 11, a variância é aproximadamente 401.300 e o desvio padrão 633,5, o que dá CV ≈ 16,6%. O gabarito trata o período como população completa; com o divisor n – 1 = 10 o CV subiria para cerca de 17,4%. Como a questão fornece todos os anos do intervalo de interesse, o uso do divisor populacional é justificável, e é o que sustenta a resposta.",
       "macete": "Período completo: trate como população.",
       "erroComum": "Usar o divisor amostral e cair na faixa seguinte.",
@@ -154,7 +154,7 @@ const QUESTOES_PCPE_LOTE475 = [
       "palavraCritica": "indicadores de emprego e rendimentos"
     },
     "comentario": {
-      "resolucao": "E. A desocupação passou de 5,6% para 5,4%: queda relativa de cerca de 3,6%, maior que 0,2%.\n\nAlternativa por alternativa:\nA) Errada: Errada: o coeficiente de variação da desocupação (cerca de 5,9%) é maior que o da subutilização (cerca de 4,6%).\nB) Errada: Errada: a média da subutilização é cerca de 14,47%, e não 14,6%.\nC) Errada: Errada: as duas taxas caíram no trimestre mais recente.\nD) Errada: Errada: a mediana de 6,2% e 5,6% é 5,9%, e a das três é 5,6%, não 5,7%.\nE) Certa: Correta: a redução relativa (0,2/5,6 ≈ 3,6%) supera 0,2%.",
+      "resolucao": "E. A desocupação passou de 5,6% para 5,4%: queda relativa de cerca de 3,6%, maior que 0,2%. Atenção: a alternativa E só vale como variação relativa (3,6%); em pontos percentuais a queda foi de exatamente 0,2.\n\nAlternativa por alternativa:\nA) Errada: O coeficiente de variação da desocupação (cerca de 5,9%) é maior que o da subutilização (cerca de 4,6%).\nB) Errada: A média da subutilização é cerca de 14,47%, e não 14,6%.\nC) Errada: As duas taxas caíram no trimestre mais recente.\nD) Errada: A mediana de 6,2% e 5,6% é 5,9%, e a das três é 5,6%, não 5,7%.\nE) Certa: A redução relativa (0,2/5,6 ≈ 3,6%) supera 0,2%.",
       "fundamento": "Estatística descritiva — variação relativa e dispersão relativa\n\nA taxa de desocupação em agosto a outubro de 2025 é 5,4%, contra 5,6% em maio a julho. A diferença é de 0,2 ponto percentual; em termos relativos, 0,2/5,6 ≈ 3,6%, e é essa leitura, com o símbolo %, que torna o item verdadeiro. A redação é imprecisa, pois quem ler 0,2 como pontos percentuais verá que a queda foi de exatamente 0,2, e não mais. Para comparar dispersões usa-se o coeficiente de variação, desvio padrão dividido pela média, que ignora a escala: a desocupação varia mais em termos relativos que a subutilização.",
       "macete": "Ponto percentual não é o mesmo que porcentagem.",
       "erroComum": "Comparar desvios sem dividir pela média.",
@@ -194,7 +194,7 @@ const QUESTOES_PCPE_LOTE475 = [
       "palavraCritica": "mesma variância amostral"
     },
     "comentario": {
-      "resolucao": "B. I (2 a 6) e IV (105 a 109) diferem por uma constante; ambos têm variância 2,5.\n\nAlternativa por alternativa:\nA) Errada: Errada: I tem variância 2,5 e III, 0,055.\nB) Certa: Correta: somar 103 a cada valor de I produz IV sem mudar a variância.\nC) Errada: Errada: II tem variância 4 e III, 0,055.\nD) Errada: Errada: II tem variância 4 e IV, 2,5.\nE) Errada: Errada: III e IV têm dispersões muito diferentes.",
+      "resolucao": "B. I (2 a 6) e IV (105 a 109) diferem por uma constante; ambos têm variância 2,5.\n\nAlternativa por alternativa:\nA) Errada: I tem variância 2,5 e III, 0,055.\nB) Certa: Somar 103 a cada valor de I produz IV sem mudar a variância.\nC) Errada: II tem variância 4 e III, 0,055.\nD) Errada: II tem variância 4 e IV, 2,5.\nE) Errada: III e IV têm dispersões muito diferentes.",
       "fundamento": "Estatística descritiva — propriedades da variância\n\nA variância amostral é a soma dos quadrados dos desvios dividida por n – 1. Somar uma mesma constante a todos os dados desloca a média, mas não altera os desvios, logo a variância fica igual. O conjunto IV é o I acrescido de 103: 105 = 2 + 103, 106 = 3 + 103 e assim por diante. Em ambos a variância é (4 + 1 + 0 + 1 + 4)/4 = 2,5. O conjunto II tem média 2 e variância 16/4 = 4. O conjunto III tem média 0,6 e variância 0,22/4 = 0,055, muito menor por causa dos valores próximos entre si.",
       "macete": "Somar constante não muda a variância.",
       "erroComum": "Calcular tudo sem notar que IV é I deslocado.",
@@ -234,7 +234,7 @@ const QUESTOES_PCPE_LOTE475 = [
       "palavraCritica": "coeficiente de assimetria de Bowley"
     },
     "comentario": {
-      "resolucao": "C. Q1 = 125, Q2 = 135 e Q3 = 145: numerador (10) – (10) = 0.\n\nAlternativa por alternativa:\nA) Errada: Errada: –0,8 exigiria quartis muito desiguais.\nB) Errada: Errada: –0,2 não decorre dos quartis.\nC) Certa: Correta: os quartis são equidistantes da mediana e o coeficiente é zero.\nD) Errada: Errada: 0,2 pediria Q3 – Q2 maior que Q2 – Q1.\nE) Errada: Errada: 0,25 não corresponde a estes dados.",
+      "resolucao": "C. Q1 = 125, Q2 = 135 e Q3 = 145: numerador (10) – (10) = 0.\n\nAlternativa por alternativa:\nA) Errada: –0,8 exigiria quartis muito desiguais.\nB) Errada: –0,2 não decorre dos quartis.\nC) Certa: Os quartis são equidistantes da mediana e o coeficiente é zero.\nD) Errada: 0,2 pediria Q3 – Q2 maior que Q2 – Q1.\nE) Errada: 0,25 não corresponde a estes dados.",
       "fundamento": "Estatística — assimetria de Bowley\n\nO coeficiente de Bowley é γ = [(Q3 – Q2) – (Q2 – Q1)]/(Q3 – Q1). Ordenando as concentrações: 120, 125, 135, 145 e 150 mg/L. Com cinco observações, a mediana é o terceiro valor, 135, e, pela convenção usual, Q1 é o segundo, 125, e Q3 o quarto, 145. Assim, Q3 – Q2 = 10, Q2 – Q1 = 10 e γ = 0/20 = 0. O resultado indica simetria na metade central dos dados. O coeficiente varia de –1 a +1 e ignora os valores extremos, o que o torna resistente a observações atípicas.",
       "macete": "Bowley compara as duas metades da caixa.",
       "erroComum": "Não ordenar os dados antes de achar os quartis.",
@@ -274,7 +274,7 @@ const QUESTOES_PCPE_LOTE475 = [
       "palavraCritica": "medida de assimetria a expressão"
     },
     "comentario": {
-      "resolucao": "B. Média e mediana valem 1; a diferença é zero, logo A = 0.\n\nAlternativa por alternativa:\nA) Errada: Errada: –0,5 exigiria média menor que a mediana.\nB) Certa: Correta: o numerador 3(1 – 1) é nulo.\nC) Errada: Errada: 0,1 não se obtém com média igual à mediana.\nD) Errada: Errada: 0,25 não decorre dos dados.\nE) Errada: Errada: 1,6 pediria grande diferença entre média e mediana.",
+      "resolucao": "B. Média e mediana valem 1; a diferença é zero, logo A = 0.\n\nAlternativa por alternativa:\nA) Errada: –0,5 exigiria média menor que a mediana.\nB) Certa: O numerador 3(1 – 1) é nulo.\nC) Errada: 0,1 não se obtém com média igual à mediana.\nD) Errada: 0,25 não decorre dos dados.\nE) Errada: 1,6 pediria grande diferença entre média e mediana.",
       "fundamento": "Estatística — segundo coeficiente de Pearson\n\nA expressão A = 3(média – mediana)/S mede a assimetria pela distância entre média e mediana, padronizada pelo desvio padrão. Os dados são 1, 0, 1, 2, 1 e 1: a soma é 6 e a média é 1. Ordenados (0, 1, 1, 1, 1, 2), a mediana é a média dos dois centrais, 1. Como o numerador se anula, não é preciso calcular S, que só precisa ser diferente de zero, e os dados variam de 0 a 2. A = 0 indica que, por essa medida, a distribuição é simétrica. Quem perde tempo calculando o desvio padrão não muda o resultado.",
       "macete": "Numerador zero dispensa o resto da conta.",
       "erroComum": "Calcular S antes de conferir média e mediana.",
@@ -314,7 +314,7 @@ const QUESTOES_PCPE_LOTE475 = [
       "palavraCritica": "alocação ótima de Neyman"
     },
     "comentario": {
-      "resolucao": "A. Os pesos N·σ são 5.000, 3.000 e 2.000; o estrato III recebe 20 das 100 unidades.\n\nAlternativa por alternativa:\nA) Certa: Correta: 100 × 2.000/10.000 = 20. É a resposta.\nB) Errada: Errada: 30 é a parte do estrato II.\nC) Errada: Errada: 40 não decorre dos pesos. Por isso, não serve.\nD) Errada: Errada: 50 é a parte do estrato I. Por isso, não serve.\nE) Errada: Errada: 60 ignora os desvios padrão.",
+      "resolucao": "A. Os pesos N·σ são 5.000, 3.000 e 2.000; o estrato III recebe 20 das 100 unidades.\n\nAlternativa por alternativa:\nA) Certa: 100 × 2.000/10.000 = 20. É a resposta.\nB) Errada: 30 é a parte do estrato II.\nC) Errada: 40 não decorre dos pesos. Por isso, não serve.\nD) Errada: 50 é a parte do estrato I. Por isso, não serve.\nE) Errada: 60 ignora os desvios padrão.",
       "fundamento": "Amostragem — alocação de Neyman\n\nNa alocação ótima com custos iguais, o tamanho em cada estrato é proporcional a N_h·σ_h, isto é, tamanho vezes desvio padrão, que é a raiz da variância. Aqui os desvios são √25 = 5, √9 = 3 e √1 = 1. Os produtos são 1.000 × 5 = 5.000, 1.000 × 3 = 3.000 e 2.000 × 1 = 2.000, total 10.000. Para n = 100: n_I = 50, n_II = 30 e n_III = 20. Embora o estrato III seja o maior em população, sua pouca variabilidade faz com que receba a menor parcela, diferentemente da alocação proporcional, que lhe daria 50.",
       "macete": "Neyman: N vezes sigma, não N vezes variância.",
       "erroComum": "Usar a variância no lugar do desvio padrão.",
@@ -354,7 +354,7 @@ const QUESTOES_PCPE_LOTE475 = [
       "palavraCritica": "tamanho amostral"
     },
     "comentario": {
-      "resolucao": "E. Na amostragem por conglomerados, n designa o número de conglomerados sorteados, que são 6.\n\nAlternativa por alternativa:\nA) Errada: Errada: 31 não corresponde a nenhuma contagem da tabela.\nB) Errada: Errada: 26 é o total de elementos observados, e não n no sentido do plano.\nC) Errada: Errada: 24 não se obtém da tabela. Por isso, não serve.\nD) Errada: Errada: 18 também não corresponde a contagem alguma.\nE) Certa: Correta: foram amostrados 6 conglomerados.",
+      "resolucao": "E. Na amostragem por conglomerados, n designa o número de conglomerados sorteados, que são 6. Atenção: n = 6 é o número de conglomerados; ler o tamanho da amostra como 26 elementos (B) também é plausível.\n\nAlternativa por alternativa:\nA) Errada: 31 não corresponde a nenhuma contagem da tabela.\nB) Errada: 26 é o total de elementos observados, e não n no sentido do plano.\nC) Errada: 24 não se obtém da tabela. Por isso, não serve.\nD) Errada: 18 também não corresponde a contagem alguma.\nE) Certa: Foram amostrados 6 conglomerados.",
       "fundamento": "Amostragem — plano por conglomerados em um estágio\n\nNesse plano, a unidade sorteada é o conglomerado, e todos os seus elementos são observados (um estágio). Na notação clássica, N é o número de conglomerados da população e n o número de conglomerados na amostra, enquanto M_i indica o tamanho do conglomerado i. A tabela lista os conglomerados I a VI, portanto n = 6. Contando os valores, há 5 + 3 + 5 + 5 + 3 + 5 = 26 elementos, que correspondem à soma dos M_i, e não ao n do delineamento. A distinção entre unidade amostral e elemento é o ponto que a banca avalia.",
       "macete": "Sorteia-se o conglomerado: n conta conglomerados.",
       "erroComum": "Somar todos os elementos e responder 26.",
@@ -394,7 +394,7 @@ const QUESTOES_PCPE_LOTE475 = [
       "palavraCritica": "única afirmação errada"
     },
     "comentario": {
-      "resolucao": "D. Entre os 160 homens, 60 foram detidos por receptação: 37,5%, e não 40%.\n\nAlternativa por alternativa:\nA) Afirmação correta: Errada: 100 de 160 homens é 5/8, afirmação verdadeira.\nB) Afirmação correta: Errada: 30 de 40 mulheres é 75%, afirmação verdadeira.\nC) Afirmação correta: Errada: 100 de 110 é 10/11, afirmação verdadeira.\nD) Gabarito (afirmação errada): Correta: é a afirmação falsa, pois 60/160 = 37,5%.\nE) Afirmação correta: Errada: 160 de 200 é 80%, afirmação verdadeira.",
+      "resolucao": "D. Entre os 160 homens, 60 foram detidos por receptação: 37,5%, e não 40%.\n\nAlternativa por alternativa:\nA) Afirmação correta: 100 de 160 homens é 5/8, afirmação verdadeira.\nB) Afirmação correta: 30 de 40 mulheres é 75%, afirmação verdadeira.\nC) Afirmação correta: 100 de 110 é 10/11, afirmação verdadeira.\nD) Gabarito (afirmação errada): É a afirmação falsa, pois 60/160 = 37,5%.\nE) Afirmação correta: 160 de 200 é 80%, afirmação verdadeira.",
       "fundamento": "Estatística descritiva — proporções condicionais\n\nA tabela traz 100 homens e 10 mulheres por porte ilegal de arma, e 60 homens e 30 mulheres por receptação; os totais são 160 homens, 40 mulheres e 200 detidos. Em cada afirmativa, identifique primeiro o universo: entre os homens, entre as mulheres, entre os detidos por porte ou no total. A única falsa usa 40% para a proporção de homens por receptação, quando o correto é 60/160 = 0,375. Trocar o denominador, por exemplo para os 200 detidos, produz outra porcentagem (30%) e outro erro.",
       "macete": "Ache o denominador antes de dividir.",
       "erroComum": "Usar o total geral no lugar do total de homens.",

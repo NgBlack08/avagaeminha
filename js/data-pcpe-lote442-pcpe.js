@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "evolução histórica das teorias relativas à responsabilidade"
     },
     "comentario": {
-      "resolucao": "C. Paul Duez sistematizou a falta do serviço: não funciona, funciona mal ou funciona tarde.\n\nAlternativa por alternativa:\nA) Errada: Errada: Duguit é ligado à escola do serviço público, não à formulação citada.\nB) Errada: Errada: Rolland não é o autor a quem se atribui a consagração da teoria.\nC) Certa: Correta: Duez é o nome ligado à culpa do serviço e suas três formas.\nD) Errada: Errada: Hauriou não é o autor apontado para a formulação.\nE) Errada: Errada: repete Duguit com outra das formas da falta.",
+      "resolucao": "C. Paul Duez sistematizou a falta do serviço: não funciona, funciona mal ou funciona tarde.\n\nAlternativa por alternativa:\nA) Errada: Duguit é ligado à escola do serviço público, não à formulação citada.\nB) Errada: Rolland não é o autor a quem se atribui a consagração da teoria.\nC) Certa: Duez é o nome ligado à culpa do serviço e suas três formas.\nD) Errada: Hauriou não é o autor apontado para a formulação.\nE) Errada: Repete Duguit com outra das formas da falta.",
       "fundamento": "Faute du service\n\nA teoria da culpa administrativa, ou da culpa anônima, desloca a atenção do agente para o serviço: o Estado responde quando o serviço não existe, funciona mal ou funciona com atraso, cabendo ao lesado demonstrar essa falha, sem identificar o servidor culpado. A doutrina brasileira costuma atribuir a sistematização a Paul Duez, na França. Ela representa fase intermediária entre as teorias civilistas, centradas na culpa do agente, e a responsabilidade objetiva, que dispensa a prova da falta e se baseia no risco da atividade estatal.",
       "macete": "Três formas de falta do serviço, ligadas a Duez.",
       "erroComum": "Trocar o autor por outro da escola francesa.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "regramento constitucional acerca da responsabilidade civil"
     },
     "comentario": {
-      "resolucao": "C. Só II: órgão não tem personalidade, e o regresso exige dolo ou culpa.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item II está correto. Por isso, não serve.\nB) Errada: Errada: o CBMPA é órgão, e quem responde é o Estado.\nC) Certa: Correta: a empresa pública prestadora de serviço público responde pelos agentes.\nD) Errada: Errada: o regresso exige dolo ou culpa, ao contrário do item III.\nE) Errada: Errada: nem todos procedem. Por isso, não serve.",
+      "resolucao": "C. Só II: órgão não tem personalidade, e o regresso exige dolo ou culpa.\n\nAlternativa por alternativa:\nA) Errada: O item II está correto. Por isso, não serve.\nB) Errada: O CBMPA é órgão, e quem responde é o Estado.\nC) Certa: A empresa pública prestadora de serviço público responde pelos agentes.\nD) Errada: O regresso exige dolo ou culpa, ao contrário do item III.\nE) Errada: Nem todos procedem. Por isso, não serve.",
       "fundamento": "CF, art. 37, § 6º\n\nO art. 37, § 6º, alcança as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos, que respondem pelos danos causados por seus agentes, assegurado o regresso contra o responsável nos casos de dolo ou culpa. Órgãos, como o corpo de bombeiros, não têm personalidade jurídica, de modo que a responsabilidade recai sobre o Estado. A questão considera a empresa pública do enunciado como prestadora de serviço público especializado, sujeita ao regime objetivo.",
       "macete": "Órgão não é pessoa: responde o ente.",
       "erroComum": "Atribuir personalidade a corporação militar.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "colidiu contra automóvel de propriedade da cidadã"
     },
     "comentario": {
-      "resolucao": "A. Rosa deve acionar o Estado, não o soldado.\n\nAlternativa por alternativa:\nA) Certa: Correta: pela tese da dupla garantia, a ação é contra o ente público.\nB) Errada: Errada: o Estado pode cobrar o agente em regresso se houver dolo ou culpa.\nC) Errada: Errada: a vítima não precisa provar culpa do agente.\nD) Errada: Errada: a culpa exclusiva da vítima rompe o nexo.\nE) Errada: Errada: o dano é requisito indispensável.",
+      "resolucao": "A. Rosa deve acionar o Estado, não o soldado.\n\nAlternativa por alternativa:\nA) Certa: Pela tese da dupla garantia, a ação é contra o ente público.\nB) Errada: O Estado pode cobrar o agente em regresso se houver dolo ou culpa.\nC) Errada: A vítima não precisa provar culpa do agente.\nD) Errada: A culpa exclusiva da vítima rompe o nexo.\nE) Errada: O dano é requisito indispensável.",
       "fundamento": "Tema 940 do STF\n\nO STF fixou, no Tema 940, que a ação por danos causados por agente público deve ser ajuizada contra o Estado ou a pessoa jurídica de direito privado prestadora de serviço público, sendo parte ilegítima o autor do ato, assegurado o regresso nos casos de dolo ou culpa. A responsabilidade estatal é objetiva, mas depende de conduta, dano e nexo causal, e a culpa exclusiva da vítima afasta o dever de indenizar. A ação contra o Estado não impede o posterior regresso.",
       "macete": "Vítima processa o ente; ente cobra o agente.",
       "erroComum": "Permitir a ação direta contra o militar.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "jurisprudência do STF, a responsabilidade civil do Estado"
     },
     "comentario": {
-      "resolucao": "A. Objetiva, pelo risco administrativo, com excludentes; o crime de foragido exige nexo direto.\n\nAlternativa por alternativa:\nA) Certa: Correta: a fuga não gera responsabilidade automática sem nexo direto.\nB) Errada: Errada: o fundamento é o risco, e há excludentes.\nC) Errada: Errada: a regra é a responsabilidade objetiva.\nD) Errada: Errada: o fundamento não é a culpa do serviço na regra geral.\nE) Errada: Errada: há excludentes no risco administrativo.",
+      "resolucao": "A. Objetiva, pelo risco administrativo, com excludentes; o crime de foragido exige nexo direto.\n\nAlternativa por alternativa:\nA) Certa: A fuga não gera responsabilidade automática sem nexo direto.\nB) Errada: O fundamento é o risco, e há excludentes.\nC) Errada: A regra é a responsabilidade objetiva.\nD) Errada: O fundamento não é a culpa do serviço na regra geral.\nE) Errada: Há excludentes no risco administrativo.",
       "fundamento": "Tema 362 do STF\n\nO STF, no Tema 362, decidiu que, nos termos do art. 37, § 6º, não se caracteriza a responsabilidade civil objetiva do Estado por danos decorrentes de crime praticado por pessoa foragida do sistema prisional quando não demonstrado o nexo causal direto entre o momento da fuga e a conduta praticada. O risco administrativo dispensa a prova de culpa, mas admite excludentes, como fato de terceiro, culpa da vítima e força maior, e depende sempre do nexo entre a atuação estatal e o dano.",
       "macete": "Sem nexo direto com a fuga, não responde.",
       "erroComum": "Tratar a fuga como garantia universal.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "doutrina majoritária acerca da responsabilidade civil"
     },
     "comentario": {
-      "resolucao": "C. III e IV: risco administrativo com excludentes e nexo indispensável.\n\nAlternativa por alternativa:\nA) Errada: Errada: I e II são falsos. Por isso, não serve.\nB) Errada: Errada: II é falso, pois há omissões.\nC) Certa: Correta: III e IV descrevem a regra e o requisito do nexo.\nD) Errada: Errada: I e II estão errados. Por isso, não serve.\nE) Errada: Errada: I é falso. Por isso, não serve.",
+      "resolucao": "C. III e IV: risco administrativo com excludentes e nexo indispensável.\n\nAlternativa por alternativa:\nA) Errada: I e II são falsos. Por isso, não serve.\nB) Errada: II é falso, pois há omissões.\nC) Certa: III e IV descrevem a regra e o requisito do nexo.\nD) Errada: I e II estão errados. Por isso, não serve.\nE) Errada: I é falso. Por isso, não serve.",
       "fundamento": "Risco administrativo\n\nA regra brasileira é a responsabilidade objetiva, fundada no risco administrativo, que dispensa culpa e admite a exclusão pela culpa exclusiva da vítima, por exemplo. A conduta que gera o dever pode ser comissiva ou omissiva, de modo que não se exige sempre um ato positivo. Em qualquer modalidade, o nexo entre a conduta atribuível ao Estado e a lesão é requisito indispensável, ao lado do dano. Por isso, os itens I e II, que afirmam a subjetividade como regra e a exigência de ato comissivo, não procedem.",
       "macete": "Regra: objetiva; nexo sempre necessário.",
       "erroComum": "Exigir sempre ato comissivo.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "julgue os itens a seguir.\n\nI A configuração"
     },
     "comentario": {
-      "resolucao": "D. II e III: fundamentos na teoria do risco e no § 6º; o dolo não é elemento objetivo.\n\nAlternativa por alternativa:\nA) Errada: Errada: I inclui dolo ou culpa, que não se exige.\nB) Errada: Errada: o II também está correto. Por isso, não serve.\nC) Errada: Errada: inclui I. Por isso, não serve.\nD) Certa: Correta: II e III correspondem ao regime constitucional.\nE) Errada: Errada: o I é falso. Por isso, não serve.",
+      "resolucao": "D. II e III: fundamentos na teoria do risco e no § 6º; o dolo não é elemento objetivo.\n\nAlternativa por alternativa:\nA) Errada: I inclui dolo ou culpa, que não se exige.\nB) Errada: O II também está correto. Por isso, não serve.\nC) Errada: Inclui I. Por isso, não serve.\nD) Certa: II e III correspondem ao regime constitucional.\nE) Errada: O I é falso. Por isso, não serve.",
       "fundamento": "Responsabilidade objetiva\n\nNa responsabilidade objetiva do art. 37, § 6º, bastam a conduta atribuível ao Estado, o dano e o nexo causal; dolo ou culpa só importam na ação regressiva contra o agente. Por isso o item I, que os inclui como elementos, é falso. A doutrina apoia o dever de indenizar no risco administrativo e na repartição igualitária dos encargos sociais, e a Constituição estende o regime às pessoas privadas prestadoras de serviço público, com regresso nos casos de dolo ou culpa.",
       "macete": "Culpa só no regresso.",
       "erroComum": "Misturar os requisitos do regresso com os do dever estatal.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "julgue os itens que se seguem"
     },
     "comentario": {
-      "resolucao": "A. I e II: a previsão é constitucional e o prejudicado pode ajuizar ação.\n\nAlternativa por alternativa:\nA) Certa: Correta: o § 6º prevê a responsabilidade objetiva, e a via judicial está aberta.\nB) Errada: Errada: III troca excludente por atenuante de forma genérica.\nC) Errada: Errada: IV é falso, pois concorrência atenua.\nD) Errada: Errada: III e IV estão errados. Por isso, não serve.\nE) Errada: Errada: apenas II entre esses três é verdadeiro.",
+      "resolucao": "A. I e II: a previsão é constitucional e o prejudicado pode ajuizar ação.\n\nAlternativa por alternativa:\nA) Certa: O § 6º prevê a responsabilidade objetiva, e a via judicial está aberta.\nB) Errada: III troca excludente por atenuante de forma genérica.\nC) Errada: IV é falso, pois concorrência atenua.\nD) Errada: III e IV estão errados. Por isso, não serve.\nE) Errada: Apenas II entre esses três é verdadeiro.",
       "fundamento": "Excludentes\n\nA Constituição prevê a responsabilidade objetiva no art. 37, § 6º, e a inafastabilidade da jurisdição permite a ação de indenização quando não houver reparo administrativo. A culpa exclusiva da vítima ou o fato de terceiro rompem o nexo e excluem o dever, sendo por isso causas excludentes, e não simples atenuantes. Já a culpa concorrente da vítima não exclui: apenas reduz o valor da indenização na medida da sua contribuição para o dano.",
       "macete": "Exclusiva exclui; concorrente atenua.",
       "erroComum": "Trocar os efeitos das duas culpas.",
@@ -307,8 +307,8 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "conduzia caminhão da empresa que transportava combustível"
     },
     "comentario": {
-      "resolucao": "A. Empresa estatal que explora atividade econômica não se submete ao § 6º.\n\nAlternativa por alternativa:\nA) Certa: Correta: o regime objetivo constitucional não a alcança.\nB) Errada: Errada: o prazo e a lei indicados não sustentam a ação contra ela nesses termos.\nC) Errada: Errada: não se atribui a responsabilidade da União de forma automática pela teoria citada.\nD) Errada: Errada: a denunciação da lide não é obrigatória para o regresso.\nE) Errada: Errada: no risco integral não há excludentes.",
-      "fundamento": "Art. 37, § 6º, e art. 173\n\nO art. 37, § 6º, submete à responsabilidade objetiva as pessoas de direito público e as de direito privado prestadoras de serviços públicos. A empresa pública que explora atividade econômica segue o regime próprio das empresas privadas (art. 173, § 1º, II) e, portanto, não responde com base nesse dispositivo, ainda que possa haver outros fundamentos legais. A denunciação da lide não é requisito para o regresso, e o risco integral, por definição, afasta as excludentes.",
+      "resolucao": "A. Empresa estatal que explora atividade econômica não se submete ao § 6º.\n\nAlternativa por alternativa:\nA) Certa: O regime objetivo constitucional não a alcança.\nB) Errada: O prazo e a lei indicados não sustentam a ação contra ela nesses termos.\nC) Errada: Não se atribui a responsabilidade da União de forma automática pela teoria citada.\nD) Errada: A denunciação da lide não é obrigatória para o regresso.\nE) Errada: No risco integral não há excludentes.",
+      "fundamento": "Art. 37, § 6º, e art. 173\n\nO art. 37, § 6º, submete à responsabilidade objetiva as pessoas de direito público e as de direito privado prestadoras de serviços públicos. A empresa pública que explora atividade econômica segue o regime próprio das empresas privadas (art. 173, § 1º, II) e, portanto, não responde com base nesse dispositivo, ainda que possa haver outros fundamentos legais. A denunciação da lide não é requisito para o regresso, e o risco integral, por definição, afasta as excludentes. Atenção: por se tratar de dano ambiental, hoje a estatal responderia objetivamente por outro fundamento (Lei 6.938/1981, art. 14, § 1º); a alternativa A vale apenas quanto ao regime do art. 37, § 6º.",
       "macete": "Econômica: regime privado.",
       "erroComum": "Aplicar o § 6º a toda estatal.",
       "comoBancaPensa": "Caso longo, decidido pela natureza da empresa."
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "prestação de serviços à população por pessoas jurídicas de direito privado"
     },
     "comentario": {
-      "resolucao": "C. Só III: empresas estatais de atividade econômica seguem o direito privado.\n\nAlternativa por alternativa:\nA) Errada: Errada: o III é verdadeiro. Por isso, não serve.\nB) Errada: Errada: o II não é pacífico. Por isso, não serve.\nC) Certa: Correta: apenas o item III se sustenta.\nD) Errada: Errada: I e II não procedem. Por isso, não serve.\nE) Errada: Errada: o I contraria o Tema 130. Por isso, não serve.",
+      "resolucao": "C. Só III: empresas estatais de atividade econômica seguem o direito privado.\n\nAlternativa por alternativa:\nA) Errada: O III é verdadeiro. Por isso, não serve.\nB) Errada: O II não é pacífico. Por isso, não serve.\nC) Certa: Apenas o item III se sustenta.\nD) Errada: I e II não procedem. Por isso, não serve.\nE) Errada: O I contraria o Tema 130. Por isso, não serve.",
       "fundamento": "Tema 130 do STF\n\nO STF decidiu, no Tema 130, que a responsabilidade objetiva das pessoas privadas prestadoras de serviço público alcança também terceiros não usuários, o que derruba o item I. Quanto aos serviços sociais autônomos, a doutrina discute o regime aplicável, sem a pacificação afirmada no II. O III está certo: estatais que exploram atividade econômica respondem pelas regras do direito privado, em regra subjetivas, salvo leis especiais como o Código de Defesa do Consumidor.",
       "macete": "Usuário ou não, o serviço público responde.",
       "erroComum": "Aceitar consenso inexistente.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "jurisprudência do STF acerca da responsabilidade civil"
     },
     "comentario": {
-      "resolucao": "E. Os quatro itens reproduzem teses do STF.\n\nAlternativa por alternativa:\nA) Errada: Errada: II e IV também estão corretos.\nB) Errada: Errada: I e III também estão corretos.\nC) Errada: Errada: IV também está correto. Por isso, não serve.\nD) Errada: Errada: II também está correto. Por isso, não serve.\nE) Certa: Correta: todos correspondem a teses firmadas.",
+      "resolucao": "E. Os quatro itens reproduzem teses do STF.\n\nAlternativa por alternativa:\nA) Errada: II e IV também estão corretos.\nB) Errada: I e III também estão corretos.\nC) Errada: IV também está correto. Por isso, não serve.\nD) Errada: II também está correto. Por isso, não serve.\nE) Certa: Todos correspondem a teses firmadas.",
       "fundamento": "Temas 362, 366, 940 e 1237\n\nOs itens reproduzem orientações do STF: o Tema 1237 responsabiliza o Estado, pelo risco administrativo, por morte ou ferimento decorrente de operações de segurança pública; o Tema 362 exige nexo direto entre a fuga e o crime do foragido; o Tema 366 condiciona a responsabilidade pelo comércio de fogos à violação de dever específico de agir, como licença sem cautelas; e o Tema 940 afirma a ilegitimidade do agente para responder diretamente à vítima.",
       "macete": "Grave as quatro teses juntas.",
       "erroComum": "Rejeitar item verdadeiro por parecer restritivo.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "acerca da responsabilidade civil do Estado.\n\nI É inaplicável"
     },
     "comentario": {
-      "resolucao": "D. II, III e IV: não usuários também, permissionário objetivo e risco administrativo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o I é falso. Por isso, não serve.\nB) Errada: Errada: o I é falso, e o III é verdadeiro.\nC) Errada: Errada: o I é falso. Por isso, não serve.\nD) Certa: Correta: os três itens procedem. É a resposta.\nE) Errada: Errada: o I não procede. Por isso, não serve.",
+      "resolucao": "D. II, III e IV: não usuários também, permissionário objetivo e risco administrativo.\n\nAlternativa por alternativa:\nA) Errada: O I é falso. Por isso, não serve.\nB) Errada: O I é falso, e o III é verdadeiro.\nC) Errada: O I é falso. Por isso, não serve.\nD) Certa: Os três itens procedem. É a resposta.\nE) Errada: O I não procede. Por isso, não serve.",
       "fundamento": "Danos de atos legislativos\n\nA responsabilidade por atos legislativos é excepcional, mas admitida quando a lei declarada inconstitucional causa dano concreto, o que torna falso o item I. O STF estende a responsabilidade objetiva aos terceiros não usuários do serviço (Tema 130). O permissionário presta serviço público e responde pelo § 6º. A teoria do risco administrativo, adotada no Brasil, avalia a conduta em relação ao dano e admite excludentes, o que distingue do risco integral.",
       "macete": "Lei inconstitucional pode gerar indenização.",
       "erroComum": "Afirmar imunidade absoluta do legislador.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE442 = [
       "palavraCritica": "julgue os itens a seguir.\n\nI A teoria adotada"
     },
     "comentario": {
-      "resolucao": "B. Só III: o agente responde em regresso, subjetivamente.\n\nAlternativa por alternativa:\nA) Errada: Errada: o I é falso, pois a regra é o risco administrativo.\nB) Certa: Correta: somente o III procede. É a resposta.\nC) Errada: Errada: o I e o II são falsos. Por isso, não serve.\nD) Errada: Errada: o II contraria o Tema 940. Por isso, não serve.\nE) Errada: Errada: nem todos estão certos. Por isso, não serve.",
+      "resolucao": "B. Só III: o agente responde em regresso, subjetivamente.\n\nAlternativa por alternativa:\nA) Errada: O I é falso, pois a regra é o risco administrativo.\nB) Certa: Somente o III procede. É a resposta.\nC) Errada: O I e o II são falsos. Por isso, não serve.\nD) Errada: O II contraria o Tema 940. Por isso, não serve.\nE) Errada: Nem todos estão certos. Por isso, não serve.",
       "fundamento": "Regresso subjetivo\n\nA regra constitucional é a teoria do risco administrativo, e não a culpa administrativa, o que afasta o item I. Pela tese do Tema 940 do STF, a vítima ajuíza a ação contra o Estado, sendo o agente parte ilegítima, o que derruba o item II. O item III está correto, pois o art. 37, § 6º, assegura o regresso contra o responsável nos casos de dolo ou culpa, hipótese em que a responsabilidade do agente é subjetiva.",
       "macete": "Estado objetivo; agente subjetivo no regresso.",
       "erroComum": "Permitir ação direta contra o servidor.",

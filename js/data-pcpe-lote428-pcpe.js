@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "proibindo a venda de bebidas alcoólicas"
     },
     "comentario": {
-      "resolucao": "B. Proibir bebida no dia da eleição é polícia, julgada pela justiça estadual.\n\nAlternativa por alternativa:\nA) Errada: Errada: a disciplina pressupõe vínculo especial, e a competência eleitoral não se justifica.\nB) Certa: Correta: medida de ordem pública, controlada pela justiça comum estadual.\nC) Errada: Errada: o ato é administrativo e não matéria eleitoral.\nD) Errada: Errada: a portaria não regulamenta lei para execução, mas restringe conduta.\nE) Errada: Errada: a competência não é da justiça eleitoral.",
+      "resolucao": "B. Proibir bebida no dia da eleição é polícia, julgada pela justiça estadual.\n\nAlternativa por alternativa:\nA) Errada: A disciplina pressupõe vínculo especial, e a competência eleitoral não se justifica.\nB) Certa: Medida de ordem pública, controlada pela justiça comum estadual.\nC) Errada: O ato é administrativo e não matéria eleitoral.\nD) Errada: A portaria não regulamenta lei para execução, mas restringe conduta.\nE) Errada: A competência não é da justiça eleitoral.",
       "fundamento": "Polícia de ordem pública\n\nRestringir a venda de bebidas no dia do pleito protege a ordem pública e condiciona a atividade comercial de todos, o que é poder de polícia. Embora o motivo se relacione com a eleição, o ato é de autoridade administrativa municipal e não trata de propaganda, registro ou votação. Por isso, o mandado de segurança contra ele é julgado pela justiça estadual, entendimento firmado na jurisprudência eleitoral. O poder disciplinar e o regulamentar não se aplicam, pois não há vínculo especial nem decreto de execução.",
       "macete": "Ato de polícia, ainda que no dia da eleição.",
       "erroComum": "Atrair a justiça eleitoral só pela data.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "respeito do poder de polícia"
     },
     "comentario": {
-      "resolucao": "E. A ação punitiva federal de polícia prescreve em cinco anos.\n\nAlternativa por alternativa:\nA) Errada: Errada: competência, finalidade e forma são elementos do ato, não atributos.\nB) Errada: Errada: a polícia só atende ao interesse público.\nC) Errada: Errada: a delegação a entidades privadas em geral não é possível sem requisitos.\nD) Errada: Errada: há atuação preventiva e fiscalizadora.\nE) Certa: Correta: é o prazo da Lei 9.873/1999.",
+      "resolucao": "E. A ação punitiva federal de polícia prescreve em cinco anos.\n\nAlternativa por alternativa:\nA) Errada: Competência, finalidade e forma são elementos do ato, não atributos.\nB) Errada: A polícia só atende ao interesse público.\nC) Errada: A delegação a entidades privadas em geral não é possível sem requisitos.\nD) Errada: Há atuação preventiva e fiscalizadora.\nE) Certa: É o prazo da Lei 9.873/1999.",
       "fundamento": "Lei 9.873/1999 e atributos\n\nO art. 1º da Lei 9.873/1999 estabelece que prescreve em cinco anos a ação punitiva da Administração Pública Federal, direta e indireta, no exercício do poder de polícia, contados da prática do ato ou da cessação da infração permanente ou continuada. Os atributos da polícia são discricionariedade, autoexecutoriedade e coercibilidade, e não os elementos do ato. A polícia é preventiva e repressiva, e a delegação a privados depende das condições fixadas pelo STF para estatais.",
       "macete": "Cinco anos; atributos não são elementos.",
       "erroComum": "Aceitar delegação ampla a qualquer entidade privada.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "uso e abuso desses poderes"
     },
     "comentario": {
-      "resolucao": "E. O superior pode anular ou revogar atos dos subordinados pela hierarquia.\n\nAlternativa por alternativa:\nA) Errada: Errada: relações especiais são do poder disciplinar.\nB) Errada: Errada: a disciplina alcança particulares com vínculo.\nC) Errada: Errada: a Administração também anula atos abusivos.\nD) Errada: Errada: a descrição é do poder regulatório.\nE) Certa: Correta: rever é efeito típico da hierarquia.",
+      "resolucao": "E. O superior pode anular ou revogar atos dos subordinados pela hierarquia.\n\nAlternativa por alternativa:\nA) Errada: Relações especiais são do poder disciplinar.\nB) Errada: A disciplina alcança particulares com vínculo.\nC) Errada: A Administração também anula atos abusivos.\nD) Errada: A descrição é do poder regulatório.\nE) Certa: Rever é efeito típico da hierarquia.",
       "fundamento": "Revisão hierárquica\n\nA hierarquia permite ordenar, fiscalizar, delegar, avocar e rever os atos dos subordinados, anulando os ilegais e revogando os inconvenientes, respeitada a lei, inclusive a competência exclusiva. O poder de polícia atua sobre a generalidade, e o disciplinar alcança servidores e particulares vinculados. A Administração invalida condutas abusivas pela autotutela, conforme a Súmula 473 do STF, sem depender do Judiciário. A edição de normas técnicas com funções executivas e judicantes descreve a regulação por agências.",
       "macete": "Rever atos: hierarquia e autotutela.",
       "erroComum": "Imaginar que só o juiz anula ato abusivo.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "Em relação aos poderes administrativos"
     },
     "comentario": {
-      "resolucao": "E. O Legislativo pode sustar atos do Executivo que exorbitem do poder regulamentar.\n\nAlternativa por alternativa:\nA) Errada: Errada: a discricionariedade sofre controle de legalidade.\nB) Errada: Errada: atuar fora da competência é excesso de poder.\nC) Errada: Errada: há atos de polícia delegáveis.\nD) Errada: Errada: há hierarquia nas funções administrativas dos três Poderes.\nE) Certa: Correta: é o art. 49, V, da Constituição.",
+      "resolucao": "E. O Legislativo pode sustar atos do Executivo que exorbitem do poder regulamentar.\n\nAlternativa por alternativa:\nA) Errada: A discricionariedade sofre controle de legalidade.\nB) Errada: Atuar fora da competência é excesso de poder.\nC) Errada: Há atos de polícia delegáveis.\nD) Errada: Há hierarquia nas funções administrativas dos três Poderes.\nE) Certa: É o art. 49, V, da Constituição.",
       "fundamento": "Controle legislativo dos regulamentos\n\nO art. 49, V, da Constituição dá ao Congresso Nacional competência exclusiva para “sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa”, medida estendida por simetria às Assembleias. Quanto às demais, o Judiciário controla a legalidade dos atos discricionários; o excesso de poder diz respeito à competência e o desvio, à finalidade; o STF admite delegar fiscalização e sanção de polícia a certas estatais; e a hierarquia existe no âmbito administrativo de todos os Poderes, ainda que não nas funções jurisdicional e legislativa.",
       "macete": "Exorbitou: o Legislativo susta.",
       "erroComum": "Trocar excesso por desvio.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "Assinale a opção correta com relação aos poderes"
     },
     "comentario": {
-      "resolucao": "B. No Estado de polícia, o jus politiae permitia ampla intervenção do príncipe.\n\nAlternativa por alternativa:\nA) Errada: Errada: o poder de polícia admite discricionariedade.\nB) Certa: Correta: descreve a fase anterior ao Estado de Direito.\nC) Errada: Errada: o Estado de Direito não se liga à manutenção do laissez faire dessa forma.\nD) Errada: Errada: a hierarquia existe em todos os Poderes na função administrativa.\nE) Errada: Errada: atos ordinatórios decorrem da hierarquia.",
+      "resolucao": "B. No Estado de polícia, o jus politiae permitia ampla intervenção do príncipe.\n\nAlternativa por alternativa:\nA) Errada: O poder de polícia admite discricionariedade.\nB) Certa: Descreve a fase anterior ao Estado de Direito.\nC) Errada: O Estado de Direito não se liga à manutenção do laissez faire dessa forma.\nD) Errada: A hierarquia existe em todos os Poderes na função administrativa.\nE) Errada: Atos ordinatórios decorrem da hierarquia.",
       "fundamento": "Evolução histórica da polícia\n\nNo chamado Estado de polícia, o jus politiae reunia normas do soberano que permitiam intervir amplamente na vida privada, sem controle judicial pleno. Com o Estado de Direito, a polícia passa a submeter-se à lei, e sua noção foi depois ampliada com o Estado social, que aproxima a atuação do interesse coletivo. A polícia admite discricionariedade dentro da lei. Os atos ordinatórios, como circulares e ordens de serviço, são manifestação da hierarquia, e não da disciplina.",
       "macete": "Antes da lei limitar o príncipe: jus politiae.",
       "erroComum": "Negar qualquer discricionariedade à polícia.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "julgue os itens seguintes"
     },
     "comentario": {
-      "resolucao": "E. Estão certos II, III e IV: disciplina, ciclo de polícia e vedação de prazo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item I é falso. Por isso, não serve.\nB) Errada: Errada: o item I é falso. Por isso, não serve.\nC) Errada: Errada: III também está certo. Por isso, não serve.\nD) Errada: Errada: I está errado. Por isso, não serve.\nE) Certa: Correta: II, III e IV procedem. É a resposta.",
+      "resolucao": "E. Estão certos II, III e IV: disciplina, ciclo de polícia e vedação de prazo.\n\nAlternativa por alternativa:\nA) Errada: O item I é falso. Por isso, não serve.\nB) Errada: O item I é falso. Por isso, não serve.\nC) Errada: III também está certo. Por isso, não serve.\nD) Errada: I está errado. Por isso, não serve.\nE) Certa: II, III e IV procedem. É a resposta.",
       "fundamento": "Poder normativo, disciplinar e ciclo de polícia\n\nO poder normativo não tem capacidade plena de inovar, pois se subordina à lei, o que torna o item I falso. Aplicar sanção a servidor é o poder disciplinar. O ciclo de polícia compreende ordem, consentimento, fiscalização e sanção. Sobre o item IV, o STF entende que a lei não pode fixar prazo para o chefe do Executivo regulamentar, por ofensa à separação de Poderes, decisão que a banca incorporou. Assim, II, III e IV são certos.",
       "macete": "Executivo não recebe prazo para regulamentar.",
       "erroComum": "Achar que a lei pode obrigar a regulamentar em prazo.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "julgue os itens subsecutivos"
     },
     "comentario": {
-      "resolucao": "B. Só o II é certo; I é desvio e III descreve coercibilidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item I é falso. Por isso, não serve.\nB) Certa: Correta: apenas o II se sustenta. É a resposta.\nC) Errada: Errada: I e III são falsos. Por isso, não serve.\nD) Errada: Errada: III é falso. Por isso, não serve.\nE) Errada: Errada: nem todos estão certos. Por isso, não serve.",
+      "resolucao": "B. Só o II é certo; I é desvio e III descreve coercibilidade.\n\nAlternativa por alternativa:\nA) Errada: O item I é falso. Por isso, não serve.\nB) Certa: Apenas o II se sustenta. É a resposta.\nC) Errada: I e III são falsos. Por isso, não serve.\nD) Errada: III é falso. Por isso, não serve.\nE) Errada: Nem todos estão certos. Por isso, não serve.",
       "fundamento": "Excesso, desvio e atributos\n\nAgir na própria competência com fim alheio ao interesse público é desvio de finalidade, não excesso de poder, o que derruba o item I. O poder regulamentar é derivado, pois depende da lei, e se formaliza em decretos e regulamentos, o que confirma o II. O item III chama de autoexecutoriedade o que é coercibilidade: o uso da força para vencer resistência e a imposição obrigatória são a coercibilidade; a autoexecutoriedade é agir sem autorização judicial prévia.",
       "macete": "Força contra resistência: coercibilidade.",
       "erroComum": "Confundir os dois atributos de execução.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "age em benefício da comunidade"
     },
     "comentario": {
-      "resolucao": "C. Agir em benefício da comunidade reflete o poder-dever de agir.\n\nAlternativa por alternativa:\nA) Errada: Errada: probidade é agir com honestidade, não a iniciativa de agir.\nB) Errada: Errada: eficiência é agir bem, com bom resultado.\nC) Certa: Correta: o poder do agente é também dever de atuar.\nD) Errada: Errada: eficácia não é o nome do dever tradicional.\nE) Errada: Errada: prestar contas é explicar a gestão.",
+      "resolucao": "C. Agir em benefício da comunidade reflete o poder-dever de agir.\n\nAlternativa por alternativa:\nA) Errada: Probidade é agir com honestidade, não a iniciativa de agir.\nB) Errada: Eficiência é agir bem, com bom resultado.\nC) Certa: O poder do agente é também dever de atuar.\nD) Errada: Eficácia não é o nome do dever tradicional.\nE) Errada: Prestar contas é explicar a gestão.",
       "fundamento": "Deveres do administrador\n\nOs poderes administrativos são instrumentais: a autoridade não pode deixar de usá-los quando o interesse público exige, o que se chama poder-dever de agir. Ao lado dele a doutrina lista os deveres de probidade, ligado à honestidade, de eficiência, à qualidade e produtividade, e de prestar contas, à transparência da gestão. O enunciado destaca a ação dirigida ao benefício da coletividade, que é a ideia de dever atuar, e não apenas de agir corretamente ou com rendimento.",
       "macete": "Poder é dever de agir pelo coletivo.",
       "erroComum": "Marcar probidade por parecer virtuoso.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "controle da atividade desempenhada"
     },
     "comentario": {
-      "resolucao": "E. O mérito dos atos é controlado pela própria Administração.\n\nAlternativa por alternativa:\nA) Errada: Errada: o controle de legalidade pelo Judiciário é constitucional.\nB) Errada: Errada: o Judiciário não controla o mérito.\nC) Errada: Errada: o Legislativo também controla a legalidade.\nD) Errada: Errada: a legalidade é controlada pelos três Poderes.\nE) Certa: Correta: a revogação é juízo administrativo.",
+      "resolucao": "E. O mérito dos atos é controlado pela própria Administração.\n\nAlternativa por alternativa:\nA) Errada: O controle de legalidade pelo Judiciário é constitucional.\nB) Errada: O Judiciário não controla o mérito.\nC) Errada: O Legislativo também controla a legalidade.\nD) Errada: A legalidade é controlada pelos três Poderes.\nE) Certa: A revogação é juízo administrativo.",
       "fundamento": "Legalidade e mérito\n\nO mérito é a avaliação de conveniência e oportunidade, que cabe à Administração, por meio da revogação, conforme a Súmula 473 do STF. O Judiciário examina a legalidade, inclusive quanto a razoabilidade e finalidade, sem substituir a escolha do administrador. O Legislativo também controla, como ao sustar regulamentos e pelo exame das contas com o tribunal de contas. Esses controles não violam a separação de Poderes, pois a própria Constituição os prevê.",
       "macete": "Mérito: Administração; legalidade: todos.",
       "erroComum": "Dar o mérito ao juiz.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "controle da administração pública"
     },
     "comentario": {
-      "resolucao": "C. São certos II e IV: autotutela e exame judicial da legalidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: I não é controle político. Por isso, não serve.\nB) Errada: Errada: I e III são falsos. Por isso, não serve.\nC) Certa: Correta: II e IV estão certos. É a resposta.\nD) Errada: Errada: III é falso. Por isso, não serve.",
+      "resolucao": "C. São certos II e IV: autotutela e exame judicial da legalidade.\n\nAlternativa por alternativa:\nA) Errada: I não é controle político. Por isso, não serve.\nB) Errada: I e III são falsos. Por isso, não serve.\nC) Certa: II e IV estão certos. É a resposta.\nD) Errada: III é falso. Por isso, não serve.",
       "fundamento": "Espécies de controle\n\nA fiscalização contábil, financeira e orçamentária do art. 70 é o controle financeiro, exercido pelo Legislativo com o tribunal de contas, e não o controle político, o que derruba o item I. A anulação e a revogação seguem a Súmula 473, o que confirma o II. O art. 74, § 1º, manda os responsáveis pelo controle interno comunicar irregularidades ao Tribunal de Contas da União, não ao Ministério Público, o que derruba o III. O exame judicial da legalidade não ofende a separação de Poderes.",
       "macete": "Controle interno avisa o tribunal de contas.",
       "erroComum": "Trocar o destinatário pelo Ministério Público.",
@@ -423,7 +423,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "julgue os itens a seguir"
     },
     "comentario": {
-      "resolucao": "E. Todos os itens estão certos.\n\nAlternativa por alternativa:\nA) Errada: Errada: há três itens certos. Por isso, não serve.\nB) Errada: Errada: os três estão certos. Por isso, não serve.\nC) Errada: Errada: o II também. Por isso, não serve.\nD) Errada: Errada: o I também. Por isso, não serve.\nE) Certa: Correta: I, II e III refletem a doutrina.",
+      "resolucao": "E. Todos os itens estão certos.\n\nAlternativa por alternativa:\nA) Errada: Há três itens certos. Por isso, não serve.\nB) Errada: Os três estão certos. Por isso, não serve.\nC) Errada: O II também. Por isso, não serve.\nD) Errada: O I também. Por isso, não serve.\nE) Certa: I, II e III refletem a doutrina.",
       "fundamento": "Judiciário, reclamação e reserva constitucional\n\nO Judiciário não revoga atos de outro Poder, pois revogação é juízo de mérito, próprio de quem praticou o ato. A reclamação ao STF contra ato que contraria súmula vinculante, do art. 103-A, § 3º, é controle externo exercido sobre a Administração. Por tratar-se de interferência entre Poderes, o controle externo só existe nos moldes constitucionais, sem que lei possa criar novas modalidades. Os três itens estão corretos.",
       "macete": "Controle externo só como a Constituição prevê.",
       "erroComum": "Achar que o juiz pode revogar ato ilegal.",
@@ -462,7 +462,7 @@ const QUESTOES_PCPE_LOTE428 = [
       "palavraCritica": "Na administração pública, o controle"
     },
     "comentario": {
-      "resolucao": "C. O controle externo técnico recai sobre a gestão de recursos públicos.\n\nAlternativa por alternativa:\nA) Errada: Errada: o controle interno gerencial não se resume a atos da própria entidade na classificação da questão.\nB) Errada: Errada: controle entre entidades distintas não é interno.\nC) Certa: Correta: é a fiscalização exercida sobre recursos públicos.\nD) Errada: Errada: o controle político é do Legislativo.\nE) Errada: Errada: o técnico é do tribunal de contas.",
+      "resolucao": "C. O controle externo técnico recai sobre a gestão de recursos públicos.\n\nAlternativa por alternativa:\nA) Errada: O controle interno gerencial não se resume a atos da própria entidade na classificação da questão.\nB) Errada: Controle entre entidades distintas não é interno.\nC) Certa: É a fiscalização exercida sobre recursos públicos.\nD) Errada: O controle político é do Legislativo.\nE) Errada: O técnico é do tribunal de contas.",
       "fundamento": "Controle externo\n\nO art. 70 da Constituição prevê fiscalização contábil, financeira, orçamentária, operacional e patrimonial, exercida pelo Congresso com o auxílio do Tribunal de Contas. O controle técnico é o que recai sobre a gestão do dinheiro público, avaliando legalidade, legitimidade e economicidade. O controle político é o exercido pelo Parlamento, por comissões, sustação de atos e convocação de autoridades. O controle interno ocorre dentro do próprio Poder ou ente.",
       "macete": "Contas e recursos: controle externo técnico.",
       "erroComum": "Atribuir o controle político ao tribunal de contas.",

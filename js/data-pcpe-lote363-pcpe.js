@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "códigos maliciosos (malware)"
     },
     "comentario": {
-      "resolucao": "B. O ransomware restringe o acesso aos dados, em geral cifrando-os, e exige resgate.\n\nAlternativa por alternativa:\nA) Errada: Errada: a descrição é de vírus; o worm se propaga sozinho e sem hospedeiro.\nB) Certa: Correta: criptografa ou bloqueia os dados e cobra para liberar.\nC) Errada: Errada: o trojan não se autorreplica; ele se disfarça de programa legítimo.\nD) Errada: Errada: spyware coleta informações do usuário e não o protege.\nE) Errada: Errada: vírus e worm se distinguem exatamente pelo hospedeiro.",
+      "resolucao": "B. O ransomware restringe o acesso aos dados, em geral cifrando-os, e exige resgate.\n\nAlternativa por alternativa:\nA) Errada: A descrição é de vírus; o worm se propaga sozinho e sem hospedeiro.\nB) Certa: Criptografa ou bloqueia os dados e cobra para liberar.\nC) Errada: O trojan não se autorreplica; ele se disfarça de programa legítimo.\nD) Errada: Spyware coleta informações do usuário e não o protege.\nE) Errada: Vírus e worm se distinguem exatamente pelo hospedeiro.",
       "fundamento": "Tipos de malware\n\nOs códigos maliciosos se distinguem pela forma de agir e de se espalhar. Vírus precisa de um hospedeiro e de execução; worm é autônomo e usa a rede; trojan se disfarça de programa útil; ransomware cifra e extorque; spyware espiona e inclui o keylogger; adware exibe propaganda; rootkit oculta a presença do invasor. Sistema atualizado, antivírus, privilégios mínimos e cópias de segurança isoladas reduzem o dano de todos eles.",
       "macete": "Ransomware sequestra dados; worm anda sozinho.",
       "erroComum": "Inverter as definições de vírus e worm.",
@@ -72,7 +72,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "aparentemente enviada por seu banco"
     },
     "comentario": {
-      "resolucao": "C. Mensagem falsa em nome do banco, com link para capturar senha e cartão, é phishing.\n\nAlternativa por alternativa:\nA) Errada: Errada: firewall é barreira que controla tráfego, não uma prática de golpe.\nB) Errada: Errada: backup é cópia de segurança, sem relação com o golpe.\nC) Certa: Correta: o golpe se passa por instituição para obter dados.\nD) Errada: Errada: criptografia protege dados; não é o nome da fraude.",
+      "resolucao": "C. Mensagem falsa em nome do banco, com link para capturar senha e cartão, é phishing.\n\nAlternativa por alternativa:\nA) Errada: Firewall é barreira que controla tráfego, não uma prática de golpe.\nB) Errada: Backup é cópia de segurança, sem relação com o golpe.\nC) Certa: O golpe se passa por instituição para obter dados.\nD) Errada: Criptografia protege dados; não é o nome da fraude.",
       "fundamento": "Engenharia social\n\nA engenharia social explora a confiança, o medo e a urgência. O phishing usa mensagem que imita instituição e leva a página falsa; o pharming adultera a resolução de nomes, de modo que mesmo o endereço correto conduz ao site falso. Conferir o remetente e o endereço, não usar links recebidos e habilitar autenticação multifator reduzem o risco. Na dúvida, o usuário deve procurar a instituição por um canal que já conheça.",
       "macete": "Banco falso pedindo dados: phishing.",
       "erroComum": "Associar o golpe a um mecanismo de segurança só por falar de senha.",
@@ -111,7 +111,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "lentidão acentuada após a infecção"
     },
     "comentario": {
-      "resolucao": "A. Copiar a si mesmo e enviar-se aos outros computadores, sem hospedeiro nem ação do usuário, é próprio do worm.\n\nAlternativa por alternativa:\nA) Certa: Correta: o worm se replica e se propaga pela rede sozinho.\nB) Errada: Errada: o vírus precisa de arquivo hospedeiro e de execução.\nC) Errada: Errada: o trojan depende de o usuário instalar o programa disfarçado.\nD) Errada: Errada: o spyware monitora o usuário e não se espalha por si.\nE) Errada: Errada: o adware exibe anúncios indesejados.",
+      "resolucao": "A. Copiar a si mesmo e enviar-se aos outros computadores, sem hospedeiro nem ação do usuário, é próprio do worm.\n\nAlternativa por alternativa:\nA) Certa: O worm se replica e se propaga pela rede sozinho.\nB) Errada: O vírus precisa de arquivo hospedeiro e de execução.\nC) Errada: O trojan depende de o usuário instalar o programa disfarçado.\nD) Errada: O spyware monitora o usuário e não se espalha por si.\nE) Errada: O adware exibe anúncios indesejados.",
       "fundamento": "Tipos de malware\n\nOs códigos maliciosos se distinguem pela forma de agir e de se espalhar. Vírus precisa de um hospedeiro e de execução; worm é autônomo e usa a rede; trojan se disfarça de programa útil; ransomware cifra e extorque; spyware espiona e inclui o keylogger; adware exibe propaganda; rootkit oculta a presença do invasor. Sistema atualizado, antivírus, privilégios mínimos e cópias de segurança isoladas reduzem o dano de todos eles.",
       "macete": "Sem hospedeiro e sem clique: worm.",
       "erroComum": "Marcar vírus por ser o nome mais conhecido.",
@@ -150,7 +150,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "conta será bloqueada em 24 horas"
     },
     "comentario": {
-      "resolucao": "D. Passar-se por instituição legítima em mensagem falsa para obter dados é phishing.\n\nAlternativa por alternativa:\nA) Errada: Errada: becape diferencial é um tipo de cópia de segurança.\nB) Errada: Errada: criptografia simétrica usa a mesma chave para cifrar e decifrar.\nC) Errada: Errada: desfragmentação reorganiza arquivos no disco.\nD) Certa: Correta: a fraude imita o banco para capturar senha e cartão.\nE) Errada: Errada: firewall filtra conexões de rede.",
+      "resolucao": "D. Passar-se por instituição legítima em mensagem falsa para obter dados é phishing.\n\nAlternativa por alternativa:\nA) Errada: Becape diferencial é um tipo de cópia de segurança.\nB) Errada: Criptografia simétrica usa a mesma chave para cifrar e decifrar.\nC) Errada: Desfragmentação reorganiza arquivos no disco.\nD) Certa: A fraude imita o banco para capturar senha e cartão.\nE) Errada: Firewall filtra conexões de rede.",
       "fundamento": "Engenharia social\n\nA engenharia social explora a confiança, o medo e a urgência. O phishing usa mensagem que imita instituição e leva a página falsa; o pharming adultera a resolução de nomes, de modo que mesmo o endereço correto conduz ao site falso. Conferir o remetente e o endereço, não usar links recebidos e habilitar autenticação multifator reduzem o risco. Na dúvida, o usuário deve procurar a instituição por um canal que já conheça.",
       "macete": "Urgência mais link mais pedido de dados: phishing.",
       "erroComum": "Desconsiderar o prazo de 24 horas, sinal típico de pressão.",
@@ -189,7 +189,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "arquivos de uma empresa foram tornados inacessíveis"
     },
     "comentario": {
-      "resolucao": "E. É ransomware: cifra dados e cobra resgate, e cópias off-line são a melhor forma de recuperação.\n\nAlternativa por alternativa:\nA) Errada: Errada: o worm não precisa de hospedeiro; quem precisa é o vírus.\nB) Errada: Errada: sobrecarregar servidor com requisições é negação de serviço.\nC) Errada: Errada: o trojan não se autorreplica automaticamente.\nD) Errada: Errada: a engenharia social explora pessoas, e não só falhas de software.\nE) Certa: Correta: descreve o sequestro por criptografia e a defesa pela cópia isolada.",
+      "resolucao": "E. É ransomware: cifra dados e cobra resgate, e cópias off-line são a melhor forma de recuperação.\n\nAlternativa por alternativa:\nA) Errada: O worm não precisa de hospedeiro; quem precisa é o vírus.\nB) Errada: Sobrecarregar servidor com requisições é negação de serviço.\nC) Errada: O trojan não se autorreplica automaticamente.\nD) Errada: A engenharia social explora pessoas, e não só falhas de software.\nE) Certa: Descreve o sequestro por criptografia e a defesa pela cópia isolada.",
       "fundamento": "Ransomware\n\nOs códigos maliciosos se distinguem pela forma de agir e de se espalhar. Vírus precisa de um hospedeiro e de execução; worm é autônomo e usa a rede; trojan se disfarça de programa útil; ransomware cifra e extorque; spyware espiona e inclui o keylogger; adware exibe propaganda; rootkit oculta a presença do invasor. Sistema atualizado, antivírus, privilégios mínimos e cópias de segurança isoladas reduzem o dano de todos eles.",
       "macete": "Cópia off-line salva quando tudo é cifrado.",
       "erroComum": "Achar que sistema atualizado afasta a engenharia social.",
@@ -228,7 +228,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "reproduzia a identidade visual"
     },
     "comentario": {
-      "resolucao": "A. A mensagem com identidade do banco que leva a página imitada para capturar conta e senha é phishing.\n\nAlternativa por alternativa:\nA) Certa: Correta: a isca é a mensagem que induz o usuário a clicar e informar os dados.\nB) Errada: Errada: no pharming, o desvio ocorre sem isca, por adulteração da resolução de nomes.\nC) Errada: Errada: ransomware cifra arquivos e pede resgate.\nD) Errada: Errada: keylogger registra as teclas por programa instalado.\nE) Errada: Errada: negação de serviço torna um sistema indisponível.",
+      "resolucao": "A. A mensagem com identidade do banco que leva a página imitada para capturar conta e senha é phishing.\n\nAlternativa por alternativa:\nA) Certa: A isca é a mensagem que induz o usuário a clicar e informar os dados.\nB) Errada: No pharming, o desvio ocorre sem isca, por adulteração da resolução de nomes.\nC) Errada: Ransomware cifra arquivos e pede resgate.\nD) Errada: Keylogger registra as teclas por programa instalado.\nE) Errada: Negação de serviço torna um sistema indisponível.",
       "fundamento": "Phishing e pharming\n\nA engenharia social explora a confiança, o medo e a urgência. O phishing usa mensagem que imita instituição e leva a página falsa; o pharming adultera a resolução de nomes, de modo que mesmo o endereço correto conduz ao site falso. Conferir o remetente e o endereço, não usar links recebidos e habilitar autenticação multifator reduzem o risco. Na dúvida, o usuário deve procurar a instituição por um canal que já conheça.",
       "macete": "Clicou em link recebido: phishing.",
       "erroComum": "Marcar pharming só porque há um site falso.",
@@ -267,7 +267,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "golpes aplicados na Internet"
     },
     "comentario": {
-      "resolucao": "E. No pharming, a resolução de nomes é corrompida e o usuário vai ao site falso mesmo digitando o endereço certo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o phishing explora a pessoa e não depende de falha no navegador.\nB) Errada: Errada: spam é envio em massa; pharming é desvio por resolução de nomes.\nC) Errada: Errada: a engenharia social também ocorre por telefone e presencialmente.\nD) Errada: Errada: o cadeado indica conexão cifrada, e não a idoneidade do site.\nE) Certa: Correta: descreve o envenenamento de DNS ou a alteração do arquivo hosts.",
+      "resolucao": "E. No pharming, a resolução de nomes é corrompida e o usuário vai ao site falso mesmo digitando o endereço certo.\n\nAlternativa por alternativa:\nA) Errada: O phishing explora a pessoa e não depende de falha no navegador.\nB) Errada: Spam é envio em massa; pharming é desvio por resolução de nomes.\nC) Errada: A engenharia social também ocorre por telefone e presencialmente.\nD) Errada: O cadeado indica conexão cifrada, e não a idoneidade do site.\nE) Certa: Descreve o envenenamento de DNS ou a alteração do arquivo hosts.",
       "fundamento": "Phishing, pharming e HTTPS\n\nA engenharia social explora a confiança, o medo e a urgência. O phishing usa mensagem que imita instituição e leva a página falsa; o pharming adultera a resolução de nomes, de modo que mesmo o endereço correto conduz ao site falso. Conferir o remetente e o endereço, não usar links recebidos e habilitar autenticação multifator reduzem o risco. Na dúvida, o usuário deve procurar a instituição por um canal que já conheça.",
       "macete": "HTTPS cifra, mas não garante honestidade.",
       "erroComum": "Confiar no cadeado como prova de autenticidade do negócio.",
@@ -306,7 +306,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "Relacione os termos listados"
     },
     "comentario": {
-      "resolucao": "A. A ordem é worm, phishing, ransomware e cavalo de Troia, ou seja, 3, 4, 1, 2.\n\nAlternativa por alternativa:\nA) Certa: Correta: 3, 4, 1, 2 corresponde às quatro descrições na ordem.\nB) Errada: Errada: troca o phishing pelo ransomware na segunda posição.\nC) Errada: Errada: começa pelo trojan, que não se propaga sozinho.\nD) Errada: Errada: inicia com ransomware, que não descreve propagação autônoma.\nE) Errada: Errada: troca a segunda descrição por worm e inverte a última.",
+      "resolucao": "A. A ordem é worm, phishing, ransomware e cavalo de Troia, ou seja, 3, 4, 1, 2.\n\nAlternativa por alternativa:\nA) Certa: 3, 4, 1, 2 corresponde às quatro descrições na ordem.\nB) Errada: Troca o phishing pelo ransomware na segunda posição.\nC) Errada: Começa pelo trojan, que não se propaga sozinho.\nD) Errada: Inicia com ransomware, que não descreve propagação autônoma.\nE) Errada: Põe cavalo de Troia na segunda posição e phishing na última.",
       "fundamento": "Tipos de malware\n\nOs códigos maliciosos se distinguem pela forma de agir e de se espalhar. Vírus precisa de um hospedeiro e de execução; worm é autônomo e usa a rede; trojan se disfarça de programa útil; ransomware cifra e extorque; spyware espiona e inclui o keylogger; adware exibe propaganda; rootkit oculta a presença do invasor. Sistema atualizado, antivírus, privilégios mínimos e cópias de segurança isoladas reduzem o dano de todos eles.",
       "macete": "Propaga: worm; isca: phishing; cifra: ransomware; disfarça: trojan.",
       "erroComum": "Preencher por eliminação sem conferir a primeira lacuna.",
@@ -345,7 +345,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "informe se é verdadeiro"
     },
     "comentario": {
-      "resolucao": "C. São verdadeiras a primeira, a segunda e a quarta; o phishing não é vírus que se multiplica em arquivos.\n\nAlternativa por alternativa:\nA) Errada: Errada: começa com V mas marca o ransomware como falso.\nB) Errada: Errada: a primeira afirmação é verdadeira.\nC) Certa: Correta: V, V, F, V é a sequência que confere.\nD) Errada: Errada: o keylogger é de fato um tipo de spyware.\nE) Errada: Errada: as duas primeiras afirmações são verdadeiras.",
+      "resolucao": "C. São verdadeiras a primeira, a segunda e a quarta; o phishing não é vírus que se multiplica em arquivos.\n\nAlternativa por alternativa:\nA) Errada: Começa com V mas marca o ransomware como falso.\nB) Errada: A primeira afirmação é verdadeira.\nC) Certa: V, V, F, V é a sequência que confere.\nD) Errada: O keylogger é de fato um tipo de spyware.\nE) Errada: As duas primeiras afirmações são verdadeiras.",
       "fundamento": "Phishing e keylogger\n\nOs códigos maliciosos se distinguem pela forma de agir e de se espalhar. Vírus precisa de um hospedeiro e de execução; worm é autônomo e usa a rede; trojan se disfarça de programa útil; ransomware cifra e extorque; spyware espiona e inclui o keylogger; adware exibe propaganda; rootkit oculta a presença do invasor. Sistema atualizado, antivírus, privilégios mínimos e cópias de segurança isoladas reduzem o dano de todos eles. Já o phishing é golpe de engenharia social, e não um programa que se replica.",
       "macete": "Phishing é golpe, não vírus.",
       "erroComum": "Classificar todo perigo digital como tipo de vírus.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "parecia ter sido enviado pelo setor de tecnologia"
     },
     "comentario": {
-      "resolucao": "B. É phishing, e a autenticação multifator protege mesmo com a senha vazada, pois exige um segundo fator.\n\nAlternativa por alternativa:\nA) Errada: Errada: não houve cifragem de arquivos, e backup não impede o acesso.\nB) Certa: Correta: o e-mail falso é phishing e o segundo fator barra o uso só da senha.\nC) Errada: Errada: DDoS indisponibiliza serviços e firewall pessoal não impede login com senha.\nD) Errada: Errada: não há espião instalado, e criptografar o disco não protege a conta remota.\nE) Errada: Errada: não houve desvio de DNS, e o antivírus não bloqueia credencial vazada.",
+      "resolucao": "B. É phishing, e a autenticação multifator protege mesmo com a senha vazada, pois exige um segundo fator.\n\nAlternativa por alternativa:\nA) Errada: Não houve cifragem de arquivos, e backup não impede o acesso.\nB) Certa: O e-mail falso é phishing e o segundo fator barra o uso só da senha.\nC) Errada: DDoS indisponibiliza serviços e firewall pessoal não impede login com senha.\nD) Errada: Não há espião instalado, e criptografar o disco não protege a conta remota.\nE) Errada: Não houve desvio de DNS, e o antivírus não bloqueia credencial vazada.",
       "fundamento": "Phishing e segundo fator\n\nA engenharia social explora a confiança, o medo e a urgência. O phishing usa mensagem que imita instituição e leva a página falsa; o pharming adultera a resolução de nomes, de modo que mesmo o endereço correto conduz ao site falso. Conferir o remetente e o endereço, não usar links recebidos e habilitar autenticação multifator reduzem o risco. Na dúvida, o usuário deve procurar a instituição por um canal que já conheça.",
       "macete": "Senha vazada: o segundo fator segura.",
       "erroComum": "Escolher backup como proteção contra roubo de credenciais.",
@@ -423,7 +423,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "propagar automaticamente pelas redes"
     },
     "comentario": {
-      "resolucao": "D. Quem envia cópias de si pela rede sem anexar-se a arquivos nem ser executado pelo usuário é o worm.\n\nAlternativa por alternativa:\nA) Errada: Errada: o vírus se anexa a arquivos e precisa ser executado.\nB) Errada: Errada: o trojan depende do usuário e não se replica.\nC) Errada: Errada: o spyware coleta dados e não se propaga sozinho.\nD) Certa: Correta: o worm é o programa autônomo de propagação.\nE) Errada: Errada: o ransomware tem como marca a extorsão, não a forma de propagação.",
+      "resolucao": "D. Quem envia cópias de si pela rede sem anexar-se a arquivos nem ser executado pelo usuário é o worm.\n\nAlternativa por alternativa:\nA) Errada: O vírus se anexa a arquivos e precisa ser executado.\nB) Errada: O trojan depende do usuário e não se replica.\nC) Errada: O spyware coleta dados e não se propaga sozinho.\nD) Certa: O worm é o programa autônomo de propagação.\nE) Errada: O ransomware tem como marca a extorsão, não a forma de propagação.",
       "fundamento": "Tipos de malware\n\nOs códigos maliciosos se distinguem pela forma de agir e de se espalhar. Vírus precisa de um hospedeiro e de execução; worm é autônomo e usa a rede; trojan se disfarça de programa útil; ransomware cifra e extorque; spyware espiona e inclui o keylogger; adware exibe propaganda; rootkit oculta a presença do invasor. Sistema atualizado, antivírus, privilégios mínimos e cópias de segurança isoladas reduzem o dano de todos eles.",
       "macete": "Autônomo e pela rede: worm.",
       "erroComum": "Escolher ransomware por ser ameaça em evidência.",
@@ -462,7 +462,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "análise de um incidente em uma unidade policial"
     },
     "comentario": {
-      "resolucao": "C. Espalhar-se em minutos por vulnerabilidade, sem ação de usuários, é comportamento de worm.\n\nAlternativa por alternativa:\nA) Errada: Errada: o vírus depende de hospedeiro e de execução.\nB) Errada: Errada: o rootkit esconde o invasor; cifrar e cobrar é ransomware.\nC) Certa: Correta: replicação automática pela rede, explorando falhas, é do worm.\nD) Errada: Errada: capturar a tela no clique é função de screenlogger, não de keylogger.\nE) Errada: Errada: o trojan não se autorreplica.",
+      "resolucao": "C. Espalhar-se em minutos por vulnerabilidade, sem ação de usuários, é comportamento de worm.\n\nAlternativa por alternativa:\nA) Errada: O vírus depende de hospedeiro e de execução.\nB) Errada: O rootkit esconde o invasor; cifrar e cobrar é ransomware.\nC) Certa: Replicação automática pela rede, explorando falhas, é do worm.\nD) Errada: Capturar a tela no clique é função de screenlogger, não de keylogger.\nE) Errada: O trojan não se autorreplica.",
       "fundamento": "Tipos de malware\n\nOs códigos maliciosos se distinguem pela forma de agir e de se espalhar. Vírus precisa de um hospedeiro e de execução; worm é autônomo e usa a rede; trojan se disfarça de programa útil; ransomware cifra e extorque; spyware espiona e inclui o keylogger; adware exibe propaganda; rootkit oculta a presença do invasor. Sistema atualizado, antivírus, privilégios mínimos e cópias de segurança isoladas reduzem o dano de todos eles.",
       "macete": "Exploração de falha sem clique: worm.",
       "erroComum": "Confundir keylogger com screenlogger.",

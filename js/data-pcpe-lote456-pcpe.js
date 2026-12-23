@@ -33,7 +33,7 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "após incidente de suspeição, foi afastado"
     },
     "comentario": {
-      "resolucao": "A. Inimizade notória com cônjuge do interessado é causa de suspeição.\n\nAlternativa por alternativa:\nA) Certa: Correta: é a hipótese prevista no art. 20.\nB) Errada: Errada: litigar com o interessado é impedimento.\nC) Errada: Errada: ter interesse na matéria é impedimento.\nD) Errada: Errada: participar como testemunha é impedimento.",
+      "resolucao": "A. Inimizade notória com cônjuge do interessado é causa de suspeição.\n\nAlternativa por alternativa:\nA) Certa: É a hipótese prevista no art. 20.\nB) Errada: Litigar com o interessado é impedimento.\nC) Errada: Ter interesse na matéria é impedimento.\nD) Errada: Participar como testemunha é impedimento.",
       "fundamento": "Lei 9.784/1999, arts. 18 e 20\n\nPode ser arguida a suspeição de autoridade ou servidor que tenha amizade íntima ou inimizade notória com algum dos interessados ou com os respectivos cônjuges, companheiros, parentes e afins até o terceiro grau. Já o impedimento alcança quem tenha interesse direto ou indireto na matéria, quem tenha participado como perito, testemunha ou representante e quem esteja litigando judicial ou administrativamente com o interessado ou seu cônjuge.  O indeferimento da suspeição pode ser objeto de recurso, sem efeito suspensivo, conforme o art. 21.",
       "macete": "Suspeição é amizade ou inimizade.",
       "erroComum": "Trocar impedimento por suspeição.",
@@ -72,7 +72,7 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "o ato administrativo deverá ser motivado quando"
     },
     "comentario": {
-      "resolucao": "D. Reexame de ofício e suspensão exigem motivação.\n\nAlternativa por alternativa:\nA) Errada: Errada: criar regra geral não está no rol.\nB) Errada: Errada: o III também exige motivação.\nC) Errada: Errada: o I não está no rol. Por isso, não serve.\nD) Certa: Correta: os dois constam do art. 50.\nE) Errada: Errada: o I não consta. Por isso, não serve.",
+      "resolucao": "D. Reexame de ofício e suspensão exigem motivação.\n\nAlternativa por alternativa:\nA) Errada: Criar regra geral não está no rol.\nB) Errada: O III também exige motivação.\nC) Errada: O I não está no rol. Por isso, não serve.\nD) Certa: Os dois constam do art. 50.\nE) Errada: O I não consta. Por isso, não serve.",
       "fundamento": "Lei 9.784/1999, art. 50\n\nO art. 50 exige motivação, com indicação dos fatos e fundamentos jurídicos, quando o ato negar, limitar ou afetar direitos; impuser deveres ou sanções; decidir processos de concurso ou seleção; dispensar licitação; decidir recursos; decorrer de reexame de ofício; deixar de aplicar jurisprudência firmada; ou importar anulação, revogação, suspensão ou convalidação. A criação de regra geral não figura nessa enumeração legal.  A motivação deve ser explícita, clara e congruente, e pode remeter a pareceres anteriores, que passam a integrar o próprio ato.",
       "macete": "Suspensão e reexame exigem motivo.",
       "erroComum": "Incluir ato normativo geral no rol.",
@@ -111,7 +111,7 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "Quanto à motivação no processo administrativo"
     },
     "comentario": {
-      "resolucao": "A. Reexame de ofício exige motivação com fatos e fundamentos.\n\nAlternativa por alternativa:\nA) Certa: Correta: está no art. 50 da lei. É a resposta.\nB) Errada: Errada: a motivação oral consta de ata ou termo escrito.\nC) Errada: Errada: a concordância com pareceres é admitida.\nD) Errada: Errada: a anulação exige motivação.\nE) Errada: Errada: o meio mecânico é admitido sem prejudicar direitos.",
+      "resolucao": "A. Reexame de ofício exige motivação com fatos e fundamentos.\n\nAlternativa por alternativa:\nA) Certa: Está no art. 50 da lei. É a resposta.\nB) Errada: A motivação oral consta de ata ou termo escrito.\nC) Errada: A concordância com pareceres é admitida.\nD) Errada: A anulação exige motivação.\nE) Errada: O meio mecânico é admitido sem prejudicar direitos.",
       "fundamento": "Lei 9.784/1999, art. 50\n\nOs atos que decorram de reexame de ofício devem ser motivados, com indicação dos fatos e dos fundamentos jurídicos. A motivação pode consistir em concordância com pareceres, informações ou propostas anteriores, que integram o ato. Em assuntos da mesma natureza pode ser usado meio mecânico que reproduza os fundamentos, desde que não prejudique direitos. Nas decisões de colegiados ou orais, a motivação constará de ata ou de termo escrito.  A regra garante transparência e controle das decisões, sem exigir repetição desnecessária de texto.",
       "macete": "Motivação por remissão é válida.",
       "erroComum": "Negar a motivação por concordância.",
@@ -150,7 +150,7 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "critério de indicação dos pressupostos de fato e de direito"
     },
     "comentario": {
-      "resolucao": "D. Indicar pressupostos de fato e de direito é motivar.\n\nAlternativa por alternativa:\nA) Errada: Errada: a legalidade exige conformidade à lei.\nB) Errada: Errada: a razoabilidade trata de adequação.\nC) Errada: Errada: a finalidade trata do fim público.\nD) Certa: Correta: descreve o dever de motivar.\nE) Errada: Errada: a publicidade trata de divulgação.",
+      "resolucao": "D. Indicar pressupostos de fato e de direito é motivar.\n\nAlternativa por alternativa:\nA) Errada: A legalidade exige conformidade à lei.\nB) Errada: A razoabilidade trata de adequação.\nC) Errada: A finalidade trata do fim público.\nD) Certa: Descreve o dever de motivar.\nE) Errada: A publicidade trata de divulgação.",
       "fundamento": "Lei 9.784/1999, art. 2º, parágrafo único, VII\n\nEntre os critérios do processo está a indicação dos pressupostos de fato e de direito que determinarem a decisão, o que corresponde ao princípio da motivação, listado no caput. A motivação permite ao interessado conhecer as razões, exercer a defesa e submeter o ato ao controle. A legalidade, a razoabilidade, a finalidade e a publicidade têm conteúdos próprios, expressos em outros critérios do mesmo parágrafo ou na Constituição.  Motivar não se confunde com o motivo, que é o pressuposto de fato e de direito do ato em si.",
       "macete": "Fato e direito: motivação.",
       "erroComum": "Escolher legalidade por ser genérica.",
@@ -189,7 +189,7 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "o recurso administrativo"
     },
     "comentario": {
-      "resolucao": "E. O recurso combate razões de legalidade e de mérito.\n\nAlternativa por alternativa:\nA) Errada: Errada: o prazo legal de decisão é de trinta dias.\nB) Errada: Errada: não se exige caução, salvo lei.\nC) Errada: Errada: o não conhecimento não impede a revisão de ofício.\nD) Errada: Errada: o limite é de três instâncias.\nE) Certa: Correta: cabe contra legalidade e mérito.",
+      "resolucao": "E. O recurso combate razões de legalidade e de mérito.\n\nAlternativa por alternativa:\nA) Errada: O prazo legal de decisão é de trinta dias.\nB) Errada: Não se exige caução, salvo lei.\nC) Errada: O não conhecimento não impede a revisão de ofício.\nD) Errada: O limite é de três instâncias.\nE) Certa: Cabe contra legalidade e mérito.",
       "fundamento": "Lei 9.784/1999, arts. 56 a 63\n\nDas decisões administrativas cabe recurso, em face de razões de legalidade e de mérito. O recurso é decidido em até trinta dias quando a lei não fixar outro prazo, independe de caução, salvo exigência legal, e tramita no máximo por três instâncias, salvo disposição diversa. Mesmo quando não conhecido, a Administração pode rever de ofício o ato ilegal, se não ocorrida preclusão administrativa, como prevê o art. 63.  A legitimidade recursal alcança os titulares de direitos que forem parte no processo e os indiretamente afetados.",
       "macete": "Recurso: legalidade e mérito.",
       "erroComum": "Lembrar duas instâncias.",
@@ -228,7 +228,7 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "No que concerne ao processo administrativo e"
     },
     "comentario": {
-      "resolucao": "A. Só o I: a autoridade pode reconsiderar antes de subir o recurso.\n\nAlternativa por alternativa:\nA) Certa: Correta: apenas o I está certo. É a resposta.\nB) Errada: Errada: o Brasil adota jurisdição una.\nC) Errada: Errada: a arbitragem é admitida. Por isso, não serve.\nD) Errada: Errada: II e III são falsos. Por isso, não serve.\nE) Errada: Errada: nem todos estão certos. Por isso, não serve.",
+      "resolucao": "A. Só o I: a autoridade pode reconsiderar antes de subir o recurso.\n\nAlternativa por alternativa:\nA) Certa: Apenas o I está certo. É a resposta.\nB) Errada: O Brasil adota jurisdição una.\nC) Errada: A arbitragem é admitida. Por isso, não serve.\nD) Errada: II e III são falsos. Por isso, não serve.\nE) Errada: Nem todos estão certos. Por isso, não serve.",
       "fundamento": "Lei 9.784/1999, art. 56, § 1º\n\nO recurso é dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar no prazo de cinco dias, o encaminhará à autoridade superior, o que confirma o juízo de retratação do I. A Constituição adota o sistema de jurisdição una, ou inglês, pois nenhuma lesão a direito é excluída da apreciação do Judiciário. A Administração pode usar arbitragem para conflitos sobre direitos patrimoniais disponíveis.  O recurso pode ser interposto por quem for parte, por terceiros afetados e por organizações representativas.",
       "macete": "Brasil: jurisdição una.",
       "erroComum": "Aceitar contencioso francês.",
@@ -267,7 +267,7 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "aos meios de provocar o controle exercido"
     },
     "comentario": {
-      "resolucao": "A. Os recursos administrativos podem ter efeito suspensivo.\n\nAlternativa por alternativa:\nA) Certa: Correta: o efeito pode ser concedido.\nB) Errada: Errada: não se exige depósito prévio.\nC) Errada: Errada: isso é pedido de reconsideração.\nD) Errada: Errada: representação abrange outras irregularidades.\nE) Errada: Errada: o prazo geral é de cinco anos.",
+      "resolucao": "A. Os recursos administrativos podem ter efeito suspensivo.\n\nAlternativa por alternativa:\nA) Certa: O efeito pode ser concedido.\nB) Errada: Não se exige depósito prévio.\nC) Errada: Isso é pedido de reconsideração.\nD) Errada: Representação abrange outras irregularidades.\nE) Errada: O prazo geral é de cinco anos.",
       "fundamento": "Lei 9.784/1999, art. 61, e CF, art. 5º, XXXIV\n\nEm regra o recurso não tem efeito suspensivo, mas a autoridade pode concedê-lo quando houver justo receio de prejuízo de difícil ou incerta reparação, ou a lei pode atribuí-lo. A exigência de depósito prévio é inconstitucional e a lei federal dispensa caução. O pedido à própria autoridade é reconsideração, a representação denuncia irregularidades de qualquer natureza, e o prazo de decadência para anular atos favoráveis é de cinco anos.  A representação pode ser apresentada por qualquer cidadão, sem necessidade de interesse pessoal no caso.",
       "macete": "Efeito suspensivo é possível.",
       "erroComum": "Aceitar depósito recursal.",
@@ -306,7 +306,7 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "representação administrativa, do pedido de reconsideração"
     },
     "comentario": {
-      "resolucao": "A. Recurso ao ministério supervisor contra ato de autarquia é hierárquico impróprio.\n\nAlternativa por alternativa:\nA) Certa: Correta: não há hierarquia entre autarquia e ministério.\nB) Errada: Errada: há prazo decadencial para anular atos favoráveis.\nC) Errada: Errada: a alternativa atribui dever genérico que não decorre da regra.\nD) Errada: Errada: pedido de reconsideração vai à própria autoridade.\nE) Errada: Errada: há outros legitimados além do MP.",
+      "resolucao": "A. Recurso ao ministério supervisor contra ato de autarquia é hierárquico impróprio.\n\nAlternativa por alternativa:\nA) Certa: Não há hierarquia entre autarquia e ministério.\nB) Errada: Há prazo decadencial para anular atos favoráveis.\nC) Errada: A alternativa atribui dever genérico que não decorre da regra.\nD) Errada: Pedido de reconsideração vai à própria autoridade.\nE) Errada: Há outros legitimados além do MP.",
       "fundamento": "Lei 9.784/1999, arts. 54, 56 e 58\n\nO recurso hierárquico próprio sobe na mesma estrutura hierárquica. O impróprio é dirigido a órgão sem hierarquia sobre a entidade, como o ministério de vinculação em relação à autarquia, e depende de previsão legal. A anulação de atos com efeitos favoráveis decai em cinco anos, salvo má-fé. O pedido de reconsideração é feito à mesma autoridade, e os direitos difusos têm outros legitimados recursais, como cidadãos e associações.  O recurso impróprio é excepcional justamente porque não existe subordinação entre as estruturas envolvidas.",
       "macete": "Autarquia e ministério: recurso impróprio.",
       "erroComum": "Falar em hierarquia sobre autarquia.",
@@ -345,7 +345,7 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "Com referência a essa situação hipotética,"
     },
     "comentario": {
-      "resolucao": "B. Quem decidiu o pedido de reconsideração não deve julgar o recurso.\n\nAlternativa por alternativa:\nA) Errada: Errada: o fato de não reconsiderar vincula Caio à decisão.\nB) Certa: Correta: o recurso deve ser apreciado por autoridade diversa.\nC) Errada: Errada: não se trata de suspeição por amizade ou inimizade.\nD) Errada: Errada: a permissão precária não retira o direito de recorrer.\nE) Errada: Errada: a mesma pessoa não pode decidir duas instâncias.",
+      "resolucao": "B. Quem decidiu o pedido de reconsideração não deve julgar o recurso.\n\nAlternativa por alternativa:\nA) Errada: O fato de não reconsiderar vincula Caio à decisão.\nB) Certa: O recurso deve ser apreciado por autoridade diversa.\nC) Errada: Não se trata de suspeição por amizade ou inimizade.\nD) Errada: A permissão precária não retira o direito de recorrer.\nE) Errada: A mesma pessoa não pode decidir duas instâncias.",
       "fundamento": "Lei 9.784/1999, art. 56, e CF, art. 5º, LV\n\nO recurso dirige-se à autoridade que decidiu, que pode reconsiderar ou remeter à superior, o que pressupõe um novo exame por outra pessoa. Se quem proferiu a decisão e manteve o indeferimento passa a julgar o recurso, a revisão fica comprometida, porque não há segunda apreciação independente. Por isso a doutrina considera viciada a decisão, sem afastar o direito da permissionária de recorrer da revogação, por força do contraditório e da ampla defesa.  A permissão, mesmo precária, não dispensa a observância das garantias processuais na sua revogação.",
       "macete": "Instância recursal exige outra pessoa.",
       "erroComum": "Aceitar mesma autoridade por cargo diverso.",
@@ -385,8 +385,8 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "Um órgão público reconheceu e acresceu à remuneração de Silvana"
     },
     "comentario": {
-      "resolucao": "E. Dever de rever, prazo contado do primeiro pagamento e má-fé afastam ou não a decadência.\n\nAlternativa por alternativa:\nA) Errada: Errada: os demais itens também estão certos.\nB) Errada: Errada: II e IV também estão certos.\nC) Errada: Errada: I e III também estão certos.\nD) Errada: Errada: o I também está certo. Por isso, não serve.\nE) Certa: Correta: os quatro são aceitos. É a resposta.",
-      "fundamento": "Lei 9.784/1999, arts. 53 e 54\n\nA Administração deve anular atos ilegais, ressalvados os direitos adquiridos. O direito de anular atos com efeitos favoráveis decai em cinco anos, salvo comprovada má-fé. Nos efeitos patrimoniais contínuos, o prazo se conta do primeiro pagamento, aqui 25/5/2010, de modo que em junho de 2016 já havia expirado. A questão chama essa perda de prazo de prescrição, embora a lei trate de decadência; o item foi aceito pela banca.  A má-fé comprovada afastaria o prazo decadencial, permitindo a anulação a qualquer tempo.",
+      "resolucao": "E. Dever de rever, prazo contado do primeiro pagamento e má-fé afastam ou não a decadência.\n\nAlternativa por alternativa:\nA) Errada: Os demais itens também estão certos.\nB) Errada: II e IV também estão certos.\nC) Errada: I e III também estão certos.\nD) Errada: O I também está certo. Por isso, não serve.\nE) Certa: Os quatro são aceitos. É a resposta.",
+      "fundamento": "Lei 9.784/1999, arts. 53 e 54\n\nA Administração deve anular atos ilegais, ressalvados os direitos adquiridos. O direito de anular atos com efeitos favoráveis decai em cinco anos, salvo comprovada má-fé. Nos efeitos patrimoniais contínuos, o prazo se conta do primeiro pagamento, aqui 25/5/2010, de modo que em junho de 2016 já havia expirado. A questão chama essa perda de prazo de prescrição, embora a lei trate de decadência; o item foi aceito pela banca.  A má-fé comprovada afastaria o prazo decadencial, permitindo a anulação a qualquer tempo. Atenção: o art. 54 da Lei 9.784/1999 trata de decadência, embora o item II fale em prescrição.",
       "macete": "Prazo conta do primeiro pagamento.",
       "erroComum": "Contar da data da concessão.",
       "comoBancaPensa": "Caso com contagem de prazo."
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "às entidades paraestatais e ao controle dos atos"
     },
     "comentario": {
-      "resolucao": "C. Revisão de sanção por fatos novos não pode agravar a punição.\n\nAlternativa por alternativa:\nA) Errada: Errada: mudança de objetivos de estatal exige autorização legal.\nB) Errada: Errada: a pessoa jurídica não ingressa como assistente simples.\nC) Certa: Correta: a lei veda o agravamento na revisão.\nD) Errada: Errada: os serviços sociais autônomos fazem processo seletivo.\nE) Errada: Errada: a retirada de um ente não extingue necessariamente o consórcio.",
+      "resolucao": "C. Revisão de sanção por fatos novos não pode agravar a punição.\n\nAlternativa por alternativa:\nA) Errada: Mudança de objetivos de estatal exige autorização legal.\nB) Errada: A pessoa jurídica não ingressa como assistente simples.\nC) Certa: A lei veda o agravamento na revisão.\nD) Errada: Os serviços sociais autônomos fazem processo seletivo.\nE) Errada: A retirada de um ente não extingue necessariamente o consórcio.",
       "fundamento": "Lei 9.784/1999, art. 65\n\nOs processos de que resultem sanções podem ser revistos a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias relevantes que justifiquem a inadequação da sanção, e da revisão não pode resultar agravamento. A finalidade da sociedade de economia mista decorre da lei que autorizou a criação, os serviços sociais autônomos observam seleção com critérios objetivos e o consórcio pode continuar após a saída de um membro.  A revisão difere do recurso porque não depende de prazo e exige fatos novos.",
       "macete": "Revisão não agrava a sanção.",
       "erroComum": "Confundir revisão com recurso.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE456 = [
       "palavraCritica": "conceito, da natureza jurídica e das fontes do Direito Administrativo"
     },
     "comentario": {
-      "resolucao": "C. A lei é a principal fonte primária do Direito Administrativo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o ramo integra o direito público.\nB) Errada: Errada: a jurisprudência é fonte secundária, salvo efeito vinculante.\nC) Certa: Correta: a lei inova o ordenamento de modo originário.\nD) Errada: Errada: a doutrina não cria normas obrigatórias.\nE) Errada: Errada: o costume não prevalece contra a lei.",
+      "resolucao": "C. A lei é a principal fonte primária do Direito Administrativo.\n\nAlternativa por alternativa:\nA) Errada: O ramo integra o direito público.\nB) Errada: A jurisprudência é fonte secundária, salvo efeito vinculante.\nC) Certa: A lei inova o ordenamento de modo originário.\nD) Errada: A doutrina não cria normas obrigatórias.\nE) Errada: O costume não prevalece contra a lei.",
       "fundamento": "CF, art. 37, caput\n\nO Direito Administrativo é ramo do Direito Público. A lei em sentido amplo, incluída a Constituição, é sua principal fonte, por criar direitos e obrigações, em coerência com o princípio da legalidade, segundo o qual a Administração só age quando autorizada. Doutrina, jurisprudência e costumes complementam a interpretação; a súmula vinculante tem força especial, mas o costume não revoga nem contraria a lei.  O estudo das fontes é ponto de partida frequente nas provas de polícia e de carreiras administrativas.",
       "macete": "Lei é fonte primária.",
       "erroComum": "Dar à jurisprudência força de lei.",

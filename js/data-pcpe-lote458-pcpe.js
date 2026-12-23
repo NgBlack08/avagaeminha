@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "Acerca dos poderes administrativos"
     },
     "comentario": {
-      "resolucao": "C. O poder disciplinar alcança quem tem vínculo especial com a Administração.\n\nAlternativa por alternativa:\nA) Errada: Errada: no vinculado não há escolha.\nB) Errada: Errada: entre Direta e Indireta há vinculação, e não hierarquia.\nC) Certa: Correta: descreve o poder disciplinar e a ampla defesa.\nD) Errada: Errada: o decreto de execução não inova.\nE) Errada: Errada: abuso inclui o desvio de finalidade.",
+      "resolucao": "C. O poder disciplinar alcança quem tem vínculo especial com a Administração.\n\nAlternativa por alternativa:\nA) Errada: No vinculado não há escolha.\nB) Errada: Entre Direta e Indireta há vinculação, e não hierarquia.\nC) Certa: Descreve o poder disciplinar e a ampla defesa.\nD) Errada: O decreto de execução não inova.\nE) Errada: Abuso inclui o desvio de finalidade.",
       "fundamento": "CF, art. 5º, LV, e art. 84, IV\n\nO poder disciplinar permite apurar infrações e aplicar sanções a servidores e a particulares com vínculo específico, como contratados, sempre com contraditório e ampla defesa. O vinculado não dá margem de escolha quando presentes os requisitos. A supervisão da Administração Indireta é controle finalístico, sem subordinação. O decreto regulamentar apenas explica a lei, e o abuso de poder pode ser excesso ou desvio de finalidade.  O poder disciplinar não se confunde com o poder punitivo penal do Estado, exercido pelo Judiciário.",
       "macete": "Disciplinar: vínculo especial.",
       "erroComum": "Confundir com poder de polícia.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "teorias civilistas"
     },
     "comentario": {
-      "resolucao": "A. Abandonou-se a irresponsabilidade ao admitir culpa do funcionário.\n\nAlternativa por alternativa:\nA) Certa: Correta: responsabilidade mediante prova da culpa, superada a distinção de atos.\nB) Errada: Errada: a distinção entre império e gestão é da fase anterior.\nC) Errada: Errada: dispensar culpa é teoria publicista.\nD) Errada: Errada: o regime constitucional é objetivo.\nE) Errada: Errada: não manteve a irresponsabilidade.",
+      "resolucao": "A. Abandonou-se a irresponsabilidade ao admitir culpa do funcionário.\n\nAlternativa por alternativa:\nA) Certa: Responsabilidade mediante prova da culpa, superada a distinção de atos.\nB) Errada: A distinção entre império e gestão é da fase anterior.\nC) Errada: Dispensar culpa é teoria publicista.\nD) Errada: O regime constitucional é objetivo.\nE) Errada: Não manteve a irresponsabilidade.",
       "fundamento": "Doutrina de Maria Sylvia Zanella Di Pietro\n\nNum primeiro momento das teorias civilistas, separavam-se atos de império, sem responsabilidade, e atos de gestão, com responsabilidade por culpa. Depois se abandonou essa distinção, passando a admitir a responsabilidade do Estado desde que demonstrada a culpa do funcionário, na linha que inspirou o art. 15 do Código Civil de 1916. O regime atual do art. 37, § 6º, da Constituição é objetivo, sem necessidade de culpa.  O item descreve justamente o abandono da separação entre os dois tipos de ato.",
       "macete": "Culpa civil: precisa provar culpa.",
       "erroComum": "Confundir com teoria da culpa do serviço.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "teoria da culpa do serviço público"
     },
     "comentario": {
-      "resolucao": "B. Basta a falta anônima do serviço: não funcionou, funcionou mal ou atrasou.\n\nAlternativa por alternativa:\nA) Errada: Errada: não é preciso individualizar o agente.\nB) Certa: Correta: é a descrição clássica da culpa anônima.\nC) Errada: Errada: a teoria é subjetiva, baseada em culpa.\nD) Errada: Errada: o atraso também configura a falta.\nE) Errada: Errada: não depende de culpa pessoal.",
+      "resolucao": "B. Basta a falta anônima do serviço: não funcionou, funcionou mal ou atrasou.\n\nAlternativa por alternativa:\nA) Errada: Não é preciso individualizar o agente.\nB) Certa: É a descrição clássica da culpa anônima.\nC) Errada: A teoria é subjetiva, baseada em culpa.\nD) Errada: O atraso também configura a falta.\nE) Errada: Não depende de culpa pessoal.",
       "fundamento": "Doutrina administrativista (faute du service)\n\nA teoria da culpa administrativa desloca o foco da culpa do funcionário para a falta do serviço, chamada culpa anônima, que se configura quando o serviço não funcionou, funcionou mal ou funcionou com atraso. Não se precisa identificar o agente, mas ainda se discute uma falha, razão pela qual a responsabilidade é subjetiva. É aplicada frequentemente a omissões estatais, enquanto a ação dos agentes segue o risco administrativo.  O caso clássico é a omissão no dever de conservar vias públicas ou de prestar socorro.",
       "macete": "Três falhas: não, mal, tarde.",
       "erroComum": "Chamar de objetiva.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "causas excludentes do dever de indenizar"
     },
     "comentario": {
-      "resolucao": "D. Culpa exclusiva da vítima e força maior ou caso fortuito excluem.\n\nAlternativa por alternativa:\nA) Errada: Errada: o risco administrativo admite excludentes.\nB) Errada: Errada: a culpa exclusiva exclui, e não apenas reduz.\nC) Errada: Errada: culpa do Estado não é excludente.\nD) Certa: Correta: enumera as excludentes aceitas.\nE) Errada: Errada: força maior é imprevisível e inevitável.",
+      "resolucao": "D. Culpa exclusiva da vítima e força maior ou caso fortuito excluem.\n\nAlternativa por alternativa:\nA) Errada: O risco administrativo admite excludentes.\nB) Errada: A culpa exclusiva exclui, e não apenas reduz.\nC) Errada: Culpa do Estado não é excludente.\nD) Certa: Enumera as excludentes aceitas.\nE) Errada: Força maior é imprevisível e inevitável.",
       "fundamento": "CF, art. 37, § 6º\n\nA responsabilidade objetiva pelo risco administrativo admite excludentes que rompem o nexo causal, como culpa exclusiva da vítima, força maior, caso fortuito e fato de terceiro. A culpa concorrente apenas reduz a indenização. O risco integral, ao contrário, não admite excludentes. A força maior é evento externo, imprevisível e inevitável, estranho à vontade das partes, e não previsível como afirma a alternativa E.  O fato de terceiro também pode romper o nexo quando o Estado não concorreu para o dano.",
       "macete": "Exclusiva exclui; concorrente reduz.",
       "erroComum": "Confundir com culpa concorrente.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "risco administrativo e o risco integral"
     },
     "comentario": {
-      "resolucao": "C. No risco integral não se alegam excludentes.\n\nAlternativa por alternativa:\nA) Errada: Errada: o integral não admite culpa exclusiva da vítima.\nB) Errada: Errada: o contrário é verdadeiro. Por isso, não serve.\nC) Certa: Correta: assume-se o risco sem excludentes do nexo.\nD) Errada: Errada: não exige culpa. Por isso, não serve.\nE) Errada: Errada: não exige funcionamento anormal.",
+      "resolucao": "C. No risco integral não se alegam excludentes.\n\nAlternativa por alternativa:\nA) Errada: O integral não admite culpa exclusiva da vítima.\nB) Errada: O contrário é verdadeiro. Por isso, não serve.\nC) Certa: Assume-se o risco sem excludentes do nexo.\nD) Errada: Não exige culpa. Por isso, não serve.\nE) Errada: Não exige funcionamento anormal.",
       "fundamento": "CF, arts. 21, XXIII, d, e 225, § 3º\n\nNa modalidade do risco integral, o Estado assume integralmente os danos decorrentes das atividades que desenvolve ou fiscaliza, sem poder invocar excludentes do nexo causal. A regra geral é o risco administrativo, que admite excludentes, mas a doutrina e a jurisprudência apontam o integral em situações excepcionais, como danos nucleares e ambientais. A exigência de culpa ou de falha do serviço pertence a teorias subjetivas.  A banca testa a inversão entre as duas modalidades em quase todas as alternativas.",
       "macete": "Integral: sem saída.",
       "erroComum": "Trocar os efeitos das duas modalidades.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "efeitos da conduta culposa do particular"
     },
     "comentario": {
-      "resolucao": "E. Culpa exclusiva exclui; culpa concorrente reduz proporcionalmente.\n\nAlternativa por alternativa:\nA) Errada: Errada: a concorrente não exclui integralmente.\nB) Errada: Errada: a exclusiva exclui, e não apenas atenua.\nC) Errada: Errada: a prova da culpa da vítima cabe a quem alega.\nD) Errada: Errada: os efeitos são distintos. Por isso, não serve.\nE) Certa: Correta: descreve os dois efeitos. É a resposta.",
+      "resolucao": "E. Culpa exclusiva exclui; culpa concorrente reduz proporcionalmente.\n\nAlternativa por alternativa:\nA) Errada: A concorrente não exclui integralmente.\nB) Errada: A exclusiva exclui, e não apenas atenua.\nC) Errada: A prova da culpa da vítima cabe a quem alega.\nD) Errada: Os efeitos são distintos. Por isso, não serve.\nE) Certa: Descreve os dois efeitos. É a resposta.",
       "fundamento": "CF, art. 37, § 6º, e Código Civil, art. 945\n\nA culpa exclusiva da vítima rompe o nexo causal e afasta o dever de indenizar, tanto do poder público quanto da delegatária de serviço público. Quando há culpa concorrente, a indenização é reduzida proporcionalmente à gravidade das condutas, como prevê o Código Civil. O ônus de demonstrar a culpa da vítima é do Estado ou do prestador, pois se trata de fato que afasta ou diminui a sua responsabilidade.  A culpa do particular deve ser apurada no caso concreto, pela participação causal de cada parte.",
       "macete": "Exclusiva corta; concorrente reparte.",
       "erroComum": "Inverter o ônus da prova.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "assegurado o direito de regresso contra o responsável"
     },
     "comentario": {
-      "resolucao": "B. Há regresso contra o agente com dolo ou culpa, depois da responsabilização.\n\nAlternativa por alternativa:\nA) Errada: Errada: o regresso exige dolo ou culpa.\nB) Certa: Correta: segue a lógica da indenização e depois o regresso.\nC) Errada: Errada: o regresso é contra o agente, e não a vítima.\nD) Errada: Errada: alcança também as privadas prestadoras de serviço público.\nE) Errada: Errada: basta a culpa, não só o dolo.",
+      "resolucao": "B. Há regresso contra o agente com dolo ou culpa, depois da responsabilização.\n\nAlternativa por alternativa:\nA) Errada: O regresso exige dolo ou culpa.\nB) Certa: Segue a lógica da indenização e depois o regresso.\nC) Errada: O regresso é contra o agente, e não a vítima.\nD) Errada: Alcança também as privadas prestadoras de serviço público.\nE) Errada: Basta a culpa, não só o dolo.",
       "fundamento": "CF, art. 37, § 6º\n\nA pessoa jurídica responde objetivamente perante o terceiro pelo dano causado por seu agente nessa qualidade e tem direito de regresso contra o responsável, se este agiu com dolo ou culpa. A responsabilidade do agente é, portanto, subjetiva. O regresso pressupõe que a entidade tenha sido responsabilizada e, em regra, tenha suportado a indenização. A regra vale para pessoas de direito público e para as privadas prestadoras.  O direito de regresso é imprescritível apenas em hipóteses específicas, fora do escopo deste item.",
       "macete": "Objetiva fora, subjetiva no regresso.",
       "erroComum": "Dispensar dolo ou culpa.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "Constituições, desde o Império"
     },
     "comentario": {
-      "resolucao": "C. O Brasil nunca adotou a irresponsabilidade; 1824 e 1891 previam a do funcionário.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se adotou a irresponsabilidade no Império.\nB) Errada: Errada: a responsabilidade objetiva só vem depois.\nC) Certa: Correta: descreve a posição doutrinária.\nD) Errada: Errada: 1934 não inaugurou a objetiva.\nE) Errada: Errada: 1934 previa solidariedade entre Fazenda e funcionário.",
+      "resolucao": "C. O Brasil nunca adotou a irresponsabilidade; 1824 e 1891 previam a do funcionário.\n\nAlternativa por alternativa:\nA) Errada: Não se adotou a irresponsabilidade no Império.\nB) Errada: A responsabilidade objetiva só vem depois.\nC) Certa: Descreve a posição doutrinária.\nD) Errada: 1934 não inaugurou a objetiva.\nE) Errada: 1934 previa solidariedade entre Fazenda e funcionário.",
       "fundamento": "CF/1824, art. 179, XXIX; CF/1934, art. 171\n\nA doutrina afirma que o Brasil não adotou a teoria da irresponsabilidade. As Constituições de 1824 e de 1891 falavam na responsabilidade dos funcionários por abusos e omissões, o que não afastava a do Estado. A de 1934 previu responsabilidade solidária do funcionário com a Fazenda por negligência, omissão ou abuso, ainda em base culposa. A responsabilidade objetiva surge na Constituição de 1946.  A irresponsabilidade foi típica de regimes absolutistas, o que não corresponde à história brasileira.",
       "macete": "Objetiva só a partir de 1946.",
       "erroComum": "Antecipar a teoria objetiva.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "Maria Sylvia Zanella Di Pietro, a teoria do risco"
     },
     "comentario": {
-      "resolucao": "D. Igualdade perante os encargos sociais; o nexo substitui a culpa.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há culpa presumida nem troca do nexo.\nB) Errada: Errada: a culpa deixa de ser central.\nC) Errada: Errada: o fundamento citado é a igualdade.\nD) Certa: Correta: substitui-se a culpa pelo nexo causal.\nE) Errada: Errada: não se baseia na autotutela.",
+      "resolucao": "D. Igualdade perante os encargos sociais; o nexo substitui a culpa.\n\nAlternativa por alternativa:\nA) Errada: Não há culpa presumida nem troca do nexo.\nB) Errada: A culpa deixa de ser central.\nC) Errada: O fundamento citado é a igualdade.\nD) Certa: Substitui-se a culpa pelo nexo causal.\nE) Errada: Não se baseia na autotutela.",
       "fundamento": "Doutrina de Di Pietro e CF, art. 37, § 6º\n\nA teoria do risco parte da igualdade de todos perante os encargos sociais: se o funcionamento do serviço impõe a alguém um ônus maior que aos demais, o equilíbrio se rompe e o erário deve indenizar. A culpa do agente, central nas teorias civilistas, é substituída pelo nexo de causalidade entre o funcionamento do serviço público e o prejuízo, o que caracteriza a responsabilidade objetiva adotada no texto constitucional.  A formulação explica por que o ônus desproporcional é repartido entre toda a coletividade.",
       "macete": "Risco: nexo no lugar da culpa.",
       "erroComum": "Manter a culpa como elemento.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "responsabilidade objetiva do Estado foi inaugurada"
     },
     "comentario": {
-      "resolucao": "A. A objetiva nasce em 1946, com regresso quando houver culpa.\n\nAlternativa por alternativa:\nA) Certa: Correta: 1946 previu regresso contra o funcionário culpado.\nB) Errada: Errada: o regresso exigia culpa. Por isso, não serve.\nC) Errada: Errada: a objetiva é anterior a 1967.\nD) Errada: Errada: a objetiva é anterior a 1967.\nE) Errada: Errada: a responsabilidade do Estado passou a ser objetiva.",
+      "resolucao": "A. A objetiva nasce em 1946, com regresso quando houver culpa.\n\nAlternativa por alternativa:\nA) Certa: 1946 previu regresso contra o funcionário culpado.\nB) Errada: O regresso exigia culpa. Por isso, não serve.\nC) Errada: A objetiva é anterior a 1967.\nD) Errada: A objetiva é anterior a 1967.\nE) Errada: A responsabilidade do Estado passou a ser objetiva.",
       "fundamento": "CF/1946, art. 194\n\nA Constituição de 1946 estabeleceu que as pessoas jurídicas de direito público interno são civilmente responsáveis pelos danos que seus funcionários, nessa qualidade, causem a terceiros, sem exigir culpa, e assegurou a ação regressiva contra os funcionários causadores do dano quando tiver havido culpa deles. A de 1967 manteve a regra e acrescentou a referência ao dolo, razão pela qual a alternativa D erra ao atribuir o início a 1967.  A responsabilidade subjetiva do agente, no regresso, convive com a objetiva do Estado.",
       "macete": "1946: objetiva e regresso por culpa.",
       "erroComum": "Marcar 1967 como marco.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "teorias publicistas"
     },
     "comentario": {
-      "resolucao": "D. Caso Blanco, 1873: regras especiais, e não o Código Civil.\n\nAlternativa por alternativa:\nA) Errada: Errada: o caso é de 1873, e não 1926.\nB) Errada: Errada: a decisão afastou o Código Civil.\nC) Errada: Errada: o caso inaugura teorias publicistas.\nD) Certa: Correta: descreve o marco e seu conteúdo.\nE) Errada: Errada: a responsabilidade segue regras de direito público.",
+      "resolucao": "D. Caso Blanco, 1873: regras especiais, e não o Código Civil.\n\nAlternativa por alternativa:\nA) Errada: O caso é de 1873, e não 1926.\nB) Errada: A decisão afastou o Código Civil.\nC) Errada: O caso inaugura teorias publicistas.\nD) Certa: Descreve o marco e seu conteúdo.\nE) Errada: A responsabilidade segue regras de direito público.",
       "fundamento": "Doutrina de Maria Sylvia Zanella Di Pietro\n\nA fase publicista é inspirada no caso Blanco, julgado na França em 1873, que reconheceu que a responsabilidade do Estado não poderia reger-se pelos princípios do Código Civil, por se sujeitar a regras especiais, variáveis conforme as necessidades do serviço. Dali se desenvolveram as teorias da culpa do serviço, subjetiva, e do risco, objetiva. O julgado também afirmou a competência da jurisdição administrativa na França.  Guarde o ano, o país e o conteúdo da decisão, que costumam ser trocados.",
       "macete": "Blanco, 1873, direito público.",
       "erroComum": "Errar a data ou o conteúdo.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "palavraCritica": "indivíduo evadido de estabelecimento penal"
     },
     "comentario": {
-      "resolucao": "B. Sem nexo direto com a fuga, o Estado não responde pelo crime.\n\nAlternativa por alternativa:\nA) Errada: Errada: a responsabilidade não alcança todo ilícito do foragido.\nB) Certa: Correta: exige-se relação direta ou imediata com a fuga.\nC) Errada: Errada: pode haver responsabilidade se o dano decorrer da fuga.\nD) Errada: Errada: não se adota o risco integral.\nE) Errada: Errada: a vítima não precisa provar culpa do diretor.",
+      "resolucao": "B. Sem nexo direto com a fuga, o Estado não responde pelo crime.\n\nAlternativa por alternativa:\nA) Errada: A responsabilidade não alcança todo ilícito do foragido.\nB) Certa: Exige-se relação direta ou imediata com a fuga.\nC) Errada: Pode haver responsabilidade se o dano decorrer da fuga.\nD) Errada: Não se adota o risco integral.\nE) Errada: A vítima não precisa provar culpa do diretor.",
       "fundamento": "CF, art. 37, § 6º, e Código Civil, art. 403\n\nA jurisprudência dos tribunais superiores entende que a responsabilidade do Estado por crime de foragido exige nexo de causalidade direto entre a fuga e o dano. Crime praticado meses depois e em local distante decorre de cadeia causal interrompida, sendo o fato de terceiro suficiente para afastar a reparação. Havendo dano causado na própria fuga ou em continuidade imediata, o Estado pode responder. Não se aplica o risco integral.  A análise é sempre do nexo causal, e não da mera existência de falha na custódia.",
       "macete": "Fuga distante no tempo rompe nexo.",
       "erroComum": "Achar que todo crime do foragido gera indenização.",

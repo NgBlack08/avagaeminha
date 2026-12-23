@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "explorar uma jazida mineral"
     },
     "comentario": {
-      "resolucao": "C. Só brasileiros ou empresas brasileiras com sede e administração no País, por autorização ou concessão.\n\nAlternativa por alternativa:\nA) Errada: Errada: estrangeiros residentes não figuram entre os habilitados.\nB) Errada: Errada: a empresa precisa ter sede e administração no País.\nC) Certa: Correta: reproduz o art. 176, § 1º.\nD) Errada: Errada: a atividade depende de autorização ou concessão da União.\nE) Errada: Errada: a administração no exterior não atende à exigência.",
+      "resolucao": "C. Só brasileiros ou empresas brasileiras com sede e administração no País, por autorização ou concessão.\n\nAlternativa por alternativa:\nA) Errada: Estrangeiros residentes não figuram entre os habilitados.\nB) Errada: A empresa precisa ter sede e administração no País.\nC) Certa: Reproduz o art. 176, § 1º.\nD) Errada: A atividade depende de autorização ou concessão da União.\nE) Errada: A administração no exterior não atende à exigência.",
       "fundamento": "CF, art. 176, § 1º\n\nO § 1º do art. 176 determina que a pesquisa, a lavra e o aproveitamento dos potenciais “somente poderão ser efetuados mediante autorização ou concessão da União, no interesse nacional, por brasileiros ou empresa constituída sob as leis brasileiras” e com sede e administração no País, na forma da lei. Sede e administração são exigências cumulativas. O título é da União, ainda que a jazida esteja em terreno particular, porque o recurso mineral é bem federal.",
       "macete": "Brasileiro ou empresa brasileira, com sede e direção aqui.",
       "erroComum": "Incluir estrangeiros residentes.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "monopólio da União previsto"
     },
     "comentario": {
-      "resolucao": "E. A União pode contratar estatais ou privadas para as atividades monopolizadas de petróleo e gás.\n\nAlternativa por alternativa:\nA) Errada: Errada: a refinação integra o monopólio do art. 177, II.\nB) Errada: Errada: o transporte por conduto também está no monopólio.\nC) Errada: Errada: a contratação pode ser feita com empresas privadas.\nD) Errada: Errada: há radioisótopos com produção e uso permitidos sob permissão.\nE) Certa: Correta: o § 1º autoriza contratar estatais ou privadas.",
+      "resolucao": "E. A União pode contratar estatais ou privadas para as atividades monopolizadas de petróleo e gás.\n\nAlternativa por alternativa:\nA) Errada: A refinação integra o monopólio do art. 177, II.\nB) Errada: O transporte por conduto também está no monopólio.\nC) Errada: A contratação pode ser feita com empresas privadas.\nD) Errada: Há radioisótopos com produção e uso permitidos sob permissão.\nE) Certa: O § 1º autoriza contratar estatais ou privadas.",
       "fundamento": "CF, art. 177, § 1º\n\nO art. 177 reserva à União pesquisa e lavra, refinação, importação e exportação e transporte marítimo ou por conduto de petróleo, derivados e gás. O § 1º diz: “A União poderá contratar com empresas estatais ou privadas a realização das atividades previstas nos incisos I a IV deste artigo observadas as condições estabelecidas em lei”. O monopólio é da atividade, e a execução pode ser delegada por contrato. Quanto aos radioisótopos, o art. 21, XXIII, admite permissão para comercialização e utilização em certos fins, sem exclusividade absoluta da União.",
       "macete": "Monopólio da atividade; execução contratável.",
       "erroComum": "Excluir a refinação do monopólio.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "aproveitamento dos potenciais de energia hidráulica"
     },
     "comentario": {
-      "resolucao": "D. Cessão exige anuência do poder concedente; potencial renovável pequeno dispensa autorização.\n\nAlternativa por alternativa:\nA) Errada: Errada: a autorização de pesquisa tem sempre prazo determinado.\nB) Errada: Errada: não há cessão sem a anuência prévia.\nC) Errada: Errada: o potencial de capacidade reduzida dispensa concessão.\nD) Certa: Correta: combina os §§ 3º e 4º do art. 176.\nE) Errada: Errada: quem anui é o poder concedente, e não o concessionário.",
+      "resolucao": "D. Cessão exige anuência do poder concedente; potencial renovável pequeno dispensa autorização.\n\nAlternativa por alternativa:\nA) Errada: A autorização de pesquisa tem sempre prazo determinado.\nB) Errada: Não há cessão sem a anuência prévia.\nC) Errada: O potencial de capacidade reduzida dispensa concessão.\nD) Certa: Combina os §§ 3º e 4º do art. 176.\nE) Errada: Quem anui é o poder concedente, e não o concessionário.",
       "fundamento": "CF, art. 176, §§ 3º e 4º\n\nO § 3º estabelece que a autorização de pesquisa será sempre por prazo determinado e que autorizações e concessões não podem ser cedidas ou transferidas, total ou parcialmente, sem prévia anuência do poder concedente. O § 4º afirma: “Não dependerá de autorização ou concessão o aproveitamento do potencial de energia renovável de capacidade reduzida”. Assim, pequenos aproveitamentos de energia renovável ficam livres desse título, embora sujeitos às normas aplicáveis.",
       "macete": "Prazo certo, cessão só com anuência, pequeno potencial livre.",
       "erroComum": "Exigir concessão do pequeno aproveitamento.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "repartição de competências entre os entes federativos"
     },
     "comentario": {
-      "resolucao": "B. Os Estados têm competência residual e podem legislar sobre matéria da União por delegação em lei complementar.\n\nAlternativa por alternativa:\nA) Errada: Errada: o interesse local é dos Municípios, e o nacional, da União.\nB) Certa: Correta: combina o art. 25, § 1º, com o art. 22, parágrafo único.\nC) Errada: Errada: o Distrito Federal acumula competências estaduais e municipais.\nD) Errada: Errada: o interesse regional é próprio dos Estados.\nE) Errada: Errada: a delegação exige lei complementar, e não lei ordinária.",
+      "resolucao": "B. Os Estados têm competência residual e podem legislar sobre matéria da União por delegação em lei complementar.\n\nAlternativa por alternativa:\nA) Errada: O interesse local é dos Municípios, e o nacional, da União.\nB) Certa: Combina o art. 25, § 1º, com o art. 22, parágrafo único.\nC) Errada: O Distrito Federal acumula competências estaduais e municipais.\nD) Errada: O interesse regional é próprio dos Estados.\nE) Errada: A delegação exige lei complementar, e não lei ordinária.",
       "fundamento": "CF, arts. 22, parágrafo único, e 25, § 1º\n\nPela predominância do interesse, a União cuida do que é nacional, os Estados do regional e os Municípios do local. O art. 25, § 1º, reserva aos Estados as competências que não lhes sejam vedadas. O parágrafo único do art. 22 permite que “Lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo” dessa lista privativa. O Distrito Federal soma as competências legislativas estaduais e municipais (art. 32, § 1º).",
       "macete": "Geral, regional, local; delegação só por lei complementar.",
       "erroComum": "Aceitar lei ordinária para delegar.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "a União não intervirá nos Estados"
     },
     "comentario": {
-      "resolucao": "A. Pôr termo a grave comprometimento da ordem pública autoriza a intervenção.\n\nAlternativa por alternativa:\nA) Certa: Correta: é a hipótese do art. 34, III.\nB) Errada: Errada: o texto exige que o comprometimento seja grave.\nC) Errada: Errada: a suspensão da dívida precisa superar dois anos consecutivos.\nD) Errada: Errada: a lei a cumprir é a federal, e não a estadual.\nE) Errada: Errada: a receita mínima é a de impostos estaduais, não a municipal.",
+      "resolucao": "A. Pôr termo a grave comprometimento da ordem pública autoriza a intervenção.\n\nAlternativa por alternativa:\nA) Certa: É a hipótese do art. 34, III.\nB) Errada: O texto exige que o comprometimento seja grave.\nC) Errada: A suspensão da dívida precisa superar dois anos consecutivos.\nD) Errada: A lei a cumprir é a federal, e não a estadual.\nE) Errada: A receita mínima é a de impostos estaduais, não a municipal.",
       "fundamento": "CF, art. 34, III\n\nO art. 34, III, permite intervir para “pôr termo a grave comprometimento da ordem pública”. O adjetivo é essencial: perturbações comuns são resolvidas pelos meios do próprio Estado. O inciso V, a, fala em dívida fundada suspensa por mais de dois anos; o VI, em lei federal; e o VII, e, na receita de impostos estaduais aplicada em ensino e saúde. A intervenção é exceção e o rol é taxativo.",
       "macete": "Ordem pública: só se for grave.",
       "erroComum": "Reduzir o prazo da dívida para um ano.",
@@ -229,8 +229,8 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "intervenção do Estado em seus Municípios"
     },
     "comentario": {
-      "resolucao": "B. Dívida fundada sem pagamento por dois anos autoriza o Estado a intervir no Município.\n\nAlternativa por alternativa:\nA) Errada: Errada: manter a integridade nacional é hipótese federal.\nB) Certa: Correta: é o que dispõe o art. 35, I.\nC) Errada: Errada: repelir invasão é hipótese de intervenção federal.\nD) Errada: Errada: garantir o livre exercício dos Poderes é hipótese federal.\nE) Errada: Errada: nos Municípios, a intervenção para executar decisão depende de representação.",
-      "fundamento": "CF, art. 35\n\nO art. 35, I, autoriza a intervenção estadual quando “deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada” a dívida fundada. Os demais casos são falta de prestação de contas, aplicação mínima em ensino e saúde e provimento, pelo Tribunal de Justiça, de representação para assegurar princípios da Constituição estadual ou executar lei, ordem ou decisão. As hipóteses do art. 34 são da União nos Estados.",
+      "resolucao": "B. Dívida fundada sem pagamento por dois anos autoriza o Estado a intervir no Município.\n\nAlternativa por alternativa:\nA) Errada: Manter a integridade nacional é hipótese federal.\nB) Certa: É o que dispõe o art. 35, I.\nC) Errada: Repelir invasão é hipótese de intervenção federal.\nD) Errada: Garantir o livre exercício dos Poderes é hipótese federal.\nE) Errada: Nos Municípios, a intervenção para executar decisão depende de representação.",
+      "fundamento": "CF, art. 35\n\nO art. 35, I, autoriza a intervenção estadual quando “deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada”. Os demais casos são falta de prestação de contas, aplicação mínima em ensino e saúde e provimento, pelo Tribunal de Justiça, de representação para assegurar princípios da Constituição estadual ou executar lei, ordem ou decisão. As hipóteses do art. 34 são da União nos Estados.",
       "macete": "Município: dívida, contas, mínimos, representação no TJ.",
       "erroComum": "Importar hipóteses da intervenção federal.",
       "comoBancaPensa": "Quase todas as opções são do art. 34."
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "requisitos específicos para a decretação da intervenção federal"
     },
     "comentario": {
-      "resolucao": "E. Para recusa à execução de lei federal, exige-se provimento do STF a representação do PGR.\n\nAlternativa por alternativa:\nA) Errada: Errada: a coação ao Judiciário é requisitada pelo STF, mas a redação mistura hipóteses.\nB) Errada: Errada: a competência é do STF, e não do STJ.\nC) Errada: Errada: o PGR representa ao STF, sem requisitar a intervenção.\nD) Errada: Errada: o TSE também pode requisitar quando a decisão é eleitoral.\nE) Certa: Correta: reproduz o art. 36, III. É a resposta.",
+      "resolucao": "E. Para recusa à execução de lei federal, exige-se provimento do STF a representação do PGR.\n\nAlternativa por alternativa:\nA) Errada: No caso de coação ao Legislativo ou ao Executivo exige-se solicitação do Poder coacto, e não requisição.\nB) Errada: A competência é do STF, e não do STJ.\nC) Errada: O PGR representa ao STF, sem requisitar a intervenção.\nD) Errada: O TSE também pode requisitar quando a decisão é eleitoral.\nE) Certa: Reproduz o art. 36, III. É a resposta.",
       "fundamento": "CF, art. 36, I, II e III\n\nO art. 36 exige: no livre exercício dos Poderes, solicitação do Legislativo ou Executivo coacto ou requisição do Supremo, se a coação recair sobre o Judiciário; na desobediência a decisão, requisição do STF, do STJ ou do TSE; e, na violação de princípios sensíveis ou na recusa de lei federal, “de provimento, pelo Supremo Tribunal Federal, de representação do Procurador-Geral da República”.",
       "macete": "Lei federal recusada: PGR no STF.",
       "erroComum": "Atribuir a representação ao STJ.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "assegurar a observância de determinados princípios"
     },
     "comentario": {
-      "resolucao": "C. Prestação de contas da administração direta e indireta é princípio sensível.\n\nAlternativa por alternativa:\nA) Errada: Errada: repelir invasão é hipótese do inciso II.\nB) Errada: Errada: garantir os Poderes é hipótese do inciso IV.\nC) Certa: Correta: está no art. 34, VII, d. É a resposta.\nD) Errada: Errada: reorganizar finanças é hipótese do inciso V.\nE) Errada: Errada: executar lei e decisão é hipótese do inciso VI.",
+      "resolucao": "C. Prestação de contas da administração direta e indireta é princípio sensível.\n\nAlternativa por alternativa:\nA) Errada: Repelir invasão é hipótese do inciso II.\nB) Errada: Garantir os Poderes é hipótese do inciso IV.\nC) Certa: Está no art. 34, VII, d. É a resposta.\nD) Errada: Reorganizar finanças é hipótese do inciso V.\nE) Errada: Executar lei e decisão é hipótese do inciso VI.",
       "fundamento": "CF, art. 34, VII\n\nO art. 34, VII, lista os princípios sensíveis: forma republicana, sistema representativo e regime democrático; direitos da pessoa humana; autonomia municipal; “prestação de contas da administração pública, direta e indireta”; e aplicação mínima em ensino e saúde. A violação leva à representação do Procurador-Geral ao Supremo. As outras situações estão em incisos diferentes.",
       "macete": "Inciso VII: republicano, direitos, município, contas, mínimos.",
       "erroComum": "Contar qualquer hipótese como princípio sensível.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "regime constitucional do decreto de intervenção"
     },
     "comentario": {
-      "resolucao": "D. Sem Congresso ou Assembleia em funcionamento, há convocação extraordinária no prazo de 24 horas.\n\nAlternativa por alternativa:\nA) Errada: Errada: o prazo para apreciação é de vinte e quatro horas.\nB) Errada: Errada: o inciso IV não está entre os que dispensam apreciação.\nC) Errada: Errada: as autoridades voltam aos cargos, salvo impedimento legal.\nD) Certa: Correta: é o que prevê o art. 36, § 2º.\nE) Errada: Errada: o decreto deve especificar amplitude, prazo e condições.",
+      "resolucao": "D. Sem Congresso ou Assembleia em funcionamento, há convocação extraordinária no prazo de 24 horas.\n\nAlternativa por alternativa:\nA) Errada: O prazo para apreciação é de vinte e quatro horas.\nB) Errada: O inciso IV não está entre os que dispensam apreciação.\nC) Errada: As autoridades voltam aos cargos, salvo impedimento legal.\nD) Certa: É o que prevê o art. 36, § 2º.\nE) Errada: O decreto deve especificar amplitude, prazo e condições.",
       "fundamento": "CF, art. 36, §§ 1º a 4º\n\nO decreto especifica amplitude, prazo, condições de execução e, se couber, o interventor, e é submetido ao Congresso ou à Assembleia em vinte e quatro horas (§ 1º); se não estiver funcionando, há convocação extraordinária no mesmo prazo (§ 2º). Nos casos dos incisos VI e VII, pode-se dispensar a apreciação e apenas suspender o ato (§ 3º). Cessados os motivos, as autoridades retornam (§ 4º).",
       "macete": "24 horas para apreciar e convocar.",
       "erroComum": "Dobrar o prazo para 48 horas.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "aquisição da estabilidade"
     },
     "comentario": {
-      "resolucao": "B. Três anos, concurso para cargo efetivo e avaliação especial de desempenho.\n\nAlternativa por alternativa:\nA) Errada: Errada: o prazo constitucional é de três anos.\nB) Certa: Correta: reúne os requisitos do art. 41 e do § 4º.\nC) Errada: Errada: a avaliação especial é obrigatória.\nD) Errada: Errada: conveniência e oportunidade não autorizam a perda do cargo.\nE) Errada: Errada: a perda por processo exige ampla defesa.",
+      "resolucao": "B. Três anos, concurso para cargo efetivo e avaliação especial de desempenho.\n\nAlternativa por alternativa:\nA) Errada: O prazo constitucional é de três anos.\nB) Certa: Reúne os requisitos do art. 41 e do § 4º.\nC) Errada: A avaliação especial é obrigatória.\nD) Errada: Conveniência e oportunidade não autorizam a perda do cargo.\nE) Errada: A perda por processo exige ampla defesa.",
       "fundamento": "CF, art. 41, § 1º e § 4º\n\nSão estáveis, após três anos de efetivo exercício, os nomeados para cargo efetivo em virtude de concurso, e a avaliação especial de desempenho por comissão é condição de aquisição. O estável só perde o cargo por sentença transitada em julgado, processo administrativo com ampla defesa ou avaliação periódica com ampla defesa, além da hipótese de excesso de despesa do art. 169.",
       "macete": "Três anos e avaliação; defesa sempre.",
       "erroComum": "Aceitar perda do cargo por conveniência.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "regime próprio de previdência social"
     },
     "comentario": {
-      "resolucao": "D. Lei complementar do ente pode fixar idade e tempo diferenciados para policiais.\n\nAlternativa por alternativa:\nA) Errada: Errada: o regime é contributivo e solidário, com contribuição do servidor.\nB) Errada: Errada: a compulsória não é aos sessenta e cinco anos.\nC) Errada: Errada: a compulsória tem proventos proporcionais, e não integrais.\nD) Certa: Correta: é o que prevê o art. 40, § 4º-B.\nE) Errada: Errada: a Constituição exige lei complementar, e não ordinária.",
+      "resolucao": "D. Lei complementar do ente pode fixar idade e tempo diferenciados para policiais.\n\nAlternativa por alternativa:\nA) Errada: O regime é contributivo e solidário, com contribuição do servidor.\nB) Errada: A compulsória não é aos sessenta e cinco anos.\nC) Errada: A compulsória tem proventos proporcionais, e não integrais.\nD) Certa: É o que prevê o art. 40, § 4º-B.\nE) Errada: A Constituição exige lei complementar, e não ordinária.",
       "fundamento": "CF, art. 40, § 4º-B\n\nO § 4º-B do art. 40 permite que lei complementar do respectivo ente estabeleça idade e tempo de contribuição diferenciados para agente penitenciário, agente socioeducativo e policiais dos órgãos ali indicados, entre eles o policial civil. O regime é contributivo e solidário, e a aposentadoria compulsória, aos 70 ou 75 anos na forma de lei complementar, gera proventos proporcionais ao tempo de contribuição.",
       "macete": "Policial: regra própria por lei complementar.",
       "erroComum": "Achar que a compulsória é integral.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "palavraCritica": "são militares dos Estados"
     },
     "comentario": {
-      "resolucao": "B. São militares estaduais os policiais militares e os bombeiros militares, com hierarquia e disciplina.\n\nAlternativa por alternativa:\nA) Errada: Errada: a Polícia Civil não é instituição militar.\nB) Certa: Correta: reproduz o art. 42. É a resposta.\nC) Errada: Errada: os princípios são hierarquia e disciplina, e não isonomia.\nD) Errada: Errada: as guardas municipais não são militares.\nE) Errada: Errada: a polícia penal não integra as forças militares.",
+      "resolucao": "B. São militares estaduais os policiais militares e os bombeiros militares, com hierarquia e disciplina.\n\nAlternativa por alternativa:\nA) Errada: A Polícia Civil não é instituição militar.\nB) Certa: Reproduz o art. 42. É a resposta.\nC) Errada: Os princípios são hierarquia e disciplina, e não isonomia.\nD) Errada: As guardas municipais não são militares.\nE) Errada: A polícia penal não integra as forças militares.",
       "fundamento": "CF, art. 42\n\nO art. 42 dispõe: “Os membros das Polícias Militares e Corpos de Bombeiros Militares, instituições organizadas com base na hierarquia e disciplina, são militares dos Estados, do Distrito Federal e dos Territórios”. Apenas polícia militar e corpo de bombeiros militar recebem essa condição. Polícia civil, polícia penal e guardas municipais têm natureza civil, ainda que exerçam funções de segurança. A consequência prática é a aplicação das regras próprias dos militares, como a vedação de greve e de sindicalização.",
       "macete": "PM e bombeiro militar.",
       "erroComum": "Somar polícia penal e guarda.",

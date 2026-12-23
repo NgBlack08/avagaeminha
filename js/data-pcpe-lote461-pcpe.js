@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "palavraCritica": "critérios pelos quais as propostas serão julgadas"
     },
     "comentario": {
-      "resolucao": "D. Seis critérios, sendo o maior lance próprio do leilão.\n\nAlternativa por alternativa:\nA) Errada: Errada: melhor técnica ou conteúdo artístico é admitido.\nB) Errada: Errada: faltam conteúdo artístico e retorno econômico.\nC) Errada: Errada: o maior lance é do leilão, e não de qualquer modalidade.\nD) Certa: Correta: reproduz o art. 33. É a resposta.\nE) Errada: Errada: não se criam critérios por regulamento.",
+      "resolucao": "D. Seis critérios, sendo o maior lance próprio do leilão.\n\nAlternativa por alternativa:\nA) Errada: Melhor técnica ou conteúdo artístico é admitido.\nB) Errada: Faltam conteúdo artístico e retorno econômico.\nC) Errada: O maior lance é do leilão, e não de qualquer modalidade.\nD) Certa: Reproduz o art. 33. É a resposta.\nE) Errada: Não se criam critérios por regulamento.",
       "fundamento": "Lei 14.133/2021, art. 33\n\nO art. 33 arrola menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance, no caso de leilão, e maior retorno econômico. É um rol fechado: o regulamento não cria critérios novos. O maior lance serve à alienação de bens, e o maior retorno econômico se aplica aos contratos de eficiência, enquanto a melhor técnica pode julgar concursos e serviços especializados.  O edital deve indicar qual critério será usado, de acordo com o objeto.",
       "macete": "Maior lance é do leilão.",
       "erroComum": "Admitir lance em qualquer modalidade.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "palavraCritica": "contratação direta comporta duas categorias distintas"
     },
     "comentario": {
-      "resolucao": "D. Artista consagrado é inexigibilidade por inviabilidade de competição.\n\nAlternativa por alternativa:\nA) Errada: Errada: a preferência por marca é vedada.\nB) Errada: Errada: emergência é caso de dispensa.\nC) Errada: Errada: publicidade é vedada como inexigibilidade.\nD) Certa: Correta: reproduz o art. 74, II. É a resposta.\nE) Errada: Errada: valores baixos geram dispensa.",
+      "resolucao": "D. Artista consagrado é inexigibilidade por inviabilidade de competição.\n\nAlternativa por alternativa:\nA) Errada: A preferência por marca é vedada.\nB) Errada: Emergência é caso de dispensa.\nC) Errada: Publicidade é vedada como inexigibilidade.\nD) Certa: Reproduz o art. 74, II. É a resposta.\nE) Errada: Valores baixos geram dispensa.",
       "fundamento": "Lei 14.133/2021, arts. 74 e 75\n\nO art. 74 prevê inexigibilidade quando a competição é inviável, incluindo o fornecedor exclusivo, vedada a preferência por marca, os serviços técnicos especializados com notória especialização, exceto publicidade, e o artista consagrado. Emergência, calamidade e contratações de pequeno valor são hipóteses de dispensa do art. 75, em que a competição seria possível, mas a lei permite não licitar.  A banca costuma inverter as hipóteses de inexigibilidade e de dispensa nas alternativas.",
       "macete": "Inexigível: inviabilidade.",
       "erroComum": "Confundir emergência com inexigibilidade.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "palavraCritica": "Diante de situação emergencial"
     },
     "comentario": {
-      "resolucao": "E. Emergência: parcelas em até um ano, sem prorrogação nem recontratação.\n\nAlternativa por alternativa:\nA) Errada: Errada: só os bens ligados à emergência.\nB) Errada: Errada: a prorrogação é vedada. Por isso, não serve.\nC) Errada: Errada: os valores de mercado devem ser observados.\nD) Errada: Errada: apura-se a responsabilidade de quem deu causa.\nE) Certa: Correta: descreve o art. 75, VIII. É a resposta.",
+      "resolucao": "E. Emergência: parcelas em até um ano, sem prorrogação nem recontratação.\n\nAlternativa por alternativa:\nA) Errada: Só os bens ligados à emergência.\nB) Errada: A prorrogação é vedada. Por isso, não serve.\nC) Errada: Os valores de mercado devem ser observados.\nD) Errada: Apura-se a responsabilidade de quem deu causa.\nE) Certa: Descreve o art. 75, VIII. É a resposta.",
       "fundamento": "Lei 14.133/2021, art. 75, VIII e § 6º\n\nA dispensa por emergência vale somente para os bens necessários ao atendimento da situação e para as parcelas de obras e serviços concluíveis em até um ano da ocorrência, vedadas a prorrogação e a recontratação da empresa já contratada com base nesse inciso. Os preços devem ser compatíveis com o mercado, e a contratação não impede a apuração da responsabilidade dos agentes que deram causa à situação emergencial.  A dispensa por emergência exige ainda justificativa dos preços e da escolha do contratado.",
       "macete": "Um ano, sem prorrogar.",
       "erroComum": "Admitir prorrogação justificada.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "palavraCritica": "assinale a alternativa INCORRETA"
     },
     "comentario": {
-      "resolucao": "A. É incorreto admitir empresário com representação restrita a evento ou local.\n\nAlternativa por alternativa:\nA) Certa: Correta: contraria a lei, por admitir representação restrita.\nB) Errada: Errada: a afirmativa sobre solidariedade é verdadeira.\nC) Errada: Errada: a afirmativa sobre publicidade é verdadeira.\nD) Errada: Errada: a afirmativa sobre imóvel é verdadeira.\nE) Errada: Errada: a vedação de subcontratação é verdadeira.",
+      "resolucao": "A. É incorreto admitir empresário com representação restrita a evento ou local.\n\nAlternativa por alternativa:\nA) Certa: Contraria a lei, por admitir representação restrita.\nB) Errada: A afirmativa sobre solidariedade é verdadeira.\nC) Errada: A afirmativa sobre publicidade é verdadeira.\nD) Errada: A afirmativa sobre imóvel é verdadeira.\nE) Errada: A vedação de subcontratação é verdadeira.",
       "fundamento": "Lei 14.133/2021, arts. 73 e 74\n\nA questão pede a afirmativa falsa. O art. 74, § 2º, considera empresário exclusivo quem tenha representação permanente e contínua no país ou em estado específico, afastada a inexigibilidade por empresário com representação restrita a evento ou local. As demais refletem a lei: solidariedade por dolo, fraude ou erro grosseiro, vedação da inexigibilidade para publicidade, imóvel necessário com certificação de falta de imóvel público e proibição de subcontratar.  Observe que o gabarito marca a alternativa que contraria a lei, e não a certa.",
       "macete": "Exclusividade permanente, não por evento.",
       "erroComum": "Marcar a INCORRETA sem ler o fim.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "palavraCritica": "sequência das fases do processo licitatório"
     },
     "comentario": {
-      "resolucao": "E. Na ordem regular, a habilitação vem depois do julgamento e há recurso antes de homologar.\n\nAlternativa por alternativa:\nA) Errada: Errada: a habilitação vem depois do julgamento.\nB) Errada: Errada: a forma eletrônica é preferencial.\nC) Errada: Errada: a recursal vem antes da homologação.\nD) Errada: Errada: a inversão exige ato motivado e previsão no edital.\nE) Certa: Correta: reproduz a sequência do art. 17.",
+      "resolucao": "E. Na ordem regular, a habilitação vem depois do julgamento e há recurso antes de homologar.\n\nAlternativa por alternativa:\nA) Errada: A habilitação vem depois do julgamento.\nB) Errada: A forma eletrônica é preferencial.\nC) Errada: A recursal vem antes da homologação.\nD) Errada: A inversão exige ato motivado e previsão no edital.\nE) Certa: Reproduz a sequência do art. 17.",
       "fundamento": "Lei 14.133/2021, art. 17\n\nAs fases seguem a sequência: preparatória, divulgação do edital, apresentação de propostas e lances, julgamento, habilitação, recursal e homologação. A habilitação pode anteceder as propostas e o julgamento, em caráter excepcional, mediante ato motivado com explicitação dos benefícios e previsão no edital. As licitações devem ser feitas preferencialmente na forma eletrônica, admitida a presencial se motivada.  O recurso é único, apresentado após a habilitação, conforme a regra geral da lei.",
       "macete": "Julga, habilita, recorre, homologa.",
       "erroComum": "Manter a habilitação antes.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "palavraCritica": "obras de grande vulto"
     },
     "comentario": {
-      "resolucao": "E. Grande vulto: seguro-garantia de até 30%.\n\nAlternativa por alternativa:\nA) Errada: Errada: o limite para grande vulto é maior.\nB) Errada: Errada: não se limita a caução ou fiança.\nC) Errada: Errada: não é título de capitalização.\nD) Errada: Errada: o percentual não é vinte. Por isso, não serve.\nE) Certa: Correta: até 30% por seguro-garantia.",
+      "resolucao": "E. Grande vulto: seguro-garantia de até 30%.\n\nAlternativa por alternativa:\nA) Errada: O limite para grande vulto é maior.\nB) Errada: Não se limita a caução ou fiança.\nC) Errada: Não é título de capitalização.\nD) Errada: O percentual não é vinte. Por isso, não serve.\nE) Certa: Até 30% por seguro-garantia.",
       "fundamento": "Lei 14.133/2021, art. 99\n\nNas obras e serviços de engenharia de grande vulto, pode ser exigido seguro-garantia com cláusula de retomada, em percentual de até 30% do valor inicial do contrato. Em regra geral, a garantia é de até 5%, podendo ir a 10% quando justificada pela complexidade e riscos. A cláusula de retomada permite que a seguradora assuma a execução da obra ou indique quem a conclua, em caso de inadimplemento do contratado.  A escolha do seguro-garantia é facultada ao edital para o grande vulto.",
       "macete": "Grande vulto: até 30% em seguro.",
       "erroComum": "Lembrar apenas 5% ou 10%.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "palavraCritica": "traço característico dos contratos administrativos"
     },
     "comentario": {
-      "resolucao": "D. O contratado aceita até 25% de acréscimo ou supressão, e 50% em reforma nos acréscimos.\n\nAlternativa por alternativa:\nA) Errada: Errada: o reequilíbrio se faz por acordo.\nB) Errada: Errada: os limites estão trocados. Por isso, não serve.\nC) Errada: Errada: a alteração do projeto é unilateral.\nD) Certa: Correta: reproduz o art. 125. É a resposta.\nE) Errada: Errada: a alteração exige justificativa.",
+      "resolucao": "D. O contratado aceita até 25% de acréscimo ou supressão, e 50% em reforma nos acréscimos.\n\nAlternativa por alternativa:\nA) Errada: O reequilíbrio se faz por acordo.\nB) Errada: Os limites estão trocados. Por isso, não serve.\nC) Errada: A alteração do projeto é unilateral.\nD) Certa: Reproduz o art. 125. É a resposta.\nE) Errada: A alteração exige justificativa.",
       "fundamento": "Lei 14.133/2021, arts. 124 a 126\n\nOs contratos podem ser alterados unilateralmente para modificar o projeto ou as especificações, ou para acrescer ou diminuir o objeto, e por acordo nos demais casos, como o reequilíbrio por força maior ou fato do príncipe, sempre com as devidas justificativas. Nas alterações unilaterais, o contratado aceita acréscimos ou supressões de até 25%, e, em reforma de edifício ou equipamento, acréscimos de até 50%.  A alteração unilateral não pode transfigurar o objeto contratado.",
       "macete": "25% geral; 50% acréscimo em reforma.",
       "erroComum": "Trocar os percentuais.",
@@ -307,8 +307,8 @@ const QUESTOES_PCPE_LOTE461 = [
       "palavraCritica": "diferenciam os institutos do reajuste e da repactuação"
     },
     "comentario": {
-      "resolucao": "C. A repactuação é própria de serviços contínuos com mão de obra.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se liga à matriz de riscos.\nB) Errada: Errada: exige demonstração analítica dos custos.\nC) Certa: Correta: é a forma usada em serviços contínuos com mão de obra.\nD) Errada: Errada: não vale para qualquer contrato.\nE) Errada: Errada: não é cláusula de direito privado.",
-      "fundamento": "Lei 14.133/2021, art. 6º, LVIII e LIX\n\nO reajuste aplica índice de correção definido no contrato. A repactuação é a forma de manter o equilíbrio em serviços contínuos com dedicação exclusiva de mão de obra ou com predominância dela, por meio da análise analítica da variação dos custos, vinculada à apresentação da proposta e ao acordo, convenção ou dissídio coletivo. A alternativa correta cita apenas a dedicação exclusiva, omitindo a predominância.  Na repactuação, o prazo mínimo é de um ano, contado da proposta ou do instrumento coletivo.",
+      "resolucao": "C. A repactuação é própria de serviços contínuos com mão de obra.\n\nAlternativa por alternativa:\nA) Errada: Não se liga à matriz de riscos.\nB) Errada: Exige demonstração analítica dos custos.\nC) Certa: É a forma usada em serviços contínuos com mão de obra.\nD) Errada: Não vale para qualquer contrato.\nE) Errada: Não é cláusula de direito privado.",
+      "fundamento": "Lei 14.133/2021, art. 6º, LVIII e LIX\n\nO reajuste aplica índice de correção definido no contrato. A repactuação é a forma de manter o equilíbrio em serviços contínuos com dedicação exclusiva de mão de obra ou com predominância dela, por meio da análise analítica da variação dos custos, vinculada à apresentação da proposta e ao acordo, convenção ou dissídio coletivo. A alternativa correta cita apenas a dedicação exclusiva, omitindo a predominância.  Na repactuação, o prazo mínimo é de um ano, contado da proposta ou do instrumento coletivo. Atenção: a expressão “exclusivamente” ignora que a lei fala também em predominância de mão de obra (art. 6º).",
       "macete": "Repactuação: custos da mão de obra.",
       "erroComum": "Aplicar índice automático à repactuação.",
       "comoBancaPensa": "Cobra o critério de distinção."
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "palavraCritica": "motivos que autorizam a extinção do contrato"
     },
     "comentario": {
-      "resolucao": "D. Caso fortuito ou força maior comprovados autorizam a extinção, com contraditório.\n\nAlternativa por alternativa:\nA) Errada: Errada: exige motivação formal. Por isso, não serve.\nB) Errada: Errada: o atraso tem de superar dois meses.\nC) Errada: Errada: a suspensão precisa superar três meses.\nD) Certa: Correta: reproduz o art. 137. É a resposta.\nE) Errada: Errada: a reserva de cargos é motivo.",
+      "resolucao": "D. Caso fortuito ou força maior comprovados autorizam a extinção, com contraditório.\n\nAlternativa por alternativa:\nA) Errada: Exige motivação formal. Por isso, não serve.\nB) Errada: O atraso tem de superar dois meses.\nC) Errada: A suspensão precisa superar três meses.\nD) Certa: Reproduz o art. 137. É a resposta.\nE) Errada: A reserva de cargos é motivo.",
       "fundamento": "Lei 14.133/2021, art. 137\n\nOs motivos de extinção são formalmente motivados, assegurados o contraditório e a ampla defesa. Entre eles estão o descumprimento de cotas, a falta de cumprimento de normas e o caso fortuito ou força maior que impeçam a execução. O contratado tem direito à extinção em caso de suspensão superior a três meses ou de atraso de pagamento superior a dois meses, contados da emissão da nota fiscal.  A extinção pode ser unilateral, consensual, ou decidida por arbitragem ou Judiciário.",
       "macete": "Atraso: dois meses; suspensão: três.",
       "erroComum": "Encurtar os prazos.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "palavraCritica": "infrações administrativas imputáveis ao licitante"
     },
     "comentario": {
-      "resolucao": "C. A inidoneidade vale para todos os entes, de três a seis anos.\n\nAlternativa por alternativa:\nA) Errada: Errada: a suspensão temporária não existe mais.\nB) Errada: Errada: o impedimento é restrito ao ente sancionador.\nC) Certa: Correta: reproduz o art. 156, § 5º.\nD) Errada: Errada: a multa pode ser cumulada. Por isso, não serve.\nE) Errada: Errada: a sanção não exclui a reparação do dano.",
+      "resolucao": "C. A inidoneidade vale para todos os entes, de três a seis anos.\n\nAlternativa por alternativa:\nA) Errada: A suspensão temporária não existe mais.\nB) Errada: O impedimento é restrito ao ente sancionador.\nC) Certa: Reproduz o art. 156, § 5º.\nD) Errada: A multa pode ser cumulada. Por isso, não serve.\nE) Errada: A sanção não exclui a reparação do dano.",
       "fundamento": "Lei 14.133/2021, art. 156\n\nAs sanções são advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade. O impedimento atinge a administração direta e indireta do ente que aplicou a sanção, por até três anos. A inidoneidade alcança todos os entes federativos, por no mínimo três e no máximo seis anos. A multa varia de 0,5% a 30% e pode ser cumulada, e nenhuma sanção afasta a obrigação de reparar o dano.  A multa também pode ser descontada da garantia ou dos pagamentos devidos.",
       "macete": "Inidoneidade: todos os entes, 3 a 6 anos.",
       "erroComum": "Estender o impedimento a todos.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "palavraCritica": "princípios aplicáveis aos serviços públicos"
     },
     "comentario": {
-      "resolucao": "B. Atualidade é modernidade de técnicas, equipamentos e expansão do serviço.\n\nAlternativa por alternativa:\nA) Errada: Errada: a interrupção é admitida em emergência e inadimplência.\nB) Certa: Correta: reproduz a definição legal.\nC) Errada: Errada: a generalidade exige atender a todos.\nD) Errada: Errada: admite-se tratamento diferenciado.\nE) Errada: Errada: receitas alternativas são permitidas.",
+      "resolucao": "B. Atualidade é modernidade de técnicas, equipamentos e expansão do serviço.\n\nAlternativa por alternativa:\nA) Errada: A interrupção é admitida em emergência e inadimplência.\nB) Certa: Reproduz a definição legal.\nC) Errada: A generalidade exige atender a todos.\nD) Errada: Admite-se tratamento diferenciado.\nE) Errada: Receitas alternativas são permitidas.",
       "fundamento": "Lei 8.987/1995, arts. 6º e 11\n\nA atualidade compreende a modernidade das técnicas, do equipamento e das instalações, sua conservação e a melhoria e expansão do serviço. A continuidade admite interrupção em emergência ou, após aviso, por razões técnicas ou inadimplemento, a generalidade busca atender o maior número de usuários, a isonomia permite tratamentos diferenciados justificados e o edital pode prever receitas alternativas para favorecer a modicidade tarifária.  O princípio se soma à regularidade, à eficiência e à segurança do serviço.",
       "macete": "Atualidade: modernizar e expandir.",
       "erroComum": "Tratar continuidade como absoluta.",

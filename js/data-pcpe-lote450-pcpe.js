@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "Lei n.º 12.527/2011"
     },
     "comentario": {
-      "resolucao": "A. I e II: dano culposo não é improbidade e dados anonimizados podem servir à pesquisa.\n\nAlternativa por alternativa:\nA) Certa: Correta: os dois itens conferem com a lei reformada e com a LGPD.\nB) Errada: Errada: o IV conta o prazo do pedido, e não da produção.\nC) Errada: Errada: o III exclui quem teve vínculo com o poder público.\nD) Errada: Errada: III e IV são falsos. Por isso, não serve.\nE) Errada: Errada: nem todos estão certos. Por isso, não serve.",
+      "resolucao": "A. I e II: dano culposo não é improbidade e dados anonimizados podem servir à pesquisa.\n\nAlternativa por alternativa:\nA) Certa: Os dois itens conferem com a lei reformada e com a LGPD.\nB) Errada: O IV conta o prazo do pedido, e não da produção.\nC) Errada: O III exclui quem teve vínculo com o poder público.\nD) Errada: III e IV são falsos. Por isso, não serve.\nE) Errada: Nem todos estão certos. Por isso, não serve.",
       "fundamento": "Leis 8.429, 12.527 e 13.709\n\nA improbidade exige dolo, logo o dano culposo não a configura. A LGPD permite o tratamento de dados para estudos por órgão de pesquisa, garantida sempre que possível a anonimização. A LAI alcança também informações produzidas ou custodiadas por pessoa física ou entidade privada decorrente de vínculo com órgão público, mesmo cessado, e o prazo de restrição é contado da data de produção, não do pedido de acesso.  A questão exige, portanto, leitura atenta de três diplomas diferentes.",
       "macete": "Prazo do sigilo conta da produção.",
       "erroComum": "Contar o prazo a partir do pedido.",
@@ -73,8 +73,8 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "Três agentes públicos do estado do Acre"
     },
     "comentario": {
-      "resolucao": "B. Perda do cargo alcança enriquecimento ilícito e dano ao erário, e não a violação de princípios.\n\nAlternativa por alternativa:\nA) Errada: Errada: a lei não prevê perda do cargo no art. 11.\nB) Certa: Correta: apenas as duas primeiras espécies têm essa sanção.\nC) Errada: Errada: o dano ao erário também permite a perda.\nD) Errada: Errada: a violação de princípios não a comporta.\nE) Errada: Errada: o enriquecimento ilícito também a comporta.",
-      "fundamento": "Lei 8.429/1992, art. 12\n\nDepois da Lei 14.230/2021, o art. 12, III, que sanciona a violação de princípios, prevê apenas multa civil e proibição de contratar com o poder público ou receber benefícios. A perda da função pública e a suspensão dos direitos políticos ficaram reservadas aos incisos I e II, relativos ao enriquecimento ilícito e ao prejuízo ao erário. Por isso, a penalidade atinge as condutas de Frederico e Rafael.  A conduta de Antônio, que só atentou contra princípios, fica fora dessa sanção, ainda que grave.",
+      "resolucao": "B. Perda do cargo alcança enriquecimento ilícito e dano ao erário, e não a violação de princípios.\n\nAlternativa por alternativa:\nA) Errada: A lei não prevê perda do cargo no art. 11.\nB) Certa: Apenas as duas primeiras espécies têm essa sanção.\nC) Errada: O dano ao erário também permite a perda.\nD) Errada: A violação de princípios não a comporta.\nE) Errada: O enriquecimento ilícito também a comporta.",
+      "fundamento": "Lei 8.429/1992, art. 12\n\nDepois da Lei 14.230/2021, o art. 12, III, que sanciona a violação de princípios, prevê apenas multa civil e proibição de contratar com o poder público ou receber benefícios. A perda da função pública e a suspensão dos direitos políticos ficaram reservadas aos incisos I e II, relativos ao enriquecimento ilícito e ao prejuízo ao erário. Por isso, a penalidade atinge as condutas de Frederico e Rafael.  A conduta de Josias, que só atentou contra princípios, fica fora dessa sanção, ainda que grave.",
       "macete": "Princípios: multa e proibição de contratar.",
       "erroComum": "Aplicar a perda do cargo às três espécies.",
       "comoBancaPensa": "Sanções por espécie de ato."
@@ -111,7 +111,7 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "que atente contra os princípios da administração pública"
     },
     "comentario": {
-      "resolucao": "C. Para o ato contra princípios, cabe a proibição de contratar com o poder público.\n\nAlternativa por alternativa:\nA) Errada: Errada: a perda da função não está no art. 12, III.\nB) Errada: Errada: a suspensão de direitos políticos foi retirada dessa espécie.\nC) Certa: Correta: é uma das sanções previstas, ao lado da multa civil.\nD) Errada: Errada: advertência não é sanção de improbidade.",
+      "resolucao": "C. Para o ato contra princípios, cabe a proibição de contratar com o poder público.\n\nAlternativa por alternativa:\nA) Errada: A perda da função não está no art. 12, III.\nB) Errada: A suspensão de direitos políticos foi retirada dessa espécie.\nC) Certa: É uma das sanções previstas, ao lado da multa civil.\nD) Errada: Advertência não é sanção de improbidade.",
       "fundamento": "Lei 8.429/1992, art. 12, III\n\nNa redação da Lei 14.230/2021, o art. 12, III, prevê para o ato que atenta contra os princípios o pagamento de multa civil de até vinte e quatro vezes o valor da remuneração e a proibição de contratar com o poder público ou de receber benefícios fiscais ou creditícios por até quatro anos. A perda da função e a suspensão dos direitos políticos não constam mais desse inciso, e a advertência é sanção disciplinar.  Também não há, nesse inciso, previsão de indisponibilidade como sanção.",
       "macete": "Princípios: multa e não contratar.",
       "erroComum": "Repetir o regime anterior à reforma.",
@@ -150,7 +150,7 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "a condenação por ato de improbidade administrativa pode resultar em"
     },
     "comentario": {
-      "resolucao": "C. III e IV: indisponibilidade e ressarcimento; os termos de I e II estão trocados.\n\nAlternativa por alternativa:\nA) Errada: Errada: I e II trocam os nomes das sanções.\nB) Errada: Errada: o I não existe na lei. Por isso, não serve.\nC) Certa: Correta: medidas sobre o patrimônio e reparação são admitidas.\nD) Errada: Errada: I e II não procedem. Por isso, não serve.\nE) Errada: Errada: II não procede. Por isso, não serve.",
+      "resolucao": "C. III e IV: indisponibilidade e ressarcimento; os termos de I e II estão trocados.\n\nAlternativa por alternativa:\nA) Errada: I e II trocam os nomes das sanções.\nB) Errada: O I não existe na lei. Por isso, não serve.\nC) Certa: Medidas sobre o patrimônio e reparação são admitidas.\nD) Errada: I e II não procedem. Por isso, não serve.\nE) Errada: II não procede. Por isso, não serve.",
       "fundamento": "CF, art. 37, § 4º\n\nA Constituição diz que os atos de improbidade importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível. Os itens I e II invertem os verbos, falando em perda dos direitos políticos e suspensão da função, o que é incorreto. Assim, só III e IV procedem.  Note ainda que a suspensão e a perda dependem de trânsito em julgado da sentença condenatória.",
       "macete": "Suspende direitos, perde função.",
       "erroComum": "Não notar a troca dos verbos.",
@@ -189,7 +189,7 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "a sentença judicial por ato de improbidade administrativa deverá considerar"
     },
     "comentario": {
-      "resolucao": "E. A sentença considera proporcionalidade e razoabilidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: impessoalidade não é o par previsto.\nB) Errada: Errada: legalidade não integra o par citado.\nC) Errada: Errada: eficiência não consta. Por isso, não serve.\nD) Errada: Errada: eficiência não consta. Por isso, não serve.\nE) Certa: Correta: são os princípios mencionados no dispositivo.",
+      "resolucao": "E. A sentença considera proporcionalidade e razoabilidade.\n\nAlternativa por alternativa:\nA) Errada: Impessoalidade não é o par previsto.\nB) Errada: Legalidade não integra o par citado.\nC) Errada: Eficiência não consta. Por isso, não serve.\nD) Errada: Eficiência não consta. Por isso, não serve.\nE) Certa: São os princípios mencionados no dispositivo.",
       "fundamento": "Lei 8.429/1992, art. 17-C\n\nO art. 17-C, IV, a, incluído pela Lei 14.230/2021, determina que a sentença considere, para a aplicação das sanções de forma isolada ou cumulativa, os princípios da proporcionalidade e da razoabilidade, além de outros parâmetros, como a natureza, a gravidade e o impacto da infração. O comando obriga o juiz a fundamentar a dosagem, evitando sanções desproporcionais à conduta apurada.  O dispositivo reforça o dever de fundamentação analítica imposto ao magistrado pela reforma da lei.",
       "macete": "Dosar: proporcionalidade e razoabilidade.",
       "erroComum": "Escolher princípios do art. 37 por hábito.",
@@ -228,7 +228,7 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "princípios a serem seguidos nos processos licitatórios"
     },
     "comentario": {
-      "resolucao": "C. II e IV: publicidade dá acesso e celeridade evita rigorismos.\n\nAlternativa por alternativa:\nA) Errada: Errada: I descreve julgamento objetivo, e III descreve moralidade.\nB) Errada: Errada: I é falso. Por isso, não serve.\nC) Certa: Correta: os dois definem corretamente os princípios.\nD) Errada: Errada: I e III estão trocados. Por isso, não serve.\nE) Errada: Errada: III é falso. Por isso, não serve.",
+      "resolucao": "C. II e IV: publicidade dá acesso e celeridade evita rigorismos.\n\nAlternativa por alternativa:\nA) Errada: I descreve julgamento objetivo, e III descreve moralidade.\nB) Errada: I é falso. Por isso, não serve.\nC) Certa: Os dois definem corretamente os princípios.\nD) Errada: I e III estão trocados. Por isso, não serve.\nE) Errada: III é falso. Por isso, não serve.",
       "fundamento": "Lei 14.133/2021, art. 5º\n\nO art. 5º arrola, entre outros, legalidade, publicidade, moralidade, igualdade, julgamento objetivo e celeridade. O julgamento objetivo, e não a isonomia, exige critérios previamente fixados sem subjetivismo. A compatibilidade com a moral e a boa administração é a descrição da moralidade, e não da legalidade. A publicidade permite o acesso e o controle, e a celeridade afasta formalismos desnecessários.  Os princípios do art. 5º são aplicados em conjunto, sem hierarquia rígida entre si, e guiam o intérprete.",
       "macete": "Cada definição tem seu princípio.",
       "erroComum": "Aceitar definição trocada por parecer correta.",
@@ -267,7 +267,7 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "fundamentos constitucionais da licitação"
     },
     "comentario": {
-      "resolucao": "D. Licitar é a regra para os contratos da administração.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há hierarquia entre os princípios administrativos.\nB) Errada: Errada: o tratamento favorecido a pequenas empresas tem base constitucional.\nC) Errada: Errada: economicidade não se reduz ao menor preço.\nD) Certa: Correta: a dispensa e a inexigibilidade são exceções.\nE) Errada: Errada: exigências indispensáveis são admitidas.",
+      "resolucao": "D. Licitar é a regra para os contratos da administração.\n\nAlternativa por alternativa:\nA) Errada: Não há hierarquia entre os princípios administrativos.\nB) Errada: O tratamento favorecido a pequenas empresas tem base constitucional.\nC) Errada: Economicidade não se reduz ao menor preço.\nD) Certa: A dispensa e a inexigibilidade são exceções.\nE) Errada: Exigências indispensáveis são admitidas.",
       "fundamento": "CF, art. 37, XXI\n\nO art. 37, XXI, determina que, ressalvados os casos especificados na legislação, obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições aos concorrentes, permitidas apenas as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações. O tratamento diferenciado às pequenas empresas vem dos arts. 170, IX, e 179.  A licitação busca ainda a proposta mais vantajosa e a isonomia entre os interessados.",
       "macete": "Regra: licitar; exceção: contratar direto.",
       "erroComum": "Confundir economicidade com menor preço.",
@@ -306,8 +306,8 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "nova Lei de Licitações e Contratos), que rege"
     },
     "comentario": {
-      "resolucao": "D. II e III: fundos especiais, entidades controladas e Judiciário em função administrativa.\n\nAlternativa por alternativa:\nA) Errada: Errada: I inclui as sociedades de economia mista.\nB) Errada: Errada: I é falso. Por isso, não serve.\nC) Errada: Errada: I é falso. Por isso, não serve.\nD) Certa: Correta: os dois refletem o âmbito de aplicação.\nE) Errada: Errada: o I não procede. Por isso, não serve.",
-      "fundamento": "Lei 14.133/2021, art. 1º\n\nO art. 1º alcança a administração direta, autárquica e fundacional, os órgãos dos Poderes Legislativo e Judiciário no desempenho de função administrativa, os fundos especiais e as entidades controladas direta ou indiretamente. Empresas públicas e sociedades de economia mista seguem a Lei 13.303/2016, por força do § 1º, o que torna falso o item I. Municípios não têm Judiciário próprio, ressalva a redação do item III.  Também os órgãos autônomos e os tribunais de contas, na função administrativa, observam essas regras.",
+      "resolucao": "D. II e III: fundos especiais, entidades controladas e Judiciário em função administrativa.\n\nAlternativa por alternativa:\nA) Errada: I inclui as sociedades de economia mista.\nB) Errada: I é falso. Por isso, não serve.\nC) Errada: I é falso. Por isso, não serve.\nD) Certa: Os dois refletem o âmbito de aplicação.\nE) Errada: O I não procede. Por isso, não serve.",
+      "fundamento": "Lei 14.133/2021, art. 1º\n\nO art. 1º alcança a administração direta, autárquica e fundacional, os órgãos dos Poderes Legislativo e Judiciário no desempenho de função administrativa, os fundos especiais e as entidades controladas direta ou indiretamente. Empresas públicas e sociedades de economia mista seguem a Lei 13.303/2016, por força do § 1º, o que torna falso o item I. Atenção: Municípios não têm Judiciário (art. 1º, I), de modo que a redação do item III é imprecisa, embora a banca o tenha dado como certo.  Também os órgãos autônomos e os tribunais de contas, na função administrativa, observam essas regras.",
       "macete": "Estatais: Lei 13.303.",
       "erroComum": "Incluir sociedade de economia mista.",
       "comoBancaPensa": "Testa o âmbito da lei."
@@ -345,7 +345,7 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "que estabelece normas gerais de licitação e contratação"
     },
     "comentario": {
-      "resolucao": "C. Os princípios do art. 5º orientam a aplicação da lei.\n\nAlternativa por alternativa:\nA) Errada: Errada: empresas estatais não são abrangidas por essa lei.\nB) Errada: Errada: a descrição das contratações sujeitas e excluídas não bate com o texto.\nC) Certa: Correta: enumera princípios previstos no art. 5º.\nD) Errada: Errada: contratações de tecnologia estão sujeitas à lei.\nE) Errada: Errada: não há lei específica aprovada pelo Congresso com ratificação presidencial.",
+      "resolucao": "C. Os princípios do art. 5º orientam a aplicação da lei.\n\nAlternativa por alternativa:\nA) Errada: Empresas estatais não são abrangidas por essa lei.\nB) Errada: A descrição das contratações sujeitas e excluídas não bate com o texto.\nC) Certa: Enumera princípios previstos no art. 5º.\nD) Errada: Contratações de tecnologia estão sujeitas à lei.\nE) Errada: Não há lei específica aprovada pelo Congresso com ratificação presidencial.",
       "fundamento": "Lei 14.133/2021, art. 5º\n\nO art. 5º determina a observância da legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade, igualdade, planejamento, transparência, eficácia, motivação, vinculação ao edital, julgamento objetivo, entre outros, além das disposições da LINDB. As estatais têm regime próprio, a tecnologia da informação está incluída e as repartições no exterior seguem peculiaridades locais sem lei especial.  A banca costuma misturar princípios verdadeiros com afirmações falsas sobre o alcance da lei.",
       "macete": "Princípios amplos, com transparência e planejamento.",
       "erroComum": "Incluir estatais no regime.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "modalidades de licitação previstas na Lei n.º 14.133/2021"
     },
     "comentario": {
-      "resolucao": "D. III e IV: rito comum para concorrência e pregão e diálogo para inovação.\n\nAlternativa por alternativa:\nA) Errada: Errada: I e II são falsos. Por isso, não serve.\nB) Errada: Errada: I é falso. Por isso, não serve.\nC) Errada: Errada: II é falso. Por isso, não serve.\nD) Certa: Correta: os dois estão de acordo com a lei.\nE) Errada: Errada: I e II não procedem. Por isso, não serve.",
+      "resolucao": "D. III e IV: rito comum para concorrência e pregão e diálogo para inovação.\n\nAlternativa por alternativa:\nA) Errada: I e II são falsos. Por isso, não serve.\nB) Errada: I é falso. Por isso, não serve.\nC) Errada: II é falso. Por isso, não serve.\nD) Certa: Os dois estão de acordo com a lei.\nE) Errada: I e II não procedem. Por isso, não serve.",
       "fundamento": "Lei 14.133/2021, arts. 29 a 32\n\nO leilão pode ser conduzido por leiloeiro oficial ou servidor designado, o que torna falso o item I. O pregão é vedado para serviços técnicos especializados de natureza predominantemente intelectual e para obras, salvo serviço comum de engenharia, derrubando o II. O art. 29 dá à concorrência e ao pregão o rito comum, e o art. 32 reserva o diálogo competitivo a objetos com inovação e especificações indefiníveis.  Guarde também que a escolha da modalidade depende da natureza do objeto, e não do valor estimado.",
       "macete": "Pregão não serve para serviço intelectual.",
       "erroComum": "Exigir sempre leiloeiro oficial.",
@@ -423,7 +423,7 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "modalidade de licitação para contratação de obras e serviços"
     },
     "comentario": {
-      "resolucao": "A. Só a concorrência admite técnica e preço em obras e serviços de engenharia.\n\nAlternativa por alternativa:\nA) Certa: Correta: é a modalidade com esse critério para esses objetos.\nB) Errada: Errada: o pregão usa menor preço ou maior desconto.\nC) Errada: Errada: o concurso escolhe trabalho técnico, científico ou artístico.\nD) Errada: Errada: o leilão aliena bens pelo maior lance.\nE) Errada: Errada: o diálogo competitivo tem procedimento e finalidade próprios.",
+      "resolucao": "A. Só a concorrência admite técnica e preço em obras e serviços de engenharia.\n\nAlternativa por alternativa:\nA) Certa: É a modalidade com esse critério para esses objetos.\nB) Errada: O pregão usa menor preço ou maior desconto.\nC) Errada: O concurso escolhe trabalho técnico, científico ou artístico.\nD) Errada: O leilão aliena bens pelo maior lance.\nE) Errada: O diálogo competitivo tem procedimento e finalidade próprios.",
       "fundamento": "Lei 14.133/2021, art. 6º, XXXVIII\n\nA concorrência é a modalidade para bens e serviços especiais e para obras e serviços comuns e especiais de engenharia, com critérios de menor preço, melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico ou maior desconto. O pregão, obrigatório para bens e serviços comuns, limita-se a menor preço ou maior desconto, e não serve para julgar técnica.  O julgamento por técnica e preço pondera a nota técnica e a proposta econômica conforme o edital.",
       "macete": "Técnica e preço: concorrência.",
       "erroComum": "Lembrar do pregão por engenharia comum.",
@@ -462,7 +462,7 @@ const QUESTOES_PCPE_LOTE450 = [
       "palavraCritica": "contratação de bens e serviços especiais"
     },
     "comentario": {
-      "resolucao": "C. Bens e serviços especiais são contratados por concorrência.\n\nAlternativa por alternativa:\nA) Errada: Errada: o diálogo competitivo é para situações de inovação específicas.\nB) Errada: Errada: a tomada de preços foi extinta.\nC) Certa: Correta: é a modalidade indicada pela lei.\nD) Errada: Errada: o pregão é para bens e serviços comuns.\nE) Errada: Errada: o concurso seleciona trabalhos.",
+      "resolucao": "C. Bens e serviços especiais são contratados por concorrência.\n\nAlternativa por alternativa:\nA) Errada: O diálogo competitivo é para situações de inovação específicas.\nB) Errada: A tomada de preços foi extinta.\nC) Certa: É a modalidade indicada pela lei.\nD) Errada: O pregão é para bens e serviços comuns.\nE) Errada: O concurso seleciona trabalhos.",
       "fundamento": "Lei 14.133/2021, art. 6º\n\nA lei define o pregão como modalidade obrigatória para aquisição de bens e serviços comuns, cujos padrões de desempenho e qualidade podem ser objetivamente definidos no edital. Bens e serviços especiais, por sua alta heterogeneidade ou complexidade, não cabem nessa definição e são licitados por concorrência. A tomada de preços e o convite deixaram de existir no novo regime.  A escolha da modalidade depende da natureza do objeto, e não mais do valor estimado.",
       "macete": "Comum: pregão; especial: concorrência.",
       "erroComum": "Lembrar tomada de preços revogada.",

@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "conectores ‘No entanto’ e ‘por isso’"
     },
     "comentario": {
-      "resolucao": "E. “No entanto” opõe e “por isso” conclui: “todavia” e “por conseguinte”.\n\nAlternativa por alternativa:\nA) Errada: Errada: “porquanto” é causal, e não conclusivo.\nB) Errada: Errada: “ainda assim” é concessivo e inverte a consequência.\nC) Errada: Errada: “embora” exige subordinação e verbo no subjuntivo.\nD) Errada: Errada: a troca inverte as duas relações lógicas.\nE) Certa: Correta: mantém oposição e consequência.",
+      "resolucao": "E. “No entanto” opõe e “por isso” conclui: “todavia” e “por conseguinte”.\n\nAlternativa por alternativa:\nA) Errada: “porquanto” é causal, e não conclusivo.\nB) Errada: “ainda assim” é concessivo e inverte a consequência.\nC) Errada: “embora” exige subordinação e verbo no subjuntivo.\nD) Errada: A troca inverte as duas relações lógicas.\nE) Certa: Mantém oposição e consequência.",
       "fundamento": "Conectores adversativos e conclusivos\n\n“No entanto”, “contudo”, “entretanto” e “todavia” exprimem oposição. “Por isso”, “portanto”, “logo” e “por conseguinte” exprimem consequência ou conclusão. Para que a troca não altere a orientação argumentativa, cada conector precisa ser substituído por outro do mesmo grupo. “Todavia” conserva o contraste, e “por conseguinte” conserva a consequência. Nas demais opções, ao menos um conector passa a indicar causa, concessão ou inversão da lógica. Vale conferir ainda a sintaxe: “embora” exigiria reescrever o período, o que o comando não permite.",
       "macete": "Classifique cada conector antes de trocar.",
       "erroComum": "Aceitar “porquanto” como conclusivo.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "substituição da pontuação por um conectivo preserva"
     },
     "comentario": {
-      "resolucao": "C. “Não é A; é B” equivale a “não é A, mas sim B”.\n\nAlternativa por alternativa:\nA) Errada: Errada: o segundo trecho é causa, não consequência, da falta de confiança.\nB) Errada: Errada: “contanto que” cria condição onde há ressalva.\nC) Certa: Correta: a correção de uma ideia por outra se exprime por “mas sim”.\nD) Errada: Errada: a falsidade das premissas contradiz a conclusão, não a justifica.\nE) Errada: Errada: manter a decisão é contradição, não finalidade do reconhecimento.",
+      "resolucao": "C. “Não é A; é B” equivale a “não é A, mas sim B”.\n\nAlternativa por alternativa:\nA) Errada: O segundo trecho é causa, não consequência, da falta de confiança.\nB) Errada: “contanto que” cria condição onde há ressalva.\nC) Certa: A correção de uma ideia por outra se exprime por “mas sim”.\nD) Errada: A falsidade das premissas contradiz a conclusão, não a justifica.\nE) Errada: Manter a decisão é contradição, não finalidade do reconhecimento.",
       "fundamento": "Relações implícitas\n\nSinais como dois-pontos e ponto e vírgula deixam a relação lógica subentendida. Antes de escolher o conectivo, identifique-a. Na alternativa C, a primeira parte nega uma explicação e a segunda apresenta a correta, relação que “mas sim” expressa com exatidão. Nas outras, o conectivo troca causa por consequência, ressalva por condição, contraste por explicação ou fato por finalidade, mudando o que o autor afirma. A construção “não é… é…” é um dos casos mais reconhecíveis de retificação, muito frequente em textos argumentativos.",
       "macete": "Negação seguida de correção pede “mas sim”.",
       "erroComum": "Escolher conectivo pela fluência, ignorando a lógica.",
@@ -116,7 +116,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "Assinale a alternativa que esteja de acordo com o texto"
     },
     "comentario": {
-      "resolucao": "E. O texto permite inferir que áreas com sobra de energia poderiam abastecer as deficitárias.\n\nAlternativa por alternativa:\nA) Errada: Errada: o desligamento de turbinas é consequência do gargalo, e não causa do risco.\nB) Errada: Errada: a produção não é deficiente, o texto diz que nunca se gerou tanta energia.\nC) Errada: Errada: o problema apontado não é a falta de bons projetos.\nD) Errada: Errada: a crítica recai sobre a transmissão, não sobre a carência de projetos como tal.\nE) Certa: Correta: a falta de escoamento impede levar a sobra aonde há demanda.",
+      "resolucao": "E. O texto permite inferir que áreas com sobra de energia poderiam abastecer as deficitárias.\n\nAlternativa por alternativa:\nA) Errada: O desligamento de turbinas é consequência do gargalo, e não causa do risco.\nB) Errada: A produção não é deficiente, o texto diz que nunca se gerou tanta energia.\nC) Errada: O problema apontado não é a falta de bons projetos.\nD) Errada: A crítica recai sobre a transmissão, não sobre a carência de projetos como tal.\nE) Certa: A falta de escoamento impede levar a sobra aonde há demanda.",
       "fundamento": "Inferência autorizada\n\nA inferência válida parte do que está dito e chega a uma conclusão necessária ou bem apoiada. O texto apresenta um paradoxo: muita geração e risco de apagão, por falta de capacidade de levar a energia. Daí se extrai que o excedente de uma região poderia atender outra, se houvesse transmissão. Opções que dizem faltar produção contradizem o texto, e as que trocam causa por efeito ou introduzem problemas não citados extrapolam. Na dúvida, procure no texto a frase que sustenta a alternativa; se ela não existir nem puder ser deduzida, descarte.",
       "macete": "Procure o que o texto permite, não o que acrescenta.",
       "erroComum": "Ler o desligamento de turbinas como causa.",
@@ -157,7 +157,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "a palavra sublinhada assume um sentido específico"
     },
     "comentario": {
-      "resolucao": "B. Aqui “fatalidade” é a inevitabilidade, a certeza de que a pena virá.\n\nAlternativa por alternativa:\nA) Errada: Errada: esse é o sentido comum de tragédia, que não serve ao argumento.\nB) Certa: Correta: a eficácia vem de a punição ser certa, mais do que visível.\nC) Errada: Errada: imprevisibilidade é o contrário do que se afirma.\nD) Errada: Errada: não se fala em destino alheio às instituições.\nE) Errada: Errada: não se trata de fragilidade do sistema.",
+      "resolucao": "B. Aqui “fatalidade” é a inevitabilidade, a certeza de que a pena virá.\n\nAlternativa por alternativa:\nA) Errada: Esse é o sentido comum de tragédia, que não serve ao argumento.\nB) Certa: A eficácia vem de a punição ser certa, mais do que visível.\nC) Errada: Imprevisibilidade é o contrário do que se afirma.\nD) Errada: Não se fala em destino alheio às instituições.\nE) Errada: Não se trata de fragilidade do sistema.",
       "fundamento": "Sentido contextual\n\n“Fatalidade” pode significar desgraça, mas deriva de “fatal”, o que não se pode evitar. No trecho, o autor contrapõe fatalidade a intensidade visível: a pena não intimida pelo espetáculo, e sim porque é certa e inescapável. Trocando o termo por “inevitabilidade”, o argumento permanece claro. Trocando por tragédia, destino ou fragilidade, a oposição perde sentido. Esse raciocínio retoma a ideia clássica de que a certeza da pena pesa mais do que sua crueldade.",
       "macete": "Teste o sinônimo dentro da oposição proposta.",
       "erroComum": "Ficar no sentido trágico usual.",
@@ -198,7 +198,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "traduz corretamente a tese central"
     },
     "comentario": {
-      "resolucao": "C. A punição deixa o corpo à vista e passa a controlar pelo plano abstrato.\n\nAlternativa por alternativa:\nA) Errada: Errada: o texto não atribui a ocultação a uma incapacidade de controlar.\nB) Errada: Errada: a eficácia já não depende do impacto visual.\nC) Certa: Correta: o controle migra da percepção física para a certeza e a consciência.\nD) Errada: Errada: a justiça deixa de se orgulhar da violência.\nE) Errada: Errada: não se afirma aumento da impunidade.",
+      "resolucao": "C. A punição deixa o corpo à vista e passa a controlar pelo plano abstrato.\n\nAlternativa por alternativa:\nA) Errada: O texto não atribui a ocultação a uma incapacidade de controlar.\nB) Errada: A eficácia já não depende do impacto visual.\nC) Certa: O controle migra da percepção física para a certeza e a consciência.\nD) Errada: A justiça deixa de se orgulhar da violência.\nE) Errada: Não se afirma aumento da impunidade.",
       "fundamento": "Identificação da tese\n\nA tese é a ideia que os demais trechos sustentam. O texto descreve o desaparecimento do suplício público: a punição torna-se a parte mais velada do processo, e sua força passa a vir da certeza, não do espetáculo, enquanto a justiça já não se glorifica ao ferir. Isso configura mudança de estratégia de controle, do corpo para a consciência. As demais opções contradizem o trecho ou acrescentam causas que ele não traz.",
       "macete": "Busque a ideia que explica todas as partes.",
       "erroComum": "Ler a ocultação como fraqueza do Estado.",
@@ -239,7 +239,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "introduz a sua explicação utilizando a locução"
     },
     "comentario": {
-      "resolucao": "B. “Em outras palavras” anuncia a reformulação mais clara do que já foi dito.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há correção de erro anterior.\nB) Certa: Correta: traduz a definição técnica em termos acessíveis.\nC) Errada: Errada: não se deduz consequência de dados cronológicos.\nD) Errada: Errada: não há desvio para opinião pessoal.\nE) Errada: Errada: não se cria contraste. Por isso, não serve.",
+      "resolucao": "B. “Em outras palavras” anuncia a reformulação mais clara do que já foi dito.\n\nAlternativa por alternativa:\nA) Errada: Não há correção de erro anterior.\nB) Certa: Traduz a definição técnica em termos acessíveis.\nC) Errada: Não se deduz consequência de dados cronológicos.\nD) Errada: Não há desvio para opinião pessoal.\nE) Errada: Não se cria contraste. Por isso, não serve.",
       "fundamento": "Marcadores de reformulação\n\nExpressões como “isto é”, “ou seja” e “em outras palavras” introduzem paráfrases: repetem o conteúdo anterior em linguagem diferente, geralmente mais simples ou detalhada, para facilitar a compreensão. Não corrigem, como “ou melhor”; não concluem, como “portanto”; e não contrapõem, como “porém”. A função argumentativa é esclarecer a definição antes apresentada ao leitor. Reconhecer o marcador ajuda a prever que o que vem a seguir repete, em outros termos, o que acabou de ser dito.",
       "macete": "“Em outras palavras” não muda a ideia.",
       "erroComum": "Ler a reformulação como conclusão.",
@@ -280,7 +280,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "informações explícitas e implícitas veiculadas"
     },
     "comentario": {
-      "resolucao": "D. A inteligência emocional ajuda nas relações consigo e com os outros.\n\nAlternativa por alternativa:\nA) Errada: Errada: Goleman popularizou o conceito, não o formulou em 1990.\nB) Errada: Errada: o texto trata de capacidade que se desenvolve e interfere no pensamento.\nC) Errada: Errada: abrange também as emoções alheias.\nD) Certa: Correta: orienta pensamento e comportamento e melhora o trato com outras pessoas.\nE) Errada: Errada: o texto não diz que seja o único fator de sucesso.",
+      "resolucao": "D. A inteligência emocional ajuda nas relações consigo e com os outros.\n\nAlternativa por alternativa:\nA) Errada: Goleman popularizou o conceito, não o formulou em 1990.\nB) Errada: O texto trata de capacidade que se desenvolve e interfere no pensamento.\nC) Errada: Abrange também as emoções alheias.\nD) Certa: Orienta pensamento e comportamento e melhora o trato com outras pessoas.\nE) Errada: O texto não diz que seja o único fator de sucesso.",
       "fundamento": "Compreensão global\n\nO texto define inteligência emocional como a capacidade de reconhecer, compreender, usar e gerenciar emoções próprias e alheias, para orientar pensamento e comportamento e agir com empatia. Disso decorre sua utilidade nas relações internas e nas relações com os outros. Afirmações com “unicamente”, “exclusivamente” e “imutável” exageram o conteúdo, e a autoria científica de 1990 não é atribuída a Goleman. Por isso, só a alternativa D fica dentro do que o trecho efetivamente sustenta, sem extrapolar.",
       "macete": "Cuidado com palavras absolutas.",
       "erroComum": "Confundir quem popularizou com quem criou.",
@@ -321,7 +321,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "ela carrega um pressuposto de que"
     },
     "comentario": {
-      "resolucao": "A. Se os índices pararam de crescer, é porque vinham crescendo.\n\nAlternativa por alternativa:\nA) Certa: Correta: o verbo “parar de” pressupõe a ação anterior.\nB) Errada: Errada: não se afirma que a política do governo causou o efeito.\nC) Errada: Errada: não há comparação com a rede privada.\nD) Errada: Errada: não se prevê queda futura. Por isso, não serve.\nE) Errada: Errada: “felizmente” avalia o fato, não a situação geral.",
+      "resolucao": "A. Se os índices pararam de crescer, é porque vinham crescendo.\n\nAlternativa por alternativa:\nA) Certa: O verbo “parar de” pressupõe a ação anterior.\nB) Errada: Não se afirma que a política do governo causou o efeito.\nC) Errada: Não há comparação com a rede privada.\nD) Errada: Não se prevê queda futura. Por isso, não serve.\nE) Errada: “felizmente” avalia o fato, não a situação geral.",
       "fundamento": "Pressupostos e subentendidos\n\nPressuposto é informação que se impõe a partir de uma marca linguística e permanece mesmo que a frase seja negada ou perguntada. “Pararam de crescer” exige que antes houvesse crescimento. “Finalmente” reforça a espera. Já a causa da mudança, a satisfação do governador ou a queda futura são, no máximo, subentendidos ou interpretações, sem apoio em marca do enunciado.",
       "macete": "Verbos como parar e voltar geram pressuposto.",
       "erroComum": "Tomar opinião sobre a causa como pressuposto.",
@@ -361,7 +361,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "ideias e as informações veiculadas no texto"
     },
     "comentario": {
-      "resolucao": "C. I e III procedem; comunicar não se resume a transmitir informação.\n\nAlternativa por alternativa:\nA) Errada: Errada: a III também está correta. Por isso, não serve.\nB) Errada: Errada: a II é falsa. Por isso, não serve.\nC) Certa: Correta: I e III refletem o que o texto informa.\nD) Errada: Errada: inclui a II, que é falsa. Por isso, não serve.\nE) Errada: Errada: nem todas procedem. Por isso, não serve.",
+      "resolucao": "C. I e III procedem; comunicar não se resume a transmitir informação.\n\nAlternativa por alternativa:\nA) Errada: A III também está correta. Por isso, não serve.\nB) Errada: A II é falsa. Por isso, não serve.\nC) Certa: I e III refletem o que o texto informa.\nD) Errada: Inclui a II, que é falsa. Por isso, não serve.\nE) Errada: Nem todas procedem. Por isso, não serve.",
       "fundamento": "Verificação de afirmativas\n\nCada afirmativa deve ser confrontada com o texto. A comunicação é apresentada como competência central e desafio frequente nas organizações, o que sustenta I. O texto também destaca elementos como tom de voz, expressão corporal e estado interno, o que derruba a II, que os elimina. O distanciamento na pandemia é citado como fator que afetou emoções e relações, o que confirma III. O texto não apresenta a comunicação como processo mecânico, e sim dependente de fatores emocionais e contextuais.",
       "macete": "Desconfie de “restringe-se” e “elimina”.",
       "erroComum": "Aceitar a II por parecer definição neutra.",
@@ -402,7 +402,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "assertivas sobre a Comunicação Consciente"
     },
     "comentario": {
-      "resolucao": "D. II e III estão certas; o modelo vai além do mundo interno do comunicador.\n\nAlternativa por alternativa:\nA) Errada: Errada: a I reduz o conceito e é falsa.\nB) Errada: Errada: a III também está correta. Por isso, não serve.\nC) Errada: Errada: inclui a I, falsa. Por isso, não serve.\nD) Certa: Correta: adequação ao contexto e crítica à comunicação unilateral.\nE) Errada: Errada: a I não procede. Por isso, não serve.",
+      "resolucao": "D. II e III estão certas; o modelo vai além do mundo interno do comunicador.\n\nAlternativa por alternativa:\nA) Errada: A I reduz o conceito e é falsa.\nB) Errada: A III também está correta. Por isso, não serve.\nC) Errada: Inclui a I, falsa. Por isso, não serve.\nD) Certa: Adequação ao contexto e crítica à comunicação unilateral.\nE) Errada: A I não procede. Por isso, não serve.",
       "fundamento": "Escopo do conceito\n\nA Comunicação Consciente inclui autoconhecimento, mas também a atenção ao outro e ao contexto, adequando discurso, formalidade, tom, intenção e linguagem corporal. Por isso a I, que a limita às emoções do comunicador, é falsa. A II reflete essa adequação, e a III identifica como barreira a comunicação em que o receptor não pode questionar. Logo, apenas II e III correspondem ao texto.",
       "macete": "“Limita-se” costuma estreitar o conceito.",
       "erroComum": "Focar só no autoconhecimento.",
@@ -443,7 +443,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "TEXTO I"
     },
     "comentario": {
-      "resolucao": "C. Os dois textos criticam a exibição nas redes e o afastamento real; a tecnologia isola.\n\nAlternativa por alternativa:\nA) Errada: Errada: a II também procede. Por isso, não serve.\nB) Errada: Errada: a I também procede. Por isso, não serve.\nC) Certa: Correta: I e II descrevem a crítica e a antítese da cena.\nD) Errada: Errada: a III contraria a ideia de isolamento.\nE) Errada: Errada: a III é falsa. Por isso, não serve.",
+      "resolucao": "C. Os dois textos criticam a exibição nas redes e o afastamento real; a tecnologia isola.\n\nAlternativa por alternativa:\nA) Errada: A II também procede. Por isso, não serve.\nB) Errada: A I também procede. Por isso, não serve.\nC) Certa: I e II descrevem a crítica e a antítese da cena.\nD) Errada: A III contraria a ideia de isolamento.\nE) Errada: A III é falsa. Por isso, não serve.",
       "fundamento": "Intertextualidade e ironia\n\nO primeiro texto afirma que a busca de validação faz as pessoas exibirem a vida em vez de vivê-la. A cena ilustra isso: o casal, presente fisicamente, está ausente, e a mulher pede uma foto “admirando a companhia” que não admira. Há, portanto, crítica comum (I) e contradição irônica (II). A III afirma o oposto, pois a proximidade física não significa interação, e os aparelhos os separam.",
       "macete": "Perceba a ironia entre fala e cena.",
       "erroComum": "Ler presença física como aproximação.",
@@ -484,7 +484,7 @@ const QUESTOES_PCPE_LOTE437 = [
       "palavraCritica": "Considere as seguintes assertivas a respeito das ideias"
     },
     "comentario": {
-      "resolucao": "D. II e III refletem o texto; a I nega a necessidade de regulação, o que ele não faz.\n\nAlternativa por alternativa:\nA) Errada: Errada: a I é falsa. Por isso, não serve.\nB) Errada: Errada: a III também procede. Por isso, não serve.\nC) Errada: Errada: inclui a I, que contraria o texto.\nD) Certa: Correta: barreiras, capacitação e sustentabilidade estão no texto.\nE) Errada: Errada: a I não procede. Por isso, não serve.",
+      "resolucao": "D. II e III refletem o texto; a I nega a necessidade de regulação, o que ele não faz.\n\nAlternativa por alternativa:\nA) Errada: A I é falsa. Por isso, não serve.\nB) Errada: A III também procede. Por isso, não serve.\nC) Errada: Inclui a I, que contraria o texto.\nD) Certa: Barreiras, capacitação e sustentabilidade estão no texto.\nE) Errada: A I não procede. Por isso, não serve.",
       "fundamento": "Fidelidade ao texto\n\nO texto sobre o Mobile World Congress defende que o país avance em conectividade, superando barreiras estruturais e regulatórias e capacitando trabalhadores, e associa as políticas públicas à sustentabilidade e às metas internacionais. A inteligência artificial aparece como tema que demanda novas diretrizes, e não como área já resolvida. Assim, a I é falsa, enquanto II e III correspondem ao conteúdo apresentado.",
       "macete": "Afirmação de que algo “dispensa” regulação pede checagem.",
       "erroComum": "Acreditar que as normas atuais já bastam.",

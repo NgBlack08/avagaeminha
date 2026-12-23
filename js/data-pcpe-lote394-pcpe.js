@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "processo e o julgamento dos crimes de responsabilidade de competência do Senado"
     },
     "comentario": {
-      "resolucao": "E. Preside o presidente do STF, e a condenação por dois terços atinge o cargo e inabilita por oito anos.\n\nAlternativa por alternativa:\nA) Errada: Errada: quem preside é o Presidente do Supremo, e não o do Senado.\nB) Errada: Errada: a condenação exige dois terços, e não a maioria absoluta.\nC) Errada: Errada: a inabilitação é por oito anos, e não por cinco.\nD) Errada: Errada: o Senado não aplica pena privativa de liberdade.\nE) Certa: Correta: reproduz o parágrafo único do art. 52.",
+      "resolucao": "E. Preside o presidente do STF, e a condenação por dois terços atinge o cargo e inabilita por oito anos.\n\nAlternativa por alternativa:\nA) Errada: Quem preside é o Presidente do Supremo, e não o do Senado.\nB) Errada: A condenação exige dois terços, e não a maioria absoluta.\nC) Errada: A inabilitação é por oito anos, e não por cinco.\nD) Errada: O Senado não aplica pena privativa de liberdade.\nE) Certa: Reproduz o parágrafo único do art. 52.",
       "fundamento": "CF, art. 52, parágrafo único\n\nO parágrafo único do art. 52 dispõe: “Nos casos previstos nos incisos I e II, funcionará como Presidente o do Supremo Tribunal Federal, limitando-se a condenação, que somente será proferida por dois terços dos votos do Senado Federal, à perda do cargo, com inabilitação, por oito anos, para o exercício de função pública, sem prejuízo das demais sanções judiciais cabíveis”. O processo tem natureza política, por isso as sanções são a perda do cargo e a inabilitação; penas criminais ou civis dependem do Judiciário, em processos próprios. O voto qualificado de dois terços protege o mandato. A presidência do julgamento pelo chefe do Supremo garante a condução técnica sem lhe dar voto.",
       "macete": "STF preside; dois terços; oito anos.",
       "erroComum": "Aceitar pena de prisão aplicada pelo Senado.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "declarou inconstitucional uma lei estadual"
     },
     "comentario": {
-      "resolucao": "E. A decisão em ADI vincula o Judiciário e a administração direta e indireta, inclusive autarquias.\n\nAlternativa por alternativa:\nA) Errada: Errada: a administração pública também fica vinculada.\nB) Errada: Errada: a eficácia é contra todos, e não apenas entre as partes.\nC) Errada: Errada: a administração indireta está expressamente incluída.\nD) Errada: Errada: o Legislativo, na função de legislar, não se vincula.\nE) Certa: Correta: o juiz e a autarquia estão obrigados a segui-la.",
+      "resolucao": "E. A decisão em ADI vincula o Judiciário e a administração direta e indireta, inclusive autarquias.\n\nAlternativa por alternativa:\nA) Errada: A administração pública também fica vinculada.\nB) Errada: A eficácia é contra todos, e não apenas entre as partes.\nC) Errada: A administração indireta está expressamente incluída.\nD) Errada: O Legislativo, na função de legislar, não se vincula.\nE) Certa: O juiz e a autarquia estão obrigados a segui-la.",
       "fundamento": "CF, art. 102, § 2º\n\nO art. 102, § 2º, determina que as decisões definitivas de mérito em ADI e ADC “produzirão eficácia contra todos e efeito vinculante, relativamente aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal”. A autarquia integra a administração indireta, logo não pode continuar pagando a gratificação, e o juiz não pode considerar válida a lei. O legislador fica livre para editar norma de igual conteúdo, sujeita a novo controle, para evitar o engessamento da função legislativa.",
       "macete": "Vincula juiz e administração, não o legislador.",
       "erroComum": "Excluir a administração indireta do efeito.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "comissões parlamentares de inquérito"
     },
     "comentario": {
-      "resolucao": "B. CPI nasce de um terço dos membros, para fato determinado e prazo certo, e envia conclusões ao MP.\n\nAlternativa por alternativa:\nA) Errada: Errada: a CPI investiga, mas não julga nem condena.\nB) Certa: Correta: é a descrição do art. 58, § 3º.\nC) Errada: Errada: o quórum é de um terço, e não de dois terços.\nD) Errada: Errada: o fato investigado deve ser determinado.\nE) Errada: Errada: o prazo deve ser certo, e não indeterminado.",
+      "resolucao": "B. CPI nasce de um terço dos membros, para fato determinado e prazo certo, e envia conclusões ao MP.\n\nAlternativa por alternativa:\nA) Errada: A CPI investiga, mas não julga nem condena.\nB) Certa: É a descrição do art. 58, § 3º.\nC) Errada: O quórum é de um terço, e não de dois terços.\nD) Errada: O fato investigado deve ser determinado.\nE) Errada: O prazo deve ser certo, e não indeterminado.",
       "fundamento": "CF, art. 58, § 3º\n\nO art. 58, § 3º, confere às CPIs poderes de investigação próprios das autoridades judiciais, criadas pela Câmara e pelo Senado, em conjunto ou separadamente, por requerimento de um terço dos membros, para apurar fato determinado e por prazo certo, “sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores”. Investigar não é julgar: quem condena é o Judiciário.",
       "macete": "1/3, fato determinado, prazo certo.",
       "erroComum": "Atribuir à CPI o poder de condenar.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "fiscalização contábil, financeira, orçamentária"
     },
     "comentario": {
-      "resolucao": "C. A fiscalização cabe ao Congresso, por controle externo, e ao controle interno de cada Poder.\n\nAlternativa por alternativa:\nA) Errada: Errada: o titular do controle externo é o Congresso, com auxílio do TCU.\nB) Errada: Errada: o Judiciário não exerce o controle externo de contas.\nC) Certa: Correta: é a redação literal do caput do art. 70.\nD) Errada: Errada: o sistema de controle interno também participa.\nE) Errada: Errada: a fiscalização alcança também a administração indireta.",
+      "resolucao": "C. A fiscalização cabe ao Congresso, por controle externo, e ao controle interno de cada Poder.\n\nAlternativa por alternativa:\nA) Errada: O titular do controle externo é o Congresso, com auxílio do TCU.\nB) Errada: O Judiciário não exerce o controle externo de contas.\nC) Certa: É a redação literal do caput do art. 70.\nD) Errada: O sistema de controle interno também participa.\nE) Errada: A fiscalização alcança também a administração indireta.",
       "fundamento": "CF, art. 70\n\nO art. 70 diz que a fiscalização contábil, financeira, orçamentária, operacional e patrimonial “será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder”, quanto à legalidade, legitimidade, economicidade, aplicação de subvenções e renúncia de receitas. O Tribunal de Contas da União auxilia o Congresso (art. 71), mas não é o único titular do controle externo.",
       "macete": "Externo no Congresso; interno em cada Poder.",
       "erroComum": "Dar ao TCU a titularidade exclusiva do controle externo.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "competências do Tribunal de Contas da União"
     },
     "comentario": {
-      "resolucao": "D. O TCU julga contas de quem administra ou causa prejuízo com dinheiro e bens públicos.\n\nAlternativa por alternativa:\nA) Errada: Errada: o TCU aprecia as contas presidenciais, e quem julga é o Congresso.\nB) Errada: Errada: o prazo do parecer prévio é de sessenta dias.\nC) Errada: Errada: fundações e sociedades instituídas e mantidas pelo poder público estão incluídas.\nD) Certa: Correta: reproduz o art. 71, II, sobre julgamento de contas.\nE) Errada: Errada: o julgamento das contas dos administradores cabe ao próprio Tribunal.",
+      "resolucao": "D. O TCU julga contas de quem administra ou causa prejuízo com dinheiro e bens públicos.\n\nAlternativa por alternativa:\nA) Errada: O TCU aprecia as contas presidenciais, e quem julga é o Congresso.\nB) Errada: O prazo do parecer prévio é de sessenta dias.\nC) Errada: Fundações e sociedades instituídas e mantidas pelo poder público estão incluídas.\nD) Certa: Reproduz o art. 71, II, sobre julgamento de contas.\nE) Errada: O julgamento das contas dos administradores cabe ao próprio Tribunal.",
       "fundamento": "CF, art. 71, I e II\n\nO art. 71, II, atribui ao TCU “julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo poder público federal”, e as contas de quem causar perda, extravio ou outra irregularidade com prejuízo ao erário. Já o inciso I trata das contas do Presidente: parecer prévio em sessenta dias, e julgamento pelo Congresso.",
       "macete": "Presidente: parecer; demais: julgamento.",
       "erroComum": "Achar que o TCU julga as contas presidenciais.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "funções típicas do Poder Legislativo"
     },
     "comentario": {
-      "resolucao": "B. Legislar e fiscalizar são funções típicas do Legislativo, de igual importância.\n\nAlternativa por alternativa:\nA) Errada: Errada: administrar é função atípica do Legislativo.\nB) Certa: Correta: a Constituição dá às duas funções relevo equivalente.\nC) Errada: Errada: fiscalizar é também função própria do Parlamento.\nD) Errada: Errada: a fiscalização contábil é do Congresso, e não do Judiciário.\nE) Errada: Errada: a doutrina não hierarquiza as duas funções.",
+      "resolucao": "B. Legislar e fiscalizar são funções típicas do Legislativo, de igual importância.\n\nAlternativa por alternativa:\nA) Errada: Administrar é função atípica do Legislativo.\nB) Certa: A Constituição dá às duas funções relevo equivalente.\nC) Errada: Fiscalizar é também função própria do Parlamento.\nD) Errada: A fiscalização contábil é do Congresso, e não do Judiciário.\nE) Errada: A doutrina não hierarquiza as duas funções.",
       "fundamento": "CF, arts. 44 a 75\n\nA doutrina reconhece duas funções típicas do Legislativo: criar leis, com o processo legislativo dos arts. 59 a 69, e fiscalizar o Executivo, com a fiscalização contábil e financeira dos arts. 70 a 75, as comissões de inquérito e os pedidos de informação. A Constituição detalha as duas sem estabelecer prioridade. Administrar o próprio pessoal e julgar autoridades são funções atípicas, exercidas de modo secundário.",
       "macete": "Legislar e fiscalizar, em pé de igualdade.",
       "erroComum": "Classificar a fiscalização como atípica.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "logo em seus princípios fundamentais"
     },
     "comentario": {
-      "resolucao": "A. São Poderes independentes e harmônicos o Legislativo, o Executivo e o Judiciário.\n\nAlternativa por alternativa:\nA) Certa: Correta: é o texto do art. 2º da Constituição.\nB) Errada: Errada: não há subordinação ao Executivo.\nC) Errada: Errada: os Poderes não são soberanos, e há controles recíprocos.\nD) Errada: Errada: o Poder Moderador pertenceu à Constituição de 1824.\nE) Errada: Errada: o Judiciário é Poder, e não órgão auxiliar.",
+      "resolucao": "A. São Poderes independentes e harmônicos o Legislativo, o Executivo e o Judiciário.\n\nAlternativa por alternativa:\nA) Certa: É o texto do art. 2º da Constituição.\nB) Errada: Não há subordinação ao Executivo.\nC) Errada: Os Poderes não são soberanos, e há controles recíprocos.\nD) Errada: O Poder Moderador pertenceu à Constituição de 1824.\nE) Errada: O Judiciário é Poder, e não órgão auxiliar.",
       "fundamento": "CF, art. 2º\n\nO art. 2º estabelece que são Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário. A independência garante autonomia, e a harmonia, os freios e contrapesos: veto, controle de constitucionalidade, aprovação de nomeações. Soberania pertence ao Estado, e não aos Poderes. O Poder Moderador, do Império, não existe na ordem atual, e nenhum dos três é auxiliar de outro.",
       "macete": "Independentes e harmônicos: três.",
       "erroComum": "Admitir o Moderador por lembrar da história.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "teoria da separação de poderes, cada Poder desempenha funções típicas e atípicas"
     },
     "comentario": {
-      "resolucao": "C. O Executivo administra tipicamente e edita normas, como leis delegadas, de modo atípico.\n\nAlternativa por alternativa:\nA) Errada: Errada: inverte o que é típico e o que é atípico.\nB) Errada: Errada: julgar é atípico e administrar é típico.\nC) Certa: Correta: administrar é próprio, e legislar por delegação é secundário.\nD) Errada: Errada: a medida provisória é atípica, e não típica.\nE) Errada: Errada: o processo disciplinar é exercício atípico de função de julgar.",
+      "resolucao": "C. O Executivo administra tipicamente e edita normas, como leis delegadas, de modo atípico.\n\nAlternativa por alternativa:\nA) Errada: Inverte o que é típico e o que é atípico.\nB) Errada: Julgar é atípico e administrar é típico.\nC) Certa: Administrar é próprio, e legislar por delegação é secundário.\nD) Errada: A medida provisória é atípica, e não típica.\nE) Errada: O processo disciplinar é exercício atípico de função de julgar.",
       "fundamento": "CF, arts. 62 e 68\n\nCada Poder tem função principal e funções secundárias. A do Executivo é administrar, executando as leis. Atipicamente, ele normatiza, ao editar medidas provisórias, leis delegadas e decretos, e também julga, em processos administrativos, sem a definitividade do Judiciário. A opção correta apresenta o par típico-atípico sem negar as demais funções atípicas, e por isso é precisa o bastante para o enunciado.",
       "macete": "Executivo: administra; normatiza e julga de lado.",
       "erroComum": "Chamar medida provisória de função típica.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "funções do Poder Judiciário, assinale a afirmativa correta"
     },
     "comentario": {
-      "resolucao": "D. A função típica do Judiciário é julgar com definitividade.\n\nAlternativa por alternativa:\nA) Errada: Errada: administrar os próprios serviços é função atípica.\nB) Errada: Errada: elaborar regimento é função atípica normativa.\nC) Errada: Errada: a decisão judicial transitada tem definitividade, e não é provisória.\nD) Certa: Correta: a jurisdição compõe litígios com força definitiva.\nE) Errada: Errada: o Executivo não julga com coisa julgada.",
+      "resolucao": "D. A função típica do Judiciário é julgar com definitividade.\n\nAlternativa por alternativa:\nA) Errada: Administrar os próprios serviços é função atípica.\nB) Errada: Elaborar regimento é função atípica normativa.\nC) Errada: A decisão judicial transitada tem definitividade, e não é provisória.\nD) Certa: A jurisdição compõe litígios com força definitiva.\nE) Errada: O Executivo não julga com coisa julgada.",
       "fundamento": "CF, art. 5º, XXXV e XXXVI\n\nA função típica do Judiciário é a jurisdicional: aplicar a lei ao caso concreto e resolver o conflito de modo definitivo, com coisa julgada, protegida pelo art. 5º, XXXVI. O inciso XXXV garante que nenhuma lesão ou ameaça a direito fique fora da sua apreciação. As atividades de administrar pessoal e orçamento e de elaborar regimentos são atípicas. Decisões administrativas do Executivo não têm essa definitividade.",
       "macete": "Definitividade é marca da jurisdição.",
       "erroComum": "Tratar o regimento interno como função típica.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "constituem"
     },
     "comentario": {
-      "resolucao": "E. Julgar o Presidente em crime de responsabilidade é função atípica do Legislativo, pelo Senado.\n\nAlternativa por alternativa:\nA) Errada: Errada: julgar não é a atividade principal do Legislativo.\nB) Errada: Errada: a Câmara apenas autoriza o processo.\nC) Errada: Errada: a Constituição atribui esse julgamento ao Senado.\nD) Errada: Errada: não é o STF que julga esses crimes.\nE) Certa: Correta: atividade secundária exercida pelo Senado.",
+      "resolucao": "E. Julgar o Presidente em crime de responsabilidade é função atípica do Legislativo, pelo Senado.\n\nAlternativa por alternativa:\nA) Errada: Julgar não é a atividade principal do Legislativo.\nB) Errada: A Câmara apenas autoriza o processo.\nC) Errada: A Constituição atribui esse julgamento ao Senado.\nD) Errada: Não é o STF que julga esses crimes.\nE) Certa: Atividade secundária exercida pelo Senado.",
       "fundamento": "CF, art. 52, I\n\nA atividade principal do Legislativo é legislar e fiscalizar. Julgar autoridades é exceção prevista pela Constituição: o art. 52, I, dá ao Senado competência privativa para processar e julgar o Presidente e o Vice nos crimes de responsabilidade, após a Câmara autorizar por dois terços (art. 51, I). Trata-se de função atípica de natureza julgadora, com rito presidido pelo presidente do STF.",
       "macete": "Senado julgando: função atípica.",
       "erroComum": "Atribuir o julgamento à Câmara.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "permite ao Presidente da República adotar medidas provisórias"
     },
     "comentario": {
-      "resolucao": "A. A medida provisória é exercício atípico de função normativa, só com relevância e urgência.\n\nAlternativa por alternativa:\nA) Certa: Correta: une atipicidade e os requisitos do art. 62.\nB) Errada: Errada: a atribuição principal do Executivo é administrar.\nC) Errada: Errada: a medida provisória tem força de lei.\nD) Errada: Errada: a edição de normas não é função judicante.\nE) Errada: Errada: relevância e urgência são requisitos indispensáveis.",
+      "resolucao": "A. A medida provisória é exercício atípico de função normativa, só com relevância e urgência.\n\nAlternativa por alternativa:\nA) Certa: Une atipicidade e os requisitos do art. 62.\nB) Errada: A atribuição principal do Executivo é administrar.\nC) Errada: A medida provisória tem força de lei.\nD) Errada: A edição de normas não é função judicante.\nE) Errada: Relevância e urgência são requisitos indispensáveis.",
       "fundamento": "CF, art. 62\n\nO art. 62 dispõe: “Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional”. Ao legislar, o Executivo exerce função atípica, pois sua atividade típica é administrar. A medida tem força de lei imediata, mas depende de conversão pelo Congresso em prazo constitucional. Os pressupostos de relevância e urgência são cumulativos e sujeitos a controle. A lei delegada também é função normativa, e não judicante.",
       "macete": "MP: atípica, relevante e urgente.",
       "erroComum": "Dispensar os pressupostos da medida provisória.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "aprovou, em sessão do seu órgão competente, novo regimento interno"
     },
     "comentario": {
-      "resolucao": "B. Elaborar regimento interno é função atípica normativa do próprio tribunal.\n\nAlternativa por alternativa:\nA) Errada: Errada: fazer regimento não é julgar.\nB) Certa: Correta: é atividade normativa secundária atribuída aos tribunais.\nC) Errada: Errada: o Judiciário exerce funções atípicas, entre elas a normativa.\nD) Errada: Errada: o Congresso não elabora regimentos de tribunais.\nE) Errada: Errada: o CNJ não escreve regimento dos tribunais.",
+      "resolucao": "B. Elaborar regimento interno é função atípica normativa do próprio tribunal.\n\nAlternativa por alternativa:\nA) Errada: Fazer regimento não é julgar.\nB) Certa: É atividade normativa secundária atribuída aos tribunais.\nC) Errada: O Judiciário exerce funções atípicas, entre elas a normativa.\nD) Errada: O Congresso não elabora regimentos de tribunais.\nE) Errada: O CNJ não escreve regimento dos tribunais.",
       "fundamento": "CF, art. 96, I, a\n\nO art. 96, I, a, dá aos tribunais competência para “eleger seus órgãos diretivos e elaborar seus regimentos internos, com observância das normas de processo e das garantias processuais das partes”. É função atípica, de natureza normativa, expressão da autonomia do Judiciário. Não é jurisdição, pois não resolve litígio, e não pode ser transferida ao Congresso nem ao Conselho Nacional de Justiça.",
       "macete": "Regimento: atípica normativa do próprio tribunal.",
       "erroComum": "Confundir com a função jurisdicional.",

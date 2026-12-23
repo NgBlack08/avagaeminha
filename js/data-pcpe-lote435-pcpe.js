@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "nomes próprios empregados nesse pequeno texto"
     },
     "comentario": {
-      "resolucao": "B. Chamar o escritor de “Nelson” combina com o tom do relato e o marca como protagonista.\n\nAlternativa por alternativa:\nA) Errada: Errada: a profissão também informa a autoridade de quem narra o episódio.\nB) Certa: Correta: o prenome aproxima o leitor e mantém o foco em quem vive a cena.\nC) Errada: Errada: “Villa-Lobos” aparece na fala de Nelson, e não em escolha do narrador.\nD) Errada: Errada: o anedotário admite familiaridade, sem erro jornalístico.\nE) Errada: Errada: a troca por “o maestro” é recurso possível, não obrigatório.",
+      "resolucao": "B. Chamar o escritor de “Nelson” combina com o tom do relato e o marca como protagonista.\n\nAlternativa por alternativa:\nA) Errada: A profissão também informa a autoridade de quem narra o episódio.\nB) Certa: O prenome aproxima o leitor e mantém o foco em quem vive a cena.\nC) Errada: “Villa-Lobos” aparece na fala de Nelson, e não em escolha do narrador.\nD) Errada: O anedotário admite familiaridade, sem erro jornalístico.\nE) Errada: A troca por “o maestro” é recurso possível, não obrigatório.",
       "fundamento": "Formas de referir pessoas\n\nUm nome próprio pode ser retomado por prenome, sobrenome, cargo ou epíteto, e a escolha depende do gênero e do efeito desejado. No anedotário, o tom leve permite chamar o repórter de “Nelson”, que protagoniza a cena. O sobrenome “Villa-Lobos” surge na justificativa do próprio Nelson, em discurso direto. “O maestro” evita repetição, mas não por obrigação gramatical, e “biógrafo” dá crédito à fonte do relato. Por isso, apenas a alternativa B descreve corretamente o efeito produzido pela forma escolhida.",
       "macete": "Veja quem fala: narrador ou personagem.",
       "erroComum": "Atribuir ao narrador uma fala do personagem.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "mecanismo de coesão realizado pelo trecho destacado"
     },
     "comentario": {
-      "resolucao": "B. “Que” retoma “capacidades”, e o “de” vem da regência de “precisar”.\n\nAlternativa por alternativa:\nA) Errada: Errada: “que” retoma um nome anterior, logo não é oração substantiva.\nB) Certa: Correta: relativo anafórico, com a preposição exigida pelo verbo.\nC) Errada: Errada: não antecipa o lugar, é remissão para trás.\nD) Errada: Errada: retoma “capacidades” e, com “de”, é objeto indireto.\nE) Errada: Errada: não substitui os detentos nem indica agente.",
+      "resolucao": "B. “Que” retoma “capacidades”, e o “de” vem da regência de “precisar”.\n\nAlternativa por alternativa:\nA) Errada: “que” retoma um nome anterior, logo não é oração substantiva.\nB) Certa: Relativo anafórico, com a preposição exigida pelo verbo.\nC) Errada: Não antecipa o lugar, é remissão para trás.\nD) Errada: Retoma “capacidades” e, com “de”, é objeto indireto.\nE) Errada: Não substitui os detentos nem indica agente.",
       "fundamento": "Regência no pronome relativo\n\nO pronome relativo retoma um antecedente e exerce função na oração adjetiva. Em “capacidades de que precisarão”, o sentido é “precisarão das capacidades”: o relativo “que” substitui “capacidades”, e a preposição “de” é pedida por “precisar”, por isso vem antes do pronome. A retomada é anafórica, e a função é de complemento do verbo com preposição. Essa preposição não pode ser omitida na norma-padrão, ainda que a fala informal costume suprimi-la.",
       "macete": "Reconstrua: precisarão de quê?",
       "erroComum": "Ver a preposição como parte do antecedente.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "a expressão em destaque classifica-se como um mecanismo"
     },
     "comentario": {
-      "resolucao": "C. “Todos esses fatores” resume o que foi dito antes: anáfora sumarizante.\n\nAlternativa por alternativa:\nA) Errada: Errada: não antecipa o que vem depois.\nB) Errada: Errada: refere-se a conteúdo do próprio texto.\nC) Certa: Correta: encapsula os argumentos anteriores num rótulo único.\nD) Errada: Errada: não localiza o leitor no tempo.\nE) Errada: Errada: não há jogo de homônimos. Por isso, não serve.",
+      "resolucao": "C. “Todos esses fatores” resume o que foi dito antes: anáfora sumarizante.\n\nAlternativa por alternativa:\nA) Errada: Não antecipa o que vem depois.\nB) Errada: Refere-se a conteúdo do próprio texto.\nC) Certa: Encapsula os argumentos anteriores num rótulo único.\nD) Errada: Não localiza o leitor no tempo.\nE) Errada: Não há jogo de homônimos. Por isso, não serve.",
       "fundamento": "Encapsulamento\n\nA anáfora encapsuladora retoma porções inteiras do texto por uma expressão que as condensa, geralmente com demonstrativo, como “esses fatores” ou “tal quadro”. Aqui, a expressão reúne as características antes apresentadas e prepara a conclusão sobre a educação. A catáfora apontaria para frente, a referência exofórica sairia do texto e o dêitico temporal dependeria da situação de fala. O rótulo escolhido também orienta a avaliação, pois agrupa os dados como causas de uma mesma exigência.",
       "macete": "Demonstrativo mais nome genérico resume o anterior.",
       "erroComum": "Confundir resumo com antecipação.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "processo de coesão foi corretamente identificado"
     },
     "comentario": {
-      "resolucao": "E. Em “voltou para buscá-lo”, o sujeito Raul fica elíptico.\n\nAlternativa por alternativa:\nA) Errada: Errada: há repetição do nome, não pronome pessoal.\nB) Errada: Errada: “o objeto” é hiperônimo, e não sinônimo perfeito.\nC) Errada: Errada: é substituição por apelido, não repetição lexical.\nD) Errada: Errada: “ela” é pronome pessoal, não demonstrativo.\nE) Certa: Correta: o sujeito omitido se recupera pelo contexto anterior.",
+      "resolucao": "E. Em “voltou para buscá-lo”, o sujeito Raul fica elíptico.\n\nAlternativa por alternativa:\nA) Errada: Há repetição do nome, não pronome pessoal.\nB) Errada: “o objeto” é hiperônimo, e não sinônimo perfeito.\nC) Errada: É substituição por apelido, não repetição lexical.\nD) Errada: “ela” é pronome pessoal, não demonstrativo.\nE) Certa: O sujeito omitido se recupera pelo contexto anterior.",
       "fundamento": "Mecanismos de coesão\n\nA coesão pode ocorrer por repetição, substituição (sinônimos, hiperônimos, pronomes, apelidos) e elipse, que é a omissão de termo facilmente recuperável. Em “Quando voltou para buscá-lo”, o verbo está sem sujeito expresso, mas entende-se que é Raul, mencionado antes, e “lo” retoma o relógio. As demais opções dão o nome errado ao recurso que de fato aparece no trecho. Para conferir, localize o antecedente e veja se ele foi repetido, trocado por outra palavra ou simplesmente omitido.",
       "macete": "Verbo sem sujeito claro: procure a elipse.",
       "erroComum": "Chamar pronome pessoal de demonstrativo.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "emprego dos artigos definidos no texto"
     },
     "comentario": {
-      "resolucao": "B. Os dois definidos retomam referentes já apresentados, um por reclassificação e outro por repetição.\n\nAlternativa por alternativa:\nA) Errada: Errada: o documento cartográfico não é novo; é o mapa.\nB) Certa: Correta: reclassifica o mapa e repete o substantivo “caderno”.\nC) Errada: Errada: o definido se deve à menção anterior, não a conhecimento prévio da biblioteca.\nD) Errada: Errada: a remissão é para trás, e não para a frente.\nE) Errada: Errada: “a peça” é hiperônimo que retoma o mapa, com artigo definido.",
+      "resolucao": "B. Os dois definidos retomam referentes já apresentados, um por reclassificação e outro por repetição.\n\nAlternativa por alternativa:\nA) Errada: O documento cartográfico não é novo; é o mapa.\nB) Certa: Reclassifica o mapa e repete o substantivo “caderno”.\nC) Errada: O definido se deve à menção anterior, não a conhecimento prévio da biblioteca.\nD) Errada: A remissão é para trás, e não para a frente.\nE) Errada: “a peça” é hiperônimo que retoma o mapa, com artigo definido.",
       "fundamento": "Artigo e referente conhecido\n\nO artigo indefinido costuma apresentar um referente novo, como “um mapa manuscrito”, e o definido retoma o que já foi introduzido. “O documento cartográfico” é outra descrição do mesmo mapa, e “o caderno” repete o substantivo. Mais adiante, “a peça” retoma o mapa por hiperônimo. Toda retomada é anafórica, pois o leitor busca o antecedente nas frases anteriores. O texto é curto e encadeado, o que permite acompanhar cada referente sem ambiguidade entre os dois objetos.",
       "macete": "Indefinido apresenta; definido retoma.",
       "erroComum": "Achar que hiperônimo não aceita definido.",
@@ -239,7 +239,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "poderia substituir corretamente o vocábulo “Entrementes”"
     },
     "comentario": {
-      "resolucao": "B. “Entrementes” equivale a “enquanto isso”.\n\nAlternativa por alternativa:\nA) Errada: Errada: “além disso” soma argumentos, sem noção de simultaneidade.\nB) Certa: Correta: indica o que ocorre no mesmo intervalo de tempo.\nC) Errada: Errada: “apesar disso” é concessivo.\nD) Errada: Errada: “em contrapartida” é contraste.\nE) Errada: Errada: “por outro lado” apresenta outro ângulo, sem tempo.",
+      "resolucao": "B. “Entrementes” equivale a “enquanto isso”.\n\nAlternativa por alternativa:\nA) Errada: “além disso” soma argumentos, sem noção de simultaneidade.\nB) Certa: Indica o que ocorre no mesmo intervalo de tempo.\nC) Errada: “apesar disso” é concessivo.\nD) Errada: “em contrapartida” é contraste.\nE) Errada: “por outro lado” apresenta outro ângulo, sem tempo.",
       "fundamento": "Advérbios de tempo\n\n“Entrementes” é advérbio de uso formal que significa nesse meio-tempo, enquanto isso. Marca que um fato se passa em paralelo a outro. Trocá-lo por conectivos de adição, concessão ou contraste alteraria a relação lógica do parágrafo, criando oposição ou mero acréscimo onde há simultaneidade temporal. A única expressão equivalente é “enquanto isso”. Vale observar que o sentido temporal prevalece mesmo quando o período também apresenta certo contraste de situações.",
       "macete": "“Entre” indica intervalo de tempo.",
       "erroComum": "Ler o termo como contraste.",
@@ -280,7 +280,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "mecanismos de coesão textual"
     },
     "comentario": {
-      "resolucao": "C. I e II procedem; “uma” introduz referente e se articula ao restante do texto.\n\nAlternativa por alternativa:\nA) Errada: Errada: a II também está correta. Por isso, não serve.\nB) Errada: Errada: a I também está correta. Por isso, não serve.\nC) Certa: Correta: “Ademais” soma ideias e “essa” retoma a consciência citada.\nD) Errada: Errada: a III é falsa pelo advérbio “exclusivamente”.\nE) Errada: Errada: a III está errada. Por isso, não serve.",
+      "resolucao": "C. I e II procedem; “uma” introduz referente e se articula ao restante do texto.\n\nAlternativa por alternativa:\nA) Errada: A II também está correta. Por isso, não serve.\nB) Errada: A I também está correta. Por isso, não serve.\nC) Certa: “Ademais” soma ideias e “essa” retoma a consciência citada.\nD) Errada: A III é falsa pelo advérbio “exclusivamente”.\nE) Errada: A III está errada. Por isso, não serve.",
       "fundamento": "Coesão sequencial e referencial\n\n“Ademais” é conector de adição, equivalente a “além disso”. O demonstrativo “essa”, em “essa consciência”, aponta para algo já mencionado, portanto é anafórico. Já o artigo “uma” antes de “Comunicação Consciente” determina o núcleo e participa da construção de referência no parágrafo; dizer que não estabelece relação alguma, e com exclusividade, contraria a função dos determinantes, que sempre se ligam ao nome e ao contexto. Questões com termos como “exclusivamente” ou “sempre” merecem leitura atenta antes de serem aceitas.",
       "macete": "Cuidado com “exclusivamente”.",
       "erroComum": "Negar qualquer função coesiva ao artigo.",
@@ -321,7 +321,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "conectivos acima indicam"
     },
     "comentario": {
-      "resolucao": "C. “Mas” opõe, “além disso” soma e “diante desse cenário” conclui.\n\nAlternativa por alternativa:\nA) Errada: Errada: “mas” não soma, e o último não é explicação.\nB) Errada: Errada: “diante desse cenário” não é causa isolada.\nC) Certa: Correta: oposição, adição e conclusão, nessa ordem.\nD) Errada: Errada: não há concessão nem condição.\nE) Errada: Errada: não há resignação nem alternância.",
+      "resolucao": "C. “Mas” opõe, “além disso” soma e “diante desse cenário” conclui.\n\nAlternativa por alternativa:\nA) Errada: “mas” não soma, e o último não é explicação.\nB) Errada: “diante desse cenário” não é causa isolada.\nC) Certa: Oposição, adição e conclusão, nessa ordem.\nD) Errada: Não há concessão nem condição.\nE) Errada: Não há resignação nem alternância.",
       "fundamento": "Operadores argumentativos\n\nCada conector orienta a leitura. “Mas” contrapõe o avanço do 5G às barreiras no acesso. “Além disso” acrescenta um novo desafio, o da capacitação. “Diante desse cenário” reúne o exposto e introduz o que se deve fazer, funcionando como fechamento conclusivo. Qualquer sequência que troque a oposição por adição, ou a conclusão por condição, quebra o encadeamento do texto. A dica é substituir cada conector por um equivalente, como “porém”, “também” e “portanto”.",
       "macete": "Releia o que cada conector liga.",
       "erroComum": "Ler “diante disso” como causa e parar aí.",
@@ -362,7 +362,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "coesão proporcionada pelos elementos conectores"
     },
     "comentario": {
-      "resolucao": "A. Conjunções ligam as orações em progressão: coesão sequencial frástica.\n\nAlternativa por alternativa:\nA) Certa: Correta: os conectores encadeiam as partes e fazem o texto avançar.\nB) Errada: Errada: não há omissão recuperada no trecho.\nC) Errada: Errada: a parafrástica repete conteúdo com outras palavras.\nD) Errada: Errada: os conectores destacados não substituem um nome.\nE) Errada: Errada: não há retomada por outra palavra lexical.",
+      "resolucao": "A. Conjunções ligam as orações em progressão: coesão sequencial frástica.\n\nAlternativa por alternativa:\nA) Certa: Os conectores encadeiam as partes e fazem o texto avançar.\nB) Errada: Não há omissão recuperada no trecho.\nC) Errada: A parafrástica repete conteúdo com outras palavras.\nD) Errada: Os conectores destacados não substituem um nome.\nE) Errada: Não há retomada por outra palavra lexical.",
       "fundamento": "Coesão sequencial e referencial\n\nA coesão referencial retoma ou antecipa referentes. A sequencial faz o texto progredir por meio de conexões e tempos verbais. Na classificação de Koch, a sequencial frástica avança sem reiterar elementos, usando conectores que estabelecem relações lógicas, como a oposição de “contudo” e a adição de “e”. A sequencial parafrástica, ao contrário, se apoia em repetições e reformulações.",
       "macete": "Conjunção liga e avança: sequencial.",
       "erroComum": "Chamar conector de pró-forma.",
@@ -403,7 +403,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "relação estabelecida entre o primeiro e o segundo parágrafos"
     },
     "comentario": {
-      "resolucao": "E. O primeiro mostra efeitos da desconfiança; o segundo explica como a confiança se firma.\n\nAlternativa por alternativa:\nA) Errada: Errada: o texto não nega a capacidade técnica.\nB) Errada: Errada: a responsabilidade não é atribuída só aos moradores nem só a campanhas.\nC) Errada: Errada: confiança não é apresentada como obediência.\nD) Errada: Errada: não há inversão que afaste o contato institucional.\nE) Certa: Correta: efeitos da falta e condições para construir a confiança.",
+      "resolucao": "E. O primeiro mostra efeitos da desconfiança; o segundo explica como a confiança se firma.\n\nAlternativa por alternativa:\nA) Errada: O texto não nega a capacidade técnica.\nB) Errada: A responsabilidade não é atribuída só aos moradores nem só a campanhas.\nC) Errada: Confiança não é apresentada como obediência.\nD) Errada: Não há inversão que afaste o contato institucional.\nE) Certa: Efeitos da falta e condições para construir a confiança.",
       "fundamento": "Progressão textual\n\nPara relacionar parágrafos, identifique o que cada um faz. O primeiro trata das consequências da desconfiança na relação entre polícia e população e na circulação de informações. O segundo responde como se chega à confiança: experiências previsíveis e coerentes com as instituições. É uma progressão de problema para condição de solução. Opções que invertem, absolutizam ou trocam termos distorcem o encadeamento.",
       "macete": "Resuma cada parágrafo em uma frase.",
       "erroComum": "Aceitar termos absolutos como “invalida”.",
@@ -444,7 +444,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "Quanto aos vocábulos “também”"
     },
     "comentario": {
-      "resolucao": "D. “Também” inclui, e “tampouco” acrescenta uma negação, como “também não”.\n\nAlternativa por alternativa:\nA) Errada: Errada: não são intensificadores. Por isso, não serve.\nB) Errada: Errada: não exprimem tempo nem condição.\nC) Errada: Errada: “tampouco” reforça a negação, não a anula.\nD) Certa: Correta: ambos somam ideias ao encadeamento.\nE) Errada: Errada: não restringem nem indicam dúvida.",
+      "resolucao": "D. “Também” inclui, e “tampouco” acrescenta uma negação, como “também não”.\n\nAlternativa por alternativa:\nA) Errada: Não são intensificadores. Por isso, não serve.\nB) Errada: Não exprimem tempo nem condição.\nC) Errada: “tampouco” reforça a negação, não a anula.\nD) Certa: Ambos somam ideias ao encadeamento.\nE) Errada: Não restringem nem indicam dúvida.",
       "fundamento": "Advérbios de inclusão\n\n“Também” indica que algo se junta ao que foi dito, com sentido afirmativo. “Tampouco” faz a mesma soma no campo negativo e equivale a “também não” ou “nem”. Os dois contribuem para a coesão sequencial, ligando proposições. Não mudam o grau de adjetivos, não marcam tempo nem condição, e não expressam dúvida. A diferença entre eles está apenas na polaridade.",
       "macete": "Tampouco é “também não”.",
       "erroComum": "Ler “tampouco” como atenuante.",
@@ -485,7 +485,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "No segmento “Se, ao contrário"
     },
     "comentario": {
-      "resolucao": "B. A expressão apresenta a subnotificação como explicação oposta à queda real.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se compara queda com aumento, e sim duas causas da queda.\nB) Certa: Correta: contrapõe o sentido da redução como prova de êxito.\nC) Errada: Errada: não é consequência, mas hipótese alternativa.\nD) Errada: Errada: o texto não mantém que a queda comprova o êxito.\nE) Errada: Errada: não retoma a oposição entre tecnologia e participação.",
+      "resolucao": "B. A expressão apresenta a subnotificação como explicação oposta à queda real.\n\nAlternativa por alternativa:\nA) Errada: Não se compara queda com aumento, e sim duas causas da queda.\nB) Certa: Contrapõe o sentido da redução como prova de êxito.\nC) Errada: Não é consequência, mas hipótese alternativa.\nD) Errada: O texto não mantém que a queda comprova o êxito.\nE) Errada: Não retoma a oposição entre tecnologia e participação.",
       "fundamento": "Contraste entre hipóteses\n\n“Ao contrário” marca a passagem para uma possibilidade que se opõe à anterior. Antes, considera-se uma redução acompanhada de mais confiança, o que indicaria melhora. Depois, supõe-se que a queda resulte de subnotificação, hipótese em que o mesmo número não serve de evidência de avanço. A relação é de contraste entre explicações, e não de consequência ou de concessão.",
       "macete": "Ache os dois polos que se opõem.",
       "erroComum": "Opor números em vez de explicações.",

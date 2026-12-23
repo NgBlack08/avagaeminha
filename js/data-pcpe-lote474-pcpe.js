@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "O número"
     },
     "comentario": {
-      "resolucao": "A. Racionalizando, 100(3√2 + 1)/(√2 – 1) = 100(7 + 4√2), aproximadamente 1.266.\n\nAlternativa por alternativa:\nA) Certa: Correta: o valor é cerca de 1.266. É a resposta.\nB) Errada: Errada: não chega a 1.500. Por isso, não serve.\nC) Errada: Errada: fica muito abaixo de 2.000.\nD) Errada: Errada: é maior que 500. Por isso, não serve.\nE) Errada: Errada: supera 1.000. Por isso, não serve.",
+      "resolucao": "A. Racionalizando, 100(3√2 + 1)/(√2 – 1) = 100(7 + 4√2), aproximadamente 1.266.\n\nAlternativa por alternativa:\nA) Certa: O valor é cerca de 1.266. É a resposta.\nB) Errada: Não chega a 1.500. Por isso, não serve.\nC) Errada: Fica muito abaixo de 2.000.\nD) Errada: É maior que 500. Por isso, não serve.\nE) Errada: Supera 1.000. Por isso, não serve.",
       "fundamento": "Matemática — radiciação e racionalização\n\nPrimeiro simplifica-se √18 = √(9·2) = 3√2. Para eliminar o radical do denominador, multiplicam-se numerador e denominador pelo conjugado √2 + 1. O denominador vira (√2)² – 1 = 1. No numerador, (3√2 + 1)(√2 + 1) = 6 + 3√2 + √2 + 1 = 7 + 4√2. Assim, o número é 100(7 + 4√2). Usando √2 ≈ 1,414, temos 100 × 12,657 ≈ 1.265,7, entre 1.000 e 1.500. Aproximar os radicais logo no começo acumula erro, enquanto a racionalização deixa a conta exata até o último passo.",
       "macete": "Conjugado: troca o sinal para sumir com a raiz.",
       "erroComum": "Errar √18 como 9 ou esquecer de distribuir o produto.",
@@ -74,7 +74,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "destacados para atuar nos três distritos"
     },
     "comentario": {
-      "resolucao": "D. N = 220 mulheres fora de Campeche + 330 policiais de Campeche = 550, metade dos 1.100.\n\nAlternativa por alternativa:\nA) Errada: Errada: 550 é 50%, e não menos de 33%.\nB) Errada: Errada: 50% fica acima de 38%. Por isso, não serve.\nC) Errada: Errada: 50% também supera 44%. Por isso, não serve.\nD) Certa: Correta: 50% está entre 45% e 52%. É a resposta.\nE) Errada: Errada: 50% é menor que 53%. Por isso, não serve.",
+      "resolucao": "D. N = 220 mulheres fora de Campeche + 330 policiais de Campeche = 550, metade dos 1.100.\n\nAlternativa por alternativa:\nA) Errada: 550 é 50%, e não menos de 33%.\nB) Errada: 50% fica acima de 38%. Por isso, não serve.\nC) Errada: 50% também supera 44%. Por isso, não serve.\nD) Certa: 50% está entre 45% e 52%. É a resposta.\nE) Errada: 50% é menor que 53%. Por isso, não serve.",
       "fundamento": "Matemática — porcentagem e leitura de tabela\n\nAs mulheres que não foram para Campeche são as do Centro e do Ribeirão da Ilha: 140 + 80 = 220. O total enviado a Campeche é 240 homens mais 90 mulheres, 330 policiais. Logo, N = 220 + 330 = 550. Confere-se o total geral pela tabela: 350 + 140 + 240 + 90 + 200 + 80 = 1.100. A razão N/1.100 é 550/1.100 = 0,5, ou seja, 50% do efetivo. O enunciado combina dois grupos disjuntos: os homens do Centro e do Ribeirão da Ilha ficam de fora, e nenhuma policial é contada duas vezes.",
       "macete": "Quebre a frase em dois grupos antes de somar.",
       "erroComum": "Contar as mulheres de Campeche duas vezes.",
@@ -114,7 +114,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "quantidade de escolhas possíveis de caixas"
     },
     "comentario": {
-      "resolucao": "D. São 5 opções para o primeiro, 4 para o segundo e 3 para o terceiro: 60.\n\nAlternativa por alternativa:\nA) Errada: Errada: 6 é apenas 3!, a permutação dos clientes.\nB) Errada: Errada: 10 é a combinação C(5,3), que ignora quem vai a cada caixa.\nC) Errada: Errada: 15 é o produto 5 × 3. Por isso, não serve.\nD) Certa: Correta: 5 × 4 × 3 = 60. É a resposta.\nE) Errada: Errada: 120 é 5!, como se houvesse cinco clientes.",
+      "resolucao": "D. São 5 opções para o primeiro, 4 para o segundo e 3 para o terceiro: 60.\n\nAlternativa por alternativa:\nA) Errada: 6 é apenas 3!, a permutação dos clientes.\nB) Errada: 10 é a combinação C(5,3), que ignora quem vai a cada caixa.\nC) Errada: 15 é o produto 5 × 3. Por isso, não serve.\nD) Certa: 5 × 4 × 3 = 60. É a resposta.\nE) Errada: 120 é 5!, como se houvesse cinco clientes.",
       "fundamento": "Análise combinatória — arranjo simples\n\nOs três clientes são atendidos simultaneamente, portanto não podem ocupar o mesmo caixa. Importa qual cliente vai a qual caixa: trocar os caixas entre duas pessoas gera outra escolha. Pelo princípio multiplicativo, o primeiro cliente tem 5 caixas, o segundo 4 e o terceiro 3, o que dá A(5,3) = 5!/(5 – 3)! = 60. A combinação C(5,3) = 10 contaria apenas quais três caixas seriam usados, sem distribuí-los entre as pessoas. O gráfico e as funções do texto pertencem a itens anteriores e não interferem nesta contagem.",
       "macete": "Pessoas diferentes em lugares diferentes: a ordem importa.",
       "erroComum": "Usar combinação e responder 10.",
@@ -154,7 +154,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "ser mulher ou de ser alguém"
     },
     "comentario": {
-      "resolucao": "B. P = (530 + 390 – 210)/1.040 = 710/1.040, cerca de 0,683.\n\nAlternativa por alternativa:\nA) Errada: Errada: 0,683 não chega a 0,71. Por isso, não serve.\nB) Certa: Correta: 0,683 está entre 0,65 e 0,70.\nC) Errada: Errada: o valor supera 0,64. Por isso, não serve.\nD) Errada: Errada: fica acima de 0,59. Por isso, não serve.\nE) Errada: Errada: fica muito acima de 0,54. Por isso, não serve.",
+      "resolucao": "B. P = (530 + 390 – 210)/1.040 = 710/1.040, cerca de 0,683.\n\nAlternativa por alternativa:\nA) Errada: 0,683 não chega a 0,71. Por isso, não serve.\nB) Certa: 0,683 está entre 0,65 e 0,70.\nC) Errada: O valor supera 0,64. Por isso, não serve.\nD) Errada: Fica acima de 0,59. Por isso, não serve.\nE) Errada: Fica muito acima de 0,54. Por isso, não serve.",
       "fundamento": "Probabilidade — união de eventos\n\nPara a união, usa-se P(A ou B) = P(A) + P(B) – P(A e B). Há 530 mulheres. O pirarucu de casaca foi pedido por 180 homens e 210 mulheres, 390 pessoas. As 210 mulheres desse prato aparecem nas duas contagens e devem ser descontadas uma vez. Assim, o número favorável é 530 + 390 – 210 = 710, e a probabilidade é 710/1.040 ≈ 0,6827. Um jeito equivalente é somar todas as mulheres (530) aos homens que pediram casaca (180), grupos sem sobreposição. O total de 1.040 confere com 510 homens mais 530 mulheres.",
       "macete": "Ou: soma e tira a interseção.",
       "erroComum": "Somar 530 + 390 e esquecer as 210 repetidas.",
@@ -194,7 +194,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "pertence ao domínio"
     },
     "comentario": {
-      "resolucao": "D. As duas raízes exigem radicandos não negativos: t ≥ 6 e t ≤ 15.\n\nAlternativa por alternativa:\nA) Errada: Errada: abaixo de 6 a primeira raiz não existe.\nB) Errada: Errada: 9 não é limite de nenhuma das condições.\nC) Errada: Errada: o limite superior é 15, e não 12.\nD) Certa: Correta: o domínio é o intervalo de 6 a 15.\nE) Errada: Errada: o limite inferior é 6, e não 9.",
+      "resolucao": "D. As duas raízes exigem radicandos não negativos: t ≥ 6 e t ≤ 15.\n\nAlternativa por alternativa:\nA) Errada: Abaixo de 6 a primeira raiz não existe.\nB) Errada: 9 não é limite de nenhuma das condições.\nC) Errada: O limite superior é 15, e não 12.\nD) Certa: O domínio é o intervalo de 6 a 15.\nE) Errada: O limite inferior é 6, e não 9.",
       "fundamento": "Funções — domínio de raiz quadrada\n\nUma raiz quadrada real só existe quando o radicando é maior ou igual a zero. Na primeira parcela, 2t – 12 ≥ 0 leva a t ≥ 6. Na segunda, 9 – 3t/5 ≥ 0 leva a 3t/5 ≤ 9 e, portanto, t ≤ 15. Como F(t) soma as duas raízes, é preciso satisfazer as duas condições ao mesmo tempo, o que é a interseção dos intervalos: 6 ≤ t ≤ 15. O tempo de chegada, em minutos, fica entre 6 e 15. Nos extremos uma das raízes vale zero, o que é permitido e não exclui o ponto.",
       "macete": "Cada raiz impõe uma condição; junte todas.",
       "erroComum": "Resolver apenas uma desigualdade ou inverter o sinal.",
@@ -234,7 +234,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "representa o gráfico de uma função"
     },
     "comentario": {
-      "resolucao": "E. O menor valor desenhado fica perto de –29.000, acima de –30.000, e nos extremos a função é positiva.\n\nAlternativa por alternativa:\nA) Errada: Errada: o gráfico passa por outros quadrantes, pois há x e y negativos.\nB) Errada: Errada: quatro raízes exigem grau ao menos 4, se for polinomial.\nC) Errada: Errada: o gráfico corta o eixo x quatro vezes, não mais de seis.\nD) Errada: Errada: o domínio inclui valores além de –15 e de 45.\nE) Certa: Correta: a imagem fica acima de –30.000.",
+      "resolucao": "E. O menor valor desenhado fica perto de –29.000, acima de –30.000, e nos extremos a função é positiva.\n\nAlternativa por alternativa:\nA) Errada: O gráfico passa por outros quadrantes, pois há x e y negativos.\nB) Errada: Quatro raízes exigem grau ao menos 4, se for polinomial.\nC) Errada: O gráfico corta o eixo x quatro vezes, não mais de seis.\nD) Errada: O domínio inclui valores além de –15 e de 45.\nE) Certa: A imagem fica acima de –30.000.",
       "fundamento": "Funções — imagem, domínio e zeros pelo gráfico\n\nO gráfico tem forma de W: desce de valores altos à esquerda, atinge um mínimo perto de x = –4 com y em torno de –29.000, sobe a um máximo local próximo de 16.000, desce a um segundo mínimo, cerca de –18.000, e volta a subir. Os zeros são quatro, um entre –15 e 0, outro entre 0 e 15, outro pouco antes de 30 e o último pouco antes de 45. Como f é positiva para x ≤ –15 e x ≥ 45, o menor valor está no intervalo central e é o primeiro mínimo. Portanto toda a imagem está no intervalo (–30.000, ∞).",
       "macete": "Imagem lê no eixo y; domínio, no eixo x.",
       "erroComum": "Confundir o número de raízes com o grau ou o domínio com o trecho desenhado.",
@@ -274,7 +274,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "progressão aritmética"
     },
     "comentario": {
-      "resolucao": "B. a1 = 855 e a3 = 859 dão razão 2; a soma dos dez termos é 8.640.\n\nAlternativa por alternativa:\nA) Errada: Errada: 8.640 é maior que 8.637. Por isso, não serve.\nB) Certa: Correta: 8.640 está entre 8.638 e 8.644.\nC) Errada: Errada: a soma não passa de 8.645. Por isso, não serve.\nD) Errada: Errada: 8.640 fica abaixo de 8.659.\nE) Errada: Errada: 8.640 é menor que 8.652. Por isso, não serve.",
+      "resolucao": "B. a1 = 855 e a3 = 859 dão razão 2; a soma dos dez termos é 8.640.\n\nAlternativa por alternativa:\nA) Errada: 8.640 é maior que 8.637. Por isso, não serve.\nB) Certa: 8.640 está entre 8.638 e 8.644.\nC) Errada: A soma não passa de 8.645. Por isso, não serve.\nD) Errada: 8.640 fica abaixo de 8.659.\nE) Errada: 8.640 é menor que 8.652. Por isso, não serve.",
       "fundamento": "Progressão aritmética — soma dos termos\n\nNa figura, janeiro registra 855 ocorrências e maio, 859. Esses são o primeiro e o terceiro termos da progressão: a3 = a1 + 2r, logo 859 = 855 + 2r e r = 2. O décimo termo é a10 = a1 + 9r = 855 + 18 = 873. A soma dos dez primeiros é S10 = (a1 + a10)·10/2 = (855 + 873)·5 = 8.640. Atenção: maio não é o terceiro mês, mas o enunciado o coloca como o terceiro termo da sequência inventada, e não como o quinto. Ignorar essa redefinição levaria a razão 1 e a uma soma diferente.",
       "macete": "O terceiro termo está dois passos à frente do primeiro.",
       "erroComum": "Tratar maio como quinto termo e obter razão 1.",
@@ -314,7 +314,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "perímetro da figura identificada"
     },
     "comentario": {
-      "resolucao": "D. A figura B é um triângulo retângulo de catetos 4 m e 1,5 m; o perímetro é cerca de 9,77 m.\n\nAlternativa por alternativa:\nA) Errada: Errada: 9,77 m é muito maior que 7,8 m.\nB) Errada: Errada: passa de 8,6 m. Por isso, não serve.\nC) Errada: Errada: passa de 9,4 m. Por isso, não serve.\nD) Certa: Correta: 9,77 m está entre 9,4 e 10,2 m.\nE) Errada: Errada: não chega a 10,2 m. Por isso, não serve.",
+      "resolucao": "D. A figura B é um triângulo retângulo de catetos 4 m e 1,5 m; o perímetro é cerca de 9,77 m.\n\nAlternativa por alternativa:\nA) Errada: 9,77 m é muito maior que 7,8 m.\nB) Errada: Passa de 8,6 m. Por isso, não serve.\nC) Errada: Passa de 9,4 m. Por isso, não serve.\nD) Certa: 9,77 m está entre 9,4 e 10,2 m.\nE) Errada: Não chega a 10,2 m. Por isso, não serve.",
       "fundamento": "Geometria plana — teorema de Pitágoras e perímetro\n\nNo desenho, cada triângulo B se apoia em uma base horizontal que vai da extremidade externa do pilar C até o início do triângulo A: 2 m + 2 m = 4 m. A altura é 1,5 m, a diferença de nível entre o topo de C e a base de A. A hipotenusa vale √(4² + 1,5²) = √18,25 ≈ 4,27 m. O perímetro é 4 + 1,5 + 4,27 ≈ 9,77 m, portanto entre 9,4 m e 10,2 m. Somar apenas os catetos daria 5,5 m, e usar base 2 m esqueceria metade da largura indicada na cota.",
       "macete": "Perímetro é contorno: não esqueça a hipotenusa.",
       "erroComum": "Usar 2 m como base e errar o comprimento da figura.",
@@ -354,7 +354,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "área do triângulo ABC"
     },
     "comentario": {
-      "resolucao": "C. Do retângulo de 4 por 6 subtraem-se os três triângulos externos, restando 8 cm².\n\nAlternativa por alternativa:\nA) Errada: Errada: 6 cm² seria apenas o triângulo da direita.\nB) Errada: Errada: 7 cm² não resulta da decomposição.\nC) Certa: Correta: 24 – (8 + 6 + 2) = 8 cm². É a resposta.\nD) Errada: Errada: 12 cm² é a metade do retângulo.\nE) Errada: Errada: 16 cm² é a soma das áreas externas.",
+      "resolucao": "C. Do retângulo de 4 por 6 subtraem-se os três triângulos externos, restando 8 cm².\n\nAlternativa por alternativa:\nA) Errada: 6 cm² seria apenas o triângulo da direita.\nB) Errada: 7 cm² não resulta da decomposição.\nC) Certa: 24 – (8 + 6 + 2) = 8 cm². É a resposta.\nD) Errada: 12 cm² é a metade do retângulo.\nE) Errada: 16 cm² é a soma das áreas externas.",
       "fundamento": "Geometria plana — área de triângulo inscrito em retângulo\n\nCompletando o retângulo pontilhado, ele tem 4 cm de largura e 6 cm de altura, área 24 cm². O ponto C fica no canto inferior direito, A no lado esquerdo a 4 cm da base e B no lado superior a 2 cm do canto direito, ou seja, a 2 cm do canto esquerdo. Fora do triângulo ABC há três triângulos retângulos: sob A, catetos 4 e 4, área 8; à direita, catetos 2 e 6, área 6; e no canto superior esquerdo, catetos 2 e 2, área 2. A área pedida é 24 – 16 = 8 cm². Não há fórmula direta porque nenhum lado de ABC é horizontal.",
       "macete": "Triângulo torto: retângulo menos as sobras.",
       "erroComum": "Calcular apenas uma das sobras ou somar em vez de subtrair.",
@@ -394,7 +394,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "área da fachada do quartel"
     },
     "comentario": {
-      "resolucao": "A. A área é 11 × 6,4 menos o vão retangular de 10 × 5 e o semicírculo de raio 1, cerca de 18,83 m².\n\nAlternativa por alternativa:\nA) Certa: Correta: 18,83 m² é inferior a 20 m².\nB) Errada: Errada: fica abaixo de 20,1 m². Por isso, não serve.\nC) Errada: Errada: não passa de 21,6 m². Por isso, não serve.\nD) Errada: Errada: fica longe de 20,6 m². Por isso, não serve.\nE) Errada: Errada: é menor que 21,1 m². Por isso, não serve.",
+      "resolucao": "A. A área é 11 × 6,4 menos o vão retangular de 10 × 5 e o semicírculo de raio 1, cerca de 18,83 m².\n\nAlternativa por alternativa:\nA) Certa: 18,83 m² é inferior a 20 m².\nB) Errada: Fica abaixo de 20,1 m². Por isso, não serve.\nC) Errada: Não passa de 21,6 m². Por isso, não serve.\nD) Errada: Fica longe de 20,6 m². Por isso, não serve.\nE) Errada: É menor que 21,1 m². Por isso, não serve.",
       "fundamento": "Geometria plana — área por subtração\n\nA fachada é um retângulo de largura 0,5 + 4 + 1 + 1 + 4 + 0,5 = 11 m e altura 5 + 1 + 0,4 = 6,4 m, com 70,4 m². Dele se retiram as partes vazias. Sob a viga há um retângulo entre os pilares, com 11 – 2 × 0,5 = 10 m de largura e 5 m de altura, 50 m². Acima dele, no centro, há um semicírculo de diâmetro 2 m (1 + 1) e altura 1 m, de área π·1²/2 ≈ 1,57 m². Logo, a fachada mede 70,4 – 50 – 1,57 ≈ 18,83 m². Trocar o raio por 2 ou esquecer o arco mudaria o resultado.",
       "macete": "Retângulo cheio menos os vazios.",
       "erroComum": "Esquecer o semicírculo ou usar 2 m como raio.",
@@ -434,7 +434,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "escada com 15 metros de comprimento"
     },
     "comentario": {
-      "resolucao": "D. A base mede 9 m; para alcançar 40 m, a escada precisa de 41 m.\n\nAlternativa por alternativa:\nA) Errada: Errada: 24 não é a hipotenusa do triângulo ampliado.\nB) Errada: Errada: 27 é menor que a própria altura de 40 m.\nC) Errada: Errada: 37 não satisfaz o teorema. Por isso, não serve.\nD) Certa: Correta: √(40² + 9²) = 41. É a resposta.\nE) Errada: Errada: 43 é a soma de 15 com 28. Por isso, não serve.",
+      "resolucao": "D. A base mede 9 m; para alcançar 40 m, a escada precisa de 41 m.\n\nAlternativa por alternativa:\nA) Errada: 24 não é a hipotenusa do triângulo ampliado.\nB) Errada: 27 é menor que a própria altura de 40 m.\nC) Errada: 37 não satisfaz o teorema. Por isso, não serve.\nD) Certa: √(40² + 9²) = 41. É a resposta.\nE) Errada: 43 é a soma de 15 com 28. Por isso, não serve.",
       "fundamento": "Geometria plana — teorema de Pitágoras\n\nPrimeiro acha-se a distância horizontal entre A e a parede, com a escada de 15 m e a altura de 12 m: x² = 15² – 12² = 81, logo x = 9 m. O ponto C está 28 m acima de B, a 12 + 28 = 40 m do solo. A nova escada é a hipotenusa do triângulo de catetos 40 e 9: L² = 1.600 + 81 = 1.681 e L = 41 m. Somar 15 + 28 = 43 não funciona porque as duas escadas partem do mesmo ponto A, mas têm direções diferentes. O par 9, 40, 41 é um terno pitagórico que vale memorizar.",
       "macete": "Ache a base primeiro e reaproveite no novo triângulo.",
       "erroComum": "Somar comprimentos de escadas de inclinações diferentes.",
@@ -474,7 +474,7 @@ const QUESTOES_PCPE_LOTE474 = [
       "palavraCritica": "volume desse sólido"
     },
     "comentario": {
-      "resolucao": "D. A seção frontal tem 8,8 m²; multiplicada pela profundidade de 12 m, dá 105,6 m³.\n\nAlternativa por alternativa:\nA) Errada: Errada: 105,6 é maior que 103,3. Por isso, não serve.\nB) Errada: Errada: não fica entre 103,4 e 103,9.\nC) Errada: Errada: supera 104,4. Por isso, não serve.\nD) Certa: Correta: 105,6 m³ é superior a 105 m³.\nE) Errada: Errada: passa de 104,9. Por isso, não serve.",
+      "resolucao": "D. A seção frontal tem 8,8 m²; multiplicada pela profundidade de 12 m, dá 105,6 m³.\n\nAlternativa por alternativa:\nA) Errada: 105,6 é maior que 103,3. Por isso, não serve.\nB) Errada: Não fica entre 103,4 e 103,9.\nC) Errada: Supera 104,4. Por isso, não serve.\nD) Certa: 105,6 m³ é superior a 105 m³.\nE) Errada: Passa de 104,9. Por isso, não serve.",
       "fundamento": "Geometria espacial — volume de prisma\n\nO telhado é um prisma cuja base é a figura vista em B, com 11 m de largura (soma das cotas 0,5 + 4 + 1 + 1 + 4 + 0,5), formada por um retângulo de 0,40 m e um triângulo de 0,80 m de altura. A área do retângulo é 11 × 0,4 = 4,4 m² e a do triângulo, 11 × 0,8/2 = 4,4 m². A seção soma 8,8 m². Como o sólido se estende por 12 m, medida dada em A, o volume é 8,8 × 12 = 105,6 m³. Usar centímetros sem converter ou esquecer de dividir o triângulo por 2 são as falhas que os intervalos próximos tentam pegar.",
       "macete": "Volume de prisma: área da frente vezes profundidade.",
       "erroComum": "Esquecer a divisão por 2 do triângulo ou misturar unidades.",

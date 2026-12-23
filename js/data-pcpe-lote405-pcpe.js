@@ -33,7 +33,7 @@ const QUESTOES_PCPE_LOTE405 = [
       "palavraCritica": "Servidor habilitado em concurso público"
     },
     "comentario": {
-      "resolucao": "D. A estabilidade é adquirida com três anos de efetivo exercício.\n\nAlternativa por alternativa:\nA) Errada: Errada: quatro anos não é o prazo constitucional.\nB) Errada: Errada: um ano não basta para adquirir a estabilidade.\nC) Errada: Errada: dois anos era o prazo anterior à reforma de 1998.\nD) Certa: Correta: três anos, com avaliação especial de desempenho.",
+      "resolucao": "D. A estabilidade é adquirida com três anos de efetivo exercício.\n\nAlternativa por alternativa:\nA) Errada: Quatro anos não é o prazo constitucional.\nB) Errada: Um ano não basta para adquirir a estabilidade.\nC) Errada: Dois anos era o prazo anterior à reforma de 1998.\nD) Certa: Três anos, com avaliação especial de desempenho.",
       "fundamento": "CF, art. 41, caput e § 4º\n\nO art. 41 diz: “São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público”. A Emenda Constitucional 19/1998 elevou o prazo de dois para três anos, e o § 4º exige, como condição, a avaliação especial de desempenho por comissão criada para isso. A Lei 8.112 ainda menciona vinte e quatro meses de estágio, mas prevalece o prazo constitucional. Concurso, três anos e avaliação são requisitos cumulativos. Atenção ao enunciado, que já informa a avaliação feita: falta apenas o tempo de exercício.",
       "macete": "Três anos mais avaliação.",
       "erroComum": "Usar os dois anos anteriores à reforma.",
@@ -71,7 +71,7 @@ const QUESTOES_PCPE_LOTE405 = [
       "palavraCritica": "dessas duas modalidades de estabilidade"
     },
     "comentario": {
-      "resolucao": "C. A estabilidade excepcional do ADCT não alcançou comissionados nem cargos de livre exoneração.\n\nAlternativa por alternativa:\nA) Errada: Errada: o ADCT deu estabilidade, mas não efetividade, a quem entrou sem concurso.\nB) Errada: Errada: a sentença não é a única forma de perda do cargo.\nC) Certa: Correta: o ADCT exclui cargos em comissão, funções de confiança e livre exoneração.\nD) Errada: Errada: o celetista não recebe a estabilidade do art. 41.",
+      "resolucao": "C. A estabilidade excepcional do ADCT não alcançou comissionados nem cargos de livre exoneração.\n\nAlternativa por alternativa:\nA) Errada: O ADCT deu estabilidade, mas não efetividade, a quem entrou sem concurso.\nB) Errada: A sentença não é a única forma de perda do cargo.\nC) Certa: O ADCT exclui cargos em comissão, funções de confiança e livre exoneração.\nD) Errada: O celetista não recebe a estabilidade do art. 41.",
       "fundamento": "ADCT, art. 19\n\nO art. 19 do ADCT considerou estáveis os servidores civis da administração direta, autárquica e das fundações públicas que, na promulgação, contavam ao menos cinco anos continuados sem concurso. O texto excluiu os ocupantes de cargos, funções e empregos de confiança ou em comissão e os de livre exoneração. A estabilidade excepcional não traz efetividade, que depende de concurso, e o estável ainda pode perder o cargo por processo administrativo ou avaliação.",
       "macete": "Estável não é efetivo.",
       "erroComum": "Dar efetividade a quem não fez concurso.",
@@ -110,7 +110,7 @@ const QUESTOES_PCPE_LOTE405 = [
       "palavraCritica": "o cargo ocupado por Maria foi extinto"
     },
     "comentario": {
-      "resolucao": "D. Extinto o cargo, o estável fica em disponibilidade com remuneração proporcional.\n\nAlternativa por alternativa:\nA) Errada: Errada: reintegração ocorre quando se invalida a demissão.\nB) Errada: Errada: recondução é o retorno ao cargo anterior por situações específicas.\nC) Errada: Errada: a extinção do cargo não retira a estabilidade.\nD) Certa: Correta: é o que prevê o art. 41, § 3º.\nE) Errada: Errada: não há indenização, e a remuneração proporcional é na disponibilidade.",
+      "resolucao": "D. Extinto o cargo, o estável fica em disponibilidade com remuneração proporcional.\n\nAlternativa por alternativa:\nA) Errada: Reintegração ocorre quando se invalida a demissão.\nB) Errada: Recondução é o retorno ao cargo anterior por situações específicas.\nC) Errada: A extinção do cargo não retira a estabilidade.\nD) Certa: É o que prevê o art. 41, § 3º.\nE) Errada: Não há indenização, e a remuneração proporcional é na disponibilidade.",
       "fundamento": "CF, art. 41, § 3º\n\nO § 3º do art. 41 dispõe: “Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo”. Portanto, Maria continua servidora e aguarda o aproveitamento em cargo compatível, recebendo proporcionalmente ao tempo de serviço. Reintegração decorre da anulação de demissão; recondução é a volta ao cargo de origem, por inabilitação em estágio ou reintegração do anterior ocupante. O aproveitamento posterior é obrigatório em cargo de atribuições e vencimentos compatíveis com o anterior.",
       "macete": "Cargo extinto: disponibilidade proporcional.",
       "erroComum": "Falar em reintegração ou indenização.",
@@ -149,51 +149,12 @@ const QUESTOES_PCPE_LOTE405 = [
       "palavraCritica": "assinale a opção incorreta a respeito do estágio"
     },
     "comentario": {
-      "resolucao": "B. A incorreta é a que nega a homologação antes do fim do estágio.\n\nAlternativa por alternativa:\nA) Afirmação correta: Errada: os fatores listados são os da lei.\nB) Gabarito (afirmação errada): Correta: é a opção falsa, pois a homologação ocorre quatro meses antes do fim.\nC) Afirmação correta: Errada: o inabilitado pode ser exonerado.\nD) Afirmação correta: Errada: a estabilidade olha o tempo e o estágio avalia o desempenho.\nE) Afirmação correta: Errada: o servidor em estágio pode exercer comissão ou direção.",
+      "resolucao": "B. A incorreta é a que nega a homologação antes do fim do estágio.\n\nAlternativa por alternativa:\nA) Afirmação correta: Os fatores listados são os da lei.\nB) Gabarito (afirmação errada): É a opção falsa, pois a homologação ocorre quatro meses antes do fim.\nC) Afirmação correta: O inabilitado pode ser exonerado.\nD) Afirmação correta: A estabilidade olha o tempo e o estágio avalia o desempenho.\nE) Afirmação correta: O servidor em estágio pode exercer comissão ou direção.",
       "fundamento": "Lei 8.112/1990, art. 20 e § 1º\n\nO art. 20 avalia assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade. O § 1º manda submeter a avaliação à homologação quatro meses antes de findo o estágio, sem prejuízo da continuidade da apuração desses fatores. Portanto, a homologação antecipada é a regra legal, e a opção que a condena é a incorreta. O § 3º permite ao servidor em estágio ocupar cargo em comissão ou função de direção na própria entidade.",
       "macete": "Homologação: 4 meses antes do fim.",
       "erroComum": "Achar que só se homologa no último dia.",
       "comoBancaPensa": "Pede a incorreta, escondida entre regras literais."
     }
-  },
-  {
-    "id": "PCPE-31530",
-    "disciplina": "Direito Administrativo",
-    "assunto": "Agentes públicos",
-    "subassunto": "Acumulação de cargos",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão"
-    ],
-    "ano": 2023,
-    "origem": "CEBRASPE 2023, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "Conforme as normas de organização da administração pública, desde que haja compatibilidade de horários, não há vedação de acúmulo de cargo público para",
-    "alternativas": [
-      "dois empregos privativos de profissional de saúde, com profissões regulamentadas.",
-      "um cargo ou emprego privativo de profissional de saúde com outro técnico ou científico.",
-      "dois cargos de professor, apenas nos casos em que um deles seja em área técnica ou científica.",
-      "um cargo de professor com outro exclusivamente administrativo."
-    ],
-    "gabarito": "A",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "não há vedação de acúmulo de cargo público",
-    "cognitivo": {
-      "motivo": "As opções combinam categorias que a lei não mistura.",
-      "palavraCritica": "não há vedação de acúmulo de cargo público"
-    },
-    "comentario": {
-      "resolucao": "A. É possível acumular dois cargos de profissionais de saúde com profissões regulamentadas.\n\nAlternativa por alternativa:\nA) Certa: Correta: é a hipótese do art. 37, XVI, c.\nB) Errada: Errada: o inciso não prevê saúde com cargo técnico ou científico.\nC) Errada: Errada: dois cargos de professor não exigem área técnica.\nD) Errada: Errada: professor acumula com técnico ou científico, e não com administrativo.",
-      "fundamento": "CF, art. 37, XVI\n\nO art. 37, XVI, veda a acumulação, salvo, com compatibilidade de horários, a de dois cargos de professor; a de um cargo de professor com outro técnico ou científico; e a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. A vedação vale também para empregos e funções em toda a administração indireta, e o teto do inciso XI continua aplicável. Lembre ainda que a compatibilidade de horários é condição comum às três hipóteses e deve ser demonstrada no caso concreto, sem limite fixo de horas imposto pela Constituição.",
-      "macete": "Professor, professor e técnico, saúde e saúde.",
-      "erroComum": "Misturar as hipóteses entre si.",
-      "comoBancaPensa": "As opções combinam categorias que a lei não mistura."
-    },
-    "textoApoio": "(Adaptada)"
   },
   {
     "id": "PCPE-57156",
@@ -227,7 +188,7 @@ const QUESTOES_PCPE_LOTE405 = [
       "palavraCritica": "com relação à acumulação de cargos"
     },
     "comentario": {
-      "resolucao": "C. Estão certos os itens I e IV.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item II é falso, pois a participação em conselho não é remunerada.\nB) Errada: Errada: o item III dispensa a compatibilidade exigida pela lei.\nC) Certa: Correta: os itens I e IV reproduzem a lei.\nD) Errada: Errada: o item II é falso. Por isso, não serve.\nE) Errada: Errada: o item III é falso. Por isso, não serve.",
+      "resolucao": "C. Estão certos os itens I e IV.\n\nAlternativa por alternativa:\nA) Errada: O item II é falso, pois a participação em conselho não é remunerada.\nB) Errada: O item III dispensa a compatibilidade exigida pela lei.\nC) Certa: Os itens I e IV reproduzem a lei.\nD) Errada: O item II é falso. Por isso, não serve.\nE) Errada: O item III é falso. Por isso, não serve.",
       "fundamento": "Lei 8.112/1990, arts. 118, 119 e 133\n\nO art. 118, § 3º, permite somar proventos e vencimentos só quando os cargos forem acumuláveis na atividade, o que valida o item I. O art. 119 proíbe remuneração pela participação em órgão de deliberação coletiva. A acumulação lícita depende de compatibilidade de horários comprovada. E o art. 133 dá ao servidor em situação ilegal dez dias para optar, a qualquer tempo que se detecte o caso. Em itens desse tipo, procure a palavra que dispensa exigência legal, pois ela costuma indicar o erro.",
       "macete": "Opção em dez dias; horários sempre comprovados.",
       "erroComum": "Aceitar a remuneração por conselho.",
@@ -266,7 +227,7 @@ const QUESTOES_PCPE_LOTE405 = [
       "palavraCritica": "Acerca da administração pública, julgue os"
     },
     "comentario": {
-      "resolucao": "C. São certos os itens III e IV.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item I é falso, pois a vedação alcança estatais.\nB) Errada: Errada: o item II é falso, pois o prazo não depende de cadastro de reserva.\nC) Certa: Correta: III e IV reproduzem a Constituição.\nD) Errada: Errada: os itens I e II são falsos.\nE) Errada: Errada: os itens I e II são falsos.",
+      "resolucao": "C. São certos os itens III e IV.\n\nAlternativa por alternativa:\nA) Errada: O item I é falso, pois a vedação alcança estatais.\nB) Errada: O item II é falso, pois o prazo não depende de cadastro de reserva.\nC) Certa: III e IV reproduzem a Constituição.\nD) Errada: Os itens I e II são falsos.\nE) Errada: Os itens I e II são falsos.",
       "fundamento": "CF, arts. 37, III, XVI e XVII, e 38, IV\n\nO art. 37, XVII, estende a proibição de acumular às sociedades de economia mista. O prazo de validade do concurso é de até dois anos, prorrogável uma vez por igual período, sem relação com cadastro de reserva. O inciso XVI, c, admite dois cargos de saúde. E o art. 38, IV, diz que o afastamento para mandato eletivo conta tempo para tudo, “exceto para promoção por merecimento”.",
       "macete": "Mandato conta tempo, menos promoção por merecimento.",
       "erroComum": "Isentar as estatais da vedação.",
@@ -304,7 +265,7 @@ const QUESTOES_PCPE_LOTE405 = [
       "palavraCritica": "O detentor de cargo no serviço público"
     },
     "comentario": {
-      "resolucao": "A. Só o vereador pode somar cargo e mandato com compatibilidade de horários.\n\nAlternativa por alternativa:\nA) Certa: Correta: é o que permite o art. 38, III.\nB) Errada: Errada: prefeito deve afastar-se e escolher a remuneração.\nC) Errada: Errada: deputado estadual se afasta do cargo.\nD) Errada: Errada: deputado federal se afasta do cargo.",
+      "resolucao": "A. Só o vereador pode somar cargo e mandato com compatibilidade de horários.\n\nAlternativa por alternativa:\nA) Certa: É o que permite o art. 38, III.\nB) Errada: Prefeito deve afastar-se e escolher a remuneração.\nC) Errada: Deputado estadual se afasta do cargo.\nD) Errada: Deputado federal se afasta do cargo.",
       "fundamento": "CF, art. 38, III\n\nO art. 38, III, diz que, investido no mandato de vereador e havendo compatibilidade de horários, o servidor percebe as vantagens do cargo sem prejuízo da remuneração eletiva; sem compatibilidade, aplica-se a regra do prefeito, com opção de remuneração. Nos mandatos federais, estaduais ou distritais há afastamento obrigatório. Por isso a acumulação remunerada cabe apenas no legislativo municipal. O tema cai com frequência porque a regra do vereador é a única que depende de compatibilidade de horários.",
       "macete": "Só vereador acumula.",
       "erroComum": "Estender a regra aos deputados.",
@@ -343,7 +304,7 @@ const QUESTOES_PCPE_LOTE405 = [
       "palavraCritica": "acumulação de cargos e aos vencimentos e proventos"
     },
     "comentario": {
-      "resolucao": "A. Podem-se acumular aposentadorias de cargos acumuláveis na atividade.\n\nAlternativa por alternativa:\nA) Certa: Correta: a regra da atividade vale para os proventos.\nB) Errada: Errada: há acumulações admitidas, inclusive de proventos.\nC) Errada: Errada: direito adquirido não afasta a vedação constitucional.\nD) Errada: Errada: fora das exceções, o concurso não autoriza acumular.\nE) Errada: Errada: a vedação comporta exceções constitucionais.",
+      "resolucao": "A. Podem-se acumular aposentadorias de cargos acumuláveis na atividade.\n\nAlternativa por alternativa:\nA) Certa: A regra da atividade vale para os proventos.\nB) Errada: Há acumulações admitidas, inclusive de proventos.\nC) Errada: Direito adquirido não afasta a vedação constitucional.\nD) Errada: Fora das exceções, o concurso não autoriza acumular.\nE) Errada: A vedação comporta exceções constitucionais.",
       "fundamento": "CF, arts. 37, § 10, e 40, § 6º\n\nA Constituição ressalva, na vedação de acumular proventos e remuneração, os cargos acumuláveis na atividade, e o art. 40, § 6º, proíbe mais de uma aposentadoria do regime próprio, salvo as decorrentes desses cargos. O Supremo aplica o mesmo critério. Assim, o professor com dois cargos pode receber duas aposentadorias, enquanto a acumulação irregular não gera direito adquirido. O teto remuneratório do art. 37, XI, continua aplicável a cada vínculo, o que não impede a acumulação.",
       "macete": "Pode acumular na inatividade o que podia na atividade.",
       "erroComum": "Ver toda soma de aposentadorias como imoral.",
@@ -381,7 +342,7 @@ const QUESTOES_PCPE_LOTE405 = [
       "palavraCritica": "acumular ilegalmente cargos"
     },
     "comentario": {
-      "resolucao": "C. A acumulação ilegal leva à demissão.\n\nAlternativa por alternativa:\nA) Errada: Errada: a destituição se aplica ao ocupante só de cargo em comissão.\nB) Errada: Errada: a suspensão não é a pena prevista para essa conduta.\nC) Certa: Correta: o art. 132, XII, prevê demissão.\nD) Errada: Errada: a advertência vale para faltas leves.",
+      "resolucao": "C. A acumulação ilegal leva à demissão.\n\nAlternativa por alternativa:\nA) Errada: A destituição se aplica ao ocupante só de cargo em comissão.\nB) Errada: A suspensão não é a pena prevista para essa conduta.\nC) Certa: O art. 132, XII, prevê demissão.\nD) Errada: A advertência vale para faltas leves.",
       "fundamento": "Lei 8.112/1990, arts. 132, XII, e 133\n\nO art. 132, XII, inclui a acumulação ilegal de cargos, empregos ou funções entre as causas de demissão. Antes, o art. 133 dá ao servidor dez dias, após a notificação, para optar por um dos cargos; se a opção é feita no prazo, configura-se boa-fé e há exoneração do outro. Persistindo a irregularidade, apurada em processo sumário, aplica-se a demissão. A demissão é a sanção mais grave ao servidor ativo, ao lado da cassação de aposentadoria para o inativo, e exige processo com ampla defesa.",
       "macete": "Acumulou ilegalmente: opção; senão, demissão.",
       "erroComum": "Aplicar suspensão a falta gravíssima.",

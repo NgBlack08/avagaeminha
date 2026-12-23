@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "função do trecho na introdução da obra"
     },
     "comentario": {
-      "resolucao": "E. O trecho antecipa o caminho do livro: conceitos, análises e comparações.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se limita a explicar conceitos cartográficos.\nB) Errada: Errada: não resume respostas já dadas no prefácio.\nC) Errada: Errada: os capítulos se articulam, não são autônomos.\nD) Errada: Errada: não se hierarquiza a discussão conceitual.\nE) Certa: Correta: apresenta o roteiro que sustentará as discussões.",
+      "resolucao": "E. O trecho antecipa o caminho do livro: conceitos, análises e comparações.\n\nAlternativa por alternativa:\nA) Errada: Não se limita a explicar conceitos cartográficos.\nB) Errada: Não resume respostas já dadas no prefácio.\nC) Errada: Os capítulos se articulam, não são autônomos.\nD) Errada: Não se hierarquiza a discussão conceitual.\nE) Certa: Apresenta o roteiro que sustentará as discussões.",
       "fundamento": "Função introdutória\n\nIntroduções costumam anunciar a organização do que vem, apontando o que será feito e com que ligação. O trecho retoma as perguntas do prefácio e indica que conceitos, análises de casos e comparações servirão de apoio às discussões, o que é um mapa de leitura. Não é síntese de conclusões, nem lista de temas soltos, nem ordem de importância. A pista está na articulação entre as partes, que o texto apresenta como preparação para o que se segue, e não como resultado acabado. A escolha entre antecipar e resumir é o que separa a alternativa E das demais.",
       "macete": "Introdução anuncia o percurso.",
       "erroComum": "Ler o anúncio como conclusão.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "estruturação e à significação da frase"
     },
     "comentario": {
-      "resolucao": "D. A repetição de “a certeza” em paralelo contrapõe duas atitudes diante do exame.\n\nAlternativa por alternativa:\nA) Errada: Errada: são duas certezas diferentes, não a mesma.\nB) Errada: Errada: a negação não diz que toda certeza precisa de dúvida para existir.\nC) Errada: Errada: as orações são restritivas, e vírgulas mudariam o sentido.\nD) Certa: Correta: o paralelismo opõe confiança e obediência.\nE) Errada: Errada: “por dispensar” indica causa, não finalidade.",
+      "resolucao": "D. A repetição de “a certeza” em paralelo contrapõe duas atitudes diante do exame.\n\nAlternativa por alternativa:\nA) Errada: São duas certezas diferentes, não a mesma.\nB) Errada: A negação não diz que toda certeza precisa de dúvida para existir.\nC) Errada: As orações são restritivas, e vírgulas mudariam o sentido.\nD) Certa: O paralelismo opõe confiança e obediência.\nE) Errada: “por dispensar” indica causa, não finalidade.",
       "fundamento": "Paralelismo sintático\n\nA frase nega que dispensar perguntas fortaleça uma certeza e, depois dos dois-pontos, explica a ideia com duas construções paralelas: a certeza que suporta o exame merece confiança; a certeza que o proíbe exige obediência. A repetição do substantivo marca a comparação entre tipos diferentes, identificados por orações adjetivas restritivas, que não podem ser separadas por vírgulas sem mudar o sentido. “Por” introduz causa, a razão negada da solidez.",
       "macete": "Paralelismo serve para comparar.",
       "erroComum": "Tratar as duas certezas como a mesma.",
@@ -116,7 +116,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "contra-argumento que atinge diretamente o fundamento"
     },
     "comentario": {
-      "resolucao": "B. Pesos iguais não impedem favorecimento se foram desenhados para um projeto.\n\nAlternativa por alternativa:\nA) Errada: Errada: o favorecimento de instituições estruturadas não é deliberado pela fórmula.\nB) Certa: Correta: ataca a ideia de que uniformidade basta para impedir escolha dirigida.\nC) Errada: Errada: fala de representatividade, não de favorecimento deliberado.\nD) Errada: Errada: discordância sobre pesos não toca o favorecimento intencional.\nE) Errada: Errada: impede correções, mas não afirma intenção de beneficiar.",
+      "resolucao": "B. Pesos iguais não impedem favorecimento se foram desenhados para um projeto.\n\nAlternativa por alternativa:\nA) Errada: O favorecimento de instituições estruturadas não é deliberado pela fórmula.\nB) Certa: Ataca a ideia de que uniformidade basta para impedir escolha dirigida.\nC) Errada: Fala de representatividade, não de favorecimento deliberado.\nD) Errada: Discordância sobre pesos não toca o favorecimento intencional.\nE) Errada: Impede correções, mas não afirma intenção de beneficiar.",
       "fundamento": "Atacar a premissa\n\nA tese promete eliminar o favorecimento deliberado porque todos recebem os mesmos pesos. O contra-argumento precisa atacar essa ligação: se quem define os indicadores escolhe pesos ajustados às características de um projeto específico, a igualdade de aplicação não impede o benefício intencional. As demais opções apontam limites reais, como desigualdade prévia ou pouca representatividade, mas não envolvem intenção de favorecer, que é o alvo da tese.",
       "macete": "Encontre o salto entre premissa e conclusão.",
       "erroComum": "Escolher um problema verdadeiro, mas irrelevante à tese.",
@@ -156,7 +156,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "dinâmica comportamental"
     },
     "comentario": {
-      "resolucao": "B. Quanto mais alto o cargo, menos se sorri, segundo o autor.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há regra explícita das organizações.\nB) Certa: Correta: liga ascensão hierárquica à supressão da alegria.\nC) Errada: Errada: o fenômeno não se restringe ao nível operacional.\nD) Errada: Errada: a ausência de riso não é o único critério.\nE) Errada: Errada: o autor critica essa associação, em vez de defendê-la.",
+      "resolucao": "B. Quanto mais alto o cargo, menos se sorri, segundo o autor.\n\nAlternativa por alternativa:\nA) Errada: Não há regra explícita das organizações.\nB) Certa: Liga ascensão hierárquica à supressão da alegria.\nC) Errada: O fenômeno não se restringe ao nível operacional.\nD) Errada: A ausência de riso não é o único critério.\nE) Errada: O autor critica essa associação, em vez de defendê-la.",
       "fundamento": "Relação proporcional\n\nO texto descreve que, à medida que alguém sobe na hierarquia, passa a evitar o sorriso, como se a seriedade fosse sinal de competência. Há, portanto, relação de proporcionalidade entre posição e contenção da alegria, apresentada em tom crítico. Alternativas que falam em imposição regulamentar, exclusividade de um nível ou único fator acrescentam ideias que o autor não apresenta, e a que transforma a crítica em defesa inverte o posicionamento.",
       "macete": "Identifique se o autor descreve ou defende.",
       "erroComum": "Ler a descrição como recomendação.",
@@ -197,7 +197,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "depreende-se que a capacidade de inovar"
     },
     "comentario": {
-      "resolucao": "A. Inovar depende de um ambiente que trate erros com autocrítica e leveza.\n\nAlternativa por alternativa:\nA) Certa: Correta: o humor com os próprios erros encoraja a ousadia.\nB) Errada: Errada: não se pede ausência de avaliação.\nC) Errada: Errada: não se defende ignorar diretrizes.\nD) Errada: Errada: o medo da crítica é o obstáculo.\nE) Errada: Errada: rir de si não é ridicularizar os colegas.",
+      "resolucao": "A. Inovar depende de um ambiente que trate erros com autocrítica e leveza.\n\nAlternativa por alternativa:\nA) Certa: O humor com os próprios erros encoraja a ousadia.\nB) Errada: Não se pede ausência de avaliação.\nC) Errada: Não se defende ignorar diretrizes.\nD) Errada: O medo da crítica é o obstáculo.\nE) Errada: Rir de si não é ridicularizar os colegas.",
       "fundamento": "Inferência da condição\n\nO período afirma que a irreverência para questionar o que existe, aliada ao humor para rir dos próprios erros, encoraja os colaboradores a ousar e inovar sem medo. Disso se depreende que o ambiente em que o erro é encarado de maneira leve favorece a criação. O texto não elimina controles nem diretrizes, e rir dos próprios tropeços é diferente de zombar dos demais, o que criaria o temor que se quer evitar. Por isso, a relação correta é entre tolerância ao erro e disposição para criar.",
       "macete": "Sem medo de errar há mais ousadia.",
       "erroComum": "Confundir leveza com falta de regra.",
@@ -238,7 +238,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "relação entre seriedade e bom humor"
     },
     "comentario": {
-      "resolucao": "D. Ambiente saudável equilibra rigor técnico e leveza.\n\nAlternativa por alternativa:\nA) Errada: Errada: o autor não as apresenta como excludentes.\nB) Errada: Errada: o humor não é prêmio por metas.\nC) Errada: Errada: não se prioriza a descontração contra o profissionalismo.\nD) Certa: Correta: sintetiza a convivência ponderada das duas.\nE) Errada: Errada: concentração e motivação não dependem só da eliminação de atitudes.",
+      "resolucao": "D. Ambiente saudável equilibra rigor técnico e leveza.\n\nAlternativa por alternativa:\nA) Errada: O autor não as apresenta como excludentes.\nB) Errada: O humor não é prêmio por metas.\nC) Errada: Não se prioriza a descontração contra o profissionalismo.\nD) Certa: Sintetiza a convivência ponderada das duas.\nE) Errada: Concentração e motivação não dependem só da eliminação de atitudes.",
       "fundamento": "Síntese de posição\n\nNo último parágrafo, o autor recusa a oposição entre ser sério e ter bom humor: defende que o profissionalismo conviva com a leveza, usada com sensibilidade e respeito. A síntese correta preserva os dois elementos e a ideia de dosagem. Alternativas que sacrificam um lado, condicionam o humor ao resultado ou reduzem tudo a um único fator distorcem o equilíbrio que o texto propõe. A palavra “também” e os conectores de soma no parágrafo ajudam a reconhecer a convivência defendida.",
       "macete": "Procure o equilíbrio, não a exclusão.",
       "erroComum": "Ler bom humor como recompensa.",
@@ -279,7 +279,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "forte teor semântico-figurado"
     },
     "comentario": {
-      "resolucao": "C. “Deixar para trás” é abandonar o que ficou obsoleto.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se fala em descartar pessoas.\nB) Errada: Errada: não se trata de esquecer prejuízos.\nC) Certa: Correta: romper com métodos ultrapassados que não servem mais.\nD) Errada: Errada: não há menção a terceirização.\nE) Errada: Errada: não se propõe ignorar críticas.",
+      "resolucao": "C. “Deixar para trás” é abandonar o que ficou obsoleto.\n\nAlternativa por alternativa:\nA) Errada: Não se fala em descartar pessoas.\nB) Errada: Não se trata de esquecer prejuízos.\nC) Certa: Romper com métodos ultrapassados que não servem mais.\nD) Errada: Não há menção a terceirização.\nE) Errada: Não se propõe ignorar críticas.",
       "fundamento": "Sentido figurado\n\nA locução “deixar para trás o que não serve mais” usa a imagem de seguir adiante sem carregar peso inútil. No contexto de inovação, refere-se a processos, hábitos e metodologias superados. A expressão vem junto de “questionar o existente”, o que indica revisão de práticas. Nada autoriza lê-la como demissão, esquecimento de perdas ou rejeição de críticas, que são sentidos ausentes do parágrafo. O mesmo raciocínio vale para qualquer metáfora: primeiro o contexto, depois a imagem.",
       "macete": "Leia a metáfora junto do verbo “questionar”.",
       "erroComum": "Aplicar a metáfora a pessoas.",
@@ -320,7 +320,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "expressão “banho lustral”"
     },
     "comentario": {
-      "resolucao": "B. Banho lustral é purificação: a investigação limpa e prepara as provas.\n\nAlternativa por alternativa:\nA) Errada: Errada: o sentido é positivo, não de contaminação.\nB) Certa: Correta: os atos provisórios depuram e preparam os elementos.\nC) Errada: Errada: não se reduz a formalidade vazia.\nD) Errada: Errada: não se fala em superficialidade.\nE) Errada: Errada: não há ideia de mascarar erros.",
+      "resolucao": "B. Banho lustral é purificação: a investigação limpa e prepara as provas.\n\nAlternativa por alternativa:\nA) Errada: O sentido é positivo, não de contaminação.\nB) Certa: Os atos provisórios depuram e preparam os elementos.\nC) Errada: Não se reduz a formalidade vazia.\nD) Errada: Não se fala em superficialidade.\nE) Errada: Não há ideia de mascarar erros.",
       "fundamento": "Metáfora\n\n“Lustral” vem de lustração, rito de purificação pela água. Ao dizer que os atos provisórios, obtidos por indagação, busca, recolha e constatação, constituem um banho lustral sobre os meios de prova, o autor afirma que a investigação filtra e depura o material, preparando-o para ser usado com legitimidade. As opções que falam em distorção, formalismo ou dissimulação invertem a carga positiva da imagem. O adjetivo “verdadeiro” reforça o valor elogioso que o autor atribui a essa função.",
       "macete": "Lustral lembra purificar.",
       "erroComum": "Associar “banho” a mistura ou sujeira.",
@@ -361,7 +361,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "dinâmica temporal apresentada no texto"
     },
     "comentario": {
-      "resolucao": "C. A investigação também olha o futuro, analisado no presente para prevenir.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se limita a crimes futuros.\nB) Errada: Errada: o passado não é tratado como estático.\nC) Certa: Correta: o futuro vira objeto de análise para evitar o crime.\nD) Errada: Errada: inverte os focos de inteligência e investigação.\nE) Errada: Errada: a repressão não descarta tendências.",
+      "resolucao": "C. A investigação também olha o futuro, analisado no presente para prevenir.\n\nAlternativa por alternativa:\nA) Errada: Não se limita a crimes futuros.\nB) Errada: O passado não é tratado como estático.\nC) Certa: O futuro vira objeto de análise para evitar o crime.\nD) Errada: Inverte os focos de inteligência e investigação.\nE) Errada: A repressão não descarta tendências.",
       "fundamento": "Inferência temporal\n\nA frase diz que o tempo futuro é observado e tratado para evitar a deflagração de evento criminoso no presente, e que, por isso, o tempo da investigação não é só o passado. A inferência é de que a atividade também tem função preventiva, antecipando riscos. Nada no trecho exclui os fatos já ocorridos ou atribui o futuro apenas à inteligência, de modo que somente a alternativa C é sustentada.",
       "macete": "“Não somente” acrescenta, não substitui.",
       "erroComum": "Trocar o acréscimo por exclusividade.",
@@ -402,7 +402,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "objetivo principal do fragmento"
     },
     "comentario": {
-      "resolucao": "C. O autor critica quem tenta expandir o conceito além das fronteiras da investigação.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se entrega o controle a outros setores.\nB) Errada: Errada: não se afirma que só a inteligência é legítima.\nC) Certa: Correta: rejeita posições judiciais e de ordem pública que extrapolam a área.\nD) Errada: Errada: a crítica não é à falta de conceitos.\nE) Errada: Errada: não se defende limitar o investigador a decisões.",
+      "resolucao": "C. O autor critica quem tenta expandir o conceito além das fronteiras da investigação.\n\nAlternativa por alternativa:\nA) Errada: Não se entrega o controle a outros setores.\nB) Errada: Não se afirma que só a inteligência é legítima.\nC) Certa: Rejeita posições judiciais e de ordem pública que extrapolam a área.\nD) Errada: A crítica não é à falta de conceitos.\nE) Errada: Não se defende limitar o investigador a decisões.",
       "fundamento": "Sentido do “malgrado”\n\n“Malgrado” significa apesar de. Ao afirmar que a inteligência integra a teoria da investigação criminal, apesar das concepções judiciais ou de ordem pública, o autor reprova a expansão de outros campos que ultrapassam as fronteiras disciplinares. O objetivo é defender a autonomia teórica e os limites próprios da área, o que afasta as alternativas que propõem transferir o controle ou negam a existência de conceitos.",
       "macete": "“Malgrado” é concessão com crítica.",
       "erroComum": "Ler a ressalva como apoio.",
@@ -443,7 +443,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "estratégia argumentativa utilizada pelo autor"
     },
     "comentario": {
-      "resolucao": "A. Quem restringe o conceito, para o autor, desconhece o acervo teórico e histórico.\n\nAlternativa por alternativa:\nA) Certa: Correta: a exceção atribui a redução à ignorância do patrimônio da área.\nB) Errada: Errada: a restrição não é apresentada como válida.\nC) Errada: Errada: conhecer leva a uma visão ampla, não restritiva.\nD) Errada: Errada: não se igualam as duas visões.\nE) Errada: Errada: não se diz que a ignorância favorece a evolução.",
+      "resolucao": "A. Quem restringe o conceito, para o autor, desconhece o acervo teórico e histórico.\n\nAlternativa por alternativa:\nA) Certa: A exceção atribui a redução à ignorância do patrimônio da área.\nB) Errada: A restrição não é apresentada como válida.\nC) Errada: Conhecer leva a uma visão ampla, não restritiva.\nD) Errada: Não se igualam as duas visões.\nE) Errada: Não se diz que a ignorância favorece a evolução.",
       "fundamento": "Ressalva irônica\n\nO autor diz que não é razoável dar ao conceito um sentido restritivo, “exceto quando se desconheça” todo o acervo teórico, cultural e histórico acumulado. A única situação que justificaria a restrição é o desconhecimento, o que funciona como crítica a quem a adota. Assim, o pressuposto é que o saber acumulado conduz a uma concepção ampla, e a redução é fruto de falta de informação. A forma “exceto quando” introduz a única hipótese admitida e, ao mesmo tempo, a desqualifica.",
       "macete": "Exceção irônica desqualifica quem discorda.",
       "erroComum": "Tomar a exceção como autorização.",
@@ -484,7 +484,7 @@ const QUESTOES_PCPE_LOTE443 = [
       "palavraCritica": "Com base no texto apresentado, assinale"
     },
     "comentario": {
-      "resolucao": "D. A ordem de polícia, pela reserva legal, precisa de lei para criar obrigações.\n\nAlternativa por alternativa:\nA) Errada: Errada: o consentimento com requisitos todos na lei é vinculado, não discricionário.\nB) Errada: Errada: policiamento é só uma das formas, não sinônimo do poder de polícia.\nC) Errada: Errada: a polícia ostensiva não se limita à ordem de polícia.\nD) Certa: Correta: só a lei pode impor obrigações ao particular.\nE) Errada: Errada: a sanção não depende de autorização judicial prévia.",
+      "resolucao": "D. A ordem de polícia, pela reserva legal, precisa de lei para criar obrigações.\n\nAlternativa por alternativa:\nA) Errada: O consentimento com requisitos todos na lei é vinculado, não discricionário.\nB) Errada: Policiamento é só uma das formas, não sinônimo do poder de polícia.\nC) Errada: A polícia ostensiva não se limita à ordem de polícia.\nD) Certa: Só a lei pode impor obrigações ao particular.\nE) Errada: A sanção não depende de autorização judicial prévia.",
       "fundamento": "Ciclo de polícia\n\nO texto descreve o ciclo de polícia: ordem, consentimento, fiscalização e sanção. A ordem é o comando que restringe direitos e, pelo princípio da legalidade (art. 5º, II), só pode criar obrigações com base em lei. O consentimento vinculado ocorre quando a lei esgota os requisitos, e o discricionário quando há margem. A polícia ostensiva abrange mais que a ordem, e a autoexecutoriedade permite sancionar sem prévia autorização judicial, nos casos previstos.",
       "macete": "Obrigar exige lei.",
       "erroComum": "Trocar consentimento vinculado por discricionário.",

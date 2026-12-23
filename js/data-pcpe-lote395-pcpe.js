@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "o exercício das atribuições dos ouvidores"
     },
     "comentario": {
-      "resolucao": "D. Autonomia e independência são condição para que as ouvidorias cumpram o papel, isto é, um requisito.\n\nAlternativa por alternativa:\nA) Errada: Errada: propósito seria o fim buscado, e o fim é o cumprimento do papel.\nB) Errada: Errada: a opção afirma que as ouvidorias já cumprem o papel, o que o texto não diz.\nC) Errada: Errada: inverte a relação, pondo a autonomia como resultado do bom desempenho.\nD) Certa: Correta: é fundamental que exerçam com autonomia, ou seja, é condição exigida.\nE) Errada: Errada: o texto trata a autonomia como necessária, e não como obstáculo.",
+      "resolucao": "D. Autonomia e independência são condição para que as ouvidorias cumpram o papel, isto é, um requisito.\n\nAlternativa por alternativa:\nA) Errada: Propósito seria o fim buscado, e o fim é o cumprimento do papel.\nB) Errada: A opção afirma que as ouvidorias já cumprem o papel, o que o texto não diz.\nC) Errada: Inverte a relação, pondo a autonomia como resultado do bom desempenho.\nD) Certa: É fundamental que exerçam com autonomia, ou seja, é condição exigida.\nE) Errada: O texto trata a autonomia como necessária, e não como obstáculo.",
       "fundamento": "Estrutura “para que... é fundamental que”\n\nO último período do primeiro parágrafo diz que, para que as ouvidorias cumpram seu papel, é fundamental que os ouvidores exerçam as atribuições com autonomia e independência. A oração iniciada por para que expressa a finalidade; o que se diz fundamental é o meio para alcançá-la. Logo, a autonomia é requisito. As demais opções confundem a finalidade com o meio, dão o fato por realizado ou invertem a ordem entre causa e consequência.",
       "macete": "Fundamental para X: requisito de X.",
       "erroComum": "Marcar propósito por causa do para que.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "em relação às referidas comunidades indígenas"
     },
     "comentario": {
-      "resolucao": "E. São raros os casos em que o nome da língua difere do nome do povo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o português predomina em alguns povos, sem que se fale em maioria.\nB) Errada: Errada: não há qualquer menção a conquista árdua dos povos.\nC) Errada: Errada: o uso da língua geral é característico do alto rio Negro, não de todo o Norte.\nD) Errada: Errada: o texto afirma a existência de casos de multilinguismo.\nE) Certa: Correta: reescreve o que o primeiro parágrafo declara sobre os nomes.",
+      "resolucao": "E. São raros os casos em que o nome da língua difere do nome do povo.\n\nAlternativa por alternativa:\nA) Errada: O português predomina em alguns povos, sem que se fale em maioria.\nB) Errada: Não há qualquer menção a conquista árdua dos povos.\nC) Errada: O uso da língua geral é característico do alto rio Negro, não de todo o Norte.\nD) Errada: O texto afirma a existência de casos de multilinguismo.\nE) Certa: Reescreve o que o primeiro parágrafo declara sobre os nomes.",
       "fundamento": "Informação explícita\n\nO primeiro parágrafo informa que os nomes das línguas correspondem, na maioria dos casos, aos nomes dos povos, sendo raros os casos em que se fixou nome distinto, como o dos fulniô, que falam o iatê. A alternativa correta diz o mesmo com a palavra poucos. Os distratores generalizam situações localizadas, como a da língua geral amazônica, ou negam fatos que o texto afirma, como o multilinguismo entre os povos tucano.",
       "macete": "Raros: povo e língua com nomes diferentes.",
       "erroComum": "Generalizar o caso do alto rio Negro para o Norte.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "entre regulamentação, transparência e responsabilização"
     },
     "comentario": {
-      "resolucao": "C. A regulamentação pedida imporia transparência e responsabilização das empresas.\n\nAlternativa por alternativa:\nA) Errada: Errada: a responsabilização não decorre da transparência, mas da regulamentação.\nB) Errada: Errada: a transparência não gera a regulamentação; é imposta por ela.\nC) Certa: Correta: a regulamentação é a fonte dos dois efeitos.\nD) Errada: Errada: a responsabilização não produz a regulamentação.\nE) Errada: Errada: inverte a causa, partindo da responsabilização.",
+      "resolucao": "C. A regulamentação pedida imporia transparência e responsabilização das empresas.\n\nAlternativa por alternativa:\nA) Errada: A responsabilização não decorre da transparência, mas da regulamentação.\nB) Errada: A transparência não gera a regulamentação; é imposta por ela.\nC) Certa: A regulamentação é a fonte dos dois efeitos.\nD) Errada: A responsabilização não produz a regulamentação.\nE) Errada: Inverte a causa, partindo da responsabilização.",
       "fundamento": "Leitura do segundo parágrafo\n\nO parágrafo abre com a tese: precisamos de regulamentação que imponha transparência a essa tecnologia. Depois acrescenta, com além disso, que o ônus de criar instrumentos seguros deve recair sobre as empresas, que seriam responsabilizadas. O conector mostra que transparência e responsabilização são exigências paralelas dentro do mesmo pedido de regras, e não uma cadeia em que uma leva à outra. Por isso, a fonte é a regulamentação.",
       "macete": "Além disso soma, não encadeia.",
       "erroComum": "Criar uma sequência regulamentação, transparência, responsabilização.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "De acordo com o texto 1 A9-I"
     },
     "comentario": {
-      "resolucao": "B. Humanizar as prisões depende de os gestores especializados implementarem as políticas intersetoriais.\n\nAlternativa por alternativa:\nA) Errada: Errada: o texto exige os três Poderes em todos os níveis da federação.\nB) Certa: Correta: está no último parágrafo sobre a implementação pelos gestores estaduais.\nC) Errada: Errada: a audiência analisa legalidade e necessidade, sem meta de soltar rápido.\nD) Errada: Errada: o texto manda descartar soluções apresentadas como panaceia.\nE) Errada: Errada: o desafio é complexo e não depende simplesmente da articulação.",
+      "resolucao": "B. Humanizar as prisões depende de os gestores especializados implementarem as políticas intersetoriais.\n\nAlternativa por alternativa:\nA) Errada: O texto exige os três Poderes em todos os níveis da federação.\nB) Certa: Está no último parágrafo sobre a implementação pelos gestores estaduais.\nC) Errada: A audiência analisa legalidade e necessidade, sem meta de soltar rápido.\nD) Errada: O texto manda descartar soluções apresentadas como panaceia.\nE) Errada: O desafio é complexo e não depende simplesmente da articulação.",
       "fundamento": "Leitura do quinto parágrafo\n\nO último parágrafo afirma que a humanização depende de um modelo intersetorial de políticas e que, para os serviços alcançarem os presos, devem ser implementadas pelos gestores estaduais especializados nas diferentes temáticas sociais. A alternativa correta resume essa ideia. As outras restringem os atores a um único órgão, distorcem a finalidade das audiências de custódia, contrariam a recusa da panaceia ou reduzem a complexidade com o advérbio simplesmente.",
       "macete": "Gestores de cada área entram na prisão.",
       "erroComum": "Ler custódia como soltura rápida.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "É correto concluir do texto 1A1-II"
     },
     "comentario": {
-      "resolucao": "E. O cronista zomba da vaidade de figurar em listas e das crises ministeriais frequentes.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há intenção de representar a oposição ao governo.\nB) Errada: Errada: ele pede apenas figurar na lista, e diz não cobiçar tanto o cargo.\nC) Errada: Errada: não há campanha política, apenas um pedido irônico.\nD) Errada: Errada: a fama é alvo da ironia, e não um desejo sincero literal.\nE) Certa: Correta: a ironia recai sobre a vaidade e a instabilidade política.",
+      "resolucao": "E. O cronista zomba da vaidade de figurar em listas e das crises ministeriais frequentes.\n\nAlternativa por alternativa:\nA) Errada: Não há intenção de representar a oposição ao governo.\nB) Errada: Ele pede apenas figurar na lista, e diz não cobiçar tanto o cargo.\nC) Errada: Não há campanha política, apenas um pedido irônico.\nD) Errada: A fama é alvo da ironia, e não um desejo sincero literal.\nE) Certa: A ironia recai sobre a vaidade e a instabilidade política.",
       "fundamento": "Ironia machadiana\n\nO pedido é absurdo de propósito: o autor quer o nome numa lista anônima de ministros, para ler várias vezes e mostrar a parentes, sem sequer se importar com a pasta. Termina dizendo que terá sido ministro relativamente. Esse exagero satiriza a busca de prestígio e a facilidade com que surgem crises ministeriais. Ler o texto ao pé da letra leva a supor ambição ou campanha, o contrário do efeito humorístico.",
       "macete": "Pedido ridículo, crítica séria.",
       "erroComum": "Tomar o pedido como desejo sincero de poder.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "são apresentados como"
     },
     "comentario": {
-      "resolucao": "B. Confiar sem crítica e atribuir agência aos artefatos são consequências da ilusão de um ser senciente.\n\nAlternativa por alternativa:\nA) Errada: Errada: a ilusão é a causa, e não o efeito desses comportamentos.\nB) Certa: Correta: a ilusão seduz as pessoas a agir assim, logo são seus efeitos.\nC) Errada: Errada: não se fala em intenção ou propósito da ilusão.\nD) Errada: Errada: não são condições para que a ilusão exista.\nE) Errada: Errada: concessão indicaria ressalva, que o trecho não traz.",
+      "resolucao": "B. Confiar sem crítica e atribuir agência aos artefatos são consequências da ilusão de um ser senciente.\n\nAlternativa por alternativa:\nA) Errada: A ilusão é a causa, e não o efeito desses comportamentos.\nB) Certa: A ilusão seduz as pessoas a agir assim, logo são seus efeitos.\nC) Errada: Não se fala em intenção ou propósito da ilusão.\nD) Errada: Não são condições para que a ilusão exista.\nE) Errada: Concessão indicaria ressalva, que o trecho não traz.",
       "fundamento": "Referência do pronome isso\n\nO texto diz que a ilusão induz as pessoas a pensar que há um ser senciente e acrescenta: “Isso seduz as pessoas a não apenas confiarem acriticamente... mas também a lhes atribuírem erroneamente a capacidade de agir”. O pronome isso retoma a ilusão, que passa a ser a causa, e os dois comportamentos são efeitos. A alternativa correta nomeia esse vínculo. Condição, finalidade e concessão pedem conectores que o trecho não usa.",
       "macete": "Isso seduz a: o que vem depois é efeito.",
       "erroComum": "Inverter causa e consequência.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "Infere-se do texto 1A1-I"
     },
     "comentario": {
-      "resolucao": "D. Para Epitácio, Machado era péssimo secretário porque se alongava nas explicações.\n\nAlternativa por alternativa:\nA) Errada: Errada: o texto não diz que a literatura atrapalhasse o trabalho no período.\nB) Errada: Errada: atrasos não aparecem; quem perdia a barca era o ministro.\nC) Errada: Errada: o ministro Severino saiu para se candidatar ao governo da Bahia.\nD) Certa: Correta: as exposições minuciosas atrasavam a saída de Epitácio.\nE) Errada: Errada: o constrangimento com salário sem trabalho veio antes, sob outro ministro.",
+      "resolucao": "D. Para Epitácio, Machado era péssimo secretário porque se alongava nas explicações.\n\nAlternativa por alternativa:\nA) Errada: O texto não diz que a literatura atrapalhasse o trabalho no período.\nB) Errada: Atrasos não aparecem; quem perdia a barca era o ministro.\nC) Errada: O ministro Severino saiu para se candidatar ao governo da Bahia.\nD) Certa: As exposições minuciosas atrasavam a saída de Epitácio.\nE) Errada: O constrangimento com salário sem trabalho veio antes, sob outro ministro.",
       "fundamento": "Relação de causa nos fatos narrados\n\nMachado fazia minuciosas exposições sobre cada assunto e apresentava as minutas; Epitácio queria abreviá-las para não perder a barca de volta a Petrópolis e algumas vezes a perdeu. A frase “Grande escritor, mas péssimo secretário” nasce dessa demora. A alternativa correta identifica o motivo. As demais misturam episódios de outros momentos, como a mágoa de 1890, a saída de Severino Vieira ou a produção literária.",
       "macete": "Exposições longas, barca perdida.",
       "erroComum": "Atribuir ao escritor o atraso do ministro.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "“acabam virando-lhes as costas”"
     },
     "comentario": {
-      "resolucao": "E. Virar as costas a um rio é deixar de cuidar dele: acabam descuidando deles.\n\nAlternativa por alternativa:\nA) Errada: Errada: inviabilizar o uso é efeito mais forte que abandonar ou ignorar.\nB) Errada: Errada: ficar sem eles significa perder os rios, e não virar-lhes as costas.\nC) Errada: Errada: ignorar pede objeto direto, e não o pronome lhes.\nD) Errada: Errada: não há crase antes do pronome eles.\nE) Certa: Correta: mantém o sentido de desatenção e a regência de descuidar.",
+      "resolucao": "E. Virar as costas a um rio é deixar de cuidar dele: acabam descuidando deles.\n\nAlternativa por alternativa:\nA) Errada: Inviabilizar o uso é efeito mais forte que abandonar ou ignorar.\nB) Errada: Ficar sem eles significa perder os rios, e não virar-lhes as costas.\nC) Errada: Ignorar pede objeto direto, e não o pronome lhes.\nD) Errada: Não há crase antes do pronome eles.\nE) Certa: Mantém o sentido de desatenção e a regência de descuidar.",
       "fundamento": "Regência e sentido\n\nA expressão virar as costas significa desprezar, deixar de dar atenção. Descuidar de rege preposição de, e o pronome tônico deles se ajusta: acabam descuidando deles. A alternativa com ignorando-lhes erra a regência, pois ignorar é transitivo direto e pediria os. A de dando as costas à eles erra o acento, já que não há artigo antes de pronome pessoal. As outras trocam o sentido por perda ou inviabilidade.",
       "macete": "Virar as costas = descuidar.",
       "erroComum": "Usar lhes com verbo transitivo direto.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "logo após o ponto e vírgula"
     },
     "comentario": {
-      "resolucao": "A. Depois do ponto e vírgula, com isso introduz a consequência dos problemas listados.\n\nAlternativa por alternativa:\nA) Certa: Correta: a obstrução da paisagem é efeito dos danos citados.\nB) Errada: Errada: a despeito disso marcaria oposição, que não existe.\nC) Errada: Errada: por outro lado introduz contraponto, ausente no trecho.\nD) Errada: Errada: entretanto é adversativo e contraria a ideia.\nE) Errada: Errada: mas também exige uma correlação anterior com não só.",
+      "resolucao": "A. Depois do ponto e vírgula, com isso introduz a consequência dos problemas listados.\n\nAlternativa por alternativa:\nA) Certa: A obstrução da paisagem é efeito dos danos citados.\nB) Errada: A despeito disso marcaria oposição, que não existe.\nC) Errada: Por outro lado introduz contraponto, ausente no trecho.\nD) Errada: Entretanto é adversativo e contraria a ideia.\nE) Errada: Mas também exige uma correlação anterior com não só.",
       "fundamento": "Coesão entre orações\n\nO segundo parágrafo lista poluição, assoreamento, desvios e destruição de matas; depois do ponto e vírgula, afirma que a beleza da paisagem fica obstruída. Há relação de causa e consequência, expressa com com isso, seguido de vírgula. Os conectores de oposição ou contraste inverteriam o sentido, e a correlação não só... mas também exigiria a primeira parte da fórmula, que não está no período.",
       "macete": "Problemas e depois efeito: com isso.",
       "erroComum": "Inserir conector de oposição entre ideias que se somam.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "maior o grau de formalidade do trecho"
     },
     "comentario": {
-      "resolucao": "C. A versão com há a possibilidade, na qual e o usuário cole é a mais formal e correta.\n\nAlternativa por alternativa:\nA) Errada: Errada: é possível de fazer é construção incorreta, e que a pessoa cola perde a regência.\nB) Errada: Errada: onde e diz-lhe mantêm registro menos formal que o proposto.\nC) Certa: Correta: usa na qual, subjuntivo e receba a informação, sem tratamento coloquial.\nD) Errada: Errada: a opção quebra o período e mantém ela como sujeito vago.\nE) Errada: Errada: te diz mantém o tratamento coloquial do original.",
+      "resolucao": "C. A versão com há a possibilidade, na qual e o usuário cole é a mais formal e correta.\n\nAlternativa por alternativa:\nA) Errada: É possível de fazer é construção incorreta, e que a pessoa cola perde a regência.\nB) Errada: Onde e diz-lhe mantêm registro menos formal que o proposto.\nC) Certa: Usa na qual, subjuntivo e receba a informação, sem tratamento coloquial.\nD) Errada: A opção quebra o período e mantém ela como sujeito vago.\nE) Errada: Te diz mantém o tratamento coloquial do original.",
       "fundamento": "Registro formal\n\nA questão pede maior formalidade preservando correção e sentido. A alternativa correta troca existe por há, onde por na qual, a pessoa por usuário, elimina o te e reestrutura o período com o subjuntivo cole e receba. As demais mantêm marcas de oralidade, como onde para lugar virtual e te diz, ou introduzem erros, como é possível de fazer e a colocação assemelha-se depois do se.",
       "macete": "Formal: na qual, usuário, sem te.",
       "erroComum": "Julgar formal a versão que só tem ênclise.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "reescrita do penúltimo período do primeiro parágrafo"
     },
     "comentario": {
-      "resolucao": "A. Embora não a tenha consumido e tendo-a devolvido formam reescrita correta e coerente.\n\nAlternativa por alternativa:\nA) Certa: Correta: o subjuntivo depois de embora e a colocação pronominal estão adequados.\nB) Errada: Errada: atividade no singular não admite o verbo no plural.\nC) Errada: Errada: consumido-a é colocação proibida com particípio.\nD) Errada: Errada: quem não retoma coisas como a atividade no padrão formal.\nE) Errada: Errada: conquanto exige subjuntivo, e consumiu está no indicativo.",
+      "resolucao": "A. Embora não a tenha consumido e tendo-a devolvido formam reescrita correta e coerente.\n\nAlternativa por alternativa:\nA) Certa: O subjuntivo depois de embora e a colocação pronominal estão adequados.\nB) Errada: Atividade no singular não admite o verbo no plural.\nC) Errada: Consumido-a é colocação proibida com particípio.\nD) Errada: Quem não retoma coisas como a atividade no padrão formal.\nE) Errada: Conquanto exige subjuntivo, e consumiu está no indicativo.",
       "fundamento": "Concordância, colocação e modo verbal\n\nA opção correta usa embora com o subjuntivo composto tenha consumido, coloca o pronome antes do verbo auxiliar por causa da negação e usa a ênclise ao gerúndio tendo-a. As erradas trazem, respectivamente, concordância no plural com sujeito singular, ênclise ao particípio, o pronome quem referindo-se a coisa e conjunção concessiva com indicativo, todos desvios da norma-padrão.",
       "macete": "Embora/conquanto pedem subjuntivo.",
       "erroComum": "Aceitar consumido-a por parecer elegante.",
@@ -486,7 +486,7 @@ const QUESTOES_PCPE_LOTE395 = [
       "palavraCritica": "o trecho entre aspas no terceiro parágrafo"
     },
     "comentario": {
-      "resolucao": "E. A versão com aprova ou reprova, cujo interesse e isto é preserva correção e sentido.\n\nAlternativa por alternativa:\nA) Errada: Errada: consoante não rege crase e a construção da relativa fica sem cujo.\nB) Errada: Errada: de quem o interesse é regência incorreta para indicar posse.\nC) Errada: Errada: da qual o interesse repete o erro, e logo troca a explicação por conclusão.\nD) Errada: Errada: cujo não admite artigo depois dele.\nE) Certa: Correta: mantém o sentido e usa cujo sem artigo.",
+      "resolucao": "E. A versão com aprova ou reprova, cujo interesse e isto é preserva correção e sentido.\n\nAlternativa por alternativa:\nA) Errada: Consoante não rege crase e a construção da relativa fica sem cujo.\nB) Errada: De quem o interesse é regência incorreta para indicar posse.\nC) Errada: Da qual o interesse repete o erro, e logo troca a explicação por conclusão.\nD) Errada: Cujo não admite artigo depois dele.\nE) Certa: Mantém o sentido e usa cujo sem artigo.",
       "fundamento": "Pronome cujo e conectivos\n\nPara indicar posse, usa-se cujo ligando o antecedente ao possuído, sem artigo depois: a pessoa cujo interesse está em jogo. A expressão isto é equivale a ou seja e mantém a ideia de explicação. Aprova ou reprova preserva aprova ou desaprova. As demais erram a regência do relativo, inserem artigo após cujo, empregam crase indevida com consoante ou mudam a explicação para conclusão com logo.",
       "macete": "Cujo não leva artigo.",
       "erroComum": "Escrever cujo o interesse.",

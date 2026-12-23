@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE419 = [
       "palavraCritica": "completa o sentido de um verbo transitivo direto"
     },
     "comentario": {
-      "resolucao": "A. A Sociedade é o que foi fundado: objeto direto.\n\nAlternativa por alternativa:\nA) Certa: Correta: completa fundou sem preposição obrigatória.\nB) Errada: Errada: não há preposição exigida pelo verbo.\nC) Errada: Errada: o termo não indica modo. Por isso, não serve.\nD) Errada: Errada: completa um verbo, e não um nome.\nE) Errada: Errada: o sujeito é Cascudo, que pratica a ação.",
+      "resolucao": "A. A Sociedade é o que foi fundado: objeto direto.\n\nAlternativa por alternativa:\nA) Certa: Completa fundou sem preposição obrigatória.\nB) Errada: Não há preposição exigida pelo verbo.\nC) Errada: O termo não indica modo. Por isso, não serve.\nD) Errada: Completa um verbo, e não um nome.\nE) Errada: O sujeito é Cascudo, que pratica a ação.",
       "fundamento": "Objeto direto\n\nFundar é verbo transitivo direto: quem funda, funda alguma coisa. Na frase, Cascudo é o sujeito agente, fundou é o núcleo do predicado e a Sociedade Brasileira de Folclore é o ser criado, ligado ao verbo sem preposição. É objeto direto. Para confirmar, passe a frase para a voz passiva: a Sociedade Brasileira de Folclore foi fundada por Cascudo. O objeto direto da ativa torna-se o sujeito da passiva, teste que separa essa função do objeto indireto, do adjunto adverbial e do complemento de um nome.",
       "macete": "O que vira sujeito na passiva é o objeto direto.",
       "erroComum": "Chamar de sujeito paciente numa frase ativa.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE419 = [
       "palavraCritica": "função adnominal"
     },
     "comentario": {
-      "resolucao": "E. A sala traz cinco adjetivos adnominais: estreita, antigos, escuros, redonda e insuficiente.\n\nAlternativa por alternativa:\nA) Errada: Errada: os adjetivos são predicativos, ligados por parecia.\nB) Errada: Errada: há apenas vazia e úmida como adjuntos.\nC) Errada: Errada: só antigas modifica diretamente; as demais são locuções.\nD) Errada: Errada: longa é o único adjunto; cansado funciona como aposto ou predicativo.\nE) Certa: Correta: é a frase com maior número de adjetivos adnominais.",
+      "resolucao": "E. A sala traz cinco adjetivos adnominais: estreita, antigos, escuros, redonda e insuficiente.\n\nAlternativa por alternativa:\nA) Errada: Os adjetivos são predicativos, ligados por parecia.\nB) Errada: Há apenas vazia e úmida como adjuntos.\nC) Errada: Só antigas modifica diretamente; as demais são locuções.\nD) Errada: Longa é o único adjunto; cansado funciona como aposto ou predicativo.\nE) Certa: É a frase com maior número de adjetivos adnominais.",
       "fundamento": "Adjunto adnominal e predicativo\n\nO adjetivo é adnominal quando acompanha o substantivo dentro do mesmo termo, sem verbo de ligação nem pausa que o separe. Em a tarde parecia fria, os seis adjetivos são predicativos do sujeito e não contam. Em dois velhos caminhavam pela praça vazia e úmida, há dois. Na frase das cartas, antigas é adjetivo, e de família e sem capa são locuções. No viajante, há longa. Na sala estreita com móveis antigos, escuros, mesa redonda e luz insuficiente, são cinco.",
       "macete": "Depois de verbo de ligação é predicativo.",
       "erroComum": "Contar todo adjetivo, sem olhar a função.",
@@ -116,7 +116,7 @@ const QUESTOES_PCPE_LOTE419 = [
       "palavraCritica": "termos sublinhados classificam-se"
     },
     "comentario": {
-      "resolucao": "B. Humano é adjunto, de infraestrutura é objeto indireto e de sustentar é complemento nominal.\n\nAlternativa por alternativa:\nA) Errada: Errada: humano não é predicativo, pois integra o objeto talento.\nB) Certa: Correta: as três funções destacadas estão certas.\nC) Errada: Errada: de infraestrutura completa o verbo carecer.\nD) Errada: Errada: humano não é aposto e a ordem não confere.\nE) Errada: Errada: de sustentar completa o nome capaz.",
+      "resolucao": "B. Humano é adjunto, de infraestrutura é objeto indireto e de sustentar é complemento nominal.\n\nAlternativa por alternativa:\nA) Errada: Humano não é predicativo, pois integra o objeto talento.\nB) Certa: As três funções destacadas estão certas.\nC) Errada: De infraestrutura completa o verbo carecer.\nD) Errada: Humano não é aposto e a ordem não confere.\nE) Errada: De sustentar completa o nome capaz.",
       "fundamento": "Funções ligadas a nome e a verbo\n\nEm talento humano, o adjetivo caracteriza o substantivo dentro do mesmo termo: adjunto adnominal. Carecer é transitivo indireto e pede a preposição de, de modo que de infraestrutura tecnológica é objeto indireto. Capaz é adjetivo que exige complemento, pois quem é capaz é capaz de algo; a oração de sustentar uma indústria robusta completa o nome e exerce a função de complemento nominal. A pergunta-chave é a quem o termo se liga: se ao verbo, é objeto; se a um nome que o exige, é complemento nominal.",
       "macete": "Carecer de: objeto; capaz de: complemento nominal.",
       "erroComum": "Tratar todo termo com de como complemento nominal.",
@@ -157,7 +157,7 @@ const QUESTOES_PCPE_LOTE419 = [
       "palavraCritica": "funções e sentidos das palavras"
     },
     "comentario": {
-      "resolucao": "D. O ponto e vírgula separa ideias opostas e pode dar lugar a vírgula e mas.\n\nAlternativa por alternativa:\nA) Errada: Errada: de sobra indica quantidade abundante.\nB) Errada: Errada: ainda acrescenta a ideia de também, e não de tempo.\nC) Errada: Errada: no papel é adjunto de lugar, e não complemento de existir.\nD) Certa: Correta: a relação é de contraste e o mas a explicita.\nE) Errada: Errada: os dois que são pronomes relativos.",
+      "resolucao": "D. O ponto e vírgula separa ideias opostas e pode dar lugar a vírgula e mas.\n\nAlternativa por alternativa:\nA) Errada: De sobra indica quantidade abundante.\nB) Errada: Ainda acrescenta a ideia de também, e não de tempo.\nC) Errada: No papel é adjunto de lugar, e não complemento de existir.\nD) Certa: A relação é de contraste e o mas a explicita.\nE) Errada: Os dois que são pronomes relativos.",
       "fundamento": "Pontuação e contraste\n\nA primeira parte afirma que há energia de sobra; a segunda diz que falta vontade política. São ideias contrapostas, separadas por ponto e vírgula, que pode ser trocado por vírgula seguida de mas sem prejuízo ao sentido. Ainda, antes de exportar, significa além disso. No papel, em existem no papel, indica onde, figuradamente, os projetos se encontram, e existir é intransitivo. Em o que falta, o que retoma o demonstrativo o, e em projetos que já existem retoma projetos: ambos são relativos.",
       "macete": "Ponto e vírgula com contraste aceita mas.",
       "erroComum": "Ler ainda sempre como advérbio de tempo.",
@@ -198,8 +198,8 @@ const QUESTOES_PCPE_LOTE419 = [
       "palavraCritica": "análise sintática do período"
     },
     "comentario": {
-      "resolucao": "C. Pela banca, só as assertivas III e IV estão corretas.\n\nAlternativa por alternativa:\nA) Errada: Errada: I e II não são aceitas pela banca.\nB) Errada: Errada: I é falsa, pois o termo não completa compreender.\nC) Certa: Correta: elementos é objeto direto e no momento é adjunto de tempo.\nD) Errada: Errada: a II não foi aceita. Por isso, não serve.\nE) Errada: Errada: nem todas estão certas. Por isso, não serve.",
-      "fundamento": "Termos do período\n\nAo grupo específico de pessoas para o qual se deseja comunicar é o destinatário de comunicar, antecipado, e não objeto de compreender, o que torna a I falsa. Em é preciso compreender, a oração de compreender é o sujeito de é preciso; a banca não aceitou chamá-lo de sujeito simples, pois o classifica como oracional, e considerou a II errada. Em adequando elementos, adequar é transitivo direto e elementos é o seu objeto, o que confirma a III. No momento da interação informa quando, adjunto adverbial de tempo, e a IV é certa.",
+      "resolucao": "C. Pela banca, só as assertivas III e IV estão corretas.\n\nAlternativa por alternativa:\nA) Errada: I e II não são aceitas pela banca.\nB) Errada: I é falsa, pois o termo não completa compreender.\nC) Certa: Elementos é objeto direto e no momento é adjunto de tempo.\nD) Errada: A II não foi aceita. Por isso, não serve.\nE) Errada: Nem todas estão certas. Por isso, não serve.",
+      "fundamento": "Termos do período\n\nAo grupo específico de pessoas para o qual se deseja comunicar é o destinatário de comunicar, antecipado, e não objeto de compreender, o que torna a I falsa. Em é preciso compreender, a oração de compreender é o sujeito de é preciso; a banca não aceitou chamá-lo de sujeito simples, pois o classifica como oracional, e considerou a II errada. Em adequando elementos, adequar é transitivo direto e elementos é o seu objeto, o que confirma a III. No momento da interação informa quando, adjunto adverbial de tempo, e a IV é certa. Atenção: muitos gramáticos consideram simples o sujeito oracional, o que tornaria a II correta (opção D); a resposta segue a banca.",
       "macete": "Sujeito em forma de oração se chama oracional.",
       "erroComum": "Ligar o termo antecipado ao verbo mais próximo.",
       "comoBancaPensa": "A II mistura duas classificações e é o ponto discutível."
@@ -239,7 +239,7 @@ const QUESTOES_PCPE_LOTE419 = [
       "palavraCritica": "construção de sentidos"
     },
     "comentario": {
-      "resolucao": "C. Os três se somam condições e mais trata a legitimidade como algo gradual.\n\nAlternativa por alternativa:\nA) Errada: Errada: o comparativo indica grau, não propriedade absoluta.\nB) Errada: Errada: as condições se acumulam e não são alternativas.\nC) Certa: Correta: o paralelismo soma condições e mais mostra gradação.\nD) Errada: Errada: não se transfere responsabilidade a terceiros.\nE) Errada: Errada: as condições se ligam ao processo de tornar-se legítima.",
+      "resolucao": "C. Os três se somam condições e mais trata a legitimidade como algo gradual.\n\nAlternativa por alternativa:\nA) Errada: O comparativo indica grau, não propriedade absoluta.\nB) Errada: As condições se acumulam e não são alternativas.\nC) Certa: O paralelismo soma condições e mais mostra gradação.\nD) Errada: Não se transfere responsabilidade a terceiros.\nE) Errada: As condições se ligam ao processo de tornar-se legítima.",
       "fundamento": "Paralelismo e gradação\n\nA repetição de se antes de puder, permanecer e tratar organiza três orações condicionais paralelas, ligadas pela conjunção e: o texto soma requisitos, sem oferecer escolha entre eles. O verbo se torna e o comparativo mais legítima mostram que a legitimidade cresce por graus, não sendo questão de sim ou não. A expressão por terceiros é o agente da passiva de ser reconstruída, e como sujeito de direitos define o modo de tratar a pessoa, parte essencial do argumento.",
       "macete": "E soma condições; mais indica grau.",
       "erroComum": "Entender três se como três alternativas.",
@@ -280,7 +280,7 @@ const QUESTOES_PCPE_LOTE419 = [
       "palavraCritica": "análise sintática integralmente correta"
     },
     "comentario": {
-      "resolucao": "D. A oração com que completa permite e de inferência é objeto indireto.\n\nAlternativa por alternativa:\nA) Errada: Errada: de inferência não completa o nome observação.\nB) Errada: Errada: de conhecimentos é paciente da integração, portanto complemento nominal.\nC) Errada: Errada: à decisão completa o adjetivo úteis, e não forneça.\nD) Certa: Correta: sujeito, objeto direto e indireto estão bem identificados.\nE) Errada: Errada: às autoridades é objeto indireto, e não direto.",
+      "resolucao": "D. A oração com que completa permite e de inferência é objeto indireto.\n\nAlternativa por alternativa:\nA) Errada: De inferência não completa o nome observação.\nB) Errada: De conhecimentos é paciente da integração, portanto complemento nominal.\nC) Errada: À decisão completa o adjetivo úteis, e não forneça.\nD) Certa: Sujeito, objeto direto e indireto estão bem identificados.\nE) Errada: Às autoridades é objeto indireto, e não direto.",
       "fundamento": "Verbo com dois complementos\n\nPermitir tem como objeto direto a oração que o policial diferencie observação de inferência e forneça elementos. Dentro dela, o policial é o sujeito. Diferenciar pede dois complementos: algo, observação, objeto direto, de algo, de inferência, objeto indireto. Fornecer segue o mesmo modelo, com elementos como objeto direto e às demais autoridades como objeto indireto. Úteis à decisão traz um adjetivo seguido de seu complemento nominal. Já em integração de conhecimentos, os conhecimentos são integrados.",
       "macete": "Diferenciar X de Y: direto e indireto.",
       "erroComum": "Ligar de inferência ao substantivo observação.",
@@ -321,7 +321,7 @@ const QUESTOES_PCPE_LOTE419 = [
       "palavraCritica": "função sintática desempenhada pelo termo destacado"
     },
     "comentario": {
-      "resolucao": "C. A cultura é o sujeito simples da forma verbal é.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há verbo transitivo nem objeto.\nB) Errada: Errada: predicativo é o que se atribui à cultura, como preservação.\nC) Certa: Correta: a cultura é o termo de que se declara algo, com um só núcleo.\nD) Errada: Errada: a frase não está na voz passiva.\nE) Errada: Errada: o termo não apenas acompanha um nome.",
+      "resolucao": "C. A cultura é o sujeito simples da forma verbal é.\n\nAlternativa por alternativa:\nA) Errada: Não há verbo transitivo nem objeto.\nB) Errada: Predicativo é o que se atribui à cultura, como preservação.\nC) Certa: A cultura é o termo de que se declara algo, com um só núcleo.\nD) Errada: A frase não está na voz passiva.\nE) Errada: O termo não apenas acompanha um nome.",
       "fundamento": "Sujeito e predicativo\n\nNa frase a cultura é preservação, patrimônio e tudo aquilo, o verbo ser é de ligação. A cultura, termo destacado, é o ser sobre o qual se faz a declaração e o que determina a concordância, portanto sujeito, simples por ter um único núcleo, cultura. Preservação, patrimônio e tudo aquilo são os predicativos, que atribuem qualidades ou definições ao sujeito. Como verbo de ligação não é transitivo, não há objeto nem agente da passiva. A preposição de em Secretária de Cultura pertence ao aposto de Mary Land Brito.",
       "macete": "Ser de ligação: sujeito de um lado, predicativo do outro.",
       "erroComum": "Marcar predicativo sem olhar qual termo foi destacado.",
@@ -362,7 +362,7 @@ const QUESTOES_PCPE_LOTE419 = [
       "palavraCritica": "termos componentes dessa oração"
     },
     "comentario": {
-      "resolucao": "B. Em quem confunda, o pronome quem é o sujeito de confunda.\n\nAlternativa por alternativa:\nA) Errada: Errada: haver existencial não tem sujeito, o que é diferente de indeterminado.\nB) Certa: Correta: quem equivale a alguém que e pratica a ação de confundir.\nC) Errada: Errada: a oração é objeto direto de há, e não sujeito.\nD) Errada: Errada: confundir é transitivo direto e indireto.\nE) Errada: Errada: leveza e bom humor é o objeto direto.",
+      "resolucao": "B. Em quem confunda, o pronome quem é o sujeito de confunda.\n\nAlternativa por alternativa:\nA) Errada: Haver existencial não tem sujeito, o que é diferente de indeterminado.\nB) Certa: Quem equivale a alguém que e pratica a ação de confundir.\nC) Errada: A oração é objeto direto de há, e não sujeito.\nD) Errada: Confundir é transitivo direto e indireto.\nE) Errada: Leveza e bom humor é o objeto direto.",
       "fundamento": "Haver impessoal e oração com quem\n\nHaver no sentido de existir é impessoal: fica na terceira pessoa do singular e a oração não tem sujeito, sendo o termo que o acompanha o objeto direto. Aqui esse objeto é a oração quem confunda leveza e bom humor com futilidade. Dentro dela, quem, pronome indefinido sem antecedente, é o sujeito de confunda. O verbo pede objeto direto, leveza e bom humor, e complemento com a preposição com, futilidade ou falta de comprometimento.",
       "macete": "Há impessoal; quem é sujeito do seu verbo.",
       "erroComum": "Chamar o sujeito inexistente de indeterminado.",
@@ -403,7 +403,7 @@ const QUESTOES_PCPE_LOTE419 = [
       "palavraCritica": "complemento verbal direto"
     },
     "comentario": {
-      "resolucao": "B. As aquisições é o que o porto expandiu: objeto direto.\n\nAlternativa por alternativa:\nA) Errada: Errada: das estruturas vem com preposição exigida por derivar, objeto indireto.\nB) Certa: Correta: completa expandiu sem preposição.\nC) Errada: Errada: o que sublinhado é pronome relativo sujeito.\nD) Errada: Errada: no Maranhão indica lugar. Por isso, não serve.\nE) Errada: Errada: mais empregos é sujeito paciente de geraram-se.",
+      "resolucao": "B. As aquisições é o que o porto expandiu: objeto direto.\n\nAlternativa por alternativa:\nA) Errada: Das estruturas vem com preposição exigida por derivar, objeto indireto.\nB) Certa: Completa expandiu sem preposição.\nC) Errada: O que sublinhado é pronome relativo sujeito.\nD) Errada: No Maranhão indica lugar. Por isso, não serve.\nE) Errada: Mais empregos é sujeito paciente de geraram-se.",
       "fundamento": "Reconhecimento do objeto direto\n\nO objeto direto completa o verbo transitivo sem preposição obrigatória. Em expandiu as aquisições de fertilizantes e outros insumos, o sujeito é o principal porto e as aquisições são o que se expandiu. Deriva de pede preposição, o que faz de das estruturas um objeto indireto. O que relativo de empresas que vão metamorfoseando atua como sujeito. No Maranhão é adjunto adverbial de lugar. Em geraram-se mais empregos, há passiva sintética: mais empregos foram gerados, logo o termo é sujeito.",
       "macete": "Passiva sintética: o que parece objeto é sujeito.",
       "erroComum": "Marcar mais empregos como objeto direto.",

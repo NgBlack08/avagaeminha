@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE365 = [
       "palavraCritica": "a vírgula empregada após “mulheres brancas”"
     },
     "comentario": {
-      "resolucao": "C. A vírgula marca a omissão do verbo estavam: e as mulheres brancas [estavam] em 29%.\n\nAlternativa por alternativa:\nA) Errada: Errada: a expressão em 29% está na posição normal, depois do verbo omitido.\nB) Errada: Errada: a diferença de números não cria regra de pontuação.\nC) Certa: Correta: indica a elipse do verbo já expresso na oração anterior.\nD) Errada: Errada: em 29% é informação essencial, e não acessória.\nE) Errada: Errada: dois-pontos anunciariam explicação ou lista, não a omissão do verbo.",
+      "resolucao": "C. A vírgula marca a omissão do verbo estavam: e as mulheres brancas [estavam] em 29%.\n\nAlternativa por alternativa:\nA) Errada: A expressão em 29% está na posição normal, depois do verbo omitido.\nB) Errada: A diferença de números não cria regra de pontuação.\nC) Certa: Indica a elipse do verbo já expresso na oração anterior.\nD) Errada: Em 29% é informação essencial, e não acessória.\nE) Errada: Dois-pontos anunciariam explicação ou lista, não a omissão do verbo.",
       "fundamento": "Zeugma e vírgula vicária\n\nQuando um verbo já dito é omitido na oração seguinte, a figura se chama zeugma, um tipo de elipse, e a vírgula ocupa o lugar do termo apagado. O leitor recupera estavam pela oração anterior, os homens brancos estavam em 37% das posições. Para testar, recoloque o verbo: a vírgula deixa de ser necessária, o que confirma sua função. O recurso evita a repetição e mantém o paralelismo entre os dois dados.",
       "macete": "Vírgula no lugar do verbo: elipse.",
       "erroComum": "Atribuir a vírgula ao número que vem depois dela.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE365 = [
       "palavraCritica": "seriam preservados caso"
     },
     "comentario": {
-      "resolucao": "B. Depois de entre elas pode vir dois-pontos anunciando a lista, com ponto e vírgula entre os itens.\n\nAlternativa por alternativa:\nA) Errada: Errada: o ponto cortaria o adjunto intercalado e deixaria o período incompleto.\nB) Certa: Correta: dois-pontos apresenta a enumeração, e ponto e vírgula separa os itens longos.\nC) Errada: Errada: a norma culta não começa período com pronome átono, como em Se atinge.\nD) Errada: Errada: sem as vírgulas a expressão passa a restringir as atitudes, mudando o sentido.\nE) Errada: Errada: a vírgula depois de cientistas fecha a intercalação e não é opcional.",
+      "resolucao": "B. Depois de entre elas pode vir dois-pontos anunciando a lista, com ponto e vírgula entre os itens.\n\nAlternativa por alternativa:\nA) Errada: O ponto cortaria o adjunto intercalado e deixaria o período incompleto.\nB) Certa: Dois-pontos apresenta a enumeração, e ponto e vírgula separa os itens longos.\nC) Errada: A norma culta não começa período com pronome átono, como em Se atinge.\nD) Errada: Sem as vírgulas a expressão passa a restringir as atitudes, mudando o sentido.\nE) Errada: A vírgula depois de cientistas fecha a intercalação e não é opcional.",
       "fundamento": "Enumeração anunciada\n\nOs dois-pontos introduzem aposto enumerativo quando um termo, como elas, anuncia o que virá. Se os itens são extensos ou têm vírgulas internas, o ponto e vírgula deixa a leitura mais clara, inclusive antes do último. Já uma expressão intercalada precisa de duas vírgulas, e sua retirada muda o valor de explicativo para restritivo. A próclise inicial é evitada na escrita formal.",
       "macete": "Lista anunciada: dois-pontos; itens longos: ponto e vírgula.",
       "erroComum": "Aceitar a troca sem verificar o par de vírgulas intercaladas.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE365 = [
       "palavraCritica": "emprego dos sinais de pontuação no texto CB1A1-I"
     },
     "comentario": {
-      "resolucao": "B. A vírgula antes de e separa orações com sujeitos diferentes: a demanda e a obsolescência.\n\nAlternativa por alternativa:\nA) Errada: Errada: sem a vírgula, o aposto marcada por avanços ficaria sem o par de isolamento.\nB) Certa: Correta: a demanda aumenta e a obsolescência se acelera têm sujeitos distintos.\nC) Errada: Errada: a vírgula separaria o sujeito as alianças público-privadas do verbo.\nD) Errada: Errada: a vírgula após emerge separaria o sujeito do verbo exige.\nE) Errada: Errada: o ponto deixaria o que reforça sem a oração a que se refere.",
+      "resolucao": "B. A vírgula antes de e separa orações com sujeitos diferentes: a demanda e a obsolescência.\n\nAlternativa por alternativa:\nA) Errada: Sem a vírgula, o aposto marcada por avanços ficaria sem o par de isolamento.\nB) Certa: A demanda aumenta e a obsolescência se acelera têm sujeitos distintos.\nC) Errada: A vírgula separaria o sujeito as alianças público-privadas do verbo.\nD) Errada: A vírgula após emerge separaria o sujeito do verbo exige.\nE) Errada: O ponto deixaria o que reforça sem a oração a que se refere.",
       "fundamento": "Vírgula na coordenação aditiva\n\nEm regra não há vírgula antes de e, mas ela é admitida quando as orações coordenadas têm sujeitos diferentes, para evitar que o segundo sujeito pareça complemento do primeiro verbo. O aposto intercalado pede vírgulas em par, e nenhuma vírgula isolada pode separar o sujeito de seu verbo. A oração iniciada por o que retoma a ideia anterior e não forma período sozinha.",
       "macete": "Sujeitos distintos justificam vírgula antes de e.",
       "erroComum": "Achar que antes de e a vírgula está sempre errada.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE365 = [
       "palavraCritica": "o travessão empregado no primeiro período do segundo parágrafo"
     },
     "comentario": {
-      "resolucao": "D. O travessão introduz uma oração explicativa sobre a população, que pode vir separada por vírgula.\n\nAlternativa por alternativa:\nA) Errada: Errada: a oração iniciada por que não pode ficar isolada em outro período.\nB) Errada: Errada: o e não substitui o sinal, pois não há coordenação aditiva ali.\nC) Errada: Errada: ponto e vírgula não separa uma oração subordinada de seu antecedente.\nD) Certa: Correta: a vírgula antecede normalmente a adjetiva explicativa.\nE) Errada: Errada: o que vem depois é explicação, e não enumeração.",
+      "resolucao": "D. O travessão introduz uma oração explicativa sobre a população, que pode vir separada por vírgula.\n\nAlternativa por alternativa:\nA) Errada: A oração iniciada por que não pode ficar isolada em outro período.\nB) Errada: O e não substitui o sinal, pois não há coordenação aditiva ali.\nC) Errada: Ponto e vírgula não separa uma oração subordinada de seu antecedente.\nD) Certa: A vírgula antecede normalmente a adjetiva explicativa.\nE) Errada: O que vem depois é explicação, e não enumeração.",
       "fundamento": "Adjetiva explicativa\n\nTravessão, vírgula e parênteses podem isolar uma explicação. Em população em geral - que sente seus efeitos, mas não conhece seu formato, a oração relativa acrescenta uma observação sobre população. Por ser subordinada, depende do antecedente e não admite ponto final nem ponto e vírgula. A vírgula interna antes de mas continua correta após a troca.",
       "macete": "Explicação após substantivo: vírgula ou travessão.",
       "erroComum": "Cortar a oração relativa em período próprio.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE365 = [
       "palavraCritica": "o sinal de ponto e vírgula, em todas as suas ocorrências"
     },
     "comentario": {
-      "resolucao": "B. O ponto e vírgula separa itens coordenados extensos, que já têm vírgulas por dentro.\n\nAlternativa por alternativa:\nA) Errada: Errada: os itens são coordenados, sem subordinação nem comparação.\nB) Certa: Correta: separa as maravilhas enumeradas, subdivididas por vírgulas.\nC) Errada: Errada: não há ordem crescente ou decrescente de intensidade entre os elementos.\nD) Errada: Errada: ele não equivale ao ponto, pois mantém os itens na mesma série.\nE) Errada: Errada: os elementos não formam sujeito composto de um verbo.",
+      "resolucao": "B. O ponto e vírgula separa itens coordenados extensos, que já têm vírgulas por dentro.\n\nAlternativa por alternativa:\nA) Errada: Os itens são coordenados, sem subordinação nem comparação.\nB) Certa: Separa as maravilhas enumeradas, subdivididas por vírgulas.\nC) Errada: Não há ordem crescente ou decrescente de intensidade entre os elementos.\nD) Errada: Ele não equivale ao ponto, pois mantém os itens na mesma série.\nE) Errada: Os elementos não formam sujeito composto de um verbo.",
       "fundamento": "Uso do ponto e vírgula\n\nO sinal serve para separar os membros de uma enumeração quando ao menos um deles tem pontuação interna. No trecho, cúpulas, praça, palácio do tribunal e palácio da Alvorada aparecem em série, cada um com seus comentários entre vírgulas. Sem o ponto e vírgula, o leitor não saberia onde termina um item e começa o outro.",
       "macete": "Itens com vírgula interna: ponto e vírgula entre eles.",
       "erroComum": "Ver gradação em qualquer lista longa.",
@@ -240,8 +240,8 @@ const QUESTOES_PCPE_LOTE365 = [
       "palavraCritica": "Com referência à pontuação empregada no texto"
     },
     "comentario": {
-      "resolucao": "C. Entre lã e malha, o ponto e vírgula separa bem os conjuntos de peças, pois cada um tem vírgulas internas.\n\nAlternativa por alternativa:\nA) Errada: Errada: a vírgula depois de Ela separaria o sujeito do verbo.\nB) Errada: Errada: os dois-pontos fariam do período seguinte uma explicação e exigiriam ajuste de maiúscula.\nC) Certa: Correta: a descrição do paletó e a da malha ficam mais claras com ponto e vírgula.\nD) Errada: Errada: entre vírgulas, a oração viraria explicativa e mudaria o sentido.\nE) Errada: Errada: como você pode ver é intercalada, e uma vírgula só depois dela deixaria o par incompleto.",
-      "fundamento": "Ponto e vírgula e intercalação\n\nEm uma descrição longa, o ponto e vírgula organiza grupos que já trazem vírgulas, como paletó marrom e calça cinza, ambos de lã; malha creme, abotoada até o último botão. Já a oração intercalada como você pode ver admite duas vírgulas ou nenhuma, nunca apenas uma. A adjetiva que ele está usando é restritiva no contexto, pois indica de qual roupa o narrador está falando.",
+      "resolucao": "C. Entre lã e malha, o ponto e vírgula separa bem os conjuntos de peças, pois cada um tem vírgulas internas.\n\nAlternativa por alternativa:\nA) Errada: A vírgula depois de Ela separaria o sujeito do verbo.\nB) Errada: Os dois-pontos fariam do período seguinte uma explicação e exigiriam ajuste de maiúscula.\nC) Certa: A descrição do paletó e a da malha ficam mais claras com ponto e vírgula.\nD) Errada: Entre vírgulas, a oração viraria explicativa e mudaria o sentido.\nE) Errada: Como você pode ver é intercalada, e uma vírgula só depois dela deixaria o par incompleto.",
+      "fundamento": "Ponto e vírgula e intercalação\n\nEm uma descrição longa, o ponto e vírgula organiza grupos que já trazem vírgulas, como paletó marrom e calça cinza, ambos de lã; malha creme, abotoada até o último botão. Já a oração intercalada como você pode ver costuma vir entre duas vírgulas; depois de “Mas” no início do período, há quem dispense a primeira, por isso a alternativa E é discutível. A banca adotou a C. A adjetiva que ele está usando é restritiva no contexto, pois indica de qual roupa o narrador está falando.",
       "macete": "Grupos com vírgulas internas pedem ponto e vírgula.",
       "erroComum": "Tratar como facultativa uma única vírgula de um par.",
       "comoBancaPensa": "O item certo depende de enxergar a série de roupas dentro do parágrafo."
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE365 = [
       "palavraCritica": "o sinal de dois pontos empregado após “trabalhador”"
     },
     "comentario": {
-      "resolucao": "B. Os dois-pontos explicam por que se anula o poder deliberativo, e porque mantém esse valor.\n\nAlternativa por alternativa:\nA) Errada: Errada: por quê, separado e acentuado, só aparece em fim de frase ou pergunta.\nB) Certa: Correta: porque introduz a explicação contida depois do sinal.\nC) Errada: Errada: assim daria ideia de consequência ou exemplo, invertendo a relação.\nD) Errada: Errada: conquanto é concessivo e criaria oposição inexistente.\nE) Errada: Errada: por isso é conclusivo e faria da explicação um efeito.",
+      "resolucao": "B. Os dois-pontos explicam por que se anula o poder deliberativo, e porque mantém esse valor.\n\nAlternativa por alternativa:\nA) Errada: Por quê, separado e acentuado, só aparece em fim de frase ou pergunta.\nB) Certa: Porque introduz a explicação contida depois do sinal.\nC) Errada: Assim daria ideia de consequência ou exemplo, invertendo a relação.\nD) Errada: Conquanto é concessivo e criaria oposição inexistente.\nE) Errada: Por isso é conclusivo e faria da explicação um efeito.",
       "fundamento": "Conectivos explicativos\n\nO que vem após os dois-pontos, ele pode até ter vontades, mas não pode realizá-las, justifica a afirmação de que se anula seu poder de decidir. A conjunção explicativa porque, escrita junta e sem acento, exprime essa relação. Trocar por conectivo conclusivo ou concessivo muda o sentido, mesmo que a frase continue gramatical.",
       "macete": "Dois-pontos que justificam: porque.",
       "erroComum": "Escolher por isso, que inverte causa e efeito.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE365 = [
       "palavraCritica": "no penúltimo período do texto CG2A1"
     },
     "comentario": {
-      "resolucao": "C. Os dois-pontos esclarecem qual é o contrário do que se disse antes: as melhores ideias são as esquecidas.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se dá um exemplo particular, e sim o conteúdo da ideia.\nB) Errada: Errada: não há fala de outra pessoa reproduzida.\nC) Certa: Correta: explicita o que significa pensar o contrário.\nD) Errada: Errada: o trecho não condensa algo já dito; apresenta informação nova.\nE) Errada: Errada: há uma única ideia, sem lista de itens.",
+      "resolucao": "C. Os dois-pontos esclarecem qual é o contrário do que se disse antes: as melhores ideias são as esquecidas.\n\nAlternativa por alternativa:\nA) Errada: Não se dá um exemplo particular, e sim o conteúdo da ideia.\nB) Errada: Não há fala de outra pessoa reproduzida.\nC) Certa: Explicita o que significa pensar o contrário.\nD) Errada: O trecho não condensa algo já dito; apresenta informação nova.\nE) Errada: Há uma única ideia, sem lista de itens.",
       "fundamento": "Funções dos dois-pontos\n\nOs dois-pontos podem anunciar citação, enumeração, exemplo, resumo ou esclarecimento. Aqui o termo o contrário é vago até que o sinal apresente o conteúdo que lhe dá sentido, as melhores ideias são as que a gente esqueceu. O teste é perguntar qual contrário e ver que a resposta vem imediatamente depois.",
       "macete": "Termo vago antes, conteúdo depois: esclarecimento.",
       "erroComum": "Confundir esclarecimento com resumo.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE365 = [
       "palavraCritica": "o sinal de dois-pontos introduz, a respeito da oração"
     },
     "comentario": {
-      "resolucao": "A. Os dois-pontos esclarecem quais são os dois tipos de prazeres anunciados antes.\n\nAlternativa por alternativa:\nA) Certa: Correta: explicam a divisão em dois tipos, detalhando cada um.\nB) Errada: Errada: não são exemplos particulares, e sim a definição dos tipos.\nC) Errada: Errada: não se reproduz palavra de outrem.\nD) Errada: Errada: o que vem depois não é efeito da descoberta.\nE) Errada: Errada: não há conclusão tirada da frase anterior.",
+      "resolucao": "A. Os dois-pontos esclarecem quais são os dois tipos de prazeres anunciados antes.\n\nAlternativa por alternativa:\nA) Certa: Explicam a divisão em dois tipos, detalhando cada um.\nB) Errada: Não são exemplos particulares, e sim a definição dos tipos.\nC) Errada: Não se reproduz palavra de outrem.\nD) Errada: O que vem depois não é efeito da descoberta.\nE) Errada: Não há conclusão tirada da frase anterior.",
       "fundamento": "Aposto explicativo após dois-pontos\n\nA expressão dois tipos pede desdobramento, e o sinal o fornece: os que só são prazeres quando precedidos de desejo e os que são prazeres em si. O trecho funciona como aposto, que explica o termo anterior. Mais adiante o texto nomeia esses tipos como prazeres-necessidade e prazeres de apreciação.",
       "macete": "Número anunciado, itens depois: esclarecimento.",
       "erroComum": "Chamar de exemplo aquilo que é a própria definição.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE365 = [
       "palavraCritica": "emprego dos sinais de pontuação no texto CB1A1-I"
     },
     "comentario": {
-      "resolucao": "A. Os dois primeiros períodos podem unir-se com dois-pontos, pois o segundo detalha por que as decisões foram insuficientes.\n\nAlternativa por alternativa:\nA) Certa: Correta: o segundo período explica a insuficiência anunciada no primeiro.\nB) Errada: Errada: a vírgula após nações separaria o complemento de conclamando.\nC) Errada: Errada: a vírgula após oficiais transformaria a restrição em explicação, mudando o sentido.\nD) Errada: Errada: a vírgula após desmatamento separaria o sujeito do verbo ficaram.\nE) Errada: Errada: a vírgula após justo separa adjetivos coordenados, sem aposto.",
+      "resolucao": "A. Os dois primeiros períodos podem unir-se com dois-pontos, pois o segundo detalha por que as decisões foram insuficientes.\n\nAlternativa por alternativa:\nA) Certa: O segundo período explica a insuficiência anunciada no primeiro.\nB) Errada: A vírgula após nações separaria o complemento de conclamando.\nC) Errada: A vírgula após oficiais transformaria a restrição em explicação, mudando o sentido.\nD) Errada: A vírgula após desmatamento separaria o sujeito do verbo ficaram.\nE) Errada: A vírgula após justo separa adjetivos coordenados, sem aposto.",
       "fundamento": "Dois-pontos entre orações\n\nDois-pontos podem substituir o ponto quando a segunda frase explica ou exemplifica a primeira, bastando usar minúscula. Temas centrais ficaram de fora é o detalhamento das decisões consideradas insuficientes. Em sujeito composto, como a eliminação dos combustíveis e o enfrentamento ao desmatamento, nenhuma vírgula pode vir antes do verbo.",
       "macete": "Segunda frase que explica a primeira: dois-pontos.",
       "erroComum": "Isolar o último núcleo do sujeito composto com vírgula.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE365 = [
       "palavraCritica": "os dois-pontos foram empregados para introduzir"
     },
     "comentario": {
-      "resolucao": "D. Os dois-pontos apresentam exemplos dos múltiplos usos da água dos rios.\n\nAlternativa por alternativa:\nA) Errada: Errada: os itens são usos em geral, não modos das populações ribeirinhas.\nB) Errada: Errada: não há garantia de que a lista esgote todos os usos possíveis.\nC) Errada: Errada: não há ordem de frequência entre consumo, pesca ou transporte.\nD) Certa: Correta: a lista ilustra os múltiplos usos anunciados.\nE) Errada: Errada: não se define a palavra usos, apenas se dão casos.",
+      "resolucao": "D. Os dois-pontos apresentam exemplos dos múltiplos usos da água dos rios.\n\nAlternativa por alternativa:\nA) Errada: Os itens são usos em geral, não modos das populações ribeirinhas.\nB) Errada: Não há garantia de que a lista esgote todos os usos possíveis.\nC) Errada: Não há ordem de frequência entre consumo, pesca ou transporte.\nD) Certa: A lista ilustra os múltiplos usos anunciados.\nE) Errada: Não se define a palavra usos, apenas se dão casos.",
       "fundamento": "Aposto enumerativo\n\nDepois de múltiplos usos, o sinal introduz uma sequência de casos: consumo humano, aproveitamento industrial, irrigação, pesca e outros. A lista ilustra a afirmação sem pretender ser exaustiva, o que se vê pela própria amplitude da expressão múltiplos usos. Uma enumeração completa exigiria palavra como todos ou apenas, que o texto não emprega nesse ponto.",
       "macete": "Lista que ilustra: exemplos, não totalidade.",
       "erroComum": "Ler a enumeração como relação completa.",

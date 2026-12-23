@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "voz passiva sintética"
     },
     "comentario": {
-      "resolucao": "E. Se reconhece uma ocorrência: presente mantido e pronome antes do verbo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o tempo passou a passado e a próclise foi desfeita.\nB) Errada: Errada: o verbo no plural não concorda com o sujeito singular.\nC) Errada: Errada: há o plural indevido do verbo, apesar da próclise.\nD) Errada: Errada: a frase continua analítica e ainda muda o tempo.\nE) Certa: Correta: verbo no presente, no singular, com se antes dele.",
+      "resolucao": "E. Se reconhece uma ocorrência: presente mantido e pronome antes do verbo.\n\nAlternativa por alternativa:\nA) Errada: O tempo passou a passado e a próclise foi desfeita.\nB) Errada: O verbo no plural não concorda com o sujeito singular.\nC) Errada: Há o plural indevido do verbo, apesar da próclise.\nD) Errada: A frase continua analítica e ainda muda o tempo.\nE) Certa: Verbo no presente, no singular, com se antes dele.",
       "fundamento": "Voz passiva sintética e próclise\n\nA passiva analítica é reconhecida vira passiva sintética com a partícula apassivadora se e o verbo principal no mesmo tempo, modo e número do auxiliar. Como é estava no presente do indicativo, a forma é reconhece. O sujeito paciente, uma ocorrência, está no singular e mantém o verbo no singular. A conjunção temporal quando atrai o pronome, de modo que se vem antes do verbo: quando se reconhece uma ocorrência com rapidez. Confira sempre três pontos: tempo, concordância e colocação do pronome, pois cada opção errada falha em pelo menos um.",
       "macete": "Auxiliar no presente, verbo no presente, se antes.",
       "erroComum": "Passar o verbo para o passado ou para o plural.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "tipos diferentes de voz passiva"
     },
     "comentario": {
-      "resolucao": "C. Devem-se resguardar é passiva sintética; devem ser resguardados, analítica.\n\nAlternativa por alternativa:\nA) Errada: Errada: necessita-se de tem sujeito indeterminado, e não é passiva.\nB) Errada: Errada: cumprimentaram-se uns aos outros é voz reflexiva recíproca.\nC) Certa: Correta: a mesma ideia aparece com pronome apassivador e com o verbo ser.\nD) Errada: Errada: as duas frases estão na passiva analítica.\nE) Errada: Errada: a segunda tem sujeito indeterminado em voz ativa.",
+      "resolucao": "C. Devem-se resguardar é passiva sintética; devem ser resguardados, analítica.\n\nAlternativa por alternativa:\nA) Errada: Necessita-se de tem sujeito indeterminado, e não é passiva.\nB) Errada: Cumprimentaram-se uns aos outros é voz reflexiva recíproca.\nC) Certa: A mesma ideia aparece com pronome apassivador e com o verbo ser.\nD) Errada: As duas frases estão na passiva analítica.\nE) Errada: A segunda tem sujeito indeterminado em voz ativa.",
       "fundamento": "Identificação das vozes verbais\n\nA passiva analítica combina o verbo ser e o particípio; a sintética usa verbo transitivo direto com o pronome se, concordando com o sujeito paciente. Em devem-se resguardar os direitos, os direitos são o sujeito e levam a locução ao plural; em os direitos devem ser resguardados, a mesma relação aparece de forma analítica. Verbo transitivo indireto seguido de se, como necessita-se de, indica sujeito indeterminado. Já a terceira pessoa do plural sem referente, como encaminharam os recursos, também indetermina o sujeito, mas em voz ativa.",
       "macete": "Se com VTD: passiva; se com VTI: indeterminação.",
       "erroComum": "Tratar toda frase com se como passiva.",
@@ -116,7 +116,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "vozes verbais e das funções sintáticas"
     },
     "comentario": {
-      "resolucao": "B. A identificação é sujeito paciente e por profissionais é agente da passiva.\n\nAlternativa por alternativa:\nA) Errada: Errada: o agente vem preposicionado e não comanda a concordância.\nB) Certa: Correta: a análise de sujeito e agente está exata.\nC) Errada: Errada: do aparelho indica origem, e não quem praticou a recuperação.\nD) Errada: Errada: na passiva sintética, o termo citado é sujeito paciente.\nE) Errada: Errada: o pronome que é o sujeito paciente da locução.",
+      "resolucao": "B. A identificação é sujeito paciente e por profissionais é agente da passiva.\n\nAlternativa por alternativa:\nA) Errada: O agente vem preposicionado e não comanda a concordância.\nB) Certa: A análise de sujeito e agente está exata.\nC) Errada: Do aparelho indica origem, e não quem praticou a recuperação.\nD) Errada: Na passiva sintética, o termo citado é sujeito paciente.\nE) Errada: O pronome que é o sujeito paciente da locução.",
       "fundamento": "Termos da voz passiva\n\nNa voz passiva o sujeito recebe a ação e o agente, quando expresso, vem introduzido por por ou de. Em a identificação deve ser confirmada por profissionais, o sujeito a identificação determina o gênero e o número do particípio, e por profissionais é o agente. Em mensagem recuperada do aparelho, o particípio tem valor passivo, mas do aparelho informa de onde veio a mensagem. Em confirmou-se a participação, há passiva sintética e o termo posposto é sujeito. Em o que pode ser visto, o que, relativo, exerce a função de sujeito.",
       "macete": "Agente vem com por; sujeito comanda o particípio.",
       "erroComum": "Ler qualquer expressão com de como agente.",
@@ -157,7 +157,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "duas ocorrências da preposição"
     },
     "comentario": {
-      "resolucao": "A. Nas duas frases, para introduz o objetivo da ação: finalidade.\n\nAlternativa por alternativa:\nA) Certa: Correta: para impedir e para ampliar exprimem objetivo.\nB) Errada: Errada: não há causa nem destino nas duas passagens.\nC) Errada: Errada: os trechos não indicam direção nem consequência.\nD) Errada: Errada: não há ideia de proporção ou de explicação.\nE) Errada: Errada: a segunda ocorrência não significa conforme.",
+      "resolucao": "A. Nas duas frases, para introduz o objetivo da ação: finalidade.\n\nAlternativa por alternativa:\nA) Certa: Para impedir e para ampliar exprimem objetivo.\nB) Errada: Não há causa nem destino nas duas passagens.\nC) Errada: Os trechos não indicam direção nem consequência.\nD) Errada: Não há ideia de proporção ou de explicação.\nE) Errada: A segunda ocorrência não significa conforme.",
       "fundamento": "Preposição para com infinitivo\n\nSeguida de infinitivo, a preposição para costuma introduzir oração subordinada adverbial final reduzida. O teste é trocar por a fim de: conhecer os crimes a fim de impedi-los; fornecer instrumentos a fim de ampliar o conhecimento. As duas trocas preservam o sentido, logo ambas exprimem finalidade. A preposição pode ainda indicar destino, como em viajar para Recife, ou opinião, como em para o perito, há dúvida, mas nenhum desses usos aparece nos trechos. Analise cada ocorrência em seu contexto antes de classificar.",
       "macete": "Troque por a fim de e confirme a finalidade.",
       "erroComum": "Supor que ocorrências repetidas tenham valores diferentes.",
@@ -198,7 +198,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "No primeiro período do texto"
     },
     "comentario": {
-      "resolucao": "A. Então e pois, deslocados para o meio da oração, têm valor conclusivo.\n\nAlternativa por alternativa:\nA) Certa: Correta: ambos retomam o que precede e tiram uma conclusão.\nB) Errada: Errada: então não marca apenas época nessa posição.\nC) Errada: Errada: pois depois do verbo é conclusivo, e não explicativo.\nD) Errada: Errada: conquanto é concessivo e porquanto é causal, o que muda o sentido.\nE) Errada: Errada: pois não apresenta a causa da violência.",
+      "resolucao": "A. Então e pois, deslocados para o meio da oração, têm valor conclusivo.\n\nAlternativa por alternativa:\nA) Certa: Ambos retomam o que precede e tiram uma conclusão.\nB) Errada: Então não marca apenas época nessa posição.\nC) Errada: Pois depois do verbo é conclusivo, e não explicativo.\nD) Errada: Conquanto é concessivo e porquanto é causal, o que muda o sentido.\nE) Errada: Pois não apresenta a causa da violência.",
       "fundamento": "Posição do pois\n\nA conjunção pois muda de valor conforme a posição. Antes do verbo, iniciando a oração, explica ou justifica: fique, pois está tarde. Depois do verbo, isolada por vírgulas, equivale a portanto: está tarde; fique, pois. No trecho, vai-se tornando, pois, a parte mais velada tem o segundo uso. O advérbio então, também intercalado, funciona como marcador de conclusão, ligando a afirmação às ideias anteriores. Conquanto significa embora e porquanto significa porque, de modo que a troca proposta altera a relação lógica.",
       "macete": "Pois após o verbo, entre vírgulas: conclusão.",
       "erroComum": "Ler todo pois como porque.",
@@ -239,7 +239,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "segmento final do texto"
     },
     "comentario": {
-      "resolucao": "C. Tanto quanto soma dois termos de mesma função, com valor de adição.\n\nAlternativa por alternativa:\nA) Errada: Errada: a correlação inclui os dois elementos e não exclui nenhum.\nB) Errada: Errada: tanto integra o par correlativo, sem quantificar bem-estar.\nC) Certa: Correta: liga dois adjuntos paralelos em relação aditiva.\nD) Errada: Errada: como também é par usual de tanto e não fere a regência.\nE) Errada: Errada: não há concessão nem redução de importância.",
+      "resolucao": "C. Tanto quanto soma dois termos de mesma função, com valor de adição.\n\nAlternativa por alternativa:\nA) Errada: A correlação inclui os dois elementos e não exclui nenhum.\nB) Errada: Tanto integra o par correlativo, sem quantificar bem-estar.\nC) Certa: Liga dois adjuntos paralelos em relação aditiva.\nD) Errada: Como também é par usual de tanto e não fere a regência.\nE) Errada: Não há concessão nem redução de importância.",
       "fundamento": "Correlação aditiva\n\nExpressões como tanto... quanto, não só... mas também e tanto... como formam pares correlativos que acrescentam um elemento a outro. Em essenciais tanto para o bem-estar quanto para o sucesso profissional, os dois termos são introduzidos por para, têm a mesma função e dependem do mesmo adjetivo, essenciais. O paralelismo se mantém e o sentido é de soma: as competências servem às duas finalidades. Trocar o segundo membro por outra forma aditiva não altera a regência do adjetivo, que continua a pedir a preposição para.",
       "macete": "Tanto... quanto soma termos paralelos.",
       "erroComum": "Ver comparação de desigualdade ou exclusão no par.",
@@ -280,7 +280,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "elemento coesivo \"Desse modo\""
     },
     "comentario": {
-      "resolucao": "C. Desse modo conclui e equivale a sendo assim.\n\nAlternativa por alternativa:\nA) Errada: Errada: conquanto é concessivo e exige subjuntivo.\nB) Errada: Errada: contudo marca oposição. Por isso, não serve.\nC) Certa: Correta: sendo assim mantém a ideia de consequência.\nD) Errada: Errada: todavia também é adversativo.\nE) Errada: Errada: posto que tem valor concessivo.",
+      "resolucao": "C. Desse modo conclui e equivale a sendo assim.\n\nAlternativa por alternativa:\nA) Errada: Conquanto é concessivo e exige subjuntivo.\nB) Errada: Contudo marca oposição. Por isso, não serve.\nC) Certa: Sendo assim mantém a ideia de consequência.\nD) Errada: Todavia também é adversativo.\nE) Errada: Posto que tem valor concessivo.",
       "fundamento": "Conectivos conclusivos\n\nDesse modo retoma o que foi dito, o isolamento em bolhas, e apresenta o resultado, o estímulo à polarização. São equivalentes sendo assim, assim, dessa forma, portanto e logo. Os adversativos, como contudo e todavia, contrariam a expectativa criada. Os concessivos, como conquanto e posto que, admitem um obstáculo sem impedir o fato principal, e na norma culta pedem o verbo no subjuntivo. A troca correta precisa conservar o sentido e a construção, sem exigir mudança no modo verbal da frase.",
       "macete": "Desse modo = sendo assim.",
       "erroComum": "Usar posto que como se fosse causal ou conclusivo.",
@@ -321,7 +321,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "início do oitavo parágrafo"
     },
     "comentario": {
-      "resolucao": "C. No entanto introduz uma ressalva ética ao uso do bom humor.\n\nAlternativa por alternativa:\nA) Errada: Errada: o parágrafo não fala de consequência inevitável.\nB) Errada: Errada: nada antes está sendo corrigido como informação falsa.\nC) Certa: Correta: delimita o bom humor com sensibilidade e respeito.\nD) Errada: Errada: a relação é de ressalva, não de conclusão.\nE) Errada: Errada: a seriedade não é diminuída pelo trecho.",
+      "resolucao": "C. No entanto introduz uma ressalva ética ao uso do bom humor.\n\nAlternativa por alternativa:\nA) Errada: O parágrafo não fala de consequência inevitável.\nB) Errada: Nada antes está sendo corrigido como informação falsa.\nC) Certa: Delimita o bom humor com sensibilidade e respeito.\nD) Errada: A relação é de ressalva, não de conclusão.\nE) Errada: A seriedade não é diminuída pelo trecho.",
       "fundamento": "Operador adversativo\n\nDepois de elogiar os benefícios do bom humor nos parágrafos anteriores, o autor usa no entanto para frear uma leitura sem limites: é preciso respeito, sem piadas inconvenientes, constrangimento ou preconceito. O conectivo adversativo contrapõe o entusiasmo à cautela e restringe o alcance da tese sem negá-la. Uma conclusão pediria portanto ou logo; uma retificação negaria o que foi dito antes, o que não acontece. Para definir a função, observe o que vem antes e o que vem depois do conectivo.",
       "macete": "No entanto: ressalva, sem desmentir a tese.",
       "erroComum": "Tomar toda oposição como correção de erro.",
@@ -362,7 +362,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "expressão sublinhada introduz uma ideia"
     },
     "comentario": {
-      "resolucao": "C. Ou seja reformula a ideia anterior para esclarecê-la.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há retificação que contradiga a primeira parte.\nB) Errada: Errada: não se encerra um silogismo.\nC) Certa: Correta: a expressão explica em outras palavras.\nD) Errada: Errada: não se impõe condição alguma.\nE) Errada: Errada: presente e passado não são postos em conflito.",
+      "resolucao": "C. Ou seja reformula a ideia anterior para esclarecê-la.\n\nAlternativa por alternativa:\nA) Errada: Não há retificação que contradiga a primeira parte.\nB) Errada: Não se encerra um silogismo.\nC) Certa: A expressão explica em outras palavras.\nD) Errada: Não se impõe condição alguma.\nE) Errada: Presente e passado não são postos em conflito.",
       "fundamento": "Expressões explicativas\n\nOu seja, isto é e a saber são marcadores de reformulação: o autor repete a informação de modo mais claro ou desenvolve o que acabou de afirmar. No texto, a ideia de que o tempo futuro é observado para evitar crime no presente é reexplicada como o fato de que a investigação não se ocupa apenas do passado. Não há oposição nem condição, somente esclarecimento. Essas expressões vêm isoladas por vírgula e podem ser trocadas entre si sem prejuízo, o que serve de teste para identificá-las.",
       "macete": "Ou seja = isto é: explicação.",
       "erroComum": "Confundir reformulação com conclusão lógica.",
@@ -403,7 +403,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "conectivos destacados estabelecem"
     },
     "comentario": {
-      "resolucao": "B. Por este motivo conclui; pois, antes do verbo, explica.\n\nAlternativa por alternativa:\nA) Errada: Errada: nenhum dos dois é concessivo.\nB) Certa: Correta: consequência lógica no primeiro e justificativa no segundo.\nC) Errada: Errada: o segundo não traz condição.\nD) Errada: Errada: não há oposição introduzida por pois.\nE) Errada: Errada: não se indica finalidade no primeiro.",
+      "resolucao": "B. Por este motivo conclui; pois, antes do verbo, explica.\n\nAlternativa por alternativa:\nA) Errada: Nenhum dos dois é concessivo.\nB) Certa: Consequência lógica no primeiro e justificativa no segundo.\nC) Errada: O segundo não traz condição.\nD) Errada: Não há oposição introduzida por pois.\nE) Errada: Não se indica finalidade no primeiro.",
       "fundamento": "Conclusão versus explicação\n\nPor este motivo retoma a afirmação de que o policiamento é só fiscalização e tira dela uma consequência: a expressão Polícia Ostensiva amplia a atuação. É um conector conclusivo. Já em necessariamente nasce da lei, pois está prevista no texto constitucional, o pois vem antes do verbo da segunda oração e apresenta a razão do que se afirmou, equivalendo a porque. A diferença está na direção: a conclusão parte da causa para o efeito, e a explicação oferece o motivo depois da afirmação.",
       "macete": "Por este motivo: logo; pois antes do verbo: porque.",
       "erroComum": "Inverter a ordem pedida pelo enunciado.",
@@ -444,7 +444,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "sentidos de"
     },
     "comentario": {
-      "resolucao": "E. Apesar indica concessão, se indica condição e quando indica tempo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o último conectivo é temporal, não conclusivo.\nB) Errada: Errada: apesar de não confirma, e sim concede.\nC) Errada: Errada: apesar de não indica continuidade.\nD) Errada: Errada: a ordem começa por condição, o que não confere.\nE) Certa: Correta: os três valores seguem a ordem do trecho.",
+      "resolucao": "E. Apesar indica concessão, se indica condição e quando indica tempo.\n\nAlternativa por alternativa:\nA) Errada: O último conectivo é temporal, não conclusivo.\nB) Errada: Apesar de não confirma, e sim concede.\nC) Errada: Apesar de não indica continuidade.\nD) Errada: A ordem começa por condição, o que não confere.\nE) Certa: Os três valores seguem a ordem do trecho.",
       "fundamento": "Três relações adverbiais\n\nApesar de introduz um fato que poderia impedir o outro, mas não impede: apesar da frequência dos casos, o silêncio persiste; é concessão. Se, em se não conseguem se defender, apresenta a hipótese da qual depende o resultado: é condição. Quando, em quando falam, situa o momento em que o apoio se mostra fundamental: é tempo. Para questões com vários conectivos, classifique um por um e elimine as alternativas já no primeiro que não corresponder, o que encurta a análise.",
       "macete": "Apesar: concede; se: condiciona; quando: situa.",
       "erroComum": "Ler quando como condição sem olhar a alternativa toda.",
@@ -485,7 +485,7 @@ const QUESTOES_PCPE_LOTE413 = [
       "palavraCritica": "duas ocorrências da palavra \"se\""
     },
     "comentario": {
-      "resolucao": "B. O primeiro se é condicional; o segundo integra o verbo inviabilizar-se.\n\nAlternativa por alternativa:\nA) Errada: Errada: só a primeira ocorrência é conjunção condicional.\nB) Certa: Correta: conjunção no início e partícula do verbo pronominal depois.\nC) Errada: Errada: a primeira oração é subordinada condicional.\nD) Errada: Errada: não há reflexivo no primeiro nem consecutiva no segundo.\nE) Errada: Errada: o sujeito o diálogo democrático está expresso.",
+      "resolucao": "B. O primeiro se é condicional; o segundo integra o verbo inviabilizar-se.\n\nAlternativa por alternativa:\nA) Errada: Só a primeira ocorrência é conjunção condicional.\nB) Certa: Conjunção no início e partícula do verbo pronominal depois.\nC) Errada: A primeira oração é subordinada condicional.\nD) Errada: Não há reflexivo no primeiro nem consecutiva no segundo.\nE) Errada: O sujeito o diálogo democrático está expresso.",
       "fundamento": "Funções da palavra se\n\nO primeiro se abre a oração se a sociedade não mais compartilha e pode ser trocado por caso, sinal de conjunção subordinativa condicional. O segundo acompanha inviabiliza: o diálogo democrático se inviabiliza, isto é, torna-se inviável. O verbo exprime mudança sofrida pelo próprio sujeito, sem agente externo pretendido, e o pronome integra a forma pronominal. Há gramáticas que admitem leitura passiva nesse tipo de frase, mas entre as opções dadas só a da parte integrante do verbo é compatível. Indeterminação não cabe, porque o sujeito está expresso.",
       "macete": "Se = caso: conjunção; se preso ao verbo: pronominal.",
       "erroComum": "Ver índice de indeterminação com sujeito expresso.",

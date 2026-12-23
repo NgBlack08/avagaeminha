@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "Acerca de licitações e contratos administrativos"
     },
     "comentario": {
-      "resolucao": "D. A alternativa sobre o diálogo competitivo reproduz a definição legal.\n\nAlternativa por alternativa:\nA) Errada: Errada: a revogação exige fato superveniente comprovado.\nB) Errada: Errada: descreve a contratação integrada, e não a semi-integrada.\nC) Errada: Errada: o registro de preços admite obras e serviços de engenharia.\nD) Certa: Correta: traduz a definição do art. 6º.\nE) Errada: Errada: imóveis de dação ou processo judicial dispensam autorização legislativa.",
+      "resolucao": "D. A alternativa sobre o diálogo competitivo reproduz a definição legal.\n\nAlternativa por alternativa:\nA) Errada: A revogação exige fato superveniente comprovado.\nB) Errada: Descreve a contratação integrada, e não a semi-integrada.\nC) Errada: O registro de preços admite obras e serviços de engenharia.\nD) Certa: Traduz a definição do art. 6º.\nE) Errada: Imóveis de dação ou processo judicial dispensam autorização legislativa.",
       "fundamento": "Lei 14.133/2021, arts. 6º, 71, 76 e 85\n\nA revogação depende de fato superveniente devidamente comprovado. Na contratação integrada o contratado elabora o projeto básico e o executivo; na semi-integrada, parte de projeto básico existente. O registro de preços pode ser usado para obras e serviços de engenharia padronizados, sob requisitos. A alienação de imóveis derivados de procedimentos judiciais ou dação exige avaliação prévia e leilão, dispensada autorização legislativa. O diálogo competitivo busca alternativas para as necessidades.",
       "macete": "Integrada: projeto básico é do contratado.",
       "erroComum": "Trocar integrada por semi-integrada.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "o objeto da contratação tinha padrão de desempenho"
     },
     "comentario": {
-      "resolucao": "D. As duas decisões são corretas: pregão obrigatório e maior desconto admitido.\n\nAlternativa por alternativa:\nA) Errada: Errada: o pregão é obrigatório para serviço comum.\nB) Errada: Errada: o pregão é obrigatório, e não preferencial.\nC) Errada: Errada: o pregão não é vedado para serviço comum.\nD) Certa: Correta: ambas as escolhas cabem na lei.\nE) Errada: Errada: confunde pregão com diálogo competitivo.",
+      "resolucao": "D. As duas decisões são corretas: pregão obrigatório e maior desconto admitido.\n\nAlternativa por alternativa:\nA) Errada: O pregão é obrigatório para serviço comum.\nB) Errada: O pregão é obrigatório, e não preferencial.\nC) Errada: O pregão não é vedado para serviço comum.\nD) Certa: Ambas as escolhas cabem na lei.\nE) Errada: Confunde pregão com diálogo competitivo.",
       "fundamento": "Lei 14.133/2021, art. 6º, XLI, e art. 33\n\nQuando o objeto tem padrão de desempenho e qualidade objetivamente definidos por especificações usuais de mercado, trata-se de bem ou serviço comum, e o pregão é modalidade obrigatória. Seu critério de julgamento pode ser o de menor preço ou o de maior desconto, escolha que a Administração faz de forma motivada na fase preparatória. O diálogo competitivo, ao contrário, destina-se a soluções que o poder público ainda não consegue especificar.",
       "macete": "Comum: pregão obrigatório.",
       "erroComum": "Achar que o pregão é facultativo.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "determinada fundação pública federal pretenda realizar licitação"
     },
     "comentario": {
-      "resolucao": "B. Bens comuns: pregão, independentemente do valor estimado.\n\nAlternativa por alternativa:\nA) Errada: Errada: a escolha não depende do valor estimado.\nB) Certa: Correta: a natureza do objeto define o pregão.\nC) Errada: Errada: concurso não serve para compra de material.\nD) Errada: Errada: leilão serve para alienação de bens.\nE) Errada: Errada: a tomada de preços foi extinta.",
+      "resolucao": "B. Bens comuns: pregão, independentemente do valor estimado.\n\nAlternativa por alternativa:\nA) Errada: A escolha não depende do valor estimado.\nB) Certa: A natureza do objeto define o pregão.\nC) Errada: Concurso não serve para compra de material.\nD) Errada: Leilão serve para alienação de bens.\nE) Errada: A tomada de preços foi extinta.",
       "fundamento": "Lei 14.133/2021, arts. 6º e 28\n\nNo regime atual, a modalidade é definida pela natureza do objeto e não pelo valor estimado, diferentemente do que ocorria na Lei 8.666/1993 com convite e tomada de preços. Material de expediente com padrões de desempenho e qualidade definidos por especificações usuais de mercado é bem comum, o que impõe o pregão, com julgamento por menor preço ou maior desconto. O leilão destina-se a alienar bens, e o concurso escolhe trabalhos técnicos ou artísticos.",
       "macete": "Modalidade pela natureza do objeto.",
       "erroComum": "Escolher modalidade pelo valor.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "critérios de julgamento das propostas admitidos"
     },
     "comentario": {
-      "resolucao": "D. I, II e III conferem; o maior desconto usa o preço global do edital.\n\nAlternativa por alternativa:\nA) Errada: Errada: o IV é falso. Por isso, não serve.\nB) Errada: Errada: falta o I. Por isso, não serve.\nC) Errada: Errada: o IV é falso. Por isso, não serve.\nD) Certa: Correta: os três reproduzem a lei. É a resposta.\nE) Errada: Errada: o IV é falso. Por isso, não serve.",
+      "resolucao": "D. I, II e III conferem; o maior desconto usa o preço global do edital.\n\nAlternativa por alternativa:\nA) Errada: O IV é falso. Por isso, não serve.\nB) Errada: Falta o I. Por isso, não serve.\nC) Errada: O IV é falso. Por isso, não serve.\nD) Certa: Os três reproduzem a lei. É a resposta.\nE) Errada: O IV é falso. Por isso, não serve.",
       "fundamento": "Lei 14.133/2021, arts. 34 a 39\n\nO menor preço e o maior desconto consideram o menor dispêndio para a Administração, atendidos os parâmetros mínimos de qualidade. A técnica e preço pondera as notas dos aspectos técnicos e da proposta, com fatores objetivos do edital. O maior retorno econômico serve exclusivamente aos contratos de eficiência. No maior desconto, a referência é o preço global fixado no edital, e não o preço global da proposta do licitante, detalhe que invalida o item IV.",
       "macete": "Desconto sobre o preço do edital.",
       "erroComum": "Aceitar desconto sobre a proposta.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "licitação internacional para aquisição de equipamentos"
     },
     "comentario": {
-      "resolucao": "C. A estatal pode adotar técnica e preço com parâmetro de sustentabilidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: a combinação de técnica e preço é critério admitido.\nB) Errada: Errada: não se julgam vantagens fora do instrumento convocatório.\nC) Certa: Correta: o critério e o parâmetro ambiental devem constar do edital.\nD) Errada: Errada: financiamento externo não gera contratação direta.\nE) Errada: Errada: o peso segue a regra do edital.",
+      "resolucao": "C. A estatal pode adotar técnica e preço com parâmetro de sustentabilidade.\n\nAlternativa por alternativa:\nA) Errada: A combinação de técnica e preço é critério admitido.\nB) Errada: Não se julgam vantagens fora do instrumento convocatório.\nC) Certa: O critério e o parâmetro ambiental devem constar do edital.\nD) Errada: Financiamento externo não gera contratação direta.\nE) Errada: O peso segue a regra do edital.",
       "fundamento": "Lei 13.303/2016, arts. 32 e 54\n\nAs estatais seguem a Lei 13.303/2016 e seu regulamento interno. O art. 54 admite, entre os critérios, a melhor combinação de técnica e preço, e o art. 32 manda observar o desenvolvimento nacional sustentável, podendo o instrumento convocatório considerar aspectos ambientais. O julgamento é objetivo: não se consideram vantagens não previstas no edital, e os fatores de ponderação entre técnica e preço têm limite e devem estar ali definidos.",
       "macete": "Estatal: critério previsto no edital.",
       "erroComum": "Aceitar vantagem não prevista.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "critérios de julgamento que poderão ser utilizados"
     },
     "comentario": {
-      "resolucao": "D. Maior desconto, conteúdo artístico e destinação de bens alienados constam do art. 54.\n\nAlternativa por alternativa:\nA) Errada: Errada: menor desconto não existe. Por isso, não serve.\nB) Errada: Errada: inovação técnica não é critério.\nC) Errada: Errada: não se chama menor oferta de preço.\nD) Certa: Correta: todos aparecem no art. 54.\nE) Errada: Errada: menor prazo de entrega não é critério autônomo.",
+      "resolucao": "D. Maior desconto, conteúdo artístico e destinação de bens alienados constam do art. 54.\n\nAlternativa por alternativa:\nA) Errada: Menor desconto não existe. Por isso, não serve.\nB) Errada: Inovação técnica não é critério.\nC) Errada: Não se chama menor oferta de preço.\nD) Certa: Todos aparecem no art. 54.\nE) Errada: Menor prazo de entrega não é critério autônomo.",
       "fundamento": "Lei 13.303/2016, art. 54\n\nO art. 54 lista menor preço, maior desconto, melhor combinação de técnica e preço, melhor técnica, melhor conteúdo artístico, maior oferta de preço, maior retorno econômico e melhor destinação de bens alienados. Esses critérios são os das licitações das empresas públicas e sociedades de economia mista, e alguns não coincidem com os da Lei 14.133/2021, como a melhor destinação de bens alienados, que é própria do regime das estatais.",
       "macete": "Estatais têm oito critérios.",
       "erroComum": "Inventar menor desconto.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "concorrência é uma modalidade de licitação para contratação"
     },
     "comentario": {
-      "resolucao": "D. Entre as opções, só o maior retorno econômico é critério de julgamento.\n\nAlternativa por alternativa:\nA) Errada: Errada: empreitada é regime de execução.\nB) Errada: Errada: maior preço é critério de alienação em leilão.\nC) Errada: Errada: registro de preços é procedimento auxiliar.\nD) Certa: Correta: é um dos critérios da concorrência.\nE) Errada: Errada: ata é documento do registro de preços.",
+      "resolucao": "D. Entre as opções, só o maior retorno econômico é critério de julgamento.\n\nAlternativa por alternativa:\nA) Errada: Empreitada é regime de execução.\nB) Errada: Maior preço não é critério do art. 33; no leilão julga-se pelo maior lance.\nC) Errada: Registro de preços é procedimento auxiliar.\nD) Certa: É um dos critérios da concorrência.\nE) Errada: Ata é documento do registro de preços.",
       "fundamento": "Lei 14.133/2021, art. 6º, XXXVIII\n\nA concorrência contrata bens e serviços especiais e obras e serviços comuns e especiais de engenharia. Seus critérios de julgamento são menor preço, melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico e maior desconto. As demais alternativas apresentam categorias de outra natureza: a empreitada é regime de execução, o registro de preços é procedimento auxiliar e a ata é o documento que dele resulta.",
       "macete": "Regime não é critério.",
       "erroComum": "Confundir empreitada com critério.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "cujo critério de julgamento"
     },
     "comentario": {
-      "resolucao": "A. No pregão, o julgamento é por menor preço ou maior desconto.\n\nAlternativa por alternativa:\nA) Certa: Correta: são os dois critérios da definição legal.\nB) Errada: Errada: técnica e preço não se aplica ao pregão.\nC) Errada: Errada: o maior desconto também é admitido.\nD) Errada: Errada: o retorno econômico não é do pregão.\nE) Errada: Errada: melhor técnica não se aplica ao pregão.",
+      "resolucao": "A. No pregão, o julgamento é por menor preço ou maior desconto.\n\nAlternativa por alternativa:\nA) Certa: São os dois critérios da definição legal.\nB) Errada: Técnica e preço não se aplica ao pregão.\nC) Errada: O maior desconto também é admitido.\nD) Errada: O retorno econômico não é do pregão.\nE) Errada: Melhor técnica não se aplica ao pregão.",
       "fundamento": "Lei 14.133/2021, art. 6º, XLI\n\nO pregão é obrigatório para bens e serviços comuns e admite somente os critérios de menor preço ou de maior desconto. Como o objeto comum é padronizável por especificações usuais de mercado, não há espaço para pontuar técnica. Os critérios de melhor técnica, técnica e preço, maior retorno econômico e maior lance pertencem a outras modalidades, como a concorrência, o concurso e o leilão, conforme o objeto da contratação ou alienação.",
       "macete": "Pregão: preço ou desconto.",
       "erroComum": "Admitir técnica no pregão.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "em caso de empate entre duas ou mais propostas"
     },
     "comentario": {
-      "resolucao": "A. Ações de equidade entre homens e mulheres são critério de desempate.\n\nAlternativa por alternativa:\nA) Certa: Correta: está entre os critérios do art. 60.\nB) Errada: Errada: é exigência que o edital pode fazer, e não critério de desempate.\nC) Errada: Errada: inclusão de pessoas com deficiência não está no art. 60.\nD) Errada: Errada: proteção do patrimônio não é critério.\nE) Errada: Errada: é exigência possível do edital, e não desempate.",
+      "resolucao": "A. Ações de equidade entre homens e mulheres são critério de desempate.\n\nAlternativa por alternativa:\nA) Certa: Está entre os critérios do art. 60.\nB) Errada: É exigência que o edital pode fazer, e não critério de desempate.\nC) Errada: Inclusão de pessoas com deficiência não está no art. 60.\nD) Errada: Proteção do patrimônio não é critério.\nE) Errada: É exigência possível do edital, e não desempate.",
       "fundamento": "Lei 14.133/2021, arts. 25 e 60\n\nO art. 60 prevê, em ordem, disputa final com nova proposta; avaliação do desempenho contratual prévio; desenvolvimento de ações de equidade entre homens e mulheres no ambiente de trabalho; e programa de integridade. Persistindo o empate, há preferências ligadas à localização e ao investimento em pesquisa e tecnologia no país. Já o percentual de mão de obra de vítimas de violência doméstica ou egressos do sistema prisional é exigência que o edital pode impor, pelo art. 25.",
       "macete": "Disputa, desempenho, equidade, integridade.",
       "erroComum": "Confundir exigência do edital com desempate.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "bens e serviços especiais de tecnologia da informação"
     },
     "comentario": {
-      "resolucao": "B. Técnica e preço é lícita, desde que justificada nos autos.\n\nAlternativa por alternativa:\nA) Errada: Errada: o retorno econômico exige contrato de eficiência.\nB) Certa: Correta: o critério cabe para serviços especiais com justificativa.\nC) Errada: Errada: a lei veda combinar modalidades.\nD) Errada: Errada: não há inexigibilidade por serem especiais.\nE) Errada: Errada: não há dispensa por essa razão.",
+      "resolucao": "B. Técnica e preço é lícita, desde que justificada nos autos.\n\nAlternativa por alternativa:\nA) Errada: O retorno econômico exige contrato de eficiência.\nB) Certa: O critério cabe para serviços especiais com justificativa.\nC) Errada: A lei veda combinar modalidades.\nD) Errada: Não há inexigibilidade por serem especiais.\nE) Errada: Não há dispensa por essa razão.",
       "fundamento": "Lei 14.133/2021, arts. 28, § 2º, e 36\n\nO julgamento por técnica e preço pode ser escolhido quando o estudo técnico preliminar demonstrar que a avaliação e a ponderação da qualidade técnica das propostas que superem os requisitos mínimos são relevantes aos fins pretendidos, como em serviços especiais dependentes de tecnologia sofisticada. A escolha precisa ser justificada no processo. O maior retorno econômico se liga a contrato de eficiência, e a lei proíbe criar ou combinar modalidades.",
       "macete": "Técnica e preço exige justificativa.",
       "erroComum": "Achar que há contratação direta.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "pretende contratar serviços continuados de suporte técnico"
     },
     "comentario": {
-      "resolucao": "A. Objeto e critérios bem definidos asseguram julgamento objetivo e proposta vantajosa.\n\nAlternativa por alternativa:\nA) Certa: Correta: o planejamento deve definir o objeto com clareza.\nB) Errada: Errada: o objeto precisa ser definido desde o edital.\nC) Errada: Errada: julgamento não corrige divergência essencial do edital.\nD) Errada: Errada: o edital não pode alterar o objeto sem revisão da fase preparatória.\nE) Errada: Errada: menor preço não dispensa detalhamento.",
+      "resolucao": "A. Objeto e critérios bem definidos asseguram julgamento objetivo e proposta vantajosa.\n\nAlternativa por alternativa:\nA) Certa: O planejamento deve definir o objeto com clareza.\nB) Errada: O objeto precisa ser definido desde o edital.\nC) Errada: Julgamento não corrige divergência essencial do edital.\nD) Errada: O edital não pode alterar o objeto sem revisão da fase preparatória.\nE) Errada: Menor preço não dispensa detalhamento.",
       "fundamento": "Lei 14.133/2021, arts. 18 e 25\n\nA fase preparatória é marcada pelo planejamento e deve abordar as considerações técnicas, mercadológicas e de gestão, incluindo a definição do objeto por termo de referência, projeto básico ou executivo, e os critérios de julgamento. O edital contém o objeto e as regras da convocação, do julgamento e da habilitação. Inconsistências que afetem propostas exigem retificação e, se for o caso, reabertura de prazos, para preservar isonomia e julgamento objetivo.",
       "macete": "Planejamento define o objeto.",
       "erroComum": "Deixar o detalhamento para a execução.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE452 = [
       "palavraCritica": "Julgue os itens a seguir, referentes a"
     },
     "comentario": {
-      "resolucao": "C. I e III: critérios da concorrência e continuidade quando anular não convier.\n\nAlternativa por alternativa:\nA) Errada: Errada: o III também está certo. Por isso, não serve.\nB) Errada: Errada: o II é falso. Por isso, não serve.\nC) Certa: Correta: os dois conferem com a lei.\nD) Errada: Errada: o II é falso. Por isso, não serve.\nE) Errada: Errada: nem todos estão certos. Por isso, não serve.",
+      "resolucao": "C. I e III: critérios da concorrência e continuidade quando anular não convier.\n\nAlternativa por alternativa:\nA) Errada: O III também está certo. Por isso, não serve.\nB) Errada: O II é falso. Por isso, não serve.\nC) Certa: Os dois conferem com a lei.\nD) Errada: O II é falso. Por isso, não serve.\nE) Errada: Nem todos estão certos. Por isso, não serve.",
       "fundamento": "Lei 14.133/2021, arts. 74 e 147\n\nA concorrência admite maior retorno econômico e maior desconto entre seus critérios. A aquisição de equipamentos fornecidos por empresa exclusiva é caso de inexigibilidade, por inviabilidade de competição, e não de dispensa, o que torna falso o II. Quando a paralisação ou a anulação do contrato não for de interesse público, a Administração deve optar pela continuidade e resolver a irregularidade com indenização por perdas e danos, sem prejuízo da apuração de responsabilidade.",
       "macete": "Exclusividade gera inexigibilidade.",
       "erroComum": "Trocar inexigibilidade por dispensa.",

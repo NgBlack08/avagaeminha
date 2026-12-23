@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE445 = [
       "palavraCritica": "atividade de fiscalização exercida pela Administração"
     },
     "comentario": {
-      "resolucao": "B. A fiscalização, na preservação da ordem pública, recebe o nome de policiamento.\n\nAlternativa por alternativa:\nA) Errada: Errada: a fiscalização é apenas uma das fases do ciclo.\nB) Certa: Correta: policiamento é a fiscalização no contexto da ordem pública.\nC) Errada: Errada: pode ser exercida de ofício, sem depender de provocação.\nD) Errada: Errada: a ordem de polícia antecede a fiscalização, e não o contrário.\nE) Errada: Errada: a legalidade continua a reger a atividade.",
+      "resolucao": "B. A fiscalização, na preservação da ordem pública, recebe o nome de policiamento.\n\nAlternativa por alternativa:\nA) Errada: A fiscalização é apenas uma das fases do ciclo.\nB) Certa: Policiamento é a fiscalização no contexto da ordem pública.\nC) Errada: Pode ser exercida de ofício, sem depender de provocação.\nD) Errada: A ordem de polícia antecede a fiscalização, e não o contrário.\nE) Errada: A legalidade continua a reger a atividade.",
       "fundamento": "Ciclo de polícia\n\nO texto descreve o ciclo de polícia, composto de ordem, consentimento, fiscalização e sanção. A fiscalização verifica o cumprimento das ordens e das condições do consentimento, podendo ser de ofício ou provocada; quando se dirige à preservação da ordem pública, chama-se policiamento. Ela não é a totalidade do poder de polícia nem precede a ordem, que é o comando fundado na lei. Também não se afasta da legalidade quando incide sobre atividade autorizada, pois o alvará não imuniza a conduta do particular.",
       "macete": "Fiscalização na ordem pública: policiamento.",
       "erroComum": "Confundir a parte com o ciclo inteiro.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE445 = [
       "palavraCritica": "depreende-se corretamente do texto que"
     },
     "comentario": {
-      "resolucao": "D. A sanção de polícia em matéria de ordem pública se limita ao estritamente necessário.\n\nAlternativa por alternativa:\nA) Errada: Errada: a ordem de polícia não dispensa os limites constitucionais.\nB) Errada: Errada: o consentimento discricionário é precário, não perene.\nC) Errada: Errada: a fiscalização pode ser de iniciativa própria.\nD) Certa: Correta: a medida é proporcional ao que a restauração da ordem exige.\nE) Errada: Errada: o policiamento integra o poder de polícia.",
+      "resolucao": "D. A sanção de polícia em matéria de ordem pública se limita ao estritamente necessário.\n\nAlternativa por alternativa:\nA) Errada: A ordem de polícia não dispensa os limites constitucionais.\nB) Errada: O consentimento discricionário é precário, não perene.\nC) Errada: A fiscalização pode ser de iniciativa própria.\nD) Certa: A medida é proporcional ao que a restauração da ordem exige.\nE) Errada: O policiamento integra o poder de polícia.",
       "fundamento": "Proporcionalidade na sanção\n\nA sanção de polícia é a resposta à infração e, na preservação da ordem pública, costuma ser imediata. Como afeta direitos, deve ser proporcional: apenas a medida necessária para restaurar a ordem, sem excesso. A ordem de polícia está sujeita à Constituição e à lei; o consentimento discricionário gera situação precária; a fiscalização pode ser de ofício; e o policiamento é a fiscalização ostensiva, não uma atividade alheia ao poder de polícia.",
       "macete": "Sanção só na medida necessária.",
       "erroComum": "Atribuir liberdade total ao poder público.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE445 = [
       "palavraCritica": "dinâmica econômica do estado do Maranhão"
     },
     "comentario": {
-      "resolucao": "D. As importações pelo porto de São Luís elevaram a arrecadação de ICMS na crise das commodities.\n\nAlternativa por alternativa:\nA) Errada: Errada: o texto não afirma a superação definitiva do modelo arcaico pela diversificação.\nB) Errada: Errada: o crescimento não eliminou as desigualdades nem as críticas.\nC) Errada: Errada: a mudança na Alumar não preservou empregos, e reduziu a produção.\nD) Certa: Correta: a expansão das compras externas ampliou o imposto estadual.\nE) Errada: Errada: a retração não foi uniforme em todos os setores.",
+      "resolucao": "D. As importações pelo porto de São Luís elevaram a arrecadação de ICMS na crise das commodities.\n\nAlternativa por alternativa:\nA) Errada: O texto não afirma a superação definitiva do modelo arcaico pela diversificação.\nB) Errada: O crescimento não eliminou as desigualdades nem as críticas.\nC) Errada: A mudança na Alumar não preservou empregos, e reduziu a produção.\nD) Certa: A expansão das compras externas ampliou o imposto estadual.\nE) Errada: A retração não foi uniforme em todos os setores.",
       "fundamento": "Leitura de dados econômicos\n\nO texto narra a industrialização a partir de ferrovias, porto e grandes empresas, e depois o efeito da queda dos preços das commodities. Ao falar do porto, afirma que as compras de fertilizantes e outros insumos cresceram e, diferentemente das exportações, aumentaram de forma significativa a arrecadação do ICMS, ampliando a capacidade de ação do Estado. As demais opções generalizam, atribuem à Alumar motivo que não corresponde ao texto ou apagam as desigualdades mencionadas.",
       "macete": "Importação tributa ICMS; exportação, em regra, não.",
       "erroComum": "Ler o crescimento como distribuição equilibrada.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE445 = [
       "palavraCritica": "sem alteração das relações lógico-semânticas, o período"
     },
     "comentario": {
-      "resolucao": "D. A proposta D mantém conclusão, explicação e finalidade do período original.\n\nAlternativa por alternativa:\nA) Errada: Errada: “a despeito de” introduz concessão onde havia explicação.\nB) Errada: Errada: “por conseguinte” entre as ideias transforma explicação em consequência.\nC) Errada: Errada: “à medida que” cria proporção e “apesar de” contradiz a finalidade.\nD) Certa: Correta: conserva o “portanto”, a explicação e o “a fim de que”.\nE) Errada: Errada: “não obstante” e a afirmação positiva invertem o sentido.",
+      "resolucao": "D. A proposta D mantém conclusão, explicação e finalidade do período original.\n\nAlternativa por alternativa:\nA) Errada: “a despeito de” introduz concessão onde havia explicação.\nB) Errada: “por conseguinte” entre as ideias transforma explicação em consequência.\nC) Errada: “à medida que” cria proporção e “apesar de” contradiz a finalidade.\nD) Certa: Conserva o “portanto”, a explicação e o “a fim de que”.\nE) Errada: “não obstante” e a afirmação positiva invertem o sentido.",
       "fundamento": "Equivalência de conectores\n\nO período original afirma que a integração não é simples arranjo administrativo, apoia isso na ideia de que ela permite orientar a ação pelo diagnóstico, e indica a finalidade de adequar a resposta ao local, além de ser conclusivo pelo “portanto”. Na alternativa D, “por conseguinte” substitui o conclusivo, “na medida em que” explica e “a fim de que” exprime finalidade. As outras trocam explicação por consequência ou concessão, ou invertem a negação.",
       "macete": "Mapeie conclusão, causa e finalidade antes de trocar.",
       "erroComum": "Aceitar conectivo pela fluência, sem lógica.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE445 = [
       "palavraCritica": "poderia ser substituída, sem prejuízo do sentido"
     },
     "comentario": {
-      "resolucao": "C. “Ultrapassar a contagem” é ir além dela: não se restringir a ela.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se trata de eliminar a relevância das prisões.\nB) Errada: Errada: não significa ter números maiores que a contagem.\nC) Certa: Correta: os indicadores não devem se limitar ao número de prisões.\nD) Errada: Errada: não se fala em compensar quedas.\nE) Errada: Errada: ir além não dispensa o exame da contagem.",
+      "resolucao": "C. “Ultrapassar a contagem” é ir além dela: não se restringir a ela.\n\nAlternativa por alternativa:\nA) Errada: Não se trata de eliminar a relevância das prisões.\nB) Errada: Não significa ter números maiores que a contagem.\nC) Certa: Os indicadores não devem se limitar ao número de prisões.\nD) Errada: Não se fala em compensar quedas.\nE) Errada: Ir além não dispensa o exame da contagem.",
       "fundamento": "Sentido figurado do verbo\n\nEm “indicadores que ultrapassem a contagem de prisões”, o verbo não mede quantidade, mas alcance: pede indicadores que vão além do simples número de prisões, incluindo outros aspectos, como confiança e resultados. “Não se restrinjam à” exprime exatamente isso. As demais trocas introduzem a ideia de eliminar, superar em número, compensar ou dispensar, o que altera a proposta do texto e afeta também a relação com o que vem antes.",
       "macete": "Ultrapassar a contagem é não parar nela.",
       "erroComum": "Ler o verbo como comparação numérica.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE445 = [
       "palavraCritica": "mantendo o tratamento por “você” e as relações de sentido"
     },
     "comentario": {
-      "resolucao": "E. Preserva a pergunta, a condição, o pedido de aviso e a finalidade de alterar o prazo.\n\nAlternativa por alternativa:\nA) Errada: Errada: “avisa-me” usa a forma verbal de “tu”, contrariando o tratamento por “você”.\nB) Errada: Errada: “embora” cria concessão e “já alterei” muda o tempo.\nC) Errada: Errada: a negativa “não me avise” inverte o pedido.\nD) Errada: Errada: troca o pedido de aviso por afirmação de impossibilidade.\nE) Certa: Correta: mantém o “você” no imperativo e todas as relações.",
+      "resolucao": "E. Preserva a pergunta, a condição, o pedido de aviso e a finalidade de alterar o prazo.\n\nAlternativa por alternativa:\nA) Errada: “avisa-me” usa a forma verbal de “tu”, contrariando o tratamento por “você”.\nB) Errada: “embora” cria concessão e “já alterei” muda o tempo.\nC) Errada: A negativa “não me avise” inverte o pedido.\nD) Errada: Troca o pedido de aviso por afirmação de impossibilidade.\nE) Certa: Mantém o “você” no imperativo e todas as relações.",
       "fundamento": "Uniformidade de tratamento\n\nCom “você”, o imperativo afirmativo vem da terceira pessoa: “avise-me”, e não “avisa-me”, que é forma de “tu”. A mensagem tem pergunta sobre o envio, condição (“se não der”), pedido de aviso e a informação de que o falante também mudará o prazo, expressa como finalidade ou consequência. A alternativa E conserva essas quatro ideias em linguagem padrão, enquanto as outras mudam a pessoa, o tempo, a polaridade ou a relação lógica.",
       "macete": "Você pede “avise”, não “avisa”.",
       "erroComum": "Misturar formas de tu e você.",
@@ -280,7 +280,7 @@ const QUESTOES_PCPE_LOTE445 = [
       "palavraCritica": "reescrita do último período do texto"
     },
     "comentario": {
-      "resolucao": "A. A reescrita A conserva a ideia de integrar eficiência e direitos e evitar custos ocultos.\n\nAlternativa por alternativa:\nA) Certa: Correta: mantém a negação da escolha e as duas condições.\nB) Errada: Errada: “ainda que” transforma a segunda condição em concessão.\nC) Errada: Errada: “decorre entre escolher” é construção inadequada.\nD) Errada: Errada: “depende que” exige a preposição “de”.\nE) Errada: Errada: inverte a tese ao escolher a eficiência.",
+      "resolucao": "A. A reescrita A conserva a ideia de integrar eficiência e direitos e evitar custos ocultos.\n\nAlternativa por alternativa:\nA) Certa: Mantém a negação da escolha e as duas condições.\nB) Errada: “ainda que” transforma a segunda condição em concessão.\nC) Errada: “decorre entre escolher” é construção inadequada.\nD) Errada: “depende que” exige a preposição “de”.\nE) Errada: Inverte a tese ao escolher a eficiência.",
       "fundamento": "Regência e coerência\n\nO êxito não vem da opção entre eficiência e direitos, mas da integração de ambos em procedimentos verificáveis e do cuidado para que resultados imediatos não escondam custos sociais. A alternativa A preserva isso com regência correta, “depende de que… e de que”. “Decorre entre” e “depende que” são falhas de regência, “ainda que” altera a relação lógica e a opção que sacrifica direitos contradiz o texto original.",
       "macete": "Depender pede a preposição “de”.",
       "erroComum": "Trocar condição por concessão sem perceber.",
@@ -321,7 +321,7 @@ const QUESTOES_PCPE_LOTE445 = [
       "palavraCritica": "reescrita que mantém o sentido original"
     },
     "comentario": {
-      "resolucao": "B. “Compete à inteligência o fornecimento” mantém o sentido e a regência correta.\n\nAlternativa por alternativa:\nA) Errada: Errada: “atribui-se para” não é a regência adequada de atribuir.\nB) Certa: Correta: crase e preposições corretas, com sentido preservado.\nC) Errada: Errada: falta a crase em “cabe à inteligência”.\nD) Errada: Errada: “restringe-se” muda o sentido, e “idênticos” não equivale a “mesmos”.\nE) Errada: Errada: “urge em” e a colocação pronominal são inadequadas.",
+      "resolucao": "B. “Compete à inteligência o fornecimento” mantém o sentido e a regência correta.\n\nAlternativa por alternativa:\nA) Errada: “atribui-se para” não é a regência adequada de atribuir.\nB) Certa: Crase e preposições corretas, com sentido preservado.\nC) Errada: Falta a crase em “cabe à inteligência”.\nD) Errada: “restringe-se” muda o sentido, e “idênticos” não equivale a “mesmos”.\nE) Errada: “urge em” e a colocação pronominal são inadequadas.",
       "fundamento": "Regência e crase\n\n“Reserva-se à inteligência” indica atribuição. A forma equivalente é “compete à inteligência”, com o sinal de crase exigido pela preposição “a” somada ao artigo. “Com vistas a” exprime finalidade sem artigo, e “desses mesmos fenômenos” conserva o demonstrativo. As outras opções trocam a regência, omitem a crase em “cabe à”, mudam o sentido com “restringe-se” ou constroem de modo irregular o verbo “urgir”.",
       "macete": "Competir a: crase antes de nome feminino.",
       "erroComum": "Esquecer a crase depois de “cabe”.",
@@ -362,7 +362,7 @@ const QUESTOES_PCPE_LOTE445 = [
       "palavraCritica": "construção comparativa organiza duas imagens"
     },
     "comentario": {
-      "resolucao": "A. Mantém-se “menos A do que B” com “não tanto A, mas antes B”.\n\nAlternativa por alternativa:\nA) Certa: Correta: nega a primeira imagem como central e afirma a segunda.\nB) Errada: Errada: iguala as duas imagens, sem hierarquia.\nC) Errada: Errada: inverte a orientação, priorizando o olho.\nD) Errada: Errada: compara memória com vocabulário, outra coisa.\nE) Errada: Errada: cria concessão e traz conteúdo novo.",
+      "resolucao": "A. Mantém-se “menos A do que B” com “não tanto A, mas antes B”.\n\nAlternativa por alternativa:\nA) Certa: Nega a primeira imagem como central e afirma a segunda.\nB) Errada: Iguala as duas imagens, sem hierarquia.\nC) Errada: Inverte a orientação, priorizando o olho.\nD) Errada: Compara memória com vocabulário, outra coisa.\nE) Errada: Cria concessão e traz conteúdo novo.",
       "fundamento": "Orientação argumentativa\n\nA estrutura “menos um olho que tudo sabe do que uma testemunha” enfraquece a primeira imagem e destaca a segunda, testemunha de memória prodigiosa e vocabulário limitado. “Não tanto… mas antes” reproduz essa hierarquia sem perder a correção, e “onisciente” condensa “que tudo sabe”. Igualar os termos, invertê-los ou comparar elementos internos da segunda imagem altera o ponto de vista do narrador sobre a câmera.",
       "macete": "Guarde qual lado o autor privilegia.",
       "erroComum": "Aceitar “tanto… quanto” como equivalente.",
@@ -403,7 +403,7 @@ const QUESTOES_PCPE_LOTE445 = [
       "palavraCritica": "a alteração da frase original mantém o sentido"
     },
     "comentario": {
-      "resolucao": "B. “Haja vista a redução” conserva a relação de causa da redução para os atrasos.\n\nAlternativa por alternativa:\nA) Errada: Errada: “conquanto” é concessivo e inverte a lógica.\nB) Certa: Correta: a locução exprime causa e mantém os tempos.\nC) Errada: Errada: “acabaria” muda o fato consumado para hipotético.\nD) Errada: Errada: “posto que” é concessivo e a frase fica sem principal.\nE) Errada: Errada: “posto que” concessivo com “advém disso” contradiz a causa.",
+      "resolucao": "B. “Haja vista a redução” conserva a relação de causa da redução para os atrasos.\n\nAlternativa por alternativa:\nA) Errada: “conquanto” é concessivo e inverte a lógica.\nB) Certa: A locução exprime causa e mantém os tempos.\nC) Errada: “acabaria” muda o fato consumado para hipotético.\nD) Errada: “posto que” é concessivo e a frase fica sem principal.\nE) Errada: “posto que” concessivo com “advém disso” contradiz a causa.",
       "fundamento": "Conectores causais\n\nO original apresenta a redução dos investimentos como causa dos atrasos, com “de modo que” indicando consequência. “Haja vista” introduz a causa e mantém a oração principal no passado. “Conquanto” e “posto que” são, na norma culta, concessivos, e levam a uma relação de oposição. A forma “acabaria por sofrer” transforma o fato em possibilidade, mudando o sentido informado pelo relatório.",
       "macete": "“Posto que” é concessivo, não causal.",
       "erroComum": "Usar “posto que” como “já que”.",

@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "Quanto a revogação e invalidação"
     },
     "comentario": {
-      "resolucao": "A. O simples desuso não revoga o ato; é preciso ato ou norma que o retire.\n\nAlternativa por alternativa:\nA) Certa: Correta: a falta de aplicação não extingue o ato, que segue válido.\nB) Errada: Errada: atos vinculados, em regra, não são revogáveis.\nC) Errada: Errada: a revogação tem efeitos daqui em diante e recai sobre ato válido.\nD) Errada: Errada: a anulação se baseia na legalidade, não em conveniência.\nE) Errada: Errada: a autotutela respeita direitos fundamentais, como o contraditório.",
+      "resolucao": "A. O simples desuso não revoga o ato; é preciso ato ou norma que o retire.\n\nAlternativa por alternativa:\nA) Certa: A falta de aplicação não extingue o ato, que segue válido.\nB) Errada: Atos vinculados, em regra, não são revogáveis.\nC) Errada: A revogação tem efeitos daqui em diante e recai sobre ato válido.\nD) Errada: A anulação se baseia na legalidade, não em conveniência.\nE) Errada: A autotutela respeita direitos fundamentais, como o contraditório.",
       "fundamento": "Lei 9.784/1999, art. 53\n\nUm ato só sai do mundo jurídico por forma de extinção: cumprimento de efeitos, retirada ou outra hipótese. O desuso não é uma delas, de modo que o ato continua em vigor até ser revogado, anulado ou substituído. A revogação é juízo de mérito sobre ato válido, com efeitos futuros; a anulação corrige ilegalidade, em regra retroagindo. A autotutela tem limites nas garantias constitucionais, como o devido processo legal.",
       "macete": "Desuso não revoga.",
       "erroComum": "Trocar o efeito futuro da revogação pelo retroativo.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "acerca da extinção dos atos administrativos"
     },
     "comentario": {
-      "resolucao": "B. A anulação desfaz as relações geradas pelo ato inválido, resguardando terceiros de boa-fé.\n\nAlternativa por alternativa:\nA) Errada: Errada: a ratificação cabe à autoridade competente, não só ao superior hierárquico.\nB) Certa: Correta: a invalidação retroage, com proteção a terceiros de boa-fé.\nC) Errada: Errada: a cassação é vinculada ao descumprimento das condições.\nD) Errada: Errada: a repristinação não é automática na revogação.\nE) Errada: Errada: pareceres e certidões são enunciativos e não se revogam.",
+      "resolucao": "B. A anulação desfaz as relações geradas pelo ato inválido, resguardando terceiros de boa-fé.\n\nAlternativa por alternativa:\nA) Errada: A ratificação cabe à autoridade competente, não só ao superior hierárquico.\nB) Certa: A invalidação retroage, com proteção a terceiros de boa-fé.\nC) Errada: A cassação é vinculada ao descumprimento das condições.\nD) Errada: A repristinação não é automática na revogação.\nE) Errada: Pareceres e certidões são enunciativos e não se revogam.",
       "fundamento": "Lei 9.784/1999, arts. 53 e 54\n\nA invalidação tem efeito retroativo, desfazendo o que o ato ilegal produziu; a boa-fé de terceiros que não contribuíram para o vício é preservada, por segurança jurídica. A ratificação pode ser feita por quem detém a competência, inclusive o mesmo agente quando o vício é de forma. A cassação decorre do descumprimento pelo beneficiário, sem juízo de conveniência. A revogação de um ato revogador não faz o original voltar sem previsão expressa.",
       "macete": "Anulação retroage, mas protege o terceiro de boa-fé.",
       "erroComum": "Admitir repristinação automática.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "pulverização de agrotóxicos"
     },
     "comentario": {
-      "resolucao": "A. Ato válido substituído por nova avaliação de conveniência é revogado.\n\nAlternativa por alternativa:\nA) Certa: Correta: a mudança decorre de juízo de mérito sobre ato que era válido.\nB) Errada: Errada: não havia ilegalidade no ato anterior.\nC) Errada: Errada: não se corrige defeito sanável do ato anterior.\nD) Errada: Errada: retificação corrige erro material, o que não ocorreu.\nE) Errada: Errada: cassação pune descumprimento, o que não se vê.",
+      "resolucao": "A. Ato válido substituído por nova avaliação de conveniência é revogado.\n\nAlternativa por alternativa:\nA) Certa: A mudança decorre de juízo de mérito sobre ato que era válido.\nB) Errada: Não havia ilegalidade no ato anterior.\nC) Errada: Não se corrige defeito sanável do ato anterior.\nD) Errada: Retificação corrige erro material, o que não ocorreu.\nE) Errada: Cassação pune descumprimento, o que não se vê.",
       "fundamento": "Lei 9.784/1999, art. 53\n\nO primeiro ato era legal quando editado. Diante de novos estudos e da mudança das características dos produtos, a Administração reavaliou o que era conveniente e passou a exigir distância menor, editando novo ato que retira o anterior. Isso é revogação, com efeitos daqui para frente. A anulação pressupõe vício, a convalidação corrige defeito, a retificação conserta erro e a cassação sanciona o particular.",
       "macete": "Ciência mudou, a norma foi trocada: revogação.",
       "erroComum": "Ver anulação onde houve apenas nova avaliação.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "sem ter realizado concurso público"
     },
     "comentario": {
-      "resolucao": "E. Ato flagrantemente inconstitucional pode ser anulado sem limite de prazo, mas com contraditório.\n\nAlternativa por alternativa:\nA) Errada: Errada: o prazo decadencial não protege situação contrária à Constituição.\nB) Errada: Errada: além disso, o prazo é decadencial, e não prescricional.\nC) Errada: Errada: o prazo do art. 54 não tem natureza prescricional.\nD) Errada: Errada: o contraditório e a ampla defesa são indispensáveis.\nE) Certa: Correta: a anulação é válida, sem decadência, respeitada a defesa.",
+      "resolucao": "E. Ato flagrantemente inconstitucional pode ser anulado sem limite de prazo, mas com contraditório.\n\nAlternativa por alternativa:\nA) Errada: O prazo decadencial não protege situação contrária à Constituição.\nB) Errada: Além disso, o prazo é decadencial, e não prescricional.\nC) Errada: O prazo do art. 54 não tem natureza prescricional.\nD) Errada: O contraditório e a ampla defesa são indispensáveis.\nE) Certa: A anulação é válida, sem decadência, respeitada a defesa.",
       "fundamento": "CF, arts. 5º, LV, e 37, II; ADCT, art. 19\n\nA Constituição exige concurso para o cargo efetivo (art. 37, II) e só deu estabilidade a quem já estava no serviço havia cinco anos na promulgação (ADCT, art. 19), o que não é o caso de quem ingressou em 1986. O Supremo entende que o prazo decadencial de cinco anos não convalida ato em frontal desacordo com a Constituição. Mesmo assim, a retirada de vantagem exige contraditório e ampla defesa (art. 5º, LV).",
       "macete": "Inconstitucional não decai; defesa continua.",
       "erroComum": "Aplicar os cinco anos da lei federal a ato inconstitucional.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "jurados, os mesários eleitorais"
     },
     "comentario": {
-      "resolucao": "E. Jurados, mesários e conselheiros tutelares são agentes honoríficos.\n\nAlternativa por alternativa:\nA) Errada: Errada: delegados exercem serviço por sua conta e risco, como concessionários.\nB) Errada: Errada: agentes putativos aparentam investidura regular que não têm.\nC) Errada: Errada: credenciados representam o Estado em ato ou atividade específica.\nD) Errada: Errada: agentes administrativos têm vínculo profissional e remunerado.\nE) Certa: Correta: são convocados para colaborar em função cívica.",
+      "resolucao": "E. Jurados, mesários e conselheiros tutelares são agentes honoríficos.\n\nAlternativa por alternativa:\nA) Errada: Delegados exercem serviço por sua conta e risco, como concessionários.\nB) Errada: Agentes putativos aparentam investidura regular que não têm.\nC) Errada: Credenciados representam o Estado em ato ou atividade específica.\nD) Errada: Agentes administrativos têm vínculo profissional e remunerado.\nE) Certa: São convocados para colaborar em função cívica.",
       "fundamento": "Classificação de Hely Lopes Meirelles\n\nOs agentes honoríficos são cidadãos convocados, designados ou nomeados para prestar transitoriamente serviços públicos em razão de sua condição cívica, de sua honorabilidade ou capacidade profissional, sem vínculo empregatício ou estatutário, em geral sem remuneração. Jurados e mesários são os exemplos clássicos. O conselheiro tutelar, mesmo com remuneração prevista em lei, é enquadrado pela banca no mesmo grupo de colaboração cívica.",
       "macete": "Honra e civismo: honorífico.",
       "erroComum": "Confundir com agentes delegados.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "Acerca de agentes públicos"
     },
     "comentario": {
-      "resolucao": "E. Empregado público é quem se vincula pelo regime trabalhista, contratual.\n\nAlternativa por alternativa:\nA) Errada: Errada: há agentes sem concurso, como os honoríficos e os comissionados.\nB) Errada: Errada: a Constituição admite contratação por tempo determinado.\nC) Errada: Errada: há agentes sem remuneração, como o mesário.\nD) Errada: Errada: promotores são agentes políticos ou membros, e não administrativos.\nE) Certa: Correta: o vínculo do empregado público é o contrato celetista.",
+      "resolucao": "E. Empregado público é quem se vincula pelo regime trabalhista, contratual.\n\nAlternativa por alternativa:\nA) Errada: Há agentes sem concurso, como os honoríficos e os comissionados.\nB) Errada: A Constituição admite contratação por tempo determinado.\nC) Errada: Há agentes sem remuneração, como o mesário.\nD) Errada: Promotores são agentes políticos ou membros, e não administrativos.\nE) Certa: O vínculo do empregado público é o contrato celetista.",
       "fundamento": "CF, art. 37, II e IX\n\nEmpregado público ocupa emprego em vínculo contratual, regido pela Consolidação das Leis do Trabalho, comum em empresas estatais e ingresso por concurso. Já a contratação temporária está no art. 37, IX: “a lei estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público”. Agente público é conceito amplo: inclui políticos, administrativos, honoríficos, delegados e credenciados, com ou sem remuneração e nem sempre concursados, o que derruba as generalizações das outras alternativas.",
       "macete": "Emprego = CLT; cargo = estatuto.",
       "erroComum": "Exigir concurso para todo agente.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "No que concerne aos agentes públicos"
     },
     "comentario": {
-      "resolucao": "A. Quem exerce função pública, mesmo sem pagamento nem vínculo, é agente público.\n\nAlternativa por alternativa:\nA) Certa: Correta: o conceito é funcional e independe de remuneração.\nB) Errada: Errada: há agentes políticos no Executivo e em outros Poderes.\nC) Errada: Errada: o conceito vai além de cargo e emprego.\nD) Errada: Errada: o temporário tem vínculo com a administração.\nE) Errada: Errada: o conceito é amplo, sem rol taxativo.",
+      "resolucao": "A. Quem exerce função pública, mesmo sem pagamento nem vínculo, é agente público.\n\nAlternativa por alternativa:\nA) Certa: O conceito é funcional e independe de remuneração.\nB) Errada: Há agentes políticos no Executivo e em outros Poderes.\nC) Errada: O conceito vai além de cargo e emprego.\nD) Errada: O temporário tem vínculo com a administração.\nE) Errada: O conceito é amplo, sem rol taxativo.",
       "fundamento": "Lei 8.429/1992, art. 2º\n\nA lei de improbidade considera agente público todo aquele que exerce, ainda que transitoriamente ou sem remuneração, mandato, cargo, emprego ou função em entidades protegidas pela lei, e a doutrina adota conceito igualmente amplo. O vínculo pode ser eleitoral, contratual, estatutário ou mesmo de mera colaboração. Por isso, jurados, mesários e particulares que atuam em nome do Estado estão abrangidos.",
       "macete": "Exerce função pública? É agente.",
       "erroComum": "Restringir a quem tem cargo efetivo.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "correta em relação aos agentes públicos"
     },
     "comentario": {
-      "resolucao": "B. Dano causado por agente honorífico no exercício da função gera responsabilidade do Estado.\n\nAlternativa por alternativa:\nA) Errada: Errada: o particular que atua em nome do Estado é agente público.\nB) Certa: Correta: o honorífico age como agente, e o Estado responde pelo dano.\nC) Errada: Errada: detentores de mandato eletivo são agentes políticos.\nD) Errada: Errada: médicos do SUS em rede privada são particulares delegados ou credenciados.\nE) Errada: Errada: gestores de negócios podem atuar como agentes de fato.",
+      "resolucao": "B. Dano causado por agente honorífico no exercício da função gera responsabilidade do Estado.\n\nAlternativa por alternativa:\nA) Errada: O particular que atua em nome do Estado é agente público.\nB) Certa: O honorífico age como agente, e o Estado responde pelo dano.\nC) Errada: Detentores de mandato eletivo são agentes políticos.\nD) Errada: Médicos do SUS em rede privada são particulares delegados ou credenciados.\nE) Errada: Gestores de negócios podem atuar como agentes de fato.",
       "fundamento": "CF, art. 37, § 6º\n\nO art. 37, § 6º, estabelece que as pessoas jurídicas de direito público e as privadas prestadoras de serviço público respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o regresso nos casos de dolo ou culpa. A expressão agentes alcança os honoríficos e todos que atuem em nome do poder público, ainda que sem remuneração. A responsabilidade é objetiva.",
       "macete": "Nessa qualidade, o Estado responde.",
       "erroComum": "Excluir o colaborador sem salário.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "Em relação aos agentes públicos, assinale a opção correta"
     },
     "comentario": {
-      "resolucao": "C. Empregados públicos têm vínculo contratual trabalhista regido pela CLT.\n\nAlternativa por alternativa:\nA) Errada: Errada: a opção descreve os agentes delegados, não os credenciados.\nB) Errada: Errada: temporários não têm cargo efetivo nem regime estatutário.\nC) Certa: Correta: descreve o regime do emprego público.\nD) Errada: Errada: a opção descreve os honoríficos, não os delegados.\nE) Errada: Errada: a opção descreve os credenciados, não os honoríficos.",
+      "resolucao": "C. Empregados públicos têm vínculo contratual trabalhista regido pela CLT.\n\nAlternativa por alternativa:\nA) Errada: A opção descreve os agentes delegados, não os credenciados.\nB) Errada: Temporários não têm cargo efetivo nem regime estatutário.\nC) Certa: Descreve o regime do emprego público.\nD) Errada: A opção descreve os honoríficos, não os delegados.\nE) Errada: A opção descreve os credenciados, não os honoríficos.",
       "fundamento": "CF, art. 173, § 1º, II\n\nEmpregados públicos têm relação contratual trabalhista e, nas empresas estatais, sujeitam-se ao regime próprio das empresas privadas, inclusive quanto às obrigações trabalhistas, como prevê o art. 173, § 1º, II, da Constituição, sem perder a exigência de concurso. As outras alternativas cruzam os conceitos: delegados executam serviço por conta e risco, honoríficos colaboram por civismo e credenciados representam o Estado em ato específico.",
       "macete": "CLT: empregado público.",
       "erroComum": "Confundir credenciado com delegado.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "distinção constitucional entre cargo público, emprego público"
     },
     "comentario": {
-      "resolucao": "D. Lei pode prever o exercício de função pública por tempo determinado.\n\nAlternativa por alternativa:\nA) Errada: Errada: a função de confiança é reservada a servidores efetivos.\nB) Errada: Errada: a função pública não se confunde com cargo em comissão.\nC) Errada: Errada: o exercício transitório não exige vínculo estatutário.\nD) Certa: Correta: é a contratação temporária autorizada pela Constituição.\nE) Errada: Errada: a função de confiança só pode ser exercida por efetivos.",
+      "resolucao": "D. Lei pode prever o exercício de função pública por tempo determinado.\n\nAlternativa por alternativa:\nA) Errada: A função de confiança é reservada a servidores efetivos.\nB) Errada: A função pública não se confunde com cargo em comissão.\nC) Errada: O exercício transitório não exige vínculo estatutário.\nD) Certa: É a contratação temporária autorizada pela Constituição.\nE) Errada: A função de confiança só pode ser exercida por efetivos.",
       "fundamento": "CF, art. 37, V e IX\n\nO art. 37, IX, determina: “a lei estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público”. O contratado temporário exerce função, sem ocupar cargo, por prazo definido e nos casos previstos em lei. Já o inciso V reserva as funções de confiança a ocupantes de cargo efetivo, e os cargos em comissão, a quem pode ser de livre nomeação; ambos se destinam a direção, chefia e assessoramento. Função pública é gênero mais amplo que cargo ou emprego.",
       "macete": "Temporário: função por prazo, previsto em lei.",
       "erroComum": "Entender função de confiança como cargo livre.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "integra o conselho de sentença"
     },
     "comentario": {
-      "resolucao": "D. Jurado é agente público honorífico.\n\nAlternativa por alternativa:\nA) Errada: Errada: agentes políticos exercem as funções de cúpula do governo.\nB) Errada: Errada: credenciado recebe incumbência específica de representar o Estado.\nC) Errada: Errada: o jurado não é contratado como servidor temporário.\nD) Certa: Correta: participa por dever cívico, sem vínculo profissional.\nE) Errada: Errada: servidor voluntário não é a classificação da doutrina.",
+      "resolucao": "D. Jurado é agente público honorífico.\n\nAlternativa por alternativa:\nA) Errada: Agentes políticos exercem as funções de cúpula do governo.\nB) Errada: Credenciado recebe incumbência específica de representar o Estado.\nC) Errada: O jurado não é contratado como servidor temporário.\nD) Certa: Participa por dever cívico, sem vínculo profissional.\nE) Errada: Servidor voluntário não é a classificação da doutrina.",
       "fundamento": "Classificação doutrinária\n\nOs jurados do tribunal do júri são convocados pelo Judiciário para exercer função relevante, temporária e, em regra, sem remuneração, em razão da condição de cidadãos. Essa é a marca dos agentes honoríficos. Eles não se tornam servidores, não ocupam cargo nem emprego e não são agentes políticos. Enquanto atuam, são considerados agentes públicos para fins penais e civis, com as responsabilidades correspondentes.",
       "macete": "Júri: colaboração cívica.",
       "erroComum": "Chamar o jurado de servidor temporário.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE396 = [
       "palavraCritica": "destinam-se"
     },
     "comentario": {
-      "resolucao": "C. Direção, chefia e assessoramento cabem a cargos em comissão, também ocupados por servidores de carreira.\n\nAlternativa por alternativa:\nA) Errada: Errada: funções de confiança são de quem tem cargo efetivo, não emprego.\nB) Errada: Errada: vitaliciedade não se liga a direção, chefia e assessoramento.\nC) Certa: Correta: o cargo em comissão admite servidores de carreira.\nD) Errada: Errada: empregos públicos não são a forma própria dessas atribuições.\nE) Errada: Errada: cargos efetivos não se limitam a essas atribuições.",
+      "resolucao": "C. Direção, chefia e assessoramento cabem a cargos em comissão, também ocupados por servidores de carreira.\n\nAlternativa por alternativa:\nA) Errada: Funções de confiança são de quem tem cargo efetivo, não emprego.\nB) Errada: Vitaliciedade não se liga a direção, chefia e assessoramento.\nC) Certa: O cargo em comissão admite servidores de carreira.\nD) Errada: Empregos públicos não são a forma própria dessas atribuições.\nE) Errada: Cargos efetivos não se limitam a essas atribuições.",
       "fundamento": "CF, art. 37, V\n\nO art. 37, V, dispõe que as funções de confiança, exercidas exclusivamente por servidores de cargo efetivo, e os cargos em comissão, preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento. Portanto, a alternativa correta aponta os cargos em comissão e a possibilidade de ocupá-los por servidores de carreira.",
       "macete": "Chefia: confiança (efetivo) ou comissão (também de fora).",
       "erroComum": "Atribuir funções de confiança a empregado público.",

@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "orientada por princípios expressos e implícitos"
     },
     "comentario": {
-      "resolucao": "B. Autotutela permite anular o ilegal e revogar o inconveniente.\n\nAlternativa por alternativa:\nA) Errada: Errada: a Administração só faz o que a lei autoriza.\nB) Certa: Correta: descreve o controle dos próprios atos.\nC) Errada: Errada: a publicidade é a regra, e o sigilo é exceção.\nD) Errada: Errada: a eficiência não autoriza descumprir a lei.\nE) Errada: Errada: a impessoalidade veda promoção pessoal.",
+      "resolucao": "B. Autotutela permite anular o ilegal e revogar o inconveniente.\n\nAlternativa por alternativa:\nA) Errada: A Administração só faz o que a lei autoriza.\nB) Certa: Descreve o controle dos próprios atos.\nC) Errada: A publicidade é a regra, e o sigilo é exceção.\nD) Errada: A eficiência não autoriza descumprir a lei.\nE) Errada: A impessoalidade veda promoção pessoal.",
       "fundamento": "Lei 9.784/1999, art. 53, e Súmula 473 do STF\n\nA autotutela é o poder-dever de a Administração rever os próprios atos, anulando os ilegais e revogando, por conveniência e oportunidade, os que deixaram de ser úteis, sempre respeitados os direitos adquiridos. A legalidade, para o poder público, exige autorização legal. A publicidade é regra, com sigilo nas hipóteses legais. A eficiência se cumpre dentro da lei, e a impessoalidade proíbe promoção pessoal em publicidade oficial, como dispõe o art. 37, § 1º.  São os temas introdutórios mais repetidos nas provas de direito administrativo.",
       "macete": "Autotutela: anular e revogar.",
       "erroComum": "Achar que o poder público pode tudo que não é proibido.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "empresas públicas, as sociedades de economia mista e as fundações públicas"
     },
     "comentario": {
-      "resolucao": "D. As estatais são de direito privado e diferem no capital e na forma societária.\n\nAlternativa por alternativa:\nA) Errada: Errada: capital misto é da sociedade de economia mista.\nB) Errada: Errada: a sociedade de economia mista é sociedade anônima com capital misto.\nC) Errada: Errada: há fundações públicas de direito público.\nD) Certa: Correta: distingue corretamente as duas estatais.\nE) Errada: Errada: a lei autoriza a criação, que depende de registro.",
+      "resolucao": "D. As estatais são de direito privado e diferem no capital e na forma societária.\n\nAlternativa por alternativa:\nA) Errada: Capital misto é da sociedade de economia mista.\nB) Errada: A sociedade de economia mista é sociedade anônima com capital misto.\nC) Errada: Há fundações públicas de direito público.\nD) Certa: Distingue corretamente as duas estatais.\nE) Errada: A lei autoriza a criação, que depende de registro.",
       "fundamento": "CF, art. 37, XIX, e Lei 13.303/2016, arts. 3º e 4º\n\nA empresa pública tem capital integralmente público e pode adotar qualquer forma admitida em direito. A sociedade de economia mista tem capital público e privado, com maioria das ações votantes do ente, e é sempre sociedade anônima. Ambas têm personalidade de direito privado, e a lei específica apenas autoriza a instituição, que se completa com o registro. A fundação pública pode ter regime de direito público ou privado, conforme a lei.  Essa distinção aparece com frequência em alternativas trocadas.",
       "macete": "Empresa pública: capital público.",
       "erroComum": "Trocar os atributos das duas estatais.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "acerca do dever de decidir"
     },
     "comentario": {
-      "resolucao": "A. Há dever de decisão explícita em matéria de sua competência.\n\nAlternativa por alternativa:\nA) Certa: Correta: reproduz o art. 48. É a resposta.\nB) Errada: Errada: alcança também solicitações e reclamações.\nC) Errada: Errada: trata-se de dever, e não faculdade.\nD) Errada: Errada: limita-se à competência do órgão.\nE) Errada: Errada: o silêncio não equivale a decisão explícita.",
+      "resolucao": "A. Há dever de decisão explícita em matéria de sua competência.\n\nAlternativa por alternativa:\nA) Certa: Reproduz o art. 48. É a resposta.\nB) Errada: Alcança também solicitações e reclamações.\nC) Errada: Trata-se de dever, e não faculdade.\nD) Errada: Limita-se à competência do órgão.\nE) Errada: O silêncio não equivale a decisão explícita.",
       "fundamento": "Lei 9.784/1999, art. 48\n\nA Administração tem o dever de explicitamente emitir decisão nos processos administrativos e sobre solicitações ou reclamações, em matéria de sua competência. O dever abrange pedidos e queixas, não é discricionário e não alcança o que foge à competência do órgão, hipótese em que o requerimento deve ser encaminhado a quem possa decidir. Silêncio não se confunde com decisão, e a omissão pode ser combatida administrativa e judicialmente.  A banca costuma trocar dever por faculdade nesse tipo de item.",
       "macete": "Decidir é dever, dentro da competência.",
       "erroComum": "Tratar o silêncio como decisão.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "a autoridade competente deve decidir"
     },
     "comentario": {
-      "resolucao": "B. Concluída a instrução, há trinta dias, prorrogáveis por igual período com motivo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o prazo conta do fim da instrução, e não da autuação.\nB) Certa: Correta: é o prazo do art. 49. É a resposta.\nC) Errada: Errada: o prazo é de trinta, e não sessenta dias.\nD) Errada: Errada: a prorrogação precisa ser motivada.\nE) Errada: Errada: a prorrogação é por igual período.",
+      "resolucao": "B. Concluída a instrução, há trinta dias, prorrogáveis por igual período com motivo.\n\nAlternativa por alternativa:\nA) Errada: O prazo conta do fim da instrução, e não da autuação.\nB) Certa: É o prazo do art. 49. É a resposta.\nC) Errada: O prazo é de trinta, e não sessenta dias.\nD) Errada: A prorrogação precisa ser motivada.\nE) Errada: A prorrogação é por igual período.",
       "fundamento": "Lei 9.784/1999, art. 49\n\nConcluída a instrução do processo administrativo, a Administração tem o prazo de até trinta dias para decidir, salvo prorrogação por igual período expressamente motivada. O marco inicial é o término da instrução, e não a abertura do processo. A prorrogação não pode superar trinta dias nem ocorrer sem justificativa. Esses prazos dialogam com o direito à razoável duração do processo, assegurado na Constituição aos processos judiciais e administrativos.  O prazo admite regra diferente apenas quando houver lei específica para o procedimento.",
       "macete": "30 + 30, contados da instrução.",
       "erroComum": "Contar da autuação.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "violava direito fundamental previsto no art. 5.º"
     },
     "comentario": {
-      "resolucao": "C. A razoável duração vale para os processos judiciais e administrativos.\n\nAlternativa por alternativa:\nA) Errada: Errada: a garantia alcança também o processo administrativo.\nB) Errada: Errada: o dispositivo não fixa prazo certo.\nC) Certa: Correta: reproduz o inciso LXXVIII.\nD) Errada: Errada: o inciso foi incluído por emenda constitucional.\nE) Errada: Errada: não se limita a servidores.",
+      "resolucao": "C. A razoável duração vale para os processos judiciais e administrativos.\n\nAlternativa por alternativa:\nA) Errada: A garantia alcança também o processo administrativo.\nB) Errada: O dispositivo não fixa prazo certo.\nC) Certa: Reproduz o inciso LXXVIII.\nD) Errada: O inciso foi incluído por emenda constitucional.\nE) Errada: Não se limita a servidores.",
       "fundamento": "CF, art. 5º, LXXVIII\n\nO inciso LXXVIII assegura a todos, no âmbito judicial e administrativo, a razoável duração do processo e os meios que garantam a celeridade de sua tramitação. Foi acrescentado pela reforma do Poder Judiciário, a Emenda Constitucional 45 de 2004, e não constava da redação original. O texto não fixa prazo numérico, deixando às leis a fixação de prazos, como o do art. 49 da lei federal, e não se restringe a processos disciplinares.  A demora excessiva pode, inclusive, justificar o controle judicial da omissão.",
       "macete": "Vale para administrativo e judicial.",
       "erroComum": "Achar que é texto original.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "natureza jurídica do silêncio administrativo"
     },
     "comentario": {
-      "resolucao": "D. Silêncio é omissão sem manifestação de vontade: fato administrativo.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há ato sem declaração de vontade.\nB) Errada: Errada: a omissão não é decisão de mérito.\nC) Errada: Errada: a qualificação como fato independe de previsão legal.\nD) Certa: Correta: a omissão não é ato administrativo.\nE) Errada: Errada: a omissão é conduta da Administração.",
+      "resolucao": "D. Silêncio é omissão sem manifestação de vontade: fato administrativo.\n\nAlternativa por alternativa:\nA) Errada: Não há ato sem declaração de vontade.\nB) Errada: A omissão não é decisão de mérito.\nC) Errada: A qualificação como fato independe de previsão legal.\nD) Certa: A omissão não é ato administrativo.\nE) Errada: A omissão é conduta da Administração.",
       "fundamento": "Doutrina administrativista sobre o silêncio\n\nA doutrina entende que o silêncio não é ato administrativo, pois falta a declaração de vontade exteriorizada. Trata-se de fato administrativo, que pode produzir efeitos jurídicos quando a lei lhes atribui significado, como aprovação ou rejeição tácita. Sem previsão legal, não se presume resposta, restando ao interessado provocar a manifestação, inclusive pelo Judiciário. A omissão continua sendo conduta estatal, e pode gerar responsabilidade.  A distinção importa porque o ato tem atributos que a omissão não possui.",
       "macete": "Silêncio: fato, não ato.",
       "erroComum": "Equiparar silêncio a decisão.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "Declaração de Direitos de Liberdade Econômica"
     },
     "comentario": {
-      "resolucao": "E. Com instrução completa, o particular é cientificado e o silêncio aprova.\n\nAlternativa por alternativa:\nA) Errada: Errada: o silêncio gera aprovação, e não indeferimento.\nB) Errada: Errada: a ciência do prazo é imediata, independentemente de pedido.\nC) Errada: Errada: a lei pode excluir o efeito.\nD) Errada: Errada: é preciso apresentar todos os elementos.\nE) Certa: Correta: reproduz o direito previsto na lei.",
+      "resolucao": "E. Com instrução completa, o particular é cientificado e o silêncio aprova.\n\nAlternativa por alternativa:\nA) Errada: O silêncio gera aprovação, e não indeferimento.\nB) Errada: A ciência do prazo é imediata, independentemente de pedido.\nC) Errada: A lei pode excluir o efeito.\nD) Errada: É preciso apresentar todos os elementos.\nE) Certa: Reproduz o direito previsto na lei.",
       "fundamento": "Lei 13.874/2019, art. 3º, IX\n\nNos atos públicos de liberação sujeitos à lei, apresentados todos os elementos necessários à instrução, o particular será cientificado expressa e imediatamente do prazo máximo de análise, e o silêncio da autoridade ao fim dele importará aprovação tácita para todos os efeitos, ressalvadas as hipóteses expressamente vedadas em lei. A norma inverte a lógica tradicional do silêncio, exigindo instrução completa e admitindo exceções legais.  O dispositivo alcança licenças, autorizações, registros e outros atos de liberação.",
       "macete": "Liberdade econômica: silêncio aprova.",
       "erroComum": "Lembrar indeferimento tácito.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "o requerimento será considerado rejeitado"
     },
     "comentario": {
-      "resolucao": "A. A rejeição tácita não dispensa a explicação dos motivos.\n\nAlternativa por alternativa:\nA) Certa: Correta: os motivos podem ser exigidos, inclusive em juízo.\nB) Errada: Errada: a motivação é devida, mesmo na rejeição tácita.\nC) Errada: Errada: também cabe a via judicial.\nD) Errada: Errada: a Administração pode ser compelida a explicar.\nE) Errada: Errada: a lei atribui sentido de rejeição, e não aceitação.",
+      "resolucao": "A. A rejeição tácita não dispensa a explicação dos motivos.\n\nAlternativa por alternativa:\nA) Certa: Os motivos podem ser exigidos, inclusive em juízo.\nB) Errada: A motivação é devida, mesmo na rejeição tácita.\nC) Errada: Também cabe a via judicial.\nD) Errada: A Administração pode ser compelida a explicar.\nE) Errada: A lei atribui sentido de rejeição, e não aceitação.",
       "fundamento": "CF, art. 5º, XXXV, e Lei 9.784/1999, art. 50\n\nQuando a lei atribui ao silêncio o efeito de indeferimento, a rejeição produz efeitos, mas não apaga o dever de motivar aquilo que nega direito. O interessado pode exigir, administrativa ou judicialmente, que a Administração apresente as razões, para controlar a legalidade. Nenhuma lesão a direito escapa do Judiciário, e atos que negam ou limitam direitos pedem fundamentação, conforme a regra federal sobre motivação.  A lei que atribui o efeito negativo não elimina o direito de saber por que se negou.",
       "macete": "Silêncio negativo: exija os motivos.",
       "erroComum": "Dispensar motivação por ser tácito.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "omissão pura e simples"
     },
     "comentario": {
-      "resolucao": "B. A omissão que equivale a indeferimento viola a ordem jurídica.\n\nAlternativa por alternativa:\nA) Errada: Errada: omissão não é meio legítimo de obter resultado.\nB) Certa: Correta: produz decisão encoberta e sem motivação.\nC) Errada: Errada: não há indeferimento tácito válido sem previsão.\nD) Errada: Errada: a omissão não elimina o dever de motivar.\nE) Errada: Errada: a ilicitude não depende de dolo.",
+      "resolucao": "B. A omissão que equivale a indeferimento viola a ordem jurídica.\n\nAlternativa por alternativa:\nA) Errada: Omissão não é meio legítimo de obter resultado.\nB) Certa: Produz decisão encoberta e sem motivação.\nC) Errada: Não há indeferimento tácito válido sem previsão.\nD) Errada: A omissão não elimina o dever de motivar.\nE) Errada: A ilicitude não depende de dolo.",
       "fundamento": "Doutrina de Marçal Justen Filho e Lei 9.784/1999, art. 48\n\nPara essa doutrina, quando a omissão impede o exercício do direito e produz o mesmo efeito de um indeferimento sem fundamento, a Administração acaba decidindo de forma velada, sem contraditório nem motivação. A ordem jurídica não admite que o resultado seja obtido pela inércia, especialmente diante do dever de decidir. A ilicitude decorre da própria violação desse dever, sem necessidade de demonstrar intenção de prejudicar.  O particular pode buscar o Judiciário para obrigar a Administração a se manifestar e motivar.",
       "macete": "Omissão não é via para decidir.",
       "erroComum": "Tratar omissão como indeferimento válido.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "nessa situação de omissão ilegítima"
     },
     "comentario": {
-      "resolucao": "C. O juiz manda a Administração decidir, mas não decide em seu lugar.\n\nAlternativa por alternativa:\nA) Errada: Errada: o juiz não substitui a vontade administrativa, em regra.\nB) Errada: Errada: o juiz pode fixar prazo. Por isso, não serve.\nC) Certa: Correta: respeita a separação de funções.\nD) Errada: Errada: a via administrativa não se esgota com o silêncio.\nE) Errada: Errada: a ordem pode ter multa coercitiva.",
+      "resolucao": "C. O juiz manda a Administração decidir, mas não decide em seu lugar.\n\nAlternativa por alternativa:\nA) Errada: O juiz não substitui a vontade administrativa, em regra.\nB) Errada: O juiz pode fixar prazo. Por isso, não serve.\nC) Certa: Respeita a separação de funções.\nD) Errada: A via administrativa não se esgota com o silêncio.\nE) Errada: A ordem pode ter multa coercitiva.",
       "fundamento": "CF, arts. 2º e 5º, XXXV\n\nA doutrina majoritária sustenta que, diante da omissão ilegítima, o Judiciário determina que a Administração se manifeste, positiva ou negativamente, em prazo fixado, podendo impor multa para garantir o cumprimento, sem praticar o ato no lugar dela, o que preserva a separação dos Poderes. Há autores que admitem o suprimento em atos vinculados, mas não é a posição adotada no gabarito. O interessado pode usar outros meios, além do mandado de segurança.  A separação dos Poderes justifica que o juiz ordene a decisão sem tomá-la.",
       "macete": "Juiz impõe decidir, não decide.",
       "erroComum": "Achar que o juiz expede o ato.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "requisitos ou elementos de validade do ato administrativo"
     },
     "comentario": {
-      "resolucao": "B. Motivo é o pressuposto; presunção de legitimidade vale até prova em contrário.\n\nAlternativa por alternativa:\nA) Errada: Errada: forma e autoexecutoriedade não correspondem.\nB) Certa: Correta: o elemento é o motivo e o atributo, a presunção.\nC) Errada: Errada: objeto e imperatividade não correspondem.\nD) Errada: Errada: finalidade e tipicidade não correspondem.\nE) Errada: Errada: competência e exigibilidade não correspondem.",
+      "resolucao": "B. Motivo é o pressuposto; presunção de legitimidade vale até prova em contrário.\n\nAlternativa por alternativa:\nA) Errada: Forma e autoexecutoriedade não correspondem.\nB) Certa: O elemento é o motivo e o atributo, a presunção.\nC) Errada: Objeto e imperatividade não correspondem.\nD) Errada: Finalidade e tipicidade não correspondem.\nE) Errada: Competência e exigibilidade não correspondem.",
       "fundamento": "Lei 4.717/1965, art. 2º\n\nOs elementos clássicos são competência, finalidade, forma, motivo e objeto, cujos vícios a lei da ação popular descreve. O motivo é a situação de fato ou de direito que autoriza ou exige o ato. A presunção de legitimidade e veracidade faz o ato ser considerado válido até prova em contrário, transferindo ao interessado o ônus de demonstrar o vício. Imperatividade, autoexecutoriedade, tipicidade e exigibilidade são outros atributos.  A banca pede dois conceitos ao mesmo tempo, em ordem.",
       "macete": "Motivo é o porquê do ato.",
       "erroComum": "Trocar motivo por finalidade.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "palavraCritica": "praticado com vício de legalidade"
     },
     "comentario": {
-      "resolucao": "C. Anulação atinge o ilegal e, em regra, retroage.\n\nAlternativa por alternativa:\nA) Errada: Errada: ato ilegal é anulado, e não revogado.\nB) Errada: Errada: inconveniência leva à revogação pela própria Administração.\nC) Certa: Correta: descreve anulação e efeitos ex tunc.\nD) Errada: Errada: o Judiciário não revoga por conveniência.\nE) Errada: Errada: há vícios sanáveis que admitem convalidação.",
+      "resolucao": "C. Anulação atinge o ilegal e, em regra, retroage.\n\nAlternativa por alternativa:\nA) Errada: Ato ilegal é anulado, e não revogado.\nB) Errada: Inconveniência leva à revogação pela própria Administração.\nC) Certa: Descreve anulação e efeitos ex tunc.\nD) Errada: O Judiciário não revoga por conveniência.\nE) Errada: Há vícios sanáveis que admitem convalidação.",
       "fundamento": "Lei 9.784/1999, arts. 53 a 55\n\nA anulação recai sobre ato com vício de legalidade e, em regra, produz efeitos retroativos, alcançando a origem. A revogação extingue ato válido por razões de conveniência e oportunidade, com efeitos para o futuro, e cabe à própria Administração. O Judiciário controla a legalidade, mas não o mérito. Atos com defeitos sanáveis podem ser convalidados, quando não houver lesão ao interesse público nem prejuízo a terceiros.  A Súmula 473 do STF sintetiza essa distinção entre anular e revogar.",
       "macete": "Ilegal anula; inconveniente revoga.",
       "erroComum": "Confundir anulação e revogação.",

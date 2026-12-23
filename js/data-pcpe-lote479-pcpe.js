@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE479 = [
       "palavraCritica": "exerce função sintática de"
     },
     "comentario": {
-      "resolucao": "D. “Sustentável” é adjetivo que caracteriza o substantivo “desenvolvimento”, funcionando como adjunto adnominal.\n\nAlternativa por alternativa:\nA) Errada: Errada: complemento nominal é um termo preposicionado que completa nome de sentido incompleto, e não um adjetivo que o qualifica.\nB) Errada: Errada: não há termo nominal que explique ou resuma outro, como no aposto.\nC) Errada: Errada: o adjetivo não modifica verbo, adjetivo ou advérbio.\nD) Certa: Correta: o adjetivo se liga diretamente ao nome, dentro do mesmo sintagma.\nE) Errada: Errada: predicativo atribui qualidade por meio de um verbo, o que não ocorre aqui.",
+      "resolucao": "D. “Sustentável” é adjetivo que caracteriza o substantivo “desenvolvimento”, funcionando como adjunto adnominal.\n\nAlternativa por alternativa:\nA) Errada: Complemento nominal é um termo preposicionado que completa nome de sentido incompleto, e não um adjetivo que o qualifica.\nB) Errada: Não há termo nominal que explique ou resuma outro, como no aposto.\nC) Errada: O adjetivo não modifica verbo, adjetivo ou advérbio.\nD) Certa: O adjetivo se liga diretamente ao nome, dentro do mesmo sintagma.\nE) Errada: Predicativo atribui qualidade por meio de um verbo, o que não ocorre aqui.",
       "fundamento": "Língua portuguesa — termos associados ao nome\n\nAdjunto adnominal é o termo que acompanha o substantivo para determiná-lo ou qualificá-lo sem intermediação de verbo: artigos, numerais, pronomes, adjetivos e locuções adjetivas. No trecho, ao desenvolvimento sustentável da Amazônia, o núcleo é desenvolvimento, e tanto o artigo quanto sustentável e da Amazônia gravitam em torno dele. Para distinguir do predicativo, verifique se a qualidade é atribuída por um verbo; aqui ela já está dentro do sintagma. O complemento nominal, por sua vez, é exigido por nomes abstratos e vem com preposição.",
       "macete": "Adjetivo colado ao nome é adjunto adnominal.",
       "erroComum": "Chamar o adjetivo de complemento nominal porque o nome é abstrato.",
@@ -76,13 +76,54 @@ const QUESTOES_PCPE_LOTE479 = [
       "palavraCritica": "assinale a opção correta"
     },
     "comentario": {
-      "resolucao": "B. Em “acesso rápido”, o adjetivo “rápido” caracteriza o substantivo “acesso” e funciona como adjunto adnominal.\n\nAlternativa por alternativa:\nA) Errada: Errada: “ao trabalho do Senado Federal” completa o nome “acesso” (acesso a quê), e não o adjetivo “rápido”.\nB) Certa: Correta: “rápido” é adjetivo ligado diretamente ao núcleo “acesso”, do qual é adjunto adnominal.\nC) Errada: Errada: “do Senado Federal” indica de quem é o trabalho, com valor de posse, e é adjunto adnominal.\nD) Errada: Errada: “possibilitam” tem dois complementos, “acesso rápido” e “ao cidadão”; é transitivo direto e indireto.\nE) Errada: Errada: “acesso rápido” é o objeto direto de “possibilitam”, e não complemento de um nome.",
+      "resolucao": "B. Em “acesso rápido”, o adjetivo “rápido” caracteriza o substantivo “acesso” e funciona como adjunto adnominal.\n\nAlternativa por alternativa:\nA) Errada: “ao trabalho do Senado Federal” completa o nome “acesso” (acesso a quê), e não o adjetivo “rápido”.\nB) Certa: “rápido” é adjetivo ligado diretamente ao núcleo “acesso”, do qual é adjunto adnominal.\nC) Errada: “do Senado Federal” indica de quem é o trabalho, com valor de posse, e é adjunto adnominal.\nD) Errada: “possibilitam” tem dois complementos, “acesso rápido” e “ao cidadão”; é transitivo direto e indireto.\nE) Errada: “acesso rápido” é o objeto direto de “possibilitam”, e não complemento de um nome.",
       "fundamento": "Sintaxe — adjunto adnominal e complementos\n\nAdjunto adnominal é o termo que caracteriza ou determina um substantivo sem intermédio de verbo: artigos, adjetivos, pronomes, numerais e locuções adjetivas. Complemento nominal completa o sentido de um nome e é regido por preposição. Na frase, o verbo possibilitar pede o que se possibilita e a quem: acesso rápido é o objeto direto, e ao cidadão, o objeto indireto. Dentro do objeto direto, o núcleo é acesso, acompanhado do adjetivo rápido. Já ao trabalho do Senado Federal complementa acesso, pois responde acesso a quê, enquanto do Senado Federal especifica o trabalho, com sentido de autoria, já que o Senado é quem o realiza.",
       "macete": "Adjetivo junto do substantivo, sem verbo de ligação, é adjunto adnominal.",
       "erroComum": "Trocar adjunto adnominal por complemento nominal em expressões com de.",
       "comoBancaPensa": "A frase do título concentra várias funções para comparação."
     },
     "textoApoio": "Texto de apoio (síntese): reportagem sobre o trabalho de taquigrafia no Senado Federal, cujo título é “Notas taquigráficas possibilitam ao cidadão acesso rápido ao trabalho do Senado Federal”."
+  },
+  {
+    "id": "PCPE-62951",
+    "disciplina": "Língua Portuguesa",
+    "assunto": "Classes de palavras",
+    "subassunto": "Circunstância de modo",
+    "concurso": "PCPE",
+    "cargo": [
+      "Agente",
+      "Escrivão",
+      "Especialista em Saúde — Fisioterapia"
+    ],
+    "ano": 2018,
+    "origem": "CEBRASPE 2018, prova não identificada; gabarito conferido; comentário QuestLab",
+    "tipo": "ME",
+    "dificuldade": 2,
+    "tempoIdealSeg": 90,
+    "probReaparecer": 0.65,
+    "enunciado": "No texto CG1A1BBB, exprime circunstância de modo a expressão",
+    "alternativas": [
+      "“na raça” (ℓ.11).",
+      "“talvez” (ℓ.24).",
+      "“só” (ℓ.30).",
+      "“logo” (ℓ.38)",
+      "“nessa altura” (ℓ.35)."
+    ],
+    "gabarito": "A",
+    "pegadinha": "troca-conceito",
+    "palavraChave": "exprime circunstância de modo",
+    "cognitivo": {
+      "motivo": "Gíria esportiva usada como locução de modo.",
+      "palavraCritica": "exprime circunstância de modo"
+    },
+    "comentario": {
+      "resolucao": "A. “Na raça” informa a maneira como o jogador interfere na partida: é locução adverbial de modo.\n\nAlternativa por alternativa:\nA) Certa: Responde à pergunta como, indicando ação feita com garra e disposição.\nB) Errada: “talvez” exprime dúvida quanto ao fato, e não a maneira de realizá-lo.\nC) Errada: “só” tem valor de exclusão ou restrição sobre o termo que acompanha.\nD) Errada: “logo” situa o acontecimento no tempo ou marca conclusão, sem indicar maneira.\nE) Errada: “nessa altura” localiza um momento do desenrolar, com valor temporal.",
+      "fundamento": "Morfossintaxe — valores do adjunto adverbial\n\nO adjunto adverbial acrescenta ao verbo uma circunstância, e a mesma posição na frase pode abrigar ideias muito diferentes: modo, tempo, lugar, dúvida, intensidade, exclusão. Para identificar o modo, pergunta-se como a ação se realiza. Em interfere na raça, a resposta é direta: interfere com esforço e valentia, sentido figurado consagrado na linguagem do futebol. Os demais vocábulos não respondem a essa pergunta: um lança dúvida, outro restringe, outro marca sequência temporal e a última expressão indica o ponto do jogo em que algo se passa. Por isso só a primeira opção traz circunstância de modo.",
+      "macete": "Faça a pergunta como ao verbo e veja qual termo responde.",
+      "erroComum": "Tomar expressão com em mais substantivo sempre como lugar ou tempo.",
+      "comoBancaPensa": "Gíria esportiva usada como locução de modo."
+    },
+    "textoApoio": "Texto de apoio (síntese): crônica que narra uma partida de futebol amador. No ponto citado (linha 11), o jogador Xaveco “interfere na raça” e toma a bola."
   },
   {
     "id": "PCPE-62952",
@@ -117,7 +158,7 @@ const QUESTOES_PCPE_LOTE479 = [
       "palavraCritica": "neste tão doce retiro"
     },
     "comentario": {
-      "resolucao": "E. As duas expressões indicam o lugar onde algo não ocorre: adjuntos adverbiais de lugar.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há oração nem adjetivo restritivo nessas expressões, que são sintagmas preposicionados.\nB) Errada: Errada: nenhuma completa um nome, e a segunda não é predicativo.\nC) Errada: Errada: não há sentido de tempo, e sim de espaço.\nD) Errada: Errada: as duas se ligam ao verbo, não a um substantivo, e não marcam tempo.\nE) Certa: Correta: localizam as ações de “vejo” e “entram”.",
+      "resolucao": "E. As duas expressões indicam o lugar onde algo não ocorre: adjuntos adverbiais de lugar.\n\nAlternativa por alternativa:\nA) Errada: Não há oração nem adjetivo restritivo nessas expressões, que são sintagmas preposicionados.\nB) Errada: Nenhuma completa um nome, e a segunda não é predicativo.\nC) Errada: Não há sentido de tempo, e sim de espaço.\nD) Errada: As duas se ligam ao verbo, não a um substantivo, e não marcam tempo.\nE) Certa: Localizam as ações de “vejo” e “entram”.",
       "fundamento": "Língua portuguesa — adjunto adverbial\n\nO adjunto adverbial modifica o verbo, o adjetivo ou outro advérbio e exprime circunstância: lugar, tempo, modo, causa, entre outras. Em que não vejo neste tão doce retiro hipócritas embusteiros, a expressão neste retiro diz onde o eu lírico não vê essas pessoas. Em não me entram nesta palhoça visitadores prolixos, nesta palhoça diz onde os visitantes não entram. O pronome demonstrativo e a preposição em (neste, nesta) marcam o espaço do falante. Como a ordem dos versos é invertida, convém reconstituir a ordem direta antes de classificar os termos.",
       "macete": "Pergunte onde: a resposta é adjunto de lugar.",
       "erroComum": "Tomar retiro e palhoça como complementos ou como tempo.",
@@ -158,7 +199,7 @@ const QUESTOES_PCPE_LOTE479 = [
       "palavraCritica": "texto Consulta pública"
     },
     "comentario": {
-      "resolucao": "A. “No trânsito de Teresina” e “aqui” indicam lugar, e a banca as trata como a mesma função, a de adjunto de lugar.\n\nAlternativa por alternativa:\nA) Certa: Correta: ambas exprimem circunstância de lugar na leitura adotada.\nB) Errada: Errada: a negação do imperativo de você é não clique, e não não clica.\nC) Errada: Errada: a frase é interrogativa, e optativa exprime desejo.\nD) Errada: Errada: predominam frases nominais, sem verbo, na peça.\nE) Errada: Errada: para opinar exprime finalidade, não causa.",
+      "resolucao": "A. “No trânsito de Teresina” e “aqui” indicam lugar, e a banca as trata como a mesma função, a de adjunto de lugar. Atenção: “no trânsito de Teresina” é, a rigor, adjunto adnominal; as demais opções são piores.\n\nAlternativa por alternativa:\nA) Certa: Ambas exprimem circunstância de lugar na leitura adotada.\nB) Errada: A negação do imperativo de você é não clique, e não não clica.\nC) Errada: A frase é interrogativa, e optativa exprime desejo.\nD) Errada: Predominam frases nominais, sem verbo, na peça.\nE) Errada: Para opinar exprime finalidade, não causa.",
       "fundamento": "Língua portuguesa — funções e tipos de frase\n\nA peça é um convite para opinar sobre mudanças no trânsito. Há frases nominais (Consulta Pública, Mudanças no trânsito de Teresina) e frases com verbo (Clique aqui para opinar). O imperativo afirmativo clique, dirigido a você, mantém a forma na negativa: não clique. A preposição para, seguida de infinitivo, indica finalidade. Quanto aos termos de lugar, aqui é claramente adjunto adverbial; no trânsito de Teresina situa as mudanças e a banca o classifica do mesmo modo, embora, em análise estrita, ele se ligue ao substantivo mudanças e possa ser lido como adjunto adnominal.",
       "macete": "Para + infinitivo indica finalidade.",
       "erroComum": "Trocar o imperativo negativo ou confundir interrogativa com optativa.",
@@ -199,7 +240,7 @@ const QUESTOES_PCPE_LOTE479 = [
       "palavraCritica": "Assinale a opção incorreta com relação ao"
     },
     "comentario": {
-      "resolucao": "A. A alternativa A é a incorreta: “por exemplo” é expressão explicativa intercalada, e não aposto, ainda que venha entre vírgulas.\n\nAlternativa por alternativa:\nA) Gabarito (afirmação errada): Correta: é a afirmação errada, porque “por exemplo” não renomeia nem explica um termo como faz o aposto.\nB) Afirmação correta: Errada: a afirmação procede, pois o relativo “que” retoma “O senhor” e introduz oração intercalada.\nC) Afirmação correta: Errada: a afirmação procede, já que a vírgula separaria o verbo “tenha” do seu objeto “idéia”.\nD) Afirmação correta: Errada: a afirmação procede, porque a oração com “do que” completa o substantivo abstrato “idéia”.\nE) Afirmação correta: Errada: a afirmação procede, pois “suponho que nem tenha” apenas explicita a conjunção subentendida.",
+      "resolucao": "A. A alternativa A é a incorreta: “por exemplo” é expressão explicativa intercalada, e não aposto, ainda que venha entre vírgulas.\n\nAlternativa por alternativa:\nA) Gabarito (afirmação errada): É a afirmação errada, porque “por exemplo” não renomeia nem explica um termo como faz o aposto.\nB) Afirmação correta: A afirmação procede, pois o relativo “que” retoma “O senhor” e introduz oração intercalada.\nC) Afirmação correta: A afirmação procede, já que a vírgula separaria o verbo “tenha” do seu objeto “idéia”.\nD) Afirmação correta: A afirmação procede, porque a oração com “do que” completa o substantivo abstrato “idéia”.\nE) Afirmação correta: A afirmação procede, pois “suponho que nem tenha” apenas explicita a conjunção subentendida.",
       "fundamento": "Sintaxe — expressões explicativas e pontuação\n\nExpressões como por exemplo, isto é, ou seja e aliás são palavras ou locuções explicativas e retificativas. Vêm isoladas por vírgulas, mas não são aposto, termo de natureza nominal que explica, resume ou especifica outro nome e com ele se identifica. No trecho, por exemplo apenas anuncia que o senhor é um caso ilustrativo. As demais assertivas descrevem a frase corretamente: que retoma o senhor; não se separa o verbo de seu objeto por vírgula; a oração iniciada por do que completa idéia; e a conjunção integrante que, omitida depois de suponho, pode ser inserida sem prejuízo gramatical ou de sentido.",
       "macete": "Vírgulas em torno de um termo não bastam para chamá-lo de aposto.",
       "erroComum": "Aceitar a justificativa só porque a pontuação descrita está certa.",

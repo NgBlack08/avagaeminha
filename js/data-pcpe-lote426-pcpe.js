@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE426 = [
       "palavraCritica": "Em referência aos poderes administrativos"
     },
     "comentario": {
-      "resolucao": "E. O ato de polícia é fundamentado, visa ao interesse público e incide sobre liberdade ou propriedade.\n\nAlternativa por alternativa:\nA) Errada: Errada: a polícia não existe para o Estado superar o mercado.\nB) Errada: Errada: a polícia administrativa é preventiva e repressiva.\nC) Errada: Errada: o autônomo tem fundamento na Constituição, e não em norma legal.\nD) Errada: Errada: há atos discricionários de polícia.\nE) Certa: Correta: descreve o ato de polícia em sua finalidade e alcance.",
+      "resolucao": "E. O ato de polícia é fundamentado, visa ao interesse público e incide sobre liberdade ou propriedade.\n\nAlternativa por alternativa:\nA) Errada: A polícia não existe para o Estado superar o mercado.\nB) Errada: A polícia administrativa é preventiva e repressiva.\nC) Errada: O autônomo tem fundamento na Constituição, e não em norma legal.\nD) Errada: Há atos discricionários de polícia.\nE) Certa: Descreve o ato de polícia em sua finalidade e alcance.",
       "fundamento": "Características do ato de polícia\n\nO ato de polícia deve ser motivado, praticado pela autoridade competente e voltado ao interesse público e social, limitando a propriedade ou a liberdade na medida necessária. O poder de polícia combina atuação preventiva, como licenças e normas, e repressiva, como multas e interdições. Ele comporta discricionariedade, mas há atos vinculados. A descrição de regulamento que atende a norma legal em matéria reservada à lei corresponde ao delegado, e não ao autônomo, que decorre diretamente da Constituição.",
       "macete": "Motivado, público e sobre liberdade ou propriedade.",
       "erroComum": "Achar que a polícia é sempre vinculada.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE426 = [
       "palavraCritica": "atos normativos e concretos"
     },
     "comentario": {
-      "resolucao": "C. Impedir atividades privadas contrárias ao interesse público é poder de polícia.\n\nAlternativa por alternativa:\nA) Errada: Errada: disciplinar pune quem tem vínculo especial.\nB) Errada: Errada: regulatório é noção de atuação de agências, não o conceito descrito.\nC) Certa: Correta: a definição é a do poder de polícia.\nD) Errada: Errada: fiscalização é apenas uma fase da polícia.\nE) Errada: Errada: hierárquico age no interior da Administração.",
+      "resolucao": "C. Impedir atividades privadas contrárias ao interesse público é poder de polícia.\n\nAlternativa por alternativa:\nA) Errada: Disciplinar pune quem tem vínculo especial.\nB) Errada: Regulatório é noção de atuação de agências, não o conceito descrito.\nC) Certa: A definição é a do poder de polícia.\nD) Errada: Fiscalização é apenas uma fase da polícia.\nE) Errada: Hierárquico age no interior da Administração.",
       "fundamento": "Atos normativos e concretos de polícia\n\nA polícia administrativa usa normas gerais, como regulamentos, e medidas concretas, como interdições e apreensões, para impedir ou paralisar atividades particulares nocivas à coletividade. Essa é a síntese de Di Pietro. A fiscalização é somente uma das etapas do ciclo, que também tem ordem, consentimento e sanção, de modo que chamar o poder inteiro de fiscalização é incompleto. O poder disciplinar e o hierárquico atuam sobre pessoas ligadas à Administração.",
       "macete": "Impedir atividade privada nociva: polícia.",
       "erroComum": "Confundir a parte, fiscalizar, com o todo.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE426 = [
       "palavraCritica": "competência das agências reguladoras"
     },
     "comentario": {
-      "resolucao": "B. A competência normativa das agências é polícia em função normativa, subordinada à lei.\n\nAlternativa por alternativa:\nA) Errada: Errada: a função normativa não é mera conveniência e oportunidade.\nB) Certa: Correta: a agência regula dentro dos limites legais.\nC) Errada: Errada: a norma não é autônoma em relação à lei.\nD) Errada: Errada: não se trata de normatizar situações concretas.\nE) Errada: Errada: a disciplina não se aplica a administrados em geral.",
+      "resolucao": "B. A competência normativa das agências é polícia em função normativa, subordinada à lei.\n\nAlternativa por alternativa:\nA) Errada: A função normativa não é mera conveniência e oportunidade.\nB) Certa: A agência regula dentro dos limites legais.\nC) Errada: A norma não é autônoma em relação à lei.\nD) Errada: Não se trata de normatizar situações concretas.\nE) Errada: A disciplina não se aplica a administrados em geral.",
       "fundamento": "Entendimento do STF sobre agências\n\nAo julgar a competência normativa de agência reguladora, o STF a enquadrou como exercício de poder de polícia em sua função normativa: a agência cria regras de organização e fiscalização do setor, mas sempre com base e nos limites da lei que a institui. Ela não inova na ordem jurídica de modo autônomo nem atua como legisladora. Os atos normativos são gerais e abstratos, o que afasta a ideia de normas para casos concretos, e não há poder disciplinar sobre particulares sem vínculo específico.",
       "macete": "Norma de agência: polícia normativa sujeita à lei.",
       "erroComum": "Aceitar autonomia frente à lei.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE426 = [
       "palavraCritica": "prerrogativa da administração pública caracterizada predominantemente"
     },
     "comentario": {
-      "resolucao": "E. Condicionar liberdade e propriedade por supremacia geral é polícia.\n\nAlternativa por alternativa:\nA) Errada: Errada: hierarquia atua internamente.\nB) Errada: Errada: normativo é só a produção de normas.\nC) Errada: Errada: disciplinar se funda em vínculo especial.\nD) Errada: Errada: regulamentar edita decretos de execução.\nE) Certa: Correta: é o poder de polícia. É a resposta.",
+      "resolucao": "E. Condicionar liberdade e propriedade por supremacia geral é polícia.\n\nAlternativa por alternativa:\nA) Errada: Hierarquia atua internamente.\nB) Errada: Normativo é só a produção de normas.\nC) Errada: Disciplinar se funda em vínculo especial.\nD) Errada: Regulamentar edita decretos de execução.\nE) Certa: É o poder de polícia. É a resposta.",
       "fundamento": "Supremacia geral e polícia\n\nA chave do enunciado é a supremacia geral: o poder alcança todos os administrados, independentemente de vínculo, para condicionar a liberdade e a propriedade. As ações citadas, fiscalizadoras, preventivas e repressivas, são o modo de atuação da polícia administrativa, que emprega atos normativos e concretos, sempre na forma da lei. O poder disciplinar e o hierárquico decorrem de uma relação especial ou interna, e o normativo e regulamentar se limitam à edição de normas.",
       "macete": "Supremacia geral: polícia; especial: disciplina.",
       "erroComum": "Escolher poder normativo por falar em atos normativos.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE426 = [
       "palavraCritica": "delegar o poder de polícia de trânsito"
     },
     "comentario": {
-      "resolucao": "D. É possível delegar fiscalização e multas à estatal que cumpra os requisitos.\n\nAlternativa por alternativa:\nA) Errada: Errada: a delegação exige lei, e não apenas decreto.\nB) Errada: Errada: o trânsito não é insuscetível de delegação.\nC) Errada: Errada: o regime celetista não impede o exercício.\nD) Certa: Correta: fiscalização e sanção podem ser delegadas.\nE) Errada: Errada: o regime deve ser não concorrencial.",
+      "resolucao": "D. É possível delegar fiscalização e multas à estatal que cumpra os requisitos.\n\nAlternativa por alternativa:\nA) Errada: A delegação exige lei, e não apenas decreto.\nB) Errada: O trânsito não é insuscetível de delegação.\nC) Errada: O regime celetista não impede o exercício.\nD) Certa: Fiscalização e sanção podem ser delegadas.\nE) Errada: O regime deve ser não concorrencial.",
       "fundamento": "Tese do STF sobre delegação\n\nO STF fixou, em repercussão geral, que é constitucional delegar o poder de polícia, por meio de lei, a pessoas jurídicas de direito privado da Administração indireta, de capital social majoritariamente público, que prestem exclusivamente serviço público de atuação própria do Estado em regime não concorrencial. A tese admite consentimento, fiscalização e sanção, ficando de fora a ordem de polícia, que é legislativa. O caso paradigma envolvia a fiscalização de trânsito por empresa municipal. O vínculo celetista não é impedimento.",
       "macete": "Lei, capital público, sem concorrência: pode multar.",
       "erroComum": "Aceitar decreto como instrumento de delegação.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE426 = [
       "palavraCritica": "Considerando os atributos do poder de polícia"
     },
     "comentario": {
-      "resolucao": "C. A ação punitiva federal de polícia prescreve em cinco anos.\n\nAlternativa por alternativa:\nA) Errada: Errada: a judiciária tem caráter repressivo.\nB) Errada: Errada: há delegação admitida e apoio material de particulares.\nC) Certa: Correta: é o prazo da Lei 9.873/1999.\nD) Errada: Errada: o ato de polícia também se submete ao Judiciário.\nE) Errada: Errada: a troca de autoridade não interrompe a prescrição.",
+      "resolucao": "C. A ação punitiva federal de polícia prescreve em cinco anos.\n\nAlternativa por alternativa:\nA) Errada: A judiciária tem caráter repressivo.\nB) Errada: Há delegação admitida e apoio material de particulares.\nC) Certa: É o prazo da Lei 9.873/1999.\nD) Errada: O ato de polícia também se submete ao Judiciário.\nE) Errada: A troca de autoridade não interrompe a prescrição.",
       "fundamento": "Lei 9.873/1999\n\nNa esfera federal, o art. 1º da Lei 9.873/1999 dá à Administração cinco anos para a ação punitiva no exercício do poder de polícia, contados da prática do ato ou, na infração permanente ou continuada, do dia em que cessar. A prescrição se interrompe por notificação do acusado, ato inequívoco de apuração, decisão condenatória recorrível e tentativa de conciliação, conforme o art. 2º. A judiciária age sobretudo depois do crime, e os atos de polícia não escapam ao controle judicial.",
       "macete": "Cinco anos, do ato ou da cessação.",
       "erroComum": "Achar que a saída do servidor interrompe o prazo.",
@@ -267,7 +267,7 @@ const QUESTOES_PCPE_LOTE426 = [
       "palavraCritica": "No que tange aos poderes da administração pública"
     },
     "comentario": {
-      "resolucao": "A. Sanção de polícia só é legítima se a infração estiver definida em lei.\n\nAlternativa por alternativa:\nA) Certa: Correta: sem lei não há sanção, sob pena de abuso.\nB) Errada: Errada: a descrição é do poder hierárquico.\nC) Errada: Errada: o recurso hierárquico próprio independe de previsão expressa.\nD) Errada: Errada: o disciplinar nem sempre decorre da hierarquia.",
+      "resolucao": "A. Sanção de polícia só é legítima se a infração estiver definida em lei.\n\nAlternativa por alternativa:\nA) Certa: Sem lei não há sanção, sob pena de abuso.\nB) Errada: A descrição é do poder hierárquico.\nC) Errada: O recurso hierárquico próprio independe de previsão expressa.\nD) Errada: O disciplinar nem sempre decorre da hierarquia.",
       "fundamento": "Legalidade das sanções e recursos\n\nA sanção administrativa obedece à legalidade: a infração e a pena devem estar previstas em lei, e punir fora dela é agir com abuso de poder. Distribuir funções, rever atos e avocar são desdobramentos do poder hierárquico, não do regulamentar. O recurso hierárquico próprio, dirigido à autoridade superior no mesmo órgão, decorre da própria hierarquia e não depende de previsão legal específica, ao contrário do impróprio. O poder disciplinar pode atingir particulares sem relação de hierarquia, como contratados.",
       "macete": "Recurso próprio dispensa lei; impróprio exige.",
       "erroComum": "Aceitar sempre na relação entre disciplina e hierarquia.",
@@ -306,7 +306,7 @@ const QUESTOES_PCPE_LOTE426 = [
       "palavraCritica": "definição objeto do fragmento"
     },
     "comentario": {
-      "resolucao": "C. O fragmento define o poder de polícia.\n\nAlternativa por alternativa:\nA) Errada: Errada: o regulamentar edita normas para executar leis.\nB) Errada: Errada: a discricionariedade é margem de escolha.\nC) Certa: Correta: condicionar liberdade e propriedade é polícia.\nD) Errada: Errada: a hierarquia atua internamente.\nE) Errada: Errada: a disciplina pune quem tem vínculo.",
+      "resolucao": "C. O fragmento define o poder de polícia.\n\nAlternativa por alternativa:\nA) Errada: O regulamentar edita normas para executar leis.\nB) Errada: A discricionariedade é margem de escolha.\nC) Certa: Condicionar liberdade e propriedade é polícia.\nD) Errada: A hierarquia atua internamente.\nE) Errada: A disciplina pune quem tem vínculo.",
       "fundamento": "Conceito doutrinário\n\nCelso Antônio Bandeira de Mello define a polícia administrativa como a atividade que, com fundamento na supremacia geral e na forma da lei, condiciona a liberdade e a propriedade, por ação fiscalizadora, preventiva ou repressiva, impondo em regra um dever de abstenção para conformar condutas aos interesses sociais. Cada elemento aparece no texto: supremacia geral, limitação de liberdade e propriedade, coerção e não fazer. Os demais poderes não reúnem esse conjunto e atuam sobre outros objetos.",
       "macete": "Condicionar liberdade e propriedade: polícia.",
       "erroComum": "Deixar-se levar por termos como atos normativos.",
@@ -345,7 +345,7 @@ const QUESTOES_PCPE_LOTE426 = [
       "palavraCritica": "limitar o exercício de direitos individuais"
     },
     "comentario": {
-      "resolucao": "C. A polícia pode apreender mercadorias quando a lei prevê.\n\nAlternativa por alternativa:\nA) Errada: Errada: a multa e a retenção do licenciamento são meios indiretos, e não coação direta.\nB) Errada: Errada: nem toda medida é autoexecutória, como a cobrança de multa.\nC) Certa: Correta: apreensão prevista em lei é medida de polícia.\nD) Errada: Errada: a licença para dirigir é vinculada.\nE) Errada: Errada: a delegação exige lei e requisitos específicos, não mera autorização do ente.",
+      "resolucao": "C. A polícia pode apreender mercadorias quando a lei prevê.\n\nAlternativa por alternativa:\nA) Errada: A multa e a retenção do licenciamento são meios indiretos, e não coação direta.\nB) Errada: Nem toda medida é autoexecutória, como a cobrança de multa.\nC) Certa: Apreensão prevista em lei é medida de polícia.\nD) Errada: A licença para dirigir é vinculada.\nE) Errada: A delegação exige lei e requisitos específicos, não mera autorização do ente.",
       "fundamento": "Medidas de polícia\n\nEntre as medidas de polícia estão a apreensão de mercadorias, a interdição e a inutilização de produtos nocivos, desde que previstas em lei e proporcionais. São exemplos de coação direta. A multa é meio de coerção indireta, cobrado judicialmente, o que mostra que a autoexecutoriedade não vale para todas as medidas. A habilitação para dirigir é ato vinculado, pois quem cumpre os requisitos tem direito a ela. E a delegação a pessoas privadas depende de lei e de condições fixadas pelo STF.",
       "macete": "Apreender: polícia com base legal.",
       "erroComum": "Tratar licença como discricionária.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE426 = [
       "palavraCritica": "apreendeu bens e interditou"
     },
     "comentario": {
-      "resolucao": "B. Executar sem ordem judicial é autoexecutoriedade.\n\nAlternativa por alternativa:\nA) Errada: Errada: vinculação é falta de margem de escolha.\nB) Certa: Correta: a Administração executa por meios próprios.\nC) Errada: Errada: discricionariedade é margem de decisão.\nD) Errada: Errada: razoabilidade é princípio de controle.\nE) Errada: Errada: coercibilidade é a imposição obrigatória ao particular.",
+      "resolucao": "B. Executar sem ordem judicial é autoexecutoriedade.\n\nAlternativa por alternativa:\nA) Errada: Vinculação é falta de margem de escolha.\nB) Certa: A Administração executa por meios próprios.\nC) Errada: Discricionariedade é margem de decisão.\nD) Errada: Razoabilidade é princípio de controle.\nE) Errada: Coercibilidade é a imposição obrigatória ao particular.",
       "fundamento": "Autoexecutoriedade\n\nAutoexecutoriedade é o atributo que permite à Administração praticar e executar diretamente suas decisões, sem pedir autorização prévia ao Judiciário, como apreender mercadorias e interditar estabelecimentos. Depende de previsão legal ou de situação urgente, e não elimina o controle judicial posterior. Coercibilidade é a força obrigatória que permite impor a medida ao particular. O enunciado destaca execução imediata sem manifestação judicial, expressão que define a autoexecutoriedade.",
       "macete": "Sem juiz e de imediato: autoexecutoriedade.",
       "erroComum": "Marcar coercibilidade por haver imposição.",
@@ -423,7 +423,7 @@ const QUESTOES_PCPE_LOTE426 = [
       "palavraCritica": "apreensão e inutilização de medicamentos"
     },
     "comentario": {
-      "resolucao": "E. Apreender medicamentos sem licença é polícia: limita direito pelo interesse público.\n\nAlternativa por alternativa:\nA) Errada: Errada: a hierarquia não se exerce sobre a farmácia.\nB) Errada: Errada: não há ordem a subordinados.\nC) Errada: Errada: a farmácia não tem vínculo disciplinar com o órgão sanitário.\nD) Errada: Errada: apurar violação de regulamento não é regulamentar.\nE) Certa: Correta: é sanção de polícia sanitária.",
+      "resolucao": "E. Apreender medicamentos sem licença é polícia: limita direito pelo interesse público.\n\nAlternativa por alternativa:\nA) Errada: A hierarquia não se exerce sobre a farmácia.\nB) Errada: Não há ordem a subordinados.\nC) Errada: A farmácia não tem vínculo disciplinar com o órgão sanitário.\nD) Errada: Apurar violação de regulamento não é regulamentar.\nE) Certa: É sanção de polícia sanitária.",
       "fundamento": "Vigilância sanitária como polícia\n\nA vigilância sanitária fiscaliza a produção e a venda de medicamentos em nome da saúde pública. Apreender e inutilizar produtos irregulares, após processo administrativo, é sanção de polícia, prevista na Lei 6.437/1977, que trata das infrações à legislação sanitária. O estabelecimento está sujeito à supremacia geral do Estado, como qualquer particular, sem vínculo especial. Apurar e punir não torna a medida disciplinar, e aplicar regulamento não a torna poder regulamentar.",
       "macete": "Sanção a particular por saúde pública: polícia.",
       "erroComum": "Marcar disciplinar porque houve processo.",

@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE407 = [
       "palavraCritica": "No período, é correto afirmar que há"
     },
     "comentario": {
-      "resolucao": "A. Há seis artigos e três preposições no período.\n\nAlternativa por alternativa:\nA) Certa: Correta: são seis artigos e as preposições que, de e em.\nB) Errada: Errada: há seis artigos, pois o o antes de que é pronome.\nC) Errada: Errada: ficou de fora a preposição acidental que, de têm que.\nD) Errada: Errada: são seis os artigos, e não sete.\nE) Errada: Errada: há seis artigos no trecho, e não cinco.",
+      "resolucao": "A. Há seis artigos e três preposições no período.\n\nAlternativa por alternativa:\nA) Certa: São seis artigos e as preposições que, de e em.\nB) Errada: Há seis artigos, pois o o antes de que é pronome.\nC) Errada: Ficou de fora a preposição acidental que, de têm que.\nD) Errada: São seis os artigos, e não sete.\nE) Errada: Há seis artigos no trecho, e não cinco.",
       "fundamento": "Classes de palavras e contrações\n\nOs artigos são os (policiais), uma (atuação), a (confiança), a (contido em da), a (segurança) e o (contido em no). Em isso é o que fortalece, o o equivale a aquilo e é pronome demonstrativo, não artigo. Entre as preposições há de (em da), em (em no) e o que de têm que, preposição acidental que substitui de na locução de obrigação. Daí seis artigos e três preposições. Desfaça as contrações antes de contar. Uma conferência rápida: artigo acompanha substantivo e indica gênero e número; preposição liga termos e não se flexiona.",
       "macete": "Ter que: o que vale como preposição.",
       "erroComum": "Contar o o de o que como artigo.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE407 = [
       "palavraCritica": "Assinale a alternativa cuja alteração sugerida"
     },
     "comentario": {
-      "resolucao": "D. Para destravá-los está de acordo com a norma.\n\nAlternativa por alternativa:\nA) Errada: Errada: a palavra nunca atrai o pronome para antes do verbo.\nB) Errada: Errada: a palavra não exige próclise, e não ênclise.\nC) Errada: Errada: após r, o pronome vira lo e o r cai: desligá-las.\nD) Certa: Correta: o infinitivo perde o r e recebe acento antes de los.\nE) Errada: Errada: construí-los leva acento no i tônico.",
+      "resolucao": "D. Para destravá-los está de acordo com a norma.\n\nAlternativa por alternativa:\nA) Errada: A palavra nunca atrai o pronome para antes do verbo.\nB) Errada: A palavra não exige próclise, e não ênclise.\nC) Errada: Após r, o pronome vira lo e o r cai: desligá-las.\nD) Certa: O infinitivo perde o r e recebe acento antes de los.\nE) Errada: Construí-los leva acento no i tônico.",
       "fundamento": "Ênclise com infinitivo e próclise\n\nCom infinitivo terminado em r, o pronome o assume a forma lo, o r desaparece e a vogal se acentua conforme a regra: destravar mais os dá destravá-los. A preposição para não impede a ênclise ao infinitivo. Já nunca e não são palavras atrativas que exigem próclise: nunca a gerou, não o acompanhou. Em construí-los, o i tônico forma hiato e precisa de acento. Desligar-las mantém o r indevidamente. Antes de avaliar o acento, identifique se há palavra atrativa antes do verbo, porque ela decide a posição do pronome.",
       "macete": "Verbo em r: tira o r, põe lo.",
       "erroComum": "Usar ênclise depois de negação.",
@@ -117,8 +117,8 @@ const QUESTOES_PCPE_LOTE407 = [
       "palavraCritica": "cuja alteração sugerida entre parênteses"
     },
     "comentario": {
-      "resolucao": "E. Essa leitura favorece-as substitui corretamente o objeto direto.\n\nAlternativa por alternativa:\nA) Errada: Errada: silenciar pede objeto direto, e o pronome é os.\nB) Errada: Errada: distanciar é transitivo direto, sem o pronome lhes.\nC) Errada: Errada: a negação atrai o pronome: não o elimina.\nD) Errada: Errada: o pronome retomaria o espaço e não os rumores, mudando o sentido.\nE) Certa: Correta: as substitui o objeto direto feminino plural.",
-      "fundamento": "Objeto direto e colocação pronominal\n\nVerbos transitivos diretos pedem os pronomes o, a, os, as; lhe e lhes substituem objeto indireto. Assim, silencia-os e distancia-os seriam as formas corretas. A palavra não obriga a próclise. Em favorece-as, o pronome retoma intervenções proporcionais, objeto direto feminino plural, e a ênclise é permitida porque o sujeito expresso antes do verbo não a impede. Já em reduz o espaço dos rumores, substituir só por o perde a referência. O mesmo raciocínio vale em provas de reescrita: primeiro descubra a transitividade, depois a posição do pronome.",
+      "resolucao": "E. Essa leitura favorece-as substitui corretamente o objeto direto.\n\nAlternativa por alternativa:\nA) Errada: Silenciar pede objeto direto, e o pronome é os.\nB) Errada: Distanciar é transitivo direto, sem o pronome lhes.\nC) Errada: A negação atrai o pronome: não o elimina.\nD) Errada: Verbo terminado em z perde a letra e o pronome vira lo: redu-lo.\nE) Certa: As substitui o objeto direto feminino plural.",
+      "fundamento": "Objeto direto e colocação pronominal\n\nVerbos transitivos diretos pedem os pronomes o, a, os, as; lhe e lhes substituem objeto indireto. Assim, silencia-os e distancia-os seriam as formas corretas. A palavra não obriga a próclise. Em favorece-as, o pronome retoma intervenções proporcionais, objeto direto feminino plural, e a ênclise é permitida porque o sujeito expresso antes do verbo não a impede. Já em reduz o espaço dos rumores, a ênclise correta é redu-lo, pois o z cai antes de lo; reduz-o está errado. O mesmo raciocínio vale em provas de reescrita: primeiro descubra a transitividade, depois a posição do pronome.",
       "macete": "Direto: o, a; indireto: lhe.",
       "erroComum": "Usar lhes para qualquer pessoa.",
       "comoBancaPensa": "Os distratores trocam o pronome ou a posição."
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE407 = [
       "palavraCritica": "“Constata-se, também, que esse é um processo"
     },
     "comentario": {
-      "resolucao": "C. O se é apassivador e a oração com que é o sujeito paciente.\n\nAlternativa por alternativa:\nA) Errada: Errada: com verbo transitivo direto não há sujeito indeterminado.\nB) Errada: Errada: o processo não pratica e recebe a ação.\nC) Certa: Correta: equivale a é constatado que esse é um processo sem volta.\nD) Errada: Errada: constatar não é verbo essencialmente pronominal.\nE) Errada: Errada: sujeito oracional deixa o verbo no singular, mesmo com plural dentro.",
+      "resolucao": "C. O se é apassivador e a oração com que é o sujeito paciente.\n\nAlternativa por alternativa:\nA) Errada: Com verbo transitivo direto não há sujeito indeterminado.\nB) Errada: O processo não pratica e recebe a ação.\nC) Certa: Equivale a é constatado que esse é um processo sem volta.\nD) Errada: Constatar não é verbo essencialmente pronominal.\nE) Errada: Sujeito oracional deixa o verbo no singular, mesmo com plural dentro.",
       "fundamento": "Voz passiva sintética\n\nConstatar é transitivo direto. Acompanhado de se, forma a voz passiva sintética: constata-se que equivale a é constatado que. O que vem depois é uma oração subordinada substantiva subjetiva, que funciona como sujeito paciente. Como o sujeito é oracional, o verbo fica na terceira pessoa do singular, ainda que dentro da oração apareça plural. Por isso constatam-se não seria aceito. Para testar, tente a passiva analítica: se ela fizer sentido com o verbo ser, o se é apassivador e o sujeito existe.",
       "macete": "Sujeito oracional: verbo no singular.",
       "erroComum": "Flexionar o verbo por causa do plural interno.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE407 = [
       "palavraCritica": "vocábulo “que” NÃO retoma um termo antecedente"
     },
     "comentario": {
-      "resolucao": "C. Em é preocupante que o país não disponha, o que é conjunção integrante.\n\nAlternativa por alternativa:\nA) Errada: Errada: que retoma contradição, e é pronome relativo.\nB) Errada: Errada: que retoma o demonstrativo o, como em aquilo que.\nC) Certa: Correta: introduz oração subjetiva e não retoma termo algum.\nD) Errada: Errada: que retoma países, com verbo no plural.\nE) Errada: Errada: que retoma infraestrutura tecnológica.",
+      "resolucao": "C. Em é preocupante que o país não disponha, o que é conjunção integrante.\n\nAlternativa por alternativa:\nA) Errada: Que retoma contradição, e é pronome relativo.\nB) Errada: Que retoma o demonstrativo o, como em aquilo que.\nC) Certa: Introduz oração subjetiva e não retoma termo algum.\nD) Errada: Que retoma países, com verbo no plural.\nE) Errada: Que retoma infraestrutura tecnológica.",
       "fundamento": "Pronome relativo e conjunção integrante\n\nO pronome relativo retoma um antecedente e exerce função na oração que introduz. A conjunção integrante apenas liga a oração subordinada, sem retomar nada. Em é preocupante que o país não disponha, a oração inteira é o sujeito de é preocupante: troque por isso e o período faz sentido. Nas demais, que pode ser substituído por o qual ou a qual, o que comprova o valor relativo. Repare que o antecedente, quando existe, vem antes do que, muitas vezes separado por outros termos.",
       "macete": "Troque a oração por isso: integrante.",
       "erroComum": "Ver em o que se produz uma conjunção.",
@@ -240,54 +240,13 @@ const QUESTOES_PCPE_LOTE407 = [
       "palavraCritica": "um sistema em que a energia existe"
     },
     "comentario": {
-      "resolucao": "B. Em que pode ser substituído por no qual.\n\nAlternativa por alternativa:\nA) Errada: Errada: onde refere-se a lugar, e sistema não é lugar físico.\nB) Certa: Correta: no qual concorda com sistema e mantém a preposição em.\nC) Errada: Errada: aonde indica movimento e exige a preposição a.\nD) Errada: Errada: em cuja pede um substantivo depois e indica posse.\nE) Errada: Errada: cuja também exige substantivo e posse.",
+      "resolucao": "B. Em que pode ser substituído por no qual.\n\nAlternativa por alternativa:\nA) Errada: Onde refere-se a lugar, e sistema não é lugar físico.\nB) Certa: No qual concorda com sistema e mantém a preposição em.\nC) Errada: Aonde indica movimento e exige a preposição a.\nD) Errada: Em cuja pede um substantivo depois e indica posse.\nE) Errada: Cuja também exige substantivo e posse.",
       "fundamento": "Pronomes relativos\n\nEm que retoma sistema e equivale a no qual, forma que concorda em gênero e número com o antecedente. Onde se reserva a lugares na norma culta, e aonde, a movimento. Cujo e flexões estabelecem posse entre dois nomes e precisam vir seguidos do possuído, o que não ocorre aqui. Na substituição, confira sempre a preposição que o verbo exige e o gênero do antecedente antes de escolher. Em textos argumentativos, a expressão em que aparece muito depois de nomes abstratos como sistema, situação e cenário.",
       "macete": "Em que = no qual.",
       "erroComum": "Usar onde para qualquer antecedente.",
       "comoBancaPensa": "O erro mais tentador é onde."
     },
     "textoApoio": "O Brasil vive um paradoxo energético que poucos países enfrentam com tamanha nitidez: nunca gerou tanta energia, mas nunca esteve tão perto de um apagão estrutural. O sol do Nordeste e o vento do litoral Sul produzem eletricidade em escala crescente, enquanto usinas solares e parques eólicos multiplicam sua capacidade instalada a cada ano. O problema não está na fonte — está no caminho que a energia precisa percorrer até chegar às casas e às indústrias. A geração renovável brasileira é, hoje, uma das mais expressivas do mundo, com destaque para a energia solar, que cresceu mais de 50% nos últimos dois anos, e para a eólica, que já responde por cerca de 12% da matriz elétrica nacional. Esses números impressionam, mas escondem uma fragilidade crítica: a infraestrutura de transmissão não acompanhou esse ritmo. Linhas de alta tensão que deveriam ter sido construídas há uma década seguem represadas em licenças ambientais, disputas fundiárias e entraves burocráticos.\n\nO resultado é um sistema em que a energia existe, mas não consegue circular. Usinas eólicas no Rio Grande do Norte são obrigadas a desligar turbinas porque não há linha disponível para escoar a produção — um desperdício que os técnicos chamam de \"curtailment\" e que representa, literalmente, dinheiro jogado no vento. Enquanto isso, regiões do Centro-Oeste e do Sudeste dependem de um sistema cada vez mais tensionado, sujeito a falhas em cascata diante de qualquer pico de demanda.\n\nO risco de apagão, portanto, não é uma ameaça futurista — é uma vulnerabilidade presente, construída ao longo de anos de subinvestimento em transmissão. O Brasil tem energia de sobra para abastecer a si mesmo e ainda exportar; o que falta é a vontade política e a agilidade regulatória para destravar os projetos que já existem no papel. Gerar sem transmitir é como encher um reservatório sem construir os canos."
-  },
-  {
-    "id": "PCPE-58063",
-    "disciplina": "Língua Portuguesa",
-    "assunto": "Sintaxe da oração",
-    "subassunto": "Função do relativo",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão",
-      "Especialista em Saúde — Fisioterapia"
-    ],
-    "ano": 2026,
-    "origem": "Item inédito 2026; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "No primeiro parágrafo, ocorre o seguinte trecho: “...o mundo globalizado e a emergência de uma nova sociedade que se convencionou chamar de sociedade do conhecimento.”\n\nA respeito do termo destacado, analise as afirmativas a seguir:\n\nI. Classifica-se morfologicamente como pronome relativo.\n\nII. Funciona textualmente como elemento de coesão anafórica, recuperando o termo \"uma nova sociedade\".\n\nIII. Exerce a função sintática de objeto direto na oração em que está inserido.\n\nEstá(ão) correta(s) apenas a(s) afirmativa(s):",
-    "alternativas": [
-      "I.",
-      "I e II.",
-      "II e III.",
-      "III.",
-      "I, II e III."
-    ],
-    "gabarito": "B",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "sociedade que se convencionou chamar de sociedade",
-    "cognitivo": {
-      "motivo": "O ponto fino é a voz da locução com se.",
-      "palavraCritica": "sociedade que se convencionou chamar de sociedade"
-    },
-    "comentario": {
-      "resolucao": "B. São corretas apenas as afirmativas I e II.\n\nAlternativa por alternativa:\nA) Errada: Errada: a afirmativa II também está correta.\nB) Certa: Correta: o que é relativo e retoma nova sociedade.\nC) Errada: Errada: a afirmativa III não é aceita pela banca e I fica de fora.\nD) Errada: Errada: a III isolada não é a resposta e I e II são certas.\nE) Errada: Errada: a III é rejeitada pela banca.",
-      "fundamento": "Pronome relativo apassivado\n\nQue retoma uma nova sociedade, o que garante a coesão anafórica e a classificação como pronome relativo. Para a função sintática, a banca lê se convencionou chamar como estrutura passiva, em que o relativo é sujeito paciente, e por isso nega o objeto direto. Há gramáticos que analisam que como objeto de chamar, motivo pelo qual vale a atenção: nesta questão, o gabarito segue a leitura passiva. A retomada evita repetir o nome e liga as duas partes do período, o que os itens de coesão costumam explorar.",
-      "macete": "Relativo retoma o nome anterior.",
-      "erroComum": "Marcar III sem perceber a voz passiva.",
-      "comoBancaPensa": "O ponto fino é a voz da locução com se."
-    },
-    "textoApoio": "A chegada do século XXI vem marcada com algumas características: o mundo globalizado e a emergência de uma nova sociedade que se convencionou chamar de sociedade do conhecimento. Tal cenário traz inúmeras transformações em todos os setores da vida humana. O progresso tecnológico é evidente, e a importância dada à informação é incontestável. O progresso tecnológico atua, principalmente, como facilitador no processo comunicacional. Agora é possível processar, armazenar, recuperar e comunicar informação em qualquer formato, sem interferência de fatores como distância, tempo ou volume. Para González de Gómez, \"trata-se de uma revolução que agrega novas capacidades à inteligência humana e muda o modo de trabalharmos juntos e vivermos juntos\".\n\n              O mundo globalizado da sociedade do conhecimento trouxe mudanças significativas ao mundo do trabalho. O conceito de emprego está sendo substituído pelo de trabalho. A atividade produtiva passa a depender de conhecimentos, e o trabalhador deverá ser um sujeito criativo, crítico e pensante, preparado para agir e se adaptar rapidamente às mudanças dessa nova sociedade.\n\n              O diploma passa a não significar necessariamente uma garantia de emprego. A empregabilidade está relacionada à qualificação pessoal; as competências técnicas deverão estar associadas à capacidade de decisão, de adaptação a novas situações, de comunicação oral e escrita, de trabalho em equipe. O profissional será valorizado na medida da sua habilidade para estabelecer relações e de assumir liderança. Para Drucker, \"os principais grupos sociais da sociedade do conhecimento serão os 'trabalhadores do conhecimento\"', pessoas capazes de alocar conhecimentos para incrementar a produtividade e gerar inovação.\n\n              Na perspectiva do trabalho na sociedade do conhecimento, a criatividade e a disposição para capacitação permanente serão requeridas e valorizadas. As tecnologias de informação e comunicação estão modificando as situações de trabalho, e as máquinas passaram a executar tarefas rotineiras em substituição aos seres humanos. Neste ambiente de mudanças, \"a construção do conhecimento já não é mais produto unilateral de seres humanos isolados, mas de uma vasta colaboração cognitiva distribuída, da qual participam aprendentes humanos e sistemas cognitivos artificiais\"3. Constata-se, também, que esse é um processo sem possibilidade de reversão. O que fazer? Os seres humanos terão de alterar suas expectativas de emprego e modificar as suas relações com o trabalho.\n\n             Nesta conjuntura, em que a mudança tecnológica é a regra, buscar condições para ancorar a preparação do profissional do futuro requer uma estratégia diferenciada. Este profissional deverá interagir com máquinas sofisticadas e inteligentes, será um agente no processo de tomada de decisão. Além disso, o seu valor no mercado será estimado com base em seu dinamismo, em sua criatividade e em seu empreendedorismo. Todas esses fatores evidenciam que só a educação será capaz de preparar as pessoas para enfrentar os desafios dessa nova sociedade.\n\nhttps://www.scielo.br/j/ci/a/gWXNXC6dFZk3xybGWfm6jDj/?lang=pt"
   },
   {
     "id": "PCPE-58100",
@@ -322,7 +281,7 @@ const QUESTOES_PCPE_LOTE407 = [
       "palavraCritica": "os termos destacados são classificados"
     },
     "comentario": {
-      "resolucao": "C. Que é pronome relativo e visto que é conjunção causal.\n\nAlternativa por alternativa:\nA) Errada: Errada: a segunda expressão não é conjunção integrante.\nB) Errada: Errada: que retoma candidato e visto que não compara.\nC) Certa: Correta: que retoma candidato e visto que indica causa.\nD) Errada: Errada: que não é conjunção adverbial aqui.\nE) Errada: Errada: não há pergunta nem consequência.",
+      "resolucao": "C. Que é pronome relativo e visto que é conjunção causal.\n\nAlternativa por alternativa:\nA) Errada: A segunda expressão não é conjunção integrante.\nB) Errada: Que retoma candidato e visto que não compara.\nC) Certa: Que retoma candidato e visto que indica causa.\nD) Errada: Que não é conjunção adverbial aqui.\nE) Errada: Não há pergunta nem consequência.",
       "fundamento": "Orações adjetivas e adverbiais\n\nEm o candidato que estudou, que retoma candidato, pode ser trocado por o qual e é sujeito de estudou: pronome relativo. Visto que significa porque e introduz a razão pela qual o candidato passou, sendo conjunção subordinativa causal. Outras locuções causais são já que, uma vez que e porque. A consecutiva, ao contrário, mostraria o resultado, como em tanto que. Uma dica prática: pergunte se a segunda oração explica o motivo do fato; se explicar, a conjunção é causal.",
       "macete": "Visto que = porque.",
       "erroComum": "Ler visto que como consecutiva.",
@@ -362,7 +321,7 @@ const QUESTOES_PCPE_LOTE407 = [
       "palavraCritica": "o emprego dos pronomes no texto"
     },
     "comentario": {
-      "resolucao": "C. Estão corretas as afirmativas I, II e IV.\n\nAlternativa por alternativa:\nA) Errada: Errada: a III está errada e a II e a IV ficaram de fora.\nB) Errada: Errada: III não está correta. Por isso, não serve.\nC) Certa: Correta: consigo, que e cuja estão bem descritos.\nD) Errada: Errada: a III diz que o termo foi citado no mesmo período.\nE) Errada: Errada: a I também está certa. Por isso, não serve.",
+      "resolucao": "C. Estão corretas as afirmativas I, II e IV.\n\nAlternativa por alternativa:\nA) Errada: A III está errada e a II e a IV ficaram de fora.\nB) Errada: III não está correta. Por isso, não serve.\nC) Certa: Consigo, que e cuja estão bem descritos.\nD) Errada: A III diz que o termo foi citado no mesmo período.\nE) Errada: A I também está certa. Por isso, não serve.",
       "fundamento": "Pronomes pessoais, relativos e demonstrativos\n\nConsigo é reflexivo e refere-se ao sujeito a inovação tecnológica. Que retoma ferramentas e leva o verbo chegaram ao plural. Cuja estabelece posse entre os dois nomes que ele liga. Já essa nova realidade retoma uma ideia apresentada no período anterior, e não no mesmo período, por isso a afirmativa III é falsa. Demonstrativos de segunda pessoa retomam o que já foi dito, mas é preciso localizar onde. Em itens de várias afirmativas, julgue cada uma isoladamente antes de procurar a combinação nas alternativas.",
       "macete": "Consigo refere-se ao sujeito.",
       "erroComum": "Aceitar a III sem conferir o período.",
@@ -403,7 +362,7 @@ const QUESTOES_PCPE_LOTE407 = [
       "palavraCritica": "respeito do termo destacado"
     },
     "comentario": {
-      "resolucao": "A. Isso é demonstrativo neutro e retoma a ideia anterior.\n\nAlternativa por alternativa:\nA) Certa: Correta: aponta para a situação descrita no período anterior.\nB) Errada: Errada: isso não é relativo nem liga orações assindéticas.\nC) Errada: Errada: isso não é pessoal oblíquo nem indica reciprocidade.\nD) Errada: Errada: isso é demonstrativo, e não indefinido.\nE) Errada: Errada: não é partícula de realce e o sujeito depende dele.",
+      "resolucao": "A. Isso é demonstrativo neutro e retoma a ideia anterior.\n\nAlternativa por alternativa:\nA) Certa: Aponta para a situação descrita no período anterior.\nB) Errada: Isso não é relativo nem liga orações assindéticas.\nC) Errada: Isso não é pessoal oblíquo nem indica reciprocidade.\nD) Errada: Isso é demonstrativo, e não indefinido.\nE) Errada: Não é partícula de realce e o sujeito depende dele.",
       "fundamento": "Coesão anafórica\n\nIsso é pronome demonstrativo invariável, usado para retomar uma ideia inteira já enunciada, o que se chama anáfora. Aqui, resume o comportamento de evitar sorrir no trabalho, como se fosse proibido, e serve de ponto de partida para o que vem. Não é relativo, pois não introduz oração adjetiva, nem indefinido, pois aponta algo determinado no texto. Também não é expletivo: retirá-lo deixaria o verbo sem sujeito. Em questões assim, leia o período anterior e verifique se o pronome o resume por inteiro.",
       "macete": "Isso retoma o que já foi dito.",
       "erroComum": "Chamar isso de indefinido.",
@@ -444,7 +403,7 @@ const QUESTOES_PCPE_LOTE407 = [
       "palavraCritica": "tal como o é a análise criminal"
     },
     "comentario": {
-      "resolucao": "B. O é pronome demonstrativo vicário que retoma a ideia anterior.\n\nAlternativa por alternativa:\nA) Errada: Errada: não determina análise, que já tem o próprio artigo.\nB) Certa: Correta: substitui o predicativo, uma técnica para conhecer a realidade.\nC) Errada: Errada: não representa o investigador e verbo ser não pede objeto direto.\nD) Errada: Errada: não é conjunção comparativa, papel que cabe a tal como.\nE) Errada: Errada: não há preposição acidental nessa posição.",
+      "resolucao": "B. O é pronome demonstrativo vicário que retoma a ideia anterior.\n\nAlternativa por alternativa:\nA) Errada: Não determina análise, que já tem o próprio artigo.\nB) Certa: Substitui o predicativo, uma técnica para conhecer a realidade.\nC) Errada: Não representa o investigador e verbo ser não pede objeto direto.\nD) Errada: Não é conjunção comparativa, papel que cabe a tal como.\nE) Errada: Não há preposição acidental nessa posição.",
       "fundamento": "Pronome o predicativo\n\nCom o verbo ser, o pronome o invariável pode substituir um predicativo já expresso: ela é uma técnica, tal como o é a análise criminal. Aqui equivale a isso, retomando a ideia de técnica disponível ao investigador. Não é artigo, porque análise criminal já traz o seu, e não é objeto direto, porque ser é verbo de ligação. A função é de predicativo do sujeito. O mesmo o neutro aparece em respostas como sou feliz, e ela também o é, em que substitui o adjetivo anterior.",
       "macete": "O = isso, predicativo de ser.",
       "erroComum": "Ler o como artigo de análise.",
@@ -485,7 +444,7 @@ const QUESTOES_PCPE_LOTE407 = [
       "palavraCritica": "classificação da palavra “qual”"
     },
     "comentario": {
-      "resolucao": "A. Qual introduz pergunta indireta e é pronome interrogativo.\n\nAlternativa por alternativa:\nA) Certa: Correta: em qual lado formula uma pergunta indireta.\nB) Errada: Errada: não há antecedente para que seja relativo.\nC) Errada: Errada: não há comparação entre dois elementos.\nD) Errada: Errada: não é partícula que se possa retirar.\nE) Errada: Errada: indefinido não formula pergunta, e há interrogação indireta.",
+      "resolucao": "A. Qual introduz pergunta indireta e é pronome interrogativo.\n\nAlternativa por alternativa:\nA) Certa: Em qual lado formula uma pergunta indireta.\nB) Errada: Não há antecedente para que seja relativo.\nC) Errada: Não há comparação entre dois elementos.\nD) Errada: Não é partícula que se possa retirar.\nE) Errada: Indefinido não formula pergunta, e há interrogação indireta.",
       "fundamento": "Interrogativos diretos e indiretos\n\nPrecisa escolher em qual lado quer estar pode ser reescrito como a pergunta: em qual lado quer estar? Quando que, quem, qual e quanto introduzem uma pergunta direta ou indireta, são pronomes interrogativos. O relativo qual vem sempre com artigo, o qual, a qual, e retoma um antecedente, o que não ocorre aqui. Verbos como escolher, saber e perguntar costumam abrir interrogações indiretas. Também vale observar a preposição em, que permanece junto do interrogativo por causa do verbo estar.",
       "macete": "Sem artigo e com pergunta: interrogativo.",
       "erroComum": "Confundir com o relativo o qual.",

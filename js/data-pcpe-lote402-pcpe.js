@@ -33,7 +33,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "disposições constitucionais aplicáveis aos servidores"
     },
     "comentario": {
-      "resolucao": "A. É dever do servidor atender ao público e prestar as informações requeridas.\n\nAlternativa por alternativa:\nA) Certa: Correta: é o dever de atendimento previsto no art. 116 da Lei 8.112.\nB) Errada: Errada: comissionados podem ser pessoas de fora da carreira.\nC) Errada: Errada: há acumulações permitidas pela Constituição, com compatibilidade de horários.\nD) Errada: Errada: o ascendente dependente pode integrar a família do servidor.",
+      "resolucao": "A. É dever do servidor atender ao público e prestar as informações requeridas.\n\nAlternativa por alternativa:\nA) Certa: É o dever de atendimento previsto no art. 116 da Lei 8.112.\nB) Errada: Comissionados podem ser pessoas de fora da carreira.\nC) Errada: Há acumulações permitidas pela Constituição, com compatibilidade de horários.\nD) Errada: O ascendente dependente pode integrar a família do servidor.",
       "fundamento": "Lei 8.112/1990, art. 116, V\n\nO art. 116, V, manda atender com presteza ao público em geral, prestando as informações requeridas, ressalvadas as protegidas por sigilo. Os cargos em comissão são de livre nomeação, com percentual mínimo para servidores de carreira (art. 37, V). O art. 37, XVI, permite acumular, por exemplo, dois cargos de professor. E o art. 241 considera da família do servidor, além do cônjuge e filhos, quem viva às suas expensas e conste do assentamento individual.",
       "macete": "Atender e informar é dever.",
       "erroComum": "Tratar a vedação de acumular como absoluta.",
@@ -72,7 +72,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "Policial Militar do Estado do Amazonas"
     },
     "comentario": {
-      "resolucao": "A. Ao policial militar são proibidas a sindicalização e a greve.\n\nAlternativa por alternativa:\nA) Certa: Correta: os militares estaduais não podem sindicalizar-se nem fazer greve.\nB) Errada: Errada: a Constituição veda as duas, e não as permite ao militar.\nC) Errada: Errada: a sindicalização também é proibida aos militares.\nD) Errada: Errada: a greve é proibida de forma expressa ao militar.\nE) Errada: Errada: não há autorização do comandante que afaste a vedação.",
+      "resolucao": "A. Ao policial militar são proibidas a sindicalização e a greve.\n\nAlternativa por alternativa:\nA) Certa: Os militares estaduais não podem sindicalizar-se nem fazer greve.\nB) Errada: A Constituição veda as duas, e não as permite ao militar.\nC) Errada: A sindicalização também é proibida aos militares.\nD) Errada: A greve é proibida de forma expressa ao militar.\nE) Errada: Não há autorização do comandante que afaste a vedação.",
       "fundamento": "CF, arts. 42, § 1º, e 142, § 3º, IV\n\nO art. 142, § 3º, IV, dispõe: “ao militar são proibidas a sindicalização e a greve”. O art. 42, § 1º, estende a regra aos militares dos Estados, como o policial militar. A proibição é constitucional e não depende de lei estadual nem de autorização hierárquica. O Supremo ainda estendeu a vedação de greve a todas as carreiras policiais civis, pela essencialidade da segurança pública.",
       "macete": "Militar: nem sindicato, nem greve.",
       "erroComum": "Permitir sindicato ao policial militar.",
@@ -110,7 +110,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "normas constitucionais de organização da administração pública"
     },
     "comentario": {
-      "resolucao": "B. Apenas o item I está certo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item I reproduz critérios do art. 39, § 1º.\nB) Certa: Correta: só o item I está de acordo com a Constituição.\nC) Errada: Errada: o item II é vedado pelo art. 39, § 9º.\nD) Errada: Errada: a idade mínima do item III não se impõe assim a todos os entes.",
+      "resolucao": "B. Apenas o item I está certo.\n\nAlternativa por alternativa:\nA) Errada: O item I reproduz critérios do art. 39, § 1º.\nB) Certa: Só o item I está de acordo com a Constituição.\nC) Errada: O item II é vedado pelo art. 39, § 9º.\nD) Errada: A idade mínima do item III não se impõe assim a todos os entes.",
       "fundamento": "CF, arts. 39, §§ 1º e 9º, e 40, § 1º, III\n\nA fixação dos vencimentos observa natureza, grau de responsabilidade, complexidade, requisitos para investidura e peculiaridades dos cargos. O § 9º diz: “É vedada a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de função de confiança ou de cargo em comissão à remuneração do cargo efetivo”. Quanto à aposentadoria, as idades de 62 e 65 anos valem para a União; Estados, Distrito Federal e Municípios fixam as suas em emenda às respectivas constituições e leis orgânicas, o que torna falso o item III.",
       "macete": "Comissão não se incorpora; idades: só a União está fixada.",
       "erroComum": "Estender as idades federais a todos os entes.",
@@ -149,7 +149,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "jurisprudência do Supremo Tribunal Federal relativa a serviços"
     },
     "comentario": {
-      "resolucao": "D. É constitucional o escalonamento vertical de remuneração em carreira.\n\nAlternativa por alternativa:\nA) Errada: Errada: o transporte público delegado exige licitação.\nB) Errada: Errada: o STF admite delegar fiscalização e sanção a certas estatais.\nC) Errada: Errada: a falta de advogado no processo disciplinar não o anula.\nD) Certa: Correta: o escalonamento entre classes da mesma carreira é válido.\nE) Errada: Errada: prefeitos podem responder por crime e por improbidade.",
+      "resolucao": "D. É constitucional o escalonamento vertical de remuneração em carreira.\n\nAlternativa por alternativa:\nA) Errada: O transporte público delegado exige licitação.\nB) Errada: O STF admite delegar fiscalização e sanção a certas estatais.\nC) Errada: A falta de advogado no processo disciplinar não o anula.\nD) Certa: O escalonamento entre classes da mesma carreira é válido.\nE) Errada: Prefeitos podem responder por crime e por improbidade.",
       "fundamento": "CF, arts. 37, XIII, e 175; Súmula Vinculante 5\n\nO Supremo entende compatível com a Constituição o escalonamento vertical entre níveis de uma mesma carreira, pois não se trata de vinculação remuneratória proibida pelo art. 37, XIII, entre carreiras distintas. Sobre os demais pontos: a Súmula Vinculante 5 dispensa advogado no processo disciplinar; o art. 175 exige licitação para delegar serviços; e a tese da repercussão geral admite a dupla responsabilização de prefeitos.",
       "macete": "Mesma carreira: escalonar pode.",
       "erroComum": "Lembrar a regra antiga de indelegabilidade absoluta.",
@@ -188,7 +188,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "direito do servidor à retribuição pecuniária"
     },
     "comentario": {
-      "resolucao": "B. Os requisitos para a investidura no cargo estão entre os critérios constitucionais.\n\nAlternativa por alternativa:\nA) Errada: Errada: a formação do servidor não é critério do art. 39, § 1º.\nB) Certa: Correta: os requisitos para a investidura constam do inciso II.\nC) Errada: Errada: a isonomia entre carreiras não figura no dispositivo atual.\nD) Errada: Errada: a importância social da carreira não é critério previsto.\nE) Errada: Errada: a igualdade material é princípio, mas não está no rol.",
+      "resolucao": "B. Os requisitos para a investidura no cargo estão entre os critérios constitucionais.\n\nAlternativa por alternativa:\nA) Errada: A formação do servidor não é critério do art. 39, § 1º.\nB) Certa: Os requisitos para a investidura constam do inciso II.\nC) Errada: A isonomia entre carreiras não figura no dispositivo atual.\nD) Errada: A importância social da carreira não é critério previsto.\nE) Errada: A igualdade material é princípio, mas não está no rol.",
       "fundamento": "CF, art. 39, § 1º\n\nO § 1º do art. 39 determina que a fixação dos padrões de vencimento observe a natureza, o grau de responsabilidade e a complexidade dos cargos de cada carreira, os requisitos para a investidura e as peculiaridades dos cargos. O critério diz respeito ao cargo, e não às qualidades pessoais de quem o ocupa, razão pela qual a formação individual do servidor não entra na lista.",
       "macete": "Critérios olham o cargo: natureza, requisitos, peculiaridades.",
       "erroComum": "Trocar requisitos do cargo por formação da pessoa.",
@@ -227,7 +227,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "remuneração dos servidores públicos"
     },
     "comentario": {
-      "resolucao": "E. A remuneração de férias é paga até dois dias antes do início do período.\n\nAlternativa por alternativa:\nA) Errada: Errada: o adicional por tempo de serviço foi extinto.\nB) Errada: Errada: o servidor deve optar por um dos dois adicionais.\nC) Errada: Errada: o adicional noturno é de vinte e cinco por cento.\nD) Errada: Errada: o limite do serviço extraordinário é de duas horas por jornada.\nE) Certa: Correta: é o prazo do art. 78 da lei.",
+      "resolucao": "E. A remuneração de férias é paga até dois dias antes do início do período.\n\nAlternativa por alternativa:\nA) Errada: O adicional por tempo de serviço foi extinto.\nB) Errada: O servidor deve optar por um dos dois adicionais.\nC) Errada: O adicional noturno é de vinte e cinco por cento.\nD) Errada: O limite do serviço extraordinário é de duas horas por jornada.\nE) Certa: É o prazo do art. 78 da lei.",
       "fundamento": "Lei 8.112/1990, art. 78\n\nO art. 78 dispõe que o pagamento da remuneração das férias será efetuado até dois dias antes do início do respectivo período. O art. 68, § 1º, manda optar entre insalubridade e periculosidade, sem acumular; o art. 75 fixa em 25% o acréscimo do trabalho noturno; e o art. 74 limita o serviço extraordinário a duas horas por jornada, e não por semana.",
       "macete": "Férias pagas 2 dias antes.",
       "erroComum": "Acumular insalubridade e periculosidade.",
@@ -266,7 +266,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "entendimento dos tribunais superiores"
     },
     "comentario": {
-      "resolucao": "E. Receber periculosidade não basta para aposentadoria especial.\n\nAlternativa por alternativa:\nA) Errada: Errada: a contratação temporária exige previsão legal da hipótese.\nB) Errada: Errada: reduzir vencimentos de afastado por processo fere a irredutibilidade.\nC) Errada: Errada: a prescrição atinge as parcelas, e não o fundo do direito.\nD) Errada: Errada: a desistência pode gerar direito subjetivo à nomeação.\nE) Certa: Correta: o adicional não comprova por si a condição especial.",
+      "resolucao": "E. Receber periculosidade não basta para aposentadoria especial.\n\nAlternativa por alternativa:\nA) Errada: A contratação temporária exige previsão legal da hipótese.\nB) Errada: Reduzir vencimentos de afastado por processo fere a irredutibilidade.\nC) Errada: A prescrição atinge as parcelas, e não o fundo do direito.\nD) Errada: A desistência pode gerar direito subjetivo à nomeação.\nE) Certa: O adicional não comprova por si a condição especial.",
       "fundamento": "Jurisprudência do STF e do STJ\n\nOs tribunais entendem que a percepção de adicional de periculosidade não demonstra, sozinha, o exercício de atividade especial para fins de aposentadoria, que depende dos requisitos próprios do art. 40, § 4º-C. O Supremo também exige lei para os casos de contratação temporária, repudia o desconto de vencimentos de servidor apenas processado e reconhece a nomeação quando a desistência faz o candidato entrar nas vagas.",
       "macete": "Adicional não é prova de atividade especial.",
       "erroComum": "Confundir verba de trabalho com tempo especial.",
@@ -305,7 +305,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "de acordo com o entendimento do STJ"
     },
     "comentario": {
-      "resolucao": "E. O abono de permanência integra a base do adicional de férias e da gratificação natalina.\n\nAlternativa por alternativa:\nA) Errada: Errada: a progressão pode ter efeitos financeiros em data própria.\nB) Errada: Errada: não há exclusividade do pensionista na sucessão processual.\nC) Errada: Errada: em responsabilidade extracontratual, juros contam do evento ou citação.\nD) Errada: Errada: estatais prestadoras sem concorrência podem ter a prescrição quinquenal.\nE) Certa: Correta: a verba é remuneratória e compõe a base de cálculo.",
+      "resolucao": "E. O abono de permanência integra a base do adicional de férias e da gratificação natalina.\n\nAlternativa por alternativa:\nA) Errada: A progressão pode ter efeitos financeiros em data própria.\nB) Errada: Não há exclusividade do pensionista na sucessão processual.\nC) Errada: Em responsabilidade extracontratual, juros contam do evento ou citação.\nD) Errada: Estatais prestadoras sem concorrência podem ter a prescrição quinquenal.\nE) Certa: A verba é remuneratória e compõe a base de cálculo.",
       "fundamento": "Jurisprudência do STJ sobre abono de permanência\n\nO STJ considera o abono de permanência vantagem de natureza remuneratória e permanente enquanto o servidor segue em atividade, razão pela qual integra a base de cálculo do terço de férias e da gratificação natalina. A tese foi firmada em julgamento de recursos repetitivos. As demais alternativas contrariam entendimentos sobre progressão, sucessão do servidor falecido, juros de mora e aplicação do Decreto 20.910/1932. O abono equivale à contribuição previdenciária de quem já pode aposentar-se e opta por continuar trabalhando.",
       "macete": "Abono é remuneração.",
       "erroComum": "Tratar o abono como indenização.",
@@ -343,7 +343,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "condições para a aquisição de estabilidade"
     },
     "comentario": {
-      "resolucao": "D. Os três itens são condições da estabilidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: falta o item III, avaliação especial obrigatória.\nB) Errada: Errada: falta o item II, os três anos de efetivo exercício.\nC) Errada: Errada: falta o item I, a nomeação por concurso para cargo efetivo.\nD) Certa: Correta: os três requisitos constam do art. 41.",
+      "resolucao": "D. Os três itens são condições da estabilidade.\n\nAlternativa por alternativa:\nA) Errada: Falta o item III, avaliação especial obrigatória.\nB) Errada: Falta o item II, os três anos de efetivo exercício.\nC) Errada: Falta o item I, a nomeação por concurso para cargo efetivo.\nD) Certa: Os três requisitos constam do art. 41.",
       "fundamento": "CF, art. 41, caput e § 4º\n\nO art. 41 diz: “São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público”. O § 4º acrescenta que, como condição para adquirir a estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade. Portanto, concurso para cargo efetivo, três anos de exercício e avaliação especial são cumulativos; a falta de qualquer um impede a estabilidade.",
       "macete": "Concurso, três anos, avaliação especial.",
       "erroComum": "Esquecer a avaliação por comissão.",
@@ -382,7 +382,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "acerca da estabilidade dos agentes públicos"
     },
     "comentario": {
-      "resolucao": "E. Todos os itens estão certos.\n\nAlternativa por alternativa:\nA) Errada: Errada: os itens III e IV também estão corretos.\nB) Errada: Errada: os itens II e III também estão certos, além dos citados.\nC) Errada: Errada: os itens I e IV também estão corretos.\nD) Errada: Errada: os itens I e II também são verdadeiros.\nE) Certa: Correta: os quatro itens refletem a doutrina e a jurisprudência.",
+      "resolucao": "E. Todos os itens estão certos.\n\nAlternativa por alternativa:\nA) Errada: Os itens III e IV também estão corretos.\nB) Errada: Os itens II e III também estão certos, além dos citados.\nC) Errada: Os itens I e IV também estão corretos.\nD) Errada: Os itens I e II também são verdadeiros.\nE) Certa: Os quatro itens refletem a doutrina e a jurisprudência.",
       "fundamento": "CF, arts. 41 e 73, § 3º; ADCT, art. 19\n\nA efetividade liga-se ao provimento em cargo efetivo; a estabilidade é garantia pessoal de permanência do servidor estatutário. A vitaliciedade alcança magistrados, membros do Ministério Público e ministros e conselheiros dos tribunais de contas, equiparados em garantias. E o Supremo decidiu que a estabilidade excepcional do art. 19 do ADCT não se aplica aos empregados de fundações públicas de direito privado. Note que efetividade não é sinônimo de estabilidade: o servidor em estágio já é efetivo, mas ainda não é estável.",
       "macete": "Cargo, pessoa, vitaliciedade: três garantias distintas.",
       "erroComum": "Julgar falso o item IV por causa da palavra fundações.",
@@ -421,7 +421,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "distinguindo-se da vitaliciedade e da efetividade"
     },
     "comentario": {
-      "resolucao": "D. A efetividade é atributo do cargo; a estabilidade é integração no serviço, adquirida com o tempo.\n\nAlternativa por alternativa:\nA) Errada: Errada: empregados das estatais não adquirem a estabilidade do art. 41.\nB) Errada: Errada: há também avaliação especial e aprovação em concurso.\nC) Errada: Errada: a vitaliciedade nem sempre depende de estágio de dois anos.\nD) Certa: Correta: distingue com clareza efetividade e estabilidade.\nE) Errada: Errada: cargo em comissão não gera estabilidade.",
+      "resolucao": "D. A efetividade é atributo do cargo; a estabilidade é integração no serviço, adquirida com o tempo.\n\nAlternativa por alternativa:\nA) Errada: Empregados das estatais não adquirem a estabilidade do art. 41.\nB) Errada: Há também avaliação especial e aprovação em concurso.\nC) Errada: A vitaliciedade nem sempre depende de estágio de dois anos.\nD) Certa: Distingue com clareza efetividade e estabilidade.\nE) Errada: Cargo em comissão não gera estabilidade.",
       "fundamento": "CF, art. 41; doutrina\n\nA efetividade é característica do provimento e existe desde a nomeação para cargo efetivo; a estabilidade é a garantia que o servidor conquista depois de três anos de exercício e de avaliação especial. Quem entra por nomeação para tribunal ou no quinto constitucional é vitalício sem estágio. O cargo em comissão é de livre exoneração, e o emprego público segue a legislação trabalhista. Essa distinção aparece com frequência, quase sempre com os conceitos trocados de propósito.",
       "macete": "Efetivo no ato; estável no tempo.",
       "erroComum": "Dar estabilidade a celetista de estatal.",
@@ -459,7 +459,7 @@ const QUESTOES_PCPE_LOTE402 = [
       "palavraCritica": "três servidores públicos estáveis"
     },
     "comentario": {
-      "resolucao": "D. Os três podiam perder o cargo: sentença, processo administrativo e avaliação periódica.\n\nAlternativa por alternativa:\nA) Errada: Errada: processo administrativo e avaliação também permitem a perda.\nB) Errada: Errada: a avaliação periódica também é hipótese constitucional.\nC) Errada: Errada: o processo administrativo regular também autoriza a perda.\nD) Certa: Correta: as três situações estão no art. 41, § 1º.",
+      "resolucao": "D. Os três podiam perder o cargo: sentença, processo administrativo e avaliação periódica.\n\nAlternativa por alternativa:\nA) Errada: Processo administrativo e avaliação também permitem a perda.\nB) Errada: A avaliação periódica também é hipótese constitucional.\nC) Errada: O processo administrativo regular também autoriza a perda.\nD) Certa: As três situações estão no art. 41, § 1º.",
       "fundamento": "CF, art. 41, § 1º\n\nO § 1º do art. 41 prevê que o estável só perde o cargo em virtude de sentença judicial transitada em julgado; mediante processo administrativo em que lhe seja assegurada ampla defesa; ou mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa. Há ainda a hipótese do art. 169, § 4º, por excesso de despesa com pessoal. Em todas elas há garantia de defesa, e a questão apenas pergunta quais caminhos a Constituição admite para o servidor estável.",
       "macete": "Sentença, processo, avaliação.",
       "erroComum": "Admitir só a decisão judicial.",

@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE371 = [
       "palavraCritica": "A respeito do ato administrativo, do controle desses atos"
     },
     "comentario": {
-      "resolucao": "E. Parte da doutrina separa a finalidade ampla, o interesse público, que dá margem ao administrador, da finalidade estrita, fixada na norma e vinculada.\n\nAlternativa por alternativa:\nA) Errada: Errada: a afirmação de que a subdelegação exige autorização expressa é disputada e não é a tese aceita pela banca.\nB) Errada: Errada: para atos anteriores à Lei 9.784, o prazo conta da vigência da lei, e não da data do ato.\nC) Errada: Errada: o controle judicial não substitui a discricionariedade do administrador pela do juiz.\nD) Errada: Errada: a condenação por má-fé não alcança todos os diretores, mas os responsáveis pela propositura.\nE) Certa: Correta: reproduz a lição que distingue finalidade em sentido amplo e em sentido estrito.",
+      "resolucao": "E. Parte da doutrina separa a finalidade ampla, o interesse público, que dá margem ao administrador, da finalidade estrita, fixada na norma e vinculada.\n\nAlternativa por alternativa:\nA) Errada: A afirmação de que a subdelegação exige autorização expressa é disputada e não é a tese aceita pela banca.\nB) Errada: Para atos anteriores à Lei 9.784, o prazo conta da vigência da lei, e não da data do ato.\nC) Errada: O controle judicial não substitui a discricionariedade do administrador pela do juiz.\nD) Errada: A condenação por má-fé não alcança todos os diretores, mas os responsáveis pela propositura.\nE) Certa: Reproduz a lição que distingue finalidade em sentido amplo e em sentido estrito.",
       "fundamento": "Lição sobre a finalidade discricionária\n\nA finalidade em sentido amplo é o interesse público, conceito aberto que permite alguma escolha. Já a finalidade específica prevista na norma não admite opção: a remoção serve ao serviço, e a sanção, à disciplina. Sobre decadência, a Lei 9.784/1999 fixa cinco anos para anular atos favoráveis, salvo má-fé, e o STJ conta o prazo, para atos anteriores, a partir da sua vigência. O controle do ato discricionário examina limites, sem assumir o mérito.",
       "macete": "Finalidade ampla escolhe; a específica vincula.",
       "erroComum": "Contar o quinquênio da data de um ato anterior à lei.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE371 = [
       "palavraCritica": "Em relação à motivação dos atos administrativos"
     },
     "comentario": {
-      "resolucao": "A. Expostos os motivos, eles passam a condicionar a validade do ato discricionário e podem ser conferidos pelo Judiciário.\n\nAlternativa por alternativa:\nA) Certa: Correta: é a teoria dos motivos determinantes aplicada ao ato motivado.\nB) Errada: Errada: a motivação pode ser concomitante ao ato, não apenas anterior.\nC) Errada: Errada: a simplicidade do ato não afasta o dever de motivar quando exigido.\nD) Errada: Errada: a administração não pode substituir em juízo os motivos que deu.\nE) Errada: Errada: o Judiciário anula ilegalidades; revogar por conveniência cabe à administração.",
+      "resolucao": "A. Expostos os motivos, eles passam a condicionar a validade do ato discricionário e podem ser conferidos pelo Judiciário.\n\nAlternativa por alternativa:\nA) Certa: É a teoria dos motivos determinantes aplicada ao ato motivado.\nB) Errada: A motivação pode ser concomitante ao ato, não apenas anterior.\nC) Errada: A simplicidade do ato não afasta o dever de motivar quando exigido.\nD) Errada: A administração não pode substituir em juízo os motivos que deu.\nE) Errada: O Judiciário anula ilegalidades; revogar por conveniência cabe à administração.",
       "fundamento": "Vinculação aos motivos declarados\n\nA teoria dos motivos determinantes prende o ato às razões declaradas pelo agente, mesmo que a lei dispensasse a motivação. Motivo falso ou inexistente invalida o ato. A Lei 9.784/1999 exige motivação com indicação de fatos e fundamentos, por exemplo, em atos que neguem ou limitem direitos, imponham sanções ou decidam recursos. A revogação é juízo de mérito exclusivo da própria administração.",
       "macete": "Declarou o motivo, responde por ele.",
       "erroComum": "Exigir que a motivação seja sempre anterior ao ato.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE371 = [
       "palavraCritica": "impor obrigações mesmo contra a vontade do particular"
     },
     "comentario": {
-      "resolucao": "C. Imperatividade é a força de criar obrigações para terceiros sem precisar de sua concordância.\n\nAlternativa por alternativa:\nA) Errada: Errada: a presunção de legitimidade é a presunção de que o ato é conforme à lei.\nB) Errada: Errada: a tipicidade exige que o ato corresponda a figura prevista em lei.\nC) Certa: Correta: o ato obriga o particular independentemente da vontade dele.\nD) Errada: Errada: impugnabilidade é a possibilidade de questionar o ato.\nE) Errada: Errada: autoexecutoriedade é executar o ato sem autorização judicial prévia.",
+      "resolucao": "C. Imperatividade é a força de criar obrigações para terceiros sem precisar de sua concordância.\n\nAlternativa por alternativa:\nA) Errada: A presunção de legitimidade é a presunção de que o ato é conforme à lei.\nB) Errada: A tipicidade exige que o ato corresponda a figura prevista em lei.\nC) Certa: O ato obriga o particular independentemente da vontade dele.\nD) Errada: Impugnabilidade é a possibilidade de questionar o ato.\nE) Errada: Autoexecutoriedade é executar o ato sem autorização judicial prévia.",
       "fundamento": "Poder extroverso\n\nA imperatividade, chamada de poder extroverso, distingue os atos de autoridade dos negócios privados, que dependem de consenso. Nem todo ato a possui: atos negociais, como licenças e autorizações, e atos enunciativos, como certidões, não impõem obrigações. Distinguir imperatividade de autoexecutoriedade é essencial: a primeira cria o dever, a segunda permite fazê-lo cumprir diretamente.",
       "macete": "Imperatividade obriga; autoexecutoriedade executa.",
       "erroComum": "Marcar autoexecutoriedade porque há imposição ao particular.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE371 = [
       "palavraCritica": "deve corresponder a figuras definidas previamente pela lei"
     },
     "comentario": {
-      "resolucao": "B. Tipicidade é a exigência de que o ato corresponda a uma figura definida em lei e apta a produzir certo resultado.\n\nAlternativa por alternativa:\nA) Errada: Errada: autoexecutoriedade trata da execução direta pela administração.\nB) Certa: Correta: cada finalidade deve ser alcançada pelo tipo de ato previsto na lei.\nC) Errada: Errada: imperatividade é a imposição de obrigações sem concordância.\nD) Errada: Errada: legitimidade é a presunção de conformidade com o direito.\nE) Errada: Errada: veracidade é a presunção de que os fatos declarados são reais.",
+      "resolucao": "B. Tipicidade é a exigência de que o ato corresponda a uma figura definida em lei e apta a produzir certo resultado.\n\nAlternativa por alternativa:\nA) Errada: Autoexecutoriedade trata da execução direta pela administração.\nB) Certa: Cada finalidade deve ser alcançada pelo tipo de ato previsto na lei.\nC) Errada: Imperatividade é a imposição de obrigações sem concordância.\nD) Errada: Legitimidade é a presunção de conformidade com o direito.\nE) Errada: Veracidade é a presunção de que os fatos declarados são reais.",
       "fundamento": "Tipos legais de ato\n\nA tipicidade, formulada especialmente por Maria Sylvia Di Pietro, decorre da legalidade e protege o administrado contra atos inominados ou de efeitos imprevistos. Assim, para punir, a administração usa a sanção prevista; para autorizar, a figura própria. Também impede a discricionariedade absoluta, pois o tipo delimita o resultado possível. Parte dos autores não a inclui entre os atributos.",
       "macete": "Cada efeito com seu tipo legal.",
       "erroComum": "Confundir tipicidade com presunção de legitimidade.",
@@ -190,50 +190,11 @@ const QUESTOES_PCPE_LOTE371 = [
       "palavraCritica": "julgue os itens que se seguem"
     },
     "comentario": {
-      "resolucao": "E. Os três itens estão corretos: autotutela, rol de atributos e rol de elementos.\n\nAlternativa por alternativa:\nA) Errada: Errada: os itens I e III também são verdadeiros.\nB) Errada: Errada: não é só o item III; os demais estão certos.\nC) Errada: Errada: o item III também está certo, com os cinco elementos.\nD) Errada: Errada: o item II não pode ser deixado de fora.\nE) Certa: Correta: as três afirmações são compatíveis com a doutrina dominante.",
+      "resolucao": "E. Os três itens estão corretos: autotutela, rol de atributos e rol de elementos.\n\nAlternativa por alternativa:\nA) Errada: Os itens I e III também são verdadeiros.\nB) Errada: Não é só o item III; os demais estão certos.\nC) Errada: O item III também está certo, com os cinco elementos.\nD) Errada: O item II não pode ser deixado de fora.\nE) Certa: As três afirmações são compatíveis com a doutrina dominante.",
       "fundamento": "Autotutela e conceitos básicos\n\nO item I repete o entendimento da Súmula 473 do STF: a administração anula o ilegal e revoga o inconveniente, respeitando direitos adquiridos na revogação, sem excluir o controle judicial. O art. 53 da Lei 9.784/1999 traz a mesma lógica: anular por vício de legalidade e revogar por conveniência ou oportunidade. Os atributos e os cinco elementos completam o quadro.",
       "macete": "473: anula o ilegal, revoga o inoportuno.",
       "erroComum": "Rejeitar o item I pela redação sobre direitos adquiridos.",
       "comoBancaPensa": "Julgamento de itens clássicos, sem nenhuma pegadinha decisiva."
-    }
-  },
-  {
-    "id": "PCPE-5625",
-    "disciplina": "Direito Administrativo",
-    "assunto": "Atos administrativos",
-    "subassunto": "Coercibilidade",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão"
-    ],
-    "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "A autorização, por lei, do ingresso forçado de autoridade administrativa em imóveis públicos e privados, nos casos de abandono, ausência ou recusa que possam impedir o acesso de agentes de saúde para o cumprimento de medidas de vigilância corresponde à característica do poder de polícia denominada",
-    "alternativas": [
-      "Proporcionalidade.",
-      "Coercibilidade.",
-      "Autoexecutoriedade.",
-      "Discricionariedade.",
-      "Vinculação."
-    ],
-    "gabarito": "B",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "ingresso forçado de autoridade administrativa",
-    "cognitivo": {
-      "motivo": "A distinção é fina; o termo ingresso forçado guia o gabarito.",
-      "palavraCritica": "ingresso forçado de autoridade administrativa"
-    },
-    "comentario": {
-      "resolucao": "B. Para a banca, o ingresso forçado exprime a coercibilidade: a medida pode ser imposta com uso de força. A autoexecutoriedade é atributo próximo.\n\nAlternativa por alternativa:\nA) Errada: Errada: proporcionalidade limita a medida, não a descreve.\nB) Certa: Correta: a força para vencer a resistência é a coercibilidade do ato.\nC) Errada: Errada pelo gabarito, embora a execução sem ordem judicial também apareça no caso.\nD) Errada: Errada: discricionariedade é liberdade de escolha na atuação.\nE) Errada: Errada: vinculação é a ausência de margem de escolha do agente.",
-      "fundamento": "Força no poder de polícia\n\nA doutrina costuma apontar três atributos do poder de polícia: discricionariedade, autoexecutoriedade e coercibilidade. A coercibilidade permite impor a medida com força, se houver resistência; a autoexecutoriedade, fazer isso sem autorização judicial prévia. Muitos autores dizem que as duas andam juntas. A Lei 13.301/2016 permite o ingresso forçado para vigilância contra o mosquito transmissor de doenças, nos casos citados.",
-      "macete": "Força contra resistência: coercibilidade.",
-      "erroComum": "Marcar autoexecutoriedade sem considerar a ênfase em forçado.",
-      "comoBancaPensa": "A distinção é fina; o termo ingresso forçado guia o gabarito."
     }
   },
   {
@@ -268,7 +229,7 @@ const QUESTOES_PCPE_LOTE371 = [
       "palavraCritica": "Os atributos do ato administrativo"
     },
     "comentario": {
-      "resolucao": "B. Presunção de legitimidade, imperatividade e autoexecutoriedade são atributos reconhecidos.\n\nAlternativa por alternativa:\nA) Errada: Errada: legalidade e publicidade são princípios, não atributos.\nB) Certa: Correta: reúne três atributos tradicionais sem mistura com elementos.\nC) Errada: Errada: motivo e finalidade são elementos do ato.\nD) Errada: Errada: eficiência e continuidade são princípios da atividade administrativa.\nE) Errada: Errada: proporcionalidade, motivação e moralidade são princípios ou exigências.",
+      "resolucao": "B. Presunção de legitimidade, imperatividade e autoexecutoriedade são atributos reconhecidos.\n\nAlternativa por alternativa:\nA) Errada: Legalidade e publicidade são princípios, não atributos.\nB) Certa: Reúne três atributos tradicionais sem mistura com elementos.\nC) Errada: Motivo e finalidade são elementos do ato.\nD) Errada: Eficiência e continuidade são princípios da atividade administrativa.\nE) Errada: Proporcionalidade, motivação e moralidade são princípios ou exigências.",
       "fundamento": "Atributos, elementos e princípios\n\nAtributos são qualidades do ato que não existem, em regra, nos atos privados: presunção de legitimidade, imperatividade, autoexecutoriedade e, para parte da doutrina, tipicidade. Elementos são o que compõe o ato: competência, finalidade, forma, motivo e objeto. Princípios, como legalidade e eficiência, regem a administração inteira. Separar os três grupos resolve a questão.",
       "macete": "PITA: presunção, imperatividade, tipicidade, autoexecutoriedade.",
       "erroComum": "Trocar atributo por princípio constitucional.",
@@ -307,7 +268,7 @@ const QUESTOES_PCPE_LOTE371 = [
       "palavraCritica": "Segundo Hely Lopes Meireles"
     },
     "comentario": {
-      "resolucao": "E. Presunção de legalidade, imperatividade e autoexecutoriedade são atributos do ato.\n\nAlternativa por alternativa:\nA) Errada: Errada: autorização é ato discricionário e precário, não vinculado.\nB) Errada: Errada: a presunção é relativa e admite prova em contrário.\nC) Errada: Errada: competência e forma são elementos essenciais do ato.\nD) Errada: Errada: os conceitos de atos gerais e individuais estão trocados.\nE) Certa: Correta: enumera atributos reconhecidos pela doutrina clássica.",
+      "resolucao": "E. Presunção de legalidade, imperatividade e autoexecutoriedade são atributos do ato.\n\nAlternativa por alternativa:\nA) Errada: Autorização é ato discricionário e precário, não vinculado.\nB) Errada: A presunção é relativa e admite prova em contrário.\nC) Errada: Competência e forma são elementos essenciais do ato.\nD) Errada: Os conceitos de atos gerais e individuais estão trocados.\nE) Certa: Enumera atributos reconhecidos pela doutrina clássica.",
       "fundamento": "Classificação e atributos\n\nA licença é ato vinculado, enquanto a autorização é discricionária. Atos gerais alcançam número indeterminado de pessoas, como regulamentos; individuais atingem destinatários certos, como a demissão. A presunção de legitimidade é iuris tantum. A imperatividade impõe obrigações e a autoexecutoriedade permite executar sem ir antes ao Judiciário.",
       "macete": "Licença vincula; autorização decide.",
       "erroComum": "Inverter atos gerais e individuais.",
@@ -346,7 +307,7 @@ const QUESTOES_PCPE_LOTE371 = [
       "palavraCritica": "julgue os itens que se seguem"
     },
     "comentario": {
-      "resolucao": "B. II e IV estão certos: a presunção é relativa, e a exigibilidade integra o rol; I descreve autoexecutoriedade e III generaliza.\n\nAlternativa por alternativa:\nA) Errada: Errada: os itens I e III são falsos.\nB) Certa: Correta: apenas II e IV estão de acordo com a doutrina.\nC) Errada: Errada: o item III é falso, pois nem todo ato é autoexecutável.\nD) Errada: Errada: os itens I e III não podem ser aceitos.\nE) Errada: Errada: o item I troca a imperatividade pela autoexecutoriedade.",
+      "resolucao": "B. II e IV estão certos: a presunção é relativa, e a exigibilidade integra o rol; I descreve autoexecutoriedade e III generaliza.\n\nAlternativa por alternativa:\nA) Errada: Os itens I e III são falsos.\nB) Certa: Apenas II e IV estão de acordo com a doutrina.\nC) Errada: O item III é falso, pois nem todo ato é autoexecutável.\nD) Errada: Os itens I e III não podem ser aceitos.\nE) Errada: O item I troca a imperatividade pela autoexecutoriedade.",
       "fundamento": "Exigibilidade e executoriedade\n\nImperatividade é criar obrigação independentemente de concordância. A possibilidade de execução imediata é autoexecutoriedade. Exigibilidade é o poder de exigir o cumprimento por meios indiretos, como multa, sem usar força. Autoexecutoriedade só existe quando a lei prevê ou a urgência exige, o que derruba o item III. A presunção relativa pode ser afastada por prova.",
       "macete": "Exigibilidade: coage; executoriedade: faz.",
       "erroComum": "Aceitar todo ato como autoexecutável.",
@@ -385,7 +346,7 @@ const QUESTOES_PCPE_LOTE371 = [
       "palavraCritica": "gozam de presunção de legitimidade"
     },
     "comentario": {
-      "resolucao": "B. Presumem-se conformes à lei até prova em contrário.\n\nAlternativa por alternativa:\nA) Errada: Errada: fatos atestados podem ser contestados por prova em contrário.\nB) Certa: Correta: traduz a presunção relativa de legalidade.\nC) Errada: Errada: essa é a imperatividade, e não a presunção.\nD) Errada: Errada: o Judiciário controla a legalidade, sem discricionariedade própria.\nE) Errada: Errada: isso descreve a autoexecutoriedade.",
+      "resolucao": "B. Presumem-se conformes à lei até prova em contrário.\n\nAlternativa por alternativa:\nA) Errada: Fatos atestados podem ser contestados por prova em contrário.\nB) Certa: Traduz a presunção relativa de legalidade.\nC) Errada: Essa é a imperatividade, e não a presunção.\nD) Errada: O Judiciário controla a legalidade, sem discricionariedade própria.\nE) Errada: Isso descreve a autoexecutoriedade.",
       "fundamento": "Presunção relativa\n\nA presunção de legitimidade inverte o ônus: quem alega a ilegalidade deve demonstrá-la. Dela decorre que o ato produz efeitos desde logo, mesmo se impugnado, até que seja invalidado pela administração ou pelo Judiciário. Não é absoluta, pois admite prova em contrário. A presunção de veracidade, próxima, refere-se aos fatos alegados pela administração.",
       "macete": "Legal até prova em contrário.",
       "erroComum": "Ler a presunção como absoluta.",
@@ -424,7 +385,7 @@ const QUESTOES_PCPE_LOTE371 = [
       "palavraCritica": "reconhece como atributos do ato administrativo"
     },
     "comentario": {
-      "resolucao": "B. Os atos de polícia costumam ser autoexecutáveis, como a apreensão de mercadoria ou a interdição de estabelecimento.\n\nAlternativa por alternativa:\nA) Errada: Errada: a presunção é relativa, e não absoluta.\nB) Certa: Correta: a polícia administrativa costuma executar suas medidas diretamente.\nC) Errada: Errada: inverte exigibilidade e autoexecutoriedade.\nD) Errada: Errada: nem todo ato é autoexecutável; a multa não paga se cobra em juízo.\nE) Errada: Errada: o lesado pode recorrer ao Judiciário contra excessos.",
+      "resolucao": "B. Os atos de polícia costumam ser autoexecutáveis, como a apreensão de mercadoria ou a interdição de estabelecimento.\n\nAlternativa por alternativa:\nA) Errada: A presunção é relativa, e não absoluta.\nB) Certa: A polícia administrativa costuma executar suas medidas diretamente.\nC) Errada: Inverte exigibilidade e autoexecutoriedade.\nD) Errada: Nem todo ato é autoexecutável; a multa não paga se cobra em juízo.\nE) Errada: O lesado pode recorrer ao Judiciário contra excessos.",
       "fundamento": "Polícia e execução direta\n\nAutoexecutoriedade é a execução material pela própria administração, sem ordem judicial, quando a lei autoriza ou a urgência exige. No poder de polícia isso é frequente. A multa, porém, é exigível, mas sua cobrança forçada depende de execução judicial. A autoexecução não exclui o controle posterior, inclusive para indenizar abusos.",
       "macete": "Polícia age; multa cobra-se em juízo.",
       "erroComum": "Trocar exigibilidade com executoriedade.",
@@ -463,7 +424,7 @@ const QUESTOES_PCPE_LOTE371 = [
       "palavraCritica": "Acerca dos atributos dos atos administrativos"
     },
     "comentario": {
-      "resolucao": "A. Só o item I é correto: da presunção de legitimidade decorre o dever de cumprir o ato enquanto não invalidado.\n\nAlternativa por alternativa:\nA) Certa: Correta: apenas o item I é verdadeiro.\nB) Errada: Errada: o item III é falso, pois a imperatividade dispensa concordância.\nC) Errada: Errada: o item IV é falso, já que há coerção administrativa.\nD) Errada: Errada: os itens II e III são falsos.\nE) Errada: Errada: os itens II e IV contrariam os atributos.",
+      "resolucao": "A. Só o item I é correto: da presunção de legitimidade decorre o dever de cumprir o ato enquanto não invalidado.\n\nAlternativa por alternativa:\nA) Certa: Apenas o item I é verdadeiro.\nB) Errada: O item III é falso, pois a imperatividade dispensa concordância.\nC) Errada: O item IV é falso, já que há coerção administrativa.\nD) Errada: Os itens II e III são falsos.\nE) Errada: Os itens II e IV contrariam os atributos.",
       "fundamento": "Obrigatoriedade e força\n\nA presunção de legitimidade faz o ato ser obrigatório para seus destinatários até que seja desfeito. A autoexecutoriedade permite interditar ou apreender sem ordem judicial quando há previsão ou urgência, inclusive em atividade comercial (item II falso). A imperatividade cria deveres sem consentimento (III), e a coercibilidade admite força (IV).",
       "macete": "Cumpra primeiro, conteste depois.",
       "erroComum": "Supor que interferir em comércio sempre exige juiz.",

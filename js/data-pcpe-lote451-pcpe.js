@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "modalidade de licitação diálogo competitivo"
     },
     "comentario": {
-      "resolucao": "D. III e IV: a fase dura até surgir a solução e há comissão de servidores permanentes.\n\nAlternativa por alternativa:\nA) Errada: Errada: I fala em seleção aleatória e II libera qualquer contratação.\nB) Errada: Errada: o I é falso, pois os licitantes são pré-selecionados por critérios.\nC) Errada: Errada: o II é falso, pois o uso é restrito às hipóteses legais.\nD) Certa: Correta: os dois reproduzem o rito do art. 32.\nE) Errada: Errada: I e II não correspondem à lei.",
+      "resolucao": "D. III e IV: a fase dura até surgir a solução e há comissão de servidores permanentes.\n\nAlternativa por alternativa:\nA) Errada: I fala em seleção aleatória e II libera qualquer contratação.\nB) Errada: O I é falso, pois os licitantes são pré-selecionados por critérios.\nC) Errada: O II é falso, pois o uso é restrito às hipóteses legais.\nD) Certa: Os dois reproduzem o rito do art. 32.\nE) Errada: I e II não correspondem à lei.",
       "fundamento": "Lei 14.133/2021, art. 32\n\nNo diálogo competitivo, os participantes são pré-selecionados por critérios objetivos previstos em edital, e não de forma aleatória. A modalidade é restrita às hipóteses do art. 32, como inovação e impossibilidade de definir especificações, de modo que a simples motivação não basta para qualquer contratação. A fase de diálogo pode ser mantida até a Administração identificar, em decisão fundamentada, a solução adequada, e é conduzida por comissão de pelo menos três servidores efetivos ou empregados permanentes, admitido o assessoramento de profissionais.",
       "macete": "Restrito, com critérios e comissão.",
       "erroComum": "Trocar pré-seleção por sorteio.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "designados para compor a primeira comissão de contratação"
     },
     "comentario": {
-      "resolucao": "A. A comissão de contratação é obrigatória no diálogo competitivo.\n\nAlternativa por alternativa:\nA) Certa: Correta: a lei exige a comissão para conduzir essa modalidade.\nB) Errada: Errada: o pregão é conduzido por pregoeiro.\nC) Errada: Errada: o leilão tem leiloeiro oficial ou servidor designado.\nD) Errada: Errada: a concorrência pode ser conduzida por agente de contratação.\nE) Errada: Errada: o concurso usa comissão julgadora especial.",
+      "resolucao": "A. A comissão de contratação é obrigatória no diálogo competitivo.\n\nAlternativa por alternativa:\nA) Certa: A lei exige a comissão para conduzir essa modalidade.\nB) Errada: O pregão é conduzido por pregoeiro.\nC) Errada: O leilão tem leiloeiro oficial ou servidor designado.\nD) Errada: A concorrência pode ser conduzida por agente de contratação.\nE) Errada: O concurso usa comissão julgadora especial.",
       "fundamento": "Lei 14.133/2021, arts. 8º e 32\n\nA regra é a condução por agente de contratação, e no pregão o agente é chamado pregoeiro. Em licitações de bens ou serviços especiais, o agente pode ser substituído por comissão de contratação, por opção. No diálogo competitivo, porém, a lei exige que a condução seja feita por comissão de contratação composta por pelo menos três servidores efetivos ou empregados públicos dos quadros permanentes. O leilão cabe a leiloeiro oficial ou servidor designado, e o concurso tem banca própria.",
       "macete": "Diálogo: comissão obrigatória.",
       "erroComum": "Marcar concorrência pela complexidade.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "Em 1.º de abril de 2021, foi promulgada a Lei n.º 14.133/2021"
     },
     "comentario": {
-      "resolucao": "E. Para bens e serviços comuns, o pregão é obrigatório.\n\nAlternativa por alternativa:\nA) Errada: Errada: o concurso continua sendo modalidade.\nB) Errada: Errada: o diálogo competitivo não substituiu o leilão.\nC) Errada: Errada: a tomada de preços foi extinta.\nD) Errada: Errada: a Lei 8.666 não foi revogada de imediato.\nE) Certa: Correta: é o que diz a definição de pregão.",
+      "resolucao": "E. Para bens e serviços comuns, o pregão é obrigatório.\n\nAlternativa por alternativa:\nA) Errada: O concurso continua sendo modalidade.\nB) Errada: O diálogo competitivo não substituiu o leilão.\nC) Errada: A tomada de preços foi extinta.\nD) Errada: A Lei 8.666 não foi revogada de imediato.\nE) Certa: É o que diz a definição de pregão.",
       "fundamento": "Lei 14.133/2021, arts. 6º e 28\n\nO art. 28 lista como modalidades o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo, extinguindo a tomada de preços e o convite. O art. 6º, XLI, define o pregão como modalidade obrigatória para aquisição de bens e serviços comuns, com julgamento por menor preço ou maior desconto. A Lei 8.666/1993 conviveu com a nova por um período de transição e só foi revogada ao fim dele, em 30 de dezembro de 2023, após prorrogação do prazo.  A banca usa o caso para verificar se o candidato sabe quais modalidades sobreviveram.",
       "macete": "Comum: pregão obrigatório.",
       "erroComum": "Achar que a revogação foi automática.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "obrigatória para aquisição de bens e serviços comuns"
     },
     "comentario": {
-      "resolucao": "A. Pregão: obrigatório para bens comuns, por menor preço ou maior desconto.\n\nAlternativa por alternativa:\nA) Certa: Correta: reúne obrigatoriedade e os dois critérios citados.\nB) Errada: Errada: a tomada de preços foi extinta.\nC) Errada: Errada: o registro de preços é procedimento auxiliar, e não modalidade.\nD) Errada: Errada: o diálogo competitivo serve a objetos com inovação.\nE) Errada: Errada: o convite foi extinto. Por isso, não serve.",
+      "resolucao": "A. Pregão: obrigatório para bens comuns, por menor preço ou maior desconto.\n\nAlternativa por alternativa:\nA) Certa: Reúne obrigatoriedade e os dois critérios citados.\nB) Errada: A tomada de preços foi extinta.\nC) Errada: O registro de preços é procedimento auxiliar, e não modalidade.\nD) Errada: O diálogo competitivo serve a objetos com inovação.\nE) Errada: O convite foi extinto. Por isso, não serve.",
       "fundamento": "Lei 14.133/2021, art. 6º, XLI\n\nO pregão é a modalidade obrigatória para aquisição de bens e serviços comuns, aqueles cujos padrões de desempenho e qualidade podem ser objetivamente definidos pelo edital por especificações usuais de mercado. Seu critério de julgamento é o de menor preço ou o de maior desconto. O sistema de registro de preços é procedimento auxiliar que pode ser usado com pregão ou concorrência, e não modalidade. Convite e tomada de preços não existem na nova lei.",
       "macete": "Pregão: menor preço ou desconto.",
       "erroComum": "Confundir SRP com modalidade.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "podendo seu critério de julgamento ser o menor preço"
     },
     "comentario": {
-      "resolucao": "D. Apenas o pregão é obrigatório para bens comuns com esses critérios.\n\nAlternativa por alternativa:\nA) Errada: Errada: o diálogo competitivo não é para objetos comuns.\nB) Errada: Errada: a concorrência serve a bens e serviços especiais.\nC) Errada: Errada: o concurso escolhe trabalhos técnicos ou artísticos.\nD) Certa: Correta: é a modalidade do enunciado.\nE) Errada: Errada: o leilão aliena bens. Por isso, não serve.",
+      "resolucao": "D. Apenas o pregão é obrigatório para bens comuns com esses critérios.\n\nAlternativa por alternativa:\nA) Errada: O diálogo competitivo não é para objetos comuns.\nB) Errada: A concorrência serve a bens e serviços especiais.\nC) Errada: O concurso escolhe trabalhos técnicos ou artísticos.\nD) Certa: É a modalidade do enunciado.\nE) Errada: O leilão aliena bens. Por isso, não serve.",
       "fundamento": "Lei 14.133/2021, art. 6º, XLI\n\nA lei distingue as modalidades pela natureza do objeto. O pregão é obrigatório para bens e serviços comuns, com critério de menor preço ou maior desconto. A concorrência destina-se a bens e serviços especiais e a obras e serviços de engenharia. O concurso seleciona trabalhos técnicos, científicos ou artísticos, mediante prêmio ou remuneração, e o leilão aliena bens pelo maior lance. O diálogo competitivo lida com soluções ainda não definidas.  O enunciado combina a obrigatoriedade com os dois critérios, pista decisiva.",
       "macete": "Objeto comum: pregão.",
       "erroComum": "Escolher concorrência por hábito.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "considera-se modalidade de licitação"
     },
     "comentario": {
-      "resolucao": "D. I, III e IV são modalidades; o credenciamento é auxiliar.\n\nAlternativa por alternativa:\nA) Errada: Errada: o II não é modalidade. Por isso, não serve.\nB) Errada: Errada: falta o diálogo competitivo.\nC) Errada: Errada: o II não é modalidade. Por isso, não serve.\nD) Certa: Correta: os três constam do art. 28.\nE) Errada: Errada: o II é procedimento auxiliar.",
+      "resolucao": "D. I, III e IV são modalidades; o credenciamento é auxiliar.\n\nAlternativa por alternativa:\nA) Errada: O II não é modalidade. Por isso, não serve.\nB) Errada: Falta o diálogo competitivo.\nC) Errada: O II não é modalidade. Por isso, não serve.\nD) Certa: Os três constam do art. 28.\nE) Errada: O II é procedimento auxiliar.",
       "fundamento": "Lei 14.133/2021, arts. 28 e 78\n\nAs modalidades são pregão, concorrência, concurso, leilão e diálogo competitivo, conforme o art. 28. A lei veda criar outras ou combinar as existentes. O credenciamento aparece no art. 78 como procedimento auxiliar das licitações e contratações, ao lado da pré-qualificação, do procedimento de manifestação de interesse, do sistema de registro de preços e do registro cadastral. Também é hipótese de inexigibilidade no art. 74.  Saber separar modalidades de procedimentos auxiliares resolve a maior parte desses itens.",
       "macete": "Credenciamento é auxiliar.",
       "erroComum": "Confundir auxiliar com modalidade.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "julgue os itens que se seguem"
     },
     "comentario": {
-      "resolucao": "B. I e II: diálogo competitivo é modalidade e a pré-qualificação é prévia.\n\nAlternativa por alternativa:\nA) Errada: Errada: o II também está certo. Por isso, não serve.\nB) Certa: Correta: os dois reproduzem definições legais.\nC) Errada: Errada: III e IV trocam as funções das modalidades.\nD) Errada: Errada: III e IV são falsos. Por isso, não serve.\nE) Errada: Errada: III e IV não procedem. Por isso, não serve.",
+      "resolucao": "B. I e II: diálogo competitivo é modalidade e a pré-qualificação é prévia.\n\nAlternativa por alternativa:\nA) Errada: O II também está certo. Por isso, não serve.\nB) Certa: Os dois reproduzem definições legais.\nC) Errada: III e IV trocam as funções das modalidades.\nD) Errada: III e IV são falsos. Por isso, não serve.\nE) Errada: III e IV não procedem. Por isso, não serve.",
       "fundamento": "Lei 14.133/2021, arts. 6º e 28\n\nO diálogo competitivo é a modalidade para obras, serviços e compras em que há diálogos com licitantes pré-selecionados. A pré-qualificação é procedimento auxiliar, seletivo e prévio à licitação, convocado por edital, destinado à análise das condições de habilitação dos interessados ou do objeto. Os itens III e IV invertem as funções: o obrigatório para bens comuns é o pregão, e o que aliena bens imóveis ou móveis inservíveis é o leilão.",
       "macete": "Pregão compra; leilão aliena.",
       "erroComum": "Aceitar a troca de nomes.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "referentes ao diálogo competitivo"
     },
     "comentario": {
-      "resolucao": "A. I e II: há restrição ao objeto inovador e admissão de todos os que cumpram os requisitos.\n\nAlternativa por alternativa:\nA) Certa: Correta: os dois refletem as regras do art. 32.\nB) Errada: Errada: o IV é falso. Por isso, não serve.\nC) Errada: Errada: o III contraria o sigilo das soluções.\nD) Errada: Errada: III e IV não procedem. Por isso, não serve.\nE) Errada: Errada: III e IV são falsos. Por isso, não serve.",
+      "resolucao": "A. I e II: há restrição ao objeto inovador e admissão de todos os que cumpram os requisitos.\n\nAlternativa por alternativa:\nA) Certa: Os dois refletem as regras do art. 32.\nB) Errada: O IV é falso. Por isso, não serve.\nC) Errada: O III contraria o sigilo das soluções.\nD) Errada: III e IV não procedem. Por isso, não serve.\nE) Errada: III e IV são falsos. Por isso, não serve.",
       "fundamento": "Lei 14.133/2021, art. 32\n\nA modalidade é restrita às contratações que envolvam as condições legais, entre elas a inovação tecnológica ou técnica. O edital fixa os critérios de pré-seleção, sendo admitidos todos os que preencham os requisitos objetivos. A Administração não pode revelar a outros licitantes as soluções propostas sem consentimento, o que torna falso o III. Os critérios de julgamento entram no edital da fase competitiva, após o diálogo, voltados à proposta mais vantajosa, e não à mais inovadora.",
       "macete": "Soluções alheias ficam sob sigilo.",
       "erroComum": "Aceitar que a proposta mais inovadora vence.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "opta pela licitação na modalidade diálogo competitivo"
     },
     "comentario": {
-      "resolucao": "B. Estão certos I e II: há critérios no edital e admite-se todos os aptos.\n\nAlternativa por alternativa:\nA) Errada: Errada: há dois itens certos, e não um.\nB) Certa: Correta: I e II conferem com o art. 32.\nC) Errada: Errada: III, IV e V contrariam a lei.\nD) Errada: Errada: apenas dois itens conferem.\nE) Errada: Errada: três itens estão errados. Por isso, não serve.",
+      "resolucao": "B. Estão certos I e II: há critérios no edital e admite-se todos os aptos.\n\nAlternativa por alternativa:\nA) Errada: Há dois itens certos, e não um.\nB) Certa: I e II conferem com o art. 32.\nC) Errada: III, IV e V contrariam a lei.\nD) Errada: Apenas dois itens conferem.\nE) Errada: Três itens estão errados. Por isso, não serve.",
       "fundamento": "Lei 14.133/2021, art. 32, § 1º\n\nO edital apresenta as necessidades e exigências, com prazo mínimo para manifestação de interesse e critérios de pré-seleção, sendo admitidos todos os que preencham os requisitos, sem limite numérico. O diálogo não tem prazo de sessenta dias úteis; esse é o prazo mínimo para apresentar propostas na fase competitiva. A Administração pode pedir esclarecimentos e ajustes, e a fase competitiva é restrita aos pré-selecionados, e não aberta a qualquer interessado.  O edital da fase competitiva traz a solução escolhida e os critérios objetivos de julgamento.",
       "macete": "Fase competitiva só com pré-selecionados.",
       "erroComum": "Confundir o prazo de propostas com o de diálogo.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "Julgue os seguintes itens, com fundamento"
     },
     "comentario": {
-      "resolucao": "B. I e IV: o leilão admite servidor e a cooperativa participa em regime de cooperação.\n\nAlternativa por alternativa:\nA) Errada: Errada: o II é falso. Por isso, não serve.\nB) Certa: Correta: os dois itens conferem com a lei.\nC) Errada: Errada: II e III são falsos. Por isso, não serve.\nD) Errada: Errada: o III é falso. Por isso, não serve.\nE) Errada: Errada: nem todos estão certos. Por isso, não serve.",
+      "resolucao": "B. I e IV: o leilão admite servidor e a cooperativa participa em regime de cooperação.\n\nAlternativa por alternativa:\nA) Errada: O II é falso. Por isso, não serve.\nB) Certa: Os dois itens conferem com a lei.\nC) Errada: II e III são falsos. Por isso, não serve.\nD) Errada: O III é falso. Por isso, não serve.\nE) Errada: Nem todos estão certos. Por isso, não serve.",
       "fundamento": "Lei 14.133/2021, arts. 16, 20 e 31\n\nO leilão pode ser cometido a leiloeiro oficial ou a servidor designado pela autoridade competente. Não exige registro cadastral prévio nem tem fase de habilitação, o que torna falso o II. Os itens de consumo devem ter qualidade comum, vedada a aquisição de artigos de luxo, derrubando o III. A participação de cooperativas é admitida quando houver atuação em regime cooperado, com repartição de receitas e despesas entre os cooperados, além de outras condições.",
       "macete": "Luxo vedado; leilão sem cadastro.",
       "erroComum": "Aceitar justificativa para artigo de luxo.",
@@ -423,7 +423,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "prevê expressamente como modalidade de licitação"
     },
     "comentario": {
-      "resolucao": "D. Diálogo, pregão e concurso estão no art. 28; convite não.\n\nAlternativa por alternativa:\nA) Errada: Errada: falta o concurso. Por isso, não serve.\nB) Errada: Errada: o convite foi extinto. Por isso, não serve.\nC) Errada: Errada: o III é falso. Por isso, não serve.\nD) Certa: Correta: três das quatro são modalidades atuais.",
+      "resolucao": "D. Diálogo, pregão e concurso estão no art. 28; convite não.\n\nAlternativa por alternativa:\nA) Errada: Falta o concurso. Por isso, não serve.\nB) Errada: O convite foi extinto. Por isso, não serve.\nC) Errada: O III é falso. Por isso, não serve.\nD) Certa: Três das quatro são modalidades atuais.",
       "fundamento": "Lei 14.133/2021, art. 28\n\nO art. 28 prevê como modalidades o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo. O convite e a tomada de preços, existentes na Lei 8.666/1993, não foram mantidos. O § 2º do art. 28 veda a criação de novas modalidades ou a combinação das previstas. Vale lembrar também que o RDC deixou de existir, pois sua lei foi revogada junto com a antiga norma geral de licitações ao fim da transição.  Memorize o rol completo, pois a banca costuma inserir nele convite, tomada de preços ou credenciamento para testar a atualização do candidato quanto à lei nova.",
       "macete": "Convite e tomada de preços saíram.",
       "erroComum": "Lembrar do regime antigo.",
@@ -462,7 +462,7 @@ const QUESTOES_PCPE_LOTE451 = [
       "palavraCritica": "o diálogo competitivo é aplicável à contratação de"
     },
     "comentario": {
-      "resolucao": "A. O diálogo competitivo serve a obras, serviços e compras.\n\nAlternativa por alternativa:\nA) Certa: Correta: são os três objetos da definição legal.\nB) Errada: Errada: não se limita à tecnologia da informação.\nC) Errada: Errada: não se limita a obras. Por isso, não serve.\nD) Errada: Errada: omite as compras. Por isso, não serve.\nE) Errada: Errada: não se limita a mão de obra exclusiva.",
+      "resolucao": "A. O diálogo competitivo serve a obras, serviços e compras.\n\nAlternativa por alternativa:\nA) Certa: São os três objetos da definição legal.\nB) Errada: Não se limita à tecnologia da informação.\nC) Errada: Não se limita a obras. Por isso, não serve.\nD) Errada: Omite as compras. Por isso, não serve.\nE) Errada: Não se limita a mão de obra exclusiva.",
       "fundamento": "Lei 14.133/2021, art. 6º, XLII\n\nA lei define o diálogo competitivo como modalidade de licitação para contratação de obras, serviços e compras em que a Administração realiza diálogos com licitantes previamente selecionados mediante critérios objetivos, com o intuito de desenvolver uma ou mais alternativas capazes de atender às suas necessidades, devendo os licitantes apresentar proposta final após o encerramento dos diálogos. Não há restrição a um tipo específico de objeto.  A lista legal de objetos é curta e costuma ser cobrada de forma parcial nas alternativas.",
       "macete": "Obras, serviços e compras.",
       "erroComum": "Restringir a tecnologia.",

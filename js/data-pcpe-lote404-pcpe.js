@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE404 = [
       "palavraCritica": "O termo “ávidas”"
     },
     "comentario": {
-      "resolucao": "C. Ávidas significa desejosas, ansiosas por algo.\n\nAlternativa por alternativa:\nA) Errada: Errada: menosprezadas significa desprezadas, sem relação com o desejo.\nB) Errada: Errada: avarentas é quem retém o que tem, e não quem busca.\nC) Certa: Correta: desejosas traduz a avidez sem mudar o sentido.\nD) Errada: Errada: mesquinhas indica pequenez de espírito, outra ideia.\nE) Errada: Errada: fadadas significa destinadas, e não interessadas.",
+      "resolucao": "C. Ávidas significa desejosas, ansiosas por algo.\n\nAlternativa por alternativa:\nA) Errada: Menosprezadas significa desprezadas, sem relação com o desejo.\nB) Errada: Avarentas é quem retém o que tem, e não quem busca.\nC) Certa: Desejosas traduz a avidez sem mudar o sentido.\nD) Errada: Mesquinhas indica pequenez de espírito, outra ideia.\nE) Errada: Fadadas significa destinadas, e não interessadas.",
       "fundamento": "Sinonímia contextual\n\nÁvido é quem deseja intensamente, quem tem avidez. O vocábulo pode sugerir ganância, mas não se confunde com avareza, que é apego ao que já se possui, nem com mesquinhez. Ao trocar uma palavra em texto argumentativo, o candidato precisa preservar o sentido e a regência: desejosas também pede complemento com a preposição de, o que mantém a estrutura da frase original sem ajuste. Fadadas introduziria a ideia de destino, ausente no texto, e menosprezadas inverteria a posição de quem pratica a ação. Vale testar cada opção dentro do próprio período.",
       "macete": "Ávido = desejoso.",
       "erroComum": "Confundir ávido com avaro.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE404 = [
       "palavraCritica": "reescrito como"
     },
     "comentario": {
-      "resolucao": "B. A versão com devido à grande influência preserva a relação de consequência e a correção.\n\nAlternativa por alternativa:\nA) Errada: Errada: influência pede em ou sobre, e sob muda o sentido.\nB) Certa: Correta: Assim e devido à mantêm a relação de conclusão do original.\nC) Errada: Errada: o período fica sem oração principal e inverte a causa.\nD) Errada: Errada: todavia cria oposição que não existe no trecho.\nE) Errada: Errada: porém isolado sem vírgulas e sob tornam a frase incorreta.",
+      "resolucao": "B. A versão com devido à grande influência preserva a relação de consequência e a correção.\n\nAlternativa por alternativa:\nA) Errada: Influência pede em ou sobre, e sob muda o sentido.\nB) Certa: Assim e devido à mantêm a relação de conclusão do original.\nC) Errada: O período fica sem oração principal e inverte a causa.\nD) Errada: Todavia cria oposição que não existe no trecho.\nE) Errada: Porém isolado sem vírgulas e sob tornam a frase incorreta.",
       "fundamento": "Conectores conclusivos e regência\n\nO período original começa com Dessa forma, que apresenta uma decorrência: por causa de Huet e da língua de sinais francesa, a Libras ganhou espaço. A alternativa correta usa Assim e a locução devido à, que conservam essa lógica. Influência rege em ou sobre; sob quer dizer por baixo e é erro frequente. Contudo, todavia e porém contrapõem ideias, mudando o raciocínio. E, na opção com que logo após o sujeito, falta verbo principal, o que deixa o período truncado. A ordem dos termos pode mudar; a relação lógica, não.",
       "macete": "Dessa forma = assim, por consequência.",
       "erroComum": "Aceitar sob no lugar de sobre.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE404 = [
       "palavraCritica": "devendo ser implementadas iniciativas"
     },
     "comentario": {
-      "resolucao": "D. Ao mesmo tempo em que é necessário promover iniciativas preserva sentido e correção.\n\nAlternativa por alternativa:\nA) Errada: Errada: implementarem não pode flexionar sem sujeito expresso.\nB) Errada: Errada: reforçar a ciência muda o alvo, que é o ensino científico.\nC) Errada: Errada: cujo não admite artigo depois dele.\nD) Certa: Correta: a versão mantém adição, dever e finalidade com regência correta.\nE) Errada: Errada: que o objetivo exige cujo para indicar posse.",
+      "resolucao": "D. Ao mesmo tempo em que é necessário promover iniciativas preserva sentido e correção.\n\nAlternativa por alternativa:\nA) Errada: Implementarem não pode flexionar sem sujeito expresso.\nB) Errada: Reforçar a ciência muda o alvo, que é o ensino científico.\nC) Errada: Cujo não admite artigo depois dele.\nD) Certa: A versão mantém adição, dever e finalidade com regência correta.\nE) Errada: Que o objetivo exige cujo para indicar posse.",
       "fundamento": "Regência, relativos e verbos\n\nO trecho em gerúndio acrescenta um dever à necessidade de sensibilizar a sociedade. A expressão ao mesmo tempo em que mantém a simultaneidade, visar a rege a preposição que aparece em visem ao fortalecimento, e as demais informações permanecem. Locução verbal não flexiona o infinitivo sem necessidade; cujo nunca vem seguido de artigo; e a ideia de posse entre ações e objetivo pede cujo objetivo, não que o objetivo. Trocar ensino científico por ciência altera o conteúdo, ainda que a frase esteja correta.",
       "macete": "Visar a + substantivo; cujo sem artigo.",
       "erroComum": "Flexionar o infinitivo em toda locução.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE404 = [
       "palavraCritica": "primeiro período do segundo parágrafo do texto CB1A1"
     },
     "comentario": {
-      "resolucao": "E. Há diversos motivos por que... preserva o sentido e está correta.\n\nAlternativa por alternativa:\nA) Errada: Errada: falta a preposição em antes de que, pois se embasa em algo.\nB) Errada: Errada: igual não substitui como em construção de comparação formal.\nC) Errada: Errada: proferir é transitivo direto, sem a preposição a.\nD) Errada: Errada: tem impessoal é coloquial e há crase indevida antes de afirmações.\nE) Certa: Correta: por que equivale a pelos quais, com o verbo no indicativo.",
+      "resolucao": "E. Há diversos motivos por que... preserva o sentido e está correta.\n\nAlternativa por alternativa:\nA) Errada: Falta a preposição em antes de que, pois se embasa em algo.\nB) Errada: Igual não substitui como em construção de comparação formal.\nC) Errada: Proferir é transitivo direto, sem a preposição a.\nD) Errada: Tem impessoal é coloquial e há crase indevida antes de afirmações.\nE) Certa: Por que equivale a pelos quais, com o verbo no indicativo.",
       "fundamento": "Por que e regência verbal\n\nPor que, separado, é a preposição por mais o pronome relativo que, equivalente a pelos quais: os motivos pelos quais os falantes proferem. Embasar-se pede em, o que exigiria motivos em que; proferir não pede a; e o uso de ter no lugar de haver é da linguagem informal. Em à afirmações há crase antes de plural sem artigo, o que é erro. A forma igual no lugar de como também é informal. Restam, portanto, apenas os ajustes de vocabulário e sintaxe da última alternativa, que preservam as ideias originais.",
       "macete": "Motivos por que = pelos quais.",
       "erroComum": "Escrever porque junto no lugar do relativo.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE404 = [
       "palavraCritica": "trecho extraído do texto 1A1"
     },
     "comentario": {
-      "resolucao": "C. A coragem, a determinação e a resignação é que fazem do Brasil o Brasil mantém o sentido.\n\nAlternativa por alternativa:\nA) Errada: Errada: a pontuação e a regência da reescrita quebram o sentido do trecho.\nB) Errada: Errada: cujo não admite artigo depois dele.\nC) Certa: Correta: a expressão é que apenas enfatiza o sujeito composto.\nD) Errada: Errada: fazer impessoal fica no singular e há troca de construção.\nE) Errada: Errada: a falta de vírgula após a oração adverbial antecipada compromete a frase.",
+      "resolucao": "C. A coragem, a determinação e a resignação é que fazem do Brasil o Brasil mantém o sentido.\n\nAlternativa por alternativa:\nA) Errada: A pontuação e a regência da reescrita quebram o sentido do trecho.\nB) Errada: Cujo não admite artigo depois dele.\nC) Certa: A expressão é que apenas enfatiza o sujeito composto.\nD) Errada: Fazer impessoal fica no singular e há troca de construção.\nE) Errada: A falta de vírgula após a oração adverbial antecipada compromete a frase.",
       "fundamento": "Partícula de realce é que\n\nNa alternativa correta, o predicativo e o sujeito trocam de posição e a locução é que serve apenas de realce, sem alterar a informação. O verbo fazem concorda com o sujeito composto. Cujo o nome é erro porque o relativo dispensa artigo. Fazer, indicando tempo decorrido, é impessoal: faz quinhentos anos, e não fazem. Quando uma oração temporal vem intercalada ou antecipada, a pontuação deve isolá-la. Por isso, a única versão correta e fiel é a que usa a expressão de realce com o sujeito composto.",
       "macete": "É que só destaca.",
       "erroComum": "Flexionar fazer de tempo.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE404 = [
       "palavraCritica": "“Tais emissões decorrem de múltiplas fontes"
     },
     "comentario": {
-      "resolucao": "D. Entre as quais se destacam mantém concordância e sentido.\n\nAlternativa por alternativa:\nA) Errada: Errada: dos quais não concorda com fontes e o verbo fica no singular.\nB) Errada: Errada: que destaca-se tem próclise obrigatória e sujeito plural.\nC) Errada: Errada: advêm no plural leva acento circunflexo.\nD) Certa: Correta: relativo feminino plural e verbo no plural, com sujeito composto.\nE) Errada: Errada: têm no plural leva acento circunflexo.",
+      "resolucao": "D. Entre as quais se destacam mantém concordância e sentido.\n\nAlternativa por alternativa:\nA) Errada: Dos quais não concorda com fontes e o verbo fica no singular.\nB) Errada: Que destaca-se tem próclise obrigatória e sujeito plural.\nC) Errada: Advêm no plural leva acento circunflexo.\nD) Certa: Relativo feminino plural e verbo no plural, com sujeito composto.\nE) Errada: Têm no plural leva acento circunflexo.",
       "fundamento": "Concordância verbal e nominal\n\nFontes é feminino plural, de modo que o relativo é as quais. O sujeito de se destacam é composto por três núcleos (queima, desmatamento e adoção), e por isso o verbo vai ao plural. Advir e ter, na terceira pessoa do plural do presente, recebem acento circunflexo: advêm, têm. Depois de que, o pronome se deve vir antes do verbo. A alternativa correta apenas reorganiza o período, mantendo a ideia de que há várias fontes e que três se destacam.",
       "macete": "Sujeito composto depois do verbo: plural.",
       "erroComum": "Esquecer o acento de têm e advêm.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE404 = [
       "palavraCritica": "a forma verbal “ultrapassando”"
     },
     "comentario": {
-      "resolucao": "B. Ultrapassando pode virar quando ultrapassa sem prejuízo.\n\nAlternativa por alternativa:\nA) Errada: Errada: como vem ultrapassando cria ideia de continuidade inadequada.\nB) Certa: Correta: quando ultrapassa mantém a condição temporal da poluição.\nC) Errada: Errada: a despeito de indica concessão, o que inverte a relação.\nD) Errada: Errada: sem ultrapassar nega o conteúdo do trecho.\nE) Errada: Errada: se ultrapassasse exige correlação com outro tempo verbal.",
+      "resolucao": "B. Ultrapassando pode virar quando ultrapassa sem prejuízo.\n\nAlternativa por alternativa:\nA) Errada: Como vem ultrapassando cria ideia de continuidade inadequada.\nB) Certa: Quando ultrapassa mantém a condição temporal da poluição.\nC) Errada: A despeito de indica concessão, o que inverte a relação.\nD) Errada: Sem ultrapassar nega o conteúdo do trecho.\nE) Errada: Se ultrapassasse exige correlação com outro tempo verbal.",
       "fundamento": "Valores do gerúndio\n\nNo período, a poluição causa alterações adversas ao ultrapassar os limites do desprezível: o gerúndio indica a circunstância em que o efeito ocorre. Quando ultrapassa expressa a mesma relação, no presente, em harmonia com causa. A concessiva a despeito de diria que causa o dano mesmo ultrapassando, e a condicional no imperfeito do subjuntivo pediria causaria na oração principal. Sem ultrapassar afirma o contrário. Por isso só a temporal preserva coerência e correção gramatical.",
       "macete": "Gerúndio de circunstância: quando + indicativo.",
       "erroComum": "Usar subjuntivo sem ajustar o outro verbo.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE404 = [
       "palavraCritica": "A respeito de aspectos linguísticos do trecho"
     },
     "comentario": {
-      "resolucao": "B. O pronome me pode ser suprimido sem erro.\n\nAlternativa por alternativa:\nA) Errada: Errada: os indivíduos é complemento de entre, e o sujeito é o que.\nB) Certa: Correta: sem o pronome a frase continua gramatical, só muda a referência.\nC) Errada: Errada: o elíptico em no de Amaro é gibão, e não pai.\nD) Errada: Errada: a crase decorre da regência de comparadas e do artigo feminino.\nE) Errada: Errada: o pronome retoma o pai, a quem o poder pertence.",
+      "resolucao": "B. O pronome me pode ser suprimido sem erro.\n\nAlternativa por alternativa:\nA) Errada: Os indivíduos é complemento de entre, e o sujeito é o que.\nB) Certa: Sem o pronome a frase continua gramatical, só muda a referência.\nC) Errada: O elíptico em no de Amaro é gibão, e não pai.\nD) Errada: A crase decorre da regência de comparadas e do artigo feminino.\nE) Errada: O pronome retoma o pai, a quem o poder pertence.",
       "fundamento": "Elipse, crase e pronomes\n\nA questão pede apenas correção gramatical: pareciam luxuosas é construção completa, pois o pronome me é um dativo que indica quem julga. Em que se sentavam, o sujeito é o pronome relativo. A crase em comparadas à chita vem da preposição pedida por comparadas com o artigo a de chita, e não do nome da pessoa. Em no de Amaro, subentende-se gibão. Em o abandonasse, o pronome o retoma o pai citado, e não o substantivo poder. Cada opção errada atribui a um elemento um papel que ele não tem.",
       "macete": "Dativo de opinião pode sair.",
       "erroComum": "Justificar crase pelo nome próprio feminino.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE404 = [
       "palavraCritica": "suprimido o segmento"
     },
     "comentario": {
-      "resolucao": "E. Fim do período chuvoso é aposto e pode ser retirado com ajuste de pontuação.\n\nAlternativa por alternativa:\nA) Errada: Errada: sem o objeto, reconhecem ficaria sem complemento.\nB) Errada: Errada: se tem verificado é o verbo da oração e não pode faltar.\nC) Errada: Errada: a fonte térmica é informação necessária ao dado apresentado.\nD) Errada: Errada: a comparação com 2001 é essencial para a coerência.\nE) Certa: Correta: o aposto apenas explica o mês de abril e é acessório.",
+      "resolucao": "E. Fim do período chuvoso é aposto e pode ser retirado com ajuste de pontuação.\n\nAlternativa por alternativa:\nA) Errada: Sem o objeto, reconhecem ficaria sem complemento.\nB) Errada: Se tem verificado é o verbo da oração e não pode faltar.\nC) Errada: A fonte térmica é informação necessária ao dado apresentado.\nD) Errada: A comparação com 2001 é essencial para a coerência.\nE) Certa: O aposto apenas explica o mês de abril e é acessório.",
       "fundamento": "Termos acessórios\n\nFim do período chuvoso explica em abril daquele ano; é um aposto, termo acessório cuja retirada não fere a gramática nem a lógica do período, desde que se cuide das vírgulas. Os demais segmentos trazem o complemento do verbo, o próprio verbo, o predomínio da fonte térmica, que sustenta o contraste com a transição energética, e a comparação histórica que dá sentido ao percentual de 35%. Ao avaliar supressões, verifique primeiro a função sintática e depois o papel da informação no raciocínio.",
       "macete": "Aposto: pode sair.",
       "erroComum": "Confundir o que é interessante com o que é dispensável.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE404 = [
       "palavraCritica": "Estariam mantidas a correção e a coerência"
     },
     "comentario": {
-      "resolucao": "A. Exponenciais pode dar lugar a da maior importância.\n\nAlternativa por alternativa:\nA) Certa: Correta: a expressão qualifica os avanços sem ferir a gramática.\nB) Errada: Errada: veem não concorda com o sujeito singular e não faz sentido.\nC) Errada: Errada: onde não retoma ideia e há erro de concordância lógica.\nD) Errada: Errada: a grafia é suscitar, e não sucitar.\nE) Errada: Errada: não há crase antes de nome masculino plural.",
+      "resolucao": "A. Exponenciais pode dar lugar a da maior importância.\n\nAlternativa por alternativa:\nA) Certa: A expressão qualifica os avanços sem ferir a gramática.\nB) Errada: Veem não concorda com o sujeito singular e não faz sentido.\nC) Errada: Onde não retoma ideia e há erro de concordância lógica.\nD) Errada: A grafia é suscitar, e não sucitar.\nE) Errada: Não há crase antes de nome masculino plural.",
       "fundamento": "Ortografia, crase e concordância\n\nDa maior importância é locução adjetiva que pode qualificar avanços tecnológicos; o sentido é diferente, mas o texto continua coerente, que é o que o item pede. Veem é plural de ver e não serve ao sujeito a revolução industrial. Onde só retoma lugar. Suscitar se escreve com sc. E não existe crase antes de pequenos e médios empresários, masculino plural sem artigo feminino. Por eliminação, somente a primeira substituição preserva correção e coerência.",
       "macete": "Coerência não exige mesmo sentido.",
       "erroComum": "Recusar a opção por mudar a nuance.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE404 = [
       "palavraCritica": "a função desse artigo está incorretamente identificada"
     },
     "comentario": {
-      "resolucao": "A. Na primeira frase, um pesquisador tem sentido genérico, e não individualizador.\n\nAlternativa por alternativa:\nA) Gabarito (afirmação errada): Correta: é a opção errada, pois um pesquisador vale para qualquer um.\nB) Afirmação correta: Errada: umas seis semanas indica mesmo aproximação.\nC) Afirmação correta: Errada: um Portinari nomeia uma obra do pintor por metonímia.\nD) Afirmação correta: Errada: umas justificativas traz desdém, como o contexto mostra.\nE) Afirmação correta: Errada: uma delicadeza intensifica a qualidade mencionada.",
+      "resolucao": "A. Na primeira frase, um pesquisador tem sentido genérico, e não individualizador.\n\nAlternativa por alternativa:\nA) Gabarito (afirmação errada): É a opção errada, pois um pesquisador vale para qualquer um.\nB) Afirmação correta: Umas seis semanas indica mesmo aproximação.\nC) Afirmação correta: Um Portinari nomeia uma obra do pintor por metonímia.\nD) Afirmação correta: Umas justificativas traz desdém, como o contexto mostra.\nE) Afirmação correta: Uma delicadeza intensifica a qualidade mencionada.",
       "fundamento": "Artigo indefinido\n\nO artigo indefinido pode particularizar, generalizar, aproximar quantidade, intensificar ou depreciar. Em um pesquisador responsável, seja ele de que área for, a continuação mostra que se fala de qualquer pesquisador, com valor genérico; não há intenção de esconder a identidade de alguém. Por isso a primeira identificação é a incorreta. As demais correspondem ao uso: aproximação em seis semanas, metonímia em um Portinari, depreciação nas justificativas e intensidade na delicadeza.",
       "macete": "Seja ele qual for: sentido genérico.",
       "erroComum": "Ler o indefinido como segredo sobre alguém.",

@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "julgue os itens a seguir"
     },
     "comentario": {
-      "resolucao": "E. São certos II e III: sustar cabe ao Congresso e decretos de crise não são regulamentos.\n\nAlternativa por alternativa:\nA) Errada: Errada: há dois itens certos. Por isso, não serve.\nB) Errada: Errada: o item I é falso, pois urgência autoriza medida provisória, não regulamento.\nC) Errada: Errada: o item II também está certo.\nD) Errada: Errada: o item I não se sustenta. Por isso, não serve.\nE) Certa: Correta: apenas II e III descrevem o regime constitucional.",
+      "resolucao": "E. São certos II e III: sustar cabe ao Congresso e decretos de crise não são regulamentos.\n\nAlternativa por alternativa:\nA) Errada: Há dois itens certos. Por isso, não serve.\nB) Errada: O item I é falso, pois urgência autoriza medida provisória, não regulamento.\nC) Errada: O item II também está certo.\nD) Errada: O item I não se sustenta. Por isso, não serve.\nE) Certa: Apenas II e III descrevem o regime constitucional.",
       "fundamento": "Limites do regulamento\n\nRelevância e urgência são pressupostos das medidas provisórias do art. 62, e não de regulamento sobre tema sem lei; o decreto autônomo do art. 84, VI, tem só as hipóteses ali previstas, o que derruba o item I. O item II repete o art. 49, V, que dá ao Congresso competência exclusiva para sustar atos normativos que exorbitem. Os decretos de intervenção, estado de defesa e estado de sítio são atos de natureza política, previstos no próprio texto constitucional, e não regulamentam lei para sua execução, o que confirma o item III.",
       "macete": "Urgência é de MP; exorbitância é sustada pelo Congresso.",
       "erroComum": "Confundir decreto com conteúdo regulamentar e decreto político.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "prerrogativas outorgadas aos agentes públicos"
     },
     "comentario": {
-      "resolucao": "E. Regulamentar é editar atos gerais para complementar leis e torná-las aplicáveis.\n\nAlternativa por alternativa:\nA) Errada: Errada: a lei pode condicionar certos atos ao pagamento de multa, como no licenciamento.\nB) Errada: Errada: a polícia é limitada pelos direitos individuais.\nC) Errada: Errada: vinculado é dever sem margem de escolha, não faculdade.\nD) Errada: Errada: poder jurídico não integra essa classificação.\nE) Certa: Correta: é a definição clássica do poder regulamentar.",
+      "resolucao": "E. Regulamentar é editar atos gerais para complementar leis e torná-las aplicáveis.\n\nAlternativa por alternativa:\nA) Errada: A lei pode condicionar certos atos ao pagamento de multa, como no licenciamento.\nB) Errada: A polícia é limitada pelos direitos individuais.\nC) Errada: Vinculado é dever sem margem de escolha, não faculdade.\nD) Errada: Poder jurídico não integra essa classificação.\nE) Certa: É a definição clássica do poder regulamentar.",
       "fundamento": "Poderes administrativos clássicos\n\nA doutrina aponta os poderes vinculado, discricionário, hierárquico, disciplinar, regulamentar e de polícia, todos de exercício obrigatório quando presentes seus pressupostos. O regulamentar permite editar atos gerais para detalhar a lei e viabilizar sua aplicação, sem inovar. No vinculado não há escolha, de modo que não se fala em faculdade. A polícia restringe direitos, mas respeita os direitos fundamentais e a proporcionalidade. Sobre a multa, o STJ tem súmula admitindo que o licenciamento do veículo fique condicionado ao pagamento das multas regularmente notificadas.",
       "macete": "Regulamentar completa a lei para executá-la.",
       "erroComum": "Marcar o vinculado como faculdade.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "prover matéria reservada a lei"
     },
     "comentario": {
-      "resolucao": "D. Quando o ato trata de matéria reservada à lei por autorização dela, chama-se delegado.\n\nAlternativa por alternativa:\nA) Errada: Errada: subordinado ou de execução apenas detalha a lei.\nB) Errada: Errada: o autônomo tem fundamento direto na Constituição.\nC) Errada: Errada: o executivo serve à fiel execução da lei.\nD) Certa: Correta: o delegado recebe da lei a matéria a disciplinar.\nE) Errada: Errada: independente é outra forma de designar o autônomo.",
+      "resolucao": "D. Quando o ato trata de matéria reservada à lei por autorização dela, chama-se delegado.\n\nAlternativa por alternativa:\nA) Errada: Subordinado ou de execução apenas detalha a lei.\nB) Errada: O autônomo tem fundamento direto na Constituição.\nC) Errada: O executivo serve à fiel execução da lei.\nD) Certa: O delegado recebe da lei a matéria a disciplinar.\nE) Errada: Independente é outra forma de designar o autônomo.",
       "fundamento": "Classificação dos regulamentos\n\nOs regulamentos costumam ser divididos em executivos, que detalham a lei para aplicá-la; autônomos ou independentes, que se apoiam diretamente na Constituição; e delegados ou autorizados, em que a própria lei transfere ao Executivo a disciplina de certa matéria, em regra técnica. O enunciado fala em atendimento a norma legal para prover matéria reservada a lei, o que indica a transferência feita pelo legislador. A doutrina brasileira vê a delegação pura com restrições, admitindo a técnica quando a lei fixa parâmetros.",
       "macete": "Lei transfere matéria: regulamento delegado.",
       "erroComum": "Confundir delegado com autônomo, que dispensa lei.",
@@ -150,7 +150,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "A respeito do poder regulamentar da administração pública"
     },
     "comentario": {
-      "resolucao": "B. O Congresso pode sustar o ato exorbitante por decreto legislativo, sem afastar o Judiciário.\n\nAlternativa por alternativa:\nA) Errada: Errada: o regulamentar é espécie do poder normativo.\nB) Certa: Correta: controle político e judicial convivem.\nC) Errada: Errada: o poder gera também outros atos normativos.\nD) Errada: Errada: não há unanimidade, pois se discute o decreto autônomo.",
+      "resolucao": "B. O Congresso pode sustar o ato exorbitante por decreto legislativo, sem afastar o Judiciário.\n\nAlternativa por alternativa:\nA) Errada: O regulamentar é espécie do poder normativo.\nB) Certa: Controle político e judicial convivem.\nC) Errada: O poder gera também outros atos normativos.\nD) Errada: Não há unanimidade, pois se discute o decreto autônomo.",
       "fundamento": "Controle dos regulamentos\n\nO art. 49, V, da Constituição permite ao Congresso Nacional “sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa”, o que se faz por decreto legislativo. Essa sustação é controle político e não impede o controle judicial, pois a lesão a direito não pode ser excluída da apreciação do Judiciário. O poder regulamentar é parcela do poder normativo da Administração, que abrange também resoluções, instruções e deliberações. Sobre criar direitos e obrigações, há divergência em torno dos regulamentos autônomos, o que afasta a afirmação de unanimidade.",
       "macete": "Sustação política não exclui o juiz.",
       "erroComum": "Acreditar em unanimidade doutrinária.",
@@ -189,7 +189,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "à regulação e ao poder de polícia administrativa"
     },
     "comentario": {
-      "resolucao": "A. O autônomo tem base na Constituição e pode inovar; o de execução, na lei.\n\nAlternativa por alternativa:\nA) Certa: Correta: é a diferença essencial entre os dois regulamentos.\nB) Errada: Errada: nem todo ato de polícia é coercitivo, como a licença.\nC) Errada: Errada: a ação punitiva federal prescreve em cinco anos.\nD) Errada: Errada: proposta de emenda não é sancionada pelo Presidente.\nE) Errada: Errada: o poder regulamentar do chefe do Executivo não engloba funções judicantes.",
+      "resolucao": "A. O autônomo tem base na Constituição e pode inovar; o de execução, na lei.\n\nAlternativa por alternativa:\nA) Certa: É a diferença essencial entre os dois regulamentos.\nB) Errada: Nem todo ato de polícia é coercitivo, como a licença.\nC) Errada: A ação punitiva federal prescreve em cinco anos.\nD) Errada: Proposta de emenda não é sancionada pelo Presidente.\nE) Errada: O poder regulamentar do chefe do Executivo não engloba funções judicantes.",
       "fundamento": "Regulamentos e prazo punitivo\n\nO regulamento de execução existe para aplicar a lei e não pode inovar. O autônomo retira validade diretamente da Constituição, como as hipóteses do art. 84, VI, e por isso inova dentro desses limites. Quanto à polícia, os atos negociais e enunciativos não têm coercibilidade. Na esfera federal, a Lei 9.873/1999 fixa em cinco anos o prazo de prescrição da ação punitiva no exercício do poder de polícia. E o art. 84, IV, atribui ao Presidente sancionar, promulgar e publicar leis, mas não emendas, promulgadas pelas Mesas do Congresso.",
       "macete": "Execução: base na lei; autônomo: na Constituição.",
       "erroComum": "Aceitar todo ato de polícia como coercitivo.",
@@ -228,7 +228,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "editou decreto normatizando o cumprimento de lei"
     },
     "comentario": {
-      "resolucao": "C. Decreto para fiel execução da lei é poder regulamentar, mesmo tratando de punições.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há margem de conveniência em questão.\nB) Errada: Errada: não se restringem direitos de particulares.\nC) Certa: Correta: o ato detalha a lei para executá-la.\nD) Errada: Errada: não se trata de ordens a subordinados.\nE) Errada: Errada: nenhuma infração está sendo apurada ou punida.",
+      "resolucao": "C. Decreto para fiel execução da lei é poder regulamentar, mesmo tratando de punições.\n\nAlternativa por alternativa:\nA) Errada: Não há margem de conveniência em questão.\nB) Errada: Não se restringem direitos de particulares.\nC) Certa: O ato detalha a lei para executá-la.\nD) Errada: Não se trata de ordens a subordinados.\nE) Errada: Nenhuma infração está sendo apurada ou punida.",
       "fundamento": "Função do decreto\n\nO tema da lei é disciplinar, pois trata da punição de servidores, mas o ato praticado pelo governador não é punição: é decreto que detalha a forma de cumprimento da lei. A natureza do poder é definida pela função do ato. Expedir decretos para fiel execução é a competência regulamentar do art. 84, IV, estendida aos governadores por simetria. O poder disciplinar apareceria se a autoridade apurasse uma falta e aplicasse sanção a servidor determinado, o que não ocorre no caso.",
       "macete": "Olhe o ato, não o assunto da lei.",
       "erroComum": "Marcar disciplinar porque o tema é punição.",
@@ -267,7 +267,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "punições aplicadas à sociedade empresária"
     },
     "comentario": {
-      "resolucao": "C. As duas punições decorrem do poder disciplinar, pois há vínculo especial.\n\nAlternativa por alternativa:\nA) Errada: Errada: a sanção ao militar não é poder hierárquico.\nB) Errada: Errada: a multa contratual não é poder hierárquico.\nC) Certa: Correta: contratada e policial têm vínculo específico com a Administração.\nD) Errada: Errada: a multa contratual não é poder de polícia.\nE) Errada: Errada: nenhuma das duas resulta da supremacia geral.",
+      "resolucao": "C. As duas punições decorrem do poder disciplinar, pois há vínculo especial.\n\nAlternativa por alternativa:\nA) Errada: A sanção ao militar não é poder hierárquico.\nB) Errada: A multa contratual não é poder hierárquico.\nC) Certa: Contratada e policial têm vínculo específico com a Administração.\nD) Errada: A multa contratual não é poder de polícia.\nE) Errada: Nenhuma das duas resulta da supremacia geral.",
       "fundamento": "Poder disciplinar e vínculo especial\n\nO poder disciplinar alcança os servidores e as demais pessoas ligadas à Administração por relação jurídica específica, como contratados, estudantes de escola pública e permissionários. A multa aplicada à fornecedora por descumprir o contrato e a sanção ao policial por desobedecer ordens decorrem dessa sujeição especial. O poder de polícia atinge particulares em geral, sem vínculo anterior. A hierarquia fundamenta a ordem descumprida pelo militar, mas a punição em si é disciplinar.",
       "macete": "Vínculo especial: disciplina; geral: polícia.",
       "erroComum": "Chamar de polícia toda multa a particular.",
@@ -306,7 +306,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "punir internamente as infrações funcionais"
     },
     "comentario": {
-      "resolucao": "E. Punir infrações de servidores e de sujeitos à disciplina é poder disciplinar.\n\nAlternativa por alternativa:\nA) Errada: Errada: vinculado é característica de certos atos, não essa faculdade.\nB) Errada: Errada: regulamentar edita normas para executar a lei.\nC) Errada: Errada: hierárquico ordena e coordena, sem ser a definição de punir.\nD) Errada: Errada: a polícia atinge particulares em geral.\nE) Certa: Correta: é a definição do poder disciplinar.",
+      "resolucao": "E. Punir infrações de servidores e de sujeitos à disciplina é poder disciplinar.\n\nAlternativa por alternativa:\nA) Errada: Vinculado é característica de certos atos, não essa faculdade.\nB) Errada: Regulamentar edita normas para executar a lei.\nC) Errada: Hierárquico ordena e coordena, sem ser a definição de punir.\nD) Errada: A polícia atinge particulares em geral.\nE) Certa: É a definição do poder disciplinar.",
       "fundamento": "Alcance da disciplina administrativa\n\nA definição de punir internamente as infrações funcionais dos servidores e de outras pessoas sujeitas à disciplina dos órgãos é a do poder disciplinar, encontrada em Hely Lopes Meirelles. Ele se relaciona com a hierarquia, pois muitas vezes quem pune é o superior, mas não se confunde com ela. O poder de polícia difere porque incide sobre a coletividade, independentemente de vínculo. O regulamentar e o vinculado tratam de outra coisa, a produção de normas e a falta de escolha no ato.",
       "macete": "Infração funcional: disciplinar.",
       "erroComum": "Marcar hierárquico por falar em punir internamente.",
@@ -345,7 +345,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "apurar infrações e aplicar penalidades"
     },
     "comentario": {
-      "resolucao": "A. Apurar e punir faltas de servidores é poder disciplinar.\n\nAlternativa por alternativa:\nA) Certa: Correta: apuração e penalidade compõem o poder disciplinar.\nB) Errada: Errada: vinculado não é poder de punir.\nC) Errada: Errada: discricionário é margem de escolha.\nD) Errada: Errada: hierárquico ordena, fiscaliza e revê.\nE) Errada: Errada: regulamentar edita atos normativos.",
+      "resolucao": "A. Apurar e punir faltas de servidores é poder disciplinar.\n\nAlternativa por alternativa:\nA) Certa: Apuração e penalidade compõem o poder disciplinar.\nB) Errada: Vinculado não é poder de punir.\nC) Errada: Discricionário é margem de escolha.\nD) Errada: Hierárquico ordena, fiscaliza e revê.\nE) Errada: Regulamentar edita atos normativos.",
       "fundamento": "Disciplina e devido processo\n\nO poder disciplinar permite que cada ente apure infrações e imponha sanções aos seus servidores e aos demais sujeitos a vínculo especial. O exercício exige processo com contraditório e ampla defesa, conforme o art. 5º, LV, da Constituição, motivação e proporcionalidade, e a penalidade tem de estar prevista em lei. A autoridade não pode deixar de apurar a falta conhecida: a omissão pode gerar responsabilidade. A hierarquia organiza a relação de comando, mas a punição tem nome próprio.",
       "macete": "Infração e pena: disciplinar.",
       "erroComum": "Confundir hierarquia com disciplina.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "conduta desidiosa"
     },
     "comentario": {
-      "resolucao": "A. O ilícito disciplinar admite tipos mais abertos que o crime.\n\nAlternativa por alternativa:\nA) Certa: Correta: a tipicidade administrativa é menos rígida que a penal.\nB) Errada: Errada: as instâncias são independentes e a remessa é dever.\nC) Errada: Errada: toda punição exige procedimento com defesa.\nD) Errada: Errada: só quem tem vínculo especial se sujeita à disciplina.\nE) Errada: Errada: vigora o formalismo moderado no processo disciplinar.",
+      "resolucao": "A. O ilícito disciplinar admite tipos mais abertos que o crime.\n\nAlternativa por alternativa:\nA) Certa: A tipicidade administrativa é menos rígida que a penal.\nB) Errada: As instâncias são independentes e a remessa é dever.\nC) Errada: Toda punição exige procedimento com defesa.\nD) Errada: Só quem tem vínculo especial se sujeita à disciplina.\nE) Errada: Vigora o formalismo moderado no processo disciplinar.",
       "fundamento": "Tipicidade e independência das instâncias\n\nNo direito administrativo disciplinar, expressões como desídia ou insubordinação grave são admitidas, porque as condutas funcionais são muito variadas. A exigência de descrição rigorosa é própria do direito penal. Isso não dispensa motivação que demonstre o enquadramento. As esferas civil, penal e administrativa são independentes, de modo que enviar cópia ao Ministério Público quando há indício de crime não é punir duas vezes. A pena, mesmo leve, depende de sindicância ou processo com ampla defesa, sem o rigor do processo penal.",
       "macete": "Disciplina: tipo aberto; crime: tipo fechado.",
       "erroComum": "Ver bis in idem na comunicação ao Ministério Público.",
@@ -423,7 +423,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "faculdades ou atribuições do Estado"
     },
     "comentario": {
-      "resolucao": "A. Punir é dever vinculado; a dosagem da pena admite margem de escolha.\n\nAlternativa por alternativa:\nA) Certa: Correta: constatada a falta, há dever de punir com certa margem na pena.\nB) Errada: Errada: a descrição é do poder hierárquico.\nC) Errada: Errada: o normativo não é espécie do hierárquico nem o contém.\nD) Errada: Errada: o vício de competência pode levar à nulidade, não só anulabilidade.\nE) Errada: Errada: a autoridade incompetente não ultrapassa os limites da própria atribuição por desvio.",
+      "resolucao": "A. Punir é dever vinculado; a dosagem da pena admite margem de escolha.\n\nAlternativa por alternativa:\nA) Certa: Constatada a falta, há dever de punir com certa margem na pena.\nB) Errada: A descrição é do poder hierárquico.\nC) Errada: O normativo não é espécie do hierárquico nem o contém.\nD) Errada: O vício de competência pode levar à nulidade, não só anulabilidade.\nE) Errada: A autoridade incompetente não ultrapassa os limites da própria atribuição por desvio.",
       "fundamento": "Discricionariedade no poder disciplinar\n\nA autoridade que toma conhecimento de infração deve apurar e, comprovada a falta, punir. Há espaço de avaliação na escolha e gradação da pena, conforme a natureza e a gravidade, os danos, as agravantes e atenuantes, na linha do art. 128 da Lei 8.112/1990. Nos casos em que a lei impõe a demissão, a margem desaparece, como reconhece a Súmula 650 do STJ. O poder hierárquico distribui funções e revê atos; o normativo edita atos gerais; o abuso supõe agente que excede ou desvia a competência que exerce.",
       "macete": "Dever de punir vinculado; dosagem com margem.",
       "erroComum": "Tratar a escolha da pena como livre em qualquer caso.",
@@ -462,7 +462,7 @@ const QUESTOES_PCPE_LOTE417 = [
       "palavraCritica": "investigar e punir agentes públicos"
     },
     "comentario": {
-      "resolucao": "B. Investigar e punir infrações funcionais decorre do poder disciplinar.\n\nAlternativa por alternativa:\nA) Errada: Errada: a polícia administrativa mira particulares.\nB) Certa: Correta: é o poder disciplinar. É a resposta.\nC) Errada: Errada: a hierarquia comanda, mas não dá nome à punição.\nD) Errada: Errada: o normativo edita regras. Por isso, não serve.\nE) Errada: Errada: vinculado não é poder de investigar.",
+      "resolucao": "B. Investigar e punir infrações funcionais decorre do poder disciplinar.\n\nAlternativa por alternativa:\nA) Errada: A polícia administrativa mira particulares.\nB) Certa: É o poder disciplinar. É a resposta.\nC) Errada: A hierarquia comanda, mas não dá nome à punição.\nD) Errada: O normativo edita regras. Por isso, não serve.\nE) Errada: Vinculado não é poder de investigar.",
       "fundamento": "Identificação do poder disciplinar\n\nA prerrogativa de investigar e sancionar o agente que comete infração funcional é o poder disciplinar. Na esfera federal, a Lei 8.112/1990 prevê sindicância e processo administrativo disciplinar para a apuração e lista as penalidades. A investigação policial de crimes pertence à polícia judiciária, e o poder de polícia administrativa fiscaliza atividades de particulares, de modo que nenhum deles é o caso. A banca usa a palavra investigar para tentar levar o candidato ao termo polícia.",
       "macete": "Falta funcional: disciplinar, não polícia.",
       "erroComum": "Associar investigar a poder de polícia.",

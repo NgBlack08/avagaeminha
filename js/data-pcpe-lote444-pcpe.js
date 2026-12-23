@@ -33,7 +33,7 @@ const QUESTOES_PCPE_LOTE444 = [
       "palavraCritica": "decorrente de omissão relacionada a dever específico"
     },
     "comentario": {
-      "resolucao": "A. Violado dever específico de agir, a responsabilidade é objetiva, pelo risco administrativo.\n\nAlternativa por alternativa:\nA) Certa: Correta: a omissão específica equipara-se à ação para fins do § 6º.\nB) Errada: Errada: não se exige culpa nem se usa nexo probabilístico.\nC) Errada: Errada: o risco integral não admite excludentes e é excepcional.\nD) Errada: Errada: a equivalência das condições não define a natureza da responsabilidade estatal.",
+      "resolucao": "A. Violado dever específico de agir, a responsabilidade é objetiva, pelo risco administrativo.\n\nAlternativa por alternativa:\nA) Certa: A omissão específica equipara-se à ação para fins do § 6º.\nB) Errada: Não se exige culpa nem se usa nexo probabilístico.\nC) Errada: O risco integral não admite excludentes e é excepcional.\nD) Errada: A equivalência das condições não define a natureza da responsabilidade estatal.",
       "fundamento": "Omissão específica e genérica\n\nO STF, no Tema 592, decidiu que, em caso de inobservância do dever específico de proteção previsto no art. 5º, XLIX, da Constituição, o Estado é responsável pela morte de detento. A lógica é que, havendo dever concreto de agir e possibilidade de evitar o dano, a omissão gera responsabilidade objetiva pelo risco administrativo, com as excludentes cabíveis. A omissão genérica, por falha de serviço sem dever individualizado, costuma ser tratada pela culpa administrativa.",
       "macete": "Dever específico: objetiva.",
       "erroComum": "Tratar toda omissão como subjetiva.",
@@ -72,7 +72,7 @@ const QUESTOES_PCPE_LOTE444 = [
       "palavraCritica": "julgue os itens a seguir.\n\nI O poder público não responde"
     },
     "comentario": {
-      "resolucao": "B. Só III: a responsabilidade é objetiva, fundada no risco administrativo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item I nega o dever constitucional de indenizar.\nB) Certa: Correta: apenas o III reflete o art. 37, § 6º.\nC) Errada: Errada: I e II são falsos. Por isso, não serve.\nD) Errada: Errada: II exige culpa onde a regra é objetiva.\nE) Errada: Errada: nem todos estão certos. Por isso, não serve.",
+      "resolucao": "B. Só III: a responsabilidade é objetiva, fundada no risco administrativo.\n\nAlternativa por alternativa:\nA) Errada: O item I nega o dever constitucional de indenizar.\nB) Certa: Apenas o III reflete o art. 37, § 6º.\nC) Errada: I e II são falsos. Por isso, não serve.\nD) Errada: II exige culpa onde a regra é objetiva.\nE) Errada: Nem todos estão certos. Por isso, não serve.",
       "fundamento": "CF, art. 37, § 6º\n\nO art. 37, § 6º, dispõe que as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes causarem a terceiros, o que afasta o item I. A vítima não precisa provar dolo nem culpa, que só interessam na ação regressiva contra o agente, logo o II é falso. A regra é a responsabilidade objetiva, apoiada na teoria do risco administrativo, que admite excludentes como culpa exclusiva da vítima e força maior.",
       "macete": "Culpa só no regresso, não na indenização.",
       "erroComum": "Exigir dolo ou culpa do ente público.",
@@ -111,7 +111,7 @@ const QUESTOES_PCPE_LOTE444 = [
       "palavraCritica": "entendimento da jurisprudência e doutrina dominantes"
     },
     "comentario": {
-      "resolucao": "B. Para atos jurisdicionais típicos, a regra é a irresponsabilidade, com exceções legais.\n\nAlternativa por alternativa:\nA) Errada: Errada: o nexo causal é requisito indispensável.\nB) Certa: Correta: só há dever nas hipóteses previstas, como erro judiciário.\nC) Errada: Errada: não se exige culpa na escolha do servidor.\nD) Errada: Errada: leis de efeitos concretos podem gerar dever de indenizar.\nE) Errada: Errada: o prazo depende da natureza da entidade e da atividade.",
+      "resolucao": "B. Para atos jurisdicionais típicos, a regra é a irresponsabilidade, com exceções legais.\n\nAlternativa por alternativa:\nA) Errada: O nexo causal é requisito indispensável.\nB) Certa: Só há dever nas hipóteses previstas, como erro judiciário.\nC) Errada: Não se exige culpa na escolha do servidor.\nD) Errada: Leis de efeitos concretos podem gerar dever de indenizar.\nE) Errada: O prazo depende da natureza da entidade e da atividade.",
       "fundamento": "Responsabilidade por atos judiciais\n\nA regra é que o Estado não responde pelo conteúdo das decisões judiciais, protegidas pela independência do juiz e pela coisa julgada. A Constituição abre exceção para o erro judiciário e a prisão além do tempo (art. 5º, LXXV), e a lei prevê responsabilidade por dolo ou fraude do magistrado. A responsabilidade objetiva exige nexo causal, e leis de efeitos concretos, que atingem pessoas determinadas, equiparam-se a atos administrativos para esse fim.",
       "macete": "Sentença, em regra, não gera indenização.",
       "erroComum": "Dispensar o nexo na teoria objetiva.",
@@ -150,7 +150,7 @@ const QUESTOES_PCPE_LOTE444 = [
       "palavraCritica": "Julgue os seguintes itens, em relação"
     },
     "comentario": {
-      "resolucao": "E. Só IV: o Estado indeniza o erro judiciário e a prisão além do tempo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item IV está certo. Por isso, não serve.\nB) Errada: Errada: o I fala em subjetiva e risco integral, o que é contraditório.\nC) Errada: Errada: a culpa concorrente reduz a indenização.\nD) Errada: Errada: a concessionária responde objetivamente também a não usuários.\nE) Certa: Correta: repete o art. 5º, LXXV. É a resposta.",
+      "resolucao": "E. Só IV: o Estado indeniza o erro judiciário e a prisão além do tempo.\n\nAlternativa por alternativa:\nA) Errada: O item IV está certo. Por isso, não serve.\nB) Errada: O I fala em subjetiva e risco integral, o que é contraditório.\nC) Errada: A culpa concorrente reduz a indenização.\nD) Errada: A concessionária responde objetivamente também a não usuários.\nE) Certa: Repete o art. 5º, LXXV. É a resposta.",
       "fundamento": "CF, art. 5º, LXXV\n\nO art. 5º, LXXV, prevê que o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença. O item I mistura responsabilidade subjetiva com risco integral, noções incompatíveis. No II, a culpa concorrente da vítima não exclui, mas influi no valor. No III, o STF fixou no Tema 130 que a concessionária responde objetivamente a usuários e não usuários do serviço.",
       "macete": "Erro judiciário tem previsão expressa.",
       "erroComum": "Negar efeito à culpa concorrente.",
@@ -189,7 +189,7 @@ const QUESTOES_PCPE_LOTE444 = [
       "palavraCritica": "julgue os seguintes itens.\n\nI O caso fortuito"
     },
     "comentario": {
-      "resolucao": "A. Só I: fortuito e força maior rompem o nexo causal.\n\nAlternativa por alternativa:\nA) Certa: Correta: eventos imprevisíveis e inevitáveis afastam o nexo.\nB) Errada: Errada: a ação deve ser contra o ente público.\nC) Errada: Errada: o risco administrativo dispensa a culpa.\nD) Errada: Errada: II e III são falsos. Por isso, não serve.\nE) Errada: Errada: nem todos procedem. Por isso, não serve.",
+      "resolucao": "A. Só I: fortuito e força maior rompem o nexo causal.\n\nAlternativa por alternativa:\nA) Certa: Eventos imprevisíveis e inevitáveis afastam o nexo.\nB) Errada: A ação deve ser contra o ente público.\nC) Errada: O risco administrativo dispensa a culpa.\nD) Errada: II e III são falsos. Por isso, não serve.\nE) Errada: Nem todos procedem. Por isso, não serve.",
       "fundamento": "Excludentes do nexo\n\nNo risco administrativo, o caso fortuito e a força maior, externos à atividade estatal, rompem o nexo causal e excluem o dever de indenizar, ressalvado o fortuito interno ligado ao próprio serviço. O item II contraria a tese do Tema 940 do STF, segundo a qual o agente é parte ilegítima para a ação da vítima. O item III descreve a teoria subjetiva, pois o risco administrativo dispensa a identificação de conduta culposa.",
       "macete": "Sem nexo não há dever.",
       "erroComum": "Permitir ação direta contra o servidor.",
@@ -227,7 +227,7 @@ const QUESTOES_PCPE_LOTE444 = [
       "palavraCritica": "julgue os itens subsecutivos.\n\nI Jair"
     },
     "comentario": {
-      "resolucao": "A. I e III: ato de servidor em serviço é objetivo; concurso fraudado gera responsabilidade subsidiária.\n\nAlternativa por alternativa:\nA) Certa: Correta: I aplica o § 6º e III segue o Tema 512.\nB) Errada: Errada: II é falso, pois a morte em custódia é objetiva.\nC) Errada: Errada: IV adota risco integral, o que não se admite.\nD) Errada: Errada: II e IV são falsos. Por isso, não serve.",
+      "resolucao": "A. I e III: ato de servidor em serviço é objetivo; concurso fraudado gera responsabilidade subsidiária.\n\nAlternativa por alternativa:\nA) Certa: I aplica o § 6º e III segue o Tema 512.\nB) Errada: II é falso, pois a morte em custódia é objetiva.\nC) Errada: IV adota risco integral, o que não se admite.\nD) Errada: II e IV são falsos. Por isso, não serve.",
       "fundamento": "Temas 512 e 592 do STF\n\nA agressão praticada por servidor no expediente gera responsabilidade objetiva do município, com regresso. Na morte de presa, o STF (Tema 592) reconhece responsabilidade pelo descumprimento do dever específico de proteção, sem exigir culpa. No concurso anulado por fraude, o Tema 512 fixou que o Estado responde subsidiariamente, pois a organizadora privada é responsável direta. Na queda por falta de atenção, não se aplica o risco integral, e a culpa da vítima afasta o dever.",
       "macete": "Dever de custódia: objetiva.",
       "erroComum": "Tratar omissão em presídio como subjetiva.",
@@ -266,7 +266,7 @@ const QUESTOES_PCPE_LOTE444 = [
       "palavraCritica": "julgue os seguintes itens.\n\nI O estado da Paraíba"
     },
     "comentario": {
-      "resolucao": "B. Só IV: há responsabilidade objetiva quando violado dever de agir esperado.\n\nAlternativa por alternativa:\nA) Errada: Errada: o I é falso, pois há responsabilidade subsidiária do concedente.\nB) Certa: Correta: apenas a afirmação sobre a omissão com dever violado.\nC) Errada: Errada: I, II e III não procedem. Por isso, não serve.\nD) Errada: Errada: II e III são falsos. Por isso, não serve.\nE) Errada: Errada: nem todos procedem. Por isso, não serve.",
+      "resolucao": "B. Só IV: há responsabilidade objetiva quando violado dever de agir esperado.\n\nAlternativa por alternativa:\nA) Errada: O I é falso, pois há responsabilidade subsidiária do concedente.\nB) Certa: Apenas a afirmação sobre a omissão com dever violado.\nC) Errada: I, II e III não procedem. Por isso, não serve.\nD) Errada: II e III são falsos. Por isso, não serve.\nE) Errada: Nem todos procedem. Por isso, não serve.",
       "fundamento": "Concessão, obra e regresso\n\nO concessionário responde diretamente, mas o poder concedente pode responder de forma subsidiária se o concessionário for insolvente, o que derruba o item I. Danos de obra pública a imóvel vizinho dispensam prova de culpa, e o regresso contra o agente exige dolo ou culpa, o que invalida II e III. Quanto ao item IV, o STF admite a responsabilidade objetiva também nas omissões em que o Estado descumpre um dever específico de atuar.",
       "macete": "Regresso sempre pede dolo ou culpa.",
       "erroComum": "Imaginar que a concessão transfere todo o risco.",
@@ -305,7 +305,7 @@ const QUESTOES_PCPE_LOTE444 = [
       "palavraCritica": "controle administrativo, judicial e legislativo"
     },
     "comentario": {
-      "resolucao": "B. A Constituição adota a responsabilidade objetiva na modalidade do risco administrativo.\n\nAlternativa por alternativa:\nA) Errada: Errada: a vítima não precisa demonstrar dolo ou culpa do agente.\nB) Certa: Correta: descreve a regra do art. 37, § 6º.\nC) Errada: Errada: controle judicial não se resume à declaração pelo STF.\nD) Errada: Errada: o controle administrativo é o de cada Poder sobre si mesmo.\nE) Errada: Errada: o controle legislativo alcança a Administração, não só os próprios servidores.",
+      "resolucao": "B. A Constituição adota a responsabilidade objetiva na modalidade do risco administrativo.\n\nAlternativa por alternativa:\nA) Errada: A vítima não precisa demonstrar dolo ou culpa do agente.\nB) Certa: Descreve a regra do art. 37, § 6º.\nC) Errada: Controle judicial não se resume à declaração pelo STF.\nD) Errada: O controle administrativo é o de cada Poder sobre si mesmo.\nE) Errada: O controle legislativo alcança a Administração, não só os próprios servidores.",
       "fundamento": "CF, art. 37, § 6º\n\nA Constituição consagrou a teoria objetiva do risco administrativo, que dispensa a prova de culpa da vítima, mas admite excludentes. Quanto aos controles: o judicial é exercido por qualquer juízo sobre atos e normas, além do STF; o administrativo, pela própria Administração sobre seus atos, em cada Poder; e o legislativo, pelo Parlamento, com auxílio do tribunal de contas, sobre toda a Administração, não apenas sobre seu quadro. Cada opção errada estreita ou desloca o titular de um dos controles.",
       "macete": "Objetiva com excludentes: risco administrativo.",
       "erroComum": "Confundir culpa do agente com requisito da indenização.",
@@ -344,7 +344,7 @@ const QUESTOES_PCPE_LOTE444 = [
       "palavraCritica": "Considere as seguintes situações hipotéticas.\n\nI João"
     },
     "comentario": {
-      "resolucao": "C. Fundação pública: objetiva; economista: subjetiva; privada prestadora de serviço: objetiva.\n\nAlternativa por alternativa:\nA) Errada: Errada: a estatal de atividade econômica não segue o § 6º.\nB) Errada: Errada: a prestadora de serviço público é objetiva.\nC) Certa: Correta: aplica o regime a cada natureza jurídica.\nD) Errada: Errada: a fundação de direito público é objetiva.\nE) Errada: Errada: inverte a fundação e a estatal econômica.",
+      "resolucao": "C. Fundação pública: objetiva; economista: subjetiva; privada prestadora de serviço: objetiva.\n\nAlternativa por alternativa:\nA) Errada: A estatal de atividade econômica não segue o § 6º.\nB) Errada: A prestadora de serviço público é objetiva.\nC) Certa: Aplica o regime a cada natureza jurídica.\nD) Errada: A fundação de direito público é objetiva.\nE) Errada: Inverte a fundação e a estatal econômica.",
       "fundamento": "Alcance subjetivo do § 6º\n\nO art. 37, § 6º, abrange pessoas jurídicas de direito público, como a fundação pública de direito público, e pessoas privadas prestadoras de serviços públicos, como a empresa privada concessionária. A sociedade de economia mista que explora atividade econômica fica fora desse regime e segue o das empresas privadas, em regra subjetivo, salvo leis especiais. Daí a sequência objetiva, subjetiva e objetiva.",
       "macete": "Olhe a natureza e a atividade da entidade.",
       "erroComum": "Aplicar o § 6º pela simples participação estatal.",
@@ -382,7 +382,7 @@ const QUESTOES_PCPE_LOTE444 = [
       "palavraCritica": "Um jornal noticiou que"
     },
     "comentario": {
-      "resolucao": "B. A afirmação é falsa: o agente responde subjetivamente, em regresso.\n\nAlternativa por alternativa:\nA) Errada: Errada: a frase estende a objetividade aos agentes.\nB) Certa: Correta: o regresso exige dolo ou culpa.\nC) Errada: Errada: nenhum servidor responde objetivamente por esse dispositivo.\nD) Errada: Errada: o Estado dispensa culpa administrativa na regra.",
+      "resolucao": "B. A afirmação é falsa: o agente responde subjetivamente, em regresso.\n\nAlternativa por alternativa:\nA) Errada: A frase estende a objetividade aos agentes.\nB) Certa: O regresso exige dolo ou culpa.\nC) Errada: Nenhum servidor responde objetivamente por esse dispositivo.\nD) Errada: O Estado dispensa culpa administrativa na regra.",
       "fundamento": "Regresso contra o agente\n\nO art. 37, § 6º, estabelece a responsabilidade objetiva das pessoas jurídicas e assegura o regresso contra o responsável nos casos de dolo ou culpa. Logo, a responsabilidade do agente é subjetiva e exige a prova desses elementos. A manchete erra ao estender a objetividade a ele. Também erra quem condiciona a responsabilidade do Estado à culpa administrativa, pois a regra é o risco administrativo. Essa divisão protege a vítima e, ao mesmo tempo, evita punir o agente sem prova de falta sua.",
       "macete": "Ente objetivo; agente subjetivo.",
       "erroComum": "Estender a objetividade a quem praticou.",
@@ -421,7 +421,7 @@ const QUESTOES_PCPE_LOTE444 = [
       "palavraCritica": "A responsabilidade por ato comissivo do Estado"
     },
     "comentario": {
-      "resolucao": "D. Objetiva, sem exigir dolo ou culpa, e alcança atos lícitos e ilícitos.\n\nAlternativa por alternativa:\nA) Errada: Errada: a teoria é objetiva, não subjetiva.\nB) Errada: Errada: objetiva não exige dolo ou culpa.\nC) Errada: Errada: subjetiva não dispensa culpa.\nD) Certa: Correta: descreve a natureza, os requisitos e o alcance.\nE) Errada: Errada: atos lícitos também podem gerar indenização.",
+      "resolucao": "D. Objetiva, sem exigir dolo ou culpa, e alcança atos lícitos e ilícitos.\n\nAlternativa por alternativa:\nA) Errada: A teoria é objetiva, não subjetiva.\nB) Errada: Objetiva não exige dolo ou culpa.\nC) Errada: Subjetiva não dispensa culpa.\nD) Certa: Descreve a natureza, os requisitos e o alcance.\nE) Errada: Atos lícitos também podem gerar indenização.",
       "fundamento": "Licitude e dano anormal\n\nNos atos comissivos, a responsabilidade é objetiva: bastam conduta, dano e nexo, dispensada a prova de dolo ou culpa. O dever de indenizar pode nascer tanto de ato ilícito quanto de ato lícito que imponha a alguém um sacrifício anormal e específico, com base na repartição dos encargos sociais. Alternativas que exigem culpa, que classificam como subjetiva ou que limitam aos ilícitos ficam erradas. Um exemplo de ato lícito é a obra pública que impõe prejuízo desproporcional a um único comerciante.",
       "macete": "Ato lícito também pode indenizar.",
       "erroComum": "Restringir a indenização ao ilícito.",

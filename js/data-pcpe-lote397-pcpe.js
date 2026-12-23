@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "no que se refere à separação dos Poderes"
     },
     "comentario": {
-      "resolucao": "C. Emenda tendente a abolir a separação dos Poderes não é sequer deliberada.\n\nAlternativa por alternativa:\nA) Errada: Errada: a forma republicana não consta do rol do § 4º.\nB) Errada: Errada: a separação dos Poderes integra expressamente o rol.\nC) Certa: Correta: reúne os quatro itens do art. 60, § 4º.\nD) Errada: Errada: a vedação impede a própria deliberação, não só a promulgação.\nE) Errada: Errada: o voto direto, secreto, universal e periódico também está no rol.",
+      "resolucao": "C. Emenda tendente a abolir a separação dos Poderes não é sequer deliberada.\n\nAlternativa por alternativa:\nA) Errada: A forma republicana não consta do rol do § 4º.\nB) Errada: A separação dos Poderes integra expressamente o rol.\nC) Certa: Reúne os quatro itens do art. 60, § 4º.\nD) Errada: A vedação impede a própria deliberação, não só a promulgação.\nE) Errada: O voto direto, secreto, universal e periódico também está no rol.",
       "fundamento": "CF, art. 60, § 4º\n\nO art. 60, § 4º, diz: “Não será objeto de deliberação a proposta de emenda tendente a abolir” a forma federativa de Estado, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais. A proposta nem chega a ser votada. A forma republicana e o sistema presidencialista não integram o rol expresso, embora haja discussão doutrinária sobre limites implícitos.",
       "macete": "Quatro cláusulas: federação, voto, Poderes, direitos.",
       "erroComum": "Incluir a forma republicana no rol expresso.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "veto foi recebido pelo Congresso"
     },
     "comentario": {
-      "resolucao": "A. O veto é apreciado em sessão conjunta, em trinta dias, e cai por maioria absoluta.\n\nAlternativa por alternativa:\nA) Certa: Correta: reproduz o art. 66, § 4º, sobre o veto.\nB) Errada: Errada: o quórum é de maioria absoluta, e não de dois terços.\nC) Errada: Errada: a apreciação é em sessão conjunta, não separada.\nD) Errada: Errada: o prazo é de trinta dias, e não de quinze.\nE) Errada: Errada: veto rejeitado leva à promulgação, e não ao arquivamento.",
+      "resolucao": "A. O veto é apreciado em sessão conjunta, em trinta dias, e cai por maioria absoluta.\n\nAlternativa por alternativa:\nA) Certa: Reproduz o art. 66, § 4º, sobre o veto.\nB) Errada: O quórum é de maioria absoluta, e não de dois terços.\nC) Errada: A apreciação é em sessão conjunta, não separada.\nD) Errada: O prazo é de trinta dias, e não de quinze.\nE) Errada: Veto rejeitado leva à promulgação, e não ao arquivamento.",
       "fundamento": "CF, art. 66, § 4º\n\nO art. 66, § 4º, dispõe: “O veto será apreciado em sessão conjunta, dentro de trinta dias a contar de seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Deputados e Senadores”. Rejeitado o veto, o texto segue ao Presidente para promulgação; se não o fizer em quarenta e oito horas, a promulgação cabe ao presidente do Senado e, depois, ao vice-presidente. Se o prazo de apreciação se esgotar, o veto entra na ordem do dia, com sobrestamento das demais matérias.",
       "macete": "Veto: conjunta, 30 dias, maioria absoluta.",
       "erroComum": "Exigir dois terços para derrubar o veto.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "Considerando a doutrina constitucional sobre o tema, o sistema de freios"
     },
     "comentario": {
-      "resolucao": "D. Freios e contrapesos são controles recíprocos que evitam abuso e arbítrio.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há subordinação entre os Poderes.\nB) Errada: Errada: a finalidade não é concentrar funções no Executivo.\nC) Errada: Errada: os controles são limitados pela Constituição, e a independência permanece.\nD) Certa: Correta: descreve controles mútuos com a finalidade de evitar abusos.\nE) Errada: Errada: a ideia se consolidou no constitucionalismo norte-americano.",
+      "resolucao": "D. Freios e contrapesos são controles recíprocos que evitam abuso e arbítrio.\n\nAlternativa por alternativa:\nA) Errada: Não há subordinação entre os Poderes.\nB) Errada: A finalidade não é concentrar funções no Executivo.\nC) Errada: Os controles são limitados pela Constituição, e a independência permanece.\nD) Certa: Descreve controles mútuos com a finalidade de evitar abusos.\nE) Errada: A ideia se consolidou no constitucionalismo norte-americano.",
       "fundamento": "CF, art. 2º\n\nO modelo parte de Montesquieu e ganhou forma nos Estados Unidos com os checks and balances: cada Poder exerce sua função típica e controla os demais, como no veto presidencial, na aprovação de nomes pelo Senado e no controle de constitucionalidade. O art. 2º reúne independência e harmonia, que só se sustentam com limites recíprocos previstos na própria Constituição, e não com interferências ilimitadas.",
       "macete": "Poder contém poder.",
       "erroComum": "Imaginar hierarquia entre os Poderes.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "investidura dos Ministros do Supremo Tribunal Federal"
     },
     "comentario": {
-      "resolucao": "B. A escolha é aprovada por maioria absoluta do Senado, em voto secreto, após arguição pública.\n\nAlternativa por alternativa:\nA) Errada: Errada: a aprovação exige maioria absoluta, e não simples.\nB) Certa: Correta: combina o art. 101, parágrafo único, e o art. 52, III, a.\nC) Errada: Errada: o voto é secreto, e não aberto.\nD) Errada: Errada: a aprovação é anterior à nomeação.\nE) Errada: Errada: quem aprova é o Senado, não a Câmara.",
+      "resolucao": "B. A escolha é aprovada por maioria absoluta do Senado, em voto secreto, após arguição pública.\n\nAlternativa por alternativa:\nA) Errada: A aprovação exige maioria absoluta, e não simples.\nB) Certa: Combina o art. 101, parágrafo único, e o art. 52, III, a.\nC) Errada: O voto é secreto, e não aberto.\nD) Errada: A aprovação é anterior à nomeação.\nE) Errada: Quem aprova é o Senado, não a Câmara.",
       "fundamento": "CF, arts. 101, parágrafo único, e 52, III, a\n\nO art. 101, parágrafo único, estabelece: “Os Ministros do Supremo Tribunal Federal serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal”. O art. 52, III, a, determina que o Senado delibere por voto secreto, após arguição pública do indicado. O Presidente escolhe entre cidadãos com mais de trinta e cinco e menos de setenta anos, de notável saber jurídico e reputação ilibada, e só depois da aprovação nomeia.",
       "macete": "Indicação, sabatina, voto secreto, nomeação.",
       "erroComum": "Aceitar maioria simples no Senado.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "dividido entre as duas Casas"
     },
     "comentario": {
-      "resolucao": "D. A Câmara autoriza por dois terços e o Senado julga, inclusive os ministros em crimes conexos.\n\nAlternativa por alternativa:\nA) Errada: Errada: inverte as funções das duas Casas.\nB) Errada: Errada: a autorização exige dois terços, e não maioria absoluta.\nC) Errada: Errada: o STF julga os crimes comuns, e não os de responsabilidade.\nD) Certa: Correta: une o art. 51, I, ao art. 52, I.\nE) Errada: Errada: ministros são julgados pelo Senado quando há conexão.",
+      "resolucao": "D. A Câmara autoriza por dois terços e o Senado julga, inclusive os ministros em crimes conexos.\n\nAlternativa por alternativa:\nA) Errada: Inverte as funções das duas Casas.\nB) Errada: A autorização exige dois terços, e não maioria absoluta.\nC) Errada: O STF julga os crimes comuns, e não os de responsabilidade.\nD) Certa: Une o art. 51, I, ao art. 52, I.\nE) Errada: Ministros são julgados pelo Senado quando há conexão.",
       "fundamento": "CF, arts. 51, I, e 52, I\n\nÀ Câmara cabe autorizar, por dois terços de seus membros, a instauração do processo contra Presidente, Vice e Ministros de Estado (art. 51, I). Ao Senado cabe processar e julgar o Presidente e o Vice nos crimes de responsabilidade, bem como os Ministros de Estado e os Comandantes nos crimes da mesma natureza conexos (art. 52, I), com condenação por dois terços.",
       "macete": "Câmara autoriza; Senado julga.",
       "erroComum": "Confundir os crimes comuns com os de responsabilidade.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "contas prestadas pelo Presidente da República e dos relatórios"
     },
     "comentario": {
-      "resolucao": "C. O Congresso julga anualmente as contas e aprecia os relatórios de governo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o julgamento é anual, e não bienal.\nB) Errada: Errada: é competência do Congresso, e não só do Senado.\nC) Certa: Correta: é o texto literal do art. 49, IX.\nD) Errada: Errada: o TCU apenas emite parecer prévio sobre as contas.\nE) Errada: Errada: troca os verbos julgar e apreciar.",
+      "resolucao": "C. O Congresso julga anualmente as contas e aprecia os relatórios de governo.\n\nAlternativa por alternativa:\nA) Errada: O julgamento é anual, e não bienal.\nB) Errada: É competência do Congresso, e não só do Senado.\nC) Certa: É o texto literal do art. 49, IX.\nD) Errada: O TCU apenas emite parecer prévio sobre as contas.\nE) Errada: Troca os verbos julgar e apreciar.",
       "fundamento": "CF, art. 49, IX\n\nO art. 49, IX, atribui ao Congresso Nacional “julgar anualmente as contas prestadas pelo Presidente da República e apreciar os relatórios sobre a execução dos planos de governo”. O Tribunal de Contas elabora parecer prévio em sessenta dias, sem julgar (art. 71, I). Se o Presidente não prestar contas em sessenta dias da abertura da sessão legislativa, a Câmara procede à tomada de contas.",
       "macete": "Contas: julgar; relatórios: apreciar.",
       "erroComum": "Deixar o julgamento com o Tribunal de Contas.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "convocação de Ministro de Estado e o pedido escrito"
     },
     "comentario": {
-      "resolucao": "B. Qualquer comissão pode convocar ministro, e a ausência injustificada é crime de responsabilidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: o prazo para resposta é de trinta dias, e não de sessenta.\nB) Certa: Correta: reproduz o art. 50, caput.\nC) Errada: Errada: quinze dias não é o prazo constitucional.\nD) Errada: Errada: as comissões também podem convocar.\nE) Errada: Errada: a ausência injustificada importa crime de responsabilidade.",
+      "resolucao": "B. Qualquer comissão pode convocar ministro, e a ausência injustificada é crime de responsabilidade.\n\nAlternativa por alternativa:\nA) Errada: O prazo para resposta é de trinta dias, e não de sessenta.\nB) Certa: Reproduz o art. 50, caput.\nC) Errada: Quinze dias não é o prazo constitucional.\nD) Errada: As comissões também podem convocar.\nE) Errada: A ausência injustificada importa crime de responsabilidade.",
       "fundamento": "CF, art. 50\n\nO art. 50 autoriza a Câmara, o Senado ou qualquer de suas Comissões a convocar Ministro de Estado e outros titulares para prestarem informações pessoalmente, “importando crime de responsabilidade a ausência sem justificação adequada”. O § 2º permite às Mesas enviar pedidos escritos, e a recusa, o não atendimento em trinta dias ou a informação falsa também configuram crime de responsabilidade.",
       "macete": "Convocação por comissão; 30 dias para escrever.",
       "erroComum": "Trocar o prazo de trinta dias.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "Princípios Fundamentais da Constituição"
     },
     "comentario": {
-      "resolucao": "C. Todo poder emana do povo, exercido por representantes ou diretamente.\n\nAlternativa por alternativa:\nA) Errada: Errada: há participação direta, como plebiscito e referendo.\nB) Errada: Errada: os Poderes têm controle recíproco.\nC) Certa: Correta: é o parágrafo único do art. 1º.\nD) Errada: Errada: os objetivos estão no art. 3º, e o art. 4º rege relações internacionais.\nE) Errada: Errada: esses são princípios das relações internacionais, e não objetivos.",
+      "resolucao": "C. Todo poder emana do povo, exercido por representantes ou diretamente.\n\nAlternativa por alternativa:\nA) Errada: Há participação direta, como plebiscito e referendo.\nB) Errada: Os Poderes têm controle recíproco.\nC) Certa: É o parágrafo único do art. 1º.\nD) Errada: Os objetivos estão no art. 3º, e o art. 4º rege relações internacionais.\nE) Errada: Esses são princípios das relações internacionais, e não objetivos.",
       "fundamento": "CF, art. 1º, parágrafo único\n\nO parágrafo único do art. 1º afirma: “Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos desta Constituição”. É a base da democracia semidireta, com plebiscito, referendo e iniciativa popular. O art. 2º harmoniza os Poderes, sem separação absoluta. O art. 3º lista os objetivos, e o art. 4º, os princípios das relações internacionais, entre eles a independência nacional e a autodeterminação dos povos.",
       "macete": "Art. 3º objetivos; art. 4º relações externas.",
       "erroComum": "Misturar os objetivos com os princípios internacionais.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "Constituem objetivos fundamentais"
     },
     "comentario": {
-      "resolucao": "A. São objetivos construir sociedade livre, justa e solidária e promover o bem de todos.\n\nAlternativa por alternativa:\nA) Certa: Correta: reúne os incisos I e IV do art. 3º.\nB) Errada: Errada: o texto manda erradicar a pobreza e reduzir desigualdades.\nC) Errada: Errada: troca erradicar por reduzir e fala em desenvolvimento regional.\nD) Errada: Errada: a defesa da paz é princípio das relações internacionais.\nE) Errada: Errada: o pluralismo político é fundamento, e não objetivo.",
+      "resolucao": "A. São objetivos construir sociedade livre, justa e solidária e promover o bem de todos.\n\nAlternativa por alternativa:\nA) Certa: Reúne os incisos I e IV do art. 3º.\nB) Errada: O texto manda erradicar a pobreza e reduzir desigualdades.\nC) Errada: Troca erradicar por reduzir e fala em desenvolvimento regional.\nD) Errada: A defesa da paz é princípio das relações internacionais.\nE) Errada: O pluralismo político é fundamento, e não objetivo.",
       "fundamento": "CF, art. 3º\n\nO art. 3º lista como objetivos: “construir uma sociedade livre, justa e solidária” (I), garantir o desenvolvimento nacional (II), erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais (III) e “promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação” (IV). Os verbos de ação no infinitivo marcam os objetivos, o que ajuda a separá-los dos fundamentos (art. 1º) e dos princípios (art. 4º).",
       "macete": "Objetivos começam com verbo.",
       "erroComum": "Trocar erradicar pobreza por reduzir desigualdades.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "princípios que regem a República Federativa do Brasil em suas relações internacionais"
     },
     "comentario": {
-      "resolucao": "E. Autodeterminação, igualdade entre Estados, solução pacífica e cooperação constam do art. 4º.\n\nAlternativa por alternativa:\nA) Errada: Errada: o art. 4º fala em concessão de asilo político, e não diplomático.\nB) Errada: Errada: a integração visada é a latino-americana, não só sul-americana.\nC) Errada: Errada: o texto consagra a não intervenção.\nD) Errada: Errada: o que prevalece é a proteção dos direitos humanos.\nE) Certa: Correta: os itens pertencem ao rol do art. 4º.",
+      "resolucao": "E. Autodeterminação, igualdade entre Estados, solução pacífica e cooperação constam do art. 4º.\n\nAlternativa por alternativa:\nA) Errada: O art. 4º fala em concessão de asilo político, e não diplomático.\nB) Errada: A integração visada é a latino-americana, não só sul-americana.\nC) Errada: O texto consagra a não intervenção.\nD) Errada: O que prevalece é a proteção dos direitos humanos.\nE) Certa: Os itens pertencem ao rol do art. 4º.",
       "fundamento": "CF, art. 4º\n\nO art. 4º rege as relações internacionais por independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação entre os povos e concessão de asilo político. O parágrafo único busca a integração latino-americana.",
       "macete": "Asilo político; integração da América Latina.",
       "erroComum": "Aceitar asilo diplomático ou só sul-americana.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "acerca dos direitos e deveres individuais e coletivos"
     },
     "comentario": {
-      "resolucao": "D. Em perigo público iminente, a autoridade pode usar bem particular, com indenização se houver dano.\n\nAlternativa por alternativa:\nA) Errada: Errada: a Constituição admite pena de morte em guerra declarada.\nB) Errada: Errada: o anonimato é vedado na manifestação do pensamento.\nC) Errada: Errada: cabe indenização por dano material, moral ou à imagem.\nD) Certa: Correta: é a requisição prevista no art. 5º, XXV.\nE) Errada: Errada: a proteção vale para débitos decorrentes da atividade produtiva.",
+      "resolucao": "D. Em perigo público iminente, a autoridade pode usar bem particular, com indenização se houver dano.\n\nAlternativa por alternativa:\nA) Errada: A Constituição admite pena de morte em guerra declarada.\nB) Errada: O anonimato é vedado na manifestação do pensamento.\nC) Errada: Cabe indenização por dano material, moral ou à imagem.\nD) Certa: É a requisição prevista no art. 5º, XXV.\nE) Errada: A proteção vale para débitos decorrentes da atividade produtiva.",
       "fundamento": "CF, art. 5º, XXV\n\nO inciso XXV diz: “no caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano”. É a requisição administrativa, que dispensa ordem judicial diante da urgência e paga depois apenas o dano efetivo. O inciso IV veda o anonimato; o V assegura resposta e indenização; o XLVII, a, ressalva a pena capital em guerra declarada; e o XXVI limita a impenhorabilidade da pequena propriedade às dívidas da atividade produtiva.",
       "macete": "Perigo iminente: usa e indeniza se danificar.",
       "erroComum": "Ampliar a impenhorabilidade a qualquer dívida.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "Acerca dos tratados e convenções internacionais"
     },
     "comentario": {
-      "resolucao": "E. Tratados de direitos humanos aprovados em dois turnos, por três quintos, equivalem a emendas.\n\nAlternativa por alternativa:\nA) Errada: Errada: só os de direitos humanos aprovados no rito especial têm esse status.\nB) Errada: Errada: o rito exige dois turnos e três quintos em cada Casa.\nC) Errada: Errada: os tratados comuns têm força de lei ordinária.\nD) Errada: Errada: sem o quórum qualificado, não têm status constitucional.\nE) Certa: Correta: reproduz o art. 5º, § 3º, da Constituição.",
+      "resolucao": "E. Tratados de direitos humanos aprovados em dois turnos, por três quintos, equivalem a emendas.\n\nAlternativa por alternativa:\nA) Errada: Só os de direitos humanos aprovados no rito especial têm esse status.\nB) Errada: O rito exige dois turnos e três quintos em cada Casa.\nC) Errada: Os tratados comuns têm força de lei ordinária.\nD) Errada: Sem o quórum qualificado, não têm status constitucional.\nE) Certa: Reproduz o art. 5º, § 3º, da Constituição.",
       "fundamento": "CF, art. 5º, § 3º\n\nO § 3º do art. 5º dispõe: “Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais”. Fora desse rito, o Supremo reconhece natureza supralegal aos tratados de direitos humanos e status de lei ordinária aos demais. Por isso, o quórum e a matéria definem a posição do tratado na hierarquia, e nem todo tratado internacional ganha força de emenda.",
       "macete": "Direitos humanos + 3/5 em dois turnos = emenda.",
       "erroComum": "Atribuir supralegalidade a qualquer tratado.",

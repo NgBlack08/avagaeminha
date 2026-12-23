@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "causam lesão ao erário foram substancialmente reformulados"
     },
     "comentario": {
-      "resolucao": "B. Exige-se ação dolosa com perda patrimonial efetiva e comprovada.\n\nAlternativa por alternativa:\nA) Errada: Errada: a modalidade culposa foi extinta.\nB) Certa: Correta: reproduz o caput do art. 10.\nC) Errada: Errada: a lei veda ressarcimento sem perda efetiva.\nD) Errada: Errada: perda por atividade econômica, sem dolo, não é improbidade.\nE) Errada: Errada: a perda presumida não basta.",
+      "resolucao": "B. Exige-se ação dolosa com perda patrimonial efetiva e comprovada.\n\nAlternativa por alternativa:\nA) Errada: A modalidade culposa foi extinta.\nB) Certa: Reproduz o caput do art. 10.\nC) Errada: A lei veda ressarcimento sem perda efetiva.\nD) Errada: Perda por atividade econômica, sem dolo, não é improbidade.\nE) Errada: A perda presumida não basta.",
       "fundamento": "Lei 8.429/1992, art. 10, caput e §§\n\nO ato de lesão ao erário exige ação ou omissão dolosa que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação de bens das entidades. A lei veda o ressarcimento quando não há perda efetiva, para evitar enriquecimento sem causa, e exclui da improbidade a perda decorrente da atividade econômica sem comprovação de dolo com essa finalidade. A reforma acabou com o dano presumido nessa espécie.  O ressarcimento ao erário exige a prova do prejuízo, e não a simples irregularidade formal do ato.",
       "macete": "Lesão: dolo e dano efetivo.",
       "erroComum": "Admitir perda presumida.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "terceira espécie de improbidade administrativa"
     },
     "comentario": {
-      "resolucao": "D. Ato contra princípios exige dolo e uma das condutas listadas no art. 11.\n\nAlternativa por alternativa:\nA) Errada: Errada: o rol passou a ser fechado e doloso.\nB) Errada: Errada: a mera indicação política não basta, sem dolo com fim ilícito.\nC) Errada: Errada: exige lesividade relevante ao bem protegido.\nD) Certa: Correta: descreve o art. 11 reformado.\nE) Errada: Errada: é preciso indicar as normas violadas.",
+      "resolucao": "D. Ato contra princípios exige dolo e uma das condutas listadas no art. 11.\n\nAlternativa por alternativa:\nA) Errada: O rol passou a ser fechado e doloso.\nB) Errada: A mera indicação política não basta, sem dolo com fim ilícito.\nC) Errada: Exige lesividade relevante ao bem protegido.\nD) Certa: Descreve o art. 11 reformado.\nE) Errada: É preciso indicar as normas violadas.",
       "fundamento": "Lei 8.429/1992, art. 11 e § 3º\n\nDesde a reforma, atenta contra os princípios a ação ou omissão dolosa que viole os deveres de honestidade, imparcialidade e legalidade, caracterizada por uma das condutas expressamente enumeradas no art. 11. Exige-se lesividade relevante, e a indicação das normas constitucionais, legais ou infralegais violadas. A nomeação ou indicação política por detentores de mandato não é improbidade sem dolo com finalidade ilícita.  Sem a subsunção a um dos incisos, a conduta pode gerar outra responsabilidade, mas não improbidade.",
       "macete": "Rol taxativo e doloso no art. 11.",
       "erroComum": "Tratar o rol como exemplificativo.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "graduando-as conforme a espécie de ato"
     },
     "comentario": {
-      "resolucao": "A. No enriquecimento ilícito, suspensão e proibição vão até catorze anos.\n\nAlternativa por alternativa:\nA) Certa: Correta: reproduz o art. 12, I. É a resposta.\nB) Errada: Errada: no dano ao erário os prazos vão até doze anos.\nC) Errada: Errada: o art. 11 não prevê perda da função nem suspensão.\nD) Errada: Errada: as sanções podem ser isoladas ou cumuladas.\nE) Errada: Errada: exige trânsito em julgado. Por isso, não serve.",
+      "resolucao": "A. No enriquecimento ilícito, suspensão e proibição vão até catorze anos.\n\nAlternativa por alternativa:\nA) Certa: Reproduz o art. 12, I. É a resposta.\nB) Errada: No dano ao erário os prazos vão até doze anos.\nC) Errada: O art. 11 não prevê perda da função nem suspensão.\nD) Errada: As sanções podem ser isoladas ou cumuladas.\nE) Errada: Exige trânsito em julgado. Por isso, não serve.",
       "fundamento": "Lei 8.429/1992, art. 12 e § 9º\n\nO art. 12, I, prevê para o enriquecimento ilícito perda dos valores, perda da função, suspensão dos direitos políticos até catorze anos, multa equivalente ao acréscimo e proibição de contratar até catorze anos. No dano ao erário os prazos são de até doze anos, e na violação de princípios há multa e proibição de contratar até quatro anos. Podem ser aplicadas isolada ou cumulativamente e só se executam após o trânsito em julgado.  A multa tem base de cálculo diferente em cada uma das três espécies.",
       "macete": "Art. 9º: 14; art. 10: 12; art. 11: 4.",
       "erroComum": "Trocar os prazos das espécies.",
@@ -151,8 +151,8 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "regime de aplicação e de execução das sanções"
     },
     "comentario": {
-      "resolucao": "E. Só se executa após o trânsito, contando o tempo entre o acórdão e o trânsito.\n\nAlternativa por alternativa:\nA) Errada: Errada: as sanções podem ser isoladas.\nB) Errada: Errada: a multa pode chegar até o dobro, e não o triplo.\nC) Errada: Errada: o ressarcimento e a perda dos valores não são afastados.\nD) Errada: Errada: não há execução provisória.\nE) Certa: Correta: descreve o art. 12, §§ 9º e 10.",
-      "fundamento": "Lei 8.429/1992, art. 12, §§ 2º, 5º, 9º e 10\n\nA multa pode ser elevada até o dobro quando ineficaz diante da situação econômica do réu. Em atos de menor ofensa, a sanção se limita à multa, sem prejuízo do ressarcimento e da perda dos valores. As sanções só podem ser executadas após o trânsito em julgado, e, para contar a suspensão dos direitos políticos, computa-se retroativamente o tempo entre a decisão colegiada e o trânsito, evitando punir duas vezes.  A sentença deve indicar a dosimetria e justificar cada sanção escolhida para o caso.",
+      "resolucao": "E. Só se executa após o trânsito, contando o tempo entre o acórdão e o trânsito.\n\nAlternativa por alternativa:\nA) Errada: As sanções podem ser isoladas.\nB) Errada: A multa pode chegar até o dobro, e não o triplo.\nC) Errada: O ressarcimento e a perda dos valores não são afastados.\nD) Errada: Não há execução provisória.\nE) Certa: Descreve o art. 12, §§ 9º e 10.",
+      "fundamento": "Lei 8.429/1992, art. 12, §§ 2º, 5º, 9º e 10\n\nA multa pode ser elevada até o dobro quando ineficaz diante da situação econômica do réu. Em atos de menor ofensa, a sanção se limita à multa, sem prejuízo do ressarcimento e da perda dos valores. As sanções só podem ser executadas após o trânsito em julgado, e, para contar a suspensão dos direitos políticos, computa-se retroativamente o tempo entre a decisão colegiada e o trânsito, evitando punir duas vezes.  A sentença deve indicar a dosimetria e justificar cada sanção escolhida para o caso. Atenção: o art. 12, § 10 da Lei 8.429/1992 foi alcançado pela discussão da ADI 7.236 no STF; a questão cobra a letra da lei.",
       "macete": "Sem execução provisória.",
       "erroComum": "Aceitar o triplo na multa.",
       "comoBancaPensa": "Três parágrafos novos."
@@ -190,50 +190,11 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "independência das instâncias e das sanções"
     },
     "comentario": {
-      "resolucao": "A. Sanções independem de dano, salvo ressarcimento e lesão ao erário.\n\nAlternativa por alternativa:\nA) Certa: Correta: reproduz o art. 21, I. É a resposta.\nB) Errada: Errada: o ressarcimento e o art. 10 dependem de dano.\nC) Errada: Errada: não depende de rejeição das contas.\nD) Errada: Errada: a lei não trata as instâncias como absolutamente independentes.\nE) Errada: Errada: as sanções de outras esferas podem ser compensadas.",
+      "resolucao": "A. Sanções independem de dano, salvo ressarcimento e lesão ao erário.\n\nAlternativa por alternativa:\nA) Certa: Reproduz o art. 21, I. É a resposta.\nB) Errada: O ressarcimento e o art. 10 dependem de dano.\nC) Errada: Não depende de rejeição das contas.\nD) Errada: A lei não trata as instâncias como absolutamente independentes.\nE) Errada: As sanções de outras esferas podem ser compensadas.",
       "fundamento": "Lei 8.429/1992, art. 21\n\nA aplicação das sanções independe da efetiva ocorrência de dano ao patrimônio público, salvo quanto à pena de ressarcimento e às condutas do art. 10, e também da aprovação ou rejeição das contas pelo controle interno ou pelo Tribunal de Contas. A lei previu efeitos da absolvição criminal e a compensação de sanções de outras esferas, de modo que a independência não é absoluta, como sugere a alternativa D.  O Tribunal de Contas não vincula o juízo, embora suas provas e decisões possam ser consideradas.",
       "macete": "Dano só importa no ressarcimento e art. 10.",
       "erroComum": "Exigir rejeição de contas.",
       "comoBancaPensa": "Vários incisos do art. 21."
-    }
-  },
-  {
-    "id": "PCPE-54737",
-    "disciplina": "Direito Administrativo",
-    "assunto": "Improbidade administrativa",
-    "subassunto": "Prescrição interrompida",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão"
-    ],
-    "ano": 2026,
-    "origem": "Item inédito 2026; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "À luz da Lei nº 8.429/1992, com as alterações promovidas pela Lei nº 14.230/2021, no que se refere à prescrição da ação para aplicação das sanções por ato de improbidade administrativa, assinale a alternativa correta.",
-    "alternativas": [
-      "A ação para a aplicação das sanções previstas na Lei de Improbidade Administrativa prescreve em 5 (cinco) anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência.",
-      "A instauração de inquérito civil ou de processo administrativo para apuração dos ilícitos referidos na Lei interrompe o curso do prazo prescricional por, no máximo, 180 (cento e oitenta) dias corridos.",
-      "O prazo prescricional é de 8 (oito) anos, contados, no caso de infrações permanentes, a partir da data da instauração do inquérito civil destinado à apuração do ato de improbidade.",
-      "Interrompida a prescrição pelo ajuizamento da ação de improbidade administrativa, o prazo recomeça a correr do dia da interrupção, pela metade do prazo previsto no caput do art. 23 da Lei.",
-      "Encerrado o prazo de conclusão do inquérito civil, a ação deverá ser proposta no prazo de 90 (noventa) dias, se não for caso de arquivamento do inquérito civil."
-    ],
-    "gabarito": "D",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "prescrição da ação para aplicação das sanções",
-    "cognitivo": {
-      "motivo": "Regras do art. 23.",
-      "palavraCritica": "prescrição da ação para aplicação das sanções"
-    },
-    "comentario": {
-      "resolucao": "D. Ajuizada a ação, o prazo recomeça pela metade.\n\nAlternativa por alternativa:\nA) Errada: Errada: o prazo é de oito anos. Por isso, não serve.\nB) Errada: Errada: a instauração suspende, e não interrompe.\nC) Errada: Errada: nas permanentes conta da cessação da permanência.\nD) Certa: Correta: reproduz o art. 23, § 5º. É a resposta.\nE) Errada: Errada: o prazo para propor é de trinta dias.",
-      "fundamento": "Lei 8.429/1992, art. 23\n\nA ação prescreve em oito anos, contados do fato ou da cessação da permanência. O inquérito civil ou o processo administrativo suspende o prazo por até cento e oitenta dias. Interrompida a prescrição, por exemplo pelo ajuizamento da ação, ele recomeça do dia da interrupção pela metade. Encerrado o prazo do inquérito, a ação deve ser proposta em trinta dias, se não for caso de arquivamento, e não em noventa.  O item B erra ao falar em interrupção, e o item C ao trocar o termo inicial das infrações permanentes.",
-      "macete": "Interrompeu: volta pela metade.",
-      "erroComum": "Trocar suspensão por interrupção.",
-      "comoBancaPensa": "Regras do art. 23."
     }
   },
   {
@@ -268,7 +229,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "entendimentos relevantes sobre licitações e contratos"
     },
     "comentario": {
-      "resolucao": "C. Credenciamento não admite classificar licitantes: todos os aptos entram.\n\nAlternativa por alternativa:\nA) Errada: Errada: o dano pela contratação indevida costuma ser presumido.\nB) Errada: Errada: empresa em recuperação pode participar comprovando viabilidade.\nC) Certa: Correta: é o entendimento jurisprudencial sobre o instituto.\nD) Errada: Errada: normas gerais são de competência privativa da União.\nE) Errada: Errada: não há o dever retroativo descrito.",
+      "resolucao": "C. Credenciamento não admite classificar licitantes: todos os aptos entram.\n\nAlternativa por alternativa:\nA) Errada: O dano pela contratação indevida costuma ser presumido.\nB) Errada: Empresa em recuperação pode participar comprovando viabilidade.\nC) Certa: É o entendimento jurisprudencial sobre o instituto.\nD) Errada: Normas gerais são de competência privativa da União.\nE) Errada: Não há o dever retroativo descrito.",
       "fundamento": "Lei 14.133/2021, arts. 6º, XLIII, e 79\n\nO credenciamento é o procedimento de chamamento público pelo qual a Administração habilita todos os que preencham os requisitos, sem competição entre eles, motivo pelo qual critérios de classificação para escolher licitantes são ilegais. O STJ considera presumido o dano na contratação direta irregular e admite empresa em recuperação que demonstre viabilidade. Legislar sobre normas gerais de licitação cabe privativamente à União.  O instituto é usado quando há interesse em contratar vários ao mesmo tempo, com preço e condições definidos.",
       "macete": "Credenciar: aceitar todos os aptos.",
       "erroComum": "Classificar credenciados.",
@@ -307,7 +268,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "definições legais da Lei nº 14.133/2021"
     },
     "comentario": {
-      "resolucao": "D. Órgão é unidade interna, sem personalidade jurídica própria.\n\nAlternativa por alternativa:\nA) Errada: Errada: a entidade tem personalidade jurídica.\nB) Errada: Errada: agente público não exige concurso.\nC) Errada: Errada: Administração Pública abrange a indireta.\nD) Certa: Correta: é a definição de órgão. É a resposta.\nE) Errada: Errada: a Administração é o órgão ou entidade em que a administração atua.",
+      "resolucao": "D. Órgão é unidade interna, sem personalidade jurídica própria.\n\nAlternativa por alternativa:\nA) Errada: A entidade tem personalidade jurídica.\nB) Errada: Agente público não exige concurso.\nC) Errada: Administração Pública abrange a indireta.\nD) Certa: É a definição de órgão. É a resposta.\nE) Errada: Administração é o órgão ou entidade por meio do qual a Administração Pública atua (art. 6º, IV).",
       "fundamento": "Lei 14.133/2021, art. 6º\n\nPara a lei, órgão é a unidade de atuação integrante da estrutura da Administração Pública, entidade é a unidade de atuação dotada de personalidade jurídica e Administração Pública abrange a direta e a indireta de todos os entes, incluídas fundações e entidades com personalidade privada controladas. Agente público é quem exerce função, por qualquer forma de vínculo, ainda que sem concurso.  Guardar as três definições resolve boa parte das questões sobre o art. 6º.",
       "macete": "Órgão não tem personalidade.",
       "erroComum": "Trocar órgão por entidade.",
@@ -346,7 +307,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "À luz do tema fixado nas definições legais"
     },
     "comentario": {
-      "resolucao": "B. Agente público abrange qualquer vínculo, inclusive eleição ou designação.\n\nAlternativa por alternativa:\nA) Errada: Errada: órgão não tem personalidade própria.\nB) Certa: Correta: reproduz a definição legal ampla.\nC) Errada: Errada: a Administração abrange os órgãos.\nD) Errada: Errada: a descrição é a de órgão. Por isso, não serve.\nE) Errada: Errada: a Administração Pública inclui todos os entes.",
+      "resolucao": "B. Agente público abrange qualquer vínculo, inclusive eleição ou designação.\n\nAlternativa por alternativa:\nA) Errada: Órgão não tem personalidade própria.\nB) Certa: Reproduz a definição legal ampla.\nC) Errada: A Administração abrange os órgãos.\nD) Errada: A descrição é a de órgão. Por isso, não serve.\nE) Errada: A Administração Pública inclui todos os entes.",
       "fundamento": "Lei 14.133/2021, art. 6º, V\n\nA lei define agente público como o indivíduo que, em virtude de eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica integrante da Administração Pública. O conceito é amplo e alcança quem não fez concurso. Órgão e entidade são definidos separadamente, e a personalidade jurídica é o traço distintivo da entidade.  Terceirizados não se confundem com agentes, salvo quando exercem função na própria Administração.",
       "macete": "Vínculo de qualquer natureza.",
       "erroComum": "Exigir concurso.",
@@ -385,7 +346,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "responsável por elaborar e desenvolver os projetos básico e executivo"
     },
     "comentario": {
-      "resolucao": "B. Quando o contratado faz projeto básico e executivo, é contratação integrada.\n\nAlternativa por alternativa:\nA) Errada: Errada: na semi-integrada o projeto básico já existe.\nB) Certa: Correta: é a definição da integrada.\nC) Errada: Errada: a empreitada integral não inclui o projeto básico.\nD) Errada: Errada: a empreitada global é execução por preço total.\nE) Errada: Errada: o fornecimento com serviço associado envolve bens.",
+      "resolucao": "B. Quando o contratado faz projeto básico e executivo, é contratação integrada.\n\nAlternativa por alternativa:\nA) Errada: Na semi-integrada o projeto básico já existe.\nB) Certa: É a definição da integrada.\nC) Errada: A empreitada integral não inclui o projeto básico.\nD) Errada: A empreitada global é execução por preço total.\nE) Errada: O fornecimento com serviço associado envolve bens.",
       "fundamento": "Lei 14.133/2021, art. 6º, XXXII e XXXIII\n\nNa contratação integrada, o contratado é responsável por elaborar e desenvolver os projetos básico e executivo, executar obras e serviços, fornecer bens ou prestar serviços especiais e realizar as demais operações para a entrega final do objeto. Na semi-integrada, o contratado elabora e desenvolve o projeto executivo, a partir de projeto básico fornecido. A empreitada integral é entrega completa, mas com projetos definidos previamente.  O anteprojeto é o documento que orienta a contratação integrada antes de existirem os projetos.",
       "macete": "Integrada: inclui o projeto básico.",
       "erroComum": "Trocar integrada por semi-integrada.",
@@ -424,7 +385,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "reorganizou as modalidades de licitação"
     },
     "comentario": {
-      "resolucao": "E. São cinco: pregão, concorrência, concurso, leilão e diálogo competitivo.\n\nAlternativa por alternativa:\nA) Errada: Errada: tomada de preços e convite foram extintos.\nB) Errada: Errada: a lei veda combinar modalidades.\nC) Errada: Errada: credenciamento não é modalidade.\nD) Errada: Errada: a tomada de preços foi extinta e não se cria modalidade.\nE) Certa: Correta: é o rol do art. 28. É a resposta.",
+      "resolucao": "E. São cinco: pregão, concorrência, concurso, leilão e diálogo competitivo.\n\nAlternativa por alternativa:\nA) Errada: Tomada de preços e convite foram extintos.\nB) Errada: A lei veda combinar modalidades.\nC) Errada: Credenciamento não é modalidade.\nD) Errada: A tomada de preços foi extinta e não se cria modalidade.\nE) Certa: É o rol do art. 28. É a resposta.",
       "fundamento": "Lei 14.133/2021, art. 28\n\nO art. 28 lista como modalidades o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo. O § 2º veda a criação de outras modalidades ou a combinação das existentes. Convite e tomada de preços, do regime anterior, deixaram de existir, e o credenciamento, junto com a pré-qualificação, o registro de preços e o manifestação de interesse, integra os procedimentos auxiliares.  O rol de cinco modalidades é um dos pontos mais cobrados da lei nova.",
       "macete": "Cinco modalidades, sem combinar.",
       "erroComum": "Incluir credenciamento.",
@@ -463,7 +424,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "conceitos legais das modalidades de licitação"
     },
     "comentario": {
-      "resolucao": "C. Pregão é obrigatório para bens comuns, por menor preço ou maior desconto.\n\nAlternativa por alternativa:\nA) Errada: Errada: a descrição é de pregão. Por isso, não serve.\nB) Errada: Errada: a descrição é de concurso. Por isso, não serve.\nC) Certa: Correta: reproduz a definição legal.\nD) Errada: Errada: a descrição é de leilão. Por isso, não serve.\nE) Errada: Errada: a descrição é de concorrência.",
+      "resolucao": "C. Pregão é obrigatório para bens comuns, por menor preço ou maior desconto.\n\nAlternativa por alternativa:\nA) Errada: A descrição é de pregão. Por isso, não serve.\nB) Errada: A descrição é de concurso. Por isso, não serve.\nC) Certa: Reproduz a definição legal.\nD) Errada: A descrição é de leilão. Por isso, não serve.\nE) Errada: A descrição é de concorrência.",
       "fundamento": "Lei 14.133/2021, art. 6º, XXXVIII a XLII\n\nA lei define a concorrência para bens e serviços especiais e obras e serviços de engenharia; o concurso para trabalho técnico, científico ou artístico, com julgamento por melhor técnica ou conteúdo; o leilão para alienação de bens pelo maior lance; o pregão para bens e serviços comuns, por menor preço ou maior desconto; e o diálogo competitivo para soluções a desenvolver. As alternativas apenas trocam os nomes.  Ler cada definição até o fim evita cair em uma permutação de nomes.",
       "macete": "Cada definição com seu nome.",
       "erroComum": "Trocar os nomes das modalidades.",

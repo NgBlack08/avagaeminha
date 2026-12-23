@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE424 = [
       "palavraCritica": "condicionar o uso e o gozo de bens"
     },
     "comentario": {
-      "resolucao": "B. Condicionar uso de bens e direitos em prol da coletividade é polícia.\n\nAlternativa por alternativa:\nA) Errada: Errada: regulamentar edita normas para executar leis.\nB) Certa: Correta: é o conceito de poder de polícia.\nC) Errada: Errada: hierárquico organiza a Administração.\nD) Errada: Errada: disciplinar pune quem tem vínculo especial.\nE) Errada: Errada: poder extroverso é a capacidade de impor atos, não essa definição específica.",
+      "resolucao": "B. Condicionar uso de bens e direitos em prol da coletividade é polícia.\n\nAlternativa por alternativa:\nA) Errada: Regulamentar edita normas para executar leis.\nB) Certa: É o conceito de poder de polícia.\nC) Errada: Hierárquico organiza a Administração.\nD) Errada: Disciplinar pune quem tem vínculo especial.\nE) Errada: Poder extroverso é a capacidade de impor atos, não essa definição específica.",
       "fundamento": "Conceito de poder de polícia\n\nO poder de polícia é a faculdade de que dispõe a Administração para condicionar e restringir o uso e o gozo de bens, atividades e direitos individuais em benefício da coletividade ou do próprio Estado, definição atribuída a Hely Lopes Meirelles e compatível com o art. 78 do Código Tributário Nacional. O poder extroverso designa a capacidade do Estado de criar unilateralmente obrigações para terceiros, ideia mais ampla que abrange várias atuações e não é a resposta esperada para essa descrição.",
       "macete": "Condicionar bens pela coletividade: polícia.",
       "erroComum": "Escolher o termo mais sofisticado sem olhar a definição.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE424 = [
       "palavraCritica": "fiscalização de rotina, autuou estabelecimento"
     },
     "comentario": {
-      "resolucao": "D. Sanção administrativa depende de lei: só a lei pode instituí-la.\n\nAlternativa por alternativa:\nA) Errada: Errada: a presunção de legitimidade é relativa.\nB) Errada: Errada: vingança pessoal é desvio de finalidade, e não excesso.\nC) Errada: Errada: a multa é cobrada em juízo, sem autoexecutoriedade.\nD) Certa: Correta: a criação de sanções obedece à reserva legal.\nE) Errada: Errada: medida cautelar pode ser imediata, com defesa posterior.",
+      "resolucao": "D. Sanção administrativa depende de lei: só a lei pode instituí-la.\n\nAlternativa por alternativa:\nA) Errada: A presunção de legitimidade é relativa.\nB) Errada: Vingança pessoal é desvio de finalidade, e não excesso.\nC) Errada: A multa é cobrada em juízo, sem autoexecutoriedade.\nD) Certa: A criação de sanções obedece à reserva legal.\nE) Errada: Medida cautelar pode ser imediata, com defesa posterior.",
       "fundamento": "Sanções e medidas cautelares\n\nA Administração só pune quando a lei prevê a sanção, ainda que o regulamento detalhe condutas dentro dos parâmetros legais. Os atos gozam de presunção relativa, que admite prova em contrário. Motivo pessoal revela desvio de finalidade. A multa não é autoexecutória: se não paga, cobra-se por execução fiscal. A interdição cautelar, em situação de risco, pode ser adotada de imediato, com contraditório diferido, o que o art. 45 da Lei 9.784/1999 admite em casos de risco iminente.",
       "macete": "Sem lei, não há sanção.",
       "erroComum": "Exigir defesa prévia mesmo em medida urgente.",
@@ -111,7 +111,7 @@ const QUESTOES_PCPE_LOTE424 = [
       "palavraCritica": "Caracteriza exercício de poder de polícia administrativa"
     },
     "comentario": {
-      "resolucao": "C. Multar restaurante que violou normas de saúde é polícia administrativa.\n\nAlternativa por alternativa:\nA) Errada: Errada: suspender servidor é poder disciplinar.\nB) Errada: Errada: a sindicância apura falta de servidor, é disciplinar.\nC) Certa: Correta: atinge particular em geral, pela proteção da saúde.\nD) Errada: Errada: julgar recurso de licença de servidor é gestão de pessoal.",
+      "resolucao": "C. Multar restaurante que violou normas de saúde é polícia administrativa.\n\nAlternativa por alternativa:\nA) Errada: Suspender servidor é poder disciplinar.\nB) Errada: A sindicância apura falta de servidor, é disciplinar.\nC) Certa: Atinge particular em geral, pela proteção da saúde.\nD) Errada: Julgar recurso de licença de servidor é gestão de pessoal.",
       "fundamento": "Supremacia geral e especial\n\nA polícia se funda na supremacia geral do Estado sobre todos os administrados. O restaurante não tem vínculo especial com o órgão sanitário: sofre multa por violar normas que protegem a saúde pública, o que é típico da polícia administrativa. Já a suspensão e a sindicância de servidor decorrem do poder disciplinar, e o pedido de licença para tratar de interesses particulares se insere na relação funcional. A presença de vínculo específico é o critério para separar esses poderes.",
       "macete": "Sem vínculo, é polícia.",
       "erroComum": "Ver polícia em qualquer punição.",
@@ -150,7 +150,7 @@ const QUESTOES_PCPE_LOTE424 = [
       "palavraCritica": "meios de atuação do poder de polícia"
     },
     "comentario": {
-      "resolucao": "E. III e IV estão certos: licença é vinculada e o alvará veicula licença ou autorização.\n\nAlternativa por alternativa:\nA) Errada: Errada: I e II são falsos. Por isso, não serve.\nB) Errada: Errada: I é falso. Por isso, não serve.\nC) Errada: Errada: I é falso. Por isso, não serve.\nD) Errada: Errada: II é falso. Por isso, não serve.\nE) Certa: Correta: apenas III e IV procedem. É a resposta.",
+      "resolucao": "E. III e IV estão certos: licença é vinculada e o alvará veicula licença ou autorização.\n\nAlternativa por alternativa:\nA) Errada: I e II são falsos. Por isso, não serve.\nB) Errada: I é falso. Por isso, não serve.\nC) Errada: I é falso. Por isso, não serve.\nD) Errada: II é falso. Por isso, não serve.\nE) Certa: Apenas III e IV procedem. É a resposta.",
       "fundamento": "Atos de consentimento\n\nA licença é ato vinculado: cumpridos os requisitos legais, a Administração não pode negá-la. A autorização é discricionária e precária, e por isso o item II, que a descreve como vinculada e definitiva, erra. O alvará é o instrumento que formaliza tanto a licença quanto a autorização. O item I é falso porque a delegação de polícia à iniciativa privada em geral não é admitida apenas pela prestação de serviço público; o STF exige entidade da Administração indireta com requisitos específicos.",
       "macete": "Licença vinculada; autorização discricionária.",
       "erroComum": "Trocar as definições de autorização e licença.",
@@ -189,7 +189,7 @@ const QUESTOES_PCPE_LOTE424 = [
       "palavraCritica": "de acordo com a jurisprudência do STF"
     },
     "comentario": {
-      "resolucao": "C. Só o II é certo: a ordem de polícia não se delega a pessoa privada.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item II está certo. Por isso, não serve.\nB) Errada: Errada: o item I está errado. Por isso, não serve.\nC) Certa: Correta: apenas a II procede. É a resposta.\nD) Errada: Errada: I e III são falsos. Por isso, não serve.\nE) Errada: Errada: o item III é falso. Por isso, não serve.",
+      "resolucao": "C. Só o II é certo: a ordem de polícia não se delega a pessoa privada.\n\nAlternativa por alternativa:\nA) Errada: O item II está certo. Por isso, não serve.\nB) Errada: O item I está errado. Por isso, não serve.\nC) Certa: Apenas a II procede. É a resposta.\nD) Errada: I e III são falsos. Por isso, não serve.\nE) Errada: O item III é falso. Por isso, não serve.",
       "fundamento": "Taxa e fase normativa\n\nA taxa de polícia exige o efetivo exercício do poder; a utilização potencial vale para serviços públicos específicos e divisíveis, conforme o art. 145, II, da Constituição. O STF tem presumido o exercício quando há órgão fiscalizador estruturado, mas não dispensa a atividade. A ordem de polícia, de natureza legislativa, não é delegável a pessoa de direito privado, o que confirma a II. A polícia militar atua preventivamente e na preservação da ordem, e a polícia judiciária não exerce função jurisdicional.",
       "macete": "Ordem não se delega; taxa de polícia: exercício efetivo.",
       "erroComum": "Aceitar o potencial também para a polícia.",
@@ -228,7 +228,7 @@ const QUESTOES_PCPE_LOTE424 = [
       "palavraCritica": "o Estado limita o exercício de direitos individuais"
     },
     "comentario": {
-      "resolucao": "C. Limitar direitos individuais em benefício do interesse público é polícia.\n\nAlternativa por alternativa:\nA) Errada: Errada: hierarquia organiza a estrutura interna.\nB) Errada: Errada: disciplinar apura e pune infrações funcionais.\nC) Certa: Correta: é o poder de polícia. É a resposta.\nD) Errada: Errada: regulamentar detalha leis. Por isso, não serve.\nE) Errada: Errada: normativo é a edição de atos gerais.",
+      "resolucao": "C. Limitar direitos individuais em benefício do interesse público é polícia.\n\nAlternativa por alternativa:\nA) Errada: Hierarquia organiza a estrutura interna.\nB) Errada: Disciplinar apura e pune infrações funcionais.\nC) Certa: É o poder de polícia. É a resposta.\nD) Errada: Regulamentar detalha leis. Por isso, não serve.\nE) Errada: Normativo é a edição de atos gerais.",
       "fundamento": "Poder-dever de polícia\n\nOs poderes administrativos são instrumentais, ou seja, poderes-deveres: a autoridade competente deve usá-los quando o interesse público exigir. Entre eles, o de polícia é o que limita e condiciona o exercício de direitos e liberdades dos particulares, em favor de valores como segurança, saúde e meio ambiente. O conceito está no art. 78 do Código Tributário Nacional. Os demais poderes atuam na organização interna, na disciplina ou na produção de normas de execução.",
       "macete": "Limitar direitos: polícia.",
       "erroComum": "Confundir o dever de agir com outro poder.",
@@ -267,8 +267,8 @@ const QUESTOES_PCPE_LOTE424 = [
       "palavraCritica": "direito de propriedade e desapropriação"
     },
     "comentario": {
-      "resolucao": "C. A polícia atua por normas gerais e por atos concretos, como sanções.\n\nAlternativa por alternativa:\nA) Errada: Errada: a desapropriação não se restringe a bens imóveis.\nB) Errada: Errada: a polícia administrativa não se reserva a controle interno e polícia civil.\nC) Certa: Correta: normas e atos individuais são meios de polícia.\nD) Errada: Errada: passar cabos sob um imóvel pede servidão, mas a descrição oferecida não confirma a opção.\nE) Errada: Errada: o tombamento pode ser compulsório.",
-      "fundamento": "Polícia, servidão e tombamento\n\nA atividade de polícia se realiza por atos normativos de alcance geral, como regulamentos, e por atos concretos, como multas, interdições e apreensões. A desapropriação alcança móveis, semoventes e direitos, não somente imóveis. O tombamento pode ser voluntário ou compulsório, com processo e defesa do proprietário. A polícia administrativa é exercida por órgãos variados de cada ente. A opção sobre servidão é condicionada a detalhes que o gabarito não aceita como afirmação completa.",
+      "resolucao": "C. A polícia atua por normas gerais e por atos concretos, como sanções.\n\nAlternativa por alternativa:\nA) Errada: A desapropriação não se restringe a bens imóveis.\nB) Errada: A polícia administrativa não se reserva a controle interno e polícia civil.\nC) Certa: Normas e atos individuais são meios de polícia.\nD) Errada: O Município não pode instituir servidão sobre bem do Estado.\nE) Errada: O tombamento pode ser compulsório.",
+      "fundamento": "Polícia, servidão e tombamento\n\nA atividade de polícia se realiza por atos normativos de alcance geral, como regulamentos, e por atos concretos, como multas, interdições e apreensões. A desapropriação alcança móveis, semoventes e direitos, não somente imóveis. O tombamento pode ser voluntário ou compulsório, com processo e defesa do proprietário. A polícia administrativa é exercida por órgãos variados de cada ente. Já a servidão sobre bem estadual não pode ser imposta pelo Município, pois o art. 2º, § 2º, do Decreto-Lei 3.365/1941 só permite a intervenção do ente mais abrangente sobre bens do menos abrangente.",
       "macete": "Geral e concreto: dois meios de polícia.",
       "erroComum": "Imaginar que desapropriação só recai sobre imóveis.",
       "comoBancaPensa": "A certa é a afirmação ampla sobre os meios de atuação."
@@ -306,7 +306,7 @@ const QUESTOES_PCPE_LOTE424 = [
       "palavraCritica": "respeito do poder de polícia administrativa"
     },
     "comentario": {
-      "resolucao": "E. A coerção de polícia é reservada a agentes públicos.\n\nAlternativa por alternativa:\nA) Errada: Errada: a taxa não toma como base a capacidade econômica do contribuinte.\nB) Errada: Errada: a taxa remunera o custo e não serve como indutor de comportamento.\nC) Errada: Errada: o poder de polícia é remunerado por taxa, e não por preço público.\nD) Errada: Errada: a polícia também impõe deveres de fazer.\nE) Certa: Correta: a imposição coercitiva não se entrega a terceiros privados.",
+      "resolucao": "E. A coerção de polícia é reservada a agentes públicos.\n\nAlternativa por alternativa:\nA) Errada: A taxa não toma como base a capacidade econômica do contribuinte.\nB) Errada: A taxa remunera o custo e não serve como indutor de comportamento.\nC) Errada: O poder de polícia é remunerado por taxa, e não por preço público.\nD) Errada: A polícia também impõe deveres de fazer.\nE) Certa: A imposição coercitiva não se entrega a terceiros privados.",
       "fundamento": "Taxa e indelegabilidade\n\nA taxa de polícia tem de guardar correlação com o custo da atuação, e não pode ser convertida em preço público, porque a atividade é típica do Estado. Os deveres podem ser de não fazer, de fazer e de tolerar. A imposição coercitiva, com uso de autoridade, cabe a agentes públicos; particulares podem apenas executar atos materiais de apoio, e o STF admite delegação às entidades privadas da Administração indireta que preencham requisitos, cujos empregados são agentes públicos.",
       "macete": "Coerção: agentes públicos.",
       "erroComum": "Acreditar que taxa pode variar pela capacidade financeira.",
@@ -345,7 +345,7 @@ const QUESTOES_PCPE_LOTE424 = [
       "palavraCritica": "O poder de polícia administrativa do Estado"
     },
     "comentario": {
-      "resolucao": "B. A polícia se dirige ao interesse coletivo, e não a um só indivíduo.\n\nAlternativa por alternativa:\nA) Errada: Errada: a autoexecutoriedade dispensa autorização judicial prévia.\nB) Certa: Correta: a finalidade é o interesse geral.\nC) Errada: Errada: a remuneração é por taxa, e não por tarifa.\nD) Errada: Errada: a restrição depende de lei.\nE) Errada: Errada: protege interesses coletivos, não meramente individuais.",
+      "resolucao": "B. A polícia se dirige ao interesse coletivo, e não a um só indivíduo.\n\nAlternativa por alternativa:\nA) Errada: A autoexecutoriedade dispensa autorização judicial prévia.\nB) Certa: A finalidade é o interesse geral.\nC) Errada: A remuneração é por taxa, e não por tarifa.\nD) Errada: A restrição depende de lei.\nE) Errada: Protege interesses coletivos, não meramente individuais.",
       "fundamento": "Finalidade da polícia\n\nO poder de polícia existe para compatibilizar os direitos de cada um com o bem-estar de todos. Por isso se dirige ao interesse da coletividade e nunca à satisfação de um interesse particular, sob pena de desvio de finalidade. Ele decorre da lei, é dotado de autoexecutoriedade em certos casos e, quando cobrado, gera taxa, prevista no art. 145, II, da Constituição. Não basta a vontade da autoridade para restringir a liberdade ou a propriedade: exige-se base legal.",
       "macete": "Polícia serve ao coletivo.",
       "erroComum": "Aceitar restrição sem lei.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE424 = [
       "palavraCritica": "produção avícola"
     },
     "comentario": {
-      "resolucao": "D. Registrar e fiscalizar granjas é polícia, remunerada por taxa.\n\nAlternativa por alternativa:\nA) Errada: Errada: regulamentar não fiscaliza estabelecimentos.\nB) Errada: Errada: não se trata de editar normas.\nC) Errada: Errada: a remuneração da polícia é taxa, e não preço público.\nD) Certa: Correta: controle de higiene e produção com taxa.\nE) Errada: Errada: polícia judiciária apura crimes.",
+      "resolucao": "D. Registrar e fiscalizar granjas é polícia, remunerada por taxa.\n\nAlternativa por alternativa:\nA) Errada: Regulamentar não fiscaliza estabelecimentos.\nB) Errada: Não se trata de editar normas.\nC) Errada: A remuneração da polícia é taxa, e não preço público.\nD) Certa: Controle de higiene e produção com taxa.\nE) Errada: Polícia judiciária apura crimes.",
       "fundamento": "Taxa pelo exercício da polícia\n\nAnalisar requisitos de registro, medir distâncias entre granjas e controlar a qualidade são atos de consentimento e fiscalização, motivados por higiene e disciplina da produção, o que o art. 78 do Código Tributário Nacional descreve como poder de polícia. O art. 145, II, da Constituição e o art. 77 do CTN autorizam a taxa pelo exercício regular desse poder. O preço público remunera serviços ou bens de natureza contratual, o que não se aplica à atividade de império.",
       "macete": "Polícia paga com taxa.",
       "erroComum": "Trocar taxa por preço público.",
@@ -423,7 +423,7 @@ const QUESTOES_PCPE_LOTE424 = [
       "palavraCritica": "No que se refere aos poderes administrativos"
     },
     "comentario": {
-      "resolucao": "E. Algumas atividades de polícia se dividem entre os entes conforme o interesse.\n\nAlternativa por alternativa:\nA) Errada: Errada: hierárquico e disciplinar são poderes distintos.\nB) Errada: Errada: a descrição é do poder hierárquico.\nC) Errada: Errada: lei delegada não se confunde com poder regulamentar.\nD) Errada: Errada: há margem de discricionariedade no exercício.\nE) Certa: Correta: interesses comuns permitem repartição entre os entes.",
+      "resolucao": "E. Algumas atividades de polícia se dividem entre os entes conforme o interesse.\n\nAlternativa por alternativa:\nA) Errada: Hierárquico e disciplinar são poderes distintos.\nB) Errada: A descrição é do poder hierárquico.\nC) Errada: Lei delegada não se confunde com poder regulamentar.\nD) Errada: Há margem de discricionariedade no exercício.\nE) Certa: Interesses comuns permitem repartição entre os entes.",
       "fundamento": "Repartição da competência de polícia\n\nEm regra, fiscaliza quem pode legislar sobre a matéria. Há, porém, assuntos de interesse simultâneo, como trânsito, meio ambiente e saúde, em que a fiscalização é partilhada entre União, Estados e Municípios, cada um nos limites de sua competência, o que se relaciona com o art. 23 da Constituição. A lei delegada do art. 68 é ato legislativo, e não regulamento. A discricionariedade, dentro da lei, é atributo comum da polícia, ao lado da autoexecutoriedade e da coercibilidade.",
       "macete": "Competência para legislar e fiscalizar pode ser partilhada.",
       "erroComum": "Negar qualquer discricionariedade na polícia.",

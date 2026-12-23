@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE430 = [
       "palavraCritica": "Em relação ao controle da administração pública"
     },
     "comentario": {
-      "resolucao": "C. Estão certos II e III: denúncia ao TCU e distinção entre controle externo e interno.\n\nAlternativa por alternativa:\nA) Errada: Errada: inclui o item I, que atribui ao TCU declaração de inconstitucionalidade inexistente.\nB) Errada: Errada: inclui o item IV, que confunde o registro de admissões com controle judicial sentencial.\nC) Certa: Correta: II reproduz o art. 74, § 2º, e III separa bem os dois controles.\nD) Errada: Errada: traz os itens I e IV, ambos equivocados quanto ao órgão e ao efeito.\nE) Errada: Errada: repete os dois equívocos dos itens I e IV.",
+      "resolucao": "C. Estão certos II e III: denúncia ao TCU e distinção entre controle externo e interno.\n\nAlternativa por alternativa:\nA) Errada: Inclui o item I, que atribui ao TCU declaração de inconstitucionalidade inexistente.\nB) Errada: Inclui o item IV, que confunde o registro de admissões com controle judicial sentencial.\nC) Certa: II reproduz o art. 74, § 2º, e III separa bem os dois controles.\nD) Errada: Traz os itens I e IV, ambos equivocados quanto ao órgão e ao efeito.\nE) Errada: Repete os dois equívocos dos itens I e IV.",
       "fundamento": "CF, arts. 70 a 74\n\nO art. 71 da Constituição permite ao TCU assinar prazo para o cumprimento da lei e, se não atendido, sustar o ato impugnado, comunicando as Casas do Congresso; declarar inconstitucionalidade não é a consequência. O art. 74, § 2º, legitima qualquer cidadão, partido, associação ou sindicato a denunciar irregularidades. O controle externo cabe ao Congresso com o TCU, e o interno a cada Poder. O exame da legalidade das admissões é controle de registro do tribunal de contas, com exclusão das nomeações em comissão.",
       "macete": "Sustar não é declarar inconstitucional.",
       "erroComum": "Atribuir ao TCU poderes de jurisdição constitucional.",
@@ -72,7 +72,7 @@ const QUESTOES_PCPE_LOTE430 = [
       "palavraCritica": "controle exercido pela administração pública, julgue"
     },
     "comentario": {
-      "resolucao": "A. Só I e II: sigilo disciplinar da OAB e limite do acesso do MP a relatórios de inteligência.\n\nAlternativa por alternativa:\nA) Certa: Correta: I e II refletem a orientação do STJ sobre sigilo e controle externo policial.\nB) Errada: Errada: o item IV contraria a lei, que proíbe o MP de defender o ato impugnado.\nC) Errada: Errada: o item III dirige o recurso direto à autoridade superior, ao contrário da lei federal.\nD) Errada: Errada: III e IV estão ambos errados pelas razões legais.",
+      "resolucao": "A. Só I e II: sigilo disciplinar da OAB e limite do acesso do MP a relatórios de inteligência.\n\nAlternativa por alternativa:\nA) Certa: I e II refletem a orientação do STJ sobre sigilo e controle externo policial.\nB) Errada: O item IV contraria a lei, que proíbe o MP de defender o ato impugnado.\nC) Errada: O item III dirige o recurso direto à autoridade superior, ao contrário da lei federal.\nD) Errada: III e IV estão ambos errados pelas razões legais.",
       "fundamento": "Lei 9.784/1999 e Lei 4.717/1965\n\nNa Lei 9.784/1999, o recurso cabe por razões de legalidade e de mérito, mas é dirigido à autoridade que proferiu a decisão, que o encaminha à superior se não reconsiderar (art. 56, § 1º). Na ação popular, o art. 6º, § 4º, da Lei 4.717/1965 veda ao Ministério Público assumir a defesa do ato. Já a jurisprudência do STJ exige autorização judicial para o acesso a processos disciplinares da OAB e limita o controle externo policial aos relatórios ligados à investigação criminal.",
       "macete": "Recurso vai primeiro a quem decidiu.",
       "erroComum": "Esquecer a vedação ao MP na ação popular.",
@@ -111,7 +111,7 @@ const QUESTOES_PCPE_LOTE430 = [
       "palavraCritica": "Um dos critérios para se classificar o controle"
     },
     "comentario": {
-      "resolucao": "B. Só o item II: o controle parlamentar alcança os demais Poderes e suas administrações indiretas.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item II está certo, pois o Legislativo fiscaliza os outros Poderes.\nB) Certa: Correta: apenas II, já que o administrativo pode ser provocado e o judicial alcança discricionários.\nC) Errada: Errada: o Judiciário controla a legalidade também de atos discricionários.\nD) Errada: Errada: o controle administrativo pode ser provocado pelo administrado.\nE) Errada: Errada: I e III estão ambos incorretos.",
+      "resolucao": "B. Só o item II: o controle parlamentar alcança os demais Poderes e suas administrações indiretas.\n\nAlternativa por alternativa:\nA) Errada: O item II está certo, pois o Legislativo fiscaliza os outros Poderes.\nB) Certa: Apenas II, já que o administrativo pode ser provocado e o judicial alcança discricionários.\nC) Errada: O Judiciário controla a legalidade também de atos discricionários.\nD) Errada: O controle administrativo pode ser provocado pelo administrado.\nE) Errada: I e III estão ambos incorretos.",
       "fundamento": "Controle por órgão executor\n\nQuanto ao órgão, o controle pode ser administrativo, legislativo ou judicial. O administrativo decorre da autotutela e pode ser de ofício ou provocado, por recursos, representações e petições. O parlamentar alcança o Executivo e os demais Poderes, incluídas as entidades da administração indireta, com apoio do tribunal de contas. O judicial não se limita aos atos vinculados: aprecia a legalidade e a legitimidade dos discricionários, sem substituir o mérito administrativo. Assim, só o item II procede.",
       "macete": "Controle judicial também pega o discricionário, pela legalidade.",
       "erroComum": "Achar que só atos vinculados vão ao juiz.",
@@ -150,7 +150,7 @@ const QUESTOES_PCPE_LOTE430 = [
       "palavraCritica": "A respeito de controle na administração pública"
     },
     "comentario": {
-      "resolucao": "A. Só I: gestão vai além da legalidade, e o controle dos tribunais é predominantemente posterior.\n\nAlternativa por alternativa:\nA) Certa: Correta: o controle de legalidade verifica a conformidade com normas e padrões.\nB) Errada: Errada: o item III é falso, pois predomina o controle posterior nos tribunais de contas.\nC) Errada: Errada: o item II limita o controle de gestão à legalidade e legitimidade.\nD) Errada: Errada: II e III são falsos. Por isso, não serve.\nE) Errada: Errada: nem todos estão certos. Por isso, não serve.",
+      "resolucao": "A. Só I: gestão vai além da legalidade, e o controle dos tribunais é predominantemente posterior.\n\nAlternativa por alternativa:\nA) Certa: O controle de legalidade verifica a conformidade com normas e padrões.\nB) Errada: O item III é falso, pois predomina o controle posterior nos tribunais de contas.\nC) Errada: O item II limita o controle de gestão à legalidade e legitimidade.\nD) Errada: II e III são falsos. Por isso, não serve.\nE) Errada: Nem todos estão certos. Por isso, não serve.",
       "fundamento": "Critérios de controle externo\n\nA Constituição, no art. 70, fala em legalidade, legitimidade, economicidade, aplicação de subvenções e renúncia de receitas, e o controle de gestão examina também resultados, eficiência e eficácia, não apenas legalidade e legitimidade. Quanto ao momento, o controle pode ser prévio, concomitante ou posterior; nos tribunais de contas prevalece o posterior, com fiscalizações de atos já praticados. O item I define corretamente o controle de legalidade como confronto entre a conduta e a norma.",
       "macete": "Gestão olha resultado, não só a lei.",
       "erroComum": "Supor que o tribunal de contas autoriza antes.",
@@ -188,7 +188,7 @@ const QUESTOES_PCPE_LOTE430 = [
       "palavraCritica": "O controle financeiro da administração pública"
     },
     "comentario": {
-      "resolucao": "C. A fiscalização financeira cabe ao controle externo e ao sistema de controle interno.\n\nAlternativa por alternativa:\nA) Errada: Errada: há também o controle externo a cargo do Legislativo com o tribunal de contas.\nB) Errada: Errada: há também o sistema de controle interno de cada Poder.\nC) Certa: Correta: é o desenho do art. 70 da Constituição.\nD) Errada: Errada: não há hierarquia de complementação; os dois atuam paralelamente.",
+      "resolucao": "C. A fiscalização financeira cabe ao controle externo e ao sistema de controle interno.\n\nAlternativa por alternativa:\nA) Errada: Há também o controle externo a cargo do Legislativo com o tribunal de contas.\nB) Errada: Há também o sistema de controle interno de cada Poder.\nC) Certa: É o desenho do art. 70 da Constituição.\nD) Errada: Não há hierarquia de complementação; os dois atuam paralelamente.",
       "fundamento": "CF, art. 70\n\nO art. 70 da Constituição determina que a fiscalização contábil, financeira, orçamentária, operacional e patrimonial seja exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder. O modelo se reproduz nos Estados e Municípios. Os dois atuam de forma integrada: o art. 74 manda o controle interno apoiar o externo em sua missão. Não se trata de exclusividade de um deles nem de controle interno apenas completado pelo externo.",
       "macete": "Interno e externo coexistem e cooperam.",
       "erroComum": "Escolher a fórmula que subordina um ao outro.",
@@ -227,7 +227,7 @@ const QUESTOES_PCPE_LOTE430 = [
       "palavraCritica": "investigar a atividade administrativa bem como o resultado"
     },
     "comentario": {
-      "resolucao": "D. Avaliar conveniência, oportunidade e resultado é controle de mérito.\n\nAlternativa por alternativa:\nA) Errada: Errada: é a classificação quanto ao órgão executor, e não quanto ao aspecto examinado.\nB) Errada: Errada: também se refere ao órgão que o exerce.\nC) Errada: Errada: a legalidade compara o ato com a norma, sem avaliar conveniência.\nD) Certa: Correta: o mérito examina conveniência, oportunidade e resultado.\nE) Errada: Errada: interno indica a posição do órgão controlador, e não o que se examina.",
+      "resolucao": "D. Avaliar conveniência, oportunidade e resultado é controle de mérito.\n\nAlternativa por alternativa:\nA) Errada: É a classificação quanto ao órgão executor, e não quanto ao aspecto examinado.\nB) Errada: Também se refere ao órgão que o exerce.\nC) Errada: A legalidade compara o ato com a norma, sem avaliar conveniência.\nD) Certa: O mérito examina conveniência, oportunidade e resultado.\nE) Errada: Interno indica a posição do órgão controlador, e não o que se examina.",
       "fundamento": "Aspectos do controle: legalidade e mérito\n\nQuanto ao aspecto examinado, o controle é de legalidade, quando confronta o ato com a ordem jurídica, ou de mérito, quando avalia a conveniência e a oportunidade, além do resultado alcançado. O mérito é exercido em regra pela própria Administração, que pode revogar atos inconvenientes; o Judiciário não o substitui. Administrativo, legislativo e interno são critérios ligados ao órgão ou à posição de quem controla, e não ao conteúdo examinado.",
       "macete": "Conveniência e oportunidade indicam mérito.",
       "erroComum": "Confundir o critério do órgão com o do aspecto.",
@@ -266,7 +266,7 @@ const QUESTOES_PCPE_LOTE430 = [
       "palavraCritica": "Os sistemas de controle são o conjunto de instrumentos"
     },
     "comentario": {
-      "resolucao": "B. A inafastabilidade do art. 5º, XXXV, mostra que o Brasil adota jurisdição una.\n\nAlternativa por alternativa:\nA) Errada: Errada: o tribunal de contas não forma contencioso administrativo com coisa julgada judicial.\nB) Certa: Correta: nenhuma lesão ou ameaça a direito foge ao Judiciário.\nC) Errada: Errada: a função jurisdicional não é da Administração no modelo brasileiro.\nD) Errada: Errada: não há jurisdição dual; decisões do Legislativo podem ser revistas em legalidade.\nE) Errada: Errada: o sistema francês é o do contencioso, oposto ao descrito.",
+      "resolucao": "B. A inafastabilidade do art. 5º, XXXV, mostra que o Brasil adota jurisdição una.\n\nAlternativa por alternativa:\nA) Errada: O tribunal de contas não forma contencioso administrativo com coisa julgada judicial.\nB) Certa: Nenhuma lesão ou ameaça a direito foge ao Judiciário.\nC) Errada: A função jurisdicional não é da Administração no modelo brasileiro.\nD) Errada: Não há jurisdição dual; decisões do Legislativo podem ser revistas em legalidade.\nE) Errada: O sistema francês é o do contencioso, oposto ao descrito.",
       "fundamento": "CF, art. 5º, XXXV\n\nHá dois sistemas clássicos de controle da Administração: o de jurisdição una, de origem inglesa, em que só o Judiciário decide com definitividade, e o dual ou contencioso administrativo, de origem francesa, com jurisdição administrativa própria. O Brasil adota o primeiro, conforme o art. 5º, XXXV: a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito. As decisões administrativas, inclusive de tribunais de contas, podem ser revistas quanto à legalidade.",
       "macete": "Brasil: jurisdição una, sem contencioso.",
       "erroComum": "Trocar sistema inglês por francês.",
@@ -305,7 +305,7 @@ const QUESTOES_PCPE_LOTE430 = [
       "palavraCritica": "O controle exercido por determinado órgão público"
     },
     "comentario": {
-      "resolucao": "A. Controle sobre os próprios departamentos é interno.\n\nAlternativa por alternativa:\nA) Certa: Correta: quem controla e quem é controlado integram a mesma estrutura.\nB) Errada: Errada: legalidade é o aspecto examinado, não a posição do controlador.\nC) Errada: Errada: externo vem de Poder ou órgão diverso da estrutura controlada.\nD) Errada: Errada: concomitante indica o momento do controle.\nE) Errada: Errada: provocado indica a forma de instauração.",
+      "resolucao": "A. Controle sobre os próprios departamentos é interno.\n\nAlternativa por alternativa:\nA) Certa: Quem controla e quem é controlado integram a mesma estrutura.\nB) Errada: Legalidade é o aspecto examinado, não a posição do controlador.\nC) Errada: Externo vem de Poder ou órgão diverso da estrutura controlada.\nD) Errada: Concomitante indica o momento do controle.\nE) Errada: Provocado indica a forma de instauração.",
       "fundamento": "Posição do órgão controlador\n\nSegundo a posição do órgão controlador, o controle é interno quando exercido dentro da mesma estrutura administrativa, como o de um órgão sobre seus departamentos, e externo quando feito por Poder ou entidade diversa. Os demais rótulos usam outros critérios: legalidade ou mérito quanto ao aspecto; prévio, concomitante ou posterior quanto ao momento; de ofício ou provocado quanto à iniciativa. O enunciado só informa a relação entre órgão e departamentos, logo a resposta é interno.",
       "macete": "Mesma casa: controle interno.",
       "erroComum": "Escolher critério que o enunciado não mencionou.",
@@ -344,50 +344,11 @@ const QUESTOES_PCPE_LOTE430 = [
       "palavraCritica": "processo participativo de determinada comunidade"
     },
     "comentario": {
-      "resolucao": "C. Participação da comunidade na gestão é controle social.\n\nAlternativa por alternativa:\nA) Errada: Errada: autocontrole é o exame pelo próprio agente ou órgão.\nB) Errada: Errada: o legislativo é exercido por parlamentos e tribunais de contas.\nC) Certa: Correta: é a fiscalização popular sobre as ações públicas.\nD) Errada: Errada: o interno é feito pela própria estrutura administrativa.\nE) Errada: Errada: externo, no sentido constitucional, cabe ao Legislativo com o tribunal de contas.",
+      "resolucao": "C. Participação da comunidade na gestão é controle social.\n\nAlternativa por alternativa:\nA) Errada: Autocontrole é o exame pelo próprio agente ou órgão.\nB) Errada: O legislativo é exercido por parlamentos e tribunais de contas.\nC) Certa: É a fiscalização popular sobre as ações públicas.\nD) Errada: O interno é feito pela própria estrutura administrativa.\nE) Errada: Externo, no sentido constitucional, cabe ao Legislativo com o tribunal de contas.",
       "fundamento": "Participação popular na gestão\n\nControle social é a participação da sociedade no acompanhamento e na avaliação da gestão pública, por meio de conselhos, audiências, consultas, ouvidorias e denúncias. A Constituição estimula essa participação, por exemplo no art. 37, § 3º, e no art. 74, § 2º, que permite a cidadãos e associações denunciar irregularidades ao tribunal de contas. Como a fiscalização descrita parte de uma comunidade local, e não de um órgão estatal, a classificação é social.",
       "macete": "Quem controla é o povo: social.",
       "erroComum": "Chamar participação popular de controle externo.",
       "comoBancaPensa": "Testa a distinção entre controle popular e estatal."
-    }
-  },
-  {
-    "id": "PCPE-59374",
-    "disciplina": "Direito Administrativo",
-    "assunto": "Controle da Administração",
-    "subassunto": "Dever de prestar contas",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão"
-    ],
-    "ano": 2019,
-    "origem": "CEBRASPE 2019, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "Julgue os itens a seguir, acerca do controle da administração pública.\n\nI O responsável pela administração de recursos de terceiros é, obrigatoriamente, o titular da prestação de contas.\n\nII A pessoa física estará desobrigada da prestação de contas em caso de pacto de natureza pecuniária assumido em nome da União.\n\nIII As pessoas naturais que guardem recursos monetários colocados a sua disposição, independentemente da personalidade, se pública ou privada, têm a responsabilidade e o dever de prestar contas.\n\nAssinale a opção correta.",
-    "alternativas": [
-      "Apenas o item I está certo.",
-      "Apenas o item II está certo.",
-      "Apenas os itens I e III estão certos.",
-      "Apenas os itens II e III estão certos.",
-      "Todos os itens estão certos."
-    ],
-    "gabarito": "A",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "acerca do controle da administração pública.\n\nI O responsável",
-    "cognitivo": {
-      "motivo": "Cobra o parágrafo único do art. 70 em fragmentos.",
-      "palavraCritica": "acerca do controle da administração pública.\n\nI O responsável"
-    },
-    "comentario": {
-      "resolucao": "A. Só I: o dever de prestar contas alcança quem gere recursos públicos, não qualquer recurso.\n\nAlternativa por alternativa:\nA) Certa: Correta: quem administra recursos alheios deve prestar as contas respectivas.\nB) Errada: Errada: o item II isenta quem assume obrigação pecuniária em nome da União, o que a lei não faz.\nC) Errada: Errada: o item III não limita os recursos aos públicos, por isso é amplo demais.\nD) Errada: Errada: II e III são falsos. Por isso, não serve.\nE) Errada: Errada: nem todos procedem. Por isso, não serve.",
-      "fundamento": "CF, art. 70, parágrafo único\n\nO art. 70, parágrafo único, da Constituição obriga a prestar contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos, ou que assuma, em nome da União, obrigações de natureza pecuniária. Isso derruba o item II. O item III omite que os recursos devem ser públicos, ampliando o dever a qualquer valor colocado à disposição. O item I reflete a regra de que quem administra recursos de outrem responde pelas contas.",
-      "macete": "Assumiu obrigação pela União: presta contas.",
-      "erroComum": "Ignorar a exigência de recursos públicos no item III.",
-      "comoBancaPensa": "Cobra o parágrafo único do art. 70 em fragmentos."
     }
   },
   {
@@ -422,8 +383,8 @@ const QUESTOES_PCPE_LOTE430 = [
       "palavraCritica": "prestação de contas de convênio celebrado entre a União"
     },
     "comentario": {
-      "resolucao": "E. A fiscalização de órgão de fora da estrutura controlada, sem hierarquia, é de vinculação.\n\nAlternativa por alternativa:\nA) Errada: Errada: a prestação de contas é dever permanente, sem depender de provocação.\nB) Errada: Errada: o exame de contas não se restringe à conveniência do projeto.\nC) Errada: Errada: não existe hierarquia entre o TCU e o município.\nD) Errada: Errada: a prestação de contas ocorre depois da aplicação dos recursos.\nE) Certa: Correta: controle exercido sem subordinação hierárquica sobre quem presta contas.",
-      "fundamento": "Subordinação versus vinculação\n\nA doutrina distingue o controle por subordinação, exercido dentro de uma cadeia hierárquica, do controle por vinculação, exercido por órgão ou entidade sem hierarquia sobre o controlado, nos limites da lei. O TCU fiscaliza a aplicação de recursos federais repassados por convênio (art. 71, VI), sem chefiar o município. Não é prévio, pois as contas são prestadas depois, nem depende de provocação. Por isso, a classificação indicada é a de controle vinculado.",
+      "resolucao": "E. A fiscalização de órgão de fora da estrutura controlada, sem hierarquia, é de vinculação.\n\nAlternativa por alternativa:\nA) Errada: A prestação de contas é dever permanente, sem depender de provocação.\nB) Errada: O exame de contas não se restringe à conveniência do projeto.\nC) Errada: Não existe hierarquia entre o TCU e o município.\nD) Errada: A prestação de contas ocorre depois da aplicação dos recursos.\nE) Certa: Controle exercido sem subordinação hierárquica sobre quem presta contas.",
+      "fundamento": "Subordinação versus vinculação\n\nA doutrina distingue o controle por subordinação, exercido dentro de uma cadeia hierárquica, do controle por vinculação, exercido por órgão ou entidade sem hierarquia sobre o controlado, nos limites da lei. O TCU fiscaliza a aplicação de recursos federais repassados por convênio (art. 71, VI), sem chefiar o município. Não é prévio, pois as contas são prestadas depois, nem depende de provocação. Por isso, a classificação indicada é a de controle vinculado. Atenção: o usual é classificar o controle do TCU como externo; “vinculado” é aceito aqui por ser a única opção sem hierarquia.",
       "macete": "Sem hierarquia: vinculação.",
       "erroComum": "Confundir controle vinculado com ato vinculado.",
       "comoBancaPensa": "Usa nomenclatura menos comum para o controle externo."

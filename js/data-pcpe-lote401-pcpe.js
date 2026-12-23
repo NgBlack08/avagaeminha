@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE401 = [
       "palavraCritica": "a tendência segue em expansão, refletindo"
     },
     "comentario": {
-      "resolucao": "A. Trocar refletindo por e reflete mantém o sentido e a correção.\n\nAlternativa por alternativa:\nA) Certa: Correta: a coordenação com e preserva a ideia de resultado simultâneo.\nB) Errada: Errada: por que separado é pronome interrogativo e não conjunção causal.\nC) Errada: Errada: embora cria concessão, relação ausente no trecho original.\nD) Errada: Errada: logo transforma o segundo fato em conclusão e exige outra pontuação.\nE) Errada: Errada: dado refletir muda a ordem lógica e faz do reflexo uma causa.",
+      "resolucao": "A. Trocar refletindo por e reflete mantém o sentido e a correção.\n\nAlternativa por alternativa:\nA) Certa: A coordenação com e preserva a ideia de resultado simultâneo.\nB) Errada: Por que separado é pronome interrogativo e não conjunção causal.\nC) Errada: Embora cria concessão, relação ausente no trecho original.\nD) Errada: Logo transforma o segundo fato em conclusão e exige outra pontuação.\nE) Errada: Dado refletir muda a ordem lógica e faz do reflexo uma causa.",
       "fundamento": "Valores do gerúndio\n\nNo trecho, o gerúndio refletindo acrescenta um efeito que acompanha a expansão: a tendência cresce e, com isso, mostra um mercado em adaptação. A oração coordenada aditiva com e reflete traduz essa relação sem perda. As demais trocam a relação por explicação, concessão, conclusão ou causa. Há ainda o problema gráfico de por que, separado, onde caberia porque. Em itens de reescrita, identifique primeiro a relação do original e só depois confira grafia e pontuação.",
       "macete": "Gerúndio de acréscimo: e + verbo.",
       "erroComum": "Ler refletindo como causa da expansão.",
@@ -76,52 +76,11 @@ const QUESTOES_PCPE_LOTE401 = [
       "palavraCritica": "mecanismos de coesão presentes no texto CG1A1-I"
     },
     "comentario": {
-      "resolucao": "A. De forma a introduz a finalidade da atuação em sintonia.\n\nAlternativa por alternativa:\nA) Certa: Correta: de forma a possibilitar indica o objetivo da ação anterior.\nB) Errada: Errada: o relativo o qual não tem antecedente adequado nesse ponto.\nC) Errada: Errada: qual seja introduz especificação, e não retificação.\nD) Errada: Errada: então tem valor de consequência, sem sentido temporal.\nE) Errada: Errada: não obstante exprime oposição, que o trecho não traz.",
+      "resolucao": "A. De forma a introduz a finalidade da atuação em sintonia.\n\nAlternativa por alternativa:\nA) Certa: De forma a possibilitar indica o objetivo da ação anterior.\nB) Errada: O relativo o qual não tem antecedente adequado nesse ponto.\nC) Errada: Qual seja introduz especificação, e não retificação.\nD) Errada: Então tem valor de consequência, sem sentido temporal.\nE) Errada: Não obstante exprime oposição, que o trecho não traz.",
       "fundamento": "Orações reduzidas de finalidade\n\nA locução de forma a seguida de infinitivo apresenta o propósito: os agentes devem atuar em sintonia para possibilitar a evolução da gestão. Já qual seja serve para explicitar o que foi anunciado, como um isto é. A palavra então, no período condicional, marca a consequência. Não obstante é concessivo e inverteria a lógica entre períodos que se somam. A troca de inserindo por o qual deverá inserir criaria referência equivocada.",
       "macete": "De forma a = para.",
       "erroComum": "Confundir qual seja com correção de algo dito.",
       "comoBancaPensa": "Cada opção atribui a um conector um valor que ele não tem."
-    },
-    "textoApoio": "O desenvolvimento sustentável envolve a necessária harmonização entre interesses econômicos, além da preservação e racionalização dos recursos ambientais e da busca de qualidade de vida por meio de uma justiça social estabelecida a partir da oferta de serviços públicos de qualidade para todos. Assim, aquilo que sempre se buscou ou se deveria buscar como objetivo precípuo de uma sociedade e dos seus gestores, qual seja, o processo de elevação dos níveis de qualidade de vida de uma comunidade, a partir da adoção do conceito de desenvolvimento sustentável, deverá se aliar e se amoldar ao respeito dos limites e da capacidade de suportar demandas dos ecossistemas que a compõem.\n\n\nEssa é uma clara questão de escolha social: do indivíduo, da comunidade e dos seus governantes e, sendo um processo de escolha, seus resultados estão intimamente ligados à ampla participação e ao comprometimento de todos esses atores.\n\n\nUma gestão democrática e transparente que permita e estimule a participação popular no projeto de desenvolvimento sustentável das cidades pode produzir um diagnóstico consistente em relação às necessidades sociais, dificuldades de execução e perspectivas de realização de políticas públicas.\n\n\nUma maior autonomia municipal e maior participação do cidadão possibilitam a criação de políticas públicas que busquem a resolução de problemas precisos de ambientes específicos. O próprio governo municipal está em melhor situação para decidir sobre as necessidades de seus programas de transportes, bem-estar social, educação e energia. Se a cidade estiver comprometida com a questão da sustentabilidade, então os próprios cidadãos tenderão a se engajar em um movimento de efetiva colaboração contra a crise ambiental global. A rede de cidades cria uma rede global de cidadãos interdependentes.\n\n\nNesse sentido, os profissionais responsáveis pelo planejamento das ações e políticas públicas, os legisladores que participarão na sua avaliação e aprovação, o setor privado, os demais agentes públicos, os órgãos de controle externo e a própria sociedade civil organizada deverão atuar em sintonia e sincronia, de forma a possibilitar a evolução nas ações da gestão pública, inserindo definitivamente conceitos e ações relacionadas ao desenvolvimento sustentável no bojo de sua atuação.\n\n\nJosé Paulo Nardone. Sustentabilidade e a gestão pública municipal. Internet: <www.tce.sp.gov.br> (com adaptações)."
-  },
-  {
-    "id": "PCPE-43107",
-    "disciplina": "Língua Portuguesa",
-    "assunto": "Reescrita de frases",
-    "subassunto": "Causa em oração reduzida",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão",
-      "Especialista em Saúde — Fisioterapia"
-    ],
-    "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "Assinale a opção em que é gramaticalmente correta e coerente com os sentidos do texto CG1A1-I a proposta de reescrita para o seguinte trecho do segundo parágrafo: “sendo um processo de escolha”.",
-    "alternativas": [
-      "à medida em que seja um processo de escolha",
-      "ainda que seja um processo de escolha",
-      "considerando que é um processo de escolha",
-      "por ser um processo de escolha",
-      "de vez que se trata de um processo de escolha"
-    ],
-    "gabarito": "D",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "“sendo um processo de escolha”",
-    "cognitivo": {
-      "motivo": "Há três opções com ideia de causa; a mais limpa venceu.",
-      "palavraCritica": "“sendo um processo de escolha”"
-    },
-    "comentario": {
-      "resolucao": "D. Sendo tem valor causal, expresso por por ser.\n\nAlternativa por alternativa:\nA) Errada: Errada: à medida em que é forma inexistente na norma culta.\nB) Errada: Errada: ainda que indica concessão, contrária à causa do texto.\nC) Errada: Errada: a forma é menos enxuta e a banca preferiu a redução com infinitivo.\nD) Certa: Correta: por ser mantém a causa e a concisão do original.\nE) Errada: Errada: de vez que é locução desaconselhada, apesar do valor causal.",
-      "fundamento": "Orações causais\n\nO gerúndio sendo explica por que os resultados dependem da participação: tem valor causal. Por ser um processo de escolha conserva a relação em oração reduzida, com o mínimo de alteração. As formas à medida em que e à medida que não se confundem, e a primeira é erro. Ainda que opõe ideias. As alternativas com considerando que e de vez que também sugerem causa, razão pela qual o item merece cautela: a banca ficou com a forma mais direta.",
-      "macete": "Sendo causal: por ser.",
-      "erroComum": "Misturar à medida que com na medida em que.",
-      "comoBancaPensa": "Há três opções com ideia de causa; a mais limpa venceu."
     },
     "textoApoio": "O desenvolvimento sustentável envolve a necessária harmonização entre interesses econômicos, além da preservação e racionalização dos recursos ambientais e da busca de qualidade de vida por meio de uma justiça social estabelecida a partir da oferta de serviços públicos de qualidade para todos. Assim, aquilo que sempre se buscou ou se deveria buscar como objetivo precípuo de uma sociedade e dos seus gestores, qual seja, o processo de elevação dos níveis de qualidade de vida de uma comunidade, a partir da adoção do conceito de desenvolvimento sustentável, deverá se aliar e se amoldar ao respeito dos limites e da capacidade de suportar demandas dos ecossistemas que a compõem.\n\n\nEssa é uma clara questão de escolha social: do indivíduo, da comunidade e dos seus governantes e, sendo um processo de escolha, seus resultados estão intimamente ligados à ampla participação e ao comprometimento de todos esses atores.\n\n\nUma gestão democrática e transparente que permita e estimule a participação popular no projeto de desenvolvimento sustentável das cidades pode produzir um diagnóstico consistente em relação às necessidades sociais, dificuldades de execução e perspectivas de realização de políticas públicas.\n\n\nUma maior autonomia municipal e maior participação do cidadão possibilitam a criação de políticas públicas que busquem a resolução de problemas precisos de ambientes específicos. O próprio governo municipal está em melhor situação para decidir sobre as necessidades de seus programas de transportes, bem-estar social, educação e energia. Se a cidade estiver comprometida com a questão da sustentabilidade, então os próprios cidadãos tenderão a se engajar em um movimento de efetiva colaboração contra a crise ambiental global. A rede de cidades cria uma rede global de cidadãos interdependentes.\n\n\nNesse sentido, os profissionais responsáveis pelo planejamento das ações e políticas públicas, os legisladores que participarão na sua avaliação e aprovação, o setor privado, os demais agentes públicos, os órgãos de controle externo e a própria sociedade civil organizada deverão atuar em sintonia e sincronia, de forma a possibilitar a evolução nas ações da gestão pública, inserindo definitivamente conceitos e ações relacionadas ao desenvolvimento sustentável no bojo de sua atuação.\n\n\nJosé Paulo Nardone. Sustentabilidade e a gestão pública municipal. Internet: <www.tce.sp.gov.br> (com adaptações)."
   },
@@ -158,7 +117,7 @@ const QUESTOES_PCPE_LOTE401 = [
       "palavraCritica": "reescrita do primeiro período do segundo parágrafo"
     },
     "comentario": {
-      "resolucao": "A. Tal reversão justifica-se por diversas razões mantém sentido e correção.\n\nAlternativa por alternativa:\nA) Certa: Correta: justifica-se por diversas razões equivale a vários fatores explicam.\nB) Errada: Errada: interferir com afirma influência, e não explicação da reversão.\nC) Errada: Errada: imiscuir-se significa intrometer-se e torna a frase sem sentido.\nD) Errada: Errada: existe deveria concordar com o sujeito plural alguns fatos.\nE) Errada: Errada: advém deveria ir ao plural e a relação de causa se inverte.",
+      "resolucao": "A. Tal reversão justifica-se por diversas razões mantém sentido e correção.\n\nAlternativa por alternativa:\nA) Certa: Justifica-se por diversas razões equivale a vários fatores explicam.\nB) Errada: Interferir com afirma influência, e não explicação da reversão.\nC) Errada: Imiscuir-se significa intrometer-se e torna a frase sem sentido.\nD) Errada: Existe deveria concordar com o sujeito plural alguns fatos.\nE) Errada: Advém deveria ir ao plural e a relação de causa se inverte.",
       "fundamento": "Concordância e sentido\n\nA frase original afirma que vários fatores explicam a reversão. A voz pronominal justifica-se por diversas razões inverte a ordem, mas mantém quem explica e o que é explicado. Verbos como interferir e imiscuir-se não significam explicar. Existir e advir são pessoais e concordam com o sujeito, mesmo posposto: existem fatos, advêm consequências. Além disso, consequências apontam para efeitos, enquanto o texto trata das causas.",
       "macete": "Fatores explicam = razões justificam.",
       "erroComum": "Deixar o verbo no singular com sujeito depois.",
@@ -199,7 +158,7 @@ const QUESTOES_PCPE_LOTE401 = [
       "palavraCritica": "relativos a aspectos linguísticos do texto CB1A1-I"
     },
     "comentario": {
-      "resolucao": "B. São certos os itens I e IV.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item III é falso, pois mas não equivale a embora.\nB) Certa: Correta: a reescrita do item I é aceita e a falta indica causa.\nC) Errada: Errada: o item II é falso, pois o gerúndio não se liga ao sujeito.\nD) Errada: Errada: os itens II e III são falsos.\nE) Errada: Errada: somente o item IV está certo entre os três indicados.",
+      "resolucao": "B. São certos os itens I e IV.\n\nAlternativa por alternativa:\nA) Errada: O item III é falso, pois mas não equivale a embora.\nB) Certa: A reescrita do item I é aceita e a falta indica causa.\nC) Errada: O item II é falso, pois o gerúndio não se liga ao sujeito.\nD) Errada: Os itens II e III são falsos.\nE) Errada: Somente o item IV está certo entre os três indicados.",
       "fundamento": "Gerúndio, coordenação e causa\n\nNo item II, analisando cuidadosamente exigiria um agente que fosse o sujeito da oração principal, o que não ocorre, de modo que há incoerência. No III, mas introduz coordenada adversativa que afirma a valorização dos momentos felizes; embora transformaria essa informação em ressalva subordinada, mudando o sentido e a sintaxe. No IV, pela falta do feedback explica por que o capital humano empobrece. O item I mantém o conteúdo com a construção à análise, aceita pela banca.",
       "macete": "Mas não é embora.",
       "erroComum": "Achar que todo gerúndio substitui quando.",
@@ -240,7 +199,7 @@ const QUESTOES_PCPE_LOTE401 = [
       "palavraCritica": "Outro avanço importante foi a aprovação"
     },
     "comentario": {
-      "resolucao": "C. Cabe, ainda, destacar a aprovação do plano mantém coesão e correção.\n\nAlternativa por alternativa:\nA) Errada: Errada: ainda assim indica concessão e refere-se à pede outro sujeito.\nB) Errada: Errada: ressaltasse é pretérito do subjuntivo; o certo seria ressalta-se.\nC) Certa: Correta: ainda soma o novo avanço e a construção está correta.\nD) Errada: Errada: considerando deixa a oração principal sem ligação lógica.\nE) Errada: Errada: aprovaram-se no plural não concorda com o sujeito singular.",
+      "resolucao": "C. Cabe, ainda, destacar a aprovação do plano mantém coesão e correção.\n\nAlternativa por alternativa:\nA) Errada: Ainda assim indica concessão e refere-se à pede outro sujeito.\nB) Errada: Ressaltasse é pretérito do subjuntivo; o certo seria ressalta-se.\nC) Certa: Ainda soma o novo avanço e a construção está correta.\nD) Errada: Considerando deixa a oração principal sem ligação lógica.\nE) Errada: Aprovaram-se no plural não concorda com o sujeito singular.",
       "fundamento": "Coesão aditiva e grafia verbal\n\nO parágrafo acrescenta mais um avanço, e o conector adequado é de adição. Cabe, ainda, destacar a aprovação faz isso com sujeito oracional e verbo no singular. Ressaltasse e ressalta-se soam igual, mas são formas diferentes: a primeira é do subjuntivo. Ainda assim contrapõe ideias. Em Aprovaram-se o Plano, o núcleo plano é singular e exigiria aprovou-se, além de a frase ficar truncada com o trecho como avanço.",
       "macete": "Somar avanço: cabe ainda destacar.",
       "erroComum": "Confundir ressaltasse com ressalta-se.",
@@ -281,7 +240,7 @@ const QUESTOES_PCPE_LOTE401 = [
       "palavraCritica": "um trecho do texto CB1A1-I seguido de uma proposta"
     },
     "comentario": {
-      "resolucao": "B. Que em outras pode substituir do que em outras na comparação.\n\nAlternativa por alternativa:\nA) Errada: Errada: cujas não admite artigo depois e indica posse.\nB) Certa: Correta: nas comparações, do que e que se equivalem.\nC) Errada: Errada: a qual retomaria frequência e o verbo ficaria no singular.\nD) Errada: Errada: o qual não substitui o demonstrativo com que em o que.\nE) Errada: Errada: quem só retoma pessoas e exigiria outra construção.",
+      "resolucao": "B. Que em outras pode substituir do que em outras na comparação.\n\nAlternativa por alternativa:\nA) Errada: Cujas não admite artigo depois e indica posse.\nB) Certa: Nas comparações, do que e que se equivalem.\nC) Errada: A qual retomaria frequência e o verbo ficaria no singular.\nD) Errada: O qual não substitui o demonstrativo com que em o que.\nE) Errada: Quem só retoma pessoas e exigiria outra construção.",
       "fundamento": "Comparativo e pronomes relativos\n\nNas comparações de superioridade ou inferioridade, o segundo termo pode vir com do que ou apenas com que, sem mudança de sentido. Cujo estabelece posse entre antecedente e consequente e repele artigo. A qual concordaria com frequência, mas o verbo classificam pede antecedente plural. Em o que a pessoa pode estar sentindo, o funciona como aquilo e que como relativo. Quem se usa para pessoas e, em regra, depois de preposição.",
       "macete": "Mais que = mais do que.",
       "erroComum": "Usar artigo depois de cujo.",
@@ -322,7 +281,7 @@ const QUESTOES_PCPE_LOTE401 = [
       "palavraCritica": "a expressão “resulta em”"
     },
     "comentario": {
-      "resolucao": "D. Redunda em tem o mesmo sentido e a mesma regência de resulta em.\n\nAlternativa por alternativa:\nA) Errada: Errada: promove-se a muda o sentido para elevar de posição.\nB) Errada: Errada: muda para indica transformação, e não consequência.\nC) Errada: Errada: converte ao exigiria a ideia de adesão ou mudança.\nD) Certa: Correta: redundar em significa ter como resultado.\nE) Errada: Errada: acarretar é transitivo direto e dispensa a preposição em.",
+      "resolucao": "D. Redunda em tem o mesmo sentido e a mesma regência de resulta em.\n\nAlternativa por alternativa:\nA) Errada: Promove-se a muda o sentido para elevar de posição.\nB) Errada: Muda para indica transformação, e não consequência.\nC) Errada: Converte ao exigiria a ideia de adesão ou mudança.\nD) Certa: Redundar em significa ter como resultado.\nE) Errada: Acarretar é transitivo direto e dispensa a preposição em.",
       "fundamento": "Regência verbal\n\nResultar em significa ter por consequência. Redundar em é sinônimo e rege a mesma preposição, de modo que a troca não altera nem a gramática nem o sentido. Acarretar tem sentido próximo, mas pede objeto direto: acarreta desequilíbrio, sem em, e por isso a alternativa erra na regência. As demais indicam promoção, mudança ou conversão, que não correspondem à relação de causa e efeito do trecho.",
       "macete": "Resultar em = redundar em; acarretar sem em.",
       "erroComum": "Escrever acarreta em por influência da fala.",
@@ -363,7 +322,7 @@ const QUESTOES_PCPE_LOTE401 = [
       "palavraCritica": "Seriam preservados os sentidos do texto CG2A1"
     },
     "comentario": {
-      "resolucao": "A. Certa antes do substantivo significa alguma, um tanto.\n\nAlternativa por alternativa:\nA) Certa: Correta: certa tensão quer dizer alguma tensão, sem medir muito.\nB) Errada: Errada: firme acrescenta a ideia de tensão rígida e duradoura.\nC) Errada: Errada: evidente afirma que a tensão é visível, o que não se diz.\nD) Errada: Errada: grave intensifica a tensão, ao contrário do texto.\nE) Errada: Errada: muita quantifica para mais, o que muda o sentido.",
+      "resolucao": "A. Certa antes do substantivo significa alguma, um tanto.\n\nAlternativa por alternativa:\nA) Certa: Certa tensão quer dizer alguma tensão, sem medir muito.\nB) Errada: Firme acrescenta a ideia de tensão rígida e duradoura.\nC) Errada: Evidente afirma que a tensão é visível, o que não se diz.\nD) Errada: Grave intensifica a tensão, ao contrário do texto.\nE) Errada: Muita quantifica para mais, o que muda o sentido.",
       "fundamento": "Posição do adjetivo\n\nAntes do substantivo, certo funciona como pronome indefinido e atenua: certa tensão é alguma tensão. Depois do substantivo, seria adjetivo com sentido de correto ou garantido, como na expressão resposta certa. As alternativas introduzem intensidade, visibilidade ou firmeza que o autor não afirma. O trecho ainda usa por vezes, reforçando o tom moderado. Portanto, apenas alguma preserva a informação.",
       "macete": "Certa tensão = alguma tensão.",
       "erroComum": "Ler certa como garantida.",
@@ -404,7 +363,7 @@ const QUESTOES_PCPE_LOTE401 = [
       "palavraCritica": "Em relação a aspectos linguísticos do texto CG1A1"
     },
     "comentario": {
-      "resolucao": "A. Imperativo pode ser trocado por obrigatório sem perda de coerência.\n\nAlternativa por alternativa:\nA) Certa: Correta: torna imperativo um novo olhar é torná-lo obrigatório.\nB) Errada: Errada: pode potencializar é possibilidade, e potencializará é certeza.\nC) Errada: Errada: respeitando à liberdade erra a regência, que é direta.\nD) Errada: Errada: colaboração de em vez de entre gera ambiguidade e muda o sentido.\nE) Errada: Errada: a vírgula separa a oração reduzida e não pode ser suprimida.",
+      "resolucao": "A. Imperativo pode ser trocado por obrigatório sem perda de coerência.\n\nAlternativa por alternativa:\nA) Certa: Torna imperativo um novo olhar é torná-lo obrigatório.\nB) Errada: Pode potencializar é possibilidade, e potencializará é certeza.\nC) Errada: Respeitando à liberdade erra a regência, que é direta.\nD) Errada: Colaboração de em vez de entre gera ambiguidade e muda o sentido.\nE) Errada: A vírgula separa a oração reduzida e não pode ser suprimida.",
       "fundamento": "Sinonímia, regência e pontuação\n\nImperativo, no contexto, significa indispensável, que se impõe, e obrigatório conserva a ideia. A locução com poder expressa possibilidade, que o futuro simples converte em afirmação categórica. Respeitar é transitivo direto: respeitando a liberdade, sem crase. Entre indica reciprocidade entre os três grupos. A oração Sendo um campo multifacetado vem antes da principal e por isso deve ser isolada por vírgula.",
       "macete": "Imperativo = obrigatório.",
       "erroComum": "Tratar possibilidade e certeza como iguais.",
@@ -445,7 +404,7 @@ const QUESTOES_PCPE_LOTE401 = [
       "palavraCritica": "o verbo “assegurar”"
     },
     "comentario": {
-      "resolucao": "C. Assegurar equivale a garantir.\n\nAlternativa por alternativa:\nA) Errada: Errada: controlar significa dirigir ou fiscalizar, e não garantir.\nB) Errada: Errada: promover é impulsionar, sem a ideia de dar segurança.\nC) Certa: Correta: garantir é o sinônimo que mantém o sentido.\nD) Errada: Errada: viabilizar é tornar possível, um grau abaixo de garantir.\nE) Errada: Errada: priorizar é dar preferência, o que o texto não diz.",
+      "resolucao": "C. Assegurar equivale a garantir.\n\nAlternativa por alternativa:\nA) Errada: Controlar significa dirigir ou fiscalizar, e não garantir.\nB) Errada: Promover é impulsionar, sem a ideia de dar segurança.\nC) Certa: Garantir é o sinônimo que mantém o sentido.\nD) Errada: Viabilizar é tornar possível, um grau abaixo de garantir.\nE) Errada: Priorizar é dar preferência, o que o texto não diz.",
       "fundamento": "Sinonímia contextual\n\nAssegurar é tornar seguro, dar garantia de que algo ocorra, e tem em garantir o equivalente direto, com a mesma regência. Viabilizar apenas abre a possibilidade, sem assegurar o resultado, e promover indica impulso. Controlar e priorizar trazem ideias de comando e preferência. Em questões assim, teste a troca na frase e verifique se o grau de compromisso com o resultado permanece o mesmo.",
       "macete": "Assegurar = garantir.",
       "erroComum": "Aceitar viabilizar como igual a garantir.",
@@ -486,7 +445,7 @@ const QUESTOES_PCPE_LOTE401 = [
       "palavraCritica": "a expressão “por seu turno”"
     },
     "comentario": {
-      "resolucao": "D. Por seu turno equivale a por sua vez.\n\nAlternativa por alternativa:\nA) Errada: Errada: uma vez ou outra indica frequência esporádica.\nB) Errada: Errada: às vezes também indica frequência, e não alternância de foco.\nC) Errada: Errada: em vez exprime substituição de uma coisa por outra.\nD) Certa: Correta: por sua vez passa ao outro elemento comparado.\nE) Errada: Errada: muitas vezes indica repetição, sem o valor de contraponto.",
+      "resolucao": "D. Por seu turno equivale a por sua vez.\n\nAlternativa por alternativa:\nA) Errada: Uma vez ou outra indica frequência esporádica.\nB) Errada: Às vezes também indica frequência, e não alternância de foco.\nC) Errada: Em vez exprime substituição de uma coisa por outra.\nD) Certa: Por sua vez passa ao outro elemento comparado.\nE) Errada: Muitas vezes indica repetição, sem o valor de contraponto.",
       "fundamento": "Conectores de progressão\n\nPor seu turno é um marcador que passa a tratar de outro elemento de uma comparação, como de sua parte. Por sua vez faz exatamente isso. As expressões com vez no plural ou uma vez ou outra referem-se à frequência, e em vez indica troca, o que distorceria o contraste entre direito e justiça. Note que a presença da palavra vez nas alternativas é a armadilha: só a forma com possessivo mantém o valor.",
       "macete": "Por seu turno = por sua vez.",
       "erroComum": "Confundir com expressões de frequência.",

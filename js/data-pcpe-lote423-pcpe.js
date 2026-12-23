@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "analise as assertivas"
     },
     "comentario": {
-      "resolucao": "C. As três assertivas estão corretas: sujeito, adjetiva restritiva e finalidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: II e III também são verdadeiras.\nB) Errada: Errada: I e III também procedem. Por isso, não serve.\nC) Certa: Correta: I, II e III descrevem bem o período.\nD) Errada: Errada: III também está certa. Por isso, não serve.\nE) Errada: Errada: I também está certa. Por isso, não serve.",
+      "resolucao": "C. As três assertivas estão corretas: sujeito, adjetiva restritiva e finalidade.\n\nAlternativa por alternativa:\nA) Errada: II e III também são verdadeiras.\nB) Errada: I e III também procedem. Por isso, não serve.\nC) Certa: I, II e III descrevem bem o período.\nD) Errada: III também está certa. Por isso, não serve.\nE) Errada: I também está certa. Por isso, não serve.",
       "fundamento": "Sujeito oracional, adjetiva e finalidade\n\nFormar esse profissional é o que exige currículos e avaliações: oração reduzida de infinitivo na função de sujeito, o que confirma a I. Em avaliações que examinem, o que retoma avaliações e delimita quais são elas, sem vírgula: adjetiva restritiva, o que confirma a II. Para alcançá-la indica finalidade, e o pronome la, feminino, não pode retomar o caminho, masculino; retoma a resposta final. A III também procede. O gênero do pronome é a pista segura para achar o referente.",
       "macete": "O gênero do pronome aponta o antecedente.",
       "erroComum": "Ligar la ao termo mais próximo.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "relações de coordenação e subordinação"
     },
     "comentario": {
-      "resolucao": "B. Para começar a brincadeira é oração reduzida de infinitivo final.\n\nAlternativa por alternativa:\nA) Errada: Errada: a oração com em que é adjetiva, ligada a momento.\nB) Certa: Correta: indica o objetivo de receber a bênção.\nC) Errada: Errada: visto que é causal e pede verbo finito.\nD) Errada: Errada: o relativo se refere a momento, e não a bois.\nE) Errada: Errada: o período não é formado por coordenação assindética.",
+      "resolucao": "B. Para começar a brincadeira é oração reduzida de infinitivo final.\n\nAlternativa por alternativa:\nA) Errada: A oração com em que é adjetiva, ligada a momento.\nB) Certa: Indica o objetivo de receber a bênção.\nC) Errada: Visto que é causal e pede verbo finito.\nD) Errada: O relativo se refere a momento, e não a bois.\nE) Errada: O período não é formado por coordenação assindética.",
       "fundamento": "Finalidade e adjetiva\n\nNo trecho, momento em que os grupos recebem a bênção abre uma oração adjetiva: o que retoma momento, e a preposição em indica quando. Dentro dela, para começar a brincadeira exprime o objetivo da bênção, o que caracteriza uma reduzida de infinitivo com valor final. Trocar para por visto que mudaria a relação para causa e criaria uma frase mal formada, pois a conjunção exige verbo conjugado. A primeira parte do período tem estrutura própria, sem coordenação assindética.",
       "macete": "Para + infinitivo: finalidade.",
       "erroComum": "Ler a adjetiva com momento como temporal.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "desenvolver as duas orações reduzidas"
     },
     "comentario": {
-      "resolucao": "E. É necessário que se reconheçam as lacunas e se expliquem as escolhas.\n\nAlternativa por alternativa:\nA) Errada: Errada: são substantivos, e não orações desenvolvidas.\nB) Errada: Errada: o verbo no indicativo e no singular não concorda.\nC) Errada: Errada: o passado altera o sentido e o tempo.\nD) Errada: Errada: o futuro do pretérito destoa do presente.\nE) Certa: Correta: subjuntivo presente, com se e concordância plural.",
+      "resolucao": "E. É necessário que se reconheçam as lacunas e se expliquem as escolhas.\n\nAlternativa por alternativa:\nA) Errada: São substantivos, e não orações desenvolvidas.\nB) Errada: O verbo no indicativo e no singular não concorda.\nC) Errada: O passado altera o sentido e o tempo.\nD) Errada: O futuro do pretérito destoa do presente.\nE) Certa: Subjuntivo presente, com se e concordância plural.",
       "fundamento": "Desenvolvimento de reduzidas\n\nA principal é necessário pede o subjuntivo na oração desenvolvida. Os infinitivos impessoais reconhecer e explicar, sem agente expresso, passam a formas com se apassivador, que mantêm a indeterminação: que se reconheçam e se expliquem. Como os sujeitos pacientes são as lacunas e as escolhas, ambos no plural, o verbo vai ao plural. Nominalizar não desenvolve a oração, pois elimina o verbo. O indicativo e os tempos passados alterariam o sentido de necessidade presente.",
       "macete": "É necessário que + subjuntivo; concorda com o paciente.",
       "erroComum": "Deixar o verbo no singular por causa do se.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "Leia a"
     },
     "comentario": {
-      "resolucao": "D. Que nós não tivéssemos sido informados mantém sujeito, negação e anterioridade.\n\nAlternativa por alternativa:\nA) Errada: Errada: havermos sido continua reduzida de infinitivo.\nB) Errada: Errada: nós passaríamos a informar, invertendo os papéis.\nC) Errada: Errada: o sujeito vira ele, e não nós.\nD) Certa: Correta: mesma pessoa, negação e tempo composto.\nE) Errada: Errada: futuro do pretérito destrói a anterioridade.",
+      "resolucao": "D. Que nós não tivéssemos sido informados mantém sujeito, negação e anterioridade.\n\nAlternativa por alternativa:\nA) Errada: Havermos sido continua reduzida de infinitivo.\nB) Errada: Nós passaríamos a informar, invertendo os papéis.\nC) Errada: O sujeito vira ele, e não nós.\nD) Certa: Mesma pessoa, negação e tempo composto.\nE) Errada: Futuro do pretérito destrói a anterioridade.",
       "fundamento": "Correlação no desenvolvimento\n\nNão termos sido informados antes da reunião tem sujeito de primeira pessoa do plural, expresso na desinência de termos, negação, voz passiva e ideia de fato anterior ao lamento. Depois de lamentar, que leva o subjuntivo; a anterioridade a um passado pede o mais-que-perfeito composto do subjuntivo: que nós não tivéssemos sido informados. Todas as outras opções alteram algum desses traços, seja por continuar reduzidas, seja por trocar quem informa, quem recebe ou quando.",
       "macete": "Lamentou que + tivéssemos + particípio.",
       "erroComum": "Aceitar outra reduzida como se fosse desenvolvida.",
@@ -198,7 +198,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "regras de concordância estabelecidas"
     },
     "comentario": {
-      "resolucao": "B. O verbo deve concordar com aquilo, no singular: forma.\n\nAlternativa por alternativa:\nA) Errada: Errada: preservação, patrimônio não é sujeito do verbo.\nB) Certa: Correta: o que retoma aquilo, singular.\nC) Errada: Errada: integra também se refere a aquilo e fica no singular.\nD) Errada: Errada: aquilo pede o singular. Por isso, não serve.\nE) Errada: Errada: com as coisas que, o verbo iria para o plural.",
+      "resolucao": "B. O verbo deve concordar com aquilo, no singular: forma.\n\nAlternativa por alternativa:\nA) Errada: Preservação, patrimônio não é sujeito do verbo.\nB) Certa: O que retoma aquilo, singular.\nC) Errada: Integra também se refere a aquilo e fica no singular.\nD) Errada: Aquilo pede o singular. Por isso, não serve.\nE) Errada: Com as coisas que, o verbo iria para o plural.",
       "fundamento": "Concordância do relativo\n\nQuando o sujeito é o pronome relativo que, o verbo concorda com o antecedente. Em tudo aquilo que formam as pessoas e integra o cotidiano, o antecedente é aquilo, no singular, de modo que o correto é forma, em paralelo com integra, que já está certo. O plural foi atraído pelo termo seguinte, as pessoas, que é objeto de forma e não sujeito. Trocando por as coisas que, os dois verbos iriam para o plural: formam e integram. O predicativo anterior não interfere.",
       "macete": "Que retoma aquilo: singular.",
       "erroComum": "Concordar com as pessoas, que é objeto.",
@@ -239,7 +239,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "adjetivos compostos para qualificar"
     },
     "comentario": {
-      "resolucao": "B. Técnico-cognitivas está certo: só o último elemento varia.\n\nAlternativa por alternativa:\nA) Errada: Errada: a forma não existe e o primeiro elemento não pode variar.\nB) Certa: Correta: o segundo elemento flexiona em gênero e número.\nC) Errada: Errada: falta acento em político. Por isso, não serve.\nD) Errada: Errada: trabalhos científicos-tecnológicos flexiona o primeiro elemento.\nE) Errada: Errada: faltam o hífen e a forma correta orais-escritas.",
+      "resolucao": "B. Técnico-cognitivas está certo: só o último elemento varia.\n\nAlternativa por alternativa:\nA) Errada: A forma não existe e o primeiro elemento não pode variar.\nB) Certa: O segundo elemento flexiona em gênero e número.\nC) Errada: Falta acento em político. Por isso, não serve.\nD) Errada: Trabalhos científicos-tecnológicos flexiona o primeiro elemento.\nE) Errada: Faltam o hífen e a forma correta orais-escritas.",
       "fundamento": "Flexão de adjetivos compostos\n\nNo adjetivo composto, em regra apenas o último elemento concorda com o substantivo; os demais ficam no masculino singular. Assim, capacidades técnico-cognitivas, mudanças político-econômicas, trabalhos científico-tecnológicos e habilidades oral-escritas. Há exceções, como surdo-mudo, que flexiona os dois, e azul-marinho, invariável. A grafia também precisa do hífen e dos acentos. Por isso, só a opção com técnico-cognitivas atende à norma, unindo concordância e ortografia.",
       "macete": "Só o último elemento varia.",
       "erroComum": "Flexionar os dois elementos.",
@@ -280,7 +280,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "quantas outras alterações seriam necessárias"
     },
     "comentario": {
-      "resolucao": "C. São quatro alterações: artigo, verbo e dois predicativos.\n\nAlternativa por alternativa:\nA) Errada: Errada: há mais de duas. Por isso, não serve.\nB) Errada: Errada: há mais de três. Por isso, não serve.\nC) Certa: Correta: o, seja, produtor e consumidor vão ao plural.\nD) Errada: Errada: dessa não muda. Por isso, não serve.\nE) Errada: Errada: não há seis termos ligados ao sujeito.",
+      "resolucao": "C. São quatro alterações: artigo, verbo e dois predicativos.\n\nAlternativa por alternativa:\nA) Errada: Há mais de duas. Por isso, não serve.\nB) Errada: Há mais de três. Por isso, não serve.\nC) Certa: O, seja, produtor e consumidor vão ao plural.\nD) Errada: Dessa não muda. Por isso, não serve.\nE) Errada: Não há seis termos ligados ao sujeito.",
       "fundamento": "Concordância em cadeia\n\nEm para que o Brasil seja produtor, e não apenas consumidor, dessa tecnologia, a troca de Brasil por países arrasta os termos ligados ao sujeito: o artigo o passa a os; o verbo seja passa a sejam; o predicativo produtor passa a produtores; e consumidor passa a consumidores. São quatro alterações, além da própria palavra substituída. Dessa tecnologia não se refere ao sujeito e permanece igual. Liste cada termo que concorda, um por um, para não contar demais nem de menos.",
       "macete": "Siga artigo, verbo e predicativos.",
       "erroComum": "Esquecer o artigo ou o segundo predicativo.",
@@ -321,7 +321,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "regras de concordância"
     },
     "comentario": {
-      "resolucao": "D. São concorda com o sujeito composto pela percepção e pela análise.\n\nAlternativa por alternativa:\nA) Errada: Errada: o sujeito de abrange é essa consciência, singular.\nB) Errada: Errada: o verbo concorda com a habilidade, núcleo do sujeito.\nC) Errada: Errada: em se encontram o sujeito se entende como as pessoas.\nD) Certa: Correta: dois núcleos antes do verbo levam ao plural.\nE) Errada: Errada: a locução no plural dispensaria o artigo uns no contexto.",
+      "resolucao": "D. São concorda com o sujeito composto pela percepção e pela análise.\n\nAlternativa por alternativa:\nA) Errada: O sujeito de abrange é essa consciência, singular.\nB) Errada: O verbo concorda com a habilidade, núcleo do sujeito.\nC) Errada: Em se encontram o sujeito se entende como as pessoas.\nD) Certa: Dois núcleos antes do verbo levam ao plural.\nE) Errada: A locução no plural dispensaria o artigo uns no contexto.",
       "fundamento": "Sujeito composto anteposto\n\nQuando o sujeito composto vem antes do verbo, a regra é o plural: a percepção da audiência e a análise das respostas são etapas essenciais. Em essa consciência abrange a capacidade, os termos listados são objeto, e o sujeito é singular. Em a habilidade, assim como saber nomear, proporciona, o núcleo do sujeito é habilidade, e a expressão intercalada não soma. Em como se encontram, o plural se justifica pela ideia de pessoas. Localize o núcleo antes de concordar.",
       "macete": "Ache o núcleo do sujeito antes do verbo.",
       "erroComum": "Concordar com o substantivo mais próximo.",
@@ -362,7 +362,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "propostas de modificação e reescrita"
     },
     "comentario": {
-      "resolucao": "A. Só a I está certa: com o avanço, o verbo vai para figura.\n\nAlternativa por alternativa:\nA) Certa: Correta: singular no sujeito pede singular no verbo.\nB) Errada: Errada: com sujeito composto anteposto o verbo fica no plural.\nC) Errada: Errada: a II está incorreta. Por isso, não serve.\nD) Errada: Errada: II e III estão incorretas. Por isso, não serve.\nE) Errada: Errada: há erros nas demais. Por isso, não serve.",
+      "resolucao": "A. Só a I está certa: com o avanço, o verbo vai para figura.\n\nAlternativa por alternativa:\nA) Certa: Singular no sujeito pede singular no verbo.\nB) Errada: Com sujeito composto anteposto o verbo fica no plural.\nC) Errada: A II está incorreta. Por isso, não serve.\nD) Errada: II e III estão incorretas. Por isso, não serve.\nE) Errada: Há erros nas demais. Por isso, não serve.",
       "fundamento": "Concordância verbal no texto\n\nEm entre os destaques figuram os avanços, o sujeito é os avanços, posposto; no singular, o verbo tem de ser figura, o que confirma a I. Em a inteligência artificial e a Internet das Coisas também se destacaram, o sujeito composto vem antes do verbo e exige plural, de modo que se destacou erra. Em políticas públicas que garantam, o relativo retoma um termo plural, ou a soma de regulamentação e políticas, e o singular garanta não concorda. Assim, apenas a I procede.",
       "macete": "Antecedente plural, relativo com verbo plural.",
       "erroComum": "Aceitar singular por atração do termo distante.",
@@ -403,7 +403,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "substitui incorretamente a palavra destacada"
     },
     "comentario": {
-      "resolucao": "D. A maior parte da população só admite discordou, no singular.\n\nAlternativa por alternativa:\nA) Afirmação correta: Errada: com verbo anteposto, pode concordar com o mais próximo.\nB) Afirmação correta: Errada: quantos de nós admite estão ou estamos.\nC) Afirmação correta: Errada: na gradação de núcleos o singular é aceito.\nD) Gabarito (afirmação errada): Correta: discordaram não tem plural que o justifique.\nE) Afirmação correta: Errada: a maioria dos livros que chegou é aceita.",
+      "resolucao": "D. A maior parte da população só admite discordou, no singular.\n\nAlternativa por alternativa:\nA) Afirmação correta: Com verbo anteposto, pode concordar com o mais próximo.\nB) Afirmação correta: Quantos de nós admite estão ou estamos.\nC) Afirmação correta: Na gradação de núcleos o singular é aceito.\nD) Gabarito (afirmação errada): Discordaram não tem plural que o justifique.\nE) Afirmação correta: A maioria dos livros que chegou é aceita.",
       "fundamento": "Concordâncias facultativas\n\nHá casos em que a norma admite duas formas: verbo antes de sujeito composto pode concordar com o primeiro núcleo; quantos de nós aceita a terceira ou a primeira pessoa; núcleos em gradação aceitam singular; e com expressões partitivas seguidas de termo no plural, como a maioria dos livros que chegou ou chegaram, há dupla possibilidade. Na maior parte da população, o termo que acompanha é singular, de modo que não há o que justificar o plural. Logo, discordaram substitui mal.",
       "macete": "Partitivo + singular: só singular.",
       "erroComum": "Estender a dupla concordância a qualquer partitivo.",
@@ -444,7 +444,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "Sobre o texto acima"
     },
     "comentario": {
-      "resolucao": "E. Vem apresentando e tem contribuído indicam ação que começou antes e continua.\n\nAlternativa por alternativa:\nA) Errada: Errada: manusear é lidar com as mãos e muda o sentido.\nB) Errada: Errada: haja vista é causal, e à medida que é proporcional.\nC) Errada: Errada: agravos é masculino, e manejadas não concordaria com ele.\nD) Errada: Errada: o núcleo do sujeito é apenas incorporação.\nE) Certa: Correta: as locuções apontam ação iniciada e não encerrada.",
+      "resolucao": "E. Vem apresentando e tem contribuído indicam ação que começou antes e continua.\n\nAlternativa por alternativa:\nA) Errada: Manusear é lidar com as mãos e muda o sentido.\nB) Errada: Haja vista é causal, e à medida que é proporcional.\nC) Errada: Agravos é masculino, e manejadas não concordaria com ele.\nD) Errada: O núcleo do sujeito é apenas incorporação.\nE) Certa: As locuções apontam ação iniciada e não encerrada.",
       "fundamento": "Aspecto verbal\n\nVir + gerúndio e ter + particípio no presente expressam fatos que se iniciaram no passado e se prolongam: a atenção vem apresentando resultados e a incorporação tem contribuído. Em a incorporação, aliada à informatização, tem contribuído, o núcleo é só incorporação, e o termo entre vírgulas não soma sujeito, por isso o singular. Manusear refere-se a manipular objetos, haja vista equivale a porque, e em grande parte dos agravos passa a ser manejada a concordância é com parte.",
       "macete": "Vem fazendo, tem feito: ainda em curso.",
       "erroComum": "Somar o termo aliado ao núcleo do sujeito.",
@@ -485,7 +485,7 @@ const QUESTOES_PCPE_LOTE423 = [
       "palavraCritica": "apenas uma das formas verbais"
     },
     "comentario": {
-      "resolucao": "D. Com qual de nós, o verbo fica no singular: acompanhará.\n\nAlternativa por alternativa:\nA) Errada: Errada: quem admite coordenei ou coordenou.\nB) Errada: Errada: o partitivo plural admite encontrou ou encontraram.\nC) Errada: Errada: alguns de nós admite as duas formas.\nD) Certa: Correta: o pronome interrogativo singular exige singular.\nE) Errada: Errada: um e outro admite singular ou plural.",
+      "resolucao": "D. Com qual de nós, o verbo fica no singular: acompanhará.\n\nAlternativa por alternativa:\nA) Errada: Quem admite coordenei ou coordenou.\nB) Errada: O partitivo plural admite encontrou ou encontraram.\nC) Errada: Alguns de nós admite as duas formas.\nD) Certa: O pronome interrogativo singular exige singular.\nE) Errada: Um e outro admite singular ou plural.",
       "fundamento": "Concordância facultativa e obrigatória\n\nQuando o sujeito é um pronome interrogativo ou indefinido no singular, como qual de nós ou algum de vós, o verbo fica na terceira pessoa do singular. Se o pronome está no plural, como alguns de nós, admite participarão ou participaremos. Também há dupla concordância com quem depois de fui eu, com expressões partitivas seguidas de plural e com um e outro. A questão pede a única frase em que só uma forma é correta, e é a que traz o interrogativo singular.",
       "macete": "Qual de nós: singular.",
       "erroComum": "Concordar com nós em vez de qual.",

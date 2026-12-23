@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE384 = [
       "palavraCritica": "A respeito dos atos administrativos, julgue"
     },
     "comentario": {
-      "resolucao": "E. Perfeito é o ato formado, consumado o que já exauriu efeitos e pendente o que aguarda condição ou termo.\n\nAlternativa por alternativa:\nA) Errada: Errada: os itens I e II estão certos, mas falta o III, que também é verdadeiro.\nB) Errada: Errada: o item IV descreve o ato inexistente, e não o ato imperfeito.\nC) Errada: Errada: deixa de fora o item I, que define corretamente o ato perfeito.\nD) Errada: Errada: o item IV é falso, e os itens I e III ficaram de fora da opção.\nE) Certa: Correta: os itens I, II e III reproduzem a classificação doutrinária.",
+      "resolucao": "E. Perfeito é o ato formado, consumado o que já exauriu efeitos e pendente o que aguarda condição ou termo.\n\nAlternativa por alternativa:\nA) Errada: Os itens I e II estão certos, mas falta o III, que também é verdadeiro.\nB) Errada: O item IV descreve o ato inexistente, e não o ato imperfeito.\nC) Errada: Deixa de fora o item I, que define corretamente o ato perfeito.\nD) Errada: O item IV é falso, e os itens I e III ficaram de fora da opção.\nE) Certa: Os itens I, II e III reproduzem a classificação doutrinária.",
       "fundamento": "Doutrina: formação e eficácia\n\nA doutrina cruza dois critérios. Quanto à formação, o ato é perfeito quando cumpriu todas as fases e imperfeito quando ainda falta alguma, como um ato não publicado. Quanto à eficácia, o perfeito pode ser pendente, se depender de termo ou condição para produzir efeitos, ou consumado, quando já os esgotou. O item IV fala em mera aparência de vontade administrativa que não chega a ser ato, figura que os autores chamam de ato inexistente, como o praticado por usurpador de função.",
       "macete": "Perfeito é formado, não necessariamente válido.",
       "erroComum": "Aceitar o item IV por causa da expressão não chegou a aperfeiçoar-se.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE384 = [
       "palavraCritica": "considerando a classificação dos atos administrativos"
     },
     "comentario": {
-      "resolucao": "D. Discricionário tem margem dentro da lei; vinculado tem um único comportamento possível.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item II inverte, pois atos gerais têm destinatários indeterminados.\nB) Errada: Errada: quem atesta situação anterior é o ato declaratório, e não o constitutivo.\nC) Errada: Errada: o item III é falso, pois troca constitutivo por declaratório.\nD) Certa: Correta: os itens I e IV definem a discricionariedade e a vinculação.\nE) Errada: Errada: o item II não se sustenta, porque geral não tem destinatário determinado.",
+      "resolucao": "D. Discricionário tem margem dentro da lei; vinculado tem um único comportamento possível.\n\nAlternativa por alternativa:\nA) Errada: O item II inverte, pois atos gerais têm destinatários indeterminados.\nB) Errada: Quem atesta situação anterior é o ato declaratório, e não o constitutivo.\nC) Errada: O item III é falso, pois troca constitutivo por declaratório.\nD) Certa: Os itens I e IV definem a discricionariedade e a vinculação.\nE) Errada: O item II não se sustenta, porque geral não tem destinatário determinado.",
       "fundamento": "Classificações doutrinárias\n\nO item I está certo: discricionariedade é liberdade de escolha nos limites que a lei deixou, sobre conveniência e oportunidade. O IV também, ao reproduzir a ideia de que na vinculação a lei descreve de modo objetivo a situação e a única conduta cabível. O II é falso, porque atos gerais, como regulamentos, atingem pessoas indeterminadas; os de destinatário certo são individuais. O III é falso, porque o constitutivo cria, modifica ou extingue direitos, e o declaratório apenas reconhece o que já existia.",
       "macete": "Declaratório atesta; constitutivo cria.",
       "erroComum": "Trocar destinatário determinado por atos gerais.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE384 = [
       "palavraCritica": "manifestação homogênea de vontade"
     },
     "comentario": {
-      "resolucao": "A. Vontades de dois ou mais órgãos que se fundem em um só ato formam o ato complexo.\n\nAlternativa por alternativa:\nA) Certa: Correta: há um único ato resultante da conjugação de vontades de órgãos diversos.\nB) Errada: Errada: no composto há um ato principal e outro acessório que o aprova ou visa.\nC) Errada: Errada: vinculado diz respeito à liberdade do agente, não ao número de órgãos.\nD) Errada: Errada: discricionário se refere à margem de escolha, critério estranho à formação.\nE) Errada: Errada: simples é o que provém de um único órgão, ainda que colegiado.",
+      "resolucao": "A. Vontades de dois ou mais órgãos que se fundem em um só ato formam o ato complexo.\n\nAlternativa por alternativa:\nA) Certa: Há um único ato resultante da conjugação de vontades de órgãos diversos.\nB) Errada: No composto há um ato principal e outro acessório que o aprova ou visa.\nC) Errada: Vinculado diz respeito à liberdade do agente, não ao número de órgãos.\nD) Errada: Discricionário se refere à margem de escolha, critério estranho à formação.\nE) Errada: Simples é o que provém de um único órgão, ainda que colegiado.",
       "fundamento": "Quanto à formação da vontade\n\nQuanto ao modo de formação, o ato pode ser simples, complexo ou composto. No complexo, dois ou mais órgãos manifestam vontades que se somam para produzir um ato único, que só existe quando a última delas é dada. No composto, ao contrário, há dois atos: o principal e outro que lhe dá eficácia ou confirma, como um visto ou uma homologação. O enunciado fala em manifestação homogênea para que o ato seja considerado perfeito, marca do ato complexo.",
       "macete": "Complexo: vontades fundidas em um ato.",
       "erroComum": "Confundir com o composto, que tem ato principal e acessório.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE384 = [
       "palavraCritica": "atos vinculados e atos discricionários"
     },
     "comentario": {
-      "resolucao": "D. A diferença central é a liberdade de escolha que a lei deixa no ato discricionário.\n\nAlternativa por alternativa:\nA) Errada: Errada: todo ato discricionário obedece a limites de competência, finalidade e forma.\nB) Errada: Errada: a revisão não é poder de qualquer cidadão, mas da Administração e do Judiciário.\nC) Errada: Errada: atos discricionários não dependem de aprovação judicial prévia.\nD) Certa: Correta: no discricionário a Administração avalia conveniência e oportunidade.\nE) Errada: Errada: atos vinculados são praticados por todos os Poderes, e não só pelo Judiciário.",
+      "resolucao": "D. A diferença central é a liberdade de escolha que a lei deixa no ato discricionário.\n\nAlternativa por alternativa:\nA) Errada: Todo ato discricionário obedece a limites de competência, finalidade e forma.\nB) Errada: A revisão não é poder de qualquer cidadão, mas da Administração e do Judiciário.\nC) Errada: Atos discricionários não dependem de aprovação judicial prévia.\nD) Certa: No discricionário a Administração avalia conveniência e oportunidade.\nE) Errada: Atos vinculados são praticados por todos os Poderes, e não só pelo Judiciário.",
       "fundamento": "Doutrina: margem de escolha\n\nNo ato vinculado, a lei define todos os elementos, e, presentes os requisitos, o agente deve praticá-lo daquela forma. No discricionário, a lei permite escolher, em geral quanto ao motivo e ao objeto, a solução mais conveniente e oportuna. Essa liberdade não é arbítrio: competência, finalidade e forma continuam definidas, e o Judiciário controla a legalidade, inclusive os excessos, por razoabilidade e proporcionalidade, sem substituir o mérito escolhido pelo administrador.",
       "macete": "Vinculado obedece; discricionário escolhe dentro da lei.",
       "erroComum": "Admitir que discricionário significa sem limites legais.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE384 = [
       "palavraCritica": "um parecer administrativo e um embargo de uma obra"
     },
     "comentario": {
-      "resolucao": "A. Parecer é ato enunciativo; embargo de obra é ato de império, imposto unilateralmente.\n\nAlternativa por alternativa:\nA) Certa: Correta: o parecer opina e o embargo manifesta a supremacia do poder público.\nB) Errada: Errada: o embargo não é ato de gestão, pois envolve coerção do Estado.\nC) Errada: Errada: parecer não constitui direito, e embargo não é gestão de patrimônio.\nD) Errada: Errada: parecer opina, sem declarar direito preexistente como um atestado.\nE) Errada: Errada: as duas classificações trocam a natureza do parecer e do embargo.",
+      "resolucao": "A. Parecer é ato enunciativo; embargo de obra é ato de império, imposto unilateralmente.\n\nAlternativa por alternativa:\nA) Certa: O parecer opina e o embargo manifesta a supremacia do poder público.\nB) Errada: O embargo não é ato de gestão, pois envolve coerção do Estado.\nC) Errada: Parecer não constitui direito, e embargo não é gestão de patrimônio.\nD) Errada: Parecer opina, sem declarar direito preexistente como um atestado.\nE) Errada: As duas classificações trocam a natureza do parecer e do embargo.",
       "fundamento": "Objeto e prerrogativa\n\nAtos enunciativos são os que certificam, atestam ou opinam sem criar obrigação, como certidões, atestados e pareceres. Atos de império são praticados com supremacia sobre o particular, impostos de forma coercitiva, como interdições, apreensões e embargos. Atos de gestão, em sentido oposto, são os praticados sem essa superioridade, na administração de bens e serviços, como uma locação. Por isso, o par correto é enunciativo para o parecer e de império para o embargo do fiscal.",
       "macete": "Opina: enunciativo. Impõe: império.",
       "erroComum": "Chamar o parecer de declaratório por informar algo.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE384 = [
       "palavraCritica": "autorizações administrativas, as permissões e as licenças"
     },
     "comentario": {
-      "resolucao": "D. Autorização e permissão são discricionárias; a licença é vinculada ao cumprimento dos requisitos.\n\nAlternativa por alternativa:\nA) Errada: Errada: a autorização não é vinculada, pois depende de juízo de conveniência.\nB) Errada: Errada: as duas primeiras são discricionárias, e não vinculadas como diz a opção.\nC) Errada: Errada: a opção inverte a autorização, que a doutrina classifica como discricionária.\nD) Certa: Correta: essa é a combinação consagrada na doutrina administrativa.\nE) Errada: Errada: a licença é vinculada e a permissão discricionária, o oposto do afirmado.",
+      "resolucao": "D. Autorização e permissão são discricionárias; a licença é vinculada ao cumprimento dos requisitos.\n\nAlternativa por alternativa:\nA) Errada: A autorização não é vinculada, pois depende de juízo de conveniência.\nB) Errada: As duas primeiras são discricionárias, e não vinculadas como diz a opção.\nC) Errada: A opção inverte a autorização, que a doutrina classifica como discricionária.\nD) Certa: Essa é a combinação consagrada na doutrina administrativa.\nE) Errada: A licença é vinculada e a permissão discricionária, o oposto do afirmado.",
       "fundamento": "Atos negociais\n\nNa doutrina clássica, a licença é ato vinculado: quem preenche os requisitos legais, como na licença para dirigir ou para construir, tem direito a recebê-la. A autorização é discricionária e precária, concedida no interesse sobretudo do particular, como o porte de arma ou o uso de uma via para um evento. A permissão, como ato administrativo, também é discricionária e precária, com interesse público mais presente. A permissão de serviço público, hoje, é formalizada por contrato de adesão.",
       "macete": "Licença é direito; autorização é favor.",
       "erroComum": "Tratar permissão como direito subjetivo do particular.",
@@ -267,7 +267,7 @@ const QUESTOES_PCPE_LOTE384 = [
       "palavraCritica": "conceitos, requisitos, atributos e classificação"
     },
     "comentario": {
-      "resolucao": "A. Licença e autorização expressam consentimento da Administração, e o alvará é o instrumento que as formaliza.\n\nAlternativa por alternativa:\nA) Certa: Correta: o conteúdo é o consentimento e o alvará é a forma que o documenta.\nB) Errada: Errada: decretar estado de sítio é ato político, de governo, e não administrativo comum.\nC) Errada: Errada: concessionária no exercício de função delegada pratica atos administrativos.\nD) Errada: Errada: a responsabilidade do Estado é objetiva e dispensa a prova de culpa.",
+      "resolucao": "A. Licença e autorização expressam consentimento da Administração, e o alvará é o instrumento que as formaliza.\n\nAlternativa por alternativa:\nA) Certa: O conteúdo é o consentimento e o alvará é a forma que o documenta.\nB) Errada: Decretar estado de sítio é ato político, de governo, e não administrativo comum.\nC) Errada: Concessionária no exercício de função delegada pratica atos administrativos.\nD) Errada: A responsabilidade do Estado é objetiva e dispensa a prova de culpa.",
       "fundamento": "Conteúdo e forma do ato\n\nA doutrina distingue o conteúdo do ato e o instrumento que o veicula. Licença e autorização são conteúdos, formas de consentimento para certa atividade; o alvará é o documento que os materializa. O estado de sítio, previsto nos arts. 137 a 139 da Constituição, é ato de governo, de natureza política. Os particulares delegatários podem editar atos administrativos no exercício das funções delegadas. E o art. 37, § 6º, consagra a responsabilidade objetiva, que não exige culpa da Administração.",
       "macete": "Alvará é o papel; licença é o conteúdo.",
       "erroComum": "Exigir culpa para o Estado indenizar o dano do ato ilegal.",
@@ -306,50 +306,11 @@ const QUESTOES_PCPE_LOTE384 = [
       "palavraCritica": "discricionário e precário"
     },
     "comentario": {
-      "resolucao": "E. Ato unilateral, discricionário e precário que faculta uso de bem ou atividade é a autorização.\n\nAlternativa por alternativa:\nA) Errada: Errada: homologação confirma a legalidade de um ato já praticado.\nB) Errada: Errada: a licença é vinculada e não admite a precariedade descrita no enunciado.\nC) Errada: Errada: admissão é vinculada e dá acesso a serviço público a quem preenche requisitos.\nD) Errada: Errada: aprovação é controle sobre outro ato, anterior ou posterior a ele.\nE) Certa: Correta: o conceito reproduz a definição doutrinária de autorização.",
+      "resolucao": "E. Ato unilateral, discricionário e precário que faculta uso de bem ou atividade é a autorização.\n\nAlternativa por alternativa:\nA) Errada: Homologação confirma a legalidade de um ato já praticado.\nB) Errada: A licença é vinculada e não admite a precariedade descrita no enunciado.\nC) Errada: Admissão é vinculada e dá acesso a serviço público a quem preenche requisitos.\nD) Errada: Aprovação é controle sobre outro ato, anterior ou posterior a ele.\nE) Certa: O conceito reproduz a definição doutrinária de autorização.",
       "fundamento": "Definição doutrinária\n\nA definição é a de Di Pietro, para quem a autorização tem três acepções reunidas: faculta ao particular o uso privativo de bem público, o desempenho de atividade material ou a prática de ato que, sem consentimento, seria proibido. É unilateral, discricionária e precária, podendo ser revogada a qualquer tempo, em regra sem indenização. Licença, admissão, aprovação e homologação têm outra natureza: as duas primeiras são vinculadas e as duas últimas controlam atos.",
       "macete": "Três acepções, um só nome: autorização.",
       "erroComum": "Marcar licença porque também libera atividade.",
       "comoBancaPensa": "O enunciado enumera as três hipóteses da definição clássica."
-    }
-  },
-  {
-    "id": "PCPE-57604",
-    "disciplina": "Direito Administrativo",
-    "assunto": "Espécies de atos administrativos",
-    "subassunto": "Permissão de uso de bem público",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão"
-    ],
-    "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "O ato administrativo unilateral e discricionário por meio do qual a administração pública autoriza uma pessoa a utilizar privativamente um bem público, de forma gratuita e revogável a qualquer tempo, caracteriza a",
-    "alternativas": [
-      "licença.",
-      "autorização.",
-      "permissão.",
-      "admissão.",
-      "concessão."
-    ],
-    "gabarito": "C",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "de forma gratuita e revogável",
-    "cognitivo": {
-      "motivo": "A banca omite o interesse atendido e força a escolha entre autorização e permissão.",
-      "palavraCritica": "de forma gratuita e revogável"
-    },
-    "comentario": {
-      "resolucao": "C. A banca trata o ato de uso privativo, gratuito e revogável, como permissão.\n\nAlternativa por alternativa:\nA) Errada: Errada: a licença é vinculada e definitiva enquanto cumpridos os requisitos.\nB) Errada: Errada: a autorização tem conceito muito próximo, mas não foi a escolhida pela banca.\nC) Certa: Correta: o gabarito adota a permissão de uso como ato unilateral e discricionário.\nD) Errada: Errada: a admissão dá ao particular acesso a serviço prestado pelo Estado.\nE) Errada: Errada: a concessão de uso é contrato, e não ato unilateral revogável.",
-      "fundamento": "Permissão de uso\n\nNa doutrina, a permissão de uso é ato unilateral, discricionário e precário, gratuito ou oneroso, pelo qual se faculta a um particular a utilização privativa de bem público. Ressalva: a autorização de uso tem características quase iguais, e o critério usado para separá-las é o interesse predominante, maior para o particular na autorização e partilhado com a coletividade na permissão. Como o enunciado não informa o interesse atendido, a distinção fica frágil; a concessão fica fora por ser contrato.",
-      "macete": "Ato precário de uso: permissão; contrato: concessão.",
-      "erroComum": "Marcar concessão para um ato revogável a qualquer tempo.",
-      "comoBancaPensa": "A banca omite o interesse atendido e força a escolha entre autorização e permissão."
     }
   },
   {
@@ -384,7 +345,7 @@ const QUESTOES_PCPE_LOTE384 = [
       "palavraCritica": "para facultar a alguém a prática de uma atividade"
     },
     "comentario": {
-      "resolucao": "C. O ato precário que faculta atividade ou uso de bem é a autorização.\n\nAlternativa por alternativa:\nA) Errada: Errada: a admissão é vinculada e reconhece direito de receber um serviço.\nB) Errada: Errada: a licença é vinculada, e o enunciado fala em discricionariedade.\nC) Certa: Correta: unilateral, precária e discricionária são as marcas da autorização.\nD) Errada: Errada: o visto apenas atesta a legitimidade formal de outro ato.\nE) Errada: Errada: a aprovação é controle de ato, e não faculdade dada ao particular.",
+      "resolucao": "C. O ato precário que faculta atividade ou uso de bem é a autorização.\n\nAlternativa por alternativa:\nA) Errada: A admissão é vinculada e reconhece direito de receber um serviço.\nB) Errada: A licença é vinculada, e o enunciado fala em discricionariedade.\nC) Certa: Unilateral, precária e discricionária são as marcas da autorização.\nD) Errada: O visto apenas atesta a legitimidade formal de outro ato.\nE) Errada: A aprovação é controle de ato, e não faculdade dada ao particular.",
       "fundamento": "Atos negociais\n\nA autorização reúne três traços indicados no enunciado: depende só da vontade da Administração quanto à sua expedição, envolve juízo de conveniência e oportunidade e pode ser retirada sem que o particular tenha direito à continuidade. Serve tanto para permitir uma atividade, como um evento em via pública, quanto para admitir o uso de um bem. A licença, por ser vinculada e gerar direito, não se encaixa; visto, aprovação e admissão têm outras funções.",
       "macete": "Precário e discricionário: autorização.",
       "erroComum": "Trocar pela licença por também permitir atividade.",
@@ -423,7 +384,7 @@ const QUESTOES_PCPE_LOTE384 = [
       "palavraCritica": "destinado a explicitar a lei"
     },
     "comentario": {
-      "resolucao": "B. A resolução é ato normativo que detalha a lei e disciplina casos omissos no âmbito do órgão.\n\nAlternativa por alternativa:\nA) Errada: Errada: decisão normativa não é a espécie clássica indicada pela doutrina geral.\nB) Certa: Correta: a resolução edita normas para executar a lei dentro da competência do órgão.\nC) Errada: Errada: projeto é proposição em elaboração, sem força normativa.\nD) Errada: Errada: proposta é iniciativa submetida à decisão, que ainda não vincula.\nE) Errada: Errada: anteprojeto é estudo preliminar, sem qualquer efeito normativo.",
+      "resolucao": "B. A resolução é ato normativo que detalha a lei e disciplina casos omissos no âmbito do órgão.\n\nAlternativa por alternativa:\nA) Errada: Decisão normativa não é a espécie clássica indicada pela doutrina geral.\nB) Certa: A resolução edita normas para executar a lei dentro da competência do órgão.\nC) Errada: Projeto é proposição em elaboração, sem força normativa.\nD) Errada: Proposta é iniciativa submetida à decisão, que ainda não vincula.\nE) Errada: Anteprojeto é estudo preliminar, sem qualquer efeito normativo.",
       "fundamento": "Atos normativos\n\nEntre os atos normativos, ao lado de decretos regulamentares, instruções e regimentos, a resolução é expedida por órgãos colegiados ou autoridades de alto nível para disciplinar matéria de sua competência, explicando como a lei será aplicada. Não pode inovar contra a lei nem criar obrigação que ela não autorize. Projeto, proposta e anteprojeto são fases de elaboração, sem vigência. Algumas instituições usam a expressão decisão normativa, mas a alternativa indicada pela banca é a resolução.",
       "macete": "Norma de órgão colegiado: resolução.",
       "erroComum": "Escolher uma fase preparatória como se fosse ato normativo.",
@@ -462,7 +423,7 @@ const QUESTOES_PCPE_LOTE384 = [
       "palavraCritica": "acerca das espécies de ato administrativo"
     },
     "comentario": {
-      "resolucao": "A. A permissão, como ato, é unilateral e discricionária, para serviço público ou uso de bem.\n\nAlternativa por alternativa:\nA) Certa: Correta: é o conceito tradicional de permissão adotado pela banca.\nB) Errada: Errada: a autorização é ato discricionário, e não vinculado.\nC) Errada: Errada: a aprovação é discricionária e pode ser prévia ou posterior.\nD) Errada: Errada: a homologação é vinculada e sempre posterior ao ato controlado.\nE) Errada: Errada: a licença é vinculada ao direito do particular de exercer atividade, não a serviço.",
+      "resolucao": "A. A permissão, como ato, é unilateral e discricionária, para serviço público ou uso de bem.\n\nAlternativa por alternativa:\nA) Certa: É o conceito tradicional de permissão adotado pela banca.\nB) Errada: A autorização é ato discricionário, e não vinculado.\nC) Errada: A aprovação é discricionária e pode ser prévia ou posterior.\nD) Errada: A homologação é vinculada e sempre posterior ao ato controlado.\nE) Errada: A licença é vinculada ao direito do particular de exercer atividade, não a serviço.",
       "fundamento": "Conceitos doutrinários\n\nA opção correta reproduz a definição tradicional da permissão. Ressalva: hoje, para serviço público, o art. 175 da Constituição exige licitação e a Lei 8.987/1995, art. 40, manda formalizar a permissão por contrato de adesão; o caráter de ato unilateral permanece para o uso de bem público. As outras falham: autorização é discricionária; aprovação, discricionária, anterior ou posterior; homologação, vinculada e posterior; licença reconhece o direito de exercer atividade, não o de receber serviço.",
       "macete": "Homologação é sempre a posteriori.",
       "erroComum": "Trocar os atributos de aprovação e homologação.",

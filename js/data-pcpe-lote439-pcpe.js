@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "apresenta corretamente o objetivo principal do autor"
     },
     "comentario": {
-      "resolucao": "B. O texto defende aprimorar políticas públicas diante das tendências tecnológicas globais.\n\nAlternativa por alternativa:\nA) Errada: Errada: o evento é ponto de partida, e o foco não está só no 6G.\nB) Certa: Correta: abrange a urgência, as políticas e o desenvolvimento sustentável e inclusivo.\nC) Errada: Errada: o texto reconhece avanços no 5G, sem denunciar estagnação.\nD) Errada: Errada: não se propõe substituir investimentos.\nE) Errada: Errada: não há crítica às metas da ONU.",
+      "resolucao": "B. O texto defende aprimorar políticas públicas diante das tendências tecnológicas globais.\n\nAlternativa por alternativa:\nA) Errada: O evento é ponto de partida, e o foco não está só no 6G.\nB) Certa: Abrange a urgência, as políticas e o desenvolvimento sustentável e inclusivo.\nC) Errada: O texto reconhece avanços no 5G, sem denunciar estagnação.\nD) Errada: Não se propõe substituir investimentos.\nE) Errada: Não há crítica às metas da ONU.",
       "fundamento": "Ideia global\n\nO objetivo de um texto é o que une todos os parágrafos. Aqui, o Mobile World Congress 2025 serve de gancho para discutir o que o Brasil precisa fazer: ampliar conectividade, regular a inteligência artificial, capacitar trabalhadores e alinhar tecnologia à sustentabilidade. A alternativa B reúne esses pontos. As outras reduzem o texto a um tema, exageram o tom crítico ou atribuem propostas que ele não faz, o que é sinal de extrapolação. Uma boa síntese não traz dado novo nem deixa de fora uma parte essencial do que foi discutido.",
       "macete": "Pergunte o que todos os parágrafos defendem.",
       "erroComum": "Tomar o evento citado como assunto único.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "uma causa e o seu correspondente efeito"
     },
     "comentario": {
-      "resolucao": "B. O avanço da IA e da Internet das Coisas causa a exigência de regras para uso ético.\n\nAlternativa por alternativa:\nA) Errada: Errada: a ampliação do acesso não cria barreiras, é dificultada por elas.\nB) Certa: Correta: a nova tecnologia demanda regulamentação clara.\nC) Errada: Errada: o incentivo à infraestrutura não elimina a capacitação.\nD) Errada: Errada: os compromissos não acabaram, e a relação é inventada.\nE) Errada: Errada: o protagonismo não causaria falta de diálogo.",
+      "resolucao": "B. O avanço da IA e da Internet das Coisas causa a exigência de regras para uso ético.\n\nAlternativa por alternativa:\nA) Errada: A ampliação do acesso não cria barreiras, é dificultada por elas.\nB) Certa: A nova tecnologia demanda regulamentação clara.\nC) Errada: O incentivo à infraestrutura não elimina a capacitação.\nD) Errada: Os compromissos não acabaram, e a relação é inventada.\nE) Errada: O protagonismo não causaria falta de diálogo.",
       "fundamento": "Relação causal\n\nPara validar um par de causa e efeito, verifique se o texto liga os dois e se o segundo decorre do primeiro. O avanço de tecnologias como inteligência artificial e Internet das Coisas aparece como motivo da necessidade de normas que garantam uso ético e responsável. Nos demais pares, a consequência é o contrário do dito, ou o texto não estabelece vínculo algum entre os fatos apresentados, ainda que ambos sejam mencionados.",
       "macete": "Teste: A leva a B no texto?",
       "erroComum": "Juntar frases citadas sem vínculo.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "analise as afirmativas a seguir"
     },
     "comentario": {
-      "resolucao": "C. II e III procedem: Bottino define bullying, e 52% dos jovens relatam tê-lo sofrido.\n\nAlternativa por alternativa:\nA) Errada: Errada: a I é falsa, pois o índice muda conforme a faixa etária.\nB) Errada: Errada: a I não procede. Por isso, não serve.\nC) Certa: Correta: o texto traz a definição da psiquiatra e o índice de mais da metade.\nD) Errada: Errada: inclui a I, contrariada pelos números.\nE) Errada: Errada: a III também está correta. Por isso, não serve.",
+      "resolucao": "C. II e III procedem: Bottino define bullying, e 52% dos jovens relatam tê-lo sofrido.\n\nAlternativa por alternativa:\nA) Errada: A I é falsa, pois o índice muda conforme a faixa etária.\nB) Errada: A I não procede. Por isso, não serve.\nC) Certa: O texto traz a definição da psiquiatra e o índice de mais da metade.\nD) Errada: Inclui a I, contrariada pelos números.\nE) Errada: A III também está correta. Por isso, não serve.",
       "fundamento": "Leitura de dados\n\nO texto informa que 33% dos entrevistados já sofreram bullying na escola e que, entre jovens de 16 a 29 anos, o índice sobe para 52%, o que afasta a igualdade entre faixas etárias (I) e confirma III. A II resume a fala de Bottino: o bullying tem repetição, intenção e desproporção de força, e não é um xingamento isolado em momento de raiva. Portanto, só II e III são sustentadas.",
       "macete": "Compare o número do texto com a palavra “igualmente”.",
       "erroComum": "Ler só o índice geral e ignorar o dos jovens.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "informações e análises apresentadas no texto"
     },
     "comentario": {
-      "resolucao": "A. I e III procedem; o monitoramento é difícil, e não há conselho de revide.\n\nAlternativa por alternativa:\nA) Certa: Correta: a demora se liga à defesa, e o anonimato dificulta perceber o dano.\nB) Errada: Errada: II e IV contrariam o texto.\nC) Errada: Errada: a II é falsa. Por isso, não serve.\nD) Errada: Errada: II e IV são falsas. Por isso, não serve.\nE) Errada: Errada: I e III estão corretas. Por isso, não serve.",
+      "resolucao": "A. I e III procedem; o monitoramento é difícil, e não há conselho de revide.\n\nAlternativa por alternativa:\nA) Certa: A demora se liga à defesa, e o anonimato dificulta perceber o dano.\nB) Errada: II e IV contrariam o texto.\nC) Errada: A II é falsa. Por isso, não serve.\nD) Errada: II e IV são falsas. Por isso, não serve.\nE) Errada: I e III estão corretas. Por isso, não serve.",
       "fundamento": "Fidelidade às falas\n\nA pesquisadora diz que as vítimas demoram a pedir ajuda porque não conseguem estruturar uma defesa (I). O anonimato virtual distancia agressor e vítima, dificultando a compreensão do impacto emocional (III). Sobre os pais, o texto afirma que muitos sequer descobrem o que ocorre, o oposto da facilitação da II. E não há orientação de responder com ofensas, o que torna a IV uma invenção.",
       "macete": "Afirmação que inverte o texto é falsa.",
       "erroComum": "Aceitar a IV por soar prática.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "estratégia argumentativa que é base"
     },
     "comentario": {
-      "resolucao": "D. O texto valoriza o Paraná comparando seus índices com as médias nacionais.\n\nAlternativa por alternativa:\nA) Errada: Errada: a base não é a fala literal de autoridades.\nB) Errada: Errada: não há retomada irônica de reportagens.\nC) Errada: Errada: a relação central não é de causas e efeitos nacionais.\nD) Certa: Correta: o cotejo sistemático sustenta o destaque do estado.\nE) Errada: Errada: não se generaliza a partir de um município.",
+      "resolucao": "D. O texto valoriza o Paraná comparando seus índices com as médias nacionais.\n\nAlternativa por alternativa:\nA) Errada: A base não é a fala literal de autoridades.\nB) Errada: Não há retomada irônica de reportagens.\nC) Errada: A relação central não é de causas e efeitos nacionais.\nD) Certa: O cotejo sistemático sustenta o destaque do estado.\nE) Errada: Não se generaliza a partir de um município.",
       "fundamento": "Estratégias argumentativas\n\nArgumentar por comparação é confrontar dados para evidenciar vantagem ou diferença. O texto apresenta o desempenho do Paraná no emprego formal segundo o Novo Caged e o confronta com os resultados do país, o que sustenta a tese de que o estado está entre os melhores. A autoridade ficaria evidente em falas transcritas, a ironia em contestação e a generalização em um caso isolado ampliado ao todo.",
       "macete": "Muitos “enquanto o Brasil” indicam comparação.",
       "erroComum": "Ver qualquer dado como argumento de autoridade.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "Sobre a estruturação desse texto"
     },
     "comentario": {
-      "resolucao": "C. O problema do segundo parágrafo afeta eficiência e qualidade de vida, ainda que só uma seja retomada.\n\nAlternativa por alternativa:\nA) Errada: Errada: o segundo parágrafo desenvolve um entrave, e não todos.\nB) Errada: Errada: “embora” é concessiva e destaca o crescimento dos carros, não os corredores.\nC) Certa: Correta: os congestionamentos prejudicam as duas consequências do primeiro parágrafo.\nD) Errada: Errada: “sobretudo” dá ênfase às periferias, sem excluir outras áreas.\nE) Errada: Errada: reconhecer investimentos não atenua a tese, já que o problema persiste.",
+      "resolucao": "C. O problema do segundo parágrafo afeta eficiência e qualidade de vida, ainda que só uma seja retomada.\n\nAlternativa por alternativa:\nA) Errada: O segundo parágrafo desenvolve um entrave, e não todos.\nB) Errada: “embora” é concessiva e destaca o crescimento dos carros, não os corredores.\nC) Certa: Os congestionamentos prejudicam as duas consequências do primeiro parágrafo.\nD) Errada: “sobretudo” dá ênfase às periferias, sem excluir outras áreas.\nE) Errada: Reconhecer investimentos não atenua a tese, já que o problema persiste.",
       "fundamento": "Concessão e coesão temática\n\nO primeiro parágrafo diz que os entraves comprometem a eficiência dos deslocamentos e a qualidade de vida. O segundo trata da dependência do transporte individual: os carros crescem mais que a oferta coletiva, piorando congestionamentos e alongando os tempos, o que atinge as duas dimensões, mesmo que o texto retome de modo explícito só a dos deslocamentos. A concessiva com “embora” desloca o peso para a oração principal.",
       "macete": "Concessiva admite, mas não anula o problema.",
       "erroComum": "Ler “sobretudo” como “somente”.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "esteja de acordo com as ideias desenvolvidas no texto"
     },
     "comentario": {
-      "resolucao": "C. O texto permite inferir que o começo do semestre é momento relevante para planejar.\n\nAlternativa por alternativa:\nA) Errada: Errada: o texto reconhece diferenças entre regiões, sem pedir ações iguais.\nB) Errada: Errada: o texto não afirma que o compartilhamento nunca existiu.\nC) Certa: Correta: o período é apontado como estratégico para o planejamento.\nD) Errada: Errada: os efeitos da formação não se limitam ao operacional.\nE) Errada: Errada: os moradores não são apresentados como articuladores principais.",
+      "resolucao": "C. O texto permite inferir que o começo do semestre é momento relevante para planejar.\n\nAlternativa por alternativa:\nA) Errada: O texto reconhece diferenças entre regiões, sem pedir ações iguais.\nB) Errada: O texto não afirma que o compartilhamento nunca existiu.\nC) Certa: O período é apontado como estratégico para o planejamento.\nD) Errada: Os efeitos da formação não se limitam ao operacional.\nE) Errada: Os moradores não são apresentados como articuladores principais.",
       "fundamento": "Inferir sem extrapolar\n\nO texto defende planejamento constante, atento às particularidades de cada região, e menciona o início dos semestres como ocasião para revisar metas. Daí se infere a relevância desse momento. Alternativas que exigem homogeneidade contradizem a diversidade regional, e as que negam práticas existentes, restringem efeitos ou atribuem protagonismo não trazido pelo autor acrescentam conteúdo sem apoio no trecho.",
       "macete": "Cada opção deve ter apoio em alguma frase.",
       "erroComum": "Trazer opinião própria sobre segurança.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "O texto apresenta a ideia geral de que"
     },
     "comentario": {
-      "resolucao": "B. Preparar a reintegração desde o ingresso favorece a segurança, adaptando modelos ao contexto.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se diz que a arquitetura sozinha explica o êxito.\nB) Certa: Correta: tese com ressalva sobre adaptação local.\nC) Errada: Errada: o texto defende acompanhamento também depois da pena.\nD) Errada: Errada: os países não são apresentados como idênticos.\nE) Errada: Errada: o texto não pede perda de outros direitos.",
+      "resolucao": "B. Preparar a reintegração desde o ingresso favorece a segurança, adaptando modelos ao contexto.\n\nAlternativa por alternativa:\nA) Errada: Não se diz que a arquitetura sozinha explica o êxito.\nB) Certa: Tese com ressalva sobre adaptação local.\nC) Errada: O texto defende acompanhamento também depois da pena.\nD) Errada: Os países não são apresentados como idênticos.\nE) Errada: O texto não pede perda de outros direitos.",
       "fundamento": "Tese com ressalva\n\nA ideia geral é que a segurança duradoura depende da reintegração, porque quase todos os presos voltam ao convívio social. O texto cita experiências de vários países como exemplos, sem equipará-las, e ressalva que cada modelo precisa ser ajustado ao contexto. Opções que isolam um fator, absolutizam ou contradizem o propósito de preparar o retorno não correspondem à tese central apresentada.",
       "macete": "Prefira a opção que conserva a ressalva do texto.",
       "erroComum": "Aceitar a versão absoluta da tese.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "organização argumentativa do texto"
     },
     "comentario": {
-      "resolucao": "C. Há premissa, exemplos, dado com ressalva e síntese condicionada.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há narrativa cronológica nem escolha do modelo mais antigo.\nB) Errada: Errada: as frases são articuladas e formam tese.\nC) Certa: Correta: descreve a sequência lógica do texto.\nD) Errada: Errada: não parte de depoimento nem afirma o fim da reincidência.\nE) Errada: Errada: não defende isolamento para depois refutar.",
+      "resolucao": "C. Há premissa, exemplos, dado com ressalva e síntese condicionada.\n\nAlternativa por alternativa:\nA) Errada: Não há narrativa cronológica nem escolha do modelo mais antigo.\nB) Errada: As frases são articuladas e formam tese.\nC) Certa: Descreve a sequência lógica do texto.\nD) Errada: Não parte de depoimento nem afirma o fim da reincidência.\nE) Errada: Não defende isolamento para depois refutar.",
       "fundamento": "Estrutura do texto argumentativo\n\nUm texto argumentativo costuma abrir com uma afirmação geral, sustentá-la com exemplos e dados e fechar retomando a tese. Aqui, a premissa é que a segurança depende da reintegração; vêm experiências nacionais, um número acompanhado de cautela quanto à comparação e uma conclusão que condiciona o êxito à adaptação. Essa descrição corresponde à alternativa C, sem narrativa nem refutação inventada.",
       "macete": "Marque a função de cada parte antes de escolher.",
       "erroComum": "Confundir exemplo com narração.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "ideia central do texto está corretamente sintetizada"
     },
     "comentario": {
-      "resolucao": "D. A segurança precisa de técnica e de legitimidade, pois a desconfiança interrompe informações.\n\nAlternativa por alternativa:\nA) Errada: Errada: o texto nega que a confiança seja automática.\nB) Errada: Errada: as informações da comunidade são tratadas como essenciais.\nC) Errada: Errada: a proximidade não substitui a legalidade.\nD) Certa: Correta: articula os dois pilares e a consequência da desconfiança.\nE) Errada: Errada: divulgar números não basta se as práticas são imprevisíveis.",
+      "resolucao": "D. A segurança precisa de técnica e de legitimidade, pois a desconfiança interrompe informações.\n\nAlternativa por alternativa:\nA) Errada: O texto nega que a confiança seja automática.\nB) Errada: As informações da comunidade são tratadas como essenciais.\nC) Errada: A proximidade não substitui a legalidade.\nD) Certa: Articula os dois pilares e a consequência da desconfiança.\nE) Errada: Divulgar números não basta se as práticas são imprevisíveis.",
       "fundamento": "Síntese\n\nA frase de abertura afirma que, embora a segurança dependa de capacidade técnica, sua legitimidade nasce da confiança social. A concessiva mostra que técnica não basta. O texto desenvolve: a desconfiança afasta os moradores e corta informações úteis; a confiança depende de práticas previsíveis e coerentes. A alternativa D condensa isso, enquanto as outras reduzem tudo à eficiência, dispensam a comunidade ou abandonam os limites legais.",
       "macete": "A concessiva indica os dois polos da tese.",
       "erroComum": "Esquecer a parte de legitimidade.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "sintetiza corretamente a tese do texto"
     },
     "comentario": {
-      "resolucao": "B. Atuação qualificada integra saberes, contexto e autocontrole, dentro da lei e sujeita à revisão.\n\nAlternativa por alternativa:\nA) Errada: Errada: o texto não manda abandonar protocolos.\nB) Certa: Correta: conserva os elementos e os limites da tese.\nC) Errada: Errada: relatórios não são a principal deficiência.\nD) Errada: Errada: a tecnologia não é rejeitada.\nE) Errada: Errada: o conhecimento técnico não se torna secundário.",
+      "resolucao": "B. Atuação qualificada integra saberes, contexto e autocontrole, dentro da lei e sujeita à revisão.\n\nAlternativa por alternativa:\nA) Errada: O texto não manda abandonar protocolos.\nB) Certa: Conserva os elementos e os limites da tese.\nC) Errada: Relatórios não são a principal deficiência.\nD) Errada: A tecnologia não é rejeitada.\nE) Errada: O conhecimento técnico não se torna secundário.",
       "fundamento": "Fidelidade ao alcance\n\nA tese sobre o policial do século XXI é de integração: conhecimento técnico somado à leitura do contexto e ao controle emocional, sempre com legalidade, respeito a direitos e possibilidade de revisar decisões. Alternativas que trocam integração por substituição, rejeitam a tecnologia ou diminuem a técnica ampliam ou distorcem o alcance. A que apenas reorganiza os elementos sem acrescentar nada é a correta.",
       "macete": "Cuidado com “somente” e “substitui”.",
       "erroComum": "Escolher formulação radical e chamativa.",
@@ -486,7 +486,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "palavraCritica": "função argumentativa do segundo período do quarto parágrafo"
     },
     "comentario": {
-      "resolucao": "D. O período exemplifica como redução de ocorrências e confiança podem indicar resultado.\n\nAlternativa por alternativa:\nA) Errada: Errada: não retoma os três componentes da política.\nB) Errada: Errada: a subnotificação é tratada depois, como alternativa.\nC) Errada: Errada: não subordina a tecnologia ao território.\nD) Certa: Correta: ilustra o critério anunciado, além da mera produtividade.\nE) Errada: Errada: não define política pública.",
+      "resolucao": "D. O período exemplifica como redução de ocorrências e confiança podem indicar resultado.\n\nAlternativa por alternativa:\nA) Errada: Não retoma os três componentes da política.\nB) Errada: A subnotificação é tratada depois, como alternativa.\nC) Errada: Não subordina a tecnologia ao território.\nD) Certa: Ilustra o critério anunciado, além da mera produtividade.\nE) Errada: Não define política pública.",
       "fundamento": "Critério e exemplo\n\nNo quarto parágrafo, um período anuncia o critério de avaliação, e o seguinte o torna concreto: a queda de ocorrências acompanhada de maior confiança institucional é um indício que a simples contagem de ações policiais não fornece. A função é de exemplificação. Advertir sobre subnotificação é o passo posterior, e definir política ou listar componentes aparece em outras partes do texto. O marcador mais seguro é verificar se o período acrescenta um caso concreto ao que acabou de ser anunciado.",
       "macete": "Pergunte o que a frase faz com a anterior.",
       "erroComum": "Escolher o assunto da frase vizinha.",

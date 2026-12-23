@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE440 = [
       "palavraCritica": "meios de controle judicial do ato administrativo"
     },
     "comentario": {
-      "resolucao": "A. Descumprir decisão em mandado de segurança é desobediência, sem prejuízo do crime de responsabilidade.\n\nAlternativa por alternativa:\nA) Certa: Correta: é o que prevê a Lei 12.016/2009.\nB) Errada: Errada: a ação popular exige ao menos indícios concretos, e notícia isolada não basta.\nC) Errada: Errada: a reclamação contra ato administrativo é meio de controle judicial.\nD) Errada: Errada: informar e retificar seguem pedidos e requisitos próprios no habeas data, sem a cumulação automática afirmada.\nE) Errada: Errada: o mandado de segurança alcança também atos discricionários ilegais.",
+      "resolucao": "A. Descumprir decisão em mandado de segurança é desobediência, sem prejuízo do crime de responsabilidade.\n\nAlternativa por alternativa:\nA) Certa: É o que prevê a Lei 12.016/2009.\nB) Errada: A ação popular exige ao menos indícios concretos, e notícia isolada não basta.\nC) Errada: A reclamação contra ato administrativo é meio de controle judicial.\nD) Errada: Informar e retificar seguem pedidos e requisitos próprios no habeas data, sem a cumulação automática afirmada.\nE) Errada: O mandado de segurança alcança também atos discricionários ilegais.",
       "fundamento": "Lei 12.016/2009, art. 26\n\nO art. 26 da Lei 12.016/2009 estabelece que constitui crime de desobediência, nos termos do art. 330 do Código Penal, o não cumprimento das decisões proferidas em mandado de segurança, sem prejuízo das sanções administrativas e da aplicação da Lei 1.079/1950, quando cabíveis. Já a reclamação do art. 103-A, § 3º, da CF alcança atos administrativos contrários a súmula vinculante, e o mandado de segurança controla a legalidade de qualquer ato.",
       "macete": "Descumpriu a ordem: desobediência.",
       "erroComum": "Limitar o MS a atos vinculados.",
@@ -72,7 +72,7 @@ const QUESTOES_PCPE_LOTE440 = [
       "palavraCritica": "assinale a opção correta"
     },
     "comentario": {
-      "resolucao": "D. Discricionariedade é liberdade dentro da lei; contra a lei não existe.\n\nAlternativa por alternativa:\nA) Errada: Errada: a falta de norma não dá ao administrador escolha ilimitada.\nB) Errada: Errada: arbitrariedade é ilegítima, e não espécie legítima.\nC) Errada: Errada: abuso e arbitrariedade sujeitam-se ambos ao controle judicial.\nD) Certa: Correta: fora da lei há arbítrio, não discrição.",
+      "resolucao": "D. Discricionariedade é liberdade dentro da lei; contra a lei não existe.\n\nAlternativa por alternativa:\nA) Errada: A falta de norma não dá ao administrador escolha ilimitada.\nB) Errada: Arbitrariedade é ilegítima, e não espécie legítima.\nC) Errada: Abuso e arbitrariedade sujeitam-se ambos ao controle judicial.\nD) Certa: Fora da lei há arbítrio, não discrição.",
       "fundamento": "Legalidade administrativa\n\nA discricionariedade é a margem de escolha que a própria lei concede, dentro de seus limites e finalidades. Quando o agente ultrapassa o que a lei permite ou a contraria, já não há discrição, e sim arbitrariedade, vício sujeito a anulação judicial e administrativa. Na administração pública, a legalidade estrita impede agir sem autorização legal, mesmo diante de lacunas, pois a liberdade do particular não se estende ao administrador.",
       "macete": "Discricionariedade termina onde a lei termina.",
       "erroComum": "Tratar arbítrio como escolha legítima.",
@@ -110,7 +110,7 @@ const QUESTOES_PCPE_LOTE440 = [
       "palavraCritica": "mandado de segurança e da ação popular"
     },
     "comentario": {
-      "resolucao": "C. Partido não usa MS coletivo para discutir crédito tributário de contribuintes.\n\nAlternativa por alternativa:\nA) Errada: Errada: a Súmula 266 do STF veda o mandado de segurança contra lei em tese.\nB) Errada: Errada: a ação popular é do cidadão, e não do MP.\nC) Certa: Correta: o STF nega essa legitimidade em matéria de interesse individual tributário.\nD) Errada: Errada: a Súmula 213 do STJ admite o mandado para declarar o direito à compensação.",
+      "resolucao": "C. Partido não usa MS coletivo para discutir crédito tributário de contribuintes.\n\nAlternativa por alternativa:\nA) Errada: A Súmula 266 do STF veda o mandado de segurança contra lei em tese.\nB) Errada: A ação popular é do cidadão, e não do MP.\nC) Certa: O STF nega essa legitimidade em matéria de interesse individual tributário.\nD) Errada: A Súmula 213 do STJ admite o mandado para declarar o direito à compensação.",
       "fundamento": "Legitimidade no mandado coletivo\n\nO mandado de segurança coletivo dos partidos destina-se à defesa de interesses ligados aos seus integrantes ou à finalidade partidária, e o STF recusou o seu uso para impugnar a constituição de crédito tributário em nome de contribuintes em geral. A Súmula 266 afasta a impetração contra lei em tese, a ação popular é privativa do cidadão eleitor, e a Súmula 213 do STJ autoriza a declaração do direito à compensação.",
       "macete": "Partido não é substituto de contribuintes.",
       "erroComum": "Confundir a legitimidade da ação popular.",
@@ -149,7 +149,7 @@ const QUESTOES_PCPE_LOTE440 = [
       "palavraCritica": "processo de pedido de liberação e isenção de registro"
     },
     "comentario": {
-      "resolucao": "B. O juiz não libera produto em lugar do órgão sanitário competente.\n\nAlternativa por alternativa:\nA) Errada: Errada: a omissão se combate, mas o juiz não assume a atribuição de autorizar o produto.\nB) Certa: Correta: a autorização é atribuição exclusiva do Executivo no poder de polícia.\nC) Errada: Errada: a polícia administrativa se submete ao controle judicial.\nD) Errada: Errada: a vigilância sanitária é típico poder de polícia.\nE) Errada: Errada: a demora não autoriza o juiz a substituir o órgão.",
+      "resolucao": "B. O juiz não libera produto em lugar do órgão sanitário competente.\n\nAlternativa por alternativa:\nA) Errada: A omissão se combate, mas o juiz não assume a atribuição de autorizar o produto.\nB) Certa: A autorização é atribuição exclusiva do Executivo no poder de polícia.\nC) Errada: A polícia administrativa se submete ao controle judicial.\nD) Errada: A vigilância sanitária é típico poder de polícia.\nE) Errada: A demora não autoriza o juiz a substituir o órgão.",
       "fundamento": "Separação dos Poderes e omissão\n\nA inércia do órgão sanitário é ilegal quando ultrapassa o prazo, e o Judiciário pode determinar que ele decida o pedido. Autorizar diretamente a comercialização, porém, exigiria avaliação técnica de risco que a lei confia à Administração, no exercício do poder de polícia. Substituí-la violaria a separação dos Poderes e poderia expor a saúde pública. Assim, só a ordem para que o órgão se manifeste é adequada.",
       "macete": "Juiz manda decidir, não decide pelo órgão.",
       "erroComum": "Imaginar que o poder de polícia fica fora do controle.",
@@ -188,7 +188,7 @@ const QUESTOES_PCPE_LOTE440 = [
       "palavraCritica": "ação popular como meio de controle judicial"
     },
     "comentario": {
-      "resolucao": "B. Em regra, a ação popular não ataca decisão judicial.\n\nAlternativa por alternativa:\nA) Errada: Errada: pessoa jurídica não tem legitimidade, conforme a Súmula 365 do STF.\nB) Certa: Correta: decisões se impugnam por recursos e ações próprias.\nC) Errada: Errada: o dano patrimonial não é necessário nem suficiente.\nD) Errada: Errada: o vício de forma está entre os vícios que fundamentam a ação.\nE) Errada: Errada: o MP não propõe a ação popular, embora a acompanhe.",
+      "resolucao": "B. Em regra, a ação popular não ataca decisão judicial.\n\nAlternativa por alternativa:\nA) Errada: Pessoa jurídica não tem legitimidade, conforme a Súmula 365 do STF.\nB) Certa: Decisões se impugnam por recursos e ações próprias.\nC) Errada: O dano patrimonial não é necessário nem suficiente.\nD) Errada: O vício de forma está entre os vícios que fundamentam a ação.\nE) Errada: O MP não propõe a ação popular, embora a acompanhe.",
       "fundamento": "Lei 4.717/1965\n\nA ação popular pertence ao cidadão e visa anular atos lesivos ao patrimônio público, à moralidade, ao meio ambiente e ao patrimônio histórico e cultural. Decisões judiciais têm vias próprias, como recursos e ação rescisória, de modo que a ação popular não serve para desconstituí-las em regra. O art. 2º da lei inclui o vício de forma entre as causas de nulidade, e o STF dispensa a prova de dano material em certos casos, por afronta à moralidade.",
       "macete": "Sentença se ataca por recurso.",
       "erroComum": "Dar legitimidade a pessoa jurídica.",
@@ -227,7 +227,7 @@ const QUESTOES_PCPE_LOTE440 = [
       "palavraCritica": "Acerca do controle judicial da administração pública, assinale"
     },
     "comentario": {
-      "resolucao": "B. Sem direitos políticos, o condenado perde a legitimidade para a ação popular.\n\nAlternativa por alternativa:\nA) Errada: Errada: a retificação de dados do impetrante é objeto do habeas data.\nB) Certa: Correta: a ação popular exige cidadania, suspensa pela condenação.\nC) Errada: Errada: a omissão com prazo legal faz a decadência correr após o seu fim.\nD) Errada: Errada: o mandado de injunção pode alcançar a falta de norma regulamentadora, inclusive portaria.\nE) Errada: Errada: a ação civil pública protege o meio ambiente.",
+      "resolucao": "B. Sem direitos políticos, o condenado perde a legitimidade para a ação popular.\n\nAlternativa por alternativa:\nA) Errada: A retificação de dados do impetrante é objeto do habeas data.\nB) Certa: A ação popular exige cidadania, suspensa pela condenação.\nC) Errada: A omissão com prazo legal faz a decadência correr após o seu fim.\nD) Errada: O mandado de injunção pode alcançar a falta de norma regulamentadora, inclusive portaria.\nE) Errada: A ação civil pública protege o meio ambiente.",
       "fundamento": "Cidadania na ação popular\n\nA legitimidade para a ação popular depende da condição de cidadão, comprovada pelo título eleitoral (art. 1º, § 3º, da Lei 4.717/1965). Quem tem os direitos políticos suspensos por improbidade deixa de exercer a cidadania enquanto durarem os efeitos da sentença, e por isso não pode ajuizá-la. O habeas data serve à retificação, o mandado de injunção supre a falta de regulamentação e a ação civil pública defende o meio ambiente.",
       "macete": "Sem cidadania, sem ação popular.",
       "erroComum": "Usar mandado de segurança para retificar dados.",
@@ -266,7 +266,7 @@ const QUESTOES_PCPE_LOTE440 = [
       "palavraCritica": "Em relação ao controle judicial da administração pública"
     },
     "comentario": {
-      "resolucao": "D. Condenado à perda de direitos políticos não pode propor ação popular.\n\nAlternativa por alternativa:\nA) Errada: Errada: a retificação de dados é função do habeas data.\nB) Errada: Errada: há prazo decadencial conforme a natureza da omissão.\nC) Errada: Errada: a ação civil pública é própria para o meio ambiente.\nD) Certa: Correta: falta-lhe a cidadania, requisito da ação.\nE) Errada: Errada: o mandado de injunção pode determinar o suprimento da omissão normativa.",
+      "resolucao": "D. Condenado à perda de direitos políticos não pode propor ação popular.\n\nAlternativa por alternativa:\nA) Errada: A retificação de dados é função do habeas data.\nB) Errada: Há prazo decadencial conforme a natureza da omissão.\nC) Errada: A ação civil pública é própria para o meio ambiente.\nD) Certa: Falta-lhe a cidadania, requisito da ação.\nE) Errada: O mandado de injunção pode determinar o suprimento da omissão normativa.",
       "fundamento": "Requisito da cidadania\n\nA Constituição, no art. 5º, LXXIII, atribui a ação popular a qualquer cidadão, e a lei exige a prova da cidadania com o título eleitoral. A suspensão dos direitos políticos, aplicada na improbidade após o trânsito em julgado, impede o exercício dessa cidadania pelo tempo da pena. Retificar dados é caso de habeas data, e a proteção ambiental é finalidade expressa da ação civil pública.",
       "macete": "A cidadania é pressuposto da ação.",
       "erroComum": "Trocar habeas data por mandado de segurança.",
@@ -305,7 +305,7 @@ const QUESTOES_PCPE_LOTE440 = [
       "palavraCritica": "características do controle jurisdicional"
     },
     "comentario": {
-      "resolucao": "C. O controle jurisdicional é em regra posterior, mas pode ser preventivo em casos excepcionais.\n\nAlternativa por alternativa:\nA) Errada: Errada: o Judiciário não julga contas no mérito em lugar do tribunal de contas.\nB) Errada: Errada: depende de provocação. Por isso, não serve.\nC) Certa: Correta: corrige depois e também previne ilegalidades iminentes.\nD) Errada: Errada: não há substituição do mérito pelo juiz.\nE) Errada: Errada: alcança a legalidade principiológica, como razoabilidade.",
+      "resolucao": "C. O controle jurisdicional é em regra posterior, mas pode ser preventivo em casos excepcionais.\n\nAlternativa por alternativa:\nA) Errada: O Judiciário não julga contas no mérito em lugar do tribunal de contas.\nB) Errada: Depende de provocação. Por isso, não serve.\nC) Certa: Corrige depois e também previne ilegalidades iminentes.\nD) Errada: Não há substituição do mérito pelo juiz.\nE) Errada: Alcança a legalidade principiológica, como razoabilidade.",
       "fundamento": "Momento e extensão do controle\n\nO Judiciário age mediante provocação, em regra depois do ato, para corrigir ilegalidades. A garantia contra ameaça a direito permite também a tutela preventiva, como na liminar que impede a prática de ato ilegal iminente. A análise alcança princípios como razoabilidade e proporcionalidade, mas não substitui a conveniência e a oportunidade do administrador, nem refaz o julgamento técnico de contas.",
       "macete": "Ameaça permite prevenir.",
       "erroComum": "Negar o controle pelos princípios.",
@@ -344,7 +344,7 @@ const QUESTOES_PCPE_LOTE440 = [
       "palavraCritica": "controle jurisdicional da administração pública no direito brasileiro"
     },
     "comentario": {
-      "resolucao": "C. Julgada procedente a reclamação, o STF anula o ato contrário à súmula e pode determinar outro.\n\nAlternativa por alternativa:\nA) Errada: Errada: no mandado de injunção a omissão é do Poder Público, não de particulares.\nB) Errada: Errada: atos políticos também se sujeitam ao controle quando lesivos.\nC) Certa: Correta: é o efeito da reclamação do art. 103-A, § 3º.\nD) Errada: Errada: o controle judicial não entra no mérito.\nE) Errada: Errada: o Brasil não admite contencioso administrativo.",
+      "resolucao": "C. Julgada procedente a reclamação, o STF anula o ato contrário à súmula e pode determinar outro.\n\nAlternativa por alternativa:\nA) Errada: No mandado de injunção a omissão é do Poder Público, não de particulares.\nB) Errada: Atos políticos também se sujeitam ao controle quando lesivos.\nC) Certa: É o efeito da reclamação do art. 103-A, § 3º.\nD) Errada: O controle judicial não entra no mérito.\nE) Errada: O Brasil não admite contencioso administrativo.",
       "fundamento": "CF, art. 103-A, § 3º\n\nDo ato administrativo ou decisão judicial que contrariar súmula vinculante cabe reclamação ao STF, que, julgando-a procedente, anulará o ato administrativo ou cassará a decisão e determinará que outra seja proferida com ou sem a aplicação da súmula. Os atos políticos não são imunes à apreciação quando violam direitos ou lesam o patrimônio público, o mandado de injunção se dirige ao responsável pela norma e a jurisdição é una.",
       "macete": "Súmula desrespeitada: reclamação no STF.",
       "erroComum": "Tornar o ato político intocável.",
@@ -383,7 +383,7 @@ const QUESTOES_PCPE_LOTE440 = [
       "palavraCritica": "mas não abrange"
     },
     "comentario": {
-      "resolucao": "A. Ficam fora entidades mantidas só por recursos internacionais, sem dinheiro público brasileiro.\n\nAlternativa por alternativa:\nA) Certa: Correta: o patrimônio protegido é o de entes nacionais e quem recebe recursos públicos brasileiros.\nB) Errada: Errada: subvencionadas pelos cofres públicos estão expressamente incluídas.\nC) Errada: Errada: serviços sociais autônomos recebem contribuições e são alcançados.\nD) Errada: Errada: fundações públicas integram o patrimônio público.\nE) Errada: Errada: a lei alcança a parcela pública em entidades com participação estatal.",
+      "resolucao": "A. Ficam fora entidades mantidas só por recursos internacionais, sem dinheiro público brasileiro.\n\nAlternativa por alternativa:\nA) Certa: O patrimônio protegido é o de entes nacionais e quem recebe recursos públicos brasileiros.\nB) Errada: Subvencionadas pelos cofres públicos estão expressamente incluídas.\nC) Errada: Serviços sociais autônomos recebem contribuições e são alcançados.\nD) Errada: Fundações públicas integram o patrimônio público.\nE) Errada: A lei alcança a parcela pública em entidades com participação estatal.",
       "fundamento": "Lei 4.717/1965, art. 1º\n\nO art. 1º da Lei da Ação Popular enumera os entes cujo patrimônio se protege: os entes federados, autarquias, sociedades de economia mista, fundações e empresas com participação do erário, além de instituições subvencionadas pelos cofres públicos, como os serviços sociais autônomos. Organizações sustentadas apenas por instituições internacionais não envolvem patrimônio público brasileiro, e por isso ficam de fora.",
       "macete": "Siga o dinheiro público nacional.",
       "erroComum": "Pensar que só a administração direta é protegida.",
@@ -421,8 +421,8 @@ const QUESTOES_PCPE_LOTE440 = [
       "palavraCritica": "evolução histórico-jurídica da responsabilidade civil do Estado"
     },
     "comentario": {
-      "resolucao": "D. O caso Blanco, em 1873, é o marco da aplicação de regras de direito público à responsabilidade estatal.\n\nAlternativa por alternativa:\nA) Errada: Errada: no absolutismo vigorava a irresponsabilidade do Estado.\nB) Errada: Errada: atos de império e de gestão pertencem às teorias civilistas, anteriores.\nC) Errada: Errada: a fase publicista sucedeu a irresponsabilidade, não a antecedeu.\nD) Certa: Correta: a banca associa o marco Blanco à superação das regras civis.",
-      "fundamento": "Marco do caso Blanco\n\nA responsabilidade do Estado passou da irresponsabilidade absolutista, pelas teorias civilistas dos atos de império e de gestão, à publicização, cujo marco é o julgamento do caso Blanco, em 1873, na França, que afirmou a sua regência por normas de direito público. A objetivação veio com o desenvolvimento das teorias do risco. A questão trata Blanco como o ponto de virada da concepção atual, e as demais invertem a ordem das fases.",
+      "resolucao": "D. O caso Blanco, em 1873, é o marco da aplicação de regras de direito público à responsabilidade estatal.\n\nAlternativa por alternativa:\nA) Errada: No absolutismo vigorava a irresponsabilidade do Estado.\nB) Errada: Atos de império e de gestão pertencem às teorias civilistas, anteriores.\nC) Errada: A fase publicista sucedeu a irresponsabilidade, não a antecedeu.\nD) Certa: A banca associa o marco Blanco à superação das regras civis.",
+      "fundamento": "Marco do caso Blanco\n\nA responsabilidade do Estado passou da irresponsabilidade absolutista, pelas teorias civilistas dos atos de império e de gestão, à publicização, cujo marco é o julgamento do caso Blanco, em 1873, na França, que afirmou a sua regência por normas de direito público. A objetivação veio com o desenvolvimento das teorias do risco. A questão trata Blanco como o ponto de virada da concepção atual, e as demais invertem a ordem das fases. A alternativa D é imprecisa ao chamar de objetiva a fase inaugurada pelo caso Blanco; é a resposta por ser a menos errada.",
       "macete": "Blanco: direito público para o Estado.",
       "erroComum": "Atribuir risco integral ao absolutismo.",
       "comoBancaPensa": "Ordem histórica das teorias."

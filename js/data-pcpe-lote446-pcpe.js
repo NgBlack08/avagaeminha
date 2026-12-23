@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE446 = [
       "palavraCritica": "responsabilidade civil por atividade naturalmente perigosa"
     },
     "comentario": {
-      "resolucao": "C. Há responsabilidade objetiva em conduta comissiva ou omissiva.\n\nAlternativa por alternativa:\nA) Errada: Errada: a responsabilidade não é subjetiva nem só omissiva.\nB) Errada: Errada: alcança também a ação. Por isso, não serve.\nC) Certa: Correta: o risco da atividade justifica a objetividade nos dois casos.\nD) Errada: Errada: não é subjetiva nem só comissiva.\nE) Errada: Errada: a omissão também gera o dever.",
+      "resolucao": "C. Há responsabilidade objetiva em conduta comissiva ou omissiva.\n\nAlternativa por alternativa:\nA) Errada: A responsabilidade não é subjetiva nem só omissiva.\nB) Errada: Alcança também a ação. Por isso, não serve.\nC) Certa: O risco da atividade justifica a objetividade nos dois casos.\nD) Errada: Não é subjetiva nem só comissiva.\nE) Errada: A omissão também gera o dever.",
       "fundamento": "Teoria do risco\n\nQuando o Estado cria ou assume atividade naturalmente perigosa, como manter explosivos ou custodiar presos, o risco inerente justifica a responsabilidade objetiva, independentemente de culpa, tanto para atos quanto para omissões relacionadas a esse dever de guarda. O fundamento é o risco criado, e não a culpa do serviço. Limitar o dever só à ação ou só à omissão, ou exigir culpa, não corresponde à teoria.",
       "macete": "Perigo criado: objetiva, por ato ou omissão.",
       "erroComum": "Tratar toda omissão como subjetiva.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE446 = [
       "palavraCritica": "A responsabilidade civil do Estado impõe que"
     },
     "comentario": {
-      "resolucao": "D. A responsabilidade objetiva exige nexo causal entre o fato administrativo e o dano.\n\nAlternativa por alternativa:\nA) Errada: Errada: o dever pode nascer de ato lícito, sem antijuridicidade.\nB) Errada: Errada: não há relação necessária com improbidade ou crime.\nC) Errada: Errada: a prescrição quinquenal não se limita da forma descrita.\nD) Certa: Correta: sem nexo não há dever de indenizar.\nE) Errada: Errada: a ação regressiva por ilícito civil não é imprescritível em regra.",
+      "resolucao": "D. A responsabilidade objetiva exige nexo causal entre o fato administrativo e o dano.\n\nAlternativa por alternativa:\nA) Errada: O dever pode nascer de ato lícito, sem antijuridicidade.\nB) Errada: Não há relação necessária com improbidade ou crime.\nC) Errada: A prescrição quinquenal não se limita da forma descrita.\nD) Certa: Sem nexo não há dever de indenizar.\nE) Errada: A ação regressiva por ilícito civil não é imprescritível em regra.",
       "fundamento": "Elementos da responsabilidade\n\nOs elementos da responsabilidade objetiva são o fato administrativo, o dano e o nexo causal entre eles. A ilicitude não é indispensável, pois atos lícitos que causem sacrifício anormal também podem gerar indenização. A responsabilidade civil independe de crime ou improbidade, e o STF, no Tema 666, reconheceu a prescritibilidade das ações de reparação por ilícito civil. Logo, a certa é a que exige o nexo.",
       "macete": "Nexo é indispensável.",
       "erroComum": "Exigir ato ilícito sempre.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE446 = [
       "palavraCritica": "responsabilidade civil da administração e do servidor público"
     },
     "comentario": {
-      "resolucao": "D. Sequestro e perdimento de bens por enriquecimento ilícito dependem de decisão judicial.\n\nAlternativa por alternativa:\nA) Errada: Errada: o dano moral também configura ilícito civil.\nB) Errada: Errada: os procedimentos autoexecutórios dispensam autorização judicial, pela própria definição.\nC) Errada: Errada: o desconto do salário do celetista exige requisitos legais, como acordo em caso de culpa.\nD) Certa: Correta: só o juiz pode determinar essas medidas sobre o patrimônio.\nE) Errada: Errada: a responsabilidade estatal é objetiva, sem exigir dolo.",
+      "resolucao": "D. Sequestro e perdimento de bens por enriquecimento ilícito dependem de decisão judicial.\n\nAlternativa por alternativa:\nA) Errada: O dano moral também configura ilícito civil.\nB) Errada: Os procedimentos autoexecutórios dispensam autorização judicial, pela própria definição.\nC) Errada: O desconto do salário do celetista exige requisitos legais, como acordo em caso de culpa.\nD) Certa: Só o juiz pode determinar essas medidas sobre o patrimônio.\nE) Errada: A responsabilidade estatal é objetiva, sem exigir dolo.",
       "fundamento": "Reserva de jurisdição\n\nA Constituição protege a propriedade e o devido processo legal (art. 5º, LIV), de modo que a apreensão e o perdimento de bens do agente dependem de intervenção do Poder Judiciário, ainda que haja processo administrativo. O art. 186 do Código Civil inclui o dano exclusivamente moral entre os ilícitos. A CLT, no art. 462, § 1º, só admite desconto por dano culposo se houver acordo, ou em caso de dolo. O Estado responde objetivamente, não só em dolo.",
       "macete": "Perder bens pede juiz.",
       "erroComum": "Tratar desconto do celetista como automático.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE446 = [
       "palavraCritica": "A responsabilidade civil da administração é"
     },
     "comentario": {
-      "resolucao": "E. Objetiva pelo risco administrativo: conduta, dano e nexo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o risco integral não é a regra e dispensaria até o nexo.\nB) Errada: Errada: a regra é o risco administrativo, e não integral.\nC) Errada: Errada: falta o nexo causal entre ação e dano.\nD) Errada: Errada: a regra é objetiva. Por isso, não serve.\nE) Certa: Correta: fundada no risco administrativo, exige os três elementos.",
+      "resolucao": "E. Objetiva pelo risco administrativo: conduta, dano e nexo.\n\nAlternativa por alternativa:\nA) Errada: O risco integral não é a regra e dispensaria até o nexo.\nB) Errada: A regra é o risco administrativo, e não integral.\nC) Errada: Falta o nexo causal entre ação e dano.\nD) Errada: A regra é objetiva. Por isso, não serve.\nE) Certa: Fundada no risco administrativo, exige os três elementos.",
       "fundamento": "Elementos\n\nA teoria do risco administrativo, adotada no art. 37, § 6º, dispensa a prova de culpa, mas exige a demonstração da conduta do agente, do dano e do nexo causal entre um e outro. Admite excludentes, como culpa exclusiva da vítima, fato de terceiro e força maior, que rompem o nexo. O risco integral, que afasta as excludentes, é excepcional, como no dano nuclear. Exigir apenas o resultado ou só ação e dano ignora o nexo.",
       "macete": "Três requisitos: conduta, dano e nexo.",
       "erroComum": "Esquecer o nexo causal.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE446 = [
       "palavraCritica": "julgue os itens seguintes, de acordo com o entendimento"
     },
     "comentario": {
-      "resolucao": "C. Só III: concessionária responde objetivamente a usuários e não usuários.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item I ignora a excludente quando impossível agir.\nB) Errada: Errada: o II contraria o Tema 365. Por isso, não serve.\nC) Certa: Correta: apenas III está certo. É a resposta.\nD) Errada: Errada: I e II não procedem. Por isso, não serve.\nE) Errada: Errada: II é falso. Por isso, não serve.",
+      "resolucao": "C. Só III: concessionária responde objetivamente a usuários e não usuários.\n\nAlternativa por alternativa:\nA) Errada: O item I ignora a excludente quando impossível agir.\nB) Errada: O II contraria o Tema 365. Por isso, não serve.\nC) Certa: Apenas III está certo. É a resposta.\nD) Errada: I e II não procedem. Por isso, não serve.\nE) Errada: II é falso. Por isso, não serve.",
       "fundamento": "Temas 130, 365 e 592 do STF\n\nNo Tema 592, o STF responsabiliza o Estado pela morte do preso quando há descumprimento do dever de proteção, admitindo a excludente se demonstrada a impossibilidade de agir, o que torna falso o item I. No Tema 365, reconhece o dever de indenizar o preso por condições degradantes, sem que a reserva do possível o afaste, derrubando o II. No Tema 130, a concessionária responde objetivamente a usuários e terceiros.",
       "macete": "Impossível evitar: rompe o nexo.",
       "erroComum": "Ler o dever de custódia como absoluto.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE446 = [
       "palavraCritica": "condutas praticadas por agentes públicos que causem danos"
     },
     "comentario": {
-      "resolucao": "E. Respondem as pessoas de direito público e as privadas prestadoras de serviço público, com regresso.\n\nAlternativa por alternativa:\nA) Errada: Errada: há direito de regresso. Por isso, não serve.\nB) Errada: Errada: o regresso é assegurado. Por isso, não serve.\nC) Errada: Errada: as estatais de atividade econômica ficam fora.\nD) Errada: Errada: as econômicas não se submetem ao § 6º.\nE) Certa: Correta: reproduz o art. 37, § 6º. É a resposta.",
+      "resolucao": "E. Respondem as pessoas de direito público e as privadas prestadoras de serviço público, com regresso.\n\nAlternativa por alternativa:\nA) Errada: Há direito de regresso. Por isso, não serve.\nB) Errada: O regresso é assegurado. Por isso, não serve.\nC) Errada: As estatais de atividade econômica ficam fora.\nD) Errada: As econômicas não se submetem ao § 6º.\nE) Certa: Reproduz o art. 37, § 6º. É a resposta.",
       "fundamento": "CF, art. 37, § 6º\n\nO dispositivo afirma que as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa. Empresas que exploram atividade econômica seguem o regime do art. 173, e a lei não suprime o regresso. A alternativa E é a única que combina alcance e regresso. Vale lembrar que o agente precisa estar atuando nessa qualidade quando causa o dano.",
       "macete": "Público ou prestadora de serviço, com regresso.",
       "erroComum": "Incluir toda empresa estatal.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE446 = [
       "palavraCritica": "Assinale a opção correta acerca da responsabilidade civil"
     },
     "comentario": {
-      "resolucao": "A. A concessionária responde objetivamente a usuários e a terceiros não usuários.\n\nAlternativa por alternativa:\nA) Certa: Correta: tese firmada pelo STF no Tema 130.\nB) Errada: Errada: exige-se nexo direto no caso de foragido.\nC) Errada: Errada: o Brasil adota o risco administrativo, com excludentes.\nD) Errada: Errada: o prazo contra a Fazenda é de cinco anos.\nE) Errada: Errada: o agente é parte ilegítima para a ação da vítima.",
+      "resolucao": "A. A concessionária responde objetivamente a usuários e a terceiros não usuários.\n\nAlternativa por alternativa:\nA) Certa: Tese firmada pelo STF no Tema 130.\nB) Errada: Exige-se nexo direto no caso de foragido.\nC) Errada: O Brasil adota o risco administrativo, com excludentes.\nD) Errada: O prazo contra a Fazenda é de cinco anos.\nE) Errada: O agente é parte ilegítima para a ação da vítima.",
       "fundamento": "Temas 130, 362 e 940\n\nO STF fixou no Tema 130 que a responsabilidade objetiva das prestadoras de serviço público abrange terceiros não usuários. No Tema 362, exige nexo causal direto entre a fuga e o crime. No Tema 940, afirma que a ação deve ser proposta contra o Estado ou a prestadora. Além disso, o prazo contra a Fazenda é quinquenal (Decreto 20.910/1932), e a regra é o risco administrativo, que admite excludentes, e não o integral.",
       "macete": "Não usuário também é protegido.",
       "erroComum": "Aplicar o prazo trienal do Código Civil.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE446 = [
       "palavraCritica": "Para a configuração de responsabilidade civil objetiva"
     },
     "comentario": {
-      "resolucao": "A. Exige dano, ato de agente de pessoa de direito público ou privada prestadora de serviço, e nexo.\n\nAlternativa por alternativa:\nA) Certa: Correta: reúne os três elementos com os sujeitos corretos.\nB) Errada: Errada: deixa de fora as privadas prestadoras de serviço.\nC) Errada: Errada: falta o nexo causal. Por isso, não serve.\nD) Errada: Errada: o nexo não basta sem dano e conduta.\nE) Errada: Errada: a conduta antijurídica sozinha não basta.",
+      "resolucao": "A. Exige dano, ato de agente de pessoa de direito público ou privada prestadora de serviço, e nexo.\n\nAlternativa por alternativa:\nA) Certa: Reúne os três elementos com os sujeitos corretos.\nB) Errada: Deixa de fora as privadas prestadoras de serviço.\nC) Errada: Falta o nexo causal. Por isso, não serve.\nD) Errada: O nexo não basta sem dano e conduta.\nE) Errada: A conduta antijurídica sozinha não basta.",
       "fundamento": "Três elementos\n\nA responsabilidade objetiva supõe a presença concomitante do dano, material ou moral, da conduta de agente, atuando nessa qualidade, em pessoa de direito público ou privada prestadora de serviço público, e do nexo causal. Não se exige culpa. Nenhum elemento sozinho basta: sem dano não há o que indenizar e sem nexo não se atribui o resultado. A alternativa que omite as pessoas privadas estreita indevidamente o art. 37, § 6º.",
       "macete": "Concomitância de dano, conduta e nexo.",
       "erroComum": "Aceitar um elemento como suficiente.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE446 = [
       "palavraCritica": "No Brasil, a responsabilidade civil do Estado"
     },
     "comentario": {
-      "resolucao": "D. Objetiva perante terceiros, com regresso contra o agente.\n\nAlternativa por alternativa:\nA) Errada: Errada: não depende de culpa do agente perante a vítima.\nB) Errada: Errada: a regra é objetiva. Por isso, não serve.\nC) Errada: Errada: cabe regresso. Por isso, não serve.\nD) Certa: Correta: a vítima não precisa provar culpa e o Estado pode cobrar o agente.\nE) Errada: Errada: erra a natureza e o regresso.",
+      "resolucao": "D. Objetiva perante terceiros, com regresso contra o agente.\n\nAlternativa por alternativa:\nA) Errada: Não depende de culpa do agente perante a vítima.\nB) Errada: A regra é objetiva. Por isso, não serve.\nC) Errada: Cabe regresso. Por isso, não serve.\nD) Certa: A vítima não precisa provar culpa e o Estado pode cobrar o agente.\nE) Errada: Erra a natureza e o regresso.",
       "fundamento": "Ação regressiva\n\nPerante o lesado, o Estado responde objetivamente, bastando conduta, dano e nexo, pela teoria do risco administrativo. Depois de indenizar, pode cobrar do agente o que pagou, em ação regressiva, desde que demonstrados dolo ou culpa, conforme o final do art. 37, § 6º. Assim, há duas relações distintas, uma objetiva entre vítima e Estado e outra subjetiva entre Estado e agente. Essa separação evita que a vítima tenha de esperar a apuração da falta do servidor.",
       "macete": "Duas relações: objetiva e subjetiva.",
       "erroComum": "Exigir culpa para a vítima.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE446 = [
       "palavraCritica": "A respeito da responsabilidade do Estado, assinale"
     },
     "comentario": {
-      "resolucao": "A. O Estado pode responder pelo suicídio de preso se houver falha no dever de proteção.\n\nAlternativa por alternativa:\nA) Certa: Correta: o dever de custódia do art. 5º, XLIX, sustenta a responsabilidade quando era possível evitar.\nB) Errada: Errada: não há litisconsórcio necessário com o agente, que é parte ilegítima.\nC) Errada: Errada: na irresponsabilidade absolutista o Estado não respondia.\nD) Errada: Errada: o conceito isola o fortuito sem distinguir o fortuito interno, ligado ao serviço, que não exclui.",
+      "resolucao": "A. O Estado pode responder pelo suicídio de preso se houver falha no dever de proteção.\n\nAlternativa por alternativa:\nA) Certa: O dever de custódia do art. 5º, XLIX, sustenta a responsabilidade quando era possível evitar.\nB) Errada: Não há litisconsórcio necessário com o agente, que é parte ilegítima.\nC) Errada: Na irresponsabilidade absolutista o Estado não respondia.\nD) Errada: Para parte da doutrina (Di Pietro), essa é a definição de força maior; o caso fortuito, ligado a falha da própria Administração, não exclui a responsabilidade.",
       "fundamento": "Dever de custódia\n\nO art. 5º, XLIX, assegura aos presos o respeito à integridade física e moral. Pelo Tema 592 do STF, o descumprimento desse dever gera responsabilidade do Estado, e o suicídio pode ser imputado quando havia risco conhecido e possibilidade de agir, afastada a responsabilidade se demonstrada a impossibilidade de evitar. Na irresponsabilidade absolutista o Estado não indenizava, e a ação de reparação não exige o agente no polo passivo.",
       "macete": "Preso sob guarda: dever de proteger.",
       "erroComum": "Ver o suicídio como excludente automática.",
@@ -423,7 +423,7 @@ const QUESTOES_PCPE_LOTE446 = [
       "palavraCritica": "João se inscreveu em um concurso público"
     },
     "comentario": {
-      "resolucao": "C. O Estado responde subsidiariamente à organizadora pelos prejuízos do cancelamento.\n\nAlternativa por alternativa:\nA) Errada: Errada: o descuido da banca não é caso fortuito.\nB) Errada: Errada: não há solidariedade. Por isso, não serve.\nC) Certa: Correta: tese do Tema 512 do STF. É a resposta.\nD) Errada: Errada: há responsabilidade subsidiária do Estado.\nE) Errada: Errada: a responsabilidade primária é da organizadora.",
+      "resolucao": "C. O Estado responde subsidiariamente à organizadora pelos prejuízos do cancelamento.\n\nAlternativa por alternativa:\nA) Errada: O descuido da banca não é caso fortuito.\nB) Errada: Não há solidariedade. Por isso, não serve.\nC) Certa: Tese do Tema 512 do STF. É a resposta.\nD) Errada: Há responsabilidade subsidiária do Estado.\nE) Errada: A responsabilidade primária é da organizadora.",
       "fundamento": "Tema 512 do STF\n\nO STF, no Tema 512, fixou que o Estado responde subsidiariamente por danos materiais causados a candidatos em concurso público organizado por pessoa jurídica de direito privado, com fundamento no art. 37, § 6º, quando os exames são cancelados por indícios de fraude. A organizadora, contratada, responde primária e diretamente, e o Estado somente se ela não puder pagar. Assim, o cancelamento por quebra de sigilo não isenta nem transfere tudo ao Estado.",
       "macete": "Banca primeiro; Estado subsidiário.",
       "erroComum": "Atribuir solidariedade ao Estado.",

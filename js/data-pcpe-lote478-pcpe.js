@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE478 = [
       "palavraCritica": "única afirmação errada"
     },
     "comentario": {
-      "resolucao": "D. Dos 120 homens, 80 foram detidos por furto, cerca de 66,7%, e não 40%.\n\nAlternativa por alternativa:\nA) Afirmação correta: Errada: 40 de 120 homens é um terço, afirmação verdadeira.\nB) Afirmação correta: Errada: 60 de 80 mulheres é 75%, afirmação verdadeira.\nC) Afirmação correta: Errada: 40 de 60 detidos por tráfico são homens, dois terços.\nD) Gabarito (afirmação errada): Correta: é a afirmação falsa, pois 80/120 ≈ 66,7%.\nE) Afirmação correta: Errada: 120 de 200 é 60%, afirmação verdadeira.",
+      "resolucao": "D. Dos 120 homens, 80 foram detidos por furto, cerca de 66,7%, e não 40%.\n\nAlternativa por alternativa:\nA) Afirmação correta: 40 de 120 homens é um terço, afirmação verdadeira.\nB) Afirmação correta: 60 de 80 mulheres é 75%, afirmação verdadeira.\nC) Afirmação correta: 40 de 60 detidos por tráfico são homens, dois terços.\nD) Gabarito (afirmação errada): É a afirmação falsa, pois 80/120 ≈ 66,7%.\nE) Afirmação correta: 120 de 200 é 60%, afirmação verdadeira.",
       "fundamento": "Estatística descritiva — tabela de contingência\n\nOs totais são 120 homens (40 por tráfico e 80 por furto), 80 mulheres (20 e 60) e 200 detidos. Cada frase define seu próprio denominador: entre os homens, entre as mulheres, entre os detidos por tráfico ou no total. A alternativa que afirma 40% dos homens por furto é a falsa, porque a razão correta é 80/120, aproximadamente 66,7%. Note que 40 é a quantidade de homens presos por tráfico, o que explica a troca. Como o enunciado pede a afirmação errada, as outras quatro precisam ser conferidas como verdadeiras antes de marcar.",
       "macete": "Defina o denominador de cada frase.",
       "erroComum": "Trocar contagem por porcentagem ou esquecer que se pede a errada.",
@@ -74,7 +74,7 @@ const QUESTOES_PCPE_LOTE478 = [
       "palavraCritica": "estimativa da mediana"
     },
     "comentario": {
-      "resolucao": "B. A classe mediana é 4 a 6 e a mediana é 4 + (50 – 32)/22 × 2 ≈ 5,64.\n\nAlternativa por alternativa:\nA) Errada: Errada: 4,82 fica antes da posição central.\nB) Certa: Correta: 4 + 1,636 ≈ 5,64. É a resposta.\nC) Errada: Errada: 6,14 já está na classe seguinte.\nD) Errada: Errada: 6,82 ultrapassa a classe mediana.\nE) Errada: Errada: 7,14 está longe da posição 50.",
+      "resolucao": "B. A classe mediana é 4 a 6 e a mediana é 4 + (50 – 32)/22 × 2 ≈ 5,64.\n\nAlternativa por alternativa:\nA) Errada: 4,82 fica antes da posição central.\nB) Certa: 4 + 1,636 ≈ 5,64. É a resposta.\nC) Errada: 6,14 já está na classe seguinte.\nD) Errada: 6,82 ultrapassa a classe mediana.\nE) Errada: 7,14 está longe da posição 50.",
       "fundamento": "Estatística descritiva — mediana por interpolação\n\nCom dados em classes, localiza-se primeiro a classe que contém a posição n/2 = 50. As frequências acumuladas são 12, 32, 54, 90 e 100, de modo que a posição 50 cai na classe de 4,0 a 6,0. A fórmula é Md = L + [(n/2 – F_ant)/f] × h, em que L = 4 é o limite inferior, F_ant = 32, f = 22 e h = 2. Então, Md = 4 + (18/22) × 2 ≈ 5,64. A interpolação supõe que as notas se distribuem uniformemente dentro da classe, por isso o resultado é uma estimativa.",
       "macete": "Ache a classe pela acumulada antes de interpolar.",
       "erroComum": "Usar a acumulada da própria classe no lugar da anterior.",
@@ -114,7 +114,7 @@ const QUESTOES_PCPE_LOTE478 = [
       "palavraCritica": "variabilidade das vendas"
     },
     "comentario": {
-      "resolucao": "A. A média é 9, a variância amostral é 66/4 = 16,5 e o desvio padrão √16,5 ≈ 4,06.\n\nAlternativa por alternativa:\nA) Certa: Correta: 9,00; 16,50 e 4,06. É a resposta.\nB) Errada: Errada: 13,20 é a variância com divisor n, e não n – 1.\nC) Errada: Errada: a média é 9, e não 8,8. Por isso, não serve.\nD) Errada: Errada: a soma dos quadrados dos desvios é 66, o que não leva a 18,50.\nE) Errada: Errada: média e variância estão erradas.",
+      "resolucao": "A. A média é 9, a variância amostral é 66/4 = 16,5 e o desvio padrão √16,5 ≈ 4,06.\n\nAlternativa por alternativa:\nA) Certa: 9,00; 16,50 e 4,06. É a resposta.\nB) Errada: 13,20 é a variância com divisor n, e não n – 1.\nC) Errada: A média é 9, e não 8,8. Por isso, não serve.\nD) Errada: A soma dos quadrados dos desvios é 66, o que não leva a 18,50.\nE) Errada: Média e variância estão erradas.",
       "fundamento": "Estatística descritiva — medidas amostrais\n\nOs valores são 10, 4, 15, 7 e 9, com soma 45 e média 9. Os desvios são 1, –5, 6, –2 e 0, e a soma dos quadrados é 1 + 25 + 36 + 4 + 0 = 66. Para dados de uma amostra, a variância usa divisor n – 1 = 4: 66/4 = 16,5. O desvio padrão é a raiz, cerca de 4,06. Se fosse população, o divisor seria 5 e a variância 13,2, com desvio 3,63: essa é a armadilha oferecida pela alternativa com esses números. O ajuste de n – 1 corrige o viés da estimativa feita a partir da amostra.",
       "macete": "Amostra divide por n – 1.",
       "erroComum": "Dividir por n e marcar 13,2.",
@@ -154,7 +154,7 @@ const QUESTOES_PCPE_LOTE478 = [
       "palavraCritica": "desvio padrão igual a 3"
     },
     "comentario": {
-      "resolucao": "C. σ² = Σx²/N – μ²: 9 = 2.190/N – 64, logo N = 30.\n\nAlternativa por alternativa:\nA) Errada: Errada: com N = 20, a variância seria 45,5.\nB) Errada: Errada: com N = 25, a variância seria 23,6, e não 9.\nC) Certa: Correta: 2.190/30 = 73 e 73 – 64 = 9.\nD) Errada: Errada: com N = 35, a variância seria cerca de -1,4, o que é impossível.\nE) Errada: Errada: com N = 40, a média dos quadrados ficaria abaixo de 64.",
+      "resolucao": "C. σ² = Σx²/N – μ²: 9 = 2.190/N – 64, logo N = 30.\n\nAlternativa por alternativa:\nA) Errada: Com N = 20, a variância seria 45,5.\nB) Errada: Com N = 25, a variância seria 23,6, e não 9.\nC) Certa: 2.190/30 = 73 e 73 – 64 = 9.\nD) Errada: Com N = 35, a variância seria cerca de -1,4, o que é impossível.\nE) Errada: Com N = 40, a média dos quadrados ficaria abaixo de 64.",
       "fundamento": "Estatística descritiva — relação entre variância e média dos quadrados\n\nA variância populacional pode ser escrita como a média dos quadrados menos o quadrado da média: σ² = (Σxᵢ²)/N – μ². Com σ = 3, σ² = 9, e com μ = 8, μ² = 64. A soma dos quadrados informada é 2.190. Substituindo: 9 = 2.190/N – 64, portanto 2.190/N = 73 e N = 30. A fórmula evita calcular os desvios um a um e é a mais útil quando o enunciado entrega a soma dos quadrados. Lembre que o desvio padrão precisa ser elevado ao quadrado antes de entrar na expressão.",
       "macete": "Variância: média dos quadrados menos quadrado da média.",
       "erroComum": "Usar o desvio 3 no lugar da variância 9.",

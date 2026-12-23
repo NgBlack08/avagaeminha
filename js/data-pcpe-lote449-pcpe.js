@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE449 = [
       "palavraCritica": "eventual ação para a aplicação das sanções"
     },
     "comentario": {
-      "resolucao": "C. O prazo é o mesmo para os três, e a sentença condenatória interrompe a prescrição.\n\nAlternativa por alternativa:\nA) Errada: Errada: o processo administrativo suspende, não interrompe, o prazo.\nB) Errada: Errada: o ajuizamento interrompe o prazo, e não o suspende.\nC) Certa: Correta: prazo único e interrupção pela publicação da sentença condenatória.\nD) Errada: Errada: mandato eletivo não tem prazo próprio na lei reformada.\nE) Errada: Errada: os três seguem o mesmo regime.",
+      "resolucao": "C. O prazo é o mesmo para os três, e a sentença condenatória interrompe a prescrição.\n\nAlternativa por alternativa:\nA) Errada: O processo administrativo suspende, não interrompe, o prazo.\nB) Errada: O ajuizamento interrompe o prazo, e não o suspende.\nC) Certa: Prazo único e interrupção pela publicação da sentença condenatória.\nD) Errada: Mandato eletivo não tem prazo próprio na lei reformada.\nE) Errada: Os três seguem o mesmo regime.",
       "fundamento": "Lei 8.429/1992, art. 23\n\nCom a Lei 14.230/2021, o art. 23 unificou o prazo em oito anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência, sem distinguir mandato, cargo em comissão ou função de confiança. A instauração de inquérito civil ou processo administrativo suspende o prazo por até 180 dias. Interrompem-no o ajuizamento da ação e a publicação de sentença condenatória, entre outros marcos, com a contagem retomada pela metade.",
       "macete": "Um só prazo de oito anos para todos.",
       "erroComum": "Manter a distinção antiga por tipo de vínculo.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE449 = [
       "palavraCritica": "responsabilidade administrativa, civil e criminal dos agentes"
     },
     "comentario": {
-      "resolucao": "C. A prescrição das sanções não apaga o dever de ressarcir o dano doloso ao erário.\n\nAlternativa por alternativa:\nA) Errada: Errada: o sistema administrativo admite tipos mais abertos que o penal.\nB) Errada: Errada: a demissão disciplinar não precisa aguardar o trânsito da ação de improbidade.\nC) Certa: Correta: a pretensão de ressarcimento subsiste, conforme a orientação citada.\nD) Errada: Errada: não há responsabilidade objetiva em nenhuma hipótese de improbidade.\nE) Errada: Errada: denúncia anônima pode motivar apuração.",
+      "resolucao": "C. A prescrição das sanções não apaga o dever de ressarcir o dano doloso ao erário.\n\nAlternativa por alternativa:\nA) Errada: O sistema administrativo admite tipos mais abertos que o penal.\nB) Errada: A demissão disciplinar não precisa aguardar o trânsito da ação de improbidade.\nC) Certa: A pretensão de ressarcimento subsiste, conforme a orientação citada.\nD) Errada: Não há responsabilidade objetiva em nenhuma hipótese de improbidade.\nE) Errada: Denúncia anônima pode motivar apuração.",
       "fundamento": "Ressarcimento e instâncias\n\nAs instâncias administrativa, civil e penal são independentes, de modo que o processo disciplinar não depende do resultado da ação de improbidade. O STF, no Tema 897, considerou imprescritível a ação de ressarcimento fundada em ato doloso de improbidade, que sobrevive à prescrição das sanções. A improbidade não admite responsabilidade objetiva, e a denúncia anônima, segundo o STJ (Súmula 611), autoriza a apuração quando motivada.",
       "macete": "Sanção prescreve; dano doloso não.",
       "erroComum": "Exigir trânsito para demitir.",
@@ -112,50 +112,11 @@ const QUESTOES_PCPE_LOTE449 = [
       "palavraCritica": "prejuízo a certo município, localizado no interior"
     },
     "comentario": {
-      "resolucao": "B. A ação é ajuizada no local do dano ou no da pessoa jurídica prejudicada.\n\nAlternativa por alternativa:\nA) Errada: Errada: o patrimônio do réu não define o foro.\nB) Certa: Correta: é o critério expresso na lei.\nC) Errada: Errada: o domicílio do réu não é o critério legal.\nD) Errada: Errada: a capital não é critério. Por isso, não serve.\nE) Errada: Errada: a capital e o patrimônio não constam da lei.",
+      "resolucao": "B. A ação é ajuizada no local do dano ou no da pessoa jurídica prejudicada.\n\nAlternativa por alternativa:\nA) Errada: O patrimônio do réu não define o foro.\nB) Certa: É o critério expresso na lei.\nC) Errada: O domicílio do réu não é o critério legal.\nD) Errada: A capital não é critério. Por isso, não serve.\nE) Errada: A capital e o patrimônio não constam da lei.",
       "fundamento": "Lei 8.429/1992, art. 17, § 4º-A\n\nA Lei 14.230/2021 incluiu no art. 17 o § 4º-A, segundo o qual a ação de improbidade deve ser proposta perante o foro do local onde ocorrer o dano ou da pessoa jurídica prejudicada. O critério privilegia o local onde o fato produziu efeitos e onde há provas, sem depender do domicílio do réu nem da localização de seus bens, e não remete à capital do Estado.",
       "macete": "Dano ou pessoa jurídica lesada.",
       "erroComum": "Levar a regra do domicílio do réu.",
       "comoBancaPensa": "Literalidade da lei reformada."
-    }
-  },
-  {
-    "id": "PCPE-65154",
-    "disciplina": "Direito Administrativo",
-    "assunto": "Improbidade administrativa",
-    "subassunto": "Sanções e herdeiros",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão"
-    ],
-    "ano": 2022,
-    "origem": "CEBRASPE 2022, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "Em relação à improbidade administrativa, julgue os itens a seguir, com base na Lei n.º 8.429/1992.\n\nI Embora sem tipificação na Constituição Federal de 1988, a suspensão dos direitos políticos é prevista na Lei n.º\n8.429/1992 como sanção aplicável por ato de improbidade administrativa, independentemente de eventuais sanções penais, civis e administrativas cominadas.\n\nII São espécies de atos de improbidade administrativa aqueles que atentam contra o decoro parlamentar e contra a dignidade da justiça.\n\nIII Os herdeiros daquele que causar lesão ao patrimônio público estarão sujeitos às cominações legais até o limite do valor da herança ou do patrimônio transferido.\n\nAssinale a opção correta.",
-    "alternativas": [
-      "Nenhum item está certo.",
-      "Apenas o item II está certo.",
-      "Apenas o item III está certo.",
-      "Apenas os itens I e II estão certos.",
-      "Apenas os itens I e III estão certos."
-    ],
-    "gabarito": "C",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "julgue os itens a seguir, com base na Lei n.º 8.429/1992.\n\nI Embora",
-    "cognitivo": {
-      "motivo": "Três frases sobre bases da lei.",
-      "palavraCritica": "julgue os itens a seguir, com base na Lei n.º 8.429/1992.\n\nI Embora"
-    },
-    "comentario": {
-      "resolucao": "C. Só III: o sucessor responde pelo dano até o limite do patrimônio transferido.\n\nAlternativa por alternativa:\nA) Errada: Errada: o III está certo. Por isso, não serve.\nB) Errada: Errada: o II inventa espécies de improbidade.\nC) Certa: Correta: apenas a responsabilidade dos herdeiros se sustenta.\nD) Errada: Errada: I e II são falsos. Por isso, não serve.\nE) Errada: Errada: a suspensão está na Constituição.",
-      "fundamento": "CF, art. 37, § 4º, e Lei 8.429, art. 8º\n\nA suspensão dos direitos políticos está prevista na própria Constituição (art. 37, § 4º), o que torna falso o item I. As espécies de improbidade são enriquecimento ilícito, prejuízo ao erário e violação de princípios, sem “decoro parlamentar” ou “dignidade da justiça”. Quanto aos herdeiros, a redação atual do art. 8º os sujeita apenas à obrigação de reparar o dano, até o limite do valor da herança ou do patrimônio transferido. Atenção: o enunciado original usa a expressão mais ampla “cominações legais”.",
-      "macete": "Três espécies, e só elas.",
-      "erroComum": "Achar que a Constituição não fala da suspensão.",
-      "comoBancaPensa": "Três frases sobre bases da lei."
     }
   },
   {
@@ -190,7 +151,7 @@ const QUESTOES_PCPE_LOTE449 = [
       "palavraCritica": "Um delegado de polícia foi condenado"
     },
     "comentario": {
-      "resolucao": "B. Só II: condenação culposa sem trânsito é alcançada pela nova lei.\n\nAlternativa por alternativa:\nA) Errada: Errada: a culpa não gera mais improbidade.\nB) Certa: Correta: a lei benéfica alcança o processo sem trânsito em julgado.\nC) Errada: Errada: I e III são falsos. Por isso, não serve.\nD) Errada: Errada: o III é falso, pois o prazo novo não retroage.\nE) Errada: Errada: nem todos procedem. Por isso, não serve.",
+      "resolucao": "B. Só II: condenação culposa sem trânsito é alcançada pela nova lei.\n\nAlternativa por alternativa:\nA) Errada: A culpa não gera mais improbidade.\nB) Certa: A lei benéfica alcança o processo sem trânsito em julgado.\nC) Errada: I e III são falsos. Por isso, não serve.\nD) Errada: O III é falso, pois o prazo novo não retroage.\nE) Errada: Nem todos procedem. Por isso, não serve.",
       "fundamento": "Tema 1.199 do STF\n\nO STF decidiu no Tema 1.199 que é necessária a responsabilidade dolosa para a improbidade e que a revogação da modalidade culposa alcança os atos anteriores sem condenação transitada em julgado, cabendo ao juízo analisar eventual dolo. A própria gravidade da culpa não sustenta a condenação. Já o novo regime prescricional não retroage, aplicando-se os marcos a partir da publicação da lei. Se o juízo reconhecer dolo, a condenação pode ser mantida, mas não com base na culpa.",
       "macete": "Sem trânsito, a culpa deixa de condenar.",
       "erroComum": "Aplicar imediatamente o prazo novo a fatos antigos.",
@@ -229,7 +190,7 @@ const QUESTOES_PCPE_LOTE449 = [
       "palavraCritica": "julgue os itens a seguir.\n\nI Segundo entendimento do Superior"
     },
     "comentario": {
-      "resolucao": "D. I, III e IV; o afastamento cautelar é possível antes do trânsito.\n\nAlternativa por alternativa:\nA) Errada: Errada: o II é falso. Por isso, não serve.\nB) Errada: Errada: o II é falso e o I está certo.\nC) Errada: Errada: o II não procede. Por isso, não serve.\nD) Certa: Correta: reúne os três itens verdadeiros.\nE) Errada: Errada: o II é falso. Por isso, não serve.",
+      "resolucao": "D. I, III e IV; o afastamento cautelar é possível antes do trânsito.\n\nAlternativa por alternativa:\nA) Errada: O II é falso. Por isso, não serve.\nB) Errada: O II é falso e o I está certo.\nC) Errada: O II não procede. Por isso, não serve.\nD) Certa: Reúne os três itens verdadeiros.\nE) Errada: O II é falso. Por isso, não serve.",
       "fundamento": "Lei 8.429/1992, arts. 12 e 20\n\nA pessoa jurídica abrangida pela lei pode ser a vítima da conduta. O art. 20, § 1º, permite ao juiz afastar o agente do cargo, sem prejuízo da remuneração, antes do trânsito, o que derruba o item II. O ressarcimento por ato doloso é imprescritível (Tema 897). No enriquecimento ilícito, o art. 12, I, prevê perda dos bens acrescidos, perda da função e suspensão dos direitos políticos até 14 anos.",
       "macete": "Afastamento cautelar é permitido.",
       "erroComum": "Confundir afastamento com perda da função.",
@@ -268,7 +229,7 @@ const QUESTOES_PCPE_LOTE449 = [
       "palavraCritica": "indisponibilidade dos bens relativos a cada um deles"
     },
     "comentario": {
-      "resolucao": "E. A indisponibilidade, somada entre os réus, não passa do valor do dano.\n\nAlternativa por alternativa:\nA) Errada: Errada: a lei admite liminar sem oitiva quando o contraditório frustraria a medida.\nB) Errada: Errada: o dano ao erário também permite a indisponibilidade.\nC) Errada: Errada: pode ser pedida de forma antecedente ou incidental.\nD) Errada: Errada: exige-se demonstração de perigo.\nE) Certa: Correta: o total bloqueado respeita o montante do prejuízo.",
+      "resolucao": "E. A indisponibilidade, somada entre os réus, não passa do valor do dano.\n\nAlternativa por alternativa:\nA) Errada: A lei admite liminar sem oitiva quando o contraditório frustraria a medida.\nB) Errada: O dano ao erário também permite a indisponibilidade.\nC) Errada: Pode ser pedida de forma antecedente ou incidental.\nD) Errada: Exige-se demonstração de perigo.\nE) Certa: O total bloqueado respeita o montante do prejuízo.",
       "fundamento": "Lei 8.429/1992, art. 16\n\nCom a Lei 14.230/2021, o art. 16 exige, para a indisponibilidade, demonstração de perigo de dano irreparável ou de risco ao resultado útil e probabilidade dos atos descritos, admitindo a decisão sem oitiva quando esta puder frustrar a medida. O § 5º determina que, havendo mais de um réu, a somatória dos valores não pode superar o montante indicado como dano ao erário ou como enriquecimento ilícito. A medida recai sobre bens que garantam a reparação, sem alcançar a multa civil.",
       "macete": "A soma não ultrapassa o dano.",
       "erroComum": "Bloquear o valor integral de cada réu.",
@@ -307,7 +268,7 @@ const QUESTOES_PCPE_LOTE449 = [
       "palavraCritica": "Antônio doou a uma pessoa física bens móveis"
     },
     "comentario": {
-      "resolucao": "A. Doação irregular é prejuízo ao erário, negar publicidade fere princípios e usar caminhão é enriquecimento.\n\nAlternativa por alternativa:\nA) Certa: Correta: cada conduta se encaixa no artigo correspondente.\nB) Errada: Errada: a doação é lesão, e o transporte é enriquecimento.\nC) Errada: Errada: troca as espécies de Antônio e João.\nD) Errada: Errada: atribui princípios à doação.\nE) Errada: Errada: atribui enriquecimento a Carlos.",
+      "resolucao": "A. Doação irregular é prejuízo ao erário, negar publicidade fere princípios e usar caminhão é enriquecimento.\n\nAlternativa por alternativa:\nA) Certa: Cada conduta se encaixa no artigo correspondente.\nB) Errada: A doação é lesão, e o transporte é enriquecimento.\nC) Errada: Troca as espécies de Antônio e João.\nD) Errada: Atribui princípios à doação.\nE) Errada: Atribui enriquecimento a Carlos.",
       "fundamento": "Lei 8.429/1992, arts. 9º, 10 e 11\n\nA doação de bens públicos a particular sem as formalidades legais é hipótese do art. 10, que trata da lesão ao erário. Negar publicidade a atos oficiais sem motivo previsto em lei está no art. 11, violação a princípios. Usar veículo do órgão em obra particular é vantagem indevida, enriquecimento ilícito do art. 9º. Todas exigem dolo na redação atual. Identificar o resultado da conduta é o caminho mais seguro para classificar.",
       "macete": "Quem ganha: art. 9º; quem perde o erário: art. 10.",
       "erroComum": "Ver a doação como enriquecimento do doador.",
@@ -346,7 +307,7 @@ const QUESTOES_PCPE_LOTE449 = [
       "palavraCritica": "constitui conduta que atenta contra os princípios"
     },
     "comentario": {
-      "resolucao": "B. Só a omissão de prestar contas com intuito de ocultar irregularidade fere princípios.\n\nAlternativa por alternativa:\nA) Errada: Errada: Pedro e Lucas praticam lesão ao erário.\nB) Certa: Correta: apenas Caio se enquadra no art. 11.\nC) Errada: Errada: Pedro e Lucas não são do art. 11.\nD) Errada: Errada: Lucas lesa o erário. Por isso, não serve.\nE) Errada: Errada: a operação sem normas é lesão ao erário.",
+      "resolucao": "B. Só a omissão de prestar contas com intuito de ocultar irregularidade fere princípios.\n\nAlternativa por alternativa:\nA) Errada: Pedro e Lucas praticam lesão ao erário.\nB) Certa: Apenas Caio se enquadra no art. 11.\nC) Errada: Pedro e Lucas não são do art. 11.\nD) Errada: Lucas lesa o erário. Por isso, não serve.\nE) Errada: A operação sem normas é lesão ao erário.",
       "fundamento": "Lei 8.429/1992, arts. 10 e 11\n\nO art. 11, VI, inclui deixar de prestar contas quando obrigado, tendo condições para tanto, com vistas a ocultar irregularidades. Já realizar operação financeira sem observar normas e agir ilicitamente na arrecadação de tributo são hipóteses do art. 10, de lesão ao erário. Por isso, apenas a conduta de Caio viola princípios, e não as de Pedro e Lucas. O dolo específico é exigido em qualquer das três espécies.",
       "macete": "Prestar contas omitidas: princípios.",
       "erroComum": "Colocar todo ilícito nos princípios.",
@@ -385,7 +346,7 @@ const QUESTOES_PCPE_LOTE449 = [
       "palavraCritica": "Considera-se ato de improbidade administrativa"
     },
     "comentario": {
-      "resolucao": "C. Perceber vantagem para intermediar verba pública é ato de enriquecimento ilícito.\n\nAlternativa por alternativa:\nA) Errada: Errada: a lesão ao erário exige dolo.\nB) Errada: Errada: não há improbidade sem dolo.\nC) Certa: Correta: a intermediação remunerada de verba é improbidade dolosa.\nD) Errada: Errada: o sigilo necessário não é improbidade, e a redação confunde a exceção.\nE) Errada: Errada: a violação a princípios exige dolo.",
+      "resolucao": "C. Perceber vantagem para intermediar verba pública é ato de enriquecimento ilícito.\n\nAlternativa por alternativa:\nA) Errada: A lesão ao erário exige dolo.\nB) Errada: Não há improbidade sem dolo.\nC) Certa: A intermediação remunerada de verba é improbidade dolosa.\nD) Errada: O sigilo necessário não é improbidade, e a redação confunde a exceção.\nE) Errada: A violação a princípios exige dolo.",
       "fundamento": "Lei 8.429/1992, art. 9º, IX\n\nO art. 9º, IX, considera enriquecimento ilícito perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza. A Lei 14.230/2021 restringiu a improbidade a condutas dolosas, de modo que as alternativas que incluem culpa são falsas. A exceção ao dever de publicidade recai sobre informações imprescindíveis à segurança da sociedade e do Estado, e não prescindíveis. Por isso, a leitura atenta dos advérbios e das exceções resolve a questão.",
       "macete": "Toda improbidade é dolosa.",
       "erroComum": "Aceitar culpa em alguma modalidade.",

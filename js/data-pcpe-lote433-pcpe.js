@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "palavraCritica": "emprega o verbo cultivar"
     },
     "comentario": {
-      "resolucao": "C. Cultivar atitudes é fomentá-las e mantê-las, como em estimular.\n\nAlternativa por alternativa:\nA) Errada: Errada: semear é lançar a ideia inicial, não manter a atitude.\nB) Errada: Errada: tolerar é aceitar com paciência, o que não traduz o esforço ativo.\nC) Certa: Correta: estimular preserva a ideia de desenvolver e nutrir.\nD) Errada: Errada: simular seria fingir a cortesia, sentido contrário.\nE) Errada: Errada: ostentar é exibir, e não cultivar.",
+      "resolucao": "C. Cultivar atitudes é fomentá-las e mantê-las, como em estimular.\n\nAlternativa por alternativa:\nA) Errada: Semear é lançar a ideia inicial, não manter a atitude.\nB) Errada: Tolerar é aceitar com paciência, o que não traduz o esforço ativo.\nC) Certa: Estimular preserva a ideia de desenvolver e nutrir.\nD) Errada: Simular seria fingir a cortesia, sentido contrário.\nE) Errada: Ostentar é exibir, e não cultivar.",
       "fundamento": "Acepção contextual\n\nEm sentido figurado, cultivar significa manter e desenvolver com cuidado algo que se deseja, como uma atitude ou uma amizade. O substituto precisa conservar a ideia ativa de nutrir a cortesia. “Estimulam” é o que mais se aproxima, pois indica promover e incentivar essas atitudes. “Semeiam” limita-se ao começo, e as outras opções introduzem passividade, fingimento ou exibição, alterando o que se diz das pessoas bem-humoradas. O teste prático é ler a frase com cada verbo e verificar se ela ainda descreve uma conduta voluntária e contínua.",
       "macete": "Teste a troca na frase e compare o sentido.",
       "erroComum": "Ficar preso à imagem agrícola de semear.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "palavraCritica": "antônimo contextual da palavra em destaque"
     },
     "comentario": {
-      "resolucao": "B. Sensibilidade, no uso do humor, opõe-se à rispidez.\n\nAlternativa por alternativa:\nA) Errada: Errada: apatia é falta de emoção, não o oposto de cuidado com o outro.\nB) Certa: Correta: rispidez é aspereza e falta de delicadeza.\nC) Errada: Errada: seriedade não se opõe a sensibilidade.\nD) Errada: Errada: timidez é reserva, sem relação de oposição.\nE) Errada: Errada: ingenuidade é falta de malícia, sem oposição direta.",
+      "resolucao": "B. Sensibilidade, no uso do humor, opõe-se à rispidez.\n\nAlternativa por alternativa:\nA) Errada: Apatia é falta de emoção, não o oposto de cuidado com o outro.\nB) Certa: Rispidez é aspereza e falta de delicadeza.\nC) Errada: Seriedade não se opõe a sensibilidade.\nD) Errada: Timidez é reserva, sem relação de oposição.\nE) Errada: Ingenuidade é falta de malícia, sem oposição direta.",
       "fundamento": "Antonímia no contexto\n\nO antônimo contextual é a palavra que nega o sentido assumido no trecho. “Sensibilidade e respeito” indicam cuidado para que o humor não fira ninguém. O oposto é agir com aspereza, rudeza, isto é, rispidez. Seriedade não é contrária, já que se pode ser sério e sensível, e apatia, timidez ou ingenuidade tratam de outros traços. Por isso, a alternativa B é a única que inverte a ideia central. O parágrafo liga sensibilidade a respeito, o que reforça que o contrário é a grosseria no trato com as pessoas.",
       "macete": "Procure o contrário do sentido usado, não da palavra isolada.",
       "erroComum": "Escolher seriedade por parecer o contrário de humor.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "palavraCritica": "o termo sublinhado pode ser substituído"
     },
     "comentario": {
-      "resolucao": "A. Designadamente equivale a especificamente, particularmente.\n\nAlternativa por alternativa:\nA) Certa: Correta: indica o destaque de um caso dentro do conhecimento ampliado.\nB) Errada: Errada: provisoriamente fala de duração temporária.\nC) Errada: Errada: aleatoriamente significa ao acaso.\nD) Errada: Errada: secundariamente rebaixaria o item em vez de destacá-lo.\nE) Errada: Errada: genericamente é o oposto de apontar um caso específico.",
+      "resolucao": "A. Designadamente equivale a especificamente, particularmente.\n\nAlternativa por alternativa:\nA) Certa: Indica o destaque de um caso dentro do conhecimento ampliado.\nB) Errada: Provisoriamente fala de duração temporária.\nC) Errada: Aleatoriamente significa ao acaso.\nD) Errada: Secundariamente rebaixaria o item em vez de destacá-lo.\nE) Errada: Genericamente é o oposto de apontar um caso específico.",
       "fundamento": "Advérbio de especificação\n\n“Designadamente” é comum no português europeu e significa nomeadamente, em especial, especificamente. Introduz o caso destacado dentro de um conjunto mais amplo: ampliar o conhecimento dos fenômenos criminais, sobretudo no que toca à criminalidade organizada. As demais opções introduzem tempo, acaso, hierarquia menor ou generalidade, todas em desacordo com a função de particularizar o exemplo anunciado. Por isso, apenas “especificamente” mantém tanto a correção quanto a relação entre a regra geral e o caso destacado.",
       "macete": "Designar é nomear: especificar.",
       "erroComum": "Ler a palavra como mera ênfase vaga.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "palavraCritica": "conjunto de termos sublinhados funciona como hipônimo"
     },
     "comentario": {
-      "resolucao": "B. Indagação, busca, recolha e constatação são tipos de métodos e técnicas.\n\nAlternativa por alternativa:\nA) Errada: Errada: elementos objetivos e subjetivos são o que se investiga, não procedimentos.\nB) Certa: Correta: os quatro são procedimentos, ou seja, métodos e técnicas.\nC) Errada: Errada: meios de provas são o alvo sobre o qual essas ações atuam.\nD) Errada: Errada: fenômenos criminais são o objeto investigado.\nE) Errada: Errada: meios humanos e materiais são recursos, não ações.",
+      "resolucao": "B. Indagação, busca, recolha e constatação são tipos de métodos e técnicas.\n\nAlternativa por alternativa:\nA) Errada: Elementos objetivos e subjetivos são o que se investiga, não procedimentos.\nB) Certa: Os quatro são procedimentos, ou seja, métodos e técnicas.\nC) Errada: Meios de provas são o alvo sobre o qual essas ações atuam.\nD) Errada: Fenômenos criminais são o objeto investigado.\nE) Errada: Meios humanos e materiais são recursos, não ações.",
       "fundamento": "Coesão por hiperonímia\n\nHiperônimo é o termo de sentido geral que abrange outros, chamados hipônimos. Indagação, busca, recolha e constatação designam formas de agir na investigação, portanto se enquadram em “métodos e técnicas”, expressão usada antes no texto. O próprio período diz que essas ações recaem sobre os meios de provas, o que mostra que estes são o objeto e não a categoria. Assim, só a alternativa B liga o geral aos casos particulares.",
       "macete": "Pergunte: “são tipos de quê?”.",
       "erroComum": "Confundir o objeto da ação com a categoria.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "palavraCritica": "substituídos, correta e respectivamente"
     },
     "comentario": {
-      "resolucao": "D. Prerrogativas são privilégios, inafastável é impreterível e esgota-se é encerra-se.\n\nAlternativa por alternativa:\nA) Errada: Errada: “facultativa” é o oposto de inafastável.\nB) Errada: Errada: “intermitente” quebra a ideia de atuação obrigatória.\nC) Errada: Errada: “inicia-se” inverte o sentido de esgotar-se.\nD) Certa: Correta: as três substituições conservam o sentido.\nE) Errada: Errada: “dispensável” contraria inafastável.",
+      "resolucao": "D. Prerrogativas são privilégios, inafastável é impreterível e esgota-se é encerra-se.\n\nAlternativa por alternativa:\nA) Errada: “facultativa” é o oposto de inafastável.\nB) Errada: “intermitente” quebra a ideia de atuação obrigatória.\nC) Errada: “inicia-se” inverte o sentido de esgotar-se.\nD) Certa: As três substituições conservam o sentido.\nE) Errada: “dispensável” contraria inafastável.",
       "fundamento": "Sinonímia em linguagem jurídica\n\nPrerrogativa é vantagem ou faculdade especial atribuída a quem exerce função, próxima de privilégio. Inafastável é o que não se pode afastar nem deixar de cumprir, o que se aproxima de impreterível. Esgotar-se, no trecho, é ter fim com o próprio constrangimento, equivalendo a encerrar-se. Basta um termo com sentido oposto, como facultativa, iniciar ou dispensável, para eliminar a sequência inteira. A sequência D conserva também a regência e a concordância das passagens, sem exigir reescrita.",
       "macete": "Elimine a sequência pelo primeiro antônimo.",
       "erroComum": "Ler “inafastável” como opcional.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "palavraCritica": "classificá-lo predominantemente como um texto"
     },
     "comentario": {
-      "resolucao": "D. Definição, histórico e escopo de um conceito formam texto expositivo-explicativo.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há comandos nem passos a seguir.\nB) Errada: Errada: a menção a um autor não transforma o texto em biografia.\nC) Errada: Errada: não se contesta nenhum estudo.\nD) Certa: Correta: o foco é apresentar e explicar a inteligência emocional.\nE) Errada: Errada: não há descrição de cenas visuais.",
+      "resolucao": "D. Definição, histórico e escopo de um conceito formam texto expositivo-explicativo.\n\nAlternativa por alternativa:\nA) Errada: Não há comandos nem passos a seguir.\nB) Errada: A menção a um autor não transforma o texto em biografia.\nC) Errada: Não se contesta nenhum estudo.\nD) Certa: O foco é apresentar e explicar a inteligência emocional.\nE) Errada: Não há descrição de cenas visuais.",
       "fundamento": "Tipos textuais\n\nO texto expositivo apresenta informações para que o leitor compreenda um assunto, com definições, classificações, origem e aplicações, sem defender posição. O trecho define inteligência emocional, explica sua sigla, cita quem a popularizou e seus usos. Instruções caracterizariam a injunção, cadeia temporal de ações a narrativa e tese defendida a argumentação. Aqui predomina o propósito de esclarecer um conceito. As marcas são verbos no presente, linguagem objetiva e ausência de juízo pessoal sobre a teoria apresentada.",
       "macete": "Definir e situar um conceito: expositivo.",
       "erroComum": "Chamar de narrativa só por haver um autor e uma data.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "palavraCritica": "A tipologia textual a que o texto pertence"
     },
     "comentario": {
-      "resolucao": "E. O texto discute um problema e expõe ideias sobre ele, em tom dissertativo.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se constrói um retrato de seres ou lugares.\nB) Errada: Errada: não há personagens em sucessão temporal.\nC) Errada: Errada: não há diálogo entre interlocutores.\nD) Errada: Errada: não há ordens ou instruções ao leitor.\nE) Certa: Correta: discorre sobre o bullying, com informações e posição.",
+      "resolucao": "E. O texto discute um problema e expõe ideias sobre ele, em tom dissertativo.\n\nAlternativa por alternativa:\nA) Errada: Não se constrói um retrato de seres ou lugares.\nB) Errada: Não há personagens em sucessão temporal.\nC) Errada: Não há diálogo entre interlocutores.\nD) Errada: Não há ordens ou instruções ao leitor.\nE) Certa: Discorre sobre o bullying, com informações e posição.",
       "fundamento": "Dissertação\n\nA dissertação discorre sobre um tema, organizando informações, causas, consequências e opiniões em parágrafos articulados. O texto sobre o Dia Nacional de Combate ao Bullying apresenta a data e reflete sobre o problema e sua importância, sem contar uma história, retratar uma cena, reproduzir falas ou dar comandos. Por isso, dissertativa é a classificação que melhor descreve sua organização geral. Nos concursos, o termo engloba tanto a exposição de informações quanto a reflexão sobre elas.",
       "macete": "Tema discutido em parágrafos: dissertação.",
       "erroComum": "Ler a data citada como sinal de narrativa.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "palavraCritica": "fragmento apresentado classifica-se predominantemente"
     },
     "comentario": {
-      "resolucao": "D. O trecho retrata a festa, com adjetivos, roupas e dinâmica, em descrição.\n\nAlternativa por alternativa:\nA) Errada: Errada: expositivo não se define por convencer sobre superioridade, o que o texto não faz.\nB) Errada: Errada: não há sequência de ações de personagens.\nC) Errada: Errada: não há instruções aos participantes.\nD) Certa: Correta: detalha características, vestimentas e movimentos.\nE) Errada: Errada: não há tese nem estatísticas.",
+      "resolucao": "D. O trecho retrata a festa, com adjetivos, roupas e dinâmica, em descrição.\n\nAlternativa por alternativa:\nA) Errada: Expositivo não se define por convencer sobre superioridade, o que o texto não faz.\nB) Errada: Não há sequência de ações de personagens.\nC) Errada: Não há instruções aos participantes.\nD) Certa: Detalha características, vestimentas e movimentos.\nE) Errada: Não há tese nem estatísticas.",
       "fundamento": "Sequência descritiva\n\nA descrição caracteriza um ser, lugar ou manifestação, destacando atributos, cores, formas e disposição espacial, com verbos de estado ou de presente habitual e muita adjetivação. No trecho sobre o Bumba meu Boi, predominam a apresentação da festa, das influências, dos trajes e da dinâmica, sem enredo, sem ordens e sem defesa de tese. Por isso, a classificação predominante é descritiva.",
       "macete": "Muitos atributos e pouca ação: descrição.",
       "erroComum": "Tomar a citação de sotaques por tese de superioridade.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "palavraCritica": "progressão argumentativa e a articulação"
     },
     "comentario": {
-      "resolucao": "B. O texto defende a formação holística usando explicação e exemplo como apoio.\n\nAlternativa por alternativa:\nA) Errada: Errada: as avaliações não são acessórias, pois expressam a tese.\nB) Certa: Correta: há tese, apoios e, ao final, condições para a atuação legítima.\nC) Errada: Errada: verbos no presente não bastam para configurar injunção.\nD) Errada: Errada: não há narrativa com personagem e enredo.\nE) Errada: Errada: há tese central e relação entre os elementos.",
+      "resolucao": "B. O texto defende a formação holística usando explicação e exemplo como apoio.\n\nAlternativa por alternativa:\nA) Errada: As avaliações não são acessórias, pois expressam a tese.\nB) Certa: Há tese, apoios e, ao final, condições para a atuação legítima.\nC) Errada: Verbos no presente não bastam para configurar injunção.\nD) Errada: Não há narrativa com personagem e enredo.\nE) Errada: Há tese central e relação entre os elementos.",
       "fundamento": "Sequências textuais a serviço da tese\n\nUm texto pode combinar explicação, exemplificação e descrição, mas classifica-se pelo propósito dominante. Aqui o autor sustenta que o policial do século XXI precisa de formação ampla, explica o conceito, ilustra com situações e fecha indicando limites para a ação legítima. Essas sequências servem à tese, o que caracteriza argumentação. O uso do presente e a enumeração não transformam o texto em instrução ou narrativa.",
       "macete": "Ache a tese e veja o que a sustenta.",
       "erroComum": "Classificar pela forma dos verbos.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "palavraCritica": "define corretamente a sua tipologia predominante"
     },
     "comentario": {
-      "resolucao": "C. O autor defende o papel da educação, apoiando-se em análise e autoridade.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há encadeamento cronológico de ações de um personagem.\nB) Errada: Errada: o texto não se limita a listar ferramentas.\nC) Certa: Correta: há tese e argumentos de autoridade sobre o trabalhador do conhecimento.\nD) Errada: Errada: não há regras imperativas ao leitor.\nE) Errada: Errada: há juízos de valor e direção da conclusão.",
+      "resolucao": "C. O autor defende o papel da educação, apoiando-se em análise e autoridade.\n\nAlternativa por alternativa:\nA) Errada: Não há encadeamento cronológico de ações de um personagem.\nB) Errada: O texto não se limita a listar ferramentas.\nC) Certa: Há tese e argumentos de autoridade sobre o trabalhador do conhecimento.\nD) Errada: Não há regras imperativas ao leitor.\nE) Errada: Há juízos de valor e direção da conclusão.",
       "fundamento": "Dissertação argumentativa\n\nA dissertação argumentativa apresenta um ponto de vista e o sustenta com razões, dados e citações. O trecho parte do contexto de globalização e sociedade do conhecimento para afirmar a centralidade da educação no preparo do trabalhador, citando autores. O juízo de valor afasta a exposição pura, e a ausência de enredo e de comandos elimina narração e injunção.",
       "macete": "Há posição defendida? Então argumenta.",
       "erroComum": "Aceitar “informativo puro” apesar do juízo.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "palavraCritica": "elementos de coesão referencial destacados"
     },
     "comentario": {
-      "resolucao": "A. Os pronomes destacados remetem todos à justiça, antecedente do trecho.\n\nAlternativa por alternativa:\nA) Certa: Correta: ela, sua, ela, ela e lhe apontam para o mesmo referente.\nB) Errada: Errada: “sua força” é da justiça, não do crime.\nC) Errada: Errada: “lhe” é objeto indireto de “custa”.\nD) Errada: Errada: o primeiro pronome não retoma “a punição”.\nE) Errada: Errada: a repetição de pronomes não é vício intolerável.",
+      "resolucao": "A. Os pronomes destacados remetem todos à justiça, antecedente do trecho.\n\nAlternativa por alternativa:\nA) Certa: Ela, sua, ela, ela e lhe apontam para o mesmo referente.\nB) Errada: “sua força” é da justiça, não do crime.\nC) Errada: “lhe” é objeto indireto de “custa”.\nD) Errada: O primeiro pronome não retoma “a punição”.\nE) Errada: A repetição de pronomes não é vício intolerável.",
       "fundamento": "Anáfora pronominal\n\nOs pronomes pessoais e possessivos retomam termos já citados. No último período, fala-se de matar ou ferir como algo que a justiça é obrigada a suportar e lhe custa impor, e “sua força” é a força dela. “Lhe” completa “custa” com preposição implícita, objeto indireto. A repetição é recurso de coesão, ainda que se pudesse usar elipse. Assim, o referente comum é a justiça.",
       "macete": "Siga o pronome até o último substantivo compatível.",
       "erroComum": "Ler “sua” como do crime.",

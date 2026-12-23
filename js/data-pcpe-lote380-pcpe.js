@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "a forma pronominal"
     },
     "comentario": {
-      "resolucao": "A. O pronome las, feminino e plural, retoma as moedas de cobre ou bronze, que tinham o orifício para o fio.\n\nAlternativa por alternativa:\nA) Certa: Correta: as moedas com orifício eram penduradas no fio para formar a corrente.\nB) Errada: Errada: gramas de prata é masculino e não tem orifício.\nC) Errada: Errada: conchas do mar aparecem só no primeiro parágrafo, sem o furo citado.\nD) Errada: Errada: cédulas de papel ainda não são mencionadas na descrição das moedas.\nE) Errada: Errada: moedas metálicas está no parágrafo anterior, longe do orifício descrito.",
+      "resolucao": "A. O pronome las, feminino e plural, retoma as moedas de cobre ou bronze, que tinham o orifício para o fio.\n\nAlternativa por alternativa:\nA) Certa: As moedas com orifício eram penduradas no fio para formar a corrente.\nB) Errada: Gramas de prata é masculino e não tem orifício.\nC) Errada: Conchas do mar aparecem só no primeiro parágrafo, sem o furo citado.\nD) Errada: Cédulas de papel ainda não são mencionadas na descrição das moedas.\nE) Errada: Moedas metálicas está no parágrafo anterior, longe do orifício descrito.",
       "fundamento": "Anáfora pelo contexto imediato\n\nNo segundo parágrafo, lê-se que a unidade monetária básica na China foram as moedas de cobre ou bronze com um orifício quadrado no centro, que permitia pendurá-las em um fio. O pronome -las concorda em gênero e número com moedas e só faz sentido com o objeto que tem furo, o que descarta referentes distantes. A forma verbal pendurar perde o r final e o pronome oblíquo ganha l, regra de ligação que não interfere na identificação do termo retomado.",
       "macete": "Procure o que tem furo: é o que se pendura.",
       "erroComum": "Buscar o antecedente no parágrafo anterior.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "terceiro parágrafo do texto"
     },
     "comentario": {
-      "resolucao": "B. O pronome ele designa o rapaz camelô, que oferece os bombons.\n\nAlternativa por alternativa:\nA) Errada: Errada: Machado é citado como autor, não como quem vende bombons.\nB) Certa: Correta: o rapaz é quem vai oferecer três bombons por um real.\nC) Errada: Errada: o negro que vendia cocada é termo de comparação, não o sujeito.\nD) Errada: Errada: bombom é a mercadoria oferecida, e não quem a oferece.\nE) Errada: Errada: pregão é o modo de anunciar, e não a pessoa que age.",
+      "resolucao": "B. O pronome ele designa o rapaz camelô, que oferece os bombons.\n\nAlternativa por alternativa:\nA) Errada: Machado é citado como autor, não como quem vende bombons.\nB) Certa: O rapaz é quem vai oferecer três bombons por um real.\nC) Errada: O negro que vendia cocada é termo de comparação, não o sujeito.\nD) Errada: Bombom é a mercadoria oferecida, e não quem a oferece.\nE) Errada: Pregão é o modo de anunciar, e não a pessoa que age.",
       "fundamento": "Sujeito retomado pelo pronome\n\nO terceiro parágrafo apresenta o camelô por deste rapaz e segue com pois logo em seguida ele vai oferecer três bombons por um real. O pronome retoma o sujeito sobre quem se fala, o único capaz de oferecer e de saber a forma de executar o pregão. O negro de Dom Casmurro serve de comparação para a voz do pregão, e Machado aparece no final, quando se diz que o rapaz já se apropriou das estratégias de ficção mesmo sem ter lido o escritor.",
       "macete": "Quem oferece? O rapaz.",
       "erroComum": "Puxar o referente do termo mais próximo da comparação.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "mecanismos de coesão empregados"
     },
     "comentario": {
-      "resolucao": "C. Nas duas orações, o relativo que retoma políticas públicas.\n\nAlternativa por alternativa:\nA) Errada: Errada: Isso retoma o que foi dito antes sobre as políticas, sem antecipar a formação.\nB) Errada: Errada: Esta lei retoma a LGPD já citada, sendo anafórica e não catafórica.\nC) Certa: Correta: as duas orações coordenadas qualificam o mesmo antecedente.\nD) Errada: Errada: dessa tecnologia retoma a inteligência artificial, e não a era digital.\nE) Errada: Errada: ela retoma a IA, e não a linguagem natural e robótica.",
+      "resolucao": "C. Nas duas orações, o relativo que retoma políticas públicas.\n\nAlternativa por alternativa:\nA) Errada: Isso retoma o que foi dito antes sobre as políticas, sem antecipar a formação.\nB) Errada: Esta lei retoma a LGPD já citada, sendo anafórica e não catafórica.\nC) Certa: As duas orações coordenadas qualificam o mesmo antecedente.\nD) Errada: Dessa tecnologia retoma a inteligência artificial, e não a era digital.\nE) Errada: Ela retoma a IA, e não a linguagem natural e robótica.",
       "fundamento": "Pronome relativo em orações coordenadas\n\nEm políticas públicas que incentivem a inovação, mas que também delimitem o campo de atuação da IA, há duas orações adjetivas ligadas pela adversativa mas. O segundo que retoma o mesmo antecedente, como o primeiro, pois é a mesma coisa que deve incentivar e delimitar. Nas demais opções, o erro é inverter o sentido da retomada: os demonstrativos apontam para termos anteriores (anáfora), e a catáfora, que antecipa, não ocorre em nenhum deles.",
       "macete": "Duas adjetivas coordenadas, um só antecedente.",
       "erroComum": "Achar que o segundo que muda de referente.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "relações coesivas no terceiro parágrafo"
     },
     "comentario": {
-      "resolucao": "B. Afinal introduz a explicação de por que o economês não deveria ser um código fechado.\n\nAlternativa por alternativa:\nA) Errada: Errada: dessas pessoas refere-se apenas a quem não faz parte do mundo dos economistas.\nB) Certa: Correta: Afinal justifica a exclamação anterior com um argumento.\nC) Errada: Errada: assim indica modo ou situação, sem estabelecer comparação.\nD) Errada: Errada: desse mundo refere-se ao universo dos economistas, e não ao jargão.\nE) Errada: Errada: isso retoma a ideia de o economês parecer um código fechado.",
+      "resolucao": "B. Afinal introduz a explicação de por que o economês não deveria ser um código fechado.\n\nAlternativa por alternativa:\nA) Errada: Dessas pessoas refere-se apenas a quem não faz parte do mundo dos economistas.\nB) Certa: Afinal justifica a exclamação anterior com um argumento.\nC) Errada: Assim indica modo ou situação, sem estabelecer comparação.\nD) Errada: Desse mundo refere-se ao universo dos economistas, e não ao jargão.\nE) Errada: Isso retoma a ideia de o economês parecer um código fechado.",
       "fundamento": "Conectivo de justificativa\n\nO parágrafo diz que o economês pode parecer um código fechado para quem não faz parte desse mundo, mas isso não deveria ser assim, e justifica: Afinal, os fenômenos econômicos também afetam a vida dessas pessoas. O termo introduz a razão da opinião expressa, valor explicativo que se confirma pela troca por pois. Os demonstrativos devem ser ligados à última ideia compatível: mundo dos economistas, pessoas de fora e situação de fechamento.",
       "macete": "Afinal equivale a pois.",
       "erroComum": "Ler desse mundo como referência ao jargão.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "terceiro parágrafo"
     },
     "comentario": {
-      "resolucao": "A. Intuito é paroxítona com ditongo decrescente ui, por isso não leva acento.\n\nAlternativa por alternativa:\nA) Certa: Correta: in-tui-to tem ditongo decrescente e dispensa o acento gráfico.\nB) Errada: Errada: a expressão lamenta a falta de um nome melhor, sem afirmar lacuna do léxico.\nC) Errada: Errada: a falta de um melhor pede crase e altera a construção de sentido.\nD) Errada: Errada: Neste situa o jantar já anunciado, sem indicar passado remoto.\nE) Errada: Errada: direcionaram não significa nomear, e a troca altera sentido e regência.",
+      "resolucao": "A. Intuito é paroxítona com ditongo decrescente ui, por isso não leva acento.\n\nAlternativa por alternativa:\nA) Certa: In-tui-to tem ditongo decrescente e dispensa o acento gráfico.\nB) Errada: A expressão lamenta a falta de um nome melhor, sem afirmar lacuna do léxico.\nC) Errada: A falta de um melhor pede crase e altera a construção de sentido.\nD) Errada: Neste situa o jantar já anunciado, sem indicar passado remoto.\nE) Errada: Direcionaram não significa nomear, e a troca altera sentido e regência.",
       "fundamento": "Ditongo decrescente x hiato\n\nEm intuito, a vogal é o u e o i é semivogal na mesma sílaba: in-TUI-to. Se houvesse hiato, o i formaria sílaba sozinho e receberia acento, como em juíza; como é ditongo, a forma intuíto é erro ortográfico. A regra do hiato só alcança o i e o u tônicos isolados na sílaba. No restante, a locução em falta de equivale a por não haver, e não à falta de, e o demonstrativo retoma o jantar citado no parágrafo anterior.",
       "macete": "Ui na mesma sílaba: sem acento.",
       "erroComum": "Acentuar o i por analogia com juíza.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "remete ao conceito de"
     },
     "comentario": {
-      "resolucao": "A. A necessidade de proteção maior para atingir a igualdade é tratada pela banca como isonomia.\n\nAlternativa por alternativa:\nA) Certa: Correta: isonomia material trata desiguais na medida das suas desigualdades.\nB) Errada: Errada: imparcialidade é não tomar partido, sem relação com proteção desigual.\nC) Errada: Errada: equidade é próxima, mas o gabarito vincula o trecho à isonomia.\nD) Errada: Errada: segregação é separar pessoas, o oposto de protegê-las.\nE) Errada: Errada: discriminação negativa é o que a proteção busca combater.",
+      "resolucao": "A. A necessidade de proteção maior para atingir a igualdade é tratada pela banca como isonomia.\n\nAlternativa por alternativa:\nA) Certa: Isonomia material trata desiguais na medida das suas desigualdades.\nB) Errada: Imparcialidade é não tomar partido, sem relação com proteção desigual.\nC) Errada: Equidade é próxima, mas o gabarito vincula o trecho à isonomia.\nD) Errada: Segregação é separar pessoas, o oposto de protegê-las.\nE) Errada: Discriminação negativa é o que a proteção busca combater.",
       "fundamento": "Isonomia em sentido material\n\nO trecho afirma que as garantias de igualdade não afastam a necessidade de amparo legal maior à mulher, por causa de diferenças físicas, psicológicas, maternidade, assédio e dupla jornada. É a ideia clássica de isonomia material, segundo a qual tratar igualmente os iguais e desigualmente os desiguais realiza a igualdade. Equidade, justiça adaptada ao caso, é vizinha e gera discussão, mas a banca adotou o conceito jurídico da isonomia.",
       "macete": "Proteger mais quem precisa: isonomia material.",
       "erroComum": "Confundir igualdade formal com material.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "logo após o vocábulo"
     },
     "comentario": {
-      "resolucao": "E. Em as outras, subentende-se sociedades, por oposição às sociedades não letradas.\n\nAlternativa por alternativa:\nA) Errada: Errada: lembranças é o que sobrevive nas sociedades sem escrita, e não o sujeito.\nB) Errada: Errada: notas é aquilo que o homem consulta, sem encaixe na oposição.\nC) Errada: Errada: memórias não se opõem a sociedades não letradas.\nD) Errada: Errada: espécies é tema do período anterior do parágrafo, já encerrado.\nE) Certa: Correta: as outras sociedades dependem do memorando.",
+      "resolucao": "E. Em as outras, subentende-se sociedades, por oposição às sociedades não letradas.\n\nAlternativa por alternativa:\nA) Errada: Lembranças é o que sobrevive nas sociedades sem escrita, e não o sujeito.\nB) Errada: Notas é aquilo que o homem consulta, sem encaixe na oposição.\nC) Errada: Memórias não se opõem a sociedades não letradas.\nD) Errada: Espécies é tema do período anterior do parágrafo, já encerrado.\nE) Certa: As outras sociedades dependem do memorando.",
       "fundamento": "Elipse por contraste\n\nO parágrafo diz que, nas sociedades não letradas, as lembranças sobrevivem na recitação e no mito, e acrescenta: As outras dependem do memorando. O contraste se faz entre dois grupos de sociedades, com e sem escrita, o que exige a palavra sociedades após outras. O artigo feminino plural permite várias candidatas (lembranças, notas, memórias, espécies), mas só a leitura contrastiva mantém o sentido: quem depende de memorando são as sociedades letradas.",
       "macete": "Pergunte: outras o quê, em oposição a quê?",
       "erroComum": "Escolher o substantivo mais próximo.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "relações de coesão estabelecidas no terceiro parágrafo"
     },
     "comentario": {
-      "resolucao": "C. Contudo seguido de vírgula substitui Mas sem prejuízo, pois ambos são adversativos.\n\nAlternativa por alternativa:\nA) Errada: Errada: ela retoma a frase anotada, e não a palavra ideia.\nB) Errada: Errada: porque tem valor causal; de modo que indica consequência.\nC) Certa: Correta: Contudo, desta vez, preserva a oposição e a correção.\nD) Errada: Errada: isto refere-se ao próprio texto que está sendo escrito.\nE) Errada: Errada: isso retoma o ato de registrar a ideia no papel.",
+      "resolucao": "C. Contudo seguido de vírgula substitui Mas sem prejuízo, pois ambos são adversativos.\n\nAlternativa por alternativa:\nA) Errada: Ela retoma a frase anotada, e não a palavra ideia.\nB) Errada: Porque tem valor causal; de modo que indica consequência.\nC) Certa: Contudo, desta vez, preserva a oposição e a correção.\nD) Errada: Isto refere-se ao próprio texto que está sendo escrito.\nE) Errada: Isso retoma o ato de registrar a ideia no papel.",
       "fundamento": "Conectivos adversativos\n\nNo quarto período, Mas desta vez a ideia coincidiu com a proximidade de um papel, a conjunção opõe o hábito de não anotar ao que ocorreu dessa vez. Contudo é equivalente, mas, por ser conjunção deslocável, pede vírgula depois, o que o item prevê. As demais alternativas confundem referentes de pronomes: ela aponta para frase, o antecedente próximo, e isto aponta para frente, para o texto em elaboração.",
       "macete": "Mas vira Contudo, com vírgula.",
       "erroComum": "Atribuir a ela o antecedente ideia.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "forma pronominal empregada"
     },
     "comentario": {
-      "resolucao": "C. O pronome -la em convertê-la retoma a ideia da interiorização da capital.\n\nAlternativa por alternativa:\nA) Errada: Errada: República é um marco temporal, sem poder ser convertida em realidade.\nB) Errada: Errada: A resposta está no começo e não é o objeto da audácia.\nC) Certa: Correta: dar vida e converter em realidade se referem à ideia de interiorização.\nD) Errada: Errada: hibernação é o estado da ideia, não o que se converte.\nE) Errada: Errada: vida é o que se dá à ideia, e não o que se converte.",
+      "resolucao": "C. O pronome -la em convertê-la retoma a ideia da interiorização da capital.\n\nAlternativa por alternativa:\nA) Errada: República é um marco temporal, sem poder ser convertida em realidade.\nB) Errada: A resposta está no começo e não é o objeto da audácia.\nC) Certa: Dar vida e converter em realidade se referem à ideia de interiorização.\nD) Errada: Hibernação é o estado da ideia, não o que se converte.\nE) Errada: Vida é o que se dá à ideia, e não o que se converte.",
       "fundamento": "Objeto pronominal feminino\n\nO período diz que nunca aparecera alguém audaz para dar-lhe vida e convertê-la em realidade. Os pronomes lhe e -la referem-se à mesma entidade, a ideia da interiorização da capital, que era antiga, rolara pela história e hibernava. Só um projeto pode ser convertido em realidade. A distância entre o referente e o pronome não impede a coesão, pois o parágrafo inteiro trata dessa ideia, mencionada como sujeito das orações seguintes.",
       "macete": "Converter em realidade: só uma ideia.",
       "erroComum": "Ligar o pronome ao substantivo mais próximo.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "No quarto parágrafo"
     },
     "comentario": {
-      "resolucao": "C. Julgá-lo remete ao vinho, o objeto que o paladar do especialista aprende a avaliar.\n\nAlternativa por alternativa:\nA) Errada: Errada: direito aparece no período anterior como termo de outra ideia.\nB) Errada: Errada: especialista é quem julga, e não o que é julgado.\nC) Certa: Correta: o paladar se torna apto para julgar o vinho.\nD) Errada: Errada: treinamento é o meio que prepara o paladar, não o objeto.\nE) Errada: Errada: paladar é o instrumento do julgamento, não o alvo.",
+      "resolucao": "C. Julgá-lo remete ao vinho, o objeto que o paladar do especialista aprende a avaliar.\n\nAlternativa por alternativa:\nA) Errada: Direito aparece no período anterior como termo de outra ideia.\nB) Errada: Especialista é quem julga, e não o que é julgado.\nC) Certa: O paladar se torna apto para julgar o vinho.\nD) Errada: Treinamento é o meio que prepara o paladar, não o objeto.\nE) Errada: Paladar é o instrumento do julgamento, não o alvo.",
       "fundamento": "Pronome como objeto direto\n\nLê-se que ali está um vinho que merece toda a sua atenção e que justifica os anos de treinamento que fizeram o paladar se tornar apto para julgá-lo. O pronome masculino singular é o objeto de julgar e só pode ser vinho, sujeito lógico das duas orações relativas. Concordam em número e gênero também especialista, treinamento e paladar, mas nenhum pode ser o objeto avaliado sem tornar o período absurdo.",
       "macete": "Quem julga é o paladar; o julgado é o vinho.",
       "erroComum": "Escolher paladar por ser o mais próximo.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "No último parágrafo"
     },
     "comentario": {
-      "resolucao": "D. Em também o é, o pronome o substitui a expressão língua materna.\n\nAlternativa por alternativa:\nA) Errada: Errada: situação única refere-se ao uso da língua geral, não ao predicativo.\nB) Errada: Errada: língua geral amazônica é o sujeito, e não o que se predica.\nC) Errada: Errada: língua franca é o papel citado antes, fora desta oração.\nD) Certa: Correta: o baré fala a língua como materna, e o baniua também.\nE) Errada: Errada: povo baré é o falante, e não o que ela é.",
+      "resolucao": "D. Em também o é, o pronome o substitui a expressão língua materna.\n\nAlternativa por alternativa:\nA) Errada: Situação única refere-se ao uso da língua geral, não ao predicativo.\nB) Errada: Língua geral amazônica é o sujeito, e não o que se predica.\nC) Errada: Língua franca é o papel citado antes, fora desta oração.\nD) Certa: O baré fala a língua como materna, e o baniua também.\nE) Errada: Povo baré é o falante, e não o que ela é.",
       "fundamento": "Pronome demonstrativo invariável o\n\nO texto diz que o nheengatu converteu-se na língua materna do grande povo baré, e acrescenta: também o é de grande parte do povo baniua. O pronome o funciona como predicativo do verbo ser e retoma o predicativo anterior, língua materna. Invariável, ele pode substituir adjetivos, substantivos ou orações. Basta reescrever a frase: também é a língua materna de grande parte do povo baniua, e o sentido se confirma.",
       "macete": "Teste: substitua o o pela expressão.",
       "erroComum": "Retomar o sujeito em vez do predicativo.",
@@ -486,7 +486,7 @@ const QUESTOES_PCPE_LOTE380 = [
       "palavraCritica": "substituísse a palavra"
     },
     "comentario": {
-      "resolucao": "D. Decerto é advérbio de certeza; Por certo mantém o sentido e a correção.\n\nAlternativa por alternativa:\nA) Errada: Errada: Possivelmente troca certeza por dúvida e altera o sentido.\nB) Errada: Errada: Desse modo indica consequência ou modo, não afirmação segura.\nC) Errada: Errada: Logo introduz conclusão, sem a reafirmação do advérbio.\nD) Certa: Correta: Por certo é locução adverbial de certeza e cabe antes da vírgula.\nE) Errada: Errada: É certo que exigiria retirar a vírgula que o segue.",
+      "resolucao": "D. Decerto é advérbio de certeza; Por certo mantém o sentido e a correção.\n\nAlternativa por alternativa:\nA) Errada: Possivelmente troca certeza por dúvida e altera o sentido.\nB) Errada: Desse modo indica consequência ou modo, não afirmação segura.\nC) Errada: Logo introduz conclusão, sem a reafirmação do advérbio.\nD) Certa: Por certo é locução adverbial de certeza e cabe antes da vírgula.\nE) Errada: É certo que exigiria retirar a vírgula que o segue.",
       "fundamento": "Advérbio de afirmação\n\nO quinto parágrafo diz: Decerto, todos os ODS encontram-se contemplados por esse elemento. O advérbio reforça a certeza da afirmação. Por certo tem o mesmo valor e aceita a mesma pontuação, ficando separado por vírgula. É certo que, por introduzir oração subordinada, não admite vírgula antes do sujeito da oração seguinte, o que geraria erro. Já os conectivos conclusivos mudariam a relação lógica entre os períodos.",
       "macete": "Decerto é por certo.",
       "erroComum": "Aceitar É certo que sem olhar a vírgula.",

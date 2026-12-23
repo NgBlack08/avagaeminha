@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "assinale a opção que os reproduz"
     },
     "comentario": {
-      "resolucao": "D. Culpa só com trânsito em julgado; o identificado civilmente só passa por identificação criminal nas hipóteses legais.\n\nAlternativa por alternativa:\nA) Errada: Errada: a sentença de primeiro grau não basta para afirmar a culpa.\nB) Errada: Errada: a identificação criminal não é obrigatória para o identificado.\nC) Errada: Errada: há exceções previstas em lei à vedação.\nD) Certa: Correta: reproduz os incisos LVII e LVIII do art. 5º.\nE) Errada: Errada: o oferecimento de denúncia não afasta a presunção.",
+      "resolucao": "D. Culpa só com trânsito em julgado; o identificado civilmente só passa por identificação criminal nas hipóteses legais.\n\nAlternativa por alternativa:\nA) Errada: A sentença de primeiro grau não basta para afirmar a culpa.\nB) Errada: A identificação criminal não é obrigatória para o identificado.\nC) Errada: Há exceções previstas em lei à vedação.\nD) Certa: Reproduz os incisos LVII e LVIII do art. 5º.\nE) Errada: O oferecimento de denúncia não afasta a presunção.",
       "fundamento": "CF, art. 5º, LVII e LVIII\n\nO inciso LVII diz: “ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória”. O LVIII completa: “o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei”. As hipóteses legais estão na Lei 12.037/2009, como documento com rasura, identificação insuficiente ou necessidade para a investigação determinada pelo juiz. A presunção de inocência vale como regra de tratamento e de prova. Atenção ao verbo: o constituinte fala em considerar culpado, o que impede tratar o réu como condenado antes do fim dos recursos.",
       "macete": "Trânsito em julgado; identificação é exceção.",
       "erroComum": "Trocar trânsito em julgado por primeira instância.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "disciplina do mandado de segurança"
     },
     "comentario": {
-      "resolucao": "C. É residual, protege direito líquido e certo e tem prazo de 120 dias.\n\nAlternativa por alternativa:\nA) Errada: Errada: direito líquido e certo não admite produção de provas depois.\nB) Errada: Errada: cabe contra agente de pessoa jurídica em função pública.\nC) Certa: Correta: descreve o caráter residual e o prazo decadencial.\nD) Errada: Errada: a lei traz outras vedações além da coisa julgada.\nE) Errada: Errada: a controvérsia de direito não impede a concessão.",
+      "resolucao": "C. É residual, protege direito líquido e certo e tem prazo de 120 dias.\n\nAlternativa por alternativa:\nA) Errada: Direito líquido e certo não admite produção de provas depois.\nB) Errada: Cabe contra agente de pessoa jurídica em função pública.\nC) Certa: Descreve o caráter residual e o prazo decadencial.\nD) Errada: A lei traz outras vedações além da coisa julgada.\nE) Errada: A controvérsia de direito não impede a concessão.",
       "fundamento": "CF, art. 5º, LXIX; Lei 12.016/2009, art. 23\n\nO art. 5º, LXIX, concede o mandado de segurança para proteger direito líquido e certo “não amparado por habeas corpus ou habeas data”. O prazo é de cento e vinte dias, contados da ciência do ato. A prova deve ser pré-constituída, e a Súmula 625 do Supremo afirma que a controvérsia sobre matéria de direito não impede a concessão.",
       "macete": "Residual, prova pronta, 120 dias.",
       "erroComum": "Admitir dilação probatória.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "por meio de ação popular"
     },
     "comentario": {
-      "resolucao": "C. Qualquer cidadão propõe ação popular, isento de custas e sucumbência salvo má-fé.\n\nAlternativa por alternativa:\nA) Errada: Errada: pessoa jurídica não tem legitimidade para a ação popular.\nB) Errada: Errada: a ação também protege moralidade, meio ambiente e patrimônio cultural.\nC) Certa: Correta: reproduz o art. 5º, LXXIII, com a ressalva de má-fé.\nD) Errada: Errada: a isenção não vale quando há má-fé comprovada.\nE) Errada: Errada: essa legitimidade é do mandado de segurança coletivo.",
+      "resolucao": "C. Qualquer cidadão propõe ação popular, isento de custas e sucumbência salvo má-fé.\n\nAlternativa por alternativa:\nA) Errada: Pessoa jurídica não tem legitimidade para a ação popular.\nB) Errada: A ação também protege moralidade, meio ambiente e patrimônio cultural.\nC) Certa: Reproduz o art. 5º, LXXIII, com a ressalva de má-fé.\nD) Errada: A isenção não vale quando há má-fé comprovada.\nE) Errada: Essa legitimidade é do mandado de segurança coletivo.",
       "fundamento": "CF, art. 5º, LXXIII\n\nO inciso LXXIII dispõe: “qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência”. Cidadão é quem tem título de eleitor, razão pela qual empresas e associações não podem ajuizar. A ação alcança sociedades de economia mista, entidades de que o Estado participa.",
       "macete": "Cidadão, moralidade, isenção salvo má-fé.",
       "erroComum": "Dar legitimidade a pessoa jurídica.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "Acerca dos Direitos Sociais"
     },
     "comentario": {
-      "resolucao": "A. O art. 6º enumera educação, saúde, alimentação, trabalho, moradia, transporte e outros.\n\nAlternativa por alternativa:\nA) Certa: Correta: reproduz o rol do art. 6º.\nB) Errada: Errada: há direitos sociais de aplicação imediata, e não só programas.\nC) Errada: Errada: previdência e assistência integram o rol.\nD) Errada: Errada: os direitos sociais não se limitam aos empregados.\nE) Errada: Errada: a Constituição não permite restrição por ato administrativo.",
+      "resolucao": "A. O art. 6º enumera educação, saúde, alimentação, trabalho, moradia, transporte e outros.\n\nAlternativa por alternativa:\nA) Certa: Reproduz o rol do art. 6º.\nB) Errada: Há direitos sociais de aplicação imediata, e não só programas.\nC) Errada: Previdência e assistência integram o rol.\nD) Errada: Os direitos sociais não se limitam aos empregados.\nE) Errada: A Constituição não permite restrição por ato administrativo.",
       "fundamento": "CF, art. 6º\n\nO art. 6º declara: “São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição”. São direitos de segunda dimensão, que exigem atuação do Estado, mas produzem efeitos jurídicos e podem ser exigidos, em especial o mínimo existencial. O parágrafo único trata da renda básica familiar. A questão cobra memorização do rol, inclusive das inclusões feitas por emenda, como alimentação, moradia e transporte.",
       "macete": "Art. 6º: decore o rol.",
       "erroComum": "Tratar os direitos sociais como meras promessas.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "tema da naturalização"
     },
     "comentario": {
-      "resolucao": "D. É nato o filho de brasileiro nascido no exterior, registrado ou que venha residir e opte.\n\nAlternativa por alternativa:\nA) Errada: Errada: filhos de estrangeiros a serviço do seu país não são natos.\nB) Errada: Errada: a nacionalidade de quem reside há quinze anos depende de pedido.\nC) Errada: Errada: os portugueses dependem de reciprocidade e não se tornam natos.\nD) Certa: Correta: descreve o filho de brasileiro do art. 12, I, c.\nE) Errada: Errada: esses cargos, exceto outros, são privativos de brasileiros natos.",
+      "resolucao": "D. É nato o filho de brasileiro nascido no exterior, registrado ou que venha residir e opte.\n\nAlternativa por alternativa:\nA) Errada: Filhos de estrangeiros a serviço do seu país não são natos.\nB) Errada: A nacionalidade de quem reside há quinze anos depende de pedido.\nC) Errada: Os portugueses dependem de reciprocidade e não se tornam natos.\nD) Certa: Descreve o filho de brasileiro do art. 12, I, c.\nE) Errada: Esses cargos são privativos de brasileiros natos.",
       "fundamento": "CF, art. 12, I, c, e § 3º\n\nO art. 12, I, c, considera natos os nascidos no estrangeiro de pai ou mãe brasileiros que sejam registrados em repartição competente ou venham a residir no Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira. O § 3º reserva a natos cargos como o de ministro do Supremo, de ministro da Defesa e de presidente da Câmara. Observe ainda que a opção pela nacionalidade é personalíssima e só pode ser exercida depois da maioridade.",
       "macete": "Fora do país: registro, ou residência mais opção.",
       "erroComum": "Achar que a nacionalidade dos quinze anos é automática.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "direitos políticos, ao alistamento eleitoral"
     },
     "comentario": {
-      "resolucao": "E. As condições de elegibilidade incluem nacionalidade, direitos políticos, alistamento, domicílio, filiação e idade.\n\nAlternativa por alternativa:\nA) Errada: Errada: o voto é facultativo aos jovens de dezesseis e dezessete anos.\nB) Errada: Errada: estrangeiros não podem alistar-se como eleitores.\nC) Errada: Errada: a filiação partidária é condição de elegibilidade.\nD) Errada: Errada: para Governador, a idade mínima é de trinta anos.\nE) Certa: Correta: reproduz o rol do art. 14, § 3º.",
+      "resolucao": "E. As condições de elegibilidade incluem nacionalidade, direitos políticos, alistamento, domicílio, filiação e idade.\n\nAlternativa por alternativa:\nA) Errada: O voto é facultativo aos jovens de dezesseis e dezessete anos.\nB) Errada: Estrangeiros não podem alistar-se como eleitores.\nC) Errada: A filiação partidária é condição de elegibilidade.\nD) Errada: Para Governador, a idade mínima é de trinta anos.\nE) Certa: Reproduz o rol do art. 14, § 3º.",
       "fundamento": "CF, art. 14, § 3º\n\nO art. 14, § 3º, fixa como condições: nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento eleitoral, domicílio eleitoral na circunscrição, filiação partidária e idade mínima. São trinta e cinco anos para Presidente, Vice e Senador, trinta para Governador, vinte e um para deputado e prefeito e dezoito para vereador.",
       "macete": "Idades: 35, 30, 21 e 18.",
       "erroComum": "Igualar a idade do Governador à do Senador.",
@@ -267,7 +267,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "Determinado candidato foi eleito Deputado Federal"
     },
     "comentario": {
-      "resolucao": "A. O eleito mantém o mandato e pode migrar para partido habilitado, sem contar para o fundo e o tempo de mídia.\n\nAlternativa por alternativa:\nA) Certa: Correta: é o que prevê o art. 17, § 5º.\nB) Errada: Errada: o eleito não perde o mandato nesse caso.\nC) Errada: Errada: só pode migrar para partido que tenha atingido os requisitos.\nD) Errada: Errada: a nova filiação não conta para distribuir recursos e tempo.",
+      "resolucao": "A. O eleito mantém o mandato e pode migrar para partido habilitado, sem contar para o fundo e o tempo de mídia.\n\nAlternativa por alternativa:\nA) Certa: É o que prevê o art. 17, § 5º.\nB) Errada: O eleito não perde o mandato nesse caso.\nC) Errada: Só pode migrar para partido que tenha atingido os requisitos.\nD) Errada: A nova filiação não conta para distribuir recursos e tempo.",
       "fundamento": "CF, art. 17, § 5º\n\nO § 5º do art. 17 garante: “Ao eleito por partido que não preencher os requisitos previstos no § 3º deste artigo é assegurado o mandato e facultada a filiação, sem perda do mandato, a outro partido que os tenha atingido, não sendo essa filiação considerada para fins de distribuição dos recursos do fundo partidário e de acesso gratuito ao tempo de rádio e de televisão”. A regra protege o mandato do eleito por partido que não superou a cláusula de desempenho e evita que a migração inflacione os recursos da legenda de destino.",
       "macete": "Mandato fica; recursos não acompanham.",
       "erroComum": "Contar o migrante para o fundo do novo partido.",
@@ -306,7 +306,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "titularidade das terras devolutas"
     },
     "comentario": {
-      "resolucao": "B. União fica com as devolutas indispensáveis; os Estados, com as demais.\n\nAlternativa por alternativa:\nA) Errada: Errada: os Estados têm terras devolutas.\nB) Certa: Correta: combina o art. 26, IV, e o art. 20, II.\nC) Errada: Errada: inverte a titularidade das terras estratégicas.\nD) Errada: Errada: a indispensabilidade deve ser definida em lei.\nE) Errada: Errada: as vias de comunicação também justificam domínio da União.",
+      "resolucao": "B. União fica com as devolutas indispensáveis; os Estados, com as demais.\n\nAlternativa por alternativa:\nA) Errada: Os Estados têm terras devolutas.\nB) Certa: Combina o art. 26, IV, e o art. 20, II.\nC) Errada: Inverte a titularidade das terras estratégicas.\nD) Errada: A indispensabilidade deve ser definida em lei.\nE) Errada: As vias de comunicação também justificam domínio da União.",
       "fundamento": "CF, arts. 20, II, e 26, IV\n\nSão da União “as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental, definidas em lei”. Aos Estados pertencem “as terras devolutas não compreendidas entre as da União” (art. 26, IV). Assim, a titularidade estadual é residual, e a federal depende da finalidade estratégica ou ambiental definida em lei.",
       "macete": "Estratégicas para a União; resto, Estados.",
       "erroComum": "Dar todas as devolutas à União.",
@@ -345,7 +345,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "enumera no art. 20 os bens da União"
     },
     "comentario": {
-      "resolucao": "A. São da União os bens atuais e os que lhe vierem a ser atribuídos.\n\nAlternativa por alternativa:\nA) Certa: Correta: reproduz literalmente o art. 20, I.\nB) Errada: Errada: o inciso I abre espaço para novos bens.\nC) Errada: Errada: não se exige lei complementar para a atribuição.\nD) Errada: Errada: o art. 20, I, trata da União, e não dos Estados.\nE) Errada: Errada: a Constituição permite atribuir novos bens.",
+      "resolucao": "A. São da União os bens atuais e os que lhe vierem a ser atribuídos.\n\nAlternativa por alternativa:\nA) Certa: Reproduz literalmente o art. 20, I.\nB) Errada: O inciso I abre espaço para novos bens.\nC) Errada: Não se exige lei complementar para a atribuição.\nD) Errada: O art. 20, I, trata da União, e não dos Estados.\nE) Errada: A Constituição permite atribuir novos bens.",
       "fundamento": "CF, art. 20, I\n\nO art. 20, I, inclui entre os bens da União “os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos”. A cláusula permite que o patrimônio federal cresça, por aquisição, desapropriação ou lei, sem necessidade de emenda para cada novo bem. O rol do art. 20 não é fechado, e os incisos seguintes tratam de categorias específicas como mar territorial e terrenos de marinha.",
       "macete": "Atuais e futuros.",
       "erroComum": "Entender o rol como congelado.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "praias marítimas e as ilhas fluviais"
     },
     "comentario": {
-      "resolucao": "D. Praias marítimas e ilhas limítrofes com outros países são da União.\n\nAlternativa por alternativa:\nA) Errada: Errada: as praias são da União, e não dos Municípios.\nB) Errada: Errada: praias são bens públicos, sem apropriação privada.\nC) Errada: Errada: ilhas fluviais fora de fronteira não são todas da União.\nD) Certa: Correta: é o que dispõe o art. 20, IV.\nE) Errada: Errada: as ilhas limítrofes são da União, e não dos Estados.",
+      "resolucao": "D. Praias marítimas e ilhas limítrofes com outros países são da União.\n\nAlternativa por alternativa:\nA) Errada: As praias são da União, e não dos Municípios.\nB) Errada: Praias são bens públicos, sem apropriação privada.\nC) Errada: Ilhas fluviais fora de fronteira não são todas da União.\nD) Certa: É o que dispõe o art. 20, IV.\nE) Errada: As ilhas limítrofes são da União, e não dos Estados.",
       "fundamento": "CF, art. 20, IV\n\nO art. 20, IV, dá à União as ilhas fluviais e lacustres nas zonas limítrofes com outros países, as praias marítimas e as ilhas oceânicas e costeiras, com as ressalvas ali previstas. As demais ilhas fluviais e lacustres pertencem, em regra, aos Estados (art. 26, III). As praias são bens de uso comum do povo, sem apropriação por vizinhos.",
       "macete": "Fronteira e praia: União.",
       "erroComum": "Estender a União a toda ilha de rio.",
@@ -423,7 +423,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "atravessa também o território de outro Estado"
     },
     "comentario": {
-      "resolucao": "C. Rio que banha mais de um Estado é federal, com terrenos marginais e praias fluviais.\n\nAlternativa por alternativa:\nA) Errada: Errada: rio de um só Estado fora de terras da União é estadual.\nB) Errada: Errada: os terrenos marginais também são da União.\nC) Certa: Correta: o art. 20, III, abrange o rio e suas margens.\nD) Errada: Errada: lago em domínio estadual que não banhe outro Estado é estadual.\nE) Errada: Errada: limite entre Municípios não torna o rio federal.",
+      "resolucao": "C. Rio que banha mais de um Estado é federal, com terrenos marginais e praias fluviais.\n\nAlternativa por alternativa:\nA) Errada: Rio de um só Estado fora de terras da União é estadual.\nB) Errada: Os terrenos marginais também são da União.\nC) Certa: O art. 20, III, abrange o rio e suas margens.\nD) Errada: Lago em domínio estadual que não banhe outro Estado é estadual.\nE) Errada: Limite entre Municípios não torna o rio federal.",
       "fundamento": "CF, art. 20, III\n\nO art. 20, III, atribui à União “os lagos, rios e quaisquer correntes de água em terrenos de seu domínio, ou que banhem mais de um Estado, sirvam de limites com outros países, ou se estendam a território estrangeiro ou dele provenham, bem como os terrenos marginais e as praias fluviais”. Basta o rio banhar dois Estados, ainda que não saia do país. Os rios inteiramente dentro de um Estado, em terrenos que não sejam da União, ficam com o próprio Estado (art. 26, I).",
       "macete": "Dois Estados: federal.",
       "erroComum": "Exigir que o rio saia do país.",
@@ -462,7 +462,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "plataforma continental e recursos"
     },
     "comentario": {
-      "resolucao": "A. Os recursos da plataforma continental e da zona econômica exclusiva são da União.\n\nAlternativa por alternativa:\nA) Certa: Correta: é o que prevê o art. 20, V.\nB) Errada: Errada: o Estado costeiro pode receber participação, mas não a propriedade.\nC) Errada: Errada: os recursos dessas duas áreas também são da União.\nD) Errada: Errada: a propriedade não acompanha terreno confrontante.\nE) Errada: Errada: integram o patrimônio nacional, por força constitucional.",
+      "resolucao": "A. Os recursos da plataforma continental e da zona econômica exclusiva são da União.\n\nAlternativa por alternativa:\nA) Certa: É o que prevê o art. 20, V.\nB) Errada: O Estado costeiro pode receber participação, mas não a propriedade.\nC) Errada: Os recursos dessas duas áreas também são da União.\nD) Errada: A propriedade não acompanha terreno confrontante.\nE) Errada: Integram o patrimônio nacional, por força constitucional.",
       "fundamento": "CF, art. 20, V e § 1º\n\nO art. 20, V, inclui entre os bens da União “os recursos naturais da plataforma continental e da zona econômica exclusiva”. O § 1º assegura aos Estados, ao Distrito Federal e aos Municípios participação no resultado da exploração ou compensação financeira, o que não transfere a titularidade. Explorar sem autorização bem da União pode configurar crime e gera dever de reparar.",
       "macete": "Recursos do mar: União; Estados têm compensação.",
       "erroComum": "Confundir royalties com propriedade.",

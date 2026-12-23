@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "forma verbal em destaque está corretamente flexionada"
     },
     "comentario": {
-      "resolucao": "D. Requereram é a flexão correta de requerer no pretérito perfeito.\n\nAlternativa por alternativa:\nA) Errada: Errada: supor segue pôr, e a forma é supuseram.\nB) Errada: Errada: deter segue ter, e a forma é detiveram.\nC) Errada: Errada: intervir segue vir, e a forma é intervieram.\nD) Certa: Correta: requerer, nesse tempo, conjuga-se de forma regular.\nE) Errada: Errada: satisfazer segue fazer, e a forma é satisfizeram.",
+      "resolucao": "D. Requereram é a flexão correta de requerer no pretérito perfeito.\n\nAlternativa por alternativa:\nA) Errada: Supor segue pôr, e a forma é supuseram.\nB) Errada: Deter segue ter, e a forma é detiveram.\nC) Errada: Intervir segue vir, e a forma é intervieram.\nD) Certa: Requerer, nesse tempo, conjuga-se de forma regular.\nE) Errada: Satisfazer segue fazer, e a forma é satisfizeram.",
       "fundamento": "Conjugação dos derivados\n\nVerbos derivados conjugam-se como o primitivo: supor como pôr (supuseram), deter como ter (detiveram), intervir como vir (intervieram), satisfazer como fazer (satisfizeram). Requerer parece derivado de querer, mas não segue o modelo no pretérito perfeito: requeri, requereu, requereram, todos regulares. A exceção aparece no presente, em que se diz requeiro. Identifique sempre o verbo de origem antes de flexionar e confira se há exceção. Para checar, conjugue o primitivo e acrescente o prefixo: se soar estranho, lembre a exceção antes de marcar.",
       "macete": "Derivado segue o primitivo; requerer foge no perfeito.",
       "erroComum": "Escrever requiseram por analogia com querer.",
@@ -75,7 +75,7 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "formas de gerúndio"
     },
     "comentario": {
-      "resolucao": "D. Permanecendo os portões fechados, os visitantes aguardaram na calçada é claro e correto.\n\nAlternativa por alternativa:\nA) Errada: Errada: o gerúndio parece atribuir ao processo o ato de encontrar.\nB) Errada: Errada: divulgar meses depois não é ação simultânea ou imediata.\nC) Errada: Errada: não se sabe quem conferia os valores.\nD) Certa: Correta: o gerúndio tem sujeito próprio e ação simultânea à principal.\nE) Errada: Errada: os moradores parecem desabar, quando foi o edifício.",
+      "resolucao": "D. Permanecendo os portões fechados, os visitantes aguardaram na calçada é claro e correto.\n\nAlternativa por alternativa:\nA) Errada: O gerúndio parece atribuir ao processo o ato de encontrar.\nB) Errada: Divulgar meses depois não é ação simultânea ou imediata.\nC) Errada: Não se sabe quem conferia os valores.\nD) Certa: O gerúndio tem sujeito próprio e ação simultânea à principal.\nE) Errada: Os moradores parecem desabar, quando foi o edifício.",
       "fundamento": "Emprego do gerúndio\n\nO gerúndio indica ação simultânea ou imediatamente anterior à principal e precisa ter agente identificável. Quando tem sujeito próprio, como os portões, a leitura fica clara: enquanto permaneciam fechados, os visitantes aguardavam. Nas demais, há sujeito equivocado, distância temporal grande ou dúvida sobre quem praticou a ação. Se a ação vem muito depois, o correto é usar e depois divulgou. Uma boa prova é perguntar quem faz a ação do gerúndio: se houver mais de uma resposta, há ambiguidade.",
       "macete": "Gerúndio: agente claro e tempo compatível.",
       "erroComum": "Usar gerúndio para ação posterior.",
@@ -115,7 +115,7 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "preserva a correta articulação entre tempos e modos"
     },
     "comentario": {
-      "resolucao": "C. Tivesse sido, restringiu e envolveu formam uma correlação coerente no passado.\n\nAlternativa por alternativa:\nA) Errada: Errada: passado, futuro e condicional se misturam sem coerência.\nB) Errada: Errada: fosse com restringirá e envolverá quebra a correlação.\nC) Certa: Correta: concessiva no subjuntivo passado com principal no pretérito.\nD) Errada: Errada: restringiria não combina com envolve.\nE) Errada: Errada: fosse não combina com restringe no presente.",
+      "resolucao": "C. Tivesse sido, restringiu e envolveu formam uma correlação coerente no passado.\n\nAlternativa por alternativa:\nA) Errada: Passado, futuro e condicional se misturam sem coerência.\nB) Errada: Fosse com restringirá e envolverá quebra a correlação.\nC) Certa: Concessiva no subjuntivo passado com principal no pretérito.\nD) Errada: Restringiria não combina com envolve.\nE) Errada: Fosse não combina com restringe no presente.",
       "fundamento": "Tempos do subjuntivo\n\nEmbora exige o subjuntivo, e o tempo dele deve harmonizar-se com o da oração principal. Embora tivesse sido relaciona um fato passado com restringiu e envolveu, também no passado, e o imperfeito alimentavam descreve a situação em curso naquela época. O original está no presente, mas a questão pede apenas coerência entre os tempos, e só essa versão a apresenta. As demais combinam subjuntivo passado com presente ou futuro sem lógica. Vale reler a frase em voz alta: tempos desencontrados tornam a concessão artificial e denunciam a alternativa errada.",
       "macete": "Embora + subjuntivo no mesmo eixo temporal.",
       "erroComum": "Misturar condicional e presente.",
@@ -156,7 +156,7 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "frase em que ele está bem empregado"
     },
     "comentario": {
-      "resolucao": "B. Examinou a assinatura, confrontando seus traços, indica ações simultâneas do mesmo agente.\n\nAlternativa por alternativa:\nA) Errada: Errada: o parecer chega muito depois da submissão.\nB) Certa: Correta: confrontar faz parte do exame, no mesmo momento.\nC) Errada: Errada: a posse não ocorre ao mesmo tempo que o concurso.\nD) Errada: Errada: o envio à editora é posterior à redação.\nE) Errada: Errada: retirar o lacre contradiz lacrar no mesmo ato.",
+      "resolucao": "B. Examinou a assinatura, confrontando seus traços, indica ações simultâneas do mesmo agente.\n\nAlternativa por alternativa:\nA) Errada: O parecer chega muito depois da submissão.\nB) Certa: Confrontar faz parte do exame, no mesmo momento.\nC) Errada: A posse não ocorre ao mesmo tempo que o concurso.\nD) Errada: O envio à editora é posterior à redação.\nE) Errada: Retirar o lacre contradiz lacrar no mesmo ato.",
       "fundamento": "Emprego do gerúndio\n\nO gerúndio bem usado exprime modo, meio ou simultaneidade em relação ao verbo principal. Quem examina a assinatura o faz confrontando os traços, portanto as ações coincidem e o agente é o mesmo. Nas outras, o gerúndio anuncia um fato posterior, às vezes distante ou oposto ao principal, o chamado gerúndio de posterioridade, que a norma condena. Reescreva com e depois quando houver sucessão no tempo. Outra pista é substituir o gerúndio por enquanto ou ao: se a frase continuar verdadeira, o uso é adequado.",
       "macete": "Simultâneo ou meio: pode; posterior: não.",
       "erroComum": "Encadear fatos sucessivos com gerúndio.",
@@ -196,7 +196,7 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "Se as novas tecnologias"
     },
     "comentario": {
-      "resolucao": "B. Desempenhassem pede seria: hipótese no presente ou futuro.\n\nAlternativa por alternativa:\nA) Errada: Errada: mudar para o presente não exige pretérito imperfeito na outra oração.\nB) Certa: Correta: subjuntivo imperfeito e futuro do pretérito formam a hipótese.\nC) Errada: Errada: impõe afirma um fato, sem depender da condição.\nD) Errada: Errada: fosse poupada quebraria a correlação da oração principal.\nE) Errada: Errada: impõe é transitivo direto, com o complemento sobre os limites como adjunto.",
+      "resolucao": "B. Desempenhassem pede seria: hipótese no presente ou futuro.\n\nAlternativa por alternativa:\nA) Errada: Mudar para o presente não exige pretérito imperfeito na outra oração.\nB) Certa: Subjuntivo imperfeito e futuro do pretérito formam a hipótese.\nC) Errada: Impõe afirma um fato, sem depender da condição.\nD) Errada: Fosse poupada quebraria a correlação da oração principal.\nE) Errada: Impõe é transitivo direto, com o complemento sobre os limites e sobre os limites completa o nome reflexão.",
       "fundamento": "Período hipotético\n\nNa hipótese pouco provável ou contrária aos fatos, a condicional vem no pretérito imperfeito do subjuntivo e a principal no futuro do pretérito: se desempenhassem, seria. Trata-se de um cenário imaginado no presente. Já o verbo impõe, depois de contudo, está no presente para constatar um fato real, fora da hipótese. Seu objeto direto é uma reflexão, e sobre os limites é complemento do nome, não objeto indireto do verbo. Quando a hipótese é real ou provável, usa-se se desempenharem, será, com futuro do subjuntivo e do presente.",
       "macete": "Se + -sse, -ria.",
       "erroComum": "Ler o presente impõe como parte da condição.",
@@ -236,7 +236,7 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "emprego das formas verbais no texto"
     },
     "comentario": {
-      "resolucao": "B. Desenham e opera estão no presente para ações atuais e de validade permanente.\n\nAlternativa por alternativa:\nA) Errada: Errada: transformou-se é pretérito perfeito, e não imperfeito.\nB) Certa: Correta: o presente exprime fatos atuais e tomados como permanentes.\nC) Errada: Errada: com se tornasse, o verbo seguinte iria ao futuro do pretérito.\nD) Errada: Errada: manter está no infinitivo, e não no futuro do subjuntivo.\nE) Errada: Errada: residir é verbo regular. Por isso, não serve.",
+      "resolucao": "B. Desenham e opera estão no presente para ações atuais e de validade permanente.\n\nAlternativa por alternativa:\nA) Errada: Transformou-se é pretérito perfeito, e não imperfeito.\nB) Certa: O presente exprime fatos atuais e tomados como permanentes.\nC) Errada: Com se tornasse, o verbo seguinte iria ao futuro do pretérito.\nD) Errada: Manter está no infinitivo, e não no futuro do subjuntivo.\nE) Errada: Residir é verbo regular. Por isso, não serve.",
       "fundamento": "Tempos verbais\n\nO presente do indicativo descreve o que acontece agora ou o que é apresentado como verdade geral, como na descrição de como as empresas desenham seus algoritmos. O perfeito, em transformou-se, indica fato concluído. A correlação do imperfeito do subjuntivo leva ao futuro do pretérito, e não ao futuro do presente. Depois de preposição, para nos manter, o verbo fica no infinitivo. Reside conjuga-se sem mudança no radical. A distinção entre tempos ajuda também nas questões de reescrita, que costumam trocar um pelo outro.",
       "macete": "Presente: atualidade e verdade geral.",
       "erroComum": "Confundir perfeito com imperfeito.",
@@ -277,7 +277,7 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "Considerando os mecanismos de flexão"
     },
     "comentario": {
-      "resolucao": "B. Trocar se por caso exige seja no lugar de for.\n\nAlternativa por alternativa:\nA) Errada: Errada: estampara é mais-que-perfeito e muda o tempo.\nB) Certa: Correta: caso pede presente do subjuntivo: caso seja considerado.\nC) Errada: Errada: pode indica possibilidade presente, e podia mudaria o tempo.\nD) Errada: Errada: se fosse considerado pede poderia, e não pudera.\nE) Errada: Errada: for é futuro do subjuntivo, e não imperativo.",
+      "resolucao": "B. Trocar se por caso exige seja no lugar de for.\n\nAlternativa por alternativa:\nA) Errada: Estampara é mais-que-perfeito e muda o tempo.\nB) Certa: Caso pede presente do subjuntivo: caso seja considerado.\nC) Errada: Pode indica possibilidade presente, e podia mudaria o tempo.\nD) Errada: Se fosse considerado pede poderia, e não pudera.\nE) Errada: For é futuro do subjuntivo, e não imperativo.",
       "fundamento": "Conjunções condicionais\n\nSe admite o futuro do subjuntivo, se for considerado, mas caso só se combina com o presente do subjuntivo ou com o imperfeito: caso seja ou caso fosse. Assim, a troca mantém a condição e a correção. O mais-que-perfeito refere fato anterior a outro passado. A hipótese com fosse pede futuro do pretérito, poderia. E a condicional nada ordena: for não é imperativo. O mesmo vale para contanto que e desde que, que também pedem o presente do subjuntivo para indicar condição futura.",
       "macete": "Caso seja; se for.",
       "erroComum": "Escrever caso for.",
@@ -318,7 +318,7 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "A respeito das formas verbais empregadas no texto"
     },
     "comentario": {
-      "resolucao": "B. Constroem e atraem usam o presente histórico para fatos passados.\n\nAlternativa por alternativa:\nA) Errada: Errada: o passado construído mostra que não se trata de verdade atemporal.\nB) Certa: Correta: os fatos de 1957 e 1985 são narrados no presente.\nC) Errada: Errada: disporá mudaria o tempo da narrativa para o futuro.\nD) Errada: Errada: sofreu é pretérito perfeito, e não imperfeito.\nE) Errada: Errada: possa é presente do subjuntivo, e exprime concessão, não certeza.",
+      "resolucao": "B. Constroem e atraem usam o presente histórico para fatos passados.\n\nAlternativa por alternativa:\nA) Errada: O passado construído mostra que não se trata de verdade atemporal.\nB) Certa: Os fatos de 1957 e 1985 são narrados no presente.\nC) Errada: Disporá mudaria o tempo da narrativa para o futuro.\nD) Errada: Sofreu é pretérito perfeito, e não imperfeito.\nE) Errada: Possa é presente do subjuntivo, e exprime concessão, não certeza.",
       "fundamento": "Valor temporal do presente\n\nO presente histórico traz o passado para mais perto do leitor, como em nesse período se constroem as ferrovias, seguidas das datas de 1957 e 1985, e se atraem empresas. Deriva, em outro ponto, descreve uma situação atual. Dispunha, imperfeito, marca uma condição do passado; disporá o transportaria para o futuro. Sofreu é perfeito, ação concluída. Depois de embora, o subjuntivo possa é obrigatório. Em texto histórico, a mistura de presente e passado é frequente e precisa de atenção às datas citadas.",
       "macete": "Presente para narrar o passado: histórico.",
       "erroComum": "Ler todo presente como atualidade.",
@@ -359,8 +359,8 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "estão corretas tanto a análise do tempo verbal"
     },
     "comentario": {
-      "resolucao": "C. Encurtara e impedira são mais-que-perfeitos anteriores à confirmação e admitem havia encurtado.\n\nAlternativa por alternativa:\nA) Errada: Errada: consumiria é futuro do pretérito, e não do presente.\nB) Errada: Errada: estivera é mais-que-perfeito, e não imperfeito habitual.\nC) Certa: Correta: a análise do tempo e da relação temporal está certa.\nD) Errada: Errada: podia indica capacidade limitada, sem autorização.\nE) Errada: Errada: esfriaria depende da condição expressa por se.",
-      "fundamento": "Tempos do passado\n\nO pretérito mais-que-perfeito indica fato anterior a outro também passado. Confirmou-se é posterior: a máquina já havia encurtado distâncias e o trabalho humano já havia impedido o atalho quando veio a confirmação. A forma composta equivale à simples. O futuro do pretérito consumiria e esfriaria trabalha com hipótese, e o imperfeito podia descreve possibilidade em curso, sem autorização. O imperfeito, por sua vez, descreveria uma ação em andamento, o que não é o caso das formas terminadas em ara e era.",
+      "resolucao": "C. Encurtara e impedira são mais-que-perfeitos anteriores à confirmação e admitem havia encurtado.\n\nAlternativa por alternativa:\nA) Errada: Consumiria é futuro do pretérito, e não do presente.\nB) Errada: Estivera é mais-que-perfeito, e não imperfeito habitual.\nC) Certa: A análise do tempo e da relação temporal está certa.\nD) Errada: Podia indica capacidade limitada, sem autorização.\nE) Errada: Esfriaria depende da condição expressa por se.",
+      "fundamento": "Tempos do passado\n\nO pretérito mais-que-perfeito indica fato anterior a outro também passado. Confirmou-se é posterior: a máquina já havia encurtado distâncias e o trabalho humano já havia impedido o atalho quando veio a confirmação. A forma composta equivale à simples. O futuro do pretérito consumiria e esfriaria trabalha com hipótese, e o imperfeito podia descreve possibilidade em curso, sem autorização. O imperfeito, por sua vez, descreveria uma ação em andamento, o que não é o caso das formas terminadas em ara e ira.",
       "macete": "-ara, -era: passado do passado.",
       "erroComum": "Tomar esfriaria como certeza.",
       "comoBancaPensa": "As opções acertam o nome e erram a relação."
@@ -400,7 +400,7 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "trecho apresenta voz passiva"
     },
     "comentario": {
-      "resolucao": "D. Deveriam ter sido construídas é locução na voz passiva.\n\nAlternativa por alternativa:\nA) Errada: Errada: esteve é verbo de ligação em voz ativa.\nB) Errada: Errada: acompanhou é voz ativa, com objeto direto.\nC) Errada: Errada: não é é verbo de ligação, sem passiva.\nD) Certa: Correta: ter sido construídas traz o auxiliar ser com particípio.\nE) Errada: Errada: os verbos estão em voz ativa.",
+      "resolucao": "D. Deveriam ter sido construídas é locução na voz passiva.\n\nAlternativa por alternativa:\nA) Errada: Esteve é verbo de ligação em voz ativa.\nB) Errada: Acompanhou é voz ativa, com objeto direto.\nC) Errada: Não é é verbo de ligação, sem passiva.\nD) Certa: Ter sido construídas traz o auxiliar ser com particípio.\nE) Errada: Os verbos estão em voz ativa.",
       "fundamento": "Voz passiva analítica\n\nA passiva analítica se forma com o verbo ser e o particípio do verbo principal, que concorda com o sujeito paciente: as linhas deveriam ter sido construídas. Nas outras opções há verbos de ligação ou verbos com sujeito que pratica a ação. Para testar, veja se o sujeito sofre a ação e se o verbo pode ser invertido em uma frase ativa: construir linhas de alta tensão. O auxiliar pode aparecer conjugado em qualquer tempo ou dentro de locução, e o particípio sempre concorda com o sujeito.",
       "macete": "Ser + particípio = passiva.",
       "erroComum": "Achar passiva em verbo de ligação.",
@@ -441,7 +441,7 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "trecho de texto em voz passiva"
     },
     "comentario": {
-      "resolucao": "B. Ignora-se que a violência possui raízes é voz passiva sintética.\n\nAlternativa por alternativa:\nA) Errada: Errada: restringe-se é pronominal, sem sentido passivo.\nB) Certa: Correta: ignora-se que equivale a é ignorado que.\nC) Errada: Errada: corrói é voz ativa, com objeto direto.\nD) Errada: Errada: deve haver é impessoal, sem passiva.\nE) Errada: Errada: constituir o seu cerne é voz ativa.",
+      "resolucao": "B. Ignora-se que a violência possui raízes é voz passiva sintética.\n\nAlternativa por alternativa:\nA) Errada: Restringe-se é pronominal, sem sentido passivo.\nB) Certa: Ignora-se que equivale a é ignorado que.\nC) Errada: Corrói é voz ativa, com objeto direto.\nD) Errada: Deve haver é impessoal, sem passiva.\nE) Errada: Constituir o seu cerne é voz ativa.",
       "fundamento": "Voz passiva com se\n\nNa passiva sintética, o verbo transitivo direto vem com o pronome se e tem sujeito paciente: reduz-se o debate equivale a o debate é reduzido, e ignora-se que equivale a é ignorado que. Restringir-se a algo é uso pronominal, em que o se integra o verbo. Haver impessoal não tem sujeito, e corrói tem sujeito agente. A conversão para a forma analítica confirma a resposta. Em caso de dúvida, procure o objeto direto da forma ativa: é ele que vira sujeito na passiva.",
       "macete": "Se + transitivo direto = passiva.",
       "erroComum": "Ver passiva em verbo pronominal.",

@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "no que se refere à ortografia oficial"
     },
     "comentario": {
-      "resolucao": "C. Só IV está certo: catorze e quatorze são formas válidas. I, II e III contrariam as regras.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item I é falso, pois as três palavras seguem a mesma regra.\nB) Errada: Errada: o item III é falso, porque o trema foi abolido.\nC) Certa: Correta: somente o item IV está de acordo com a norma.\nD) Errada: Errada: o item II é falso, já que o acento de crase é obrigatório.\nE) Errada: Errada: a combinação traz três itens falsos.",
+      "resolucao": "C. Só IV está certo: catorze e quatorze são formas válidas. I, II e III contrariam as regras.\n\nAlternativa por alternativa:\nA) Errada: O item I é falso, pois as três palavras seguem a mesma regra.\nB) Errada: O item III é falso, porque o trema foi abolido.\nC) Certa: Somente o item IV está de acordo com a norma.\nD) Errada: O item II é falso, já que o acento de crase é obrigatório.\nE) Errada: A combinação traz três itens falsos.",
       "fundamento": "Acordo de 1990 e regras de acento\n\nAgência, indústria e subterrânea são paroxítonas terminadas em ditongo crescente, por isso a regra é a mesma. Em devolvidos à natureza, o verbo pede a preposição a, e o substantivo feminino pede o artigo, de modo que a crase é obrigatória. O trema deixou de existir nas palavras portuguesas. Para o número catorze, os dicionários registram as duas grafias. Para julgar itens assim, resolva cada um isoladamente, sem olhar as alternativas, e só depois procure a combinação. Isso evita que a eliminação por um item duvidoso contamine a análise dos demais.",
       "macete": "Trema: só em nomes estrangeiros.",
       "erroComum": "Achar que crase diante de natureza é opcional.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "grafada corretamente, de acordo com a vigente ortografia"
     },
     "comentario": {
-      "resolucao": "D. Autoavaliação escreve-se junto, pois o prefixo termina em vogal diferente da que inicia a palavra.\n\nAlternativa por alternativa:\nA) Errada: Errada: a forma é anti-inflamatório, com hífen entre vogais iguais.\nB) Errada: Errada: semicircular se escreve junto, sem hífen.\nC) Errada: Errada: vaivém não tem hífen nem conectivo separado.\nD) Certa: Correta: auto mais avaliação unem-se sem hífen.\nE) Errada: Errada: pan-americano leva hífen antes de vogal.",
+      "resolucao": "D. Autoavaliação escreve-se junto, pois o prefixo termina em vogal diferente da que inicia a palavra.\n\nAlternativa por alternativa:\nA) Errada: A forma é anti-inflamatório, com hífen entre vogais iguais.\nB) Errada: Semicircular se escreve junto, sem hífen.\nC) Errada: Vaivém não tem hífen nem conectivo separado.\nD) Certa: Auto mais avaliação unem-se sem hífen.\nE) Errada: Pan-americano leva hífen antes de vogal.",
       "fundamento": "Regras do hífen\n\nPelo Acordo Ortográfico, o prefixo une-se sem hífen quando termina em vogal diferente da inicial do segundo elemento, como autoavaliação e extraescolar. Há hífen quando as vogais são iguais, como anti-inflamatório, e com pan diante de vogal, como pan-americano. Antes de consoante diferente de r e s, semi se une direto, como semicircular. Antes de marcar, separe prefixo e palavra base e compare a última letra do primeiro com a primeira do segundo. Esse teste resolve a maioria dos casos cobrados em prova, inclusive os de prefixos como anti, auto, semi e pan.",
       "macete": "Vogais diferentes: junto; iguais: hífen.",
       "erroComum": "Aplicar hífen a todo prefixo antes de vogal.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "construído sobre uma série de dicotomias conceituais"
     },
     "comentario": {
-      "resolucao": "A. Mudança e reiteração opõem-se: o que se transforma e o que se repete.\n\nAlternativa por alternativa:\nA) Certa: Correta: os termos expressam ideias contrárias na caracterização da história.\nB) Errada: Errada: as expressões se complementam ao falar do tempo.\nC) Errada: Errada: contingência e acidente são aproximações, não opostos.\nD) Errada: Errada: a concentração explica a desigualdade, sem lhe ser oposta.\nE) Errada: Errada: disciplina e ciência aparecem como rótulos próximos.",
+      "resolucao": "A. Mudança e reiteração opõem-se: o que se transforma e o que se repete.\n\nAlternativa por alternativa:\nA) Certa: Os termos expressam ideias contrárias na caracterização da história.\nB) Errada: As expressões se complementam ao falar do tempo.\nC) Errada: Contingência e acidente são aproximações, não opostos.\nD) Errada: A concentração explica a desigualdade, sem lhe ser oposta.\nE) Errada: Disciplina e ciência aparecem como rótulos próximos.",
       "fundamento": "Pares opostos no texto\n\nA autora contrapõe lembrar e esquecer, mudança e reiteração, alterações e permanências. Uma dicotomia exige polos que se excluem em sentido, ainda que convivam na realidade. Pares de sinônimos ou de causa e efeito não servem. No texto, mudança no tempo aparece como definição frequente, e a reiteração como a capacidade pouco notada de repetir problemas. Uma boa estratégia é testar se um termo pode ser definido como a negação ou o inverso do outro. Se a resposta for não, a dupla provavelmente é de sinônimos, de causa e efeito ou de palavras apenas do mesmo campo.",
       "macete": "Dicotomia: contrários que convivem.",
       "erroComum": "Escolher dois termos ligados sem oposição.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "refere-se, no texto 1A9BBB, ao conjunto"
     },
     "comentario": {
-      "resolucao": "A. Toponímia é o conjunto de nomes próprios de lugares; o texto diz que a língua geral deixou marcas neles.\n\nAlternativa por alternativa:\nA) Certa: Correta: topônimos são nomes de cidades, rios e demais lugares.\nB) Errada: Errada: gírias e jargões são variedades de grupos, sem relação.\nC) Errada: Errada: textos históricos não recebem esse nome.\nD) Errada: Errada: acidentes geográficos são as coisas, e não os nomes delas.\nE) Errada: Errada: expressões gerais não se referem a lugares.",
+      "resolucao": "A. Toponímia é o conjunto de nomes próprios de lugares; o texto diz que a língua geral deixou marcas neles.\n\nAlternativa por alternativa:\nA) Certa: Topônimos são nomes de cidades, rios e demais lugares.\nB) Errada: Gírias e jargões são variedades de grupos, sem relação.\nC) Errada: Textos históricos não recebem esse nome.\nD) Errada: Acidentes geográficos são as coisas, e não os nomes delas.\nE) Errada: Expressões gerais não se referem a lugares.",
       "fundamento": "Topônimos\n\nDo grego topos, lugar, e onoma, nome, a toponímia reúne os nomes geográficos. Muitos topônimos brasileiros têm origem tupi, como Ibirapuera ou Iguaçu, herança da língua geral. O texto a cita ao lado das marcas na língua portuguesa. Saber o significado do radical topo ajuda a resolver mesmo sem o contexto. O mesmo raciocínio vale para antropônimo, nome de pessoa, e hidrônimo, nome de curso de água. A menção ao caipira e ao igarapé mostra ainda o legado lexical, mas o trecho perguntado trata especificamente dos nomes de lugares.",
       "macete": "Topo é lugar; ônimo é nome.",
       "erroComum": "Confundir o nome com o acidente geográfico.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "vocábulo “auspícios”"
     },
     "comentario": {
-      "resolucao": "C. Sob os auspícios significa sob a proteção ou o aval; a chancela exprime o mesmo apoio.\n\nAlternativa por alternativa:\nA) Errada: Errada: inovação é novidade, sem a ideia de proteção.\nB) Errada: Errada: apogeu é o ponto mais alto, e não um patrocínio.\nC) Certa: Correta: chancela indica aprovação e amparo, como auspícios.\nD) Errada: Errada: prestígio é reputação, não a proteção dada.\nE) Errada: Errada: triunfo é vitória, sem relação com o sentido.",
+      "resolucao": "C. Sob os auspícios significa sob a proteção ou o aval; a chancela exprime o mesmo apoio.\n\nAlternativa por alternativa:\nA) Errada: Inovação é novidade, sem a ideia de proteção.\nB) Errada: Apogeu é o ponto mais alto, e não um patrocínio.\nC) Certa: Chancela indica aprovação e amparo, como auspícios.\nD) Errada: Prestígio é reputação, não a proteção dada.\nE) Errada: Triunfo é vitória, sem relação com o sentido.",
       "fundamento": "Sentido em contexto\n\nAuspício vem do latim e designava o presságio; hoje, sob os auspícios de significa sob o patrocínio ou a proteção de alguém. No texto, a originalidade das críticas se forjava amparada pela idade das luzes, isto é, com o aval do contexto iluminista. Chancela, selo de aprovação, traduz essa relação de apoio. Substitua a palavra pela opção no próprio período e verifique se a frase mantém o sentido: sob a chancela da idade das luzes continua natural, enquanto sob o apogeu ou sob o triunfo alteraria a ideia de amparo que o autor quis transmitir.",
       "macete": "Sob os auspícios: sob o amparo de.",
       "erroComum": "Associar auspícios a prestígio pela sonoridade elegante.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "a palavra “tipo” é empregada"
     },
     "comentario": {
-      "resolucao": "A. Tipo designa uma pessoa qualquer, um indivíduo, o performista da rua.\n\nAlternativa por alternativa:\nA) Certa: Correta: o tipo que ameaça pular é um sujeito específico.\nB) Errada: Errada: não há interpretação artística no sentido usado.\nC) Errada: Errada: gênero seria categoria, o que não se aplica a uma pessoa.\nD) Errada: Errada: modelo é exemplar, sentido não pretendido.\nE) Errada: Errada: artesão é ofício manual, sem relação com o personagem.",
+      "resolucao": "A. Tipo designa uma pessoa qualquer, um indivíduo, o performista da rua.\n\nAlternativa por alternativa:\nA) Certa: O tipo que ameaça pular é um sujeito específico.\nB) Errada: Não há interpretação artística no sentido usado.\nC) Errada: Gênero seria categoria, o que não se aplica a uma pessoa.\nD) Errada: Modelo é exemplar, sentido não pretendido.\nE) Errada: Artesão é ofício manual, sem relação com o personagem.",
       "fundamento": "Polissemia\n\nEm linguagem informal, tipo pode indicar um indivíduo, muitas vezes singular ou pitoresco, como em um tipo estranho. No trecho, o autor para para ver o homem que ameaça saltar no aro de bicicleta. Outros sentidos da palavra, como espécie ou categoria, não cabem ali porque se fala de um ser humano agindo na roda. A frase seguinte, ele nunca pula, mas seus gestos são decisivos, confirma que se trata de uma pessoa, com gestos e voz. A mesma palavra, em outro contexto, poderia indicar categoria, como em esse tipo de estratégia, o que não ocorre aqui.",
       "macete": "Tipo que faz algo: é uma pessoa.",
       "erroComum": "Escolher gênero pelo sentido escolar de tipo.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "o vocábulo “economês”"
     },
     "comentario": {
-      "resolucao": "E. Economês é palavra informal para o jargão dos economistas.\n\nAlternativa por alternativa:\nA) Errada: Errada: o autor defende a linguagem, sem denunciar obscuridade.\nB) Errada: Errada: não há intenção de excluir o público, o texto nega isso.\nC) Errada: Errada: não é termo formal nem designa regras de uso.\nD) Errada: Errada: é o nome popular do jargão, não um termo técnico da área.\nE) Certa: Correta: o sufixo -ês cria um nome informal para a linguagem da área.",
+      "resolucao": "E. Economês é palavra informal para o jargão dos economistas.\n\nAlternativa por alternativa:\nA) Errada: O autor defende a linguagem, sem denunciar obscuridade.\nB) Errada: Não há intenção de excluir o público, o texto nega isso.\nC) Errada: Não é termo formal nem designa regras de uso.\nD) Errada: É o nome popular do jargão, não um termo técnico da área.\nE) Certa: O sufixo -ês cria um nome informal para a linguagem da área.",
       "fundamento": "Jargão e registro\n\nPalavras como economês, juridiquês e internetês, formadas com o sufixo -ês, nomeiam de modo coloquial o vocabulário de um grupo. O texto afirma que o economês pode parecer inacessível, mas não foi criado para excluir, o que afasta leituras pejorativas. O termo técnico seria o conceito usado pelos profissionais, e não o apelido que o público dá ao conjunto. O próprio texto apresenta o economês como ferramenta útil, o que confirma a ausência de tom crítico ao autor da linguagem. O vocábulo também aparece entre aspas no início, sinal de que se trata de designação popular, destacada pelo autor.",
       "macete": "Sufixo -ês: nome informal do jargão.",
       "erroComum": "Transferir a crítica do leitor leigo para o autor.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "A expressão “à primeira vista”"
     },
     "comentario": {
-      "resolucao": "C. A princípio tem o sentido de inicialmente, à primeira vista.\n\nAlternativa por alternativa:\nA) Errada: Errada: por princípio significa por convicção ou regra.\nB) Errada: Errada: sobretudo quer dizer principalmente.\nC) Certa: Correta: a princípio equivale a num primeiro momento.\nD) Errada: Errada: de antemão significa antecipadamente.\nE) Errada: Errada: por primazia não expressa impressão inicial.",
+      "resolucao": "C. A princípio tem o sentido de inicialmente, à primeira vista.\n\nAlternativa por alternativa:\nA) Errada: Por princípio significa por convicção ou regra.\nB) Errada: Sobretudo quer dizer principalmente.\nC) Certa: A princípio equivale a num primeiro momento.\nD) Errada: De antemão significa antecipadamente.\nE) Errada: Por primazia não expressa impressão inicial.",
       "fundamento": "Locuções parecidas\n\nA princípio indica o começo, o primeiro olhar. Por princípio indica uma razão de ordem moral ou doutrinária, como em por princípio, não aceito presentes. Em princípio quer dizer em tese. Por isso só a princípio preserva a ideia de aparência inicial que será revista adiante, como fica claro pelo verbo parecer. Na prova, leia a frase completa com cada expressão: siglas e conceitos que, a princípio, podem parecer inacessíveis. A ideia de impressão inicial se mantém, o que não ocorre com por princípio ou por primazia, que mudam o sentido do período.",
       "macete": "A princípio: no começo; por princípio: por convicção.",
       "erroComum": "Trocar a princípio por por princípio pela semelhança.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "o sentido da forma verbal “influenciam”"
     },
     "comentario": {
-      "resolucao": "B. Influenciar a distribuição é modificá-la: alterar, sem indicar direção.\n\nAlternativa por alternativa:\nA) Errada: Errada: aumentar fixa a direção, o que o verbo não faz.\nB) Certa: Correta: alterar preserva a ideia de produzir mudança.\nC) Errada: Errada: ocasionar é dar origem, sentido mais forte.\nD) Errada: Errada: determinar indica causa única e decisiva.\nE) Errada: Errada: estimular sugere incentivo, próprio de ações.",
+      "resolucao": "B. Influenciar a distribuição é modificá-la: alterar, sem indicar direção.\n\nAlternativa por alternativa:\nA) Errada: Aumentar fixa a direção, o que o verbo não faz.\nB) Certa: Alterar preserva a ideia de produzir mudança.\nC) Errada: Ocasionar é dar origem, sentido mais forte.\nD) Errada: Determinar indica causa única e decisiva.\nE) Errada: Estimular sugere incentivo, próprio de ações.",
       "fundamento": "Grau e direção do verbo\n\nInfluenciar expressa ação que modifica o resultado sem decidir sozinha nem indicar se há aumento ou redução. O trecho diz que as mudanças climáticas influenciam a distribuição de vetores e, em seguida, explica a expansão da área das doenças. Alterar mantém o mesmo grau e a mesma abertura, ao passo que os demais acrescentam força ou direção. Um teste útil é perguntar se o verbo novo exige o mesmo objeto e produz o mesmo efeito: alteram a distribuição de vetores mantém o sentido, ao passo que aumentam a distribuição introduziria um significado que o original não afirma sozinho.",
       "macete": "Influenciar: mudar, sem dizer para onde.",
       "erroComum": "Marcar aumentam olhando a frase seguinte.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "a palavra “equitativa” está empregada"
     },
     "comentario": {
-      "resolucao": "E. Equitativa significa justa, com atenção ao que cabe a cada um.\n\nAlternativa por alternativa:\nA) Errada: Errada: positivista refere-se a uma corrente filosófica.\nB) Errada: Errada: legal é conforme à lei, o que não é o mesmo.\nC) Errada: Errada: parcial é o contrário de justa distribuição.\nD) Errada: Errada: impessoal é sem favoritismo, ideia próxima mas distinta.\nE) Certa: Correta: distribuição equitativa é distribuição justa.",
+      "resolucao": "E. Equitativa significa justa, com atenção ao que cabe a cada um.\n\nAlternativa por alternativa:\nA) Errada: Positivista refere-se a uma corrente filosófica.\nB) Errada: Legal é conforme à lei, o que não é o mesmo.\nC) Errada: Parcial é o contrário de justa distribuição.\nD) Errada: Impessoal é sem favoritismo, ideia próxima mas distinta.\nE) Certa: Distribuição equitativa é distribuição justa.",
       "fundamento": "Equidade\n\nEquidade é a justiça que ajusta a regra às condições concretas, evitando vantagens indevidas. No trecho, a exigência é que os benefícios da inteligência artificial sejam distribuídos de forma justa. Legalidade diz respeito à obediência às normas, e impessoalidade, à ausência de preferências; nenhuma das duas abrange por si a ideia de justiça distributiva. Também vale reler o trecho inteiro: a adoção da IA pede regulação para que os benefícios sejam distribuídos de forma equitativa e os riscos, gerenciados. A ideia central é evitar que poucos concentrem os ganhos, o que é uma exigência de justiça.",
       "macete": "Equidade: justiça na medida de cada um.",
       "erroComum": "Confundir o justo com o legal.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "a palavra “tíbio” significa"
     },
     "comentario": {
-      "resolucao": "C. Tíbio é fraco, frouxo, sem vigor: débil.\n\nAlternativa por alternativa:\nA) Errada: Errada: obsoleto é antiquado, sem a ideia de fraqueza.\nB) Errada: Errada: metódico é organizado, sentido sem relação.\nC) Certa: Correta: débil expressa fundamentos ainda fracos.\nD) Errada: Errada: austero é rigoroso, quase o oposto.\nE) Errada: Errada: tenaz é persistente, o contrário de tíbio.",
+      "resolucao": "C. Tíbio é fraco, frouxo, sem vigor: débil.\n\nAlternativa por alternativa:\nA) Errada: Obsoleto é antiquado, sem a ideia de fraqueza.\nB) Errada: Metódico é organizado, sentido sem relação.\nC) Certa: Débil expressa fundamentos ainda fracos.\nD) Errada: Austero é rigoroso, quase o oposto.\nE) Errada: Tenaz é persistente, o contrário de tíbio.",
       "fundamento": "Vocabulário em contexto\n\nTíbio significa morno, sem energia, fraco. No texto, o direito do trabalho ainda tíbio em fundamentos contava com poucas leis e quase ignorava o trabalho feminino, o que mostra sua fragilidade. O contexto confirma: a ideia é de um ramo incipiente e pouco firme. Tenaz e austero trariam a noção inversa de força. Vale notar que o texto é jornalístico e usa registro formal; palavras como égide e tíbio aparecem nesse tipo de redação. Quando desconhecer o termo, observe o que vem depois: aqui, a referência a poucas leis e ao esquecimento do trabalho feminino.",
       "macete": "Tíbio: morno, fraco.",
       "erroComum": "Ler tíbio como antigo por causa da época citada.",
@@ -486,7 +486,7 @@ const QUESTOES_PCPE_LOTE374 = [
       "palavraCritica": "a palavra “patamar”"
     },
     "comentario": {
-      "resolucao": "C. Patamar é nível, grau em uma escala de desempenho.\n\nAlternativa por alternativa:\nA) Errada: Errada: processo é sequência de etapas, e não um grau.\nB) Errada: Errada: momento é instante no tempo, sem relação.\nC) Certa: Correta: nível traduz o degrau de conhecimento medido.\nD) Errada: Errada: grupo seria o conjunto de pessoas, não o grau.\nE) Errada: Errada: intervalo é distância entre limites.",
+      "resolucao": "C. Patamar é nível, grau em uma escala de desempenho.\n\nAlternativa por alternativa:\nA) Errada: Processo é sequência de etapas, e não um grau.\nB) Errada: Momento é instante no tempo, sem relação.\nC) Certa: Nível traduz o degrau de conhecimento medido.\nD) Errada: Grupo seria o conjunto de pessoas, não o grau.\nE) Errada: Intervalo é distância entre limites.",
       "fundamento": "Degrau em uma escala\n\nPatamar é o piso entre lances de escada e, em sentido figurado, um nível alcançado. O trecho fala de estudantes em certo patamar de desempenho, abaixo do esperado, e descreve o que eles conseguem fazer nesse nível. Grupo mudaria o foco para as pessoas, e intervalo, para a distância entre valores. O recurso de trocar a palavra na frase ajuda: nesse nível, os jovens conseguem reconhecer a diferença entre necessidade e desejo. A frase permanece coerente, e o sentido de grau na escala de avaliação continua claro para o leitor.",
       "macete": "Patamar: nível.",
       "erroComum": "Escolher grupo porque o trecho fala de jovens.",

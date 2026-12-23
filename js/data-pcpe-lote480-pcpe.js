@@ -3,6 +3,47 @@
 
 const QUESTOES_PCPE_LOTE480 = [
   {
+    "id": "PCPE-66459",
+    "disciplina": "Língua Portuguesa",
+    "assunto": "Regência",
+    "subassunto": "Regência nominal",
+    "concurso": "PCPE",
+    "cargo": [
+      "Agente",
+      "Escrivão",
+      "Especialista em Saúde — Fisioterapia"
+    ],
+    "ano": 2013,
+    "origem": "CEBRASPE 2013, prova não identificada; gabarito conferido; comentário QuestLab",
+    "tipo": "ME",
+    "dificuldade": 2,
+    "tempoIdealSeg": 90,
+    "probReaparecer": 0.65,
+    "enunciado": "O emprego da preposição “sobre” (l.2) justifica-se pela regência de",
+    "alternativas": [
+      "“substancial” (l.2)",
+      "“estudos” (l.1)",
+      "“demonstra” (l.1)",
+      "\"exerce” (l.2)",
+      "“influência” (l.2)"
+    ],
+    "gabarito": "E",
+    "pegadinha": "troca-conceito",
+    "palavraChave": "justifica-se pela regência de",
+    "cognitivo": {
+      "motivo": "A distância entre o nome regente e a preposição é a armadilha.",
+      "palavraCritica": "justifica-se pela regência de"
+    },
+    "comentario": {
+      "resolucao": "E. A preposição “sobre” é pedida pelo substantivo “influência”: exerce-se influência sobre alguém.\n\nAlternativa por alternativa:\nA) Errada: “substancial” é adjetivo que qualifica a influência e não exige complemento introduzido por sobre.\nB) Errada: “estudos” poderia reger sobre em outra frase, mas aqui os alunos não são o tema dos estudos.\nC) Errada: “demonstra” tem como complemento a oração iniciada por que, sem a preposição sobre.\nD) Errada: “exerce” é transitivo direto e seu complemento é o próprio substantivo influência.\nE) Certa: O nome “influência” exige sobre para indicar quem sofre o efeito.",
+      "fundamento": "Regência — complemento nominal preposicionado\n\nRegência nominal é a relação em que um substantivo, adjetivo ou advérbio pede um complemento introduzido por determinada preposição. Na expressão “exerce influência substancial sobre seus alunos”, o verbo exercer pede objeto direto, que é influência substancial. Já o termo sobre seus alunos não se liga ao verbo nem ao adjetivo: ele indica o alvo da influência. A prova é reescrever só com o nome, a influência do professor sobre os alunos, construção que continua completa sem o verbo. Por isso a preposição decorre da regência do substantivo, e o segmento funciona como complemento nominal.",
+      "macete": "Retire o verbo e veja qual nome continua pedindo a preposição.",
+      "erroComum": "Atribuir a preposição ao verbo exercer, que é transitivo direto.",
+      "comoBancaPensa": "A distância entre o nome regente e a preposição é a armadilha."
+    },
+    "textoApoio": "Texto de apoio (síntese): texto sobre o efeito de um bom professor. Na primeira frase (linhas 1 e 2), diz-se que um bom professor “exerce influência substancial sobre seus alunos”."
+  },
+  {
     "id": "PCPE-66461",
     "disciplina": "Língua Portuguesa",
     "assunto": "Sintaxe da oração",
@@ -35,7 +76,7 @@ const QUESTOES_PCPE_LOTE480 = [
       "palavraCritica": "texto, extraído da obra de Rui Barbosa"
     },
     "comentario": {
-      "resolucao": "A. “A uma publicidade sincera” e “a um sistema de imprensa…” completam o nome “direitos”: são os direitos da nação a essas coisas.\n\nAlternativa por alternativa:\nA) Certa: Correta: os dois termos preposicionados completam o sentido de “direitos”.\nB) Errada: Errada: “Queriam” tem sujeito indeterminado; “os impostos municipais” é objeto direto.\nC) Errada: Errada: a vírgula após “certos jornais” isola a expressão explicativa e não pode ser suprimida isoladamente.\nD) Errada: Errada: o gabarito rejeita a troca, embora muitas gramáticas aceitem o travessão no lugar dos dois-pontos explicativos.\nE) Errada: Errada: depois do advérbio “Destarte”, sem pausa, exige-se a próclise: se passaria.",
+      "resolucao": "A. “A uma publicidade sincera” e “a um sistema de imprensa…” completam o nome “direitos”: são os direitos da nação a essas coisas. Atenção: a alternativa D, com travessão no lugar dos dois-pontos, também é defensável.\n\nAlternativa por alternativa:\nA) Certa: Os dois termos preposicionados completam o sentido de “direitos”.\nB) Errada: “Queriam” tem sujeito indeterminado; “os impostos municipais” é objeto direto.\nC) Errada: A vírgula após “certos jornais” isola a expressão explicativa e não pode ser suprimida isoladamente.\nD) Errada: O gabarito rejeita a troca, embora muitas gramáticas aceitem o travessão no lugar dos dois-pontos explicativos.\nE) Errada: Depois do advérbio “Destarte”, sem pausa, exige-se a próclise: se passaria.",
       "fundamento": "Língua portuguesa — complemento nominal, pontuação e colocação\n\nComplemento nominal é o termo preposicionado que completa um nome de sentido incompleto, muitas vezes abstrato. Na frase final, acatando os direitos da nação a uma publicidade sincera, a um sistema de imprensa, o substantivo direitos pede a preposição a: direitos a alguma coisa. Os dois termos coordenados completam o mesmo nome. Na primeira linha, o verbo na terceira pessoa do plural sem antecedente indetermina o sujeito. Quanto ao pronome, palavras atrativas como advérbios sem vírgula puxam o se para antes do verbo, o que afasta a ideia de colocação facultativa.",
       "macete": "Direito a algo: o termo com a completa o nome.",
       "erroComum": "Ligar o termo ao verbo acatar ou ler Queriam com sujeito expresso.",
@@ -76,7 +117,7 @@ const QUESTOES_PCPE_LOTE480 = [
       "palavraCritica": "texto CB3A2AAA seria prejudicada"
     },
     "comentario": {
-      "resolucao": "A. Em “não sabia a que atribuir”, o “a” é só preposição antes do pronome interrogativo “que”; o acento grave seria erro.\n\nAlternativa por alternativa:\nA) Certa: Correta: não há artigo antes de “que”, logo a crase seria indevida.\nB) Errada: Errada: “lembrar de que criaturas” é construção aceita no uso, sem prejuízo da gramática.\nC) Errada: Errada: “fui-me à roça para colher milho” apenas explicita a finalidade.\nD) Errada: Errada: “fui à roça” é correto, pois o pronome “me” é expletivo.\nE) Errada: Errada: “sorriam das minhas lágrimas” é correto, pois o “se” é expressivo.",
+      "resolucao": "A. Em “não sabia a que atribuir”, o “a” é só preposição antes do pronome interrogativo “que”; o acento grave seria erro.\n\nAlternativa por alternativa:\nA) Certa: Não há artigo antes de “que”, logo a crase seria indevida.\nB) Errada: “lembrar de que criaturas” é construção aceita no uso, sem prejuízo da gramática.\nC) Errada: “fui-me à roça para colher milho” apenas explicita a finalidade.\nD) Errada: “fui à roça” é correto, pois o pronome “me” é expletivo.\nE) Errada: “sorriam das minhas lágrimas” é correto, pois o “se” é expressivo.",
       "fundamento": "Língua portuguesa — crase\n\nA crase é a fusão da preposição a com o artigo a ou com o a inicial de certos pronomes demonstrativos. Antes de pronomes interrogativos, relativos como quem e cujo, verbos e pronomes pessoais, não há artigo e portanto não há crase. Em não sabia a que atribuir minha tristeza, o verbo atribuir pede a preposição (atribuir algo a alguma coisa) e o que interroga a causa: acentuar seria erro. Os demais casos trabalham itens dispensáveis ou acréscimos que mantêm a correção, como o me e o se expletivos, que realçam a ação sem função sintática.",
       "macete": "Antes de que interrogativo, o a fica sem acento.",
       "erroComum": "Achar que todo verbo que rege a preposição produz crase.",
@@ -117,7 +158,7 @@ const QUESTOES_PCPE_LOTE480 = [
       "palavraCritica": "Em relação às ideias e às estruturas"
     },
     "comentario": {
-      "resolucao": "D. Antes de pronome possessivo feminino no singular, o artigo é opcional, e por isso o acento em “à nossa casa” pode ser retirado.\n\nAlternativa por alternativa:\nA) Errada: Errada: o segundo parágrafo conta um episódio e a origem familiar, não defende um paradoxo com argumentos.\nB) Errada: Errada: “em que” retoma “ocasiões”, com sentido de tempo, e “onde” é reservado a lugar.\nC) Errada: Errada: a primeira oração é objeto de “esperava”; a segunda integra a expressão de realce “era eu que”.\nD) Certa: Correta: conduzi-las a nossa casa também é correto.\nE) Errada: Errada: “Embora” é concessiva, e “Porquanto” é causal.",
+      "resolucao": "D. Antes de pronome possessivo feminino no singular, o artigo é opcional, e por isso o acento em “à nossa casa” pode ser retirado.\n\nAlternativa por alternativa:\nA) Errada: O segundo parágrafo conta um episódio e a origem familiar, não defende um paradoxo com argumentos.\nB) Errada: “em que” retoma “ocasiões”, com sentido de tempo, e “onde” é reservado a lugar.\nC) Errada: A primeira oração é objeto de “esperava”; a segunda integra a expressão de realce “era eu que”.\nD) Certa: Conduzi-las a nossa casa também é correto.\nE) Errada: “Embora” é concessiva, e “Porquanto” é causal.",
       "fundamento": "Língua portuguesa — crase antes de possessivo\n\nA crase é facultativa antes de pronomes possessivos femininos no singular, antes de nomes próprios femininos e depois da preposição até. Como se pode dizer tanto nossa casa quanto a nossa casa, o artigo é opcional, e a preposição exigida por conduzir se funde a ele apenas quando aparece. Nas demais opções, atente para o valor de cada conectivo: embora introduz concessão, enquanto porquanto introduz causa. Onde substitui em que somente quando o antecedente é um lugar físico, e ocasiões designa momentos, pelo que a troca prejudica a correção.",
       "macete": "Possessivo feminino no singular: crase opcional.",
       "erroComum": "Usar onde para antecedente de tempo ou trocar concessão por causa.",

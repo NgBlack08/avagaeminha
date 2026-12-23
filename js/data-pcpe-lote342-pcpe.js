@@ -33,7 +33,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "O suporte é um desses elementos"
     },
     "comentario": {
-      "resolucao": "B. Suporte é o material em que a informação é registrada: papel, filme, fita magnética, disco. Ele não se confunde com formato, forma, gênero ou espécie.\n\nAlternativa por alternativa:\nA) Errada: Disposição e natureza das informações descrevem o gênero ou a configuração, não o material.\nB) Certa: Correta: o suporte é o material que recebe o registro.\nC) Errada: Características físicas de apresentação correspondem ao formato.\nD) Errada: Estágio de preparação e transmissão é a forma: minuta, original ou cópia.\nE) Errada: A estrutura segundo a atividade geradora define o tipo documental.",
+      "resolucao": "B. Suporte é o material em que a informação é registrada: papel, filme, fita magnética, disco. Ele não se confunde com formato, forma, gênero ou espécie.\n\nAlternativa por alternativa:\nA) Errada: Disposição e natureza das informações descrevem o gênero ou a configuração, não o material.\nB) Certa: O suporte é o material que recebe o registro.\nC) Errada: Características físicas de apresentação correspondem ao formato.\nD) Errada: Estágio de preparação e transmissão é a forma: minuta, original ou cópia.\nE) Errada: A estrutura segundo a atividade geradora define o tipo documental.",
       "fundamento": "Terminologia arquivística\n\nO Dicionário Brasileiro de Terminologia Arquivística, do Arquivo Nacional, separa suporte (material de registro), formato (configuração física, como livro, caderno ou ficha), forma (estágio de preparação e transmissão), gênero (modo de representar a informação, como textual ou iconográfico) e espécie ou tipo (estrutura ligada à natureza do conteúdo e à atividade). A questão troca uma definição pela outra.",
       "macete": "Suporte = o que segura a informação.",
       "erroComum": "Confundir suporte com formato.",
@@ -71,7 +71,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "uma ciência que estuda a autenticidade e a veracidade dos documentos"
     },
     "comentario": {
-      "resolucao": "E. A diplomática analisa forma, gênese e transmissão, o que permite entender o contexto de criação do documento e seu valor probatório.\n\nAlternativa por alternativa:\nA) Errada: Ela ajuda a identificar tipos e a controlar documentos administrativos.\nB) Errada: A diplomática também se aplica a documentos digitais, inclusive para autenticidade.\nC) Errada: Identificar tipologia e contexto é útil para avaliar e destinar.\nD) Errada: Os elementos formais e intrínsecos são justamente o que ela examina.\nE) Certa: Correta: contexto de criação e valor jurídico.",
+      "resolucao": "E. A diplomática analisa forma, gênese e transmissão, o que permite entender o contexto de criação do documento e seu valor probatório.\n\nAlternativa por alternativa:\nA) Errada: Ela ajuda a identificar tipos e a controlar documentos administrativos.\nB) Errada: A diplomática também se aplica a documentos digitais, inclusive para autenticidade.\nC) Errada: Identificar tipologia e contexto é útil para avaliar e destinar.\nD) Errada: Os elementos formais e intrínsecos são justamente o que ela examina.\nE) Certa: Contexto de criação e valor jurídico.",
       "fundamento": "Diplomática contemporânea\n\nDesde Luciana Duranti, a diplomática contemporânea estuda a gênese, a forma e a transmissão dos documentos e sua relação com os fatos representados e com o produtor. No ambiente digital, apoia a verificação de autenticidade, identidade e integridade. Na arquivística, a análise diplomática e tipológica alimenta a classificação e a avaliação, pois esclarece para que o documento foi produzido e que efeito jurídico pretende.",
       "macete": "Forma e gênese revelam contexto e valor.",
       "erroComum": "Achar que a diplomática parou nos documentos medievais.",
@@ -109,7 +109,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "NÃO CORRESPONDE à suas características"
     },
     "comentario": {
-      "resolucao": "B. A alternativa B mistura a estrutura formal, que é o objeto, com “relações de diplomacia”. Diplomática vem de diploma, documento, e não trata de relações internacionais ou de diplomacia institucional.\n\nAlternativa por alternativa:\nA) Errada: A regularidade do discurso para a mesma situação jurídica é característica diplomática.\nB) Certa: Correta: não existe o estudo de relações de diplomacia nesse objeto.\nC) Errada: É a definição clássica de documento diplomático, com força probatória.\nD) Errada: O documento registra o ato, que decorre de um fato jurídico ou administrativo.\nE) Errada: Gênese, constituição, transmissão e relação com o criador são o foco da disciplina.",
+      "resolucao": "B. A alternativa B mistura a estrutura formal, que é o objeto, com “relações de diplomacia”. Diplomática vem de diploma, documento, e não trata de relações internacionais ou de diplomacia institucional.\n\nAlternativa por alternativa:\nA) Errada: A regularidade do discurso para a mesma situação jurídica é característica diplomática.\nB) Certa: Não existe o estudo de relações de diplomacia nesse objeto.\nC) Errada: É a definição clássica de documento diplomático, com força probatória.\nD) Errada: O documento registra o ato, que decorre de um fato jurídico ou administrativo.\nE) Errada: Gênese, constituição, transmissão e relação com o criador são o foco da disciplina.",
       "fundamento": "Bellotto, análise diplomática\n\nPara Heloísa Bellotto, o objeto da diplomática é a estrutura formal do documento, o que abrange protocolo inicial, texto e protocolo final. O documento diplomático é o escrito de natureza jurídica, feito segundo formas estabelecidas para ter força de prova. A palavra “diplomacia” entra apenas como armadilha pela semelhança sonora com o nome da ciência.",
       "macete": "Diplomática estuda diploma, não diplomacia.",
       "erroComum": "Deixar passar o final inventado da alternativa.",
@@ -146,7 +146,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "estrutura formal do documento é o objeto da Diplomática"
     },
     "comentario": {
-      "resolucao": "D. As quatro afirmativas estão corretas: objeto é a estrutura formal; elementos intrínsecos ligam-se ao conteúdo; extrínsecos, à forma física; o documento registra o ato legitimado.\n\nAlternativa por alternativa:\nA) Errada: Há bem mais de uma afirmativa correta.\nB) Errada: Há mais de duas afirmativas corretas.\nC) Errada: A quarta também está correta, pois repete a relação entre ato e fato.\nD) Certa: Correta: as quatro são verdadeiras.",
+      "resolucao": "D. As quatro afirmativas estão corretas: objeto é a estrutura formal; elementos intrínsecos ligam-se ao conteúdo; extrínsecos, à forma física; o documento registra o ato legitimado.\n\nAlternativa por alternativa:\nA) Errada: Há bem mais de uma afirmativa correta.\nB) Errada: Há mais de duas afirmativas corretas.\nC) Errada: A quarta também está correta, pois repete a relação entre ato e fato.\nD) Certa: As quatro são verdadeiras.",
       "fundamento": "Análise diplomática\n\nOs elementos extrínsecos (ou externos) são o suporte, o formato, a forma, os sinais de validação e o aspecto físico; os intrínsecos referem-se à articulação do conteúdo, como o proveniente, o destinatário, a data e o dispositivo. O ato administrativo nasce de um fato administrativo ou jurídico e é registrado no documento que o legitima, o que encadeia fato, ato e documento.",
       "macete": "Externo: físico; interno: conteúdo.",
       "erroComum": "Descartar a IV por parecer redundante.",
@@ -183,7 +183,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "função principal da Tabela de Temporalidade em um sistema de classificação documental"
     },
     "comentario": {
-      "resolucao": "B. A tabela de temporalidade fixa prazos de guarda nas fases corrente e intermediária e define a destinação final: eliminação ou guarda permanente.\n\nAlternativa por alternativa:\nA) Errada: Categorizar em classes é função do plano de classificação.\nB) Certa: Correta: prazos e critérios de eliminação ou preservação.\nC) Errada: Organizar o local físico é arquivamento e controle topográfico.\nD) Errada: Digitalização é procedimento de reprodução, sem relação com a tabela.",
+      "resolucao": "B. A tabela de temporalidade fixa prazos de guarda nas fases corrente e intermediária e define a destinação final: eliminação ou guarda permanente.\n\nAlternativa por alternativa:\nA) Errada: Categorizar em classes é função do plano de classificação.\nB) Certa: Prazos e critérios de eliminação ou preservação.\nC) Errada: Organizar o local físico é arquivamento e controle topográfico.\nD) Errada: Digitalização é procedimento de reprodução, sem relação com a tabela.",
       "fundamento": "Lei 8.159/1991 e CONARQ\n\nLei 8.159/1991, art. 3º: “Considera-se gestão de documentos o conjunto de procedimentos e operações técnicas à sua produção, tramitação, uso, avaliação e arquivamento em fase corrente e intermediária, visando a sua eliminação ou recolhimento para guarda permanente”. A tabela de temporalidade é o instrumento aprovado por autoridade competente que materializa a avaliação: informa o prazo em cada fase e a destinação. Ela parte do plano de classificação, mas não o substitui: classificar responde onde o documento se insere, e a tabela responde por quanto tempo fica e o que acontece depois.",
       "macete": "Classificação diz onde; temporalidade diz até quando.",
       "erroComum": "Confundir os dois instrumentos.",
@@ -221,7 +221,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "análise depurada da “situação dos arquivos"
     },
     "comentario": {
-      "resolucao": "C. A análise da situação dos arquivos e dos recursos disponíveis, para orientar decisões, chama-se diagnóstico.\n\nAlternativa por alternativa:\nA) Errada: Avaliação atribui valor aos documentos e define prazos.\nB) Errada: Diplomática estuda a forma e a autenticidade documental.\nC) Certa: Correta: diagnóstico é a leitura da situação e dos recursos.\nD) Errada: Classificação organiza documentos em um plano.\nE) Errada: Difusão dá acesso e promove o acervo.",
+      "resolucao": "C. A análise da situação dos arquivos e dos recursos disponíveis, para orientar decisões, chama-se diagnóstico.\n\nAlternativa por alternativa:\nA) Errada: Avaliação atribui valor aos documentos e define prazos.\nB) Errada: Diplomática estuda a forma e a autenticidade documental.\nC) Certa: Diagnóstico é a leitura da situação e dos recursos.\nD) Errada: Classificação organiza documentos em um plano.\nE) Errada: Difusão dá acesso e promove o acervo.",
       "fundamento": "Diagnóstico arquivístico\n\nO diagnóstico é a etapa inicial de um programa de gestão: descreve a instituição, seus arquivos, o volume, o estado de conservação, as condições de armazenamento e os recursos humanos, financeiros e materiais. A partir dele se identificam problemas e se propõem soluções. As funções arquivísticas clássicas (produção, avaliação, classificação, descrição, conservação, difusão) vêm depois, apoiadas nesse retrato.",
       "macete": "Antes de tratar, diagnosticar.",
       "erroComum": "Trocar diagnóstico por avaliação.",
@@ -259,7 +259,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "sequência ideal para a elaboração de um diagnóstico de arquivo"
     },
     "comentario": {
-      "resolucao": "C. A lógica vai do contexto aos dados e destes à proposta: história da instituição, levantamento informacional, descrição da situação e proposta de solução.\n\nAlternativa por alternativa:\nA) Errada: A proposta não pode preceder o levantamento dos arquivos.\nB) Errada: Descrever a situação exige antes levantar as informações.\nC) Certa: Correta: história, levantamento, descrição e proposta.\nD) Errada: O estudo institucional vem antes do levantamento nos arquivos.\nE) Errada: A sequência inverte a base contextual e o levantamento.",
+      "resolucao": "C. A lógica vai do contexto aos dados e destes à proposta: história da instituição, levantamento informacional, descrição da situação e proposta de solução.\n\nAlternativa por alternativa:\nA) Errada: A proposta não pode preceder o levantamento dos arquivos.\nB) Errada: Descrever a situação exige antes levantar as informações.\nC) Certa: História, levantamento, descrição e proposta.\nD) Errada: O estudo institucional vem antes do levantamento nos arquivos.\nE) Errada: A sequência inverte a base contextual e o levantamento.",
       "fundamento": "Sequência metodológica\n\nConhecer a história, a estrutura e as competências da entidade situa os documentos no seu contexto de produção. Em seguida, coletam-se dados sobre os arquivos (localização, volume, suportes, condições). Com os dados reunidos, descreve-se a situação encontrada e, só então, propõem-se medidas. Inverter essas fases leva a soluções sem base factual.",
       "macete": "Contexto, dados, retrato, remédio.",
       "erroComum": "Propor solução antes do levantamento.",
@@ -297,7 +297,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "No âmbito de uma instituição arquivística"
     },
     "comentario": {
-      "resolucao": "D. Histórico do produtor, levantamento de atividades, análise do acervo e recursos compõem o diagnóstico.\n\nAlternativa por alternativa:\nA) Errada: Guia de fundos é instrumento de pesquisa sobre o acervo recolhido.\nB) Errada: Inventário topográfico localiza documentos no depósito.\nC) Errada: Cadastro patrimonial registra bens, não a situação do arquivo.\nD) Certa: Correta: diagnóstico reúne o retrato do órgão e do acervo.\nE) Errada: Memorial é texto de relato, sem essa finalidade técnica.",
+      "resolucao": "D. Histórico do produtor, levantamento de atividades, análise do acervo e recursos compõem o diagnóstico.\n\nAlternativa por alternativa:\nA) Errada: Guia de fundos é instrumento de pesquisa sobre o acervo recolhido.\nB) Errada: Inventário topográfico localiza documentos no depósito.\nC) Errada: Cadastro patrimonial registra bens, não a situação do arquivo.\nD) Certa: Diagnóstico reúne o retrato do órgão e do acervo.\nE) Errada: Memorial é texto de relato, sem essa finalidade técnica.",
       "fundamento": "Diagnóstico e instrumentos de pesquisa\n\nO diagnóstico precede o planejamento e serve à própria instituição, para decidir intervenções. Já os instrumentos de pesquisa (guia, inventário, catálogo) servem ao usuário na busca e descrevem conteúdos já tratados. O guia é o mais abrangente, apresentando fundos e a entidade; o topográfico indica a posição física. Nenhum deles analisa recursos humanos e materiais.",
       "macete": "Situação + recursos = diagnóstico.",
       "erroComum": "Confundir diagnóstico com guia.",
@@ -334,7 +334,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "Uma tabela de temporalidade apresenta estrutura previamente definida"
     },
     "comentario": {
-      "resolucao": "A. I e II estão corretas. III e IV trocam as definições: atividades-fim são as principais, ligadas à missão; atividades-meio dão suporte.\n\nAlternativa por alternativa:\nA) Certa: Correta: somente a I e a II se sustentam.\nB) Errada: A III e a IV descrevem os conceitos invertidos.\nC) Errada: A III está invertida, e a I ficaria de fora.\nD) Errada: III e IV são justamente as afirmativas erradas.",
+      "resolucao": "A. I e II estão corretas. III e IV trocam as definições: atividades-fim são as principais, ligadas à missão; atividades-meio dão suporte.\n\nAlternativa por alternativa:\nA) Certa: Somente a I e a II se sustentam.\nB) Errada: A III e a IV descrevem os conceitos invertidos.\nC) Errada: A III está invertida, e a I ficaria de fora.\nD) Errada: III e IV são justamente as afirmativas erradas.",
       "fundamento": "Tabela e áreas de atividade\n\nA tabela apresenta código, assunto, prazos nas fases corrente e intermediária, destinação final e observações. As atividades-meio (administração, pessoal, material, orçamento) viabilizam o funcionamento e costumam ter tabelas padronizadas, como a do CONARQ para a administração pública; as atividades-fim correspondem à razão de existir do órgão e têm tabela específica.",
       "macete": "Fim é a missão; meio é o apoio.",
       "erroComum": "Aceitar as definições trocadas.",
@@ -371,7 +371,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "durante o ciclo de vida dos documentos, considerando aspectos de conformidade"
     },
     "comentario": {
-      "resolucao": "A. A gestão documental cuida da produção, tramitação, uso, avaliação e destinação com eficiência, normas e preservação do que tem valor.\n\nAlternativa por alternativa:\nA) Certa: Correta: controle do ciclo de vida com eficiência e conformidade.\nB) Errada: Digitalizar tudo sem avaliar contraria o critério de valor.\nC) Errada: Eliminar sem considerar valor histórico ou legal é vedado.\nD) Errada: Multiplicar cópias aumenta custo e redundância, sem objetivo arquivístico.",
+      "resolucao": "A. A gestão documental cuida da produção, tramitação, uso, avaliação e destinação com eficiência, normas e preservação do que tem valor.\n\nAlternativa por alternativa:\nA) Certa: Controle do ciclo de vida com eficiência e conformidade.\nB) Errada: Digitalizar tudo sem avaliar contraria o critério de valor.\nC) Errada: Eliminar sem considerar valor histórico ou legal é vedado.\nD) Errada: Multiplicar cópias aumenta custo e redundância, sem objetivo arquivístico.",
       "fundamento": "Lei 8.159/1991, art. 3º\n\nLei 8.159/1991, art. 3º: “Considera-se gestão de documentos o conjunto de procedimentos e operações técnicas à sua produção, tramitação, uso, avaliação e arquivamento em fase corrente e intermediária, visando a sua eliminação ou recolhimento para guarda permanente”. Daí os três momentos clássicos da gestão: produção, utilização e destinação. A eliminação é resultado de avaliação, e nunca ocorre sem considerar o valor primário e secundário; nos órgãos públicos depende ainda de autorização da instituição arquivística competente (art. 9º).",
       "macete": "Gestão: produzir, usar, destinar.",
       "erroComum": "Supor que eficiência é eliminar tudo cedo.",
@@ -408,7 +408,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "principal critério para a seleção e eliminação de documentos"
     },
     "comentario": {
-      "resolucao": "D. A avaliação decide pela importância do documento: valor primário (administrativo, legal, fiscal) e secundário (probatório e informativo).\n\nAlternativa por alternativa:\nA) Errada: Volume acumulado motiva o trabalho, mas não define o destino.\nB) Errada: Condição física orienta conservação, não eliminação.\nC) Errada: Custo de guarda é consequência, não critério de valor.\nD) Certa: Correta: valor primário, secundário e legal.",
+      "resolucao": "D. A avaliação decide pela importância do documento: valor primário (administrativo, legal, fiscal) e secundário (probatório e informativo).\n\nAlternativa por alternativa:\nA) Errada: Volume acumulado motiva o trabalho, mas não define o destino.\nB) Errada: Condição física orienta conservação, não eliminação.\nC) Errada: Custo de guarda é consequência, não critério de valor.\nD) Certa: Valor primário, secundário e legal.",
       "fundamento": "Teoria das idades e valores\n\nLei 8.159/1991, art. 8º, classifica os documentos públicos em correntes, intermediários e permanentes, e o art. 9º exige autorização da instituição arquivística pública para eliminar. A comissão de avaliação analisa o valor primário, que interessa a quem produziu, e o secundário, que interessa à sociedade e à pesquisa. Documentos de valor permanente são inalienáveis e imprescritíveis (art. 10). Volume, custo e estado físico podem acelerar o programa, sem substituir o juízo de valor.",
       "macete": "Eliminar depende de valor, não de espaço.",
       "erroComum": "Escolher o argumento econômico.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "palavraCritica": "principais etapas do protocolo de documentos"
     },
     "comentario": {
-      "resolucao": "A. O protocolo recebe, registra, classifica, distribui e acompanha a tramitação, o que garante controle e localização.\n\nAlternativa por alternativa:\nA) Certa: Correta: registrar e distribuir segundo as normas.\nB) Errada: Digitalizar tudo de imediato não é etapa obrigatória.\nC) Errada: Sem registro, perde-se o controle que o protocolo existe para dar.\nD) Errada: A eliminação depende de avaliação, não de triagem no protocolo.",
+      "resolucao": "A. O protocolo recebe, registra, classifica, distribui e acompanha a tramitação, o que garante controle e localização.\n\nAlternativa por alternativa:\nA) Certa: Registrar e distribuir segundo as normas.\nB) Errada: Digitalizar tudo de imediato não é etapa obrigatória.\nC) Errada: Sem registro, perde-se o controle que o protocolo existe para dar.\nD) Errada: A eliminação depende de avaliação, não de triagem no protocolo.",
       "fundamento": "Rotina de protocolo\n\nAs rotinas de protocolo incluem recebimento, registro, autuação quando couber, classificação, expedição, distribuição e controle da tramitação. O registro cria a identificação que permite rastrear o documento na instituição. A eliminação pertence à avaliação, apoiada em tabela de temporalidade, e a digitalização é procedimento complementar, não requisito do fluxo.",
       "macete": "Protocolo = registrar e acompanhar.",
       "erroComum": "Ver o protocolo como descarte inicial.",

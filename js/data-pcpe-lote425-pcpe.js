@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE425 = [
       "palavraCritica": "normas de concordância verbal estão plenamente observadas"
     },
     "comentario": {
-      "resolucao": "C. Não faltam episódios: o verbo concorda com o sujeito posposto.\n\nAlternativa por alternativa:\nA) Errada: Errada: o núcleo do sujeito é uma narrativa, e o verbo vai ao singular.\nB) Errada: Errada: o sujeito é a aparência, singular, e o verbo não pode ser plural.\nC) Certa: Correta: episódios é sujeito de faltam, no plural.\nD) Errada: Errada: a oração sujeito é qualquer lembrança, e o verbo deve ser interprete.\nE) Errada: Errada: haver no sentido de existir é impessoal: houve.",
+      "resolucao": "C. Não faltam episódios: o verbo concorda com o sujeito posposto.\n\nAlternativa por alternativa:\nA) Errada: O núcleo do sujeito é uma narrativa, e o verbo vai ao singular.\nB) Errada: O sujeito é a aparência, singular, e o verbo não pode ser plural.\nC) Certa: Episódios é sujeito de faltam, no plural.\nD) Errada: O sujeito de interpretar é “qualquer lembrança”, no singular, e o verbo deve ser “interprete”.\nE) Errada: Haver no sentido de existir é impessoal: houve.",
       "fundamento": "Sujeito posposto e haver\n\nVerbos como faltar, existir e ocorrer concordam com o sujeito, mesmo quando ele vem depois. Em não faltam episódios, o núcleo plural leva o verbo ao plural, e decorre concorda com cuja força. Devem existir, no arquivo, ao menos uma narrativa pede deve, porque o núcleo é singular. Atribuem-se a aparência pede atribui-se. É recorrente que se interpretem como prova qualquer lembrança pede interprete. E houveram é erro, pois haver existencial fica no singular.",
       "macete": "Procure o sujeito depois do verbo.",
       "erroComum": "Concordar com o termo plural mais próximo.",
@@ -76,54 +76,13 @@ const QUESTOES_PCPE_LOTE425 = [
       "palavraCritica": "alteração correta e gramaticalmente aceitável"
     },
     "comentario": {
-      "resolucao": "C. Hão de existir maiores prejuízos: o auxiliar acompanha existir no plural.\n\nAlternativa por alternativa:\nA) Errada: Errada: que enfraquece deveria ir ao plural.\nB) Errada: Errada: com oração como sujeito, acredita-se fica no singular.\nC) Certa: Correta: existir é pessoal e a locução concorda com prejuízos.\nD) Errada: Errada: fazer temporal é impessoal e o verbo vem deveria ser vêm.\nE) Errada: Errada: o sujeito plural exige existem.",
+      "resolucao": "C. Hão de existir maiores prejuízos: o auxiliar acompanha existir no plural.\n\nAlternativa por alternativa:\nA) Errada: Que enfraquece deveria ir ao plural.\nB) Errada: Com oração como sujeito, acredita-se fica no singular.\nC) Certa: Existir é pessoal e a locução concorda com prejuízos.\nD) Errada: Fazer temporal é impessoal e o verbo vem deveria ser vêm.\nE) Errada: O sujeito plural exige existem.",
       "fundamento": "Impessoalidade de haver e fazer\n\nNa locução hão de existir, o verbo principal é existir, que é pessoal; o auxiliar haver concorda, portanto, com o sujeito maiores prejuízos. Haver só é impessoal quando é o verbo principal no sentido de existir ou de tempo transcorrido. Fazer indicando tempo é impessoal: faz anos. Em devem-se aos isolamentos os prejuízos que enfraquecem, o relativo exige o plural. Acredita-se que, com sujeito oracional, mantém o singular. E existem prejuízos, no plural.",
       "macete": "Auxiliar segue o principal: existir varia.",
       "erroComum": "Pluralizar fazer temporal.",
       "comoBancaPensa": "Trocas de verbos impessoais e pessoais."
     },
     "textoApoio": "O eco das redes\n              As caixas de eco digitais — ambientes virtuais onde os usuários consomem apenas conteúdos que confirmam suas próprias crenças — alteraram profundamente o debate público contemporâneo. Quando o algoritmo prioriza o engajamento rápido, ele acaba por isolar os indivíduos em bolhas ideológicas intransponíveis. Desse modo, estimula-se a polarização extrema, uma vez que as opiniões divergentes são sumariamente excluídas da tela do usuário.\n              Acredita-se que o maior prejuízo desse isolamento seja o enfraquecimento da alteridade, isto é, da capacidade de compreender o ponto de vista alheio. Se a sociedade não mais compartilha de um conjunto mínimo de fatos consensuais, o diálogo democrático se inviabiliza. É preciso, portanto, que as discussões sobre a regulação dessas plataformas avancem, para que os cidadãos retomem o controle sobre o fluxo de informações que os alimentam diariamente."
-  },
-  {
-    "id": "PCPE-58079",
-    "disciplina": "Língua Portuguesa",
-    "assunto": "Concordância",
-    "subassunto": "Haver impessoal em locução",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão",
-      "Especialista em Saúde — Fisioterapia"
-    ],
-    "ano": 2026,
-    "origem": "Item inédito 2026; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "A concordância verbal está inteiramente de acordo com as exigências da norma-padrão da língua portuguesa na seguinte proposta de reescrita baseada nos conceitos do texto:",
-    "alternativas": [
-      "Na sociedade do conhecimento, deve haver alterações profundas nas expectativas de emprego dos cidadãos.",
-      "Já fazem muitos anos que o progresso tecnológico atua como facilitador dos processos de comunicação.",
-      "Mais de um grupo social de pensadores se criticaram duramente durante o debate sobre a empregabilidade.",
-      "Quando o relógio bateu doze horas, deu-se por encerrada a palestra sobre inteligência artificial.",
-      "Fomos nós que apresentou a pesquisa sobre a colaboração cognitiva distribuída no ambiente de trabalho."
-    ],
-    "gabarito": "A",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "reescrita baseada nos conceitos do texto",
-    "cognitivo": {
-      "motivo": "A primeira já resolve; as demais trazem casos especiais.",
-      "palavraCritica": "reescrita baseada nos conceitos do texto"
-    },
-    "comentario": {
-      "resolucao": "A. Deve haver alterações: haver impessoal leva o auxiliar ao singular.\n\nAlternativa por alternativa:\nA) Certa: Correta: a impessoalidade de haver se estende ao auxiliar.\nB) Errada: Errada: fazer indicando tempo fica no singular: faz muitos anos.\nC) Errada: Errada: mais de um pede singular, salvo reciprocidade, e a frase mistura o sentido.\nD) Errada: Errada: com horas, o verbo concorda: bateram doze horas, se o relógio não é o sujeito da ação contada.\nE) Errada: Errada: fomos nós que pede apresentamos.",
-      "fundamento": "Locuções com verbos impessoais\n\nQuando haver significa existir, é impessoal e, numa locução, transmite a impessoalidade ao auxiliar: deve haver alterações. Fazer com ideia de tempo também: já faz muitos anos. Na expressão relógio bateu doze horas, admite-se concordância com o relógio, mas a banca não aceitou a construção como inteiramente correta. Em fomos nós que, o verbo concorda com o antecedente nós. Já mais de um, seguido de verbo recíproco, pede plural, o que torna a opção confusa.",
-      "macete": "Deve haver: sempre singular.",
-      "erroComum": "Escrever devem haver por causa do plural.",
-      "comoBancaPensa": "A primeira já resolve; as demais trazem casos especiais."
-    },
-    "textoApoio": "A chegada do século XXI vem marcada com algumas características: o mundo globalizado e a emergência de uma nova sociedade que se convencionou chamar de sociedade do conhecimento. Tal cenário traz inúmeras transformações em todos os setores da vida humana. O progresso tecnológico é evidente, e a importância dada à informação é incontestável. O progresso tecnológico atua, principalmente, como facilitador no processo comunicacional. Agora é possível processar, armazenar, recuperar e comunicar informação em qualquer formato, sem interferência de fatores como distância, tempo ou volume. Para González de Gómez, \"trata-se de uma revolução que agrega novas capacidades à inteligência humana e muda o modo de trabalharmos juntos e vivermos juntos\".\n\n              O mundo globalizado da sociedade do conhecimento trouxe mudanças significativas ao mundo do trabalho. O conceito de emprego está sendo substituído pelo de trabalho. A atividade produtiva passa a depender de conhecimentos, e o trabalhador deverá ser um sujeito criativo, crítico e pensante, preparado para agir e se adaptar rapidamente às mudanças dessa nova sociedade.\n\n              O diploma passa a não significar necessariamente uma garantia de emprego. A empregabilidade está relacionada à qualificação pessoal; as competências técnicas deverão estar associadas à capacidade de decisão, de adaptação a novas situações, de comunicação oral e escrita, de trabalho em equipe. O profissional será valorizado na medida da sua habilidade para estabelecer relações e de assumir liderança. Para Drucker, \"os principais grupos sociais da sociedade do conhecimento serão os 'trabalhadores do conhecimento\"', pessoas capazes de alocar conhecimentos para incrementar a produtividade e gerar inovação.\n\n              Na perspectiva do trabalho na sociedade do conhecimento, a criatividade e a disposição para capacitação permanente serão requeridas e valorizadas. As tecnologias de informação e comunicação estão modificando as situações de trabalho, e as máquinas passaram a executar tarefas rotineiras em substituição aos seres humanos. Neste ambiente de mudanças, \"a construção do conhecimento já não é mais produto unilateral de seres humanos isolados, mas de uma vasta colaboração cognitiva distribuída, da qual participam aprendentes humanos e sistemas cognitivos artificiais\"3. Constata-se, também, que esse é um processo sem possibilidade de reversão. O que fazer? Os seres humanos terão de alterar suas expectativas de emprego e modificar as suas relações com o trabalho.\n\n             Nesta conjuntura, em que a mudança tecnológica é a regra, buscar condições para ancorar a preparação do profissional do futuro requer uma estratégia diferenciada. Este profissional deverá interagir com máquinas sofisticadas e inteligentes, será um agente no processo de tomada de decisão. Além disso, o seu valor no mercado será estimado com base em seu dinamismo, em sua criatividade e em seu empreendedorismo. Todos esses fatores evidenciam que só a educação será capaz de preparar as pessoas para enfrentar os desafios dessa nova sociedade.\n\nhttps://www.scielo.br/j/ci/a/gWXNXC6dFZk3xybGWfm6jDj/?lang=pt"
   },
   {
     "id": "PCPE-58093",
@@ -158,7 +117,7 @@ const QUESTOES_PCPE_LOTE425 = [
       "palavraCritica": "em que a frase está correta"
     },
     "comentario": {
-      "resolucao": "E. A maioria dos alunos aprovados elogiou é concordância correta.\n\nAlternativa por alternativa:\nA) Errada: Errada: haver impessoal pede deve haver.\nB) Errada: Errada: fazer indicando tempo pede faz.\nC) Errada: Errada: mais de um pede o verbo no singular.\nD) Errada: Errada: existir pede devem existir.\nE) Certa: Correta: o partitivo admite o singular.",
+      "resolucao": "E. A maioria dos alunos aprovados elogiou é concordância correta.\n\nAlternativa por alternativa:\nA) Errada: Haver impessoal pede deve haver.\nB) Errada: Fazer indicando tempo pede faz.\nC) Errada: Mais de um pede o verbo no singular.\nD) Errada: Existir pede devem existir.\nE) Certa: O partitivo admite o singular.",
       "fundamento": "Casos clássicos de concordância\n\nA maioria dos alunos admite o verbo no singular, concordando com o núcleo maioria, ou no plural, atraído por alunos; a frase com elogiou está certa. Devem haver viola a impessoalidade de haver. Fazem dez anos erra por fazer temporal ser impessoal. Mais de um candidato desistiu, pois a expressão pede o singular, salvo ideia de reciprocidade ou repetição. Deve existir soluções erra porque existir é pessoal e concorda com o sujeito soluções.",
       "macete": "Deve haver, mas devem existir.",
       "erroComum": "Trocar a regra de haver pela de existir.",
@@ -198,7 +157,7 @@ const QUESTOES_PCPE_LOTE425 = [
       "palavraCritica": "inteiramente redigida em conformidade"
     },
     "comentario": {
-      "resolucao": "C. Devem existir critérios que tornem recuperáveis os dados.\n\nAlternativa por alternativa:\nA) Errada: Errada: fazem anos e cuja relevância permanecem estão incorretos.\nB) Errada: Errada: existir pede plural e acessíveis concorda com mensagens.\nC) Certa: Correta: sujeito plural, verbos e adjetivo concordam.\nD) Errada: Errada: tratar-se de é impessoal no singular e dificulta precisa de ajuste.\nE) Errada: Errada: houveram é erro e o predicativo não concorda.",
+      "resolucao": "C. Devem existir critérios que tornem recuperáveis os dados.\n\nAlternativa por alternativa:\nA) Errada: Fazem anos e cuja relevância permanecem estão incorretos.\nB) Errada: Existir pede plural e acessíveis concorda com mensagens.\nC) Certa: Sujeito plural, verbos e adjetivo concordam.\nD) Errada: Tratar-se de é impessoal no singular e dificulta precisa de ajuste.\nE) Errada: Houveram é erro e o predicativo não concorda.",
       "fundamento": "Concordância em período com relativos\n\nEm devem existir critérios, o verbo pessoal existir concorda com critérios, e o auxiliar acompanha. Que tornem concorda com critérios, recuperáveis com dados, e cuja relevância foi reconhecida respeita o singular de relevância. Fazer temporal é impessoal. Tratar-se de fica na terceira do singular. O predicativo deve concordar com o sujeito plural, como em acessíveis as mensagens e arriscadas e necessárias para escolhas. E houve, e não houveram. Vale conferir cada relativo pelo antecedente antes de marcar.",
       "macete": "Critérios existem; anos faz.",
       "erroComum": "Concordar o predicativo com o último nome.",
@@ -238,7 +197,7 @@ const QUESTOES_PCPE_LOTE425 = [
       "palavraCritica": "alterados ou reescritos no plural"
     },
     "comentario": {
-      "resolucao": "E. Verificam o cumprimento e a regularidade, observadas as restrições e as regras.\n\nAlternativa por alternativa:\nA) Errada: Errada: existir é pessoal e observado não concorda com as regras.\nB) Errada: Errada: haver impessoal não admite devem haver.\nC) Errada: Errada: pode existir precisa ir ao plural.\nD) Errada: Errada: devem haver é erro e observados não concorda com restrições.\nE) Certa: Correta: verbo com sujeito composto e particípio concordam.",
+      "resolucao": "E. Verificam o cumprimento e a regularidade, observadas as restrições e as regras.\n\nAlternativa por alternativa:\nA) Errada: Existir é pessoal e observado não concorda com as regras.\nB) Errada: Haver impessoal não admite devem haver.\nC) Errada: Pode existir precisa ir ao plural.\nD) Errada: Devem haver é erro e observados não concorda com restrições.\nE) Certa: Verbo com sujeito composto e particípio concordam.",
       "fundamento": "Flexão com sujeito composto\n\nCom se apassivador, o verbo concorda com o sujeito paciente: se verifica o cumprimento, se verificam o cumprimento e a regularidade. O particípio observadas concorda com restrições e regras, ambos femininos. Existir varia: existem cinco modalidades, e podem existir. Haver existencial não se flexiona, nem na locução. Antes de substantivos coordenados de gêneros diferentes, o particípio concorda com o mais próximo ou vai ao masculino plural.",
       "macete": "Passiva sintética segue o sujeito paciente.",
       "erroComum": "Flexionar haver em locuções.",
@@ -279,7 +238,7 @@ const QUESTOES_PCPE_LOTE425 = [
       "palavraCritica": "propostas de reescrita e adaptação"
     },
     "comentario": {
-      "resolucao": "B. I e II são corretas; o relativo em que obriga a próclise.\n\nAlternativa por alternativa:\nA) Errada: Errada: a II também é correta. Por isso, não serve.\nB) Certa: Correta: ênclise no infinitivo e concordância plural valem.\nC) Errada: Errada: III é falsa. Por isso, não serve.\nD) Errada: Errada: III não se sustenta. Por isso, não serve.\nE) Errada: Errada: a III está errada. Por isso, não serve.",
+      "resolucao": "B. I e II são corretas; o relativo em que obriga a próclise.\n\nAlternativa por alternativa:\nA) Errada: A II também é correta. Por isso, não serve.\nB) Certa: Ênclise no infinitivo e concordância plural valem.\nC) Errada: III é falsa. Por isso, não serve.\nD) Errada: III não se sustenta. Por isso, não serve.\nE) Errada: A III está errada. Por isso, não serve.",
       "fundamento": "Colocação e concordância\n\nDepois de preposição e de e, o infinitivo admite próclise ou ênclise: para se adaptar ou adaptar-se, o que confirma a I. Em evidenciam-se todos esses fatores, o verbo concorda no plural com o sujeito paciente, o que a II apresenta como correto segundo a banca. Na III, o pronome relativo que, após em, atrai o pronome: em que se insere. A ênclise em que insere-se contraria a norma, e não há facultatividade. O mesmo vale depois de pronomes relativos como quem, cujo e onde.",
       "macete": "Palavra atrativa: próclise obrigatória.",
       "erroComum": "Achar a ênclise sempre possível.",
@@ -320,7 +279,7 @@ const QUESTOES_PCPE_LOTE425 = [
       "palavraCritica": "reescrita que permanece integralmente conforme"
     },
     "comentario": {
-      "resolucao": "D. O o divulgou, não lhes havia comunicado e se a tivesse anunciado.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se usa ênclise ao particípio.\nB) Errada: Errada: a conjunção depois que atrai o pronome: o divulgou.\nC) Errada: Errada: o não atrai lhes antes do auxiliar.\nD) Certa: Correta: todas as colocações seguem a atração e preservam os referentes.\nE) Errada: Errada: após talvez, o futuro do pretérito não aceita a mesóclise.",
+      "resolucao": "D. O o divulgou, não lhes havia comunicado e se a tivesse anunciado.\n\nAlternativa por alternativa:\nA) Errada: Não se usa ênclise ao particípio.\nB) Errada: A conjunção depois que atrai o pronome: o divulgou.\nC) Errada: O não atrai lhes antes do auxiliar.\nD) Certa: Todas as colocações seguem a atração e preservam os referentes.\nE) Errada: Após talvez, o futuro do pretérito não aceita a mesóclise.",
       "fundamento": "Atração pronominal\n\nConjunções subordinativas, como depois que e se, advérbios, como não e talvez, e expressões interrogativas atraem o pronome para antes do verbo. Por isso: depois que a comissão o divulgou, por que não lhes havia comunicado, se a tivesse anunciado e talvez lhe atribuíssem. O particípio nunca recebe ênclise. A mesóclise só cabe no futuro quando não há palavra atrativa. Os referentes permanecem: o parecer, os técnicos, a mudança e o relator.",
       "macete": "Particípio não aceita ênclise.",
       "erroComum": "Usar mesóclise depois de palavra atrativa.",
@@ -361,7 +320,7 @@ const QUESTOES_PCPE_LOTE425 = [
       "palavraCritica": "totalmente de acordo com a norma-padrão"
     },
     "comentario": {
-      "resolucao": "D. O leitor identificou-se: após o sujeito expresso, a ênclise é aceita.\n\nAlternativa por alternativa:\nA) Errada: Errada: a negação atrai o pronome para antes do verbo.\nB) Errada: Errada: o pronome relativo que atrai me.\nC) Errada: Errada: a frase não pode começar com o pronome oblíquo.\nD) Certa: Correta: sem palavra atrativa, próclise ou ênclise servem.\nE) Errada: Errada: o pronome indefinido alguém atrai o.",
+      "resolucao": "D. O leitor identificou-se: após o sujeito expresso, a ênclise é aceita.\n\nAlternativa por alternativa:\nA) Errada: A negação atrai o pronome para antes do verbo.\nB) Errada: O pronome relativo que atrai me.\nC) Errada: A frase não pode começar com o pronome oblíquo.\nD) Certa: Sem palavra atrativa, próclise ou ênclise servem.\nE) Errada: O pronome indefinido alguém atrai o.",
       "fundamento": "Colocação pronominal\n\nA próclise é obrigatória quando há atração: palavra negativa, pronome relativo, pronome indefinido, advérbio e conjunção subordinativa. Não se preocupe, a pessoa que me ajudou e alguém o viu são corretas na forma original. Iniciar período com oblíquo, como nos comunique, contraria a norma escrita. Com sujeito substantivo, sem atração, são aceitas as duas posições: o leitor se identificou e o leitor identificou-se.",
       "macete": "Sem palavra atrativa, escolha livre após o sujeito.",
       "erroComum": "Permitir ênclise depois de não ou que.",
@@ -402,8 +361,8 @@ const QUESTOES_PCPE_LOTE425 = [
       "palavraCritica": "substituição correta dos verbos em destaque"
     },
     "comentario": {
-      "resolucao": "C. Aspirava ao, acarretaria e selecionaria mantêm regência e sentido.\n\nAlternativa por alternativa:\nA) Errada: Errada: aspirar no sentido de desejar pede a.\nB) Errada: Errada: antes os altera a regência e o sentido.\nC) Certa: Correta: aspirar a, acarretar sem preposição e selecionar direto.\nD) Errada: Errada: preferir não admite antes, que é pleonasmo.\nE) Errada: Errada: optar pede por, e não admite mais os.",
-      "fundamento": "Regência dos três verbos\n\nVisar a, no sentido de almejar, equivale a aspirar a, transitivo indireto. Implicar no sentido de acarretar é transitivo direto, sem em. Escolher novidades em vez de promessas pode ser trocado por selecionar, também direto. Preferir já contém a ideia de antes e não aceita reforços como antes ou mais. Optar exige a preposição por. Aspirar sem preposição significa inspirar, sorver o ar, o que mudaria o sentido.",
+      "resolucao": "C. Aspirava ao, acarretaria e selecionaria mantêm regência e sentido.\n\nAlternativa por alternativa:\nA) Errada: Aspirar no sentido de desejar pede a.\nB) Errada: Antes os altera a regência e o sentido.\nC) Certa: Aspirar a, acarretar sem preposição e selecionar direto.\nD) Errada: Preferir não admite antes, que é pleonasmo.\nE) Errada: Optar pede por, e não admite mais os.",
+      "fundamento": "Regência dos três verbos\n\nVisar a, no sentido de almejar, equivale a aspirar a, transitivo indireto. Implicar no sentido de acarretar é transitivo direto, sem em. Escolher os resultados em vez de promessas pode ser trocado por selecionar, também direto. Preferir já contém a ideia de antes e não aceita reforços como antes ou mais. Optar exige a preposição por. Aspirar sem preposição significa inspirar, sorver o ar, o que mudaria o sentido.",
       "macete": "Aspirar a: desejar; aspirar: inalar.",
       "erroComum": "Usar implicar em no sentido de acarretar.",
       "comoBancaPensa": "Três trocas simultâneas derrubam quatro opções."
@@ -442,7 +401,7 @@ const QUESTOES_PCPE_LOTE425 = [
       "palavraCritica": "regência verbal ou nominal correta"
     },
     "comentario": {
-      "resolucao": "B. Obedecer pede a preposição a: aos critérios.\n\nAlternativa por alternativa:\nA) Errada: Errada: preferir pede a, e não do que.\nB) Certa: Correta: obedeceu aos critérios respeita a regência.\nC) Errada: Errada: informar pede uma coisa e uma pessoa sem duplicar preposição.\nD) Errada: Errada: esquecer-se pede de, ou esquecer sem preposição.\nE) Errada: Errada: visar no sentido de almejar pede a.",
+      "resolucao": "B. Obedecer pede a preposição a: aos critérios.\n\nAlternativa por alternativa:\nA) Errada: Preferir pede a, e não do que.\nB) Certa: Obedeceu aos critérios respeita a regência.\nC) Errada: Informar pede uma coisa e uma pessoa sem duplicar preposição.\nD) Errada: Esquecer-se pede de, ou esquecer sem preposição.\nE) Errada: Visar no sentido de almejar pede a.",
       "fundamento": "Regências frequentes\n\nObedecer é transitivo indireto e rege a preposição a, mesmo com coisas: obedeceu aos critérios. Preferir segue a estrutura preferir uma coisa a outra, sem do que. Informar aceita informar alguém de algo ou informar algo a alguém; informei-lhe do usa dois complementos indiretos. Esquecer é transitivo direto, e esquecer-se pede de: esqueci meu material ou esqueci-me do meu material. Visar, almejar, pede a: viso a um futuro. No sentido de mirar ou dar visto, visar é direto, como em visar o alvo.",
       "macete": "Obedecer e desobedecer: sempre a.",
       "erroComum": "Escrever prefiro isso do que aquilo.",

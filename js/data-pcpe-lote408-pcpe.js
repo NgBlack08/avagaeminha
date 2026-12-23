@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE408 = [
       "palavraCritica": "acerca da acumulação de cargos"
     },
     "comentario": {
-      "resolucao": "D. O comissionado pode exercer interinamente outro cargo em comissão, sem prejuízo do atual.\n\nAlternativa por alternativa:\nA) Errada: Errada: acumular dois efetivos com um terceiro em comissão não é permitido.\nB) Errada: Errada: a vedação alcança a administração indireta.\nC) Errada: Errada: proventos de emprego público com contrato temporário não são vedados assim.\nD) Certa: Correta: é a exceção do art. 9º, parágrafo único.\nE) Errada: Errada: a participação em conselho de estatal pode ser remunerada.",
+      "resolucao": "D. O comissionado pode exercer interinamente outro cargo em comissão, sem prejuízo do atual.\n\nAlternativa por alternativa:\nA) Errada: Acumular dois efetivos com um terceiro em comissão não é permitido.\nB) Errada: A vedação alcança a administração indireta.\nC) Errada: Proventos de emprego público com contrato temporário não são vedados assim.\nD) Certa: É a exceção do art. 9º, parágrafo único.\nE) Errada: A participação em conselho de estatal pode ser remunerada.",
       "fundamento": "Lei 8.112/1990, arts. 9º, parágrafo único, e 119\n\nO parágrafo único do art. 9º permite que o ocupante de cargo em comissão ou de natureza especial seja nomeado para exercer interinamente outro cargo de confiança, sem prejuízo das atribuições do atual, optando pela remuneração de um deles. O art. 119 proíbe mais de um cargo em comissão, salvo essa hipótese, e o seu parágrafo único admite a remuneração por conselhos de empresas públicas e sociedades de economia mista.",
       "macete": "Interino: exerce os dois, recebe por um.",
       "erroComum": "Negar a remuneração de conselho de estatal.",
@@ -72,8 +72,8 @@ const QUESTOES_PCPE_LOTE408 = [
       "palavraCritica": "acumulação remunerada de cargos públicos"
     },
     "comentario": {
-      "resolucao": "C. As exceções constitucionais à vedação de acumular são taxativas.\n\nAlternativa por alternativa:\nA) Errada: Errada: a Constituição não limita o magistério ao ensino fundamental.\nB) Errada: Errada: a vedação alcança as sociedades controladas indiretamente.\nC) Certa: Correta: só se acumula nas hipóteses previstas na Constituição.\nD) Errada: Errada: na saúde são no máximo dois cargos, e não três.",
-      "fundamento": "CF, art. 37, XVI e XVII\n\nO art. 37, XVI, veda a acumulação e enumera as exceções: dois cargos de professor, um de professor com outro técnico ou científico e dois de profissionais de saúde. Por serem exceções, interpretam-se restritivamente. O inciso XVII estende a proibição a empregos e funções, inclusive em sociedades controladas, direta ou indiretamente, pelo poder público. Há ainda outras hipóteses constitucionais expressas, como a do juiz que leciona. Na prova, desconfie de alternativas que criem exigências não escritas, como o nível de ensino do professor, ou que alterem o número máximo de vínculos.",
+      "resolucao": "C. As exceções constitucionais à vedação de acumular são taxativas.\n\nAlternativa por alternativa:\nA) Errada: A Constituição não limita o magistério ao ensino fundamental.\nB) Errada: A vedação alcança as sociedades controladas indiretamente.\nC) Certa: Só se acumula nas hipóteses previstas na Constituição.\nD) Errada: Na saúde são no máximo dois cargos, e não três.",
+      "fundamento": "CF, art. 37, XVI e XVII\n\nO art. 37, XVI, veda a acumulação e enumera as exceções: dois cargos de professor, um de professor com outro de qualquer natureza (redação da EC 138/2025) e dois de profissionais de saúde. Por serem exceções, interpretam-se restritivamente. O inciso XVII estende a proibição a empregos e funções, inclusive em sociedades controladas, direta ou indiretamente, pelo poder público. Há ainda outras hipóteses constitucionais expressas, como a do juiz que leciona. Na prova, desconfie de alternativas que criem exigências não escritas, como o nível de ensino do professor, ou que alterem o número máximo de vínculos.",
       "macete": "Regra proíbe; exceções são fechadas.",
       "erroComum": "Ampliar o número de cargos de saúde.",
       "comoBancaPensa": "Opções ampliam ou restringem por um detalhe."
@@ -111,7 +111,7 @@ const QUESTOES_PCPE_LOTE408 = [
       "palavraCritica": "cargos públicos que permitem a uma mesma pessoa a acumulação"
     },
     "comentario": {
-      "resolucao": "C. Médico militar e médico estadual, ingressados antes de 1988, podem acumular.\n\nAlternativa por alternativa:\nA) Errada: Errada: três cargos ultrapassam o limite de dois vínculos.\nB) Errada: Errada: dois cargos de advogado não estão nas exceções.\nC) Certa: Correta: o ADCT assegurou a acumulação de profissionais de saúde anterior.\nD) Errada: Errada: militar da reserva não acumula com esse cargo civil fora das exceções.\nE) Errada: Errada: três cargos de magistério ultrapassam o limite constitucional.",
+      "resolucao": "C. Médico militar e médico estadual, ingressados antes de 1988, podem acumular.\n\nAlternativa por alternativa:\nA) Errada: Três cargos ultrapassam o limite de dois vínculos.\nB) Errada: Dois cargos de advogado não estão nas exceções.\nC) Certa: O ADCT assegurou a acumulação de profissionais de saúde anterior.\nD) Errada: Militar da reserva não acumula com esse cargo civil fora das exceções.\nE) Errada: Três cargos de magistério ultrapassam o limite constitucional.",
       "fundamento": "CF, art. 37, XVI; ADCT, art. 17\n\nO art. 17 do ADCT protegeu quem exercia, na promulgação da Constituição, cumulativamente dois cargos ou empregos de médico, inclusive o médico militar, e de profissionais de saúde na administração direta ou indireta. Fora disso, as exceções do art. 37 permitem no máximo dois cargos. A Emenda Constitucional 77/2014 ainda estendeu a possibilidade aos militares profissionais de saúde. Para resolver, conte os vínculos primeiro: três ou mais já eliminam a opção, salvo previsão constitucional expressa.",
       "macete": "No máximo dois, nas hipóteses fechadas.",
       "erroComum": "Aceitar três vínculos se houver horário.",
@@ -150,7 +150,7 @@ const QUESTOES_PCPE_LOTE408 = [
       "palavraCritica": "regras para o ingresso de estrangeiros"
     },
     "comentario": {
-      "resolucao": "A. Lei ordinária estadual pode disciplinar o acesso de estrangeiros: a ação é improcedente.\n\nAlternativa por alternativa:\nA) Certa: Correta: a Constituição diz na forma da lei, e basta lei ordinária.\nB) Errada: Errada: o rol não é taxativo e a lei é necessária.\nC) Errada: Errada: não se exige lei complementar.\nD) Errada: Errada: a Constituição admite o acesso de estrangeiros.\nE) Errada: Errada: não é preciso emenda constitucional para regular.",
+      "resolucao": "A. Lei ordinária estadual pode disciplinar o acesso de estrangeiros: a ação é improcedente.\n\nAlternativa por alternativa:\nA) Certa: A Constituição diz na forma da lei, e basta lei ordinária.\nB) Errada: O rol não é taxativo e a lei é necessária.\nC) Errada: Não se exige lei complementar.\nD) Errada: A Constituição admite o acesso de estrangeiros.\nE) Errada: Não é preciso emenda constitucional para regular.",
       "fundamento": "CF, art. 37, I\n\nO art. 37, I, diz que os cargos, empregos e funções são acessíveis aos brasileiros que preencham os requisitos legais, “assim como aos estrangeiros, na forma da lei”. Quando a Constituição pede lei sem qualificá-la, trata-se de lei ordinária; lei complementar só quando expressamente exigida. A norma é de eficácia limitada: depende da lei para permitir o ingresso, o que o Estado fez no caso. A norma estadual que abre cargos a estrangeiros apenas dá execução ao comando constitucional, sem criar direito novo contrário a ele.",
       "macete": "Na forma da lei = lei ordinária.",
       "erroComum": "Exigir lei complementar sem previsão.",
@@ -189,7 +189,7 @@ const QUESTOES_PCPE_LOTE408 = [
       "palavraCritica": "disposições constitucionais referentes a cargos públicos"
     },
     "comentario": {
-      "resolucao": "A. Cargos são acessíveis a brasileiros e, na forma da lei, a estrangeiros.\n\nAlternativa por alternativa:\nA) Certa: Correta: reproduz o art. 37, I. É a resposta.\nB) Errada: Errada: o concurso vale também para emprego público.\nC) Errada: Errada: o prazo de validade admite uma prorrogação.\nD) Errada: Errada: a associação sindical do servidor civil é livre.\nE) Errada: Errada: funções de confiança são exclusivas de servidores efetivos.",
+      "resolucao": "A. Cargos são acessíveis a brasileiros e, na forma da lei, a estrangeiros.\n\nAlternativa por alternativa:\nA) Certa: Reproduz o art. 37, I. É a resposta.\nB) Errada: O concurso vale também para emprego público.\nC) Errada: O prazo de validade admite uma prorrogação.\nD) Errada: A associação sindical do servidor civil é livre.\nE) Errada: Funções de confiança são exclusivas de servidores efetivos.",
       "fundamento": "CF, art. 37, I a VI\n\nO art. 37, I, admite brasileiros que preencham os requisitos legais e estrangeiros na forma da lei. O inciso II exige concurso para cargo e emprego; o III fixa validade de até dois anos, prorrogável uma vez por igual período; o V reserva funções de confiança a efetivos; e o VI garante ao servidor civil a livre associação sindical. Os distratores invertem cada um desses incisos. Repare que o dispositivo trata brasileiros e estrangeiros de forma distinta: para os primeiros bastam os requisitos legais, para os segundos é preciso lei que autorize.",
       "macete": "Art. 37, I: brasileiros e estrangeiros na forma da lei.",
       "erroComum": "Vedar a prorrogação do concurso.",
@@ -228,7 +228,7 @@ const QUESTOES_PCPE_LOTE408 = [
       "palavraCritica": "No que se refere à administração pública"
     },
     "comentario": {
-      "resolucao": "C. O concurso vale até dois anos, prorrogável uma vez por igual período.\n\nAlternativa por alternativa:\nA) Errada: Errada: os estrangeiros podem ter acesso na forma da lei.\nB) Errada: Errada: o servidor civil tem direito à associação sindical.\nC) Certa: Correta: reproduz o art. 37, III. É a resposta.\nD) Errada: Errada: o vereador pode acumular se houver compatibilidade.\nE) Errada: Errada: a contratação temporária é admitida na administração.",
+      "resolucao": "C. O concurso vale até dois anos, prorrogável uma vez por igual período.\n\nAlternativa por alternativa:\nA) Errada: Os estrangeiros podem ter acesso na forma da lei.\nB) Errada: O servidor civil tem direito à associação sindical.\nC) Certa: Reproduz o art. 37, III. É a resposta.\nD) Errada: O vereador pode acumular se houver compatibilidade.\nE) Errada: A contratação temporária é admitida na administração.",
       "fundamento": "CF, art. 37, III\n\nO art. 37, III, estabelece que o prazo de validade do concurso público será de até dois anos, prorrogável uma vez por igual período. A prorrogação é faculdade da Administração. O art. 38, III, permite ao vereador somar remunerações quando houver compatibilidade, e o inciso IX prevê a contratação temporária para necessidade excepcional. O inciso VI assegura a sindicalização do servidor civil. Dentro do prazo, o candidato aprovado nas vagas tem direito à nomeação, e a prioridade sobre novos concursados é garantida pelo inciso IV.",
       "macete": "Dois anos mais dois, uma só vez.",
       "erroComum": "Achar que o vereador sempre se afasta.",
@@ -267,7 +267,7 @@ const QUESTOES_PCPE_LOTE408 = [
       "palavraCritica": "preenchimento de vagas na administração pública federal"
     },
     "comentario": {
-      "resolucao": "E. Cargo e emprego na administração direta e indireta exigem concurso.\n\nAlternativa por alternativa:\nA) Errada: Errada: o emprego público também exige concurso.\nB) Errada: Errada: não há obrigação geral de dedicação exclusiva.\nC) Errada: Errada: a Constituição determina prazo de validade.\nD) Errada: Errada: estrangeiros também podem ter acesso na forma da lei.\nE) Certa: Correta: o concurso vale para a administração direta e indireta.",
+      "resolucao": "E. Cargo e emprego na administração direta e indireta exigem concurso.\n\nAlternativa por alternativa:\nA) Errada: O emprego público também exige concurso.\nB) Errada: Não há obrigação geral de dedicação exclusiva.\nC) Errada: A Constituição determina prazo de validade.\nD) Errada: Estrangeiros também podem ter acesso na forma da lei.\nE) Certa: O concurso vale para a administração direta e indireta.",
       "fundamento": "CF, art. 37, caput e II\n\nO art. 37 alcança a administração direta e indireta de todos os Poderes, e o inciso II condiciona a investidura em cargo ou emprego público à aprovação prévia em concurso de provas ou de provas e títulos, ressalvados os cargos em comissão. Assim, também as empresas públicas e sociedades de economia mista admitem por concurso. O prazo é obrigatório e a dedicação exclusiva depende de lei do cargo. A exceção é o cargo em comissão, de livre nomeação e exoneração, além das contratações temporárias autorizadas em lei.",
       "macete": "Cargo ou emprego, direta ou indireta: concurso.",
       "erroComum": "Dispensar concurso nas estatais.",
@@ -306,7 +306,7 @@ const QUESTOES_PCPE_LOTE408 = [
       "palavraCritica": "A respeito dos agentes públicos, julgue os"
     },
     "comentario": {
-      "resolucao": "A. Apenas o item II está certo.\n\nAlternativa por alternativa:\nA) Certa: Correta: só o item II está de acordo com a Constituição.\nB) Errada: Errada: o item III é falso. Por isso, não serve.\nC) Errada: Errada: o item I é falso, pois agentes políticos são eleitos ou nomeados.\nD) Errada: Errada: os itens I e III são falsos.\nE) Errada: Errada: nem todos os itens são verdadeiros.",
+      "resolucao": "A. Apenas o item II está certo.\n\nAlternativa por alternativa:\nA) Certa: Só o item II está de acordo com a Constituição.\nB) Errada: O item III é falso. Por isso, não serve.\nC) Errada: O item I é falso, pois agentes políticos são eleitos ou nomeados.\nD) Errada: Os itens I e III são falsos.\nE) Errada: Nem todos os itens são verdadeiros.",
       "fundamento": "CF, arts. 37, II, 39, § 1º, e 41\n\nO item I erra porque agentes políticos chegam ao cargo por eleição ou nomeação, sem concurso. O II reproduz o art. 39, § 1º, sobre os critérios de vencimento. O III inventa estabilidade de dez anos para empregados públicos, que não adquirem a estabilidade do art. 41 e se submetem à legislação trabalhista. A estabilidade é própria do servidor de cargo efetivo. Leia cada item isoladamente, pois a combinação certa aparece só depois de eliminados os falsos.",
       "macete": "Político não faz concurso; celetista não é estável.",
       "erroComum": "Aceitar a estabilidade decenal.",
@@ -345,7 +345,7 @@ const QUESTOES_PCPE_LOTE408 = [
       "palavraCritica": "disposições constitucionais e doutrinárias a respeito de cargos"
     },
     "comentario": {
-      "resolucao": "A. Estão certos apenas os itens I e II.\n\nAlternativa por alternativa:\nA) Certa: Correta: os itens I e II estão de acordo com a lei e a doutrina.\nB) Errada: Errada: o item III é falso, pois função pode existir sem concurso.\nC) Errada: Errada: os itens III e IV são falsos.\nD) Errada: Errada: o item IV é falso, pois o comissionado pode ser de fora.\nE) Errada: Errada: os itens III e IV são falsos.",
+      "resolucao": "A. Estão certos apenas os itens I e II.\n\nAlternativa por alternativa:\nA) Certa: Os itens I e II estão de acordo com a lei e a doutrina.\nB) Errada: O item III é falso, pois função pode existir sem concurso.\nC) Errada: Os itens III e IV são falsos.\nD) Errada: O item IV é falso, pois o comissionado pode ser de fora.\nE) Errada: Os itens III e IV são falsos.",
       "fundamento": "CF, art. 37, I, II e V\n\nCargos, empregos e funções são acessíveis a brasileiros e estrangeiros na forma da lei. Função é o conjunto de atribuições que pode existir sem cargo, como a do contratado temporário ou a função de confiança. O concurso é exigido para cargo e emprego efetivos, mas não para a função temporária. Os cargos em comissão admitem pessoas sem vínculo efetivo, respeitado o percentual mínimo de servidores de carreira. Lembre que as funções de confiança, ao contrário, são privativas de quem ocupa cargo efetivo.",
       "macete": "Função pode existir sem cargo.",
       "erroComum": "Exigir concurso para toda função.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE408 = [
       "palavraCritica": "normas constitucionais que regem os servidores públicos"
     },
     "comentario": {
-      "resolucao": "B. Estão certos apenas os itens I e IV.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item II é falso. Por isso, não serve.\nB) Certa: Correta: os itens I e IV refletem a Constituição.\nC) Errada: Errada: os itens II e III são falsos.\nD) Errada: Errada: o item III é falso, pois o comissionado puro é do regime geral.\nE) Errada: Errada: os itens II e III são falsos.",
+      "resolucao": "B. Estão certos apenas os itens I e IV.\n\nAlternativa por alternativa:\nA) Errada: O item II é falso. Por isso, não serve.\nB) Certa: Os itens I e IV refletem a Constituição.\nC) Errada: Os itens II e III são falsos.\nD) Errada: O item III é falso, pois o comissionado puro é do regime geral.\nE) Errada: Os itens II e III são falsos.",
       "fundamento": "CF, arts. 37, I, V e XVII, e 40, § 13\n\nO item I está certo: o estrangeiro acessa cargos na forma da lei. O II é falso, porque o art. 37, XVII, alcança sociedades de economia mista. O III também é falso: o art. 40, § 13, submete o ocupante exclusivamente de cargo em comissão ao regime geral de previdência social. O IV repete o art. 37, V, sobre funções de confiança e cargos em comissão. Guarde os quatro pontos, que aparecem juntos com frequência em provas de administração pública.",
       "macete": "Comissionado puro: INSS.",
       "erroComum": "Dar regime próprio a todo servidor.",
@@ -423,8 +423,8 @@ const QUESTOES_PCPE_LOTE408 = [
       "palavraCritica": "regime jurídico e o previdenciário"
     },
     "comentario": {
-      "resolucao": "B. Os titulares de cargo efetivo têm regime próprio, distinto do regime geral.\n\nAlternativa por alternativa:\nA) Errada: Errada: litígio de estatutário vai à Justiça comum.\nB) Certa: Correta: o art. 40 cria o regime próprio para os efetivos.\nC) Errada: Errada: seguro-desemprego e piso proporcional não foram estendidos.\nD) Errada: Errada: a decisão sobre regime único não alcança a administração indireta de direito privado.\nE) Errada: Errada: temporários têm regime especial, e não o mesmo dos permanentes.",
-      "fundamento": "CF, arts. 39, § 3º, e 40\n\nO art. 40 prevê regime próprio de previdência para os servidores titulares de cargos efetivos, sem prejuízo de o ente que não o tenha instituído vinculá-los ao regime geral. O art. 39, § 3º, estende aos servidores apenas parte dos direitos trabalhistas, sem seguro-desemprego nem piso. Causas entre Estado e estatutário são da Justiça comum, e o temporário segue a lei específica que o contrata.",
+      "resolucao": "B. Os titulares de cargo efetivo têm regime próprio, distinto do regime geral.\n\nAlternativa por alternativa:\nA) Errada: Litígio de estatutário vai à Justiça comum.\nB) Certa: O art. 40 cria o regime próprio para os efetivos.\nC) Errada: Seguro-desemprego e piso proporcional não foram estendidos.\nD) Errada: A decisão sobre regime único não alcança a administração indireta de direito privado.\nE) Errada: Temporários têm regime especial, e não o mesmo dos permanentes.",
+      "fundamento": "CF, arts. 39, § 3º, e 40\n\nO art. 40 prevê regime próprio de previdência para os servidores titulares de cargos efetivos, sem prejuízo de o ente que não o tenha instituído vinculá-los ao regime geral. O art. 39, § 3º, estende aos servidores apenas parte dos direitos trabalhistas, sem seguro-desemprego nem piso. Causas entre Estado e estatutário são da Justiça comum, e o temporário segue a lei específica que o contrata. A cautelar citada na alternativa D está superada: no julgamento de mérito da ADI 2.135, o STF manteve a EC 19/1998, e o regime jurídico único deixou de ser obrigatório.",
       "macete": "Efetivo: regime próprio.",
       "erroComum": "Estender todos os direitos da CLT.",
       "comoBancaPensa": "A opção correta é a regra geral."

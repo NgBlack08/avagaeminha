@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "mantida a correção do último período"
     },
     "comentario": {
-      "resolucao": "E. O dois-pontos separa duas partes com sentido completo e pode ceder lugar ao ponto, desde que o Se comece com maiúscula.\n\nAlternativa por alternativa:\nA) Errada: Errada: a vírgula encerra o adjunto adverbial anteposto e não deve sumir.\nB) Errada: Errada: após dois-pontos a continuação é em minúscula, salvo nome próprio ou citação.\nC) Errada: Errada: a vírgula após o parêntese fecha a oração condicional antes da principal.\nD) Errada: Errada: a vírgula juntaria duas orações principais sem conectivo, em período confuso.\nE) Certa: Correta: o ponto separa o período e a maiúscula é então obrigatória.",
+      "resolucao": "E. O dois-pontos separa duas partes com sentido completo e pode ceder lugar ao ponto, desde que o Se comece com maiúscula.\n\nAlternativa por alternativa:\nA) Errada: A vírgula encerra o adjunto adverbial anteposto e não deve sumir.\nB) Errada: Após dois-pontos a continuação é em minúscula, salvo nome próprio ou citação.\nC) Errada: A vírgula após o parêntese fecha a oração condicional antes da principal.\nD) Errada: A vírgula juntaria duas orações principais sem conectivo, em período confuso.\nE) Certa: O ponto separa o período e a maiúscula é então obrigatória.",
       "fundamento": "Ponto no lugar de dois-pontos\n\nDepois de relevante, o dois-pontos anuncia a explicação do que se afirmou. Como as duas partes são orações completas, o ponto pode separá-las sem alterar a construção do restante: o segundo período passa a começar por Se, com inicial maiúscula. Já as vírgulas depois do adjunto inicial e depois do parêntese cumprem funções sintáticas e não podem ser retiradas sem prejuízo.",
       "macete": "Dois-pontos explicativo aceita ponto, com maiúscula.",
       "erroComum": "Trocar por vírgula sem perceber que junta dois períodos.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "O sinal de dois-pontos empregado após “duas formas”"
     },
     "comentario": {
-      "resolucao": "D. Depois de duas formas vêm os dois itens anunciados, a positiva e a negativa: trata-se de enumeração.\n\nAlternativa por alternativa:\nA) Errada: Errada: nenhum texto de outro autor é reproduzido depois do sinal.\nB) Errada: Errada: não se extrai consequência do que foi dito antes do sinal.\nC) Errada: Errada: não há interlocutores nem falas em forma de diálogo.\nD) Certa: Correta: o sinal apresenta a lista dos dois tipos anunciados.\nE) Errada: Errada: não há ideia contrária sendo admitida em relação à principal.",
+      "resolucao": "D. Depois de duas formas vêm os dois itens anunciados, a positiva e a negativa: trata-se de enumeração.\n\nAlternativa por alternativa:\nA) Errada: Nenhum texto de outro autor é reproduzido depois do sinal.\nB) Errada: Não se extrai consequência do que foi dito antes do sinal.\nC) Errada: Não há interlocutores nem falas em forma de diálogo.\nD) Certa: O sinal apresenta a lista dos dois tipos anunciados.\nE) Errada: Não há ideia contrária sendo admitida em relação à principal.",
       "fundamento": "Anúncio e lista\n\nQuando a frase traz um numeral ou termo genérico, como duas formas, o que vem depois dos dois-pontos costuma enumerar os elementos prometidos. Aqui são dois, a positiva e a negativa, desenvolvidos em seguida pelo autor. Para reconhecer a função, pergunte se o trecho posterior especifica a quantidade anunciada. Se sim, a função é enumerativa ou de aposto.",
       "macete": "Duas formas: aí vêm as duas.",
       "erroComum": "Ler oposição entre positiva e negativa como concessão.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "disse mais uma vez: sou vigorosa"
     },
     "comentario": {
-      "resolucao": "C. Depois de disse, os dois-pontos introduzem as palavras ditas pela personagem.\n\nAlternativa por alternativa:\nA) Errada: Errada: o verbo dizer indica que as palavras foram pronunciadas, não só pensadas.\nB) Errada: Errada: o que vem depois não resume o que foi dito antes.\nC) Certa: Correta: introduz a fala anunciada pelo verbo de elocução.\nD) Errada: Errada: não se explica algo; reproduz-se o que a personagem disse.\nE) Errada: Errada: não se apresenta um exemplo de ideia anterior.",
+      "resolucao": "C. Depois de disse, os dois-pontos introduzem as palavras ditas pela personagem.\n\nAlternativa por alternativa:\nA) Errada: O verbo dizer indica que as palavras foram pronunciadas, não só pensadas.\nB) Errada: O que vem depois não resume o que foi dito antes.\nC) Certa: Introduz a fala anunciada pelo verbo de elocução.\nD) Errada: Não se explica algo; reproduz-se o que a personagem disse.\nE) Errada: Não se apresenta um exemplo de ideia anterior.",
       "fundamento": "Verbo de elocução\n\nVerbos como dizer, perguntar e responder anunciam o discurso, e o dois-pontos separa o anúncio das palavras reproduzidas, mesmo sem travessão ou aspas no texto literário. Pensou, quando usado pela autora em outro trecho, introduz pensamento; aqui o verbo é disse, e a repetição em voz para si continua sendo uma fala. O contexto mostra a personagem repetindo a frase e contando as vezes.",
       "macete": "Disse: o que segue é fala.",
       "erroComum": "Marcar pensamento porque a cena é interior.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "No final do primeiro parágrafo"
     },
     "comentario": {
-      "resolucao": "A. Os dois-pontos anunciam a pergunta que a narradora faz ao médico, transcrita no parágrafo seguinte.\n\nAlternativa por alternativa:\nA) Certa: Correta: preparam a reprodução da fala que ocupa o segundo parágrafo.\nB) Errada: Errada: o fim de período se marca com ponto, e o texto continua em outra linha.\nC) Errada: Errada: a fala reproduzida é a pergunta da narradora, não do médico.\nD) Errada: Errada: não há interrupção do pensamento, e sim anúncio do que será dito.\nE) Errada: Errada: o sinal não marca troca de interlocutor, que é feita pelo travessão.",
+      "resolucao": "A. Os dois-pontos anunciam a pergunta que a narradora faz ao médico, transcrita no parágrafo seguinte.\n\nAlternativa por alternativa:\nA) Certa: Preparam a reprodução da fala que ocupa o segundo parágrafo.\nB) Errada: O fim de período se marca com ponto, e o texto continua em outra linha.\nC) Errada: A fala reproduzida é a pergunta da narradora, não do médico.\nD) Errada: Não há interrupção do pensamento, e sim anúncio do que será dito.\nE) Errada: O sinal não marca troca de interlocutor, que é feita pelo travessão.",
       "fundamento": "Anúncio de discurso direto\n\nNo discurso direto, o narrador anuncia a fala com um verbo de elocução, perguntei ao doutor, e usa dois-pontos antes de abrir o parágrafo com travessão. Quem fala no segundo parágrafo é a própria narradora. O longo aposto sobre o médico fica entre o verbo e o sinal, o que pode induzir a atribuir a fala ao doutor. A resposta dele aparece depois, em discurso indireto.",
       "macete": "Perguntei: a pergunta é minha.",
       "erroComum": "Atribuir a pergunta ao último nome citado.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "No primeiro parágrafo do texto 1A1AAA"
     },
     "comentario": {
-      "resolucao": "A. O sinal enumera as três categorias de direitos anunciadas: civis, políticos e sociais.\n\nAlternativa por alternativa:\nA) Certa: Correta: os dois-pontos abrem a lista das categorias de direitos.\nB) Errada: Errada: a enumeração não apresenta efeitos da consolidação da cidadania.\nC) Errada: Errada: não há oposição à ideia de cidadania em sentido amplo.\nD) Errada: Errada: a sequência especifica, e não generaliza, o termo direitos.\nE) Errada: Errada: não se listam objetivos da redemocratização no trecho.",
+      "resolucao": "A. O sinal enumera as três categorias de direitos anunciadas: civis, políticos e sociais.\n\nAlternativa por alternativa:\nA) Certa: Os dois-pontos abrem a lista das categorias de direitos.\nB) Errada: A enumeração não apresenta efeitos da consolidação da cidadania.\nC) Errada: Não há oposição à ideia de cidadania em sentido amplo.\nD) Errada: A sequência especifica, e não generaliza, o termo direitos.\nE) Errada: Não se listam objetivos da redemocratização no trecho.",
       "fundamento": "Enumeração de itens\n\nA expressão as três categorias de direitos pede a discriminação dos três elementos, apresentados depois dos dois-pontos: civis, políticos e sociais. O sinal, assim, introduz um aposto enumerativo, ligado a categorias, e não a cidadania ou redemocratização. O travessão que abre o trecho intercalado apenas organiza a explicação de cidadania compreendida de modo amplo.",
       "macete": "Três categorias: lista em seguida.",
       "erroComum": "Ligar a lista a um termo anterior mais distante.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "a pontuação no segundo período do segundo parágrafo"
     },
     "comentario": {
-      "resolucao": "C. Os travessões isolam uma intercalação e podem ser trocados por parênteses sem alterar o sentido.\n\nAlternativa por alternativa:\nA) Errada: Errada: reticências indicariam suspensão e não isolam intercalação.\nB) Errada: Errada: a vírgula e o ponto e vírgula juntos quebrariam o período.\nC) Certa: Correta: parênteses também isolam a expressão às vezes séculos.\nD) Errada: Errada: sem os sinais, a ressalva se mistura ao restante da frase.\nE) Errada: Errada: retirar o segundo sinal deixaria o par incompleto.",
+      "resolucao": "C. Os travessões isolam uma intercalação e podem ser trocados por parênteses sem alterar o sentido.\n\nAlternativa por alternativa:\nA) Errada: Reticências indicariam suspensão e não isolam intercalação.\nB) Errada: A vírgula e o ponto e vírgula juntos quebrariam o período.\nC) Certa: Parênteses também isolam a expressão às vezes séculos.\nD) Errada: Sem os sinais, a ressalva se mistura ao restante da frase.\nE) Errada: Retirar o segundo sinal deixaria o par incompleto.",
       "fundamento": "Travessões em par\n\nA expressão às vezes séculos corrige e amplia décadas; é um termo intercalado. Travessões, vírgulas ou parênteses podem marcá-lo, desde que usados em par. Misturar vírgula com ponto e vírgula, ou tirar apenas um sinal, rompe a simetria. A supressão dos dois faria a sequência décadas às vezes séculos de conhecimento parecer uma construção confusa.",
       "macete": "Intercalação: sinais sempre em par.",
       "erroComum": "Retirar um só sinal e achar que nada muda.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "a correção gramatical do primeiro parágrafo"
     },
     "comentario": {
-      "resolucao": "A. Trocar por travessão a vírgula que antecede especialmente apenas realça o aposto, sem quebrar a sintaxe.\n\nAlternativa por alternativa:\nA) Certa: Correta: o travessão pode introduzir a expressão explicativa final.\nB) Errada: Errada: a vírgula após assinatura integra o par que isola pela princesa Isabel.\nC) Errada: Errada: a vírgula após pois abre o adjunto intercalado apesar da proibição.\nD) Errada: Errada: a vírgula separaria o sujeito Estado do verbo deixou.\nE) Errada: Errada: a vírgula após e abre o par que isola a palavra assim.",
+      "resolucao": "A. Trocar por travessão a vírgula que antecede especialmente apenas realça o aposto, sem quebrar a sintaxe.\n\nAlternativa por alternativa:\nA) Certa: O travessão pode introduzir a expressão explicativa final.\nB) Errada: A vírgula após assinatura integra o par que isola pela princesa Isabel.\nC) Errada: A vírgula após pois abre o adjunto intercalado apesar da proibição.\nD) Errada: A vírgula separaria o sujeito Estado do verbo deixou.\nE) Errada: A vírgula após e abre o par que isola a palavra assim.",
       "fundamento": "Travessão antes de aposto final\n\nUm termo explicativo colocado no fim do período pode ser introduzido por vírgula, travessão ou dois-pontos. Nas demais propostas, a mexida atinge pares de vírgulas: o agente intercalado, o adjunto com apesar de, o termo assim, e a ligação entre sujeito e verbo, que nunca pode ser separada por um sinal isolado.",
       "macete": "Fim de frase: travessão único vale.",
       "erroComum": "Mexer em uma vírgula que pertence a um par.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "A correção gramatical do texto CG2A1-I seria mantida"
     },
     "comentario": {
-      "resolucao": "C. Há um único travessão, antes de e: ele pode sumir ou virar vírgula, mas não um parêntese isolado.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item II também está correto, pois a vírgula cabe ali.\nB) Errada: Errada: o item III é falso, porque um parêntese ficaria sem fecho.\nC) Certa: Correta: os itens I e II mantêm a correção do período.\nD) Errada: Errada: o item III não pode ser aceito sem o par de parênteses.\nE) Errada: Errada: o item III torna o período incorreto.",
+      "resolucao": "C. Há um único travessão, antes de e: ele pode sumir ou virar vírgula, mas não um parêntese isolado.\n\nAlternativa por alternativa:\nA) Errada: O item II também está correto, pois a vírgula cabe ali.\nB) Errada: O item III é falso, porque um parêntese ficaria sem fecho.\nC) Certa: Os itens I e II mantêm a correção do período.\nD) Errada: O item III não pode ser aceito sem o par de parênteses.\nE) Errada: O item III torna o período incorreto.",
       "fundamento": "Parênteses exigem par\n\nO travessão, neste caso, apenas enfatiza a segunda oração, que começa por e e tem sujeito próprio, as florestas. Por isso a vírgula é adequada, e a supressão também não separa termos que precisem de sinal. Já o parêntese sempre abre e fecha, de modo que substituir um travessão único por um só parêntese deixaria a frase errada.",
       "macete": "Travessão solto: vírgula ou nada; parêntese, nunca sozinho.",
       "erroComum": "Aceitar o parêntese sem contar o par.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "No segundo parágrafo do texto CB1A1-I, os travessões"
     },
     "comentario": {
-      "resolucao": "A. O par de travessões isola a explicação sobre o estresse, intercalada no período.\n\nAlternativa por alternativa:\nA) Certa: Correta: os dois travessões delimitam o trecho explicativo inserido.\nB) Errada: Errada: a citação começa depois, marcada pelas aspas.\nC) Errada: Errada: o trecho não encerra uma declaração, apenas a interrompe.\nD) Errada: Errada: não há lista de itens introduzida pelos travessões.\nE) Errada: Errada: a ideia principal continua após o segundo travessão.",
+      "resolucao": "A. O par de travessões isola a explicação sobre o estresse, intercalada no período.\n\nAlternativa por alternativa:\nA) Certa: Os dois travessões delimitam o trecho explicativo inserido.\nB) Errada: A citação começa depois, marcada pelas aspas.\nC) Errada: O trecho não encerra uma declaração, apenas a interrompe.\nD) Errada: Não há lista de itens introduzida pelos travessões.\nE) Errada: A ideia principal continua após o segundo travessão.",
       "fundamento": "Intercalação explicativa\n\nEm quando nosso organismo acha que estamos sob ameaça, o trecho entre travessões esclarece o que é uma situação de estresse. Depois dele, a oração principal retoma, introduzindo a fala entre aspas. Trata-se de isolamento de uma inserção, papel também cumprido por vírgulas ou parênteses. O travessão destaca mais o trecho que a vírgula.",
       "macete": "Dois travessões: inserção isolada.",
       "erroComum": "Confundir as aspas seguintes com função do travessão.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "No trecho selecionado, as aspas foram usadas"
     },
     "comentario": {
-      "resolucao": "A. As primeiras aspas delimitam a citação da fala; as de sobra indicam sentido figurado, a violência que recai sobre a periferia.\n\nAlternativa por alternativa:\nA) Certa: Correta: marcam a citação e o emprego figurado da palavra sobra.\nB) Errada: Errada: não há argumento destacado com ironia na segunda ocorrência.\nC) Errada: Errada: a fala não é irônica e sobra não muda de classe gramatical.\nD) Errada: Errada: sobra não é um neologismo, e sim palavra corrente.\nE) Errada: Errada: sobra está em sentido figurado, e não denotativo.",
+      "resolucao": "A. As primeiras aspas delimitam a citação da fala; as de sobra indicam sentido figurado, a violência que recai sobre a periferia.\n\nAlternativa por alternativa:\nA) Certa: Marcam a citação e o emprego figurado da palavra sobra.\nB) Errada: Não há argumento destacado com ironia na segunda ocorrência.\nC) Errada: A fala não é irônica e sobra não muda de classe gramatical.\nD) Errada: Sobra não é um neologismo, e sim palavra corrente.\nE) Errada: Sobra está em sentido figurado, e não denotativo.",
       "fundamento": "Citação e sentido figurado\n\nAspas servem para citar palavras de outro e para marcar uso especial de um termo: figurado, irônico, estrangeiro ou popular. Em sobra para as periferias, a expressão coloquial significa que as consequências recaem sobre esses territórios. A primeira função envolve o depoimento do sociólogo, atribuído pela expressão assinala. O texto reproduzido tem pequenas falhas de digitação, que não mudam a resposta.",
       "macete": "Aspas: citação ou uso especial.",
       "erroComum": "Ler sobra como resto, em sentido literal.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "As aspas empregadas na expressão"
     },
     "comentario": {
-      "resolucao": "E. O autor põe língua geral entre aspas para dar destaque à designação, sem ironia nem citação de autor específico.\n\nAlternativa por alternativa:\nA) Errada: Errada: língua geral é denominação histórica, não criação de palavra.\nB) Errada: Errada: o texto é descritivo e não demonstra ironia contra as línguas.\nC) Errada: Errada pelo gabarito, porque não se atribui o termo a uma fonte citada.\nD) Errada: Errada: ser denominação antiga não faz da expressão um arcaísmo.\nE) Certa: Correta: as aspas realçam o nome dado à língua de base indígena.",
+      "resolucao": "E. O autor põe língua geral entre aspas para dar destaque à designação, sem ironia nem citação de autor específico.\n\nAlternativa por alternativa:\nA) Errada: Língua geral é denominação histórica, não criação de palavra.\nB) Errada: O texto é descritivo e não demonstra ironia contra as línguas.\nC) Errada: Errada pelo gabarito, porque não se atribui o termo a uma fonte citada.\nD) Errada: Ser denominação antiga não faz da expressão um arcaísmo.\nE) Certa: As aspas realçam o nome dado à língua de base indígena.",
       "fundamento": "Aspas de realce\n\nAlém de citação, as aspas podem destacar um termo ou uma denominação para que o leitor o note como nome de algo específico. Língua geral designa o idioma de base indígena usado na colônia. O autor não apresenta a expressão como frase de outra pessoa, nem a ironiza. Há quem ligue o sinal à denominação consagrada, mas entre as opções o destaque é a leitura mais segura.",
       "macete": "Nome de coisa específica: realce.",
       "erroComum": "Ver ironia em toda palavra entre aspas.",
@@ -486,7 +486,7 @@ const QUESTOES_PCPE_LOTE370 = [
       "palavraCritica": "acentua-se devido à mesma regra de acentuação"
     },
     "comentario": {
-      "resolucao": "C. Eólica é proparoxítona (e-ó-li-ca), como pássaros: toda proparoxítona leva acento.\n\nAlternativa por alternativa:\nA) Errada: Errada: renovável é paroxítona terminada em l.\nB) Errada: Errada: elevará é oxítona terminada em a.\nC) Certa: Correta: pássaros é proparoxítona, mesma regra de eólica.\nD) Errada: Errada: carvão é oxítona com til, sinal de nasalidade.\nE) Errada: Errada: ruído leva acento pelo hiato em i.",
+      "resolucao": "C. Eólica é proparoxítona (e-ó-li-ca), como pássaros: toda proparoxítona leva acento.\n\nAlternativa por alternativa:\nA) Errada: Renovável é paroxítona terminada em l.\nB) Errada: Elevará é oxítona terminada em a.\nC) Certa: Pássaros é proparoxítona, mesma regra de eólica.\nD) Errada: Carvão é oxítona com til, sinal de nasalidade.\nE) Errada: Ruído leva acento pelo hiato em i.",
       "fundamento": "Regra das proparoxítonas\n\nPelo Acordo Ortográfico, todas as palavras proparoxítonas são acentuadas. Eólica separa-se em e-ó-li-ca, com a sílaba tônica na antepenúltima posição. Renovável segue a regra das paroxítonas em l; elevará, a das oxítonas em a; ruído, a do i tônico que forma hiato com a vogal anterior. O til de carvão marca nasalidade e não é acento de tonicidade. Note que a regra depende da posição da sílaba forte, e não da terminação: por isso vale para pássaros, lâmpada, sólido e médico, qualquer que seja a última letra. Decorar terminações só é necessário nas oxítonas e paroxítonas.",
       "macete": "Proparoxítona: sempre acentuada.",
       "erroComum": "Separar eólica como paroxítona terminada em ditongo.",

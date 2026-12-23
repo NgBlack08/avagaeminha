@@ -34,50 +34,11 @@ const QUESTOES_PCPE_LOTE422 = [
       "palavraCritica": "julgue os itens seguintes"
     },
     "comentario": {
-      "resolucao": "D. Estão certos I, II e III; a autorização é discricionária e precária.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item II também está certo.\nB) Errada: Errada: o item IV é falso. Por isso, não serve.\nC) Errada: Errada: o item IV é falso. Por isso, não serve.\nD) Certa: Correta: os três primeiros descrevem bem a polícia.\nE) Errada: Errada: IV descreve a licença, não a autorização.",
+      "resolucao": "D. Estão certos I, II e III; a autorização é discricionária e precária.\n\nAlternativa por alternativa:\nA) Errada: O item II também está certo.\nB) Errada: O item IV é falso. Por isso, não serve.\nC) Errada: O item IV é falso. Por isso, não serve.\nD) Certa: Os três primeiros descrevem bem a polícia.\nE) Errada: IV descreve a licença, não a autorização.",
       "fundamento": "Atuação, delegação e atributos\n\nA polícia atua preventivamente, por ordens e consentimentos, e repressivamente, por sanções. O STF admite a delegação, por lei, a entidades privadas da Administração indireta, de capital majoritariamente público, que prestem serviço público em regime não concorrencial, exceto a ordem de polícia. Os atributos são discricionariedade, autoexecutoriedade e coercibilidade. A autorização é ato discricionário e precário; o ato vinculado que reconhece direito subjetivo do particular é a licença. Logo, somente o item IV está errado.",
       "macete": "Autorização: discricionária; licença: vinculada.",
       "erroComum": "Confundir autorização com licença.",
       "comoBancaPensa": "O item IV é a definição de outro ato."
-    }
-  },
-  {
-    "id": "PCPE-58149",
-    "disciplina": "Direito Administrativo",
-    "assunto": "Poder de polícia",
-    "subassunto": "Tipificação por agências reguladoras",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão"
-    ],
-    "ano": 2019,
-    "origem": "CEBRASPE 2019, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "O poder de polícia administrativo",
-    "alternativas": [
-      "limita ou disciplina direito, interesse ou liberdade individual, regulando e fiscalizando atos civis ou penais.",
-      "inclui, no âmbito das agências reguladoras, a possibilidade de tipificar ineditamente condutas passíveis de sanção, de acordo com o STJ.",
-      "pode ser delegado a sociedade de economia mista que explore serviço público, a qual poderá praticar atos de fiscalização e aplicar multas.",
-      "possui autoexecutoriedade, princípio segundo o qual o ato emanado será obrigatório, independentemente da vontade do administrado.",
-      "deve obedecer ao princípio da proporcionalidade no exercício do mérito administrativo e, por isso mesmo, é impassível de revisão judicial nesse aspecto."
-    ],
-    "gabarito": "B",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "O poder de polícia administrativo",
-    "cognitivo": {
-      "motivo": "A certa depende de jurisprudência sobre reguladoras.",
-      "palavraCritica": "O poder de polícia administrativo"
-    },
-    "comentario": {
-      "resolucao": "B. Pela banca, as agências podem tipificar condutas infracionais com base em delegação legal, como admite o STJ.\n\nAlternativa por alternativa:\nA) Errada: Errada: polícia administrativa não regula ilícitos penais.\nB) Certa: Correta: agências detalham infrações dentro dos parâmetros da lei.\nC) Errada: Errada: a delegação exige requisitos não descritos, como capital majoritariamente público e regime não concorrencial.\nD) Errada: Errada: a definição é de coercibilidade, e não de autoexecutoriedade.\nE) Errada: Errada: a proporcionalidade é controlável pelo Judiciário.",
-      "fundamento": "Poder normativo das agências\n\nAs leis que criam agências reguladoras costumam atribuir-lhes a disciplina técnica do setor, com margem para descrever condutas sancionáveis, desde que respeitados os parâmetros fixados pelo legislador. O STJ tem admitido sanções previstas em resoluções apoiadas nessa autorização legal. A letra C é o ponto de atenção: o STF permite delegar polícia a estatais sob condições estritas, que a opção não menciona. A autoexecutoriedade dispensa ordem judicial, enquanto a coercibilidade impõe a obediência. E o controle judicial alcança a proporcionalidade.",
-      "macete": "Agência regula dentro da lei.",
-      "erroComum": "Confundir coercibilidade com autoexecutoriedade.",
-      "comoBancaPensa": "A certa depende de jurisprudência sobre reguladoras."
     }
   },
   {
@@ -112,50 +73,11 @@ const QUESTOES_PCPE_LOTE422 = [
       "palavraCritica": "O poder de polícia"
     },
     "comentario": {
-      "resolucao": "D. A fiscalização pode ser delegada a pessoa privada da Administração pública.\n\nAlternativa por alternativa:\nA) Errada: Errada: há delegação admitida em certas fases.\nB) Errada: Errada: não se delega a particulares em todas as dimensões.\nC) Errada: Errada: entidades privadas da Administração podem receber fiscalização.\nD) Certa: Correta: a fase de fiscalização admite delegação.\nE) Errada: Errada: a função legislativa não se delega a essas pessoas.",
+      "resolucao": "D. A fiscalização pode ser delegada a pessoa privada da Administração pública.\n\nAlternativa por alternativa:\nA) Errada: Há delegação admitida em certas fases.\nB) Errada: Não se delega a particulares em todas as dimensões.\nC) Errada: Entidades privadas da Administração podem receber fiscalização.\nD) Certa: A fase de fiscalização admite delegação.\nE) Errada: A função legislativa não se delega a essas pessoas.",
       "fundamento": "Delegação do ciclo de polícia\n\nO ciclo de polícia tem ordem, consentimento, fiscalização e sanção. A ordem, que é normativa, permanece com o ente político. O STF admite a delegação, por lei, do consentimento, da fiscalização e da sanção a pessoas jurídicas de direito privado da Administração indireta, de capital majoritariamente público, que prestem serviço público exclusivo e não concorrencial. A delegação a particulares em geral é vedada quanto aos atos que expressem poder de império. A alternativa sobre fiscalização é a única sem excesso.",
       "macete": "Fiscalizar pode ser delegado; legislar não.",
       "erroComum": "Acreditar que a polícia é totalmente indelegável.",
       "comoBancaPensa": "A certa é a afirmação mais cautelosa."
-    }
-  },
-  {
-    "id": "PCPE-58153",
-    "disciplina": "Direito Administrativo",
-    "assunto": "Poder de polícia",
-    "subassunto": "Polícia administrativa e judiciária",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão"
-    ],
-    "ano": 2017,
-    "origem": "CEBRASPE 2017, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "De acordo com a legislação e a doutrina pertinentes, o poder de polícia administrativa",
-    "alternativas": [
-      "pode manifestar-se com a edição de atos normativos como decretos do chefe do Poder Executivo para a fiel regulamentação de leis.",
-      "é poder de natureza vinculada, uma vez que o administrador não pode valorar a oportunidade e conveniência de sua prática, estabelecer o motivo e escolher seu conteúdo.",
-      "pode ser exercido por órgão que também exerça o poder de polícia judiciária.",
-      "é de natureza preventiva, não se prestando o seu exercício, portanto, à esfera repressiva.",
-      "é poder administrativo que consiste na possibilidade de a administração aplicar punições a agentes públicos que cometam infrações funcionais."
-    ],
-    "gabarito": "C",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "legislação e a doutrina pertinentes",
-    "cognitivo": {
-      "motivo": "A primeira opção é próxima; a banca prefere a distinção funcional.",
-      "palavraCritica": "legislação e a doutrina pertinentes"
-    },
-    "comentario": {
-      "resolucao": "C. O mesmo órgão pode exercer polícia administrativa e polícia judiciária.\n\nAlternativa por alternativa:\nA) Errada: Errada no gabarito: a banca não a escolheu, por tratar o decreto como regulamentar.\nB) Errada: Errada: a polícia tem atos discricionários.\nC) Certa: Correta: a distinção é pela função, não pelo órgão.\nD) Errada: Errada: há atuação repressiva também.\nE) Errada: Errada: essa é a definição do poder disciplinar.",
-      "fundamento": "Diferença entre as polícias\n\nA polícia administrativa incide sobre bens, direitos e atividades; a judiciária apura infrações penais e auxilia a justiça, incidindo sobre pessoas. A distinção está na função exercida, de modo que um mesmo órgão pode desempenhar ambas: a Polícia Federal, por exemplo, apura crimes e também fiscaliza passaportes, armas e segurança privada. A administrativa atua de forma preventiva e repressiva e combina discricionariedade com atos vinculados. Punir faltas funcionais é poder disciplinar, e não polícia.",
-      "macete": "Função, e não órgão, define a polícia.",
-      "erroComum": "Separar as polícias por instituição.",
-      "comoBancaPensa": "A primeira opção é próxima; a banca prefere a distinção funcional."
     }
   },
   {
@@ -190,7 +112,7 @@ const QUESTOES_PCPE_LOTE422 = [
       "palavraCritica": "O poder de polícia permite à administração pública"
     },
     "comentario": {
-      "resolucao": "A. A polícia permite restringir direitos individuais em favor do interesse público.\n\nAlternativa por alternativa:\nA) Certa: Correta: é o núcleo do poder de polícia.\nB) Errada: Errada: editar atos gerais é poder normativo.\nC) Errada: Errada: é a descrição do poder discricionário.\nD) Errada: Errada: apurar infrações funcionais é poder disciplinar.\nE) Errada: Errada: avocar e delegar são efeitos da hierarquia.",
+      "resolucao": "A. A polícia permite restringir direitos individuais em favor do interesse público.\n\nAlternativa por alternativa:\nA) Certa: É o núcleo do poder de polícia.\nB) Errada: Editar atos gerais é poder normativo.\nC) Errada: É a descrição do poder discricionário.\nD) Errada: Apurar infrações funcionais é poder disciplinar.\nE) Errada: Avocar e delegar são efeitos da hierarquia.",
       "fundamento": "Núcleo do conceito\n\nO art. 78 do Código Tributário Nacional define o poder de polícia como a atividade que limita ou disciplina direito, interesse ou liberdade em razão do interesse público relativo à segurança, higiene, ordem, costumes e outros. Essa restrição atinge a coletividade em geral. As demais opções descrevem o poder normativo, a margem discricionária, o poder disciplinar e o hierárquico. Todos podem coexistir na mesma atuação, mas o enunciado pede o que a polícia permite, e a resposta é o condicionamento de direitos.",
       "macete": "Polícia = restringir pelo coletivo.",
       "erroComum": "Marcar a liberdade de escolha como essência.",
@@ -229,7 +151,7 @@ const QUESTOES_PCPE_LOTE422 = [
       "palavraCritica": "os direitos que podem ser restringidos"
     },
     "comentario": {
-      "resolucao": "B. A propriedade é o exemplo típico de direito restringido pela polícia.\n\nAlternativa por alternativa:\nA) Errada: Errada: sem requisitos não há direito a exercer.\nB) Certa: Correta: o uso da propriedade é condicionado pelo poder de polícia.\nC) Errada: Errada: acesso a certidões é garantia, sujeita a sigilo, e não limitação típica.\nD) Errada: Errada: petição é garantia que não se restringe por polícia.\nE) Errada: Errada: prisão em flagrante e por ordem judicial pertence à esfera penal.",
+      "resolucao": "B. A propriedade é o exemplo típico de direito restringido pela polícia.\n\nAlternativa por alternativa:\nA) Errada: Sem requisitos não há direito a exercer.\nB) Certa: O uso da propriedade é condicionado pelo poder de polícia.\nC) Errada: Acesso a certidões é garantia, sujeita a sigilo, e não limitação típica.\nD) Errada: Petição é garantia que não se restringe por polícia.\nE) Errada: Prisão em flagrante e por ordem judicial pertence à esfera penal.",
       "fundamento": "Alcance da polícia administrativa\n\nA polícia administrativa condiciona o exercício de liberdades e o uso da propriedade, por exemplo com regras de construção, vigilância sanitária, trânsito e meio ambiente. A propriedade deve cumprir função social, conforme o art. 5º, XXIII, da Constituição, o que legitima as limitações. O direito de petição e a obtenção de certidões são garantias de defesa. A privação de liberdade por flagrante ou ordem judicial é matéria penal e processual penal, ligada à polícia judiciária e ao juiz.",
       "macete": "Polícia administrativa condiciona propriedade e atividades.",
       "erroComum": "Confundir com a prisão, que é da esfera penal.",
@@ -268,7 +190,7 @@ const QUESTOES_PCPE_LOTE422 = [
       "palavraCritica": "julgue os itens a seguir"
     },
     "comentario": {
-      "resolucao": "C. Só o item III é certo: a judiciária é das corporações especializadas.\n\nAlternativa por alternativa:\nA) Errada: Errada: o consumidor é protegido por polícia administrativa.\nB) Errada: Errada: há discricionariedade. Por isso, não serve.\nC) Certa: Correta: apenas o item III se sustenta.\nD) Errada: Errada: os dois primeiros são falsos.\nE) Errada: Errada: o item II é falso. Por isso, não serve.",
+      "resolucao": "C. Só o item III é certo: a judiciária é das corporações especializadas.\n\nAlternativa por alternativa:\nA) Errada: O consumidor é protegido por polícia administrativa.\nB) Errada: Há discricionariedade. Por isso, não serve.\nC) Certa: Apenas o item III se sustenta.\nD) Errada: Os dois primeiros são falsos.\nE) Errada: O item II é falso. Por isso, não serve.",
       "fundamento": "Itens sobre o poder de polícia\n\nA fiscalização de produtos, preços e publicidade mostra que a polícia administrativa tem forte relação com o direito do consumidor, o que derruba o item I. O poder de polícia não é sempre vinculado, pois há larga discricionariedade quanto ao momento e aos meios, o que derruba o II. O III segue a lição doutrinária de que a polícia judiciária é privativa de corporações especializadas, enquanto a administrativa se distribui por vários órgãos. No plano constitucional, a Polícia Federal também exerce polícia judiciária.",
       "macete": "Polícia administrativa em muitos órgãos; judiciária em corporações.",
       "erroComum": "Aceitar a palavra sempre no item II.",
@@ -307,7 +229,7 @@ const QUESTOES_PCPE_LOTE422 = [
       "palavraCritica": "jurisprudência do Supremo Tribunal Federal"
     },
     "comentario": {
-      "resolucao": "A. Estão certos I e IV: não cabe tarifa e as guardas podem autuar no trânsito.\n\nAlternativa por alternativa:\nA) Certa: Correta: os dois itens refletem a jurisprudência.\nB) Errada: Errada: os itens II e III são falsos.\nC) Errada: Errada: o III é falso. Por isso, não serve.\nD) Errada: Errada: II e III são falsos. Por isso, não serve.\nE) Errada: Errada: a cobrança de multa não é autoexecutória.",
+      "resolucao": "A. Estão certos I e IV: não cabe tarifa e as guardas podem autuar no trânsito.\n\nAlternativa por alternativa:\nA) Certa: Os dois itens refletem a jurisprudência.\nB) Errada: Os itens II e III são falsos.\nC) Errada: O III é falso. Por isso, não serve.\nD) Errada: II e III são falsos. Por isso, não serve.\nE) Errada: A cobrança de multa não é autoexecutória.",
       "fundamento": "Taxa, multa e guardas municipais\n\nA atividade de polícia é remunerada por taxa, e não por tarifa, conforme o art. 145, II, da Constituição. A multa pode ser aplicada unilateralmente, mas sua cobrança forçada exige execução fiscal, de modo que não é autoexecutória. Licença e autorização são atos concretos de consentimento, enquanto resoluções e instruções são normativos, e o item III os inverteu. O STF reconheceu que as guardas municipais podem exercer a polícia de trânsito e aplicar as sanções previstas em lei. Por isso, apenas I e IV procedem.",
       "macete": "Multa se impõe sozinha, mas não se cobra sozinha.",
       "erroComum": "Considerar a cobrança de multa autoexecutória.",
@@ -346,7 +268,7 @@ const QUESTOES_PCPE_LOTE422 = [
       "palavraCritica": "O exercício do poder de polícia é"
     },
     "comentario": {
-      "resolucao": "E. A polícia se exerce por ordens e por consentimentos a pedidos dos particulares.\n\nAlternativa por alternativa:\nA) Errada: Errada: não se limita aos órgãos de segurança pública.\nB) Errada: Errada: a autoexecutoriedade dispensa autorização judicial em regra.\nC) Errada: Errada: há controle judicial e administrativo.\nD) Errada: Errada: atos normativos também são meios de polícia.\nE) Certa: Correta: ordem e consentimento são fases do ciclo.",
+      "resolucao": "E. A polícia se exerce por ordens e por consentimentos a pedidos dos particulares.\n\nAlternativa por alternativa:\nA) Errada: Não se limita aos órgãos de segurança pública.\nB) Errada: A autoexecutoriedade dispensa autorização judicial em regra.\nC) Errada: Há controle judicial e administrativo.\nD) Errada: Atos normativos também são meios de polícia.\nE) Certa: Ordem e consentimento são fases do ciclo.",
       "fundamento": "Formas de manifestação\n\nA polícia administrativa manifesta-se por ordens, como proibições e obrigações, e por consentimentos, como licenças e autorizações concedidas a pedido. Depois vêm fiscalização e sanção. É exercida por diversos órgãos e entidades, como a vigilância sanitária, os órgãos ambientais e de trânsito, não apenas pelos do art. 144. Em regra não precisa de ordem judicial prévia, mas responde ao controle do Judiciário e da própria Administração. Pode usar normas gerais ou atos individuais.",
       "macete": "Ordena e consente, sem precisar de juiz.",
       "erroComum": "Restringir a polícia aos órgãos de segurança.",
@@ -385,7 +307,7 @@ const QUESTOES_PCPE_LOTE422 = [
       "palavraCritica": "jurisprudência dos tribunais superiores"
     },
     "comentario": {
-      "resolucao": "B. Pagar a multa de trânsito não impede discutir a infração na Justiça.\n\nAlternativa por alternativa:\nA) Errada: Errada: o licenciamento da farmácia cabe à vigilância sanitária.\nB) Certa: Correta: o pagamento não significa renúncia à discussão.\nC) Errada: Errada: há improbidade por atentado a princípios nas hipóteses legais.\nD) Errada: Errada: o dano moral coletivo não é consequência automática.\nE) Errada: Errada: a proibição de tatuagem em edital só se admite em situações excepcionais.",
+      "resolucao": "B. Pagar a multa de trânsito não impede discutir a infração na Justiça.\n\nAlternativa por alternativa:\nA) Errada: O licenciamento da farmácia cabe à vigilância sanitária.\nB) Certa: O pagamento não significa renúncia à discussão.\nC) Errada: Há improbidade por atentado a princípios nas hipóteses legais.\nD) Errada: O dano moral coletivo não é consequência automática.\nE) Errada: A proibição de tatuagem em edital só se admite em situações excepcionais.",
       "fundamento": "Multas, conselhos e tatuagem\n\nO STJ tem a Súmula 434, segundo a qual o pagamento da multa por infração de trânsito não inibe a discussão judicial do débito. Os conselhos profissionais fiscalizam o exercício da profissão, mas o licenciamento sanitário de estabelecimentos pertence à vigilância. A Lei 8.429/1992 prevê também o ato que atenta contra princípios, nas hipóteses que enumera. O STF entende que editais não podem restringir candidatos por tatuagem, salvo conteúdo que viole valores constitucionais. Logo, só a opção sobre a multa procede.",
       "macete": "Pagou a multa, ainda pode contestar.",
       "erroComum": "Ver renúncia no pagamento.",
@@ -424,7 +346,7 @@ const QUESTOES_PCPE_LOTE422 = [
       "palavraCritica": "julgue os próximos itens"
     },
     "comentario": {
-      "resolucao": "C. Apenas III é certo: o município pode fixar o horário do comércio local.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item III está certo. Por isso, não serve.\nB) Errada: Errada: a autorização judicial não é necessária.\nC) Certa: Correta: só o item III se sustenta.\nD) Errada: Errada: I e II são falsos. Por isso, não serve.\nE) Errada: Errada: o item I é falso. Por isso, não serve.",
+      "resolucao": "C. Apenas III é certo: o município pode fixar o horário do comércio local.\n\nAlternativa por alternativa:\nA) Errada: O item III está certo. Por isso, não serve.\nB) Errada: A autorização judicial não é necessária.\nC) Certa: Só o item III se sustenta.\nD) Errada: I e II são falsos. Por isso, não serve.\nE) Errada: O item I é falso. Por isso, não serve.",
       "fundamento": "Súmula Vinculante 38\n\nO item I erra ao reservar o poder de polícia a polícias civis e militares; a Constituição não faz isso, e a polícia administrativa se distribui por muitos órgãos. O item II contraria a autoexecutoriedade, que dispensa autorização judicial prévia. O item III segue a Súmula Vinculante 38 do STF, segundo a qual é competente o município para fixar o horário de funcionamento de estabelecimento comercial, assunto de interesse local previsto no art. 30, I, da Constituição. Só o último está certo.",
       "macete": "Horário do comércio: município.",
       "erroComum": "Marcar exigência de autorização judicial.",
@@ -463,7 +385,7 @@ const QUESTOES_PCPE_LOTE422 = [
       "palavraCritica": "assunto tratado nos textos acima"
     },
     "comentario": {
-      "resolucao": "D. A polícia também atua consentindo com condicionantes a pedidos do particular.\n\nAlternativa por alternativa:\nA) Errada: Errada: há funções delegáveis a agentes celetistas de estatais, como admitiu o STF.\nB) Errada: Errada: a polícia originária é dos entes políticos, mas a delegada não vai a pessoa sem vínculo oficial.\nC) Errada: Errada: a polícia também usa atos normativos.\nD) Certa: Correta: os consentimentos são manifestação do poder de polícia.\nE) Errada: Errada: a opção descreve a autoexecutoriedade ou imperatividade, não a coercibilidade.",
+      "resolucao": "D. A polícia também atua consentindo com condicionantes a pedidos do particular.\n\nAlternativa por alternativa:\nA) Errada: Há funções delegáveis a agentes celetistas de estatais, como admitiu o STF.\nB) Errada: A polícia originária é dos entes políticos, mas a delegada não vai a pessoa sem vínculo oficial.\nC) Errada: A polícia também usa atos normativos.\nD) Certa: Os consentimentos são manifestação do poder de polícia.\nE) Errada: A opção descreve a autoexecutoriedade ou imperatividade, não a coercibilidade.",
       "fundamento": "Consentimento de polícia\n\nNa fase de consentimento, a Administração anui ao exercício de uma atividade condicionada, por meio de licença ou autorização, e impõe requisitos que restringem a liberdade do particular. É, portanto, forma de exercer o poder de polícia, ao lado da ordem, da fiscalização e da sanção. A polícia originária nasce dos entes políticos; a delegada pertence a entidades da Administração e não a pessoas estranhas ao Estado. Os atos podem ser normativos ou concretos, e a coercibilidade é a imposição obrigatória das medidas.",
       "macete": "Consentir com condições também é polícia.",
       "erroComum": "Achar que polícia só proíbe.",

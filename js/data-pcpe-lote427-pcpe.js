@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE427 = [
       "palavraCritica": "Sobre a estruturação do texto"
     },
     "comentario": {
-      "resolucao": "E. Quem se vale, vale-se de algo: o correto é de que a equipe se vale.\n\nAlternativa por alternativa:\nA) Errada: Errada: o sujeito de está é ferramenta, no singular.\nB) Errada: Errada: se vale pede a preposição de, e o relativo não é objeto direto.\nC) Errada: Errada: para ordenar indica finalidade.\nD) Errada: Errada: na qual retoma ferramenta e indica lugar.\nE) Certa: Correta: falta a preposição de antes do relativo.",
+      "resolucao": "E. Quem se vale, vale-se de algo: o correto é de que a equipe se vale.\n\nAlternativa por alternativa:\nA) Errada: O sujeito de está é ferramenta, no singular.\nB) Errada: Se vale pede a preposição de, e o relativo não é objeto direto.\nC) Errada: Para ordenar indica finalidade.\nD) Errada: Na qual retoma ferramenta e indica lugar.\nE) Certa: Falta a preposição de antes do relativo.",
       "fundamento": "Regência no relativo\n\nValer-se é pronominal e transitivo indireto: a equipe se vale de uma ferramenta. Na oração adjetiva, a preposição vem antes do pronome: ferramenta de que a equipe se vale. Sem ela há erro de regência, comum na fala. O pronome na qual retoma ferramenta, e não inspeções, e equivale a nela, como adjunto. Já a oração para ordenar inspeções exprime finalidade, e a concordância de está segue o sujeito singular. Reordene a oração adjetiva para descobrir a preposição. Essa omissão é frequente em textos informais e costuma ser cobrada em provas de reescrita.",
       "macete": "Valer-se de: de que.",
       "erroComum": "Omitir a preposição antes do relativo.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE427 = [
       "palavraCritica": "preposição DE tem valor semântico próprio"
     },
     "comentario": {
-      "resolucao": "D. De improviso indica modo e não é exigida por outro termo.\n\nAlternativa por alternativa:\nA) Errada: Errada: convicção pede a preposição de.\nB) Errada: Errada: esquecer-se pede de. Por isso, não serve.\nC) Errada: Errada: exigência pede de. Por isso, não serve.\nD) Certa: Correta: forma locução adjetiva de modo.\nE) Errada: Errada: consciente pede de. Por isso, não serve.",
+      "resolucao": "D. De improviso indica modo e não é exigida por outro termo.\n\nAlternativa por alternativa:\nA) Errada: Convicção pede a preposição de.\nB) Errada: Esquecer-se pede de. Por isso, não serve.\nC) Errada: Exigência pede de. Por isso, não serve.\nD) Certa: Forma locução adjetiva de modo.\nE) Errada: Consciente pede de. Por isso, não serve.",
       "fundamento": "Preposição relacional e nocional\n\nA preposição é relacional quando um verbo ou nome a exige, como convicção de, esquecer-se de, exigência de e consciente de; aí funciona só como elo, sem sentido próprio. É nocional quando acrescenta ideia e poderia ser trocada, como em resposta de improviso, que informa o modo da resposta, ou em copo de vidro, matéria. Para testar, pergunte se o termo anterior pede obrigatoriamente complemento. Na resposta do perito, o nome resposta não exige a expressão de improviso. Compare também saiu de casa, em que a preposição indica origem, e gosta de ler, em que é mera exigência do verbo.",
       "macete": "Se o termo não exige, a preposição tem sentido.",
       "erroComum": "Contar como exigência qualquer de.",
@@ -116,7 +116,7 @@ const QUESTOES_PCPE_LOTE427 = [
       "palavraCritica": "acento indicativo de crase"
     },
     "comentario": {
-      "resolucao": "A. A atração, à adoção e a sociedade: a, à, a.\n\nAlternativa por alternativa:\nA) Certa: Correta: sem crase no objeto direto, com crase após favoráveis.\nB) Errada: Errada: compromete não pede preposição.\nC) Errada: Errada: favoráveis exige a preposição e adoção é feminina.\nD) Errada: Errada: favoráveis pede à. Por isso, não serve.\nE) Errada: Errada: a segunda lacuna precisa de crase.",
+      "resolucao": "A. A atração, à adoção e a sociedade: a, à, a.\n\nAlternativa por alternativa:\nA) Certa: Sem crase no objeto direto, com crase após favoráveis.\nB) Errada: Compromete não pede preposição.\nC) Errada: Favoráveis exige a preposição e adoção é feminina.\nD) Errada: Favoráveis pede à. Por isso, não serve.\nE) Errada: A segunda lacuna precisa de crase.",
       "fundamento": "Objeto direto e complemento de adjetivo\n\nEm compromete tanto a atração de investimentos, comprometer é transitivo direto, e há apenas o artigo: a. Em condições favoráveis à adoção, o adjetivo favorável exige a preposição a, que se funde com o artigo de adoção: à. Em convencer a sociedade de que, convencer é transitivo direto e indireto, e a sociedade é o objeto direto, sem preposição: a. Faça o teste de trocar o feminino por masculino: favoráveis ao uso confirma a crase. Trocar o nome feminino por um masculino é o modo mais rápido de conferir as três lacunas na hora da prova.",
       "macete": "Favorável pede a; comprometer não pede.",
       "erroComum": "Colocar crase no objeto direto.",
@@ -157,7 +157,7 @@ const QUESTOES_PCPE_LOTE427 = [
       "palavraCritica": "regência e o emprego do sinal indicativo"
     },
     "comentario": {
-      "resolucao": "C. Com aquela, a preposição se funde e o resultado é àquela.\n\nAlternativa por alternativa:\nA) Errada: Errada: a onisciência é complemento de equivale, não locução adverbial.\nB) Errada: Errada: demais não exige artigo, e a crase nasce do artigo de autoridades.\nC) Certa: Correta: conectar a aquela visão gera àquela.\nD) Errada: Errada: úteis exige a preposição e a crase é obrigatória.\nE) Errada: Errada: a preposição é exigida por aberta, e não por permanecer.",
+      "resolucao": "C. Com aquela, a preposição se funde e o resultado é àquela.\n\nAlternativa por alternativa:\nA) Errada: A onisciência é complemento de equivale, não locução adverbial.\nB) Errada: Demais não exige artigo, e a crase nasce do artigo de autoridades.\nC) Certa: Conectar a aquela visão gera àquela.\nD) Errada: Úteis exige a preposição e a crase é obrigatória.\nE) Errada: A preposição é exigida por aberta, e não por permanecer.",
       "fundamento": "Crase antes de demonstrativo\n\nA crase com aquele, aquela e aquilo ocorre sempre que o termo regente exigir a preposição a. Em a conecta a uma visão, há preposição e artigo indefinido, sem crase; trocando uma por aquela, tem-se a mais aquela, escrito àquela. Na opção A, o verbo equivaler rege a, e onisciência vem com artigo. Úteis à decisão traz adjetivo que exige a preposição. E aberta à correção é o adjetivo que rege a, não o verbo de ligação. O mesmo raciocínio vale para àquele e àquilo, que recebem o acento quando o termo anterior pede a preposição.",
       "macete": "Regente com a + aquela = àquela.",
       "erroComum": "Atribuir a regência ao verbo de ligação.",
@@ -198,7 +198,7 @@ const QUESTOES_PCPE_LOTE427 = [
       "palavraCritica": "regência das palavras para analisar"
     },
     "comentario": {
-      "resolucao": "B. Às fontes, à preservação, a cada e à globalização.\n\nAlternativa por alternativa:\nA) Errada: Errada: acesso pede a e fontes é feminino plural.\nB) Certa: Correta: às, à, a, à. É a resposta.\nC) Errada: Errada: cada não admite crase e globalização pede.\nD) Errada: Errada: a segunda lacuna pede à. Por isso, não serve.\nE) Errada: Errada: cada não aceita artigo. Por isso, não serve.",
+      "resolucao": "B. Às fontes, à preservação, a cada e à globalização.\n\nAlternativa por alternativa:\nA) Errada: Acesso pede a e fontes é feminino plural.\nB) Certa: Às, à, a, à. É a resposta.\nC) Errada: Cada não admite crase e globalização pede.\nD) Errada: A segunda lacuna pede à. Por isso, não serve.\nE) Errada: Cada não aceita artigo. Por isso, não serve.",
       "fundamento": "Crase em sequência\n\nAcesso rege a preposição a, e fontes é feminino plural com artigo: às fontes. Indispensável rege a, e preservação admite artigo: à preservação. Antes de cada, pronome indefinido, não há artigo, portanto a cada cidadão. Resistir é transitivo indireto, pede a, e globalização tem artigo: à globalização. Assim, a sequência é às, à, a, à. Teste cada lacuna separadamente, trocando por um substantivo masculino para ver se aparece ao. Essa verificação por partes evita que um erro em um único espaço passe despercebido entre alternativas parecidas.",
       "macete": "Antes de cada, nunca crase.",
       "erroComum": "Acentuar antes de pronome indefinido.",
@@ -239,7 +239,7 @@ const QUESTOES_PCPE_LOTE427 = [
       "palavraCritica": "sinal indicativo de crase estaria empregado corretamente"
     },
     "comentario": {
-      "resolucao": "D. Obedecer pede a, e dinamicidade tem artigo: à dinamicidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: à exigências mistura artigo singular com plural.\nB) Errada: Errada: não há crase antes de toda.\nC) Errada: Errada: não há crase no singular antes de plural.\nD) Certa: Correta: regência e artigo presentes.\nE) Errada: Errada: não há crase antes de palavra masculina.",
+      "resolucao": "D. Obedecer pede a, e dinamicidade tem artigo: à dinamicidade.\n\nAlternativa por alternativa:\nA) Errada: À exigências mistura artigo singular com plural.\nB) Errada: Não há crase antes de toda.\nC) Errada: Não há crase no singular antes de plural.\nD) Certa: Regência e artigo presentes.\nE) Errada: Não há crase antes de palavra masculina.",
       "fundamento": "Condições da crase\n\nPara haver crase é preciso preposição a exigida e artigo feminino a ou as. Obedecer rege a, e a dinamicidade aceita artigo, resultando em à dinamicidade. Antes de plural, só há crase com às, de modo que à exigências e à transformações erram. Antes de toda, pronome indefinido, não há artigo. Antes de novos rumos, masculino plural, também não. Visar no sentido de almejar pede a, mas sem crase diante de masculino. Quando houver dúvida, substitua o substantivo feminino por um masculino e veja se surge ao.",
       "macete": "Sem artigo feminino, sem crase.",
       "erroComum": "Acentuar antes de plural ou masculino.",
@@ -280,7 +280,7 @@ const QUESTOES_PCPE_LOTE427 = [
       "palavraCritica": "uso do acento indicativo de crase está CORRETO"
     },
     "comentario": {
-      "resolucao": "C. Assistiu à peça: assistir, no sentido de ver, pede a.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há crase antes de pronome indefinido masculino.\nB) Errada: Errada: antes de uma, artigo indefinido, não há crase.\nC) Certa: Correta: preposição do verbo mais artigo da peça.\nD) Errada: Errada: não há crase antes de pronome pessoal.\nE) Errada: Errada: à vista leva acento, e aqui falta.",
+      "resolucao": "C. Assistiu à peça: assistir, no sentido de ver, pede a.\n\nAlternativa por alternativa:\nA) Errada: Não há crase antes de pronome indefinido masculino.\nB) Errada: Antes de uma, artigo indefinido, não há crase.\nC) Certa: Preposição do verbo mais artigo da peça.\nD) Errada: Não há crase antes de pronome pessoal.\nE) Errada: À vista leva acento, e aqui falta.",
       "fundamento": "Casos proibidos e obrigatórios\n\nAssistir no sentido de ver é transitivo indireto e rege a, que se funde com o artigo de peça: à peça. Não há crase antes de palavra masculina como todos, antes do artigo indefinido uma, nem antes de pronome pessoal como ele. Já a locução adverbial à vista tem acento obrigatório, de modo que escrever a vista é erro nesse sentido de pagamento. A questão verifica, portanto, os casos proibidos e a obrigatoriedade nas locuções. Vale lembrar que assistir, no sentido de ajudar, admite objeto direto, sem preposição.",
       "macete": "Assistir a; à vista acentuado.",
       "erroComum": "Acentuar antes de ele ou uma.",
@@ -320,7 +320,7 @@ const QUESTOES_PCPE_LOTE427 = [
       "palavraCritica": "preenche corretamente as lacunas"
     },
     "comentario": {
-      "resolucao": "D. Àquela, à, à, a, à, a.\n\nAlternativa por alternativa:\nA) Errada: Errada: o primeiro espaço pede a fusão com aquela.\nB) Errada: Errada: favorável pede a preposição antes de que.\nC) Errada: Errada: a autoridade exige à. Por isso, não serve.\nD) Certa: Correta: cada lacuna respeita regência e artigo.\nE) Errada: Errada: antes de todas não há crase.",
+      "resolucao": "D. Àquela, à, à, a, à, a.\n\nAlternativa por alternativa:\nA) Errada: O primeiro espaço pede a fusão com aquela.\nB) Errada: Favorável pede a preposição antes de que.\nC) Errada: A autoridade exige à. Por isso, não serve.\nD) Certa: Cada lacuna respeita regência e artigo.\nE) Errada: Antes de todas não há crase.",
       "fundamento": "Crase em cadeia\n\nReferir-se rege a: àquela cláusula. Favorável rege a, e o demonstrativo a, com sentido de aquela, gera à que previa. Entregar o parecer à autoridade reúne preposição e artigo. Dar ciência a esta não tem crase, pois o demonstrativo esta não admite artigo. Caber rege a, e a comissão tem artigo: à comissão. Responder a todas as unidades não leva acento, porque todas é indefinido e o artigo vem depois dele. O acento grave marca sempre a fusão de dois as, e sem essa fusão ele não existe.",
       "macete": "Antes de esta e de todas, sem crase.",
       "erroComum": "Acentuar antes de demonstrativo esta.",
@@ -361,7 +361,7 @@ const QUESTOES_PCPE_LOTE427 = [
       "palavraCritica": "propostas de alteração de trechos"
     },
     "comentario": {
-      "resolucao": "C. I e II são certas; voltado à inovações mistura singular e plural.\n\nAlternativa por alternativa:\nA) Errada: Errada: a II também é correta. Por isso, não serve.\nB) Errada: Errada: a I também é correta. Por isso, não serve.\nC) Certa: Correta: acesso à internet e diretrizes à IA estão certos.\nD) Errada: Errada: III é falsa. Por isso, não serve.\nE) Errada: Errada: a III erra. Por isso, não serve.",
+      "resolucao": "C. I e II são certas; voltado à inovações mistura singular e plural.\n\nAlternativa por alternativa:\nA) Errada: A II também é correta. Por isso, não serve.\nB) Errada: A I também é correta. Por isso, não serve.\nC) Certa: Acesso à internet e diretrizes à IA estão certos.\nD) Errada: III é falsa. Por isso, não serve.\nE) Errada: A III erra. Por isso, não serve.",
       "fundamento": "Preposição com artigo\n\nAcesso pede a preposição a, e internet é feminino com artigo, o que justifica à internet e confirma a I. Em diretrizes para IA, a troca por à IA mantém a correção, pois para é substituído pela preposição a mais o artigo de IA, sigla feminina de inteligência artificial, o que confirma a II. A III propõe à inovações: artigo singular não concorda com plural; o correto seria às inovações ou a inovações, sem artigo. Siglas seguem o gênero do nome que abreviam, o que orienta o uso do artigo.",
       "macete": "Plural feminino: às ou a, nunca à.",
       "erroComum": "Aceitar à antes de plural.",
@@ -402,7 +402,7 @@ const QUESTOES_PCPE_LOTE427 = [
       "palavraCritica": "assertivas"
     },
     "comentario": {
-      "resolucao": "B. Só a III procede: parênteses podem substituir os travessões.\n\nAlternativa por alternativa:\nA) Errada: Errada: a II também está errada. Por isso, não serve.\nB) Certa: Correta: a troca mantém sentido e correção.\nC) Errada: Errada: I e II são falsas. Por isso, não serve.\nD) Errada: Errada: a II é falsa. Por isso, não serve.\nE) Errada: Errada: a I e a II não se sustentam.",
+      "resolucao": "B. Só a III procede: parênteses podem substituir os travessões.\n\nAlternativa por alternativa:\nA) Errada: A II também está errada. Por isso, não serve.\nB) Certa: A troca mantém sentido e correção.\nC) Errada: I e II são falsas. Por isso, não serve.\nD) Errada: A II é falsa. Por isso, não serve.\nE) Errada: A I e a II não se sustentam.",
       "fundamento": "Pontuação de intercalados\n\nTravessões duplos e parênteses isolam comentário intercalado, e a troca é possível, o que confirma a III. A vírgula depois do segundo travessão separa a oração adversativa mas em construir, e retirá-la compromete a pontuação, o que derruba a I. A vírgula após produtor abre o trecho intercalado e não apenas consumidor, fechado por outra vírgula depois de consumidor: suprimir só a primeira separa mal os termos. Logo a II é falsa. A vírgula, o travessão e o parêntese servem para isolar o intercalado, com efeitos de ênfase diferentes.",
       "macete": "Intercalado: duas marcas, as duas ou nenhuma.",
       "erroComum": "Retirar só uma das vírgulas do par.",

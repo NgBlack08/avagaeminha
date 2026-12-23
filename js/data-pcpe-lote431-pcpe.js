@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "classificação correta dos fonemas"
     },
     "comentario": {
-      "resolucao": "A. “Enquanto” tem seis fonemas, dois dígrafos vocálicos e um encontro vocálico.\n\nAlternativa por alternativa:\nA) Certa: Correta: “en” e “an” são dígrafos nasais e “ua” é encontro vocálico.\nB) Errada: Errada: há dois dígrafos vocálicos, “en” e “an”, e não um.\nC) Errada: Errada: os fonemas são seis, pois os dois dígrafos reduzem a contagem.\nD) Errada: Errada: há sete fonemas apenas se um dígrafo fosse ignorado.\nE) Errada: Errada: o encontro vocálico é um só, em “ua”.",
+      "resolucao": "A. “Enquanto” tem seis fonemas, dois dígrafos vocálicos e um encontro vocálico.\n\nAlternativa por alternativa:\nA) Certa: “en” e “an” são dígrafos nasais e “ua” é encontro vocálico.\nB) Errada: Há dois dígrafos vocálicos, “en” e “an”, e não um.\nC) Errada: Os fonemas são seis, pois os dois dígrafos reduzem a contagem.\nD) Errada: Há sete fonemas apenas se um dígrafo fosse ignorado.\nE) Errada: O encontro vocálico é um só, em “ua”.",
       "fundamento": "Contagem de fonemas\n\nEm “enquanto” há oito letras. “En” e “an” representam vogais nasais, cada par valendo um fonema. O grupo “qu” antes de “a” mantém o “u” pronunciado, como semivogal, e por isso não é dígrafo. Assim, os sons são: vogal nasal, k, semivogal u, vogal nasal, t e u final, seis ao todo. O encontro entre a semivogal e a vogal nasal forma o único encontro vocálico, um ditongo crescente. Por isso, a descrição correta é a da alternativa A.",
       "macete": "“qu” com “u” soado não é dígrafo.",
       "erroComum": "Tratar todo “qu” como dígrafo.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "regras de acentuação gráfica que justificam"
     },
     "comentario": {
-      "resolucao": "D. “Líderes” e “políticas” são proparoxítonas, todas acentuadas.\n\nAlternativa por alternativa:\nA) Errada: Errada: ambas são proparoxítonas, não paroxítonas.\nB) Errada: Errada: “cenário” e “tendências” seguem a mesma regra, a de paroxítona em ditongo.\nC) Errada: Errada: “país” leva acento pelo hiato do “i”, e não por ser oxítona em “s”.\nD) Certa: Correta: toda proparoxítona é acentuada, caso de líderes e políticas.\nE) Errada: Errada: há três regras diferentes entre as cinco palavras.",
+      "resolucao": "D. “Líderes” e “políticas” são proparoxítonas, todas acentuadas.\n\nAlternativa por alternativa:\nA) Errada: Ambas são proparoxítonas, não paroxítonas.\nB) Errada: “cenário” e “tendências” seguem a mesma regra, a de paroxítona em ditongo.\nC) Errada: “país” leva acento pelo hiato do “i”, e não por ser oxítona em “s”.\nD) Certa: Toda proparoxítona é acentuada, caso de líderes e políticas.\nE) Errada: Há três regras diferentes entre as cinco palavras.",
       "fundamento": "Regras de acentuação\n\nTodas as proparoxítonas são acentuadas, como “líderes” e “políticas”. “Tendências” e “cenário” são paroxítonas terminadas em ditongo crescente. “País” tem o “i” tônico em hiato, sozinho na sílaba com o “s”, e por isso recebe acento. São, portanto, três motivos distintos entre as cinco palavras, e a afirmação correta é a que identifica as duas proparoxítonas. Alternativas que chamam essas duas de paroxítonas erram a posição da sílaba tônica.",
       "macete": "Proparoxítona: sempre acentuada.",
       "erroComum": "Aplicar regra de oxítona a um hiato.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "palavra que obrigatoriamente é acentuada"
     },
     "comentario": {
-      "resolucao": "D. “Reúnem” tem o “u” tônico em hiato e só existe com acento.\n\nAlternativa por alternativa:\nA) Errada: Errada: sem acento, “capitulo” é a forma verbal de capitular, que existe.\nB) Errada: Errada: “policia” é forma do verbo policiar, ao lado de “polícia”.\nC) Errada: Errada: “pais”, plural de pai, é palavra correta sem acento.\nD) Certa: Correta: a forma é “reúnem”, pois o “u” tônico faz hiato com o “e”.\nE) Errada: Errada: “amem” é forma do verbo amar, correta sem acento.",
+      "resolucao": "D. “Reúnem” tem o “u” tônico em hiato e só existe com acento.\n\nAlternativa por alternativa:\nA) Errada: Sem acento, “capitulo” é a forma verbal de capitular, que existe.\nB) Errada: “policia” é forma do verbo policiar, ao lado de “polícia”.\nC) Errada: “pais”, plural de pai, é palavra correta sem acento.\nD) Certa: A forma é “reúnem”, pois o “u” tônico faz hiato com o “e”.\nE) Errada: “amem” é forma do verbo amar, correta sem acento.",
       "fundamento": "Hiato de “i” e “u”\n\nRecebem acento o “i” e o “u” tônicos que formam hiato com a vogal anterior, sozinhos na sílaba ou seguidos de “s”: saída, saúde, reúnem. A questão pede a palavra que só pode ser escrita com acento. As outras quatro existem sem ele como formas diferentes: “capitulo” e “policia” são verbos, “pais” é substantivo e “amem” é verbo no subjuntivo. “Reunem” sem acento não corresponde a outra palavra, logo exige o sinal gráfico.",
       "macete": "Procure se a forma sem acento existe.",
       "erroComum": "Lembrar só a forma com acento e não a homógrafa.",
@@ -157,7 +157,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "empregou-se corretamente uma das formas do porquê"
     },
     "comentario": {
-      "resolucao": "D. Em fim de oração, antes de pausa, a forma é “por quê”.\n\nAlternativa por alternativa:\nA) Errada: Errada: “razão porque” pede “por que”, separado e sem acento, pois equivale a “pela qual”.\nB) Errada: Errada: a frase explica uma causa, então a forma é “porque”, junto.\nC) Errada: Errada: “por quê” antes de “ele fez” continua a mesma oração; o correto é “por que”.\nD) Certa: Correta: “sem entender por quê” encerra a oração antes da pausa.\nE) Errada: Errada: a pergunta indireta exige “por que”, e não “porque”.",
+      "resolucao": "D. Em fim de oração, antes de pausa, a forma é “por quê”.\n\nAlternativa por alternativa:\nA) Errada: “razão porque” pede “por que”, separado e sem acento, pois equivale a “pela qual”.\nB) Errada: A frase explica uma causa, então a forma é “porque”, junto.\nC) Errada: “por quê” antes de “ele fez” continua a mesma oração; o correto é “por que”.\nD) Certa: “sem entender por quê” encerra a oração antes da pausa.\nE) Errada: A pergunta indireta exige “por que”, e não “porque”.",
       "fundamento": "Quatro formas\n\n“Por que” separado aparece em perguntas diretas ou indiretas e quando equivale a “pelo qual”. “Por quê” é a mesma forma no fim da frase ou antes de pausa forte, recebendo acento. “Porque” junto introduz causa ou explicação, e “porquê” é substantivo, acompanhado de artigo. Na alternativa D, a expressão fecha o segmento “sem entender por quê”, seguido de vírgula, cumprindo a regra. Nas demais, a expressão continua a oração ou indica causa.",
       "macete": "Antes de pausa que fecha a ideia: com acento.",
       "erroComum": "Acentuar só porque há vírgula depois, sem fechar a oração.",
@@ -198,7 +198,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "troca indevida de onde/aonde"
     },
     "comentario": {
-      "resolucao": "E. “Guardou” indica lugar fixo, então se usa “onde”, não “aonde”.\n\nAlternativa por alternativa:\nA) Afirmação correta: Errada: “passar as férias” indica permanência, e “onde” está correto.\nB) Afirmação correta: Errada: “esteja” é verbo de estado, que pede “onde”.\nC) Afirmação correta: Errada: “vá” indica movimento, que justifica “aonde”.\nD) Afirmação correta: Errada: “para onde formos” é correto, com a preposição de movimento explícita.\nE) Gabarito (afirmação errada): Correta: “guardar” não exige a preposição “a”, logo o certo é “onde”.",
+      "resolucao": "E. “Guardou” indica lugar fixo, então se usa “onde”, não “aonde”.\n\nAlternativa por alternativa:\nA) Afirmação correta: “passar as férias” indica permanência, e “onde” está correto.\nB) Afirmação correta: “esteja” é verbo de estado, que pede “onde”.\nC) Afirmação correta: “vá” indica movimento, que justifica “aonde”.\nD) Afirmação correta: “para onde formos” é correto, com a preposição de movimento explícita.\nE) Gabarito (afirmação errada): “guardar” não exige a preposição “a”, logo o certo é “onde”.",
       "fundamento": "Regência do verbo\n\n“Aonde” resulta da preposição “a” com “onde” e só cabe quando o verbo exige essa preposição, em geral os de movimento, como ir e chegar: “aonde vamos”. “Onde” acompanha verbos de permanência ou de ação sem deslocamento, como estar, morar e guardar. Na alternativa E, quem guarda, guarda algo em algum lugar, e não a algum lugar; a forma indevida é “aonde”. As demais alternativas respeitam a regência do respectivo verbo.",
       "macete": "Teste: o verbo pede “a”?",
       "erroComum": "Usar “aonde” por parecer mais formal.",
@@ -238,7 +238,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "Novo Acordo Ortográfico. Assinale a alternativa correta"
     },
     "comentario": {
-      "resolucao": "C. “Autorretrato” dobra o “r” e dispensa o hífen.\n\nAlternativa por alternativa:\nA) Errada: Errada: a forma é “contrarregra”, sem hífen e com “r” dobrado.\nB) Errada: Errada: a forma correta é “porta-retrato”, com hífen.\nC) Certa: Correta: prefixo terminado em vogal e base com “r” dobram a consoante.\nD) Errada: Errada: a forma é “corréu”, sem hífen e com “r” dobrado.\nE) Errada: Errada: a forma é “reeducar”, junta.",
+      "resolucao": "C. “Autorretrato” dobra o “r” e dispensa o hífen.\n\nAlternativa por alternativa:\nA) Errada: A forma é “contrarregra”, sem hífen e com “r” dobrado.\nB) Errada: A forma correta é “porta-retrato”, com hífen.\nC) Certa: Prefixo terminado em vogal e base com “r” dobram a consoante.\nD) Errada: A forma é “corréu”, sem hífen e com “r” dobrado.\nE) Errada: A forma é “reeducar”, junta.",
       "fundamento": "Acordo Ortográfico, base XVI\n\nPelo Acordo de 1990, quando o prefixo termina em vogal e o segundo elemento começa por “r” ou “s”, dobra-se a consoante e não se usa hífen: autorretrato, contrarregra, antissocial. Os prefixos “co” e “re” aglutinam-se em geral: corréu, reeducar. “Porta-retrato” é composto formado por verbo e substantivo, que mantém o hífen. Entre as opções, só “autorretrato” está grafada corretamente.",
       "macete": "Vogal mais “r” ou “s”: dobre e junte.",
       "erroComum": "Aplicar a regra do prefixo a “porta”.",
@@ -279,7 +279,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "grafado corretamente sem hífen o vocábulo"
     },
     "comentario": {
-      "resolucao": "C. Entre as opções, só “autorretrato” dispensa hífen e está bem grafado.\n\nAlternativa por alternativa:\nA) Errada: Errada: a grafia correta é “porta-retrato”, com hífen.\nB) Errada: Errada: exige-se hífen: “micro-ondas”, por vogais iguais.\nC) Certa: Correta: prefixo “auto” antes de “r”, com consoante dobrada.\nD) Errada: Errada: exige-se hífen: “inter-regional”, por consoantes iguais.\nE) Errada: Errada: exige-se hífen: “auto-organização”, por vogais iguais.",
+      "resolucao": "C. Entre as opções, só “autorretrato” dispensa hífen e está bem grafado.\n\nAlternativa por alternativa:\nA) Errada: A grafia correta é “porta-retrato”, com hífen.\nB) Errada: Exige-se hífen: “micro-ondas”, por vogais iguais.\nC) Certa: Prefixo “auto” antes de “r”, com consoante dobrada.\nD) Errada: Exige-se hífen: “inter-regional”, por consoantes iguais.\nE) Errada: Exige-se hífen: “auto-organização”, por vogais iguais.",
       "fundamento": "Prefixos e letras iguais\n\nQuando o prefixo termina com a mesma letra que começa a base, usa-se hífen: micro-ondas, inter-regional, auto-organização. Quando termina em vogal diferente, em regra se aglutina: autoavaliação. Antes de “r” ou “s”, dobra-se a consoante: autorretrato. “Porta-retrato” é composto, não derivação por prefixo, e conserva o hífen. Portanto, a única forma correta sem hífen é a alternativa C.",
       "macete": "Letras iguais se separam com hífen.",
       "erroComum": "Juntar vogais iguais como se fossem diferentes.",
@@ -320,7 +320,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "todas as formas estão de acordo com a norma-padrão"
     },
     "comentario": {
-      "resolucao": "E. “Extramuros” junto e “inter-regional” com hífen estão corretos.\n\nAlternativa por alternativa:\nA) Errada: Errada: as formas são “corresponsabilidade” e “autoestima”, sem hífen.\nB) Errada: Errada: o correto é “semipresencial”, junto.\nC) Errada: Errada: o correto é “interinstitucional”, junto.\nD) Errada: Errada: as formas são “socioeducativa” e “antiestigma”.\nE) Certa: Correta: “extramuros” aglutina-se e “inter-regional” leva hífen.",
+      "resolucao": "E. “Extramuros” junto e “inter-regional” com hífen estão corretos.\n\nAlternativa por alternativa:\nA) Errada: As formas são “corresponsabilidade” e “autoestima”, sem hífen.\nB) Errada: O correto é “semipresencial”, junto.\nC) Errada: O correto é “interinstitucional”, junto.\nD) Errada: As formas são “socioeducativa” e “antiestigma”.\nE) Certa: “extramuros” aglutina-se e “inter-regional” leva hífen.",
       "fundamento": "Prefixos no Acordo\n\nPrefixos terminados em vogal se juntam à base iniciada por vogal diferente ou por consoante: autoestima, semipresencial, socioeducativo, antiestigma. Antes de “r” ou “s”, dobra-se a consoante, como em corresponsabilidade. O prefixo “inter” só pede hífen antes de “h” ou “r”: inter-regional, mas interinstitucional. Em “extramuros”, a vogal final do prefixo encontra consoante e há aglutinação. Apenas a alternativa E respeita todas as regras.",
       "macete": "Inter só se separa antes de h ou r.",
       "erroComum": "Conservar hífens pela grafia antiga.",
@@ -361,7 +361,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "significado equivalente"
     },
     "comentario": {
-      "resolucao": "C. Aqui “critério” significa discernimento, prudência ao agir.\n\nAlternativa por alternativa:\nA) Errada: Errada: designa a regra adotada para promover, um parâmetro objetivo.\nB) Errada: Errada: indica a falta de um padrão técnico no projeto avaliado.\nC) Certa: Correta: é o discernimento habitual que orienta as decisões.\nD) Errada: Errada: designa o padrão de julgamento usado por cada avaliador.\nE) Errada: Errada: indica requisitos de seleção do programa.",
+      "resolucao": "C. Aqui “critério” significa discernimento, prudência ao agir.\n\nAlternativa por alternativa:\nA) Errada: Designa a regra adotada para promover, um parâmetro objetivo.\nB) Errada: Indica a falta de um padrão técnico no projeto avaliado.\nC) Certa: É o discernimento habitual que orienta as decisões.\nD) Errada: Designa o padrão de julgamento usado por cada avaliador.\nE) Errada: Indica requisitos de seleção do programa.",
       "fundamento": "Sentido no contexto\n\nPalavras têm mais de um sentido, e o contexto decide. Em “agiu com extremo critério”, a expressão equivale a “com cuidado, bom senso e ponderação”. Nas opções em que “critério” é o padrão, a regra ou o requisito usado para escolher ou avaliar, o sentido é o de parâmetro. Somente em “o habitual critério que norteia suas decisões” o termo retoma a ideia de qualidade de quem julga com prudência.",
       "macete": "Troque por “bom senso” e veja se cabe.",
       "erroComum": "Escolher o sentido de regra ou requisito.",
@@ -401,7 +401,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "propostas de substituição por sinônimos"
     },
     "comentario": {
-      "resolucao": "B. Figurar é constar, implicações são consequências e catalisador é dinamizador.\n\nAlternativa por alternativa:\nA) Errada: Errada: desavenças e obstáculo contrariam o sentido original.\nB) Certa: Correta: constar, consequências e dinamizador conservam o sentido.\nC) Errada: Errada: simular e moderador mudam a ideia.\nD) Errada: Errada: complicações e empecilho dão sentido negativo.\nE) Errada: Errada: ocultar e atenuante invertem o sentido.",
+      "resolucao": "B. Figurar é constar, implicações são consequências e catalisador é dinamizador.\n\nAlternativa por alternativa:\nA) Errada: Desavenças e obstáculo contrariam o sentido original.\nB) Certa: Constar, consequências e dinamizador conservam o sentido.\nC) Errada: Simular e moderador mudam a ideia.\nD) Errada: Complicações e empecilho dão sentido negativo.\nE) Errada: Ocultar e atenuante invertem o sentido.",
       "fundamento": "Equivalência vocabular\n\nA substituição precisa manter o sentido e a concordância. “Figuram” significa aparecem, constam, têm lugar entre os destaques. “Implicações” são efeitos ou consequências, sem juízo negativo necessário. “Catalisador” é o que acelera ou impulsiona um processo, um dinamizador. As demais sequências trocam essas noções por obstáculos, simulação ou ocultação, o que muda o conteúdo do texto, mesmo quando o período continua gramatical.",
       "macete": "Catalisar é acelerar, não frear.",
       "erroComum": "Tomar implicação por complicação.",
@@ -442,7 +442,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "relação semântica estabelecida entre os termos"
     },
     "comentario": {
-      "resolucao": "D. Manguezal e árvores de mangue formam relação de todo e parte; as demais, de gênero e espécie.\n\nAlternativa por alternativa:\nA) Errada: Errada: garças-brancas são um tipo de ave aquática.\nB) Errada: Errada: relatório é um tipo de documento.\nC) Errada: Errada: caranguejo-uçá é um tipo de crustáceo.\nD) Certa: Correta: as árvores compõem o manguezal, sem serem um tipo dele.\nE) Errada: Errada: oxímetros são um tipo de aparelho de medição.",
+      "resolucao": "D. Manguezal e árvores de mangue formam relação de todo e parte; as demais, de gênero e espécie.\n\nAlternativa por alternativa:\nA) Errada: Garças-brancas são um tipo de ave aquática.\nB) Errada: Relatório é um tipo de documento.\nC) Errada: Caranguejo-uçá é um tipo de crustáceo.\nD) Certa: As árvores compõem o manguezal, sem serem um tipo dele.\nE) Errada: Oxímetros são um tipo de aparelho de medição.",
       "fundamento": "Hiperonímia e meronímia\n\nNa relação de hiperonímia, o primeiro termo nomeia a classe e o segundo um de seus membros: a ave, a garça; o documento, o relatório. Já a relação de meronímia liga o todo a um componente seu. O manguezal é um ecossistema que contém árvores de mangue, e uma árvore não é um tipo de manguezal. Essa diferença torna a alternativa D a única que foge ao padrão de gênero e espécie.",
       "macete": "Teste: “é um tipo de”?",
       "erroComum": "Confundir parte com espécie.",
@@ -483,7 +483,7 @@ const QUESTOES_PCPE_LOTE431 = [
       "palavraCritica": "traduz-se adequadamente o sentido de um segmento"
     },
     "comentario": {
-      "resolucao": "B. “Empresta acabamento” é dar forma definida depois ao que ficou incompleto.\n\nAlternativa por alternativa:\nA) Errada: Errada: dispensar provas não é eliminar fatos deliberadamente.\nB) Certa: Correta: a memória retrospectivamente completa o que ficara aberto.\nC) Errada: Errada: resistência do mundo não se reduz à oposição de pessoas.\nD) Errada: Errada: indícios favoráveis a uma conclusão não provam objetivamente a hipótese.\nE) Errada: Errada: a lógica é a da disponibilidade presente, não da importância original.",
+      "resolucao": "B. “Empresta acabamento” é dar forma definida depois ao que ficou incompleto.\n\nAlternativa por alternativa:\nA) Errada: Dispensar provas não é eliminar fatos deliberadamente.\nB) Certa: A memória retrospectivamente completa o que ficara aberto.\nC) Errada: Resistência do mundo não se reduz à oposição de pessoas.\nD) Errada: Indícios favoráveis a uma conclusão não provam objetivamente a hipótese.\nE) Errada: A lógica é a da disponibilidade presente, não da importância original.",
       "fundamento": "Interpretação de metáforas\n\nA tradução adequada preserva o alcance da imagem sem acrescentar nem retirar ideias. “A memória lhes empresta acabamento” diz que a lembrança dá, depois do fato, um contorno fechado ao que nunca se concluiu. As outras opções exageram, ao falar em eliminação deliberada ou prova objetiva, ou estreitam a metáfora, ao trocar o mundo por pessoas ou a disponibilidade pela importância. Somente B mantém o sentido figurado em linguagem direta.",
       "macete": "Paráfrase não acrescenta certeza nem intenção.",
       "erroComum": "Aceitar palavras mais fortes que o texto.",

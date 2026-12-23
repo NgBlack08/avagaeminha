@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "ilhas oceânicas e as costeiras"
     },
     "comentario": {
-      "resolucao": "E. Ilhas costeiras com sede de Município saem do domínio da União, salvo áreas de serviço público e unidade ambiental federal.\n\nAlternativa por alternativa:\nA) Errada: Errada: o inciso IV traz exclusão expressa para ilhas com sede de Município.\nB) Errada: Errada: as áreas afetadas ao serviço público continuam com a União.\nC) Errada: Errada: as áreas do art. 26, II, ficam fora dos bens federais.\nD) Errada: Errada: a unidade ambiental federal permanece no domínio da União.\nE) Certa: Correta: reproduz a exclusão e as duas ressalvas do art. 20, IV.",
+      "resolucao": "E. Ilhas costeiras com sede de Município saem do domínio da União, salvo áreas de serviço público e unidade ambiental federal.\n\nAlternativa por alternativa:\nA) Errada: O inciso IV traz exclusão expressa para ilhas com sede de Município.\nB) Errada: As áreas afetadas ao serviço público continuam com a União.\nC) Errada: As áreas do art. 26, II, ficam fora dos bens federais.\nD) Errada: A unidade ambiental federal permanece no domínio da União.\nE) Certa: Reproduz a exclusão e as duas ressalvas do art. 20, IV.",
       "fundamento": "CF, art. 20, IV\n\nO art. 20, IV, dá à União as ilhas oceânicas e costeiras, “excluídas, destas, as que contenham a sede de Municípios, exceto aquelas áreas afetadas ao serviço público e a unidade ambiental federal, e as referidas no art. 26, II”. Há, portanto, uma exclusão (ilhas com sede municipal) e, dentro dela, duas exceções que voltam para a União. É o que ocorre em cidades instaladas em ilhas costeiras, como algumas capitais.",
       "macete": "Sede de Município: sai; serviço público e unidade federal: ficam.",
       "erroComum": "Ler a exceção como se excluísse as áreas da União.",
@@ -73,8 +73,8 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "regime constitucional dos potenciais de energia hidráulica"
     },
     "comentario": {
-      "resolucao": "C. Potenciais hidráulicos, como as jazidas, são propriedade distinta do solo e pertencem à União.\n\nAlternativa por alternativa:\nA) Errada: Errada: o dono do solo não é dono do potencial hidráulico.\nB) Errada: Errada: os potenciais pertencem à União, e não ao Estado.\nC) Certa: Correta: reproduz a primeira parte do art. 176.\nD) Errada: Errada: os potenciais não são acessórios do solo.\nE) Errada: Errada: o produto da lavra pertence ao concessionário.",
-      "fundamento": "CF, arts. 20, VIII, e 176\n\nO art. 176 estabelece que as jazidas, os demais recursos minerais e os potenciais de energia hidráulica constituem propriedade distinta da do solo, para efeito de exploração ou aproveitamento, e pertencem à União, garantida ao concessionário a propriedade do produto da lavra. O art. 20, VIII, também lista os potenciais como bens federais. O proprietário do terreno tem direito apenas a participação nos resultados. Essa separação permite que a União autorize o aproveitamento mesmo em terreno particular, respeitados os direitos do proprietário previstos em lei.",
+      "resolucao": "C. Potenciais hidráulicos, como as jazidas, são propriedade distinta do solo e pertencem à União.\n\nAlternativa por alternativa:\nA) Errada: O dono do solo não é dono do potencial hidráulico.\nB) Errada: Os potenciais pertencem à União, e não ao Estado.\nC) Certa: Reproduz a primeira parte do art. 176.\nD) Errada: Os potenciais não são acessórios do solo.\nE) Errada: O produto da lavra pertence ao concessionário.",
+      "fundamento": "CF, arts. 20, VIII, e 176\n\nO art. 176 estabelece que as jazidas, os demais recursos minerais e os potenciais de energia hidráulica constituem propriedade distinta da do solo, para efeito de exploração ou aproveitamento, e pertencem à União, garantida ao concessionário a propriedade do produto da lavra. O art. 20, VIII, também lista os potenciais como bens federais. A participação assegurada ao proprietário do solo (art. 176, § 2º) refere-se aos resultados da lavra mineral, não ao potencial hidráulico. Essa separação permite que a União autorize o aproveitamento mesmo em terreno particular, respeitados os direitos do proprietário previstos em lei.",
       "macete": "Solo do particular; potencial da União.",
       "erroComum": "Dar o produto da lavra à União.",
       "comoBancaPensa": "A opção E começa certa e termina errada."
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "terrenos de marinha e de seus acrescidos"
     },
     "comentario": {
-      "resolucao": "B. Terrenos de marinha e seus acrescidos são bens da União.\n\nAlternativa por alternativa:\nA) Errada: Errada: a Constituição não os atribui aos Estados litorâneos.\nB) Certa: Correta: o art. 20, VII, os inclui entre os bens federais.\nC) Errada: Errada: os Municípios costeiros não têm esse domínio.\nD) Errada: Errada: o foreiro recebe o domínio útil, e não o pleno.\nE) Errada: Errada: os acrescidos seguem a mesma titularidade do terreno.",
+      "resolucao": "B. Terrenos de marinha e seus acrescidos são bens da União.\n\nAlternativa por alternativa:\nA) Errada: A Constituição não os atribui aos Estados litorâneos.\nB) Certa: O art. 20, VII, os inclui entre os bens federais.\nC) Errada: Os Municípios costeiros não têm esse domínio.\nD) Errada: O foreiro recebe o domínio útil, e não o pleno.\nE) Errada: Os acrescidos seguem a mesma titularidade do terreno.",
       "fundamento": "CF, art. 20, VII\n\nO art. 20, VII, inclui entre os bens da União “os terrenos de marinha e seus acrescidos”. No aforamento, o particular adquire o domínio útil e paga foro, enquanto a União conserva o domínio direto. Os acrescidos, formados natural ou artificialmente no lado do mar ou dos rios e lagoas sujeitos à maré, acompanham o regime do terreno principal, ainda que o aterro tenha sido feito por particular. A enumeração do art. 20 é o ponto de partida da resposta: se o bem está ali, pertence à União, qualquer que seja o Município onde se localize.",
       "macete": "Marinha e acrescidos: União.",
       "erroComum": "Achar que o foreiro vira dono.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "extração clandestina de minério"
     },
     "comentario": {
-      "resolucao": "D. Os recursos minerais, inclusive os do subsolo, são da União.\n\nAlternativa por alternativa:\nA) Errada: Errada: o dono do solo não é dono do minério.\nB) Errada: Errada: os Estados não têm a titularidade dos minérios.\nC) Errada: Errada: não há distinção entre minério de superfície e de subsolo.\nD) Certa: Correta: é o que dispõe o art. 20, IX.\nE) Errada: Errada: a titularidade independe de quem é dono da terra.",
+      "resolucao": "D. Os recursos minerais, inclusive os do subsolo, são da União.\n\nAlternativa por alternativa:\nA) Errada: O dono do solo não é dono do minério.\nB) Errada: Os Estados não têm a titularidade dos minérios.\nC) Errada: Não há distinção entre minério de superfície e de subsolo.\nD) Certa: É o que dispõe o art. 20, IX.\nE) Errada: A titularidade independe de quem é dono da terra.",
       "fundamento": "CF, art. 20, IX\n\nO art. 20, IX, declara bens da União “os recursos minerais, inclusive os do subsolo”, onde quer que estejam. O art. 176 reforça que são propriedade distinta da do solo. A extração sem autorização por um proprietário rural pode configurar usurpação de bem da União, o que interessa à investigação policial e define a competência federal para o caso. Ao particular cabe, no máximo, participar dos resultados quando houver lavra autorizada, o que não se confunde com ser dono do minério.",
       "macete": "Minério é da União, mesmo em fazenda.",
       "erroComum": "Confundir propriedade do solo com a do subsolo.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "titularidade das terras indígenas"
     },
     "comentario": {
-      "resolucao": "E. As terras tradicionalmente ocupadas pelos índios são bens da União.\n\nAlternativa por alternativa:\nA) Errada: Errada: as terras quilombolas são reconhecidas às próprias comunidades.\nB) Errada: Errada: os Estados não são titulares das terras indígenas.\nC) Errada: Errada: o texto do inciso XI não traz essa condição de data.\nD) Errada: Errada: os índios têm posse permanente e usufruto, e não propriedade.\nE) Certa: Correta: é o texto do art. 20, XI. É a resposta.",
+      "resolucao": "E. As terras tradicionalmente ocupadas pelos índios são bens da União.\n\nAlternativa por alternativa:\nA) Errada: As terras quilombolas são reconhecidas às próprias comunidades.\nB) Errada: Os Estados não são titulares das terras indígenas.\nC) Errada: O texto do inciso XI não traz essa condição de data.\nD) Errada: Os índios têm posse permanente e usufruto, e não propriedade.\nE) Certa: É o texto do art. 20, XI. É a resposta.",
       "fundamento": "CF, arts. 20, XI, e 231\n\nO art. 20, XI, inclui entre os bens da União “as terras tradicionalmente ocupadas pelos índios”. O art. 231, § 2º, assegura-lhes a posse permanente e o usufruto exclusivo das riquezas do solo, dos rios e dos lagos. Já as terras dos remanescentes de quilombos são objeto de reconhecimento de propriedade definitiva às comunidades, pelo art. 68 do ADCT. A proteção inclui a demarcação, que a Constituição atribui à União, e as terras são inalienáveis, indisponíveis e os direitos sobre elas, imprescritíveis.",
       "macete": "Índios: posse e usufruto; União: domínio.",
       "erroComum": "Misturar índios e quilombolas.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "participação no resultado da exploração de recursos naturais"
     },
     "comentario": {
-      "resolucao": "A. União, Estados, Distrito Federal e Municípios têm participação ou compensação, nos termos da lei.\n\nAlternativa por alternativa:\nA) Certa: Correta: reproduz o art. 20, § 1º. É a resposta.\nB) Errada: Errada: a União e o Distrito Federal também estão contemplados.\nC) Errada: Errada: a União não é excluída da participação.\nD) Errada: Errada: o texto não se limita a petróleo e gás.\nE) Errada: Errada: o direito é assegurado nos termos da lei.",
+      "resolucao": "A. União, Estados, Distrito Federal e Municípios têm participação ou compensação, nos termos da lei.\n\nAlternativa por alternativa:\nA) Certa: Reproduz o art. 20, § 1º. É a resposta.\nB) Errada: A União e o Distrito Federal também estão contemplados.\nC) Errada: A União não é excluída da participação.\nD) Errada: O texto não se limita a petróleo e gás.\nE) Errada: O direito é assegurado nos termos da lei.",
       "fundamento": "CF, art. 20, § 1º\n\nO § 1º do art. 20 assegura, “nos termos da lei”, à União, aos Estados, ao Distrito Federal e aos Municípios a participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para geração de energia elétrica e de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração. São os conhecidos royalties. A compensação não torna o ente dono do recurso: a propriedade continua definida pelos incisos do art. 20, e o dinheiro apenas reparte o proveito econômico.",
       "macete": "Quatro entes, nos termos da lei.",
       "erroComum": "Excluir a União por ser dona do bem.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "sobre a faixa de fronteira"
     },
     "comentario": {
-      "resolucao": "B. A faixa de fronteira tem até 150 km e é fundamental para a defesa, regulada em lei.\n\nAlternativa por alternativa:\nA) Errada: Errada: a largura é de até cento e cinquenta quilômetros.\nB) Certa: Correta: reproduz o art. 20, § 2º. É a resposta.\nC) Errada: Errada: cem quilômetros não é a medida constitucional.\nD) Errada: Errada: a faixa é fundamental, e não secundária.\nE) Errada: Errada: a ocupação e a utilização são reguladas em lei.",
+      "resolucao": "B. A faixa de fronteira tem até 150 km e é fundamental para a defesa, regulada em lei.\n\nAlternativa por alternativa:\nA) Errada: A largura é de até cento e cinquenta quilômetros.\nB) Certa: Reproduz o art. 20, § 2º. É a resposta.\nC) Errada: Cem quilômetros não é a medida constitucional.\nD) Errada: A faixa é fundamental, e não secundária.\nE) Errada: A ocupação e a utilização são reguladas em lei.",
       "fundamento": "CF, art. 20, § 2º\n\nO § 2º do art. 20 dispõe que a faixa de até cento e cinquenta quilômetros de largura, ao longo das fronteiras terrestres, designada como faixa de fronteira, é considerada fundamental para defesa do território nacional, e sua ocupação e utilização serão reguladas em lei. A faixa não é, por si só, bem da União: há nela imóveis particulares, sujeitos a restrições de interesse da defesa. Memorize a medida em conjunto com a finalidade, porque as alternativas costumam trocar o número ou enfraquecer a expressão fundamental para a defesa.",
       "macete": "Fronteira: 150 km.",
       "erroComum": "Achar que toda a faixa é da União.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "ocupação irregular em uma ilha costeira"
     },
     "comentario": {
-      "resolucao": "D. São dos Estados as áreas das ilhas que estiverem no seu domínio, excluídas as da União, Municípios e terceiros.\n\nAlternativa por alternativa:\nA) Errada: Errada: há áreas de ilhas que pertencem aos Estados.\nB) Errada: Errada: as áreas municipais não integram os bens do Estado.\nC) Errada: Errada: as áreas de terceiros não se tornam estaduais.\nD) Certa: Correta: corresponde ao art. 26, II.\nE) Errada: Errada: o Estado pode ter bens em ilhas oceânicas e costeiras.",
+      "resolucao": "D. São dos Estados as áreas das ilhas que estiverem no seu domínio, excluídas as da União, Municípios e terceiros.\n\nAlternativa por alternativa:\nA) Errada: Há áreas de ilhas que pertencem aos Estados.\nB) Errada: As áreas municipais não integram os bens do Estado.\nC) Errada: As áreas de terceiros não se tornam estaduais.\nD) Certa: Corresponde ao art. 26, II.\nE) Errada: O Estado pode ter bens em ilhas oceânicas e costeiras.",
       "fundamento": "CF, art. 26, II\n\nO art. 26, II, inclui entre os bens dos Estados “as áreas, nas ilhas oceânicas e costeiras, que estiverem no seu domínio, excluídas aquelas sob domínio da União, Municípios ou terceiros”. A ilha pode, assim, ter parcelas de diferentes titulares. Na investigação do esbulho, a autoridade precisa identificar de quem é a área específica para apontar a vítima e definir a competência. A identificação do titular importa também para saber qual Justiça julgará eventual crime contra o patrimônio.",
       "macete": "Na ilha, cada um fica com o seu.",
       "erroComum": "Atribuir a ilha inteira a um só ente.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "trata dos bens dos Estados"
     },
     "comentario": {
-      "resolucao": "C. Águas superficiais e subterrâneas são dos Estados, salvo, na forma da lei, as decorrentes de obras da União.\n\nAlternativa por alternativa:\nA) Errada: Errada: a regra atribui essas águas aos Estados, e não à União.\nB) Errada: Errada: as águas de obras da União são ressalvadas.\nC) Certa: Correta: reproduz o art. 26, I. É a resposta.\nD) Errada: Errada: as águas subterrâneas também são estaduais.\nE) Errada: Errada: a ressalva opera na forma da lei.",
+      "resolucao": "C. Águas superficiais e subterrâneas são dos Estados, salvo, na forma da lei, as decorrentes de obras da União.\n\nAlternativa por alternativa:\nA) Errada: A regra atribui essas águas aos Estados, e não à União.\nB) Errada: As águas de obras da União são ressalvadas.\nC) Certa: Reproduz o art. 26, I. É a resposta.\nD) Errada: As águas subterrâneas também são estaduais.\nE) Errada: A ressalva opera na forma da lei.",
       "fundamento": "CF, art. 26, I\n\nO art. 26, I, inclui entre os bens dos Estados as águas superficiais ou subterrâneas, fluentes, emergentes e em depósito, “ressalvadas, neste caso, na forma da lei, as decorrentes de obras da União”. A regra convive com o art. 20, III, que reserva à União rios e lagos interestaduais, de fronteira ou em terrenos de seu domínio. O que sobra é estadual. A expressão em depósito alcança, por exemplo, reservatórios e aquíferos, o que mostra a amplitude da titularidade estadual.",
       "macete": "Água é do Estado, salvo obra da União.",
       "erroComum": "Dar as águas subterrâneas à União.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "disciplina das terras devolutas"
     },
     "comentario": {
-      "resolucao": "A. São dos Estados as terras devolutas não compreendidas entre as da União.\n\nAlternativa por alternativa:\nA) Certa: Correta: reproduz o art. 26, IV. É a resposta.\nB) Errada: Errada: a União só tem as devolutas indispensáveis.\nC) Errada: Errada: a Constituição não as atribui aos Municípios.\nD) Errada: Errada: não existe condomínio entre União e Estados.\nE) Errada: Errada: a titularidade não depende de compra.",
+      "resolucao": "A. São dos Estados as terras devolutas não compreendidas entre as da União.\n\nAlternativa por alternativa:\nA) Certa: Reproduz o art. 26, IV. É a resposta.\nB) Errada: A União só tem as devolutas indispensáveis.\nC) Errada: A Constituição não as atribui aos Municípios.\nD) Errada: Não existe condomínio entre União e Estados.\nE) Errada: A titularidade não depende de compra.",
       "fundamento": "CF, arts. 20, II, e 26, IV\n\nO art. 26, IV, atribui aos Estados as terras devolutas não compreendidas entre as da União. Estas, pelo art. 20, II, são somente as indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental, definidas em lei. Terras devolutas são as que nunca passaram legitimamente ao domínio particular nem têm destinação pública. Ao resolver, parta da regra residual: primeiro separe o que a Constituição reservou à União; o restante das devolutas é estadual.",
       "macete": "Devolutas: em regra, estaduais.",
       "erroComum": "Dar todas à União.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "quanto às ilhas fluviais e lacustres"
     },
     "comentario": {
-      "resolucao": "E. As ilhas fluviais e lacustres que não são da União pertencem aos Estados.\n\nAlternativa por alternativa:\nA) Errada: Errada: só as limítrofes com outros países são da União.\nB) Errada: Errada: os Municípios não recebem essas ilhas pela Constituição.\nC) Errada: Errada: ilhas fluviais e lacustres também podem ser estaduais.\nD) Errada: Errada: as que são da União não integram os bens estaduais.\nE) Certa: Correta: corresponde ao art. 26, III.",
+      "resolucao": "E. As ilhas fluviais e lacustres que não são da União pertencem aos Estados.\n\nAlternativa por alternativa:\nA) Errada: Só as limítrofes com outros países são da União.\nB) Errada: Os Municípios não recebem essas ilhas pela Constituição.\nC) Errada: Ilhas fluviais e lacustres também podem ser estaduais.\nD) Errada: As que são da União não integram os bens estaduais.\nE) Certa: Corresponde ao art. 26, III.",
       "fundamento": "CF, arts. 20, IV, e 26, III\n\nO art. 26, III, inclui entre os bens dos Estados “as ilhas fluviais e lacustres não pertencentes à União”. A União fica com as situadas nas zonas limítrofes com outros países (art. 20, IV). Assim, uma ilha em lago no interior da Bahia, fora dessa hipótese, pertence ao Estado, e é a ele que a ocupação irregular atinge diretamente. Os Municípios não aparecem na repartição constitucional das ilhas fluviais e lacustres, o que já elimina uma das alternativas.",
       "macete": "Ilha de rio: estadual, salvo fronteira.",
       "erroComum": "Atribuir tudo à União.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "palavraCritica": "regime constitucional das jazidas"
     },
     "comentario": {
-      "resolucao": "B. Jazidas são da União, distintas do solo, com participação assegurada ao proprietário.\n\nAlternativa por alternativa:\nA) Errada: Errada: as jazidas não pertencem ao proprietário do solo.\nB) Certa: Correta: combina o art. 176, caput e § 2º.\nC) Errada: Errada: o produto da lavra é do concessionário.\nD) Errada: Errada: o proprietário do solo tem participação assegurada.\nE) Errada: Errada: os potenciais hidráulicos também são distintos do solo.",
+      "resolucao": "B. Jazidas são da União, distintas do solo, com participação assegurada ao proprietário.\n\nAlternativa por alternativa:\nA) Errada: As jazidas não pertencem ao proprietário do solo.\nB) Certa: Combina o art. 176, caput e § 2º.\nC) Errada: O produto da lavra é do concessionário.\nD) Errada: O proprietário do solo tem participação assegurada.\nE) Errada: Os potenciais hidráulicos também são distintos do solo.",
       "fundamento": "CF, art. 176, caput e § 2º\n\nO art. 176 diz que as jazidas, em lavra ou não, constituem propriedade distinta da do solo e pertencem à União, garantida ao concessionário a propriedade do produto da lavra. O § 2º assegura participação ao proprietário do solo nos resultados da lavra, na forma e no valor que dispuser a lei. A mesma separação do solo vale para os potenciais de energia hidráulica. O pagamento ao superficiário decorre do uso do terreno e da extração sob ele, sem transferir a titularidade da jazida.",
       "macete": "Jazida da União; lucro partilhado com o dono do solo.",
       "erroComum": "Negar a participação do proprietário.",

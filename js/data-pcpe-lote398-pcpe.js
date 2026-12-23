@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "aspectos linguísticos do texto 2A1-I"
     },
     "comentario": {
-      "resolucao": "C. Só o item III está certo: a próclise em se negar é aceita.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item III está certo, pois a próclise antes do infinitivo é possível.\nB) Errada: Errada: o item II é falso, pois conviver exige a preposição com.\nC) Certa: Correta: apenas a mudança de posição do pronome preserva a correção.\nD) Errada: Errada: os itens I e II quebram a impessoalidade e a regência.\nE) Errada: Errada: o item I é falso, porque tratar-se de não admite sujeito.",
+      "resolucao": "C. Só o item III está certo: a próclise em se negar é aceita.\n\nAlternativa por alternativa:\nA) Errada: O item III está certo, pois a próclise antes do infinitivo é possível.\nB) Errada: O item II é falso, pois conviver exige a preposição com.\nC) Certa: Apenas a mudança de posição do pronome preserva a correção.\nD) Errada: Os itens I e II quebram a impessoalidade e a regência.\nE) Errada: O item I é falso, porque tratar-se de não admite sujeito.",
       "fundamento": "Regência, impessoalidade e colocação\n\nEm tratar-se de, a construção é impessoal, sem sujeito, de modo que Isso não se trata de inventar é incorreta. O verbo conviver pede a preposição com: as pessoas com as quais, ou com que, eu convivia; trocar por que eu convivia elimina a preposição. Já em não é fácil negar-se, o pronome pode vir antes do infinitivo, se negar, forma usual e aceita na norma quando nada obriga a ênclise.",
       "macete": "Tratar-se de: sem sujeito; conviver com.",
       "erroComum": "Criar sujeito para verbo impessoal.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "De dentro da máscara, nada ao redor é realidade"
     },
     "comentario": {
-      "resolucao": "C. A frase retoma o tema central: a busca da ficção diante da realidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há julgamento positivo ou negativo sobre a realidade.\nB) Errada: Errada: o texto não fala em inventar histórias extravagantes.\nC) Certa: Correta: a máscara materializa a estratégia de ficção tratada em toda a crônica.\nD) Errada: Errada: o autor não tenta mudar a realidade, apenas a percebe de outro modo.\nE) Errada: Errada: ele valoriza a ficção, sem falar em excesso dela.",
+      "resolucao": "C. A frase retoma o tema central: a busca da ficção diante da realidade.\n\nAlternativa por alternativa:\nA) Errada: Não há julgamento positivo ou negativo sobre a realidade.\nB) Errada: O texto não fala em inventar histórias extravagantes.\nC) Certa: A máscara materializa a estratégia de ficção tratada em toda a crônica.\nD) Errada: O autor não tenta mudar a realidade, apenas a percebe de outro modo.\nE) Errada: Ele valoriza a ficção, sem falar em excesso dela.",
       "fundamento": "Coesão temática\n\nA crônica começa com o autor dizendo que procura a ficção na cidade e mostra estratégias de ficção no camelô, no artista de rua e no carnaval. Quando ele diz que, de dentro da máscara, nada ao redor é realidade, retoma o mesmo tema com um exemplo pessoal. A alternativa correta relaciona o trecho ao assunto geral. As demais atribuem julgamento, invenção ou transformação que o texto não defende. Perguntas sobre função de um trecho pedem ligação com a tese do texto, e não leitura isolada da frase.",
       "macete": "Máscara: ficção em prática.",
       "erroComum": "Ler o trecho como fuga total ou julgamento do real.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "forma verbal “forçando”"
     },
     "comentario": {
-      "resolucao": "B. Forçando exprime consequência e pode ser trocado por o que força.\n\nAlternativa por alternativa:\nA) Errada: Errada: entretanto introduz oposição que não existe no período.\nB) Certa: Correta: o que retoma a ideia anterior e força concorda no singular.\nC) Errada: Errada: por se forçar muda o sentido para causa e passivação.\nD) Errada: Errada: por que forçam torna o período sem coerência.\nE) Errada: Errada: embora exige subjuntivo, e não o indicativo.",
+      "resolucao": "B. Forçando exprime consequência e pode ser trocado por o que força.\n\nAlternativa por alternativa:\nA) Errada: Entretanto introduz oposição que não existe no período.\nB) Certa: O que retoma a ideia anterior e força concorda no singular.\nC) Errada: Por se forçar muda o sentido para causa e passivação.\nD) Errada: Por que forçam torna o período sem coerência.\nE) Errada: Embora exige subjuntivo, e não o indicativo.",
       "fundamento": "Gerúndio consecutivo\n\nEm eventos modificam os habitats, forçando animais a migrarem, o gerúndio indica resultado do fato anterior. A reescrita o que força mantém a ideia: o pronome o, como resumo da oração anterior, pede verbo no singular. Entretanto e embora criam contraste; embora ainda exigiria forcem. As outras construções trocam a relação lógica ou ficam incompreensíveis, o que afeta a coerência. Note também que o sujeito de força passa a ser o fato anterior inteiro, retomado pelo pronome.",
       "macete": "Gerúndio de efeito: o que + verbo singular.",
       "erroComum": "Usar conector de oposição onde há consequência.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "último período do segundo parágrafo"
     },
     "comentario": {
-      "resolucao": "A. A versão com ademais, intensificam e eleva mantém correção e coerência.\n\nAlternativa por alternativa:\nA) Certa: Correta: conectivo de adição, concordância no plural e pontuação adequados.\nB) Errada: Errada: predispõe fica no singular apesar do sujeito composto.\nC) Errada: Errada: há crase indevida em para àqueles e ponto e vírgula inadequado.\nD) Errada: Errada: portanto muda a relação lógica, e há vírgula separando sujeito e verbo.\nE) Errada: Errada: o gerúndio isolado após ponto deixa o período fragmentado.",
+      "resolucao": "A. A versão com ademais, intensificam e eleva mantém correção e coerência.\n\nAlternativa por alternativa:\nA) Certa: Conectivo de adição, concordância no plural e pontuação adequados.\nB) Errada: Predispõe fica no singular apesar do sujeito composto.\nC) Errada: Há crase indevida em para àqueles e ponto e vírgula inadequado.\nD) Errada: Portanto muda a relação lógica, e há vírgula separando sujeito e verbo.\nE) Errada: O gerúndio isolado após ponto deixa o período fragmentado.",
       "fundamento": "Concordância, crase e coesão\n\nO original adiciona informação com Ainda. Ademais cumpre o mesmo papel. O sujeito composto, desastres climáticos e o sofrimento, pede intensificam no plural, e o que eleva retoma a ideia toda. As outras erram a concordância, inserem crase depois de para, usam vírgula entre sujeito e verbo, trocam adição por conclusão ou deixam uma oração reduzida solta depois do ponto.",
       "macete": "Sujeito composto: verbo no plural.",
       "erroComum": "Aceitar para àqueles.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "primeiro período do segundo parágrafo do texto CG2A1"
     },
     "comentario": {
-      "resolucao": "E. A opção que desloca nas políticas públicas para o fim muda o sentido sem ferir a gramática.\n\nAlternativa por alternativa:\nA) Errada: Errada: a simples inversão da ordem preserva o sentido original.\nB) Errada: Errada: há erro de concordância em incluem-se com núcleo no singular.\nC) Errada: Errada: estão no plural não concorda com o sujeito a gestão.\nD) Errada: Errada: a anteposição do adjunto mantém o sentido do período.\nE) Certa: Correta: a expressão passa a restringir a gestão de recursos públicos.",
+      "resolucao": "E. A opção que desloca nas políticas públicas para o fim muda o sentido sem ferir a gramática.\n\nAlternativa por alternativa:\nA) Errada: A simples inversão da ordem preserva o sentido original.\nB) Errada: Há erro de concordância em incluem-se com núcleo no singular.\nC) Errada: Estão no plural não concorda com o sujeito a gestão.\nD) Errada: Há erro de concordância: o sujeito “uma das principais áreas” pede “é a gestão”, e não “são”.\nE) Certa: A expressão passa a restringir a gestão de recursos públicos.",
       "fundamento": "Adjunto adnominal e adverbial\n\nNo original, nas políticas públicas indica onde a IA tem impacto: a gestão de recursos é uma das principais áreas. Na alternativa correta, a expressão vai para junto de recursos públicos e passa a dizer que a gestão de recursos nas políticas públicas é a área de impacto, mudando o que se afirma. As opções com erro de concordância são descartadas, e as inversões simples preservam o sentido.",
       "macete": "Mude o lugar do adjunto, mude o sentido.",
       "erroComum": "Marcar uma opção com erro de concordância.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "segundo período do terceiro parágrafo"
     },
     "comentario": {
-      "resolucao": "C. A versão com a utilização das ferramentas... reduz e melhora preserva correção e coerência.\n\nAlternativa por alternativa:\nA) Errada: Errada: propõe no singular não concorda com as ferramentas.\nB) Errada: Errada: o gerúndio solto depois do ponto deixa o período incompleto.\nC) Certa: Correta: o sujeito é a utilização, com verbos no singular.\nD) Errada: Errada: a oração iniciada por o que após ponto fica isolada.\nE) Errada: Errada: que reduzem retoma decisões e há quebra de concordância.",
+      "resolucao": "C. A versão com a utilização das ferramentas... reduz e melhora preserva correção e coerência.\n\nAlternativa por alternativa:\nA) Errada: Propõe no singular não concorda com as ferramentas.\nB) Errada: O gerúndio solto depois do ponto deixa o período incompleto.\nC) Certa: O sujeito é a utilização, com verbos no singular.\nD) Errada: A oração iniciada por o que após ponto fica isolada.\nE) Errada: Que reduzem retoma decisões e há quebra de concordância.",
       "fundamento": "Concordância e coesão\n\nA alternativa correta nominaliza o uso das ferramentas e usa os verbos no singular concordando com utilização, mantendo que o uso reduz o tempo e melhora a consistência. Nas demais, há sujeito no plural com verbo no singular, fragmentos separados por ponto que dependiam da oração anterior ou um pronome que passa a retomar decisões, o que altera o sentido do trecho.",
       "macete": "Núcleo utilização: verbo no singular.",
       "erroComum": "Ler que como se retomasse as ferramentas.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "expressão “ao seu uso”"
     },
     "comentario": {
-      "resolucao": "D. Associados com o seu uso mantém correção e sentido.\n\nAlternativa por alternativa:\nA) Errada: Errada: em seu uso troca a associação por lugar.\nB) Errada: Errada: mediante indica meio, e não associação.\nC) Errada: Errada: por seu uso indicaria o agente ou a causa da associação.\nD) Certa: Correta: o particípio associado aceita as preposições a e com.\nE) Errada: Errada: não há crase antes de pronome possessivo masculino.",
+      "resolucao": "D. Associados com o seu uso mantém correção e sentido.\n\nAlternativa por alternativa:\nA) Errada: Em seu uso troca a associação por lugar.\nB) Errada: Mediante indica meio, e não associação.\nC) Errada: Por seu uso indicaria o agente ou a causa da associação.\nD) Certa: O particípio associado aceita as preposições a e com.\nE) Errada: Não há crase antes de pronome possessivo masculino.",
       "fundamento": "Regência nominal\n\nAssociado pode reger a preposição a ou a preposição com: desafios associados ao uso ou com o uso, mantendo a mesma relação. Em, mediante e por mudam a ideia de vínculo para lugar, meio ou agente. E não se usa crase antes de seu, palavra masculina, pois não há artigo feminino. A troca por com o é a única que preserva correção e sentido. Antes de decidir, leia a frase inteira com cada preposição e verifique se a relação continua sendo de vínculo entre os desafios e o uso da tecnologia.",
       "macete": "Associado a ou com.",
       "erroComum": "Usar à antes de palavra masculina.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "reescrita do último período do texto CB2A1"
     },
     "comentario": {
-      "resolucao": "B. A versão com ademais e 95,7% utilizavam a rede mantém sentido e correção.\n\nAlternativa por alternativa:\nA) Errada: Errada: muda o referente e faz os percentuais serem de redes.\nB) Certa: Correta: preserva o universo dos conectados e a finalidade do uso.\nC) Errada: Errada: afirma que 95,7% dos brasileiros tinham acesso, o que é falso.\nD) Errada: Errada: há erros de concordância e vírgula entre sujeito e verbo.\nE) Errada: Errada: apesar disso introduz contraste que não existe.",
+      "resolucao": "B. A versão com ademais e 95,7% utilizavam a rede mantém sentido e correção.\n\nAlternativa por alternativa:\nA) Errada: Muda o referente e faz os percentuais serem de redes.\nB) Certa: Preserva o universo dos conectados e a finalidade do uso.\nC) Errada: Afirma que 95,7% dos brasileiros tinham acesso, o que é falso.\nD) Errada: Há erros de concordância e vírgula entre sujeito e verbo.\nE) Errada: Apesar disso introduz contraste que não existe.",
       "fundamento": "Precisão do universo do percentual\n\nO período diz que, entre os cidadãos com acesso à Web, 95,7% usavam a rede para mensagens. A alternativa correta põe o universo antes do percentual, sem alterar o sentido. As outras atribuem a porcentagem a redes, a toda a população, erram a concordância (cidadãos... que tinha) ou trocam a adição (além disso) por oposição (apesar disso). Em reescritas com porcentagem, confira primeiro de quem é o percentual e só depois a gramática, porque o erro de referência costuma passar despercebido.",
       "macete": "95,7% dos conectados, não de todos.",
       "erroComum": "Perder o complemento com acesso à Web.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "reescrita para o seguinte trecho do segundo parágrafo"
     },
     "comentario": {
-      "resolucao": "A. Participantes, tendo apresentado desempenho análogo ao do Peru, preserva sentido e correção.\n\nAlternativa por alternativa:\nA) Certa: Correta: mantém os dados e usa a regência de análogo ao.\nB) Errada: Errada: similar pede a preposição a, e não com.\nC) Errada: Errada: semelhante o do é erro, pois falta a preposição a.\nD) Errada: Errada: igual afirma identidade, e o texto diz semelhante.\nE) Errada: Errada: comparar o desempenho ao país inteiro cria incoerência.",
+      "resolucao": "A. Participantes, tendo apresentado desempenho análogo ao do Peru, preserva sentido e correção.\n\nAlternativa por alternativa:\nA) Certa: Mantém os dados e usa a regência de análogo ao.\nB) Errada: Similar pede a preposição a, e não com.\nC) Errada: Semelhante o do é erro, pois falta a preposição a.\nD) Errada: Igual afirma identidade, e o texto diz semelhante.\nE) Errada: Comparar o desempenho ao país inteiro cria incoerência.",
       "fundamento": "Regência nominal e paralelismo\n\nAnálogo, semelhante e similar regem a preposição a: desempenho análogo ao do Peru, da Costa Rica e da Arábia Saudita. A repetição do pronome o não é obrigatória. Trocar semelhante por igual muda o sentido, e comparar desempenho com o país, sem o do, é comparação inadequada entre coisas diferentes. A alternativa correta preserva a ordem e a relação. Nesse tipo de item, confira a preposição de cada adjetivo de comparação e se os dois lados comparados são da mesma natureza.",
       "macete": "Semelhante ao do, não a país.",
       "erroComum": "Comparar desempenho com um país.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "a expressão “do memorando” poderia ser substituída"
     },
     "comentario": {
-      "resolucao": "B. Memorando, no texto, é o lembrete escrito, equivalente a anotação.\n\nAlternativa por alternativa:\nA) Errada: Errada: opinião não tem relação com registrar para lembrar.\nB) Certa: Correta: o contexto opõe memória oral à anotação escrita.\nC) Errada: Errada: verdade não é o sentido de memorando.\nD) Errada: Errada: comunicação oficial é o sentido burocrático, inadequado aqui.\nE) Errada: Errada: justiça está fora do campo de sentido do trecho.",
+      "resolucao": "B. Memorando, no texto, é o lembrete escrito, equivalente a anotação.\n\nAlternativa por alternativa:\nA) Errada: Opinião não tem relação com registrar para lembrar.\nB) Certa: O contexto opõe memória oral à anotação escrita.\nC) Errada: Verdade não é o sentido de memorando.\nD) Errada: Comunicação oficial é o sentido burocrático, inadequado aqui.\nE) Errada: Justiça está fora do campo de sentido do trecho.",
       "fundamento": "Sentido contextual\n\nO parágrafo diz que as sociedades não letradas guardam lembranças na recitação e no mito, e as outras dependem do memorando. A palavra, que no uso burocrático é um tipo de documento, aqui designa qualquer anotação que ajude a lembrar, pois memorando vem de memória. A substituição por da anotação preserva o sentido, enquanto da comunicação oficial pega o significado administrativo que o texto não usa. A substituição precisa funcionar na frase e no raciocínio do parágrafo, que opõe a memória falada ao registro escrito.",
       "macete": "Memorando: o que ajuda a lembrar.",
       "erroComum": "Fixar no sentido de ofício administrativo.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "logo após o sinal de dois-pontos"
     },
     "comentario": {
-      "resolucao": "C. Depois dos dois-pontos cabe que, completando o sentido de pensa.\n\nAlternativa por alternativa:\nA) Errada: Errada: conquanto indica concessão e não se opõe ao que foi dito.\nB) Errada: Errada: a informação não explica, ela é o conteúdo do pensamento.\nC) Certa: Correta: a oração seguinte completa se pensa o contrário.\nD) Errada: Errada: não há conclusão derivada da afirmação anterior.\nE) Errada: Errada: e somaria ideias, e não é o que ocorre.",
+      "resolucao": "C. Depois dos dois-pontos cabe que, completando o sentido de pensa.\n\nAlternativa por alternativa:\nA) Errada: Conquanto indica concessão e não se opõe ao que foi dito.\nB) Errada: A informação não explica, ela é o conteúdo do pensamento.\nC) Certa: A oração seguinte completa se pensa o contrário.\nD) Errada: Não há conclusão derivada da afirmação anterior.\nE) Errada: E somaria ideias, e não é o que ocorre.",
       "fundamento": "Oração substantiva apositiva\n\nDepois de pensa o contrário vem o conteúdo desse contrário: as melhores ideias são as que a gente esqueceu. Inserir que transforma a oração em complemento, especificando o pensamento, sem mudar o sentido. As outras conjunções introduzem concessão, explicação, conclusão ou adição, relações que não existem entre o anúncio e o seu conteúdo, deixando o período incoerente. Vale testar a leitura em voz alta: com que, a segunda parte continua sendo o que se pensa, sem virar justificativa.",
       "macete": "Pensa o contrário: que...",
       "erroComum": "Ler o trecho como explicação e usar pois.",
@@ -486,7 +486,7 @@ const QUESTOES_PCPE_LOTE398 = [
       "palavraCritica": "a respeito dos vocábulos “principalmente”"
     },
     "comentario": {
-      "resolucao": "C. Principalmente pode ser trocado por sobretudo sem alterar o sentido.\n\nAlternativa por alternativa:\nA) Errada: Errada: a princípio indica início, e não destaque.\nB) Errada: Errada: os três advérbios têm sentidos diferentes.\nC) Certa: Correta: sobretudo é sinônimo de principalmente.\nD) Errada: Errada: exatamente não exprime tempo, e sim precisão.\nE) Errada: Errada: devidamente significa como se deve, sem o sentido de precisão.",
+      "resolucao": "C. Principalmente pode ser trocado por sobretudo sem alterar o sentido.\n\nAlternativa por alternativa:\nA) Errada: A princípio indica início, e não destaque.\nB) Errada: Os três advérbios têm sentidos diferentes.\nC) Certa: Sobretudo é sinônimo de principalmente.\nD) Errada: Exatamente não exprime tempo, e sim precisão.\nE) Errada: Devidamente significa como se deve, sem o sentido de precisão.",
       "fundamento": "Sinonímia de advérbios\n\nPrincipalmente e sobretudo destacam um elemento entre outros, como em tudo que acontece, principalmente as desfeitas. A princípio significa no começo. Normalmente indica habitualidade, e exatamente, precisão: os três não são equivalentes. Devidamente quer dizer de forma adequada e não serve para exatamente. A alternativa correta é a única troca que mantém o sentido. Teste cada troca na frase original e veja se a ideia de destaque, hábito ou precisão permanece.",
       "macete": "Principalmente = sobretudo.",
       "erroComum": "Confundir a princípio com principalmente.",

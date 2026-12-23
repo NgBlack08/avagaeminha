@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "apurar infrações e aplicar penalidades"
     },
     "comentario": {
-      "resolucao": "E. Apurar infrações de servidores e puni-los é poder disciplinar.\n\nAlternativa por alternativa:\nA) Errada: Errada: regulamentar edita normas para executar leis.\nB) Errada: Errada: normativo é a produção de atos gerais.\nC) Errada: Errada: autotutela é rever os próprios atos, anulando ou revogando.\nD) Errada: Errada: a polícia atinge particulares em geral.\nE) Certa: Correta: é o poder disciplinar. É a resposta.",
+      "resolucao": "E. Apurar infrações de servidores e puni-los é poder disciplinar.\n\nAlternativa por alternativa:\nA) Errada: Regulamentar edita normas para executar leis.\nB) Errada: Normativo é a produção de atos gerais.\nC) Errada: Autotutela é rever os próprios atos, anulando ou revogando.\nD) Errada: A polícia atinge particulares em geral.\nE) Certa: É o poder disciplinar. É a resposta.",
       "fundamento": "Poder disciplinar\n\nO poder disciplinar autoriza a Administração a apurar faltas e aplicar penalidades a servidores e a pessoas com vínculo especial, sempre com processo, contraditório, ampla defesa e motivação. Não se confunde com a autotutela, pela qual se anulam atos ilegais e se revogam os inconvenientes, nem com a polícia administrativa, que limita direitos de particulares sem vínculo específico. O poder normativo e o regulamentar tratam da edição de atos gerais. A pergunta usa os verbos apurar e aplicar, próprios da disciplina.",
       "macete": "Apurar e punir: disciplinar.",
       "erroComum": "Marcar autotutela por envolver controle interno.",
@@ -72,7 +72,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "Uma das espécies de poder administrativo"
     },
     "comentario": {
-      "resolucao": "A. Disciplinar é uma espécie reconhecida de poder administrativo.\n\nAlternativa por alternativa:\nA) Certa: Correta: integra a classificação doutrinária.\nB) Errada: Errada: ordem jurídica não é poder administrativo.\nC) Errada: Errada: negocial é classificação de atos, não de poderes.\nD) Errada: Errada: enunciativo também é categoria de atos.",
+      "resolucao": "A. Disciplinar é uma espécie reconhecida de poder administrativo.\n\nAlternativa por alternativa:\nA) Certa: Integra a classificação doutrinária.\nB) Errada: Ordem jurídica não é poder administrativo.\nC) Errada: Negocial é classificação de atos, não de poderes.\nD) Errada: Enunciativo também é categoria de atos.",
       "fundamento": "Classificação dos poderes\n\nA doutrina aponta como poderes administrativos o vinculado, o discricionário, o hierárquico, o disciplinar, o regulamentar ou normativo e o de polícia. Negocial e enunciativo aparecem na classificação dos atos administrativos, como licenças, autorizações, certidões e pareceres, e não de poderes. Ordem jurídica é o conjunto de normas. O poder disciplinar apura e pune faltas de servidores e de pessoas ligadas à Administração por vínculo específico, instrumento que serve ao interesse público, como os demais.",
       "macete": "Atos: negocial e enunciativo; poderes: disciplinar.",
       "erroComum": "Misturar classificação de atos com a de poderes.",
@@ -111,7 +111,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "poderes disciplinar, hierárquico, regulamentar"
     },
     "comentario": {
-      "resolucao": "E. Mesmo advertência e suspensão leve exigem contraditório e ampla defesa.\n\nAlternativa por alternativa:\nA) Errada: Errada: a tipicidade disciplinar é aberta em regra.\nB) Errada: Errada: a polícia tem atos vinculados, como a licença.\nC) Errada: Errada: a avocação é excepcional e motivada.\nD) Errada: Errada: o Congresso também susta atos que exorbitam.\nE) Certa: Correta: nenhuma penalidade dispensa defesa.",
+      "resolucao": "E. Mesmo advertência e suspensão leve exigem contraditório e ampla defesa.\n\nAlternativa por alternativa:\nA) Errada: A tipicidade disciplinar é aberta em regra.\nB) Errada: A polícia tem atos vinculados, como a licença.\nC) Errada: A avocação é excepcional e motivada.\nD) Errada: O Congresso também susta atos que exorbitam.\nE) Certa: Nenhuma penalidade dispensa defesa.",
       "fundamento": "Defesa no processo disciplinar\n\nO art. 5º, LV, da Constituição garante contraditório e ampla defesa aos acusados em processo administrativo, o que alcança a advertência e a suspensão de até trinta dias, aplicadas por sindicância na esfera federal. A antiga verdade sabida, punição sem defesa, não foi recepcionada. Sobre as demais, o direito disciplinar admite tipos abertos; o poder de polícia combina atos vinculados e discricionários; a avocação exige motivo relevante; e o controle de regulamentos não é exclusivo do Judiciário.",
       "macete": "Qualquer pena pede defesa.",
       "erroComum": "Aceitar que falta leve dispense processo.",
@@ -150,7 +150,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "aplicação de advertência a servidor público"
     },
     "comentario": {
-      "resolucao": "B. Advertir servidor por infração funcional é exercício do poder disciplinar.\n\nAlternativa por alternativa:\nA) Errada: Errada: regulamentar não aplica sanções.\nB) Certa: Correta: a advertência é penalidade disciplinar.\nC) Errada: Errada: hierárquico ordena e revê, sem ser a sanção.\nD) Errada: Errada: vinculado não é o nome do poder exercido.\nE) Errada: Errada: a polícia não pune falta funcional.",
+      "resolucao": "B. Advertir servidor por infração funcional é exercício do poder disciplinar.\n\nAlternativa por alternativa:\nA) Errada: Regulamentar não aplica sanções.\nB) Certa: A advertência é penalidade disciplinar.\nC) Errada: Hierárquico ordena e revê, sem ser a sanção.\nD) Errada: Vinculado não é o nome do poder exercido.\nE) Errada: A polícia não pune falta funcional.",
       "fundamento": "Penalidades estatutárias\n\nA advertência é a primeira das penalidades previstas no art. 127 da Lei 8.112/1990, ao lado de suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e de função comissionada. Sua aplicação, após apuração com defesa, é manifestação do poder disciplinar. Embora a autoridade que adverte muitas vezes seja o superior, a sanção recebe o nome do poder que a fundamenta. A polícia administrativa cuida de particulares, e o regulamentar produz normas gerais.",
       "macete": "Advertência: sanção disciplinar.",
       "erroComum": "Marcar hierárquico porque o chefe aplica a pena.",
@@ -189,7 +189,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "descumprimento de contrato administrativo"
     },
     "comentario": {
-      "resolucao": "B. A multa a contratada decorre do vínculo especial: poder disciplinar.\n\nAlternativa por alternativa:\nA) Errada: Errada: a polícia não se aplica a descumprimento de cláusula.\nB) Certa: Correta: a contratada se sujeita à disciplina do contrato.\nC) Errada: Errada: não há relação de subordinação hierárquica.\nD) Errada: Errada: regulamentar não impõe multa contratual.\nE) Errada: Errada: vinculante não é categoria de poder.",
+      "resolucao": "B. A multa a contratada decorre do vínculo especial: poder disciplinar.\n\nAlternativa por alternativa:\nA) Errada: A polícia não se aplica a descumprimento de cláusula.\nB) Certa: A contratada se sujeita à disciplina do contrato.\nC) Errada: Não há relação de subordinação hierárquica.\nD) Errada: Regulamentar não impõe multa contratual.\nE) Errada: Vinculante não é categoria de poder.",
       "fundamento": "Supremacia especial\n\nQuem contrata com a Administração passa a manter com ela uma relação específica, que autoriza a fiscalização e a aplicação de sanções pelo descumprimento, previstas hoje no art. 156 da Lei 14.133/2021. A doutrina chama esse exercício de poder disciplinar, fundado na supremacia especial, mesmo quando o sancionado é uma empresa. A contratação ter sido direta, por dispensa, não altera a natureza da multa. Já a polícia se funda na supremacia geral e atinge qualquer particular.",
       "macete": "Contrato gera disciplina, não polícia.",
       "erroComum": "Associar toda multa a empresa ao poder de polícia.",
@@ -228,7 +228,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "julgue os itens"
     },
     "comentario": {
-      "resolucao": "E. III e IV estão certos; I e II trocaram coercibilidade e autoexecutoriedade.\n\nAlternativa por alternativa:\nA) Errada: Errada: I e II estão invertidos. Por isso, não serve.\nB) Errada: Errada: o item I é falso. Por isso, não serve.\nC) Errada: Errada: o item II é falso. Por isso, não serve.\nD) Errada: Errada: o item II é falso. Por isso, não serve.\nE) Certa: Correta: polícia originária e discricionariedade limitada.",
+      "resolucao": "E. III e IV estão certos; I e II trocaram coercibilidade e autoexecutoriedade.\n\nAlternativa por alternativa:\nA) Errada: I e II estão invertidos. Por isso, não serve.\nB) Errada: O item I é falso. Por isso, não serve.\nC) Errada: O item II é falso. Por isso, não serve.\nD) Errada: O item II é falso. Por isso, não serve.\nE) Certa: Polícia originária e discricionariedade limitada.",
       "fundamento": "Atributos e origem do poder de polícia\n\nAutoexecutoriedade é a possibilidade de a Administração executar suas decisões por meios próprios, sem ordem judicial prévia. Coercibilidade é a imposição obrigatória das medidas ao particular. Os itens I e II trocaram os conceitos. O poder de polícia originário é o exercido pelos entes políticos, por leis e atos; o derivado ou delegado é o das entidades da Administração indireta. Em regra há discricionariedade, sempre nos limites da lei, com exceções vinculadas como a licença. Assim, III e IV são corretos.",
       "macete": "Executar sozinho: autoexecutório; obrigar: coercível.",
       "erroComum": "Manter o rótulo pela palavra sem conferir a definição.",
@@ -267,7 +267,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "normas de segurança contra incêndio"
     },
     "comentario": {
-      "resolucao": "E. Exigir de particulares normas de prevenção a incêndio é poder de polícia.\n\nAlternativa por alternativa:\nA) Errada: Errada: regulamentar edita normas, mas não fiscaliza e cobra o particular.\nB) Errada: Errada: discricionário é margem de escolha.\nC) Errada: Errada: hierárquico atua dentro da Administração.\nD) Errada: Errada: disciplinar exige vínculo especial.\nE) Certa: Correta: o condicionamento da propriedade é polícia.",
+      "resolucao": "E. Exigir de particulares normas de prevenção a incêndio é poder de polícia.\n\nAlternativa por alternativa:\nA) Errada: Regulamentar edita normas, mas não fiscaliza e cobra o particular.\nB) Errada: Discricionário é margem de escolha.\nC) Errada: Hierárquico atua dentro da Administração.\nD) Errada: Disciplinar exige vínculo especial.\nE) Certa: O condicionamento da propriedade é polícia.",
       "fundamento": "Polícia administrativa e incêndio\n\nO poder de polícia permite condicionar o uso de bens e o exercício de atividades em favor da coletividade, como a segurança das edificações. O Corpo de Bombeiros fiscaliza, expede certificados e exige adequações de particulares em geral, sem vínculo anterior com a corporação. O art. 144, § 5º, da Constituição atribui aos bombeiros militares atividades de defesa civil, além das definidas em lei. A norma que detalha as exigências pode ser regulamentar, mas o fundamento para cobrá-las do particular é a polícia.",
       "macete": "Particular condicionado pela segurança: polícia.",
       "erroComum": "Marcar regulamentar por haver normas envolvidas.",
@@ -306,7 +306,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "limitação, pela atividade estatal"
     },
     "comentario": {
-      "resolucao": "E. Limitar direitos individuais pelo interesse público é poder de polícia.\n\nAlternativa por alternativa:\nA) Errada: Errada: autônomo não é o poder que limita direitos.\nB) Errada: Errada: hierárquico organiza a Administração.\nC) Errada: Errada: disciplinar pune quem tem vínculo.\nD) Errada: Errada: regulamentar detalha leis. Por isso, não serve.\nE) Certa: Correta: é o conceito legal de poder de polícia.",
+      "resolucao": "E. Limitar direitos individuais pelo interesse público é poder de polícia.\n\nAlternativa por alternativa:\nA) Errada: Autônomo não é o poder que limita direitos.\nB) Errada: Hierárquico organiza a Administração.\nC) Errada: Disciplinar pune quem tem vínculo.\nD) Errada: Regulamentar detalha leis. Por isso, não serve.\nE) Certa: É o conceito legal de poder de polícia.",
       "fundamento": "Art. 78 do CTN\n\nO Código Tributário Nacional, no art. 78, define o poder de polícia como a atividade que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou a abstenção de fato em razão de interesse público concernente à segurança, à higiene, à ordem, aos costumes e a outros bens coletivos. É exercido sobre toda a coletividade, com base na supremacia geral. A questão traz a ideia central do conceito, limitar direitos em benefício do interesse público, que não cabe nos demais poderes.",
       "macete": "Limitar direito: polícia.",
       "erroComum": "Confundir limitação com punição disciplinar.",
@@ -345,7 +345,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "operando sem as devidas licenças"
     },
     "comentario": {
-      "resolucao": "D. Sancionar e interditar empresa sem licença é poder de polícia.\n\nAlternativa por alternativa:\nA) Errada: Errada: normativo não aplica sanção concreta.\nB) Errada: Errada: a empresa não é servidora nem tem vínculo especial.\nC) Errada: Errada: não há relação de subordinação.\nD) Certa: Correta: fiscalização e sanção a particular são polícia.\nE) Errada: Errada: regulamentar não se exerce por fiscalização.",
+      "resolucao": "D. Sancionar e interditar empresa sem licença é poder de polícia.\n\nAlternativa por alternativa:\nA) Errada: Normativo não aplica sanção concreta.\nB) Errada: A empresa não é servidora nem tem vínculo especial.\nC) Errada: Não há relação de subordinação.\nD) Certa: Fiscalização e sanção a particular são polícia.\nE) Errada: Regulamentar não se exerce por fiscalização.",
       "fundamento": "Ciclo de polícia\n\nA atividade de polícia segue um ciclo: ordem, consentimento, fiscalização e sanção. A empresa sem licença descumpre a ordem que exige o consentimento prévio. O servidor competente fiscaliza, constata a infração, aplica as sanções legais e determina a interrupção, inclusive por autoexecutoriedade quando a lei autoriza ou há urgência. O poder disciplinar não cabe, pois não existe vínculo especial, e a hierarquia só alcança o interior da Administração.",
       "macete": "Particular sem licença: polícia.",
       "erroComum": "Ver disciplinar em qualquer sanção.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "dos atos administrativos"
     },
     "comentario": {
-      "resolucao": "C. A polícia condiciona e restringe atividades e direitos no interesse coletivo.\n\nAlternativa por alternativa:\nA) Errada: Errada: a definição é do poder disciplinar.\nB) Errada: Errada: o regulamento é ato secundário e não inova primariamente.\nC) Certa: Correta: é o conceito consagrado. É a resposta.\nD) Errada: Errada: atos discricionários são controláveis quanto à legalidade.\nE) Errada: Errada: a presunção de legitimidade é relativa.",
+      "resolucao": "C. A polícia condiciona e restringe atividades e direitos no interesse coletivo.\n\nAlternativa por alternativa:\nA) Errada: A definição é do poder disciplinar.\nB) Errada: O regulamento é ato secundário e não inova primariamente.\nC) Certa: É o conceito consagrado. É a resposta.\nD) Errada: Atos discricionários são controláveis quanto à legalidade.\nE) Errada: A presunção de legitimidade é relativa.",
       "fundamento": "Definição e limites\n\nA polícia administrativa é a faculdade de condicionar, restringir e frear o exercício de atividades e o uso de bens e direitos, em favor da coletividade ou do próprio Estado. O poder de punir infrações funcionais é disciplinar. Regulamentos são atos normativos secundários, subordinados à lei. O mérito dos atos discricionários não é substituído pelo juiz, mas a legalidade, a finalidade e a proporcionalidade são examinadas. A presunção de legitimidade admite prova em contrário.",
       "macete": "Presunção relativa; discricionariedade controlável.",
       "erroComum": "Aceitar imunidade do ato discricionário ao Judiciário.",
@@ -422,7 +422,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "são atributos do Poder de Polícia"
     },
     "comentario": {
-      "resolucao": "D. Autoexecutoriedade, discricionariedade e coercibilidade são os atributos.\n\nAlternativa por alternativa:\nA) Errada: Errada: competência é elemento do ato, não atributo da polícia.\nB) Errada: Errada: motivo é elemento do ato. Por isso, não serve.\nC) Errada: Errada: finalidade é elemento do ato.\nD) Certa: Correta: é o trio clássico. É a resposta.",
+      "resolucao": "D. Autoexecutoriedade, discricionariedade e coercibilidade são os atributos.\n\nAlternativa por alternativa:\nA) Errada: Competência é elemento do ato, não atributo da polícia.\nB) Errada: Motivo é elemento do ato. Por isso, não serve.\nC) Errada: Finalidade é elemento do ato.\nD) Certa: É o trio clássico. É a resposta.",
       "fundamento": "Atributos versus elementos\n\nOs atributos tradicionais do poder de polícia são três: discricionariedade, autoexecutoriedade e coercibilidade, este às vezes junto à imperatividade. Já competência, finalidade, forma, motivo e objeto são os elementos ou requisitos de todo ato administrativo. Basta perceber que as três primeiras opções misturam um elemento na lista para eliminá-las. A discricionariedade é a regra, mas há atos de polícia vinculados, como a licença, e a autoexecutoriedade depende de previsão legal ou urgência.",
       "macete": "Atributo: DAC; elementos: competência e companhia.",
       "erroComum": "Colocar elemento do ato na lista de atributos.",
@@ -461,7 +461,7 @@ const QUESTOES_PCPE_LOTE420 = [
       "palavraCritica": "Lei da Liberdade Econômica"
     },
     "comentario": {
-      "resolucao": "E. Licença, alvará e autorização são atos de consentimento de polícia.\n\nAlternativa por alternativa:\nA) Errada: Errada: a fiscalização é outra fase do ciclo, posterior ao consentimento.\nB) Errada: Errada: há atividades de baixo risco dispensadas de ato de liberação.\nC) Errada: Errada: não se trata de atuação consensual.\nD) Errada: Errada: não derivam do princípio da eficiência.\nE) Certa: Correta: são o consentimento prévio para exercer a atividade.",
+      "resolucao": "E. Licença, alvará e autorização são atos de consentimento de polícia.\n\nAlternativa por alternativa:\nA) Errada: A fiscalização é outra fase do ciclo, posterior ao consentimento.\nB) Errada: Há atividades de baixo risco dispensadas de ato de liberação.\nC) Errada: Não se trata de atuação consensual.\nD) Errada: Não derivam do princípio da eficiência.\nE) Certa: São o consentimento prévio para exercer a atividade.",
       "fundamento": "Fases do ciclo de polícia\n\nO ciclo de polícia compreende ordem, consentimento, fiscalização e sanção. Os atos públicos de liberação do art. 1º, § 6º, da Lei 13.874/2019, como licença, autorização, permissão e alvará, são formas de anuir previamente ao exercício da atividade, portanto consentimento. A própria lei dispensa a liberação para atividades de baixo risco, o que mostra que eles não são indispensáveis em todos os casos. A fiscalização verifica depois o cumprimento, e a sanção reprime a infração.",
       "macete": "Liberar antes: consentimento.",
       "erroComum": "Confundir consentimento prévio com fiscalização.",

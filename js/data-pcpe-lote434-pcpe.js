@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE434 = [
       "palavraCritica": "denunciar irregularidades feitas na própria administração"
     },
     "comentario": {
-      "resolucao": "B. Denunciar irregularidades à própria Administração se faz por representação.\n\nAlternativa por alternativa:\nA) Errada: Errada: o pedido de reconsideração volta-se a quem praticou o ato, para que o revise.\nB) Certa: Correta: representação é a denúncia formal de ilegalidade ou abuso aos órgãos da Administração.\nC) Errada: Errada: o recurso ataca uma decisão e busca seu reexame.\nD) Errada: Errada: a revisão reabre processo sancionador por fatos novos.\nE) Errada: Errada: a reclamação é a oposição de quem teve direito próprio lesado.",
+      "resolucao": "B. Denunciar irregularidades à própria Administração se faz por representação.\n\nAlternativa por alternativa:\nA) Errada: O pedido de reconsideração volta-se a quem praticou o ato, para que o revise.\nB) Certa: Representação é a denúncia formal de ilegalidade ou abuso aos órgãos da Administração.\nC) Errada: O recurso ataca uma decisão e busca seu reexame.\nD) Errada: A revisão reabre processo sancionador por fatos novos.\nE) Errada: A reclamação é a oposição de quem teve direito próprio lesado.",
       "fundamento": "Instrumentos do controle provocado\n\nA doutrina distingue os meios de provocação. A representação denuncia irregularidades, ilegalidades ou abusos, mesmo que o denunciante não seja diretamente atingido. A reclamação defende direito ou interesse próprio afetado. O pedido de reconsideração pede nova análise à mesma autoridade, o recurso leva a questão à superior e a revisão reexamina punição já definitiva diante de elementos novos. O enunciado fala em denúncia, o que indica representação.",
       "macete": "Denúncia: representação.",
       "erroComum": "Chamar qualquer petição de recurso.",
@@ -72,7 +72,7 @@ const QUESTOES_PCPE_LOTE434 = [
       "palavraCritica": "mecanismos de controle no âmbito da administração pública"
     },
     "comentario": {
-      "resolucao": "D. O ato pode ser revisto por quem o praticou ou por superior ou órgão da estrutura hierárquica.\n\nAlternativa por alternativa:\nA) Errada: Errada: o administrado pode provocar o controle por petição e recurso.\nB) Errada: Errada: não se exige, em regra, esgotar a via administrativa para ir ao Judiciário.\nC) Errada: Errada: o ato discricionário de agente incompetente pode ser convalidado, mas a autoridade não é obrigada.\nD) Certa: Correta: a revisão pode ser feita por quem praticou ou por nível hierárquico superior.",
+      "resolucao": "D. O ato pode ser revisto por quem o praticou ou por superior ou órgão da estrutura hierárquica.\n\nAlternativa por alternativa:\nA) Errada: O administrado pode provocar o controle por petição e recurso.\nB) Errada: Não se exige, em regra, esgotar a via administrativa para ir ao Judiciário.\nC) Errada: O ato discricionário de agente incompetente pode ser convalidado, mas a autoridade não é obrigada.\nD) Certa: A revisão pode ser feita por quem praticou ou por nível hierárquico superior.",
       "fundamento": "Autotutela e convalidação\n\nA inafastabilidade do art. 5º, XXXV, permite ir ao Judiciário sem exaurir a esfera administrativa, salvo hipóteses como a da justiça desportiva. A convalidação de ato discricionário com vício de competência não é obrigatória: a autoridade competente avalia se concorda. O controle interno é feito pelo próprio autor e pelas instâncias superiores, e a participação dos cidadãos, por petições e representações, também integra o sistema.",
       "macete": "Discricionário viciado: convalidar é escolha.",
       "erroComum": "Exigir esgotamento administrativo.",
@@ -111,7 +111,7 @@ const QUESTOES_PCPE_LOTE434 = [
       "palavraCritica": "formas de controle da administração pública"
     },
     "comentario": {
-      "resolucao": "B. O recurso administrativo é controle interno, pois a própria Administração revê seus atos.\n\nAlternativa por alternativa:\nA) Errada: Errada: a CPI investiga, mas não aplica penalidades.\nB) Certa: Correta: revê os atos dentro da estrutura, com base na legalidade e no interesse público.\nC) Errada: Errada: o controle do próprio ente é autotutela, e não tutela.\nD) Errada: Errada: a descrição é de controle interno hierárquico, não externo.\nE) Errada: Errada: o Judiciário pode apreciar os fatos que motivaram o ato para aferir sua legalidade.",
+      "resolucao": "B. O recurso administrativo é controle interno, pois a própria Administração revê seus atos.\n\nAlternativa por alternativa:\nA) Errada: A CPI investiga, mas não aplica penalidades.\nB) Certa: Revê os atos dentro da estrutura, com base na legalidade e no interesse público.\nC) Errada: O controle do próprio ente é autotutela, e não tutela.\nD) Errada: A descrição é de controle interno hierárquico, não externo.\nE) Errada: O Judiciário pode apreciar os fatos que motivaram o ato para aferir sua legalidade.",
       "fundamento": "Teoria dos motivos determinantes\n\nO recurso é analisado pela própria Administração e por isso integra o controle interno, permitindo corrigir ilegalidades. A CPI apura e encaminha conclusões ao Ministério Público (art. 58, § 3º). A tutela é a fiscalização sobre entidades vinculadas. O Judiciário não substitui o mérito, mas verifica se os fatos invocados existem e são verdadeiros, pois os motivos declarados vinculam a validade do ato.",
       "macete": "Recurso é revisão dentro de casa.",
       "erroComum": "Achar que o juiz nunca examina fatos.",
@@ -150,7 +150,7 @@ const QUESTOES_PCPE_LOTE434 = [
       "palavraCritica": "No que tange ao controle da administração pública, assinale"
     },
     "comentario": {
-      "resolucao": "D. O recurso impróprio vai a órgão estranho ao que praticou o ato.\n\nAlternativa por alternativa:\nA) Errada: Errada: o Judiciário não revoga por conveniência; anula por ilegalidade.\nB) Errada: Errada: a exigência de fatos novos é própria da revisão, não da reconsideração.\nC) Errada: Errada: o controle administrativo também é provocado pelo interessado.\nD) Certa: Correta: a autoridade de destino não integra a hierarquia do órgão de origem.\nE) Errada: Errada: o Congresso faz controle externo, e não interno.",
+      "resolucao": "D. O recurso impróprio vai a órgão estranho ao que praticou o ato.\n\nAlternativa por alternativa:\nA) Errada: O Judiciário não revoga por conveniência; anula por ilegalidade.\nB) Errada: A exigência de fatos novos é própria da revisão, não da reconsideração.\nC) Errada: O controle administrativo também é provocado pelo interessado.\nD) Certa: A autoridade de destino não integra a hierarquia do órgão de origem.\nE) Errada: O Congresso faz controle externo, e não interno.",
       "fundamento": "Recurso próprio e impróprio\n\nNo recurso hierárquico próprio, o reexame é feito pela autoridade superior dentro da mesma estrutura. No impróprio, o destinatário pertence a órgão ou entidade sem relação hierárquica, como o ministério em face de decisão de autarquia, e só existe com previsão legal. A revisão processual exige fatos novos (art. 65 da Lei 9.784/1999), o Judiciário não examina conveniência e o auxílio do TCU integra o controle externo.",
       "macete": "Impróprio: fora da hierarquia.",
       "erroComum": "Confundir revisão com reconsideração.",
@@ -189,7 +189,7 @@ const QUESTOES_PCPE_LOTE434 = [
       "palavraCritica": "A respeito do controle da administração pública, assinale"
     },
     "comentario": {
-      "resolucao": "D. Sustar atos normativos que exorbitem o regulamento é controle legislativo.\n\nAlternativa por alternativa:\nA) Errada: Errada: o mérito não é controlado pelo Judiciário em substituição ao administrador.\nB) Errada: Errada: a consulta pública é instrumento de participação administrativa.\nC) Errada: Errada: a sanção por despesa irregular é aplicada pelo tribunal de contas, controle legislativo.\nD) Certa: Correta: é a atribuição do art. 49, V, da Constituição.\nE) Errada: Errada: o controle interno também age de ofício.",
+      "resolucao": "D. Sustar atos normativos que exorbitem o regulamento é controle legislativo.\n\nAlternativa por alternativa:\nA) Errada: O mérito não é controlado pelo Judiciário em substituição ao administrador.\nB) Errada: A consulta pública é instrumento de participação administrativa.\nC) Errada: A sanção por despesa irregular é aplicada pelo tribunal de contas, controle legislativo.\nD) Certa: É a atribuição do art. 49, V, da Constituição.\nE) Errada: O controle interno também age de ofício.",
       "fundamento": "CF, art. 49, V\n\nO art. 49, V, da Constituição dá ao Congresso competência para sustar os atos normativos do Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa. É controle externo de natureza política. O tribunal de contas, órgão auxiliar do Legislativo, aplica multas previstas em lei nos termos do art. 71, VIII, e o controle interno pode ser iniciado pela própria Administração ou por provocação.",
       "macete": "Sustar regulamento é do Congresso.",
       "erroComum": "Atribuir ao Judiciário sanção do tribunal de contas.",
@@ -227,7 +227,7 @@ const QUESTOES_PCPE_LOTE434 = [
       "palavraCritica": "controle legislativo da administração pública, assinale"
     },
     "comentario": {
-      "resolucao": "C. O controle político alcança o Executivo e também alguns atos do Judiciário.\n\nAlternativa por alternativa:\nA) Errada: Errada: o requerimento de informações é aprovado pela Mesa, não basta o parlamentar sozinho.\nB) Errada: Errada: a sustação abrange atos regulamentares e de delegação, não medidas provisórias.\nC) Certa: Correta: há participação do Legislativo em atos relativos ao Judiciário, como nomeações de ministros.\nD) Errada: Errada: o controle financeiro do Legislativo sobre a Administração é externo.",
+      "resolucao": "C. O controle político alcança o Executivo e também alguns atos do Judiciário.\n\nAlternativa por alternativa:\nA) Errada: O requerimento de informações é aprovado pela Mesa, não basta o parlamentar sozinho.\nB) Errada: A sustação abrange atos regulamentares e de delegação, não medidas provisórias.\nC) Certa: Há participação do Legislativo em atos relativos ao Judiciário, como nomeações de ministros.\nD) Errada: O controle financeiro do Legislativo sobre a Administração é externo.",
       "fundamento": "Controle político\n\nO controle legislativo pode ser político ou financeiro. O político envolve aprovação de autoridades, como ministros do STF e de tribunais superiores pelo Senado, julgamento por crimes de responsabilidade e sustação de atos, alcançando parte das escolhas do Judiciário. O pedido de informações é encaminhado pelas Mesas (art. 50, § 2º), a medida provisória é controlada pela apreciação congressual e o financeiro é externo.",
       "macete": "Sabatina é controle sobre o Judiciário.",
       "erroComum": "Dar ao parlamentar isolado poder das Mesas.",
@@ -266,7 +266,7 @@ const QUESTOES_PCPE_LOTE434 = [
       "palavraCritica": "Em relação ao controle da administração pública, assinale"
     },
     "comentario": {
-      "resolucao": "B. O tribunal susta atos; contratos são sustados pelo Congresso.\n\nAlternativa por alternativa:\nA) Errada: Errada: a comunicação ao tribunal de contas é obrigatória.\nB) Certa: Correta: é a regra do art. 71, X e § 1º, da Constituição.\nC) Errada: Errada: também pessoas privadas que gerem recursos públicos prestam contas.\nD) Errada: Errada: a controladoria estadual faz controle interno.\nE) Errada: Errada: as decisões do tribunal de contas podem ser revistas pelo Judiciário.",
+      "resolucao": "B. O tribunal susta atos; contratos são sustados pelo Congresso.\n\nAlternativa por alternativa:\nA) Errada: A comunicação ao tribunal de contas é obrigatória.\nB) Certa: É a regra do art. 71, X e § 1º, da Constituição.\nC) Errada: Também pessoas privadas que gerem recursos públicos prestam contas.\nD) Errada: A controladoria estadual faz controle interno.\nE) Errada: As decisões do tribunal de contas podem ser revistas pelo Judiciário.",
       "fundamento": "CF, art. 71\n\nPelo art. 71, X, o tribunal de contas susta a execução do ato impugnado se não for atendido, comunicando a decisão às Casas legislativas. No caso de contrato, o § 1º atribui a sustação diretamente ao Congresso, que solicita as medidas ao Executivo. Os responsáveis pelo controle interno comunicam as irregularidades ao tribunal (art. 74, § 1º), e a prestação de contas alcança qualquer pessoa que administre recursos públicos.",
       "macete": "Ato: tribunal; contrato: Congresso.",
       "erroComum": "Dar coisa julgada à decisão de contas.",
@@ -305,50 +305,11 @@ const QUESTOES_PCPE_LOTE434 = [
       "palavraCritica": "No exercício do controle político da administração pública"
     },
     "comentario": {
-      "resolucao": "B. O Congresso susta atos do Executivo que exorbitem, sem precisar de prévia decisão judicial.\n\nAlternativa por alternativa:\nA) Errada: Errada: a CPI não aplica sanções. Por isso, não serve.\nB) Certa: Correta: a sustação é ato próprio do Legislativo, imediato em seus efeitos.\nC) Errada: Errada: as comissões também podem convocar ministros.\nD) Errada: Errada: há competências divididas com a Câmara e controle também posterior.\nE) Errada: Errada: o Senado fixa limites de crédito inclusive para autarquias.",
+      "resolucao": "B. O Congresso susta atos do Executivo que exorbitem, sem precisar de prévia decisão judicial.\n\nAlternativa por alternativa:\nA) Errada: A CPI não aplica sanções. Por isso, não serve.\nB) Certa: A sustação é ato próprio do Legislativo, imediato em seus efeitos.\nC) Errada: As comissões também podem convocar ministros.\nD) Errada: Há competências divididas com a Câmara e controle também posterior.\nE) Errada: O Senado fixa limites de crédito inclusive para autarquias.",
       "fundamento": "CF, arts. 49, 50 e 52\n\nA sustação do art. 49, V, é exercida por decreto legislativo, sem depender de manifestação do Judiciário, embora possa ser depois contestada. O art. 50 permite à Câmara, ao Senado e a qualquer de suas comissões convocar ministros e titulares de órgãos subordinados à Presidência. O art. 52, VII, abrange operações de crédito dos entes e de suas autarquias. CPIs apuram e remetem conclusões, sem sancionar.",
       "macete": "Sustar não exige juiz.",
       "erroComum": "Excluir as comissões da convocação.",
       "comoBancaPensa": "Contém pequenas exceções indevidas."
-    }
-  },
-  {
-    "id": "PCPE-59224",
-    "disciplina": "Direito Administrativo",
-    "assunto": "Controle da Administração",
-    "subassunto": "Controle prévio de contratos",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão"
-    ],
-    "ano": 2018,
-    "origem": "CEBRASPE 2018, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "A respeito de atos administrativos, controle da administração pública, e improbidade administrativa, assinale a opção correta, considerando o entendimento dos tribunais superiores.",
-    "alternativas": [
-      "Para o STJ, nos processos relativos a improbidade administrativa, a demonstração de indícios razoáveis da autoria e da prática de atos ímprobos não basta para que se determine o recebimento da petição inicial, em obediência ao princípio do in dubio pro reo.",
-      "A revogação de ato administrativo é fundada em razões de interesse público — conveniência e oportunidade —, podendo ser efetivada pelo Poder Judiciário no exercício de sua função típica.",
-      "Para o STF, é inconstitucional lei estadual que imponha a análise de validade prévia de contratos administrativos pela corte de contas local.",
-      "Situação hipotética: Particulares foram beneficiários de transferências bancárias de um município sem comprovar a prestação de serviços à prefeitura. Assertiva: Nessa situação, para o STJ, em eventual ação de improbidade administrativa na qual o município figure como autor, e os particulares, como réus, o processo poderá ser extinto, se firmado um acordo compensatório.",
-      "O Tribunal de Contas da União tem competência para realizar o controle dos Poderes Legislativo e Executivo, quanto à utilização de recursos públicos, mas não do Poder Judiciário, cujo órgão de controle é o Conselho Nacional de Justiça."
-    ],
-    "gabarito": "C",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "considerando o entendimento dos tribunais superiores",
-    "cognitivo": {
-      "motivo": "Item de jurisprudência sobre simetria.",
-      "palavraCritica": "considerando o entendimento dos tribunais superiores"
-    },
-    "comentario": {
-      "resolucao": "C. É inconstitucional lei estadual que exija análise prévia de validade de contratos pelo tribunal de contas.\n\nAlternativa por alternativa:\nA) Errada: Errada: na improbidade bastam indícios para receber a inicial, sem in dubio pro reo.\nB) Errada: Errada: o Judiciário não revoga atos alheios por conveniência.\nC) Certa: Correta: o STF rejeita condicionar contratos à validação prévia do tribunal.\nD) Errada: Errada: a responsabilidade por dano não se extingue por acordo sem todos os envolvidos.\nE) Errada: Errada: o controle do TCU alcança também o Judiciário.",
-      "fundamento": "Limites do tribunal de contas\n\nO modelo federal de controle externo não prevê aprovação prévia de contratos pelas cortes de contas, e o STF considera inconstitucional lei estadual que a imponha, por criar condição não prevista na Constituição e ofender a separação dos Poderes. A revogação é privativa da função administrativa, o art. 70 alcança quem gere recursos públicos em todos os Poderes, e o CNJ não substitui o TCU na fiscalização de contas.",
-      "macete": "Sem registro prévio de contratos no tribunal.",
-      "erroComum": "Achar que o CNJ afasta o TCU do Judiciário.",
-      "comoBancaPensa": "Item de jurisprudência sobre simetria."
     }
   },
   {
@@ -383,7 +344,7 @@ const QUESTOES_PCPE_LOTE434 = [
       "palavraCritica": "O controle externo da administração pública"
     },
     "comentario": {
-      "resolucao": "D. O controle externo pode invalidar ou sustar atos que violem a lei.\n\nAlternativa por alternativa:\nA) Errada: Errada: a avaliação das metas do PPA é atribuição do controle interno.\nB) Errada: Errada: não há hierarquia entre externo e interno.\nC) Errada: Errada: o controle tem limites constitucionais.\nD) Certa: Correta: atos ilegais podem ser invalidados ou sustados por quem controla de fora.\nE) Errada: Errada: cabe ao Legislativo com o tribunal de contas, não ao Executivo.",
+      "resolucao": "D. O controle externo pode invalidar ou sustar atos que violem a lei.\n\nAlternativa por alternativa:\nA) Errada: A avaliação das metas do PPA é atribuição do controle interno.\nB) Errada: Não há hierarquia entre externo e interno.\nC) Errada: O controle tem limites constitucionais.\nD) Certa: Atos ilegais podem ser invalidados ou sustados por quem controla de fora.\nE) Errada: Cabe ao Legislativo com o tribunal de contas, não ao Executivo.",
       "fundamento": "CF, arts. 71 e 74\n\nO controle externo, exercido por Poder diverso, pode atingir atos ilegais, por sustação pelo tribunal de contas ou pelo Congresso, ou por anulação judicial, sempre nos limites da Constituição. A avaliação do cumprimento das metas do plano plurianual e da execução dos orçamentos é atribuição que o art. 74, I, dá ao controle interno. Não há subordinação entre os dois, e o controle parlamentar não é ilimitado.",
       "macete": "Metas do PPA: controle interno.",
       "erroComum": "Atribuir ao externo poderes sem limites.",
@@ -422,7 +383,7 @@ const QUESTOES_PCPE_LOTE434 = [
       "palavraCritica": "compete ao TCU"
     },
     "comentario": {
-      "resolucao": "E. Se as irregularidades apontadas não forem sanadas, o TCU pode sustar os procedimentos.\n\nAlternativa por alternativa:\nA) Errada: Errada: a comunicação ao Congresso segue a sustação, não é o ato central.\nB) Errada: Errada: não há aprovação prévia da licitação.\nC) Errada: Errada: o tribunal não participa diretamente da condução do certame.\nD) Errada: Errada: pode agir antes do julgamento das contas.\nE) Certa: Correta: é o poder de sustar o ato impugnado após o prazo não atendido.",
+      "resolucao": "E. Se as irregularidades apontadas não forem sanadas, o TCU pode sustar os procedimentos.\n\nAlternativa por alternativa:\nA) Errada: A comunicação ao Congresso segue a sustação, não é o ato central.\nB) Errada: Não há aprovação prévia da licitação.\nC) Errada: O tribunal não participa diretamente da condução do certame.\nD) Errada: Pode agir antes do julgamento das contas.\nE) Certa: É o poder de sustar o ato impugnado após o prazo não atendido.",
       "fundamento": "CF, art. 71, IX e X\n\nO art. 71, IX, permite ao tribunal assinar prazo para o exato cumprimento da lei, e o inciso X autoriza sustar, se não atendido, a execução do ato impugnado, comunicando a decisão à Câmara e ao Senado. Editais e atos da licitação são atos administrativos, sujeitos a essa medida. Não existe autorização prévia do certame nem acompanhamento direto, e a fiscalização não precisa aguardar o julgamento anual das contas.",
       "macete": "Ato não corrigido: sustar.",
       "erroComum": "Esperar o julgamento das contas para agir.",

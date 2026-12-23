@@ -34,8 +34,8 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "anulação, revogação e convalidação dos atos"
     },
     "comentario": {
-      "resolucao": "A. Defeitos sanáveis podem ser convalidados pela Administração, sem lesão ao interesse público ou a terceiros.\n\nAlternativa por alternativa:\nA) Certa: Correta: é a redação quase literal do art. 55 da Lei 9.784/1999.\nB) Errada: Errada: o prazo é decadencial, e a opção fala em prescrição.\nC) Errada: Errada: nos efeitos patrimoniais contínuos o prazo é de decadência, não de prescrição.\nD) Errada: Errada: o prazo conta da data em que os atos foram praticados, não da publicação.\nE) Errada: Errada: exige-se que a medida importe impugnação à validade do ato.",
-      "fundamento": "Lei 9.784/1999, arts. 54 e 55\n\nO art. 55 autoriza: “Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração”. O art. 54 diz que o direito de anular atos favoráveis decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé; o § 1º trata dos efeitos patrimoniais contínuos, contando do primeiro pagamento, e o § 2º considera exercício do direito qualquer medida que importe impugnação à validade do ato. Três opções erram trocando decadência por prescrição, o marco inicial ou a negação.",
+      "resolucao": "A. Defeitos sanáveis podem ser convalidados pela Administração, sem lesão ao interesse público ou a terceiros.\n\nAlternativa por alternativa:\nA) Certa: É a redação quase literal do art. 55 da Lei 9.784/1999.\nB) Errada: O prazo é decadencial, e a opção fala em prescrição.\nC) Errada: Nos efeitos patrimoniais contínuos o prazo é de decadência, não de prescrição.\nD) Errada: O prazo conta da data em que os atos foram praticados, não da publicação.\nE) Errada: Exige-se que a medida importe impugnação à validade do ato.",
+      "fundamento": "Lei 9.784/1999, arts. 54 e 55\n\nO art. 55 autoriza: “Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração”. O art. 54 diz que o direito de anular atos favoráveis decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé; o § 1º trata dos efeitos patrimoniais contínuos, contando do primeiro pagamento, e o § 2º considera exercício do direito qualquer medida que importe impugnação à validade do ato. As demais erram ao trocar decadência por prescrição, o marco inicial ou a negação.",
       "macete": "Cinco anos decadenciais, a partir da prática.",
       "erroComum": "Confundir prescrição com decadência.",
       "comoBancaPensa": "Cada alternativa errada muda uma única palavra da lei."
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "A revogação de ato administrativo consiste em medida"
     },
     "comentario": {
-      "resolucao": "A. Revogação é a extinção discricionária de ato válido.\n\nAlternativa por alternativa:\nA) Certa: Correta: une os dois traços: juízo de mérito e ato sem vício.\nB) Errada: Errada: a revogação é discricionária, e não vinculada.\nC) Errada: Errada: ato com nulidade absoluta é anulado, e não revogado.\nD) Errada: Errada: o vício de competência leva à anulação ou à convalidação.\nE) Errada: Errada: defeito, mesmo relativo, não é caso de revogação.",
+      "resolucao": "A. Revogação é a extinção discricionária de ato válido.\n\nAlternativa por alternativa:\nA) Certa: Une os dois traços: juízo de mérito e ato sem vício.\nB) Errada: A revogação é discricionária, e não vinculada.\nC) Errada: Ato com nulidade absoluta é anulado, e não revogado.\nD) Errada: O vício de competência leva à anulação ou à convalidação.\nE) Errada: Defeito, mesmo relativo, não é caso de revogação.",
       "fundamento": "Lei 9.784/1999, art. 53\n\nO art. 53 diz: “A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos”. A revogação repousa no mérito administrativo, por isso é discricionária, e recai sobre ato válido que deixou de ser oportuno ou conveniente. Seus efeitos são daqui para a frente. A anulação, ao contrário, é vinculada no sentido de que a ilegalidade deve ser corrigida, e atinge ato viciado. As opções erradas misturam os dois institutos trocando o atributo ou o objeto.",
       "macete": "Revogação: ato válido, escolha.",
       "erroComum": "Aplicar revogação a ato nulo.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "são passíveis de revogação"
     },
     "comentario": {
-      "resolucao": "B. Só a portaria que nomeia comissão é revogável; férias gozadas e atestados não são.\n\nAlternativa por alternativa:\nA) Errada: Errada: atestados e pareceres são enunciativos e não se revogam.\nB) Certa: Correta: a portaria é ato administrativo interno que pode ser retirado por conveniência.\nC) Errada: Errada: as férias gozadas já exauriram os efeitos.\nD) Errada: Errada: o item I é falso, pois os efeitos já se consumaram.\nE) Errada: Errada: os itens I e II não admitem revogação.",
+      "resolucao": "B. Só a portaria que nomeia comissão é revogável; férias gozadas e atestados não são.\n\nAlternativa por alternativa:\nA) Errada: Atestados e pareceres são enunciativos e não se revogam.\nB) Certa: A portaria é ato administrativo interno que pode ser retirado por conveniência.\nC) Errada: As férias gozadas já exauriram os efeitos.\nD) Errada: O item I é falso, pois os efeitos já se consumaram.\nE) Errada: Os itens I e II não admitem revogação.",
       "fundamento": "Limites à revogação\n\nA revogação não alcança atos exauridos, como as férias completamente gozadas, nem os enunciativos, como atestados e pareceres, que apenas declaram ou opinam, sem produzir efeitos a suprimir. Já a portaria que constitui uma comissão é ato discricionário, ainda em curso, que a autoridade pode revogar ou alterar quando considerar oportuno. A resposta, portanto, é apenas o item III.",
       "macete": "Exaurido e enunciativo não se revogam.",
       "erroComum": "Admitir revogar parecer porque é ato administrativo.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "descumprimento das condições fixadas"
     },
     "comentario": {
-      "resolucao": "B. Extinguir o ato porque o beneficiário descumpre as condições é cassação.\n\nAlternativa por alternativa:\nA) Errada: Errada: decadência é a perda do direito de anular pelo decurso do prazo.\nB) Certa: Correta: a cassação sanciona o descumprimento ou a ilegalidade do próprio beneficiário.\nC) Errada: Errada: revogação decorre de conveniência e oportunidade.\nD) Errada: Errada: convalidação preserva o ato, sanando defeito.\nE) Errada: Errada: anulação recai sobre ilegalidade originária do ato.",
+      "resolucao": "B. Extinguir o ato porque o beneficiário descumpre as condições é cassação.\n\nAlternativa por alternativa:\nA) Errada: Decadência é a perda do direito de anular pelo decurso do prazo.\nB) Certa: A cassação sanciona o descumprimento ou a ilegalidade do próprio beneficiário.\nC) Errada: Revogação decorre de conveniência e oportunidade.\nD) Errada: Convalidação preserva o ato, sanando defeito.\nE) Errada: Anulação recai sobre ilegalidade originária do ato.",
       "fundamento": "Formas de extinção\n\nA cassação extingue o ato quando o destinatário deixa de cumprir as condições que deveria manter, como a licença cassada por irregularidade na atividade. Distingue-se da anulação, que atinge vício de origem, da caducidade, que resulta de lei superveniente, e da revogação, que é juízo de mérito. A culpa do beneficiário é o traço próprio, e por isso a cassação costuma exigir contraditório e ampla defesa.",
       "macete": "Descumpriu as condições: cassação.",
       "erroComum": "Marcar anulação por haver ilegalidade.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "edição de lei superveniente"
     },
     "comentario": {
-      "resolucao": "C. Lei nova que torna o ato incompatível provoca a sua caducidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: contraposição é a extinção por ato com efeitos opostos.\nB) Errada: Errada: cassação depende de descumprimento pelo beneficiário.\nC) Certa: Correta: a caducidade decorre da mudança legislativa superveniente.\nD) Errada: Errada: anulação é motivada por ilegalidade desde a origem.\nE) Errada: Errada: revogação é ato administrativo por conveniência, não lei.",
+      "resolucao": "C. Lei nova que torna o ato incompatível provoca a sua caducidade.\n\nAlternativa por alternativa:\nA) Errada: Contraposição é a extinção por ato com efeitos opostos.\nB) Errada: Cassação depende de descumprimento pelo beneficiário.\nC) Certa: A caducidade decorre da mudança legislativa superveniente.\nD) Errada: Anulação é motivada por ilegalidade desde a origem.\nE) Errada: Revogação é ato administrativo por conveniência, não lei.",
       "fundamento": "Formas de extinção\n\nNa classificação corrente, a caducidade acontece quando norma posterior torna inadmissível a situação antes permitida pelo ato, por exemplo uma permissão de uso incompatível com novo zoneamento. Não há ilegalidade na origem nem escolha da autoridade: o ato perde eficácia por força da lei nova. A contraposição é outra hipótese, em que um novo ato administrativo, com efeito contrário, elimina o anterior, como a exoneração em relação à nomeação.",
       "macete": "Lei nova que impede: caducidade.",
       "erroComum": "Chamar de revogação a perda por lei.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "advento de nova legislação"
     },
     "comentario": {
-      "resolucao": "D. A perda dos efeitos por nova legislação é extinção por caducidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: a extinção natural é o cumprimento dos efeitos.\nB) Errada: Errada: a objetiva decorre do desaparecimento do objeto.\nC) Errada: Errada: revogação é ato da própria Administração por mérito.\nD) Certa: Correta: nova norma que impede a situação produz caducidade.\nE) Errada: Errada: invalidade supõe vício do ato desde a sua formação.",
+      "resolucao": "D. A perda dos efeitos por nova legislação é extinção por caducidade.\n\nAlternativa por alternativa:\nA) Errada: A extinção natural é o cumprimento dos efeitos.\nB) Errada: A objetiva decorre do desaparecimento do objeto.\nC) Errada: Revogação é ato da própria Administração por mérito.\nD) Certa: Nova norma que impede a situação produz caducidade.\nE) Errada: Invalidade supõe vício do ato desde a sua formação.",
       "fundamento": "Classificação das formas de extinção\n\nOs atos podem se extinguir naturalmente, pelo cumprimento dos efeitos ou termo; por desaparecimento do sujeito (subjetiva) ou do objeto (objetiva); pela retirada, que inclui anulação, revogação, cassação, caducidade e contraposição; e pela renúncia do beneficiário. A caducidade é a retirada causada por norma superveniente que não mais admite a situação. Como o enunciado aponta nova legislação, essa é a resposta.",
       "macete": "Caducidade: a lei mudou.",
       "erroComum": "Trocar por objetiva, que é a perda do objeto.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "por intermédio de outro ato administrativo"
     },
     "comentario": {
-      "resolucao": "A. Extinção por outro ato, por conveniência e com respeito aos efeitos produzidos, é revogação.\n\nAlternativa por alternativa:\nA) Certa: Correta: os três elementos descrevem a revogação.\nB) Errada: Errada: a anulação decorre de ilegalidade, com efeito em regra retroativo.\nC) Errada: Errada: a convalidação mantém o ato e não o extingue.\nD) Errada: Errada: a cassação é sanção ao beneficiário por descumprimento.\nE) Errada: Errada: a prescrição é perda de pretensão pelo tempo.",
+      "resolucao": "A. Extinção por outro ato, por conveniência e com respeito aos efeitos produzidos, é revogação.\n\nAlternativa por alternativa:\nA) Certa: Os três elementos descrevem a revogação.\nB) Errada: A anulação decorre de ilegalidade, com efeito em regra retroativo.\nC) Errada: A convalidação mantém o ato e não o extingue.\nD) Errada: A cassação é sanção ao beneficiário por descumprimento.\nE) Errada: A prescrição é perda de pretensão pelo tempo.",
       "fundamento": "Lei 9.784/1999, art. 53\n\nA revogação é praticada por ato administrativo que se volta contra outro, válido, por razões de mérito, e produz efeitos daqui em diante, respeitando o que já foi produzido e os direitos adquiridos, como prevê o art. 53: “A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos”. A anulação tem outra causa, a ilegalidade. A cassação depende do comportamento do particular e a prescrição não é forma de extinção por ato.",
       "macete": "Mérito + efeitos preservados: revogação.",
       "erroComum": "Associar qualquer extinção por ato a anulação.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "ocupação de um imóvel funcional"
     },
     "comentario": {
-      "resolucao": "E. Descumprir condições do ato e perder o requisito de permanência levam à cassação.\n\nAlternativa por alternativa:\nA) Errada: Errada: caducidade decorre de nova lei, o que não ocorreu.\nB) Errada: Errada: não há vício de origem a anular.\nC) Errada: Errada: nulidade supõe ilegalidade do próprio ato.\nD) Errada: Errada: não se trata de juízo de conveniência da Câmara.\nE) Certa: Correta: o beneficiário deixou de cumprir as condições impostas.",
+      "resolucao": "E. Descumprir condições do ato e perder o requisito de permanência levam à cassação.\n\nAlternativa por alternativa:\nA) Errada: Caducidade decorre de nova lei, o que não ocorreu.\nB) Errada: Não há vício de origem a anular.\nC) Errada: Nulidade supõe ilegalidade do próprio ato.\nD) Errada: Não se trata de juízo de conveniência da Câmara.\nE) Certa: O beneficiário deixou de cumprir as condições impostas.",
       "fundamento": "Formas de extinção por retirada\n\nO ato concessivo do imóvel era válido e impunha condições: cumprir normas sanitárias e permanecer na função de confiança. João descumpriu exigências apesar de notificado, o que autoriza a extinção punitiva por cassação, com a devolução do imóvel. A perda da função reforça a falta de requisito. Não há lei superveniente, ilegalidade na origem nem escolha por conveniência, o que afasta as demais figuras. A notificação preserva o contraditório.",
       "macete": "Condição descumprida: cassação.",
       "erroComum": "Confundir com revogação porque a Câmara decidiu retirar.",
@@ -345,7 +345,7 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "A anulação de um ato administrativo"
     },
     "comentario": {
-      "resolucao": "C. A anulação ocorre por motivo de legitimidade ou legalidade, nunca de mérito.\n\nAlternativa por alternativa:\nA) Errada: Errada: o interesse é matéria de mérito e leva à revogação.\nB) Errada: Errada: conveniência fundamenta a revogação, e não a anulação.\nC) Certa: Correta: legalidade é o outro fundamento da anulação.\nD) Errada: Errada: oportunidade, junto da conveniência, é da revogação.",
+      "resolucao": "C. A anulação ocorre por motivo de legitimidade ou legalidade, nunca de mérito.\n\nAlternativa por alternativa:\nA) Errada: O interesse é matéria de mérito e leva à revogação.\nB) Errada: Conveniência fundamenta a revogação, e não a anulação.\nC) Certa: Legalidade é o outro fundamento da anulação.\nD) Errada: Oportunidade, junto da conveniência, é da revogação.",
       "fundamento": "Lei 9.784/1999, art. 53\n\nO art. 53 manda: “A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos”. A anulação se baseia na ilegalidade, também chamada de ilegitimidade, e pode ser feita pela Administração, pela autotutela, ou pelo Judiciário quando provocado. O juízo de conveniência e oportunidade é exclusivo da Administração e fundamenta a revogação, sobre a qual o Judiciário não se pronuncia quanto ao mérito. Por isso, as outras três opções ficam fora.",
       "macete": "Anula por ilegalidade; revoga por mérito.",
       "erroComum": "Usar oportunidade como fundamento de anulação.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "respeito da anulação"
     },
     "comentario": {
-      "resolucao": "B. A revogação retira ato válido que se tornou inoportuno ou inconveniente.\n\nAlternativa por alternativa:\nA) Errada: Errada: o Judiciário também anula, quando provocado.\nB) Certa: Correta: descreve a revogação como retirada por mérito.\nC) Errada: Errada: o ato vinculado não comporta revogação por conveniência.\nD) Errada: Errada: diante de ilegalidade o Judiciário anula, não revoga.\nE) Errada: Errada: a Administração anula seus atos, sem depender do Judiciário.",
+      "resolucao": "B. A revogação retira ato válido que se tornou inoportuno ou inconveniente.\n\nAlternativa por alternativa:\nA) Errada: O Judiciário também anula, quando provocado.\nB) Certa: Descreve a revogação como retirada por mérito.\nC) Errada: O ato vinculado não comporta revogação por conveniência.\nD) Errada: Diante de ilegalidade o Judiciário anula, não revoga.\nE) Errada: A Administração anula seus atos, sem depender do Judiciário.",
       "fundamento": "Lei 9.784/1999, art. 53\n\nSegundo o art. 53, a Administração deve anular os atos ilegais e pode revogar os válidos por conveniência ou oportunidade, respeitados os direitos adquiridos. A revogação é competência dela, pois envolve mérito; o Judiciário, no exercício da função jurisdicional, só examina a legalidade. A autotutela dispensa ordem judicial para anular. Atos vinculados não admitem revogação, porque não há escolha a refazer.",
       "macete": "Judiciário anula; só a Administração revoga.",
       "erroComum": "Admitir a revogação judicial de ato do Executivo.",
@@ -423,7 +423,7 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "se torna inconveniente ou inoportuno"
     },
     "comentario": {
-      "resolucao": "C. Ato que se torna inconveniente ou inoportuno é extinto por revogação.\n\nAlternativa por alternativa:\nA) Errada: Errada: anulação é motivada por ilegalidade.\nB) Errada: Errada: caducidade decorre de lei superveniente.\nC) Certa: Correta: é a definição de revogação.\nD) Errada: Errada: cassação pune o descumprimento pelo beneficiário.\nE) Errada: Errada: contraposição é a extinção por ato de efeito contrário.",
+      "resolucao": "C. Ato que se torna inconveniente ou inoportuno é extinto por revogação.\n\nAlternativa por alternativa:\nA) Errada: Anulação é motivada por ilegalidade.\nB) Errada: Caducidade decorre de lei superveniente.\nC) Certa: É a definição de revogação.\nD) Errada: Cassação pune o descumprimento pelo beneficiário.\nE) Errada: Contraposição é a extinção por ato de efeito contrário.",
       "fundamento": "Formas de extinção\n\nA revogação é a retirada de um ato válido pelo juízo de que deixou de atender ao interesse público, por inconveniência ou inoportunidade, com efeitos futuros. Pode alcançar atos discricionários que não se exauriram nem geraram direitos adquiridos. A questão pede apenas o nome do instituto ligado ao mérito, e as demais alternativas correspondem a causas diferentes: ilegalidade, lei nova, sanção e ato contrário.",
       "macete": "Inconveniente: revoga.",
       "erroComum": "Confundir com caducidade, causada pela lei.",
@@ -462,7 +462,7 @@ const QUESTOES_PCPE_LOTE393 = [
       "palavraCritica": "deixou de atender às condições exigidas"
     },
     "comentario": {
-      "resolucao": "C. Perder as condições exigidas para manter o benefício leva à cassação.\n\nAlternativa por alternativa:\nA) Errada: Errada: convalidação corrige defeito e mantém o ato.\nB) Errada: Errada: não houve vício originário, e imperatividade não anula.\nC) Certa: Correta: o descumprimento superveniente das condições gera cassação.\nD) Errada: Errada: revogação é por conveniência, sem culpa do beneficiário.\nE) Errada: Errada: anulação exige ilegalidade desde a origem do ato.",
+      "resolucao": "C. Perder as condições exigidas para manter o benefício leva à cassação.\n\nAlternativa por alternativa:\nA) Errada: Convalidação corrige defeito e mantém o ato.\nB) Errada: Não houve vício originário, e imperatividade não anula.\nC) Certa: O descumprimento superveniente das condições gera cassação.\nD) Errada: Revogação é por conveniência, sem culpa do beneficiário.\nE) Errada: Anulação exige ilegalidade desde a origem do ato.",
       "fundamento": "Formas de extinção por retirada\n\nA licença é vinculada e foi concedida regularmente, pois o servidor preenchia os requisitos. No curso dela, deixou de atender às condições de manutenção, o que autoriza a cassação, sanção que retira o ato por fato imputável ao beneficiário. A anulação é afastada porque o ato nasceu válido, e a revogação porque atos vinculados não se revogam por conveniência. A cassação costuma exigir defesa.",
       "macete": "Nasceu válido, descumpriu depois: cassação.",
       "erroComum": "Chamar de anulação a perda dos requisitos.",

@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "disparo em contexto de atuação policial"
     },
     "comentario": {
-      "resolucao": "B. Não se exige da vítima provar que não participava; o ônus da excludente é do Estado.\n\nAlternativa por alternativa:\nA) Errada: Errada: o STF afastou a tese que impõe essa prova à vítima.\nB) Certa: Correta: a exigência é incompatível com a responsabilidade objetiva.\nC) Errada: Errada: a responsabilidade é objetiva, sem culpa individualizada.\nD) Errada: Errada: a jurisprudência admite a culpa exclusiva do jornalista em certas hipóteses.\nE) Errada: Errada: cabe ao Estado demonstrar as excludentes.",
+      "resolucao": "B. Não se exige da vítima provar que não participava; o ônus da excludente é do Estado.\n\nAlternativa por alternativa:\nA) Errada: O STF afastou a tese que impõe essa prova à vítima.\nB) Certa: A exigência é incompatível com a responsabilidade objetiva.\nC) Errada: A responsabilidade é objetiva, sem culpa individualizada.\nD) Errada: A jurisprudência admite a culpa exclusiva do jornalista em certas hipóteses.\nE) Errada: Cabe ao Estado demonstrar as excludentes.",
       "fundamento": "CF, art. 37, § 6º, e jurisprudência do STF\n\nA responsabilidade estatal por danos de operações de segurança segue o risco administrativo: basta a vítima demonstrar o dano e o nexo com a atuação armada. Cabe ao ente federativo provar eventual excludente, sem inverter esse ônus exigindo que o particular comprove não ter participado da manifestação. No caso de jornalista ferido em cobertura, há responsabilidade objetiva, mas a culpa exclusiva da vítima pode afastá-la em situações específicas.  O mesmo raciocínio vale para mortes em operações policiais em comunidades.",
       "macete": "Excludente: o Estado prova.",
       "erroComum": "Inverter o ônus para a vítima.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "conduzindo viatura da corporação"
     },
     "comentario": {
-      "resolucao": "E. O Estado responde objetivamente e cobra regresso em caso de dolo ou culpa.\n\nAlternativa por alternativa:\nA) Errada: Errada: basta o dano e o nexo, sem dolo.\nB) Errada: Errada: o agente responde subjetivamente e em regresso.\nC) Errada: Errada: a responsabilidade do agente não afasta a do Estado.\nD) Errada: Errada: o agente atuava como tal. Por isso, não serve.\nE) Certa: Correta: descreve a regra constitucional.",
+      "resolucao": "E. O Estado responde objetivamente e cobra regresso em caso de dolo ou culpa.\n\nAlternativa por alternativa:\nA) Errada: Basta o dano e o nexo, sem dolo.\nB) Errada: O agente responde subjetivamente e em regresso.\nC) Errada: A responsabilidade do agente não afasta a do Estado.\nD) Errada: O agente atuava como tal. Por isso, não serve.\nE) Certa: Descreve a regra constitucional.",
       "fundamento": "CF, art. 37, § 6º\n\nAs pessoas jurídicas de direito público respondem pelos danos que seus agentes, nessa qualidade, causem a terceiros, sem que a vítima precise provar dolo ou culpa. O acidente com viatura em diligência oficial é ato praticado na função. Contra o servidor cabe ação regressiva quando houver dolo ou culpa, caso de imprudência. A jurisprudência do STF indica que a vítima demanda o ente, e não diretamente o agente.  O Estado só se exime se provar uma excludente, como a culpa exclusiva da vítima, que rompa o nexo causal.",
       "macete": "Objetiva para o Estado, subjetiva no regresso.",
       "erroComum": "Exigir culpa da vítima.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "doutrina de Beltramelli Neto"
     },
     "comentario": {
-      "resolucao": "E. A responsabilidade é do Estado como pessoa jurídica, abrangendo todos os Poderes.\n\nAlternativa por alternativa:\nA) Errada: Errada: a conduta do agente é imputada ao Estado.\nB) Errada: Errada: não se limita ao Executivo.\nC) Errada: Errada: não se limita ao Judiciário.\nD) Errada: Errada: não é apenas interna ao servidor.\nE) Certa: Correta: atribui ao Estado, sem restringir a um órgão.",
+      "resolucao": "E. A responsabilidade é do Estado como pessoa jurídica, abrangendo todos os Poderes.\n\nAlternativa por alternativa:\nA) Errada: A conduta do agente é imputada ao Estado.\nB) Errada: Não se limita ao Executivo.\nC) Errada: Não se limita ao Judiciário.\nD) Errada: Não é apenas interna ao servidor.\nE) Certa: Atribui ao Estado, sem restringir a um órgão.",
       "fundamento": "CF, art. 37, § 6º\n\nA conduta dos agentes é juridicamente atribuída à pessoa jurídica a que pertencem, pela teoria do órgão. Como o Estado é uno, a responsabilidade pode surgir de atos de qualquer Poder ou órgão, inclusive legislativos e judiciais, nas hipóteses admitidas. No plano internacional dos direitos humanos, o mesmo vale: quem responde é o Estado, e não apenas o agente ou o Executivo. O regresso contra o agente é relação posterior.  Essa imputação ao Estado permite à vítima demandar quem tem patrimônio e dever de reparar.",
       "macete": "Estado é uno: todos os Poderes.",
       "erroComum": "Restringir ao Executivo.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "regramentos distintos conforme a natureza do dano"
     },
     "comentario": {
-      "resolucao": "C. Danos por perseguição política no regime militar são imprescritíveis.\n\nAlternativa por alternativa:\nA) Errada: Errada: essas ações não prescrevem.\nB) Errada: Errada: a reparação ambiental é imprescritível.\nC) Certa: Correta: é entendimento sumulado do STJ.\nD) Errada: Errada: a prescritibilidade é a regra.\nE) Errada: Errada: o ressarcimento por improbidade dolosa é imprescritível.",
+      "resolucao": "C. Danos por perseguição política no regime militar são imprescritíveis.\n\nAlternativa por alternativa:\nA) Errada: Essas ações não prescrevem.\nB) Errada: A reparação ambiental é imprescritível.\nC) Certa: É entendimento sumulado do STJ.\nD) Errada: A prescritibilidade é a regra.\nE) Errada: O ressarcimento por improbidade dolosa é imprescritível.",
       "fundamento": "Súmula 647 do STJ e CF, art. 37, § 5º\n\nA regra para as ações contra a Fazenda é a prescrição quinquenal, mas a jurisprudência do STJ consolidou a imprescritibilidade das indenizações por danos morais e materiais decorrentes de perseguição política com violação de direitos fundamentais durante o regime militar. Também são imprescritíveis a reparação do dano ambiental e o ressarcimento ao erário por ato doloso de improbidade, segundo o STF.  Já o prazo quinquenal do Decreto 20.910/1932 continua valendo nas demais pretensões.",
       "macete": "Regime militar: sem prescrição.",
       "erroComum": "Aplicar o prazo quinquenal a tudo.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "elemento subjetivo exigido para a configuração"
     },
     "comentario": {
-      "resolucao": "C. Dolo é vontade livre e consciente de alcançar o resultado ilícito.\n\nAlternativa por alternativa:\nA) Errada: Errada: a modalidade culposa foi extinta.\nB) Errada: Errada: a voluntariedade não basta.\nC) Certa: Correta: reproduz a definição legal.\nD) Errada: Errada: o mero exercício da função não basta.\nE) Errada: Errada: aplicam-se os do direito administrativo sancionador.",
+      "resolucao": "C. Dolo é vontade livre e consciente de alcançar o resultado ilícito.\n\nAlternativa por alternativa:\nA) Errada: A modalidade culposa foi extinta.\nB) Errada: A voluntariedade não basta.\nC) Certa: Reproduz a definição legal.\nD) Errada: O mero exercício da função não basta.\nE) Errada: Aplicam-se os do direito administrativo sancionador.",
       "fundamento": "Lei 8.429/1992, art. 1º\n\nA Lei 14.230/2021 passou a exigir dolo para todos os atos de improbidade e definiu-o como a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11, não bastando a voluntariedade do agente. O mero exercício da função, sem ato doloso com fim ilícito, afasta a responsabilidade. Aplicam-se ao sistema os princípios constitucionais do direito administrativo sancionador, segundo o art. 1º, § 4º.  A mudança afetou também as ações em andamento, como definiu o Supremo no Tema 1199.",
       "macete": "Dolo com fim ilícito.",
       "erroComum": "Aceitar voluntariedade como dolo.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "unificou o regime prescricional"
     },
     "comentario": {
-      "resolucao": "E. Oito anos contados do fato ou do fim da permanência.\n\nAlternativa por alternativa:\nA) Errada: Errada: o prazo não é de cinco anos.\nB) Errada: Errada: os efeitos alcançam todos os concorrentes.\nC) Errada: Errada: a instauração suspende, e não interrompe.\nD) Errada: Errada: o termo inicial não é o conhecimento do fato.\nE) Certa: Correta: reproduz o art. 23. É a resposta.",
+      "resolucao": "E. Oito anos contados do fato ou do fim da permanência.\n\nAlternativa por alternativa:\nA) Errada: O prazo não é de cinco anos.\nB) Errada: Os efeitos alcançam todos os concorrentes.\nC) Errada: A instauração suspende, e não interrompe.\nD) Errada: O termo inicial não é o conhecimento do fato.\nE) Certa: Reproduz o art. 23. É a resposta.",
       "fundamento": "Lei 8.429/1992, art. 23\n\nA ação para aplicar as sanções prescreve em oito anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência. A instauração de inquérito civil ou processo administrativo suspende o prazo por no máximo cento e oitenta dias. A suspensão e a interrupção produzem efeitos para todos os que concorreram para o ato. O ajuizamento da ação é uma das causas de interrupção, recomeçando pela metade.  A lei anterior fixava prazos diferentes conforme o vínculo, unificados pela reforma.",
       "macete": "Oito anos do fato.",
       "erroComum": "Contar do conhecimento pela autoridade.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "sem ser agente público, participa do ato"
     },
     "comentario": {
-      "resolucao": "A. Terceiro responde se induzir ou concorrer dolosamente.\n\nAlternativa por alternativa:\nA) Certa: Correta: reproduz o art. 3º vigente.\nB) Errada: Errada: a simples obtenção de benefício saiu do texto.\nC) Errada: Errada: o sucessor só repara, até o limite da herança.\nD) Errada: Errada: sócios respondem com participação e benefícios diretos.\nE) Errada: Errada: não se aplicam quando já sancionado pela Lei Anticorrupção.",
+      "resolucao": "A. Terceiro responde se induzir ou concorrer dolosamente.\n\nAlternativa por alternativa:\nA) Certa: Reproduz o art. 3º vigente.\nB) Errada: A simples obtenção de benefício saiu do texto.\nC) Errada: O sucessor só repara, até o limite da herança.\nD) Errada: Sócios respondem com participação e benefícios diretos.\nE) Errada: Não se aplicam quando já sancionado pela Lei Anticorrupção.",
       "fundamento": "Lei 8.429/1992, arts. 3º e 8º\n\nAs disposições da lei aplicam-se, no que couber, ao particular que induza ou concorra dolosamente para o ato. A redação anterior alcançava também o mero beneficiário, o que mudou. Sócios, diretores e colaboradores de pessoa jurídica só respondem com participação e benefícios diretos. O sucessor ou herdeiro fica sujeito apenas à obrigação de reparar até o limite do patrimônio transferido, e não às demais sanções.  A pessoa jurídica também pode figurar como beneficiária do ato, sujeita às sanções compatíveis com sua natureza.",
       "macete": "Particular: dolo ao induzir ou concorrer.",
       "erroComum": "Manter a redação antiga com benefício.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "questionamento perante o Supremo Tribunal Federal"
     },
     "comentario": {
-      "resolucao": "E. O STF restabeleceu a legitimidade concorrente do MP e da pessoa lesada.\n\nAlternativa por alternativa:\nA) Errada: Errada: a exclusividade foi afastada.\nB) Errada: Errada: o cidadão não tem legitimidade para essa ação.\nC) Errada: Errada: a Defensoria não foi reconhecida.\nD) Errada: Errada: não é exclusiva da pessoa lesada.\nE) Certa: Correta: conforme a ADI 7042 citada no enunciado.",
+      "resolucao": "E. O STF restabeleceu a legitimidade concorrente do MP e da pessoa lesada.\n\nAlternativa por alternativa:\nA) Errada: A exclusividade foi afastada.\nB) Errada: O cidadão não tem legitimidade para essa ação.\nC) Errada: A Defensoria não foi reconhecida.\nD) Errada: Não é exclusiva da pessoa lesada.\nE) Certa: Conforme a ADI 7042 citada no enunciado.",
       "fundamento": "CF, art. 129, § 1º, e Lei 8.429/1992, art. 17\n\nA Lei 14.230/2021 atribuiu a ação apenas ao Ministério Público, mas o Supremo Tribunal Federal considerou a exclusividade incompatível com a Constituição, que não admite que o MP afaste terceiros quando cuida de interesses também da pessoa jurídica lesada. Restabeleceu-se a legitimidade concorrente. O cidadão pode usar a ação popular, que tem regime próprio, e não a ação de improbidade.  Saber o texto legal e a decisão que o superou é essencial nesse tipo de item.",
       "macete": "MP e pessoa lesada concorrem.",
       "erroComum": "Seguir o texto de 2021 literal.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "Réu em ação de improbidade administrativa"
     },
     "comentario": {
-      "resolucao": "E. Irretroativa em regra, retroage para atos culposos sem trânsito em julgado.\n\nAlternativa por alternativa:\nA) Errada: Errada: não alcança casos transitados em julgado.\nB) Errada: Errada: a tese não fala em dolo específico nesses termos.\nC) Errada: Errada: retroage aos culposos pendentes.\nD) Errada: Errada: a indisponibilidade não foi objeto da tese.\nE) Certa: Correta: resume a tese do tema. É a resposta.",
+      "resolucao": "E. Irretroativa em regra, retroage para atos culposos sem trânsito em julgado.\n\nAlternativa por alternativa:\nA) Errada: Não alcança casos transitados em julgado.\nB) Errada: A tese não fala em dolo específico nesses termos.\nC) Errada: Retroage aos culposos pendentes.\nD) Errada: A indisponibilidade não foi objeto da tese.\nE) Certa: Resume a tese do tema. É a resposta.",
       "fundamento": "CF, art. 5º, XXXVI e XL, e STF, Tema 1199\n\nO Supremo fixou que a norma benéfica que revogou a modalidade culposa não retroage sobre a coisa julgada nem durante a execução das penas, mas se aplica aos atos culposos praticados na vigência do texto anterior sem condenação transitada em julgado, devendo o juízo competente analisar eventual dolo. Os novos prazos de prescrição são irretroativos. A regra é a irretroatividade, com essa exceção.  A indisponibilidade de bens segue regras processuais próprias, não tratadas na tese.",
       "macete": "Culposo sem trânsito: retroage.",
       "erroComum": "Retroagir tudo por ser mais benéfico.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "contra o patrimônio de entidades privadas que recebam recursos"
     },
     "comentario": {
-      "resolucao": "C. Entidade com custeio público é alcançada, com ressarcimento limitado à contribuição.\n\nAlternativa por alternativa:\nA) Errada: Errada: a lei não se limita aos três Poderes.\nB) Errada: Errada: não se exige integrar a administração indireta.\nC) Certa: Correta: reproduz o art. 1º, § 7º. É a resposta.\nD) Errada: Errada: o ressarcimento é limitado à contribuição pública.\nE) Errada: Errada: a subvenção e o incentivo também são alcançados.",
+      "resolucao": "C. Entidade com custeio público é alcançada, com ressarcimento limitado à contribuição.\n\nAlternativa por alternativa:\nA) Errada: A lei não se limita aos três Poderes.\nB) Errada: Não se exige integrar a administração indireta.\nC) Certa: Reproduz o art. 1º, § 7º. É a resposta.\nD) Errada: O ressarcimento é limitado à contribuição pública.\nE) Errada: A subvenção e o incentivo também são alcançados.",
       "fundamento": "Lei 8.429/1992, art. 1º, §§ 5º a 7º\n\nA lei protege o patrimônio público e social, inclusive de entidade privada que receba subvenção, benefício ou incentivo de entes públicos, e também daquela para cuja criação ou custeio o erário haja concorrido ou concorra, mesmo que não integre a administração indireta. Nessa última hipótese, o ressarcimento limita-se à repercussão do ilícito sobre a contribuição dos cofres públicos, para não indenizar capital privado.  Os §§ 5º a 7º do art. 1º costumam ser cobrados quase literalmente.",
       "macete": "Limite: parte dos cofres públicos.",
       "erroComum": "Ressarcir o prejuízo privado integral.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "exigido para a configuração dos atos de improbidade"
     },
     "comentario": {
-      "resolucao": "B. Exige-se dolo, entendido como vontade dirigida ao resultado ilícito.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há modalidade culposa. Por isso, não serve.\nB) Certa: Correta: traduz o art. 1º, § 2º. É a resposta.\nC) Errada: Errada: o mero exercício da função não basta.\nD) Errada: Errada: divergência interpretativa baseada em jurisprudência não configura.\nE) Errada: Errada: aplicam-se os princípios do sancionador.",
+      "resolucao": "B. Exige-se dolo, entendido como vontade dirigida ao resultado ilícito.\n\nAlternativa por alternativa:\nA) Errada: Não há modalidade culposa. Por isso, não serve.\nB) Certa: Traduz o art. 1º, § 2º. É a resposta.\nC) Errada: O mero exercício da função não basta.\nD) Errada: Divergência interpretativa baseada em jurisprudência não configura.\nE) Errada: Aplicam-se os princípios do sancionador.",
       "fundamento": "Lei 8.429/1992, art. 1º, §§ 1º a 8º\n\nSomente condutas dolosas dos arts. 9º a 11 são improbidade, sendo dolo a vontade livre e consciente de alcançar o resultado ilícito, e não a mera voluntariedade. Não configura improbidade a ação ou omissão decorrente de divergência interpretativa da lei baseada em jurisprudência, ainda não pacificada, e o mero exercício da função sem ato doloso com fim ilícito afasta a responsabilidade do agente público.  O item B reproduz a definição do § 2º quase palavra por palavra.",
       "macete": "Divergência interpretativa não é improbidade.",
       "erroComum": "Admitir culpa no dano ao erário.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "palavraCritica": "importam enriquecimento ilícito, prevista no art. 9º"
     },
     "comentario": {
-      "resolucao": "A. Receber vantagem para intermediar verba pública é enriquecimento ilícito.\n\nAlternativa por alternativa:\nA) Certa: Correta: é hipótese expressa do art. 9º.\nB) Errada: Errada: é hipótese de dano ao erário.\nC) Errada: Errada: é hipótese de dano ao erário.\nD) Errada: Errada: é hipótese de dano ao erário.\nE) Errada: Errada: é hipótese de dano ao erário.",
+      "resolucao": "A. Receber vantagem para intermediar verba pública é enriquecimento ilícito.\n\nAlternativa por alternativa:\nA) Certa: É hipótese expressa do art. 9º.\nB) Errada: É hipótese de dano ao erário.\nC) Errada: É hipótese de dano ao erário.\nD) Errada: É hipótese de dano ao erário.\nE) Errada: É hipótese de dano ao erário.",
       "fundamento": "Lei 8.429/1992, arts. 9º e 10\n\nO enriquecimento ilícito exige que o agente aufira vantagem patrimonial indevida em razão do cargo, e inclui perceber vantagem econômica para intermediar a liberação ou a aplicação de verba pública de qualquer natureza. As demais condutas, como permitir compra por preço superior, aceitar garantia insuficiente, frustrar licitação com perda efetiva e conceder benefício irregular, são atos de lesão ao erário, sem exigir ganho do agente.  Guarde que o art. 9º pressupõe ganho patrimonial indevido do agente, ligado ao cargo.",
       "macete": "Ganhou vantagem: art. 9º.",
       "erroComum": "Confundir com dano ao erário.",

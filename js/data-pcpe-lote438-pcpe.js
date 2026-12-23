@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "observância do direito ao contraditório e à ampla defesa"
     },
     "comentario": {
-      "resolucao": "A. Há contraditório para anular benefício, salvo na apreciação inicial de aposentadoria, reforma e pensão.\n\nAlternativa por alternativa:\nA) Certa: Correta: é o enunciado da Súmula Vinculante 3 do STF.\nB) Errada: Errada: inclui a concessão inicial, que a súmula expressamente ressalva.\nC) Errada: Errada: a obrigatoriedade decorre do benefício atingido, não de haver sanção.\nD) Errada: Errada: a súmula fala em ato que beneficie o interessado, sem a extensão sugerida.\nE) Errada: Errada: inverte a ressalva e exclui o caso geral.",
+      "resolucao": "A. Há contraditório para anular benefício, salvo na apreciação inicial de aposentadoria, reforma e pensão.\n\nAlternativa por alternativa:\nA) Certa: É o enunciado da Súmula Vinculante 3 do STF.\nB) Errada: Inclui a concessão inicial, que a súmula expressamente ressalva.\nC) Errada: A obrigatoriedade decorre do benefício atingido, não de haver sanção.\nD) Errada: A súmula fala em ato que beneficie o interessado, sem a extensão sugerida.\nE) Errada: Inverte a ressalva e exclui o caso geral.",
       "fundamento": "Súmula Vinculante 3\n\nA Súmula Vinculante 3 dispõe que, nos processos perante o Tribunal de Contas da União, asseguram-se o contraditório e a ampla defesa quando da decisão puder resultar anulação ou revogação de ato administrativo que beneficie o interessado, excetuada a apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma e pensão. Depois, o STF, no Tema 445, fixou cinco anos para o julgamento desses registros, contados da chegada do processo ao tribunal, sem revogar a ressalva como regra geral.",
       "macete": "Concessão inicial fica fora da regra do contraditório.",
       "erroComum": "Estender a ressalva a qualquer benefício.",
@@ -72,7 +72,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "controle dos orçamentos e balanços da União"
     },
     "comentario": {
-      "resolucao": "B. I e III certos; o prazo de prestação anual vem da Constituição, não da lei orçamentária.\n\nAlternativa por alternativa:\nA) Errada: Errada: o item II é falso quanto à fonte do prazo.\nB) Certa: Correta: a finalidade do controle e o parecer prévio estão corretos.\nC) Errada: Errada: inclui o item II. Por isso, não serve.\nD) Errada: Errada: o item II está errado. Por isso, não serve.",
+      "resolucao": "B. I e III certos; o prazo de prestação anual vem da Constituição, não da lei orçamentária.\n\nAlternativa por alternativa:\nA) Errada: O item II é falso quanto à fonte do prazo.\nB) Certa: A finalidade do controle e o parecer prévio estão corretos.\nC) Errada: Inclui o item II. Por isso, não serve.\nD) Errada: O item II está errado. Por isso, não serve.",
       "fundamento": "Controle parlamentar do orçamento\n\nA Lei 4.320/1964 (art. 81) afirma que o controle da execução orçamentária pelo Poder Legislativo verifica a probidade da administração, a guarda e o legal emprego dos dinheiros públicos e o cumprimento da lei de orçamento. O art. 82 manda o Executivo prestar contas no prazo fixado nas Constituições ou Leis Orgânicas, e o § 1º prevê parecer prévio do tribunal de contas. Portanto, o prazo não é definido na proposta de lei orçamentária do ano anterior.",
       "macete": "Prazo das contas: Constituição ou Lei Orgânica.",
       "erroComum": "Atribuir ao orçamento anual a fixação do prazo.",
@@ -111,7 +111,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "opção correta acerca do controle da administração pública"
     },
     "comentario": {
-      "resolucao": "B. Sustar regulamento que exorbite é controle externo pelo Congresso.\n\nAlternativa por alternativa:\nA) Errada: Errada: o controle do chefe sobre subordinados é interno.\nB) Certa: Correta: o Legislativo controla o Executivo, de fora.\nC) Errada: Errada: o controle popular também se faz por petições, ação popular e conselhos.\nD) Errada: Errada: a responsabilidade é solidária, e não subsidiária.\nE) Errada: Errada: autorização prévia é controle preventivo, não repressivo.",
+      "resolucao": "B. Sustar regulamento que exorbite é controle externo pelo Congresso.\n\nAlternativa por alternativa:\nA) Errada: O controle do chefe sobre subordinados é interno.\nB) Certa: O Legislativo controla o Executivo, de fora.\nC) Errada: O controle popular também se faz por petições, ação popular e conselhos.\nD) Errada: A responsabilidade é solidária, e não subsidiária.\nE) Errada: Autorização prévia é controle preventivo, não repressivo.",
       "fundamento": "CF, arts. 49, V, e 74, § 1º\n\nQuando o Congresso susta atos normativos do Executivo que excedem o poder regulamentar ou a delegação, um Poder fiscaliza outro, o que é controle externo. Já a hierarquia é controle interno. O art. 74, § 1º, impõe responsabilidade solidária aos agentes do controle interno omissos. A autorização do Senado, anterior à contratação, é controle prévio, e o cidadão participa por várias vias, não só por intermédio do Ministério Público.",
       "macete": "Legislativo sobre Executivo: externo.",
       "erroComum": "Trocar solidária por subsidiária.",
@@ -150,7 +150,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "mecanismos de controle da administração pública previstos"
     },
     "comentario": {
-      "resolucao": "E. O Judiciário anula ato ilegal sem ofender a separação dos Poderes.\n\nAlternativa por alternativa:\nA) Errada: Errada: o discricionário sujeita-se ao controle de legalidade.\nB) Errada: Errada: o juiz não substitui o mérito administrativo.\nC) Errada: Errada: o controle legislativo existe em todos os entes e abrange mais que orçamento.\nD) Errada: Errada: o controle interno é do próprio Poder, e não exclusivo do tribunal.\nE) Certa: Correta: a nulidade por ilegalidade é atividade jurisdicional típica.",
+      "resolucao": "E. O Judiciário anula ato ilegal sem ofender a separação dos Poderes.\n\nAlternativa por alternativa:\nA) Errada: O discricionário sujeita-se ao controle de legalidade.\nB) Errada: O juiz não substitui o mérito administrativo.\nC) Errada: O controle legislativo existe em todos os entes e abrange mais que orçamento.\nD) Errada: O controle interno é do próprio Poder, e não exclusivo do tribunal.\nE) Certa: A nulidade por ilegalidade é atividade jurisdicional típica.",
       "fundamento": "Controle judicial de legalidade\n\nO art. 5º, XXXV, assegura o acesso ao Judiciário contra lesão ou ameaça a direito. Cabe ao juiz verificar a legalidade e os princípios do ato, inclusive do discricionário, e anulá-lo quando contrariar o ordenamento. Não lhe cabe, porém, substituir a escolha legítima de conveniência e oportunidade. A fiscalização legislativa se exerce em todos os entes, e o controle interno está no art. 74, distinto do externo do tribunal de contas.",
       "macete": "Anular pela ilegalidade, sem revisar o mérito.",
       "erroComum": "Ver o discricionário como imune.",
@@ -189,7 +189,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "relativos aos poderes da administração pública"
     },
     "comentario": {
-      "resolucao": "C. I e III certos; atuar fora da competência é excesso, não desvio.\n\nAlternativa por alternativa:\nA) Errada: Errada: I e III estão corretos. Por isso, não serve.\nB) Errada: Errada: o item II é falso. Por isso, não serve.\nC) Certa: Correta: controle do discricionário pelos aspectos vinculados e delegação a estatal.\nD) Errada: Errada: o II não procede. Por isso, não serve.\nE) Errada: Errada: nem todos estão certos. Por isso, não serve.",
+      "resolucao": "C. I e III certos; atuar fora da competência é excesso, não desvio.\n\nAlternativa por alternativa:\nA) Errada: I e III estão corretos. Por isso, não serve.\nB) Errada: O item II é falso. Por isso, não serve.\nC) Certa: Controle do discricionário pelos aspectos vinculados e delegação a estatal.\nD) Errada: O II não procede. Por isso, não serve.\nE) Errada: Nem todos estão certos. Por isso, não serve.",
       "fundamento": "Abuso de poder e Tema 532\n\nO excesso de poder é agir além da competência; o desvio é usar a competência para fim diverso do previsto. Assim, o item II troca os conceitos. A doutrina tradicional limita o controle do discricionário aos elementos vinculados, hoje ampliado pelos princípios. O STF, no Tema 532, admitiu delegar, por lei, o poder de polícia a pessoa jurídica de direito privado da administração indireta que preste serviço público próprio do Estado, em regime não concorrencial.",
       "macete": "Fora da competência: excesso; fim errado: desvio.",
       "erroComum": "Inverter excesso e desvio.",
@@ -228,7 +228,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "moderna doutrina sobre o controle jurisdicional"
     },
     "comentario": {
-      "resolucao": "A. O ato discricionário pode ser examinado à luz dos princípios da administração.\n\nAlternativa por alternativa:\nA) Certa: Correta: o juiz afere moralidade, impessoalidade, economicidade e razoabilidade.\nB) Errada: Errada: o Judiciário anula, mas não revoga atos alheios.\nC) Errada: Errada: discricionariedade não afasta o controle de juridicidade.\nD) Errada: Errada: o juiz não redesenha o projeto nem escolhe materiais.\nE) Errada: Errada: o MP tem legitimidade para defender o patrimônio público.",
+      "resolucao": "A. O ato discricionário pode ser examinado à luz dos princípios da administração.\n\nAlternativa por alternativa:\nA) Certa: O juiz afere moralidade, impessoalidade, economicidade e razoabilidade.\nB) Errada: O Judiciário anula, mas não revoga atos alheios.\nC) Errada: Discricionariedade não afasta o controle de juridicidade.\nD) Errada: O juiz não redesenha o projeto nem escolhe materiais.\nE) Errada: O MP tem legitimidade para defender o patrimônio público.",
       "fundamento": "Juridicidade dos atos\n\nA doutrina atual admite que o Judiciário examine a conformidade do ato discricionário com os princípios do art. 37 e com a razoabilidade e proporcionalidade, podendo anulá-lo se os violar. Essa sindicância não autoriza o juiz a substituir o administrador, revogando o ato ou alterando o projeto da obra. O Ministério Público pode propor ação civil pública em defesa do patrimônio público, conforme o art. 129, III.",
       "macete": "Juiz controla princípios, não reescreve o projeto.",
       "erroComum": "Aceitar que o juiz revogue.",
@@ -267,7 +267,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "que tem por objetivo assegurar a legalidade"
     },
     "comentario": {
-      "resolucao": "B. O Judiciário anula o ato ilegal, mas não o substitui por outro.\n\nAlternativa por alternativa:\nA) Errada: Errada: o Judiciário só age quando provocado.\nB) Certa: Correta: a anulação é possível, a substituição do mérito não.\nC) Errada: Errada: conveniência e oportunidade são da Administração.\nD) Errada: Errada: o mérito não é apreciado pelo juiz.\nE) Errada: Errada: o abuso de poder é ilegalidade e autoriza a anulação.",
+      "resolucao": "B. O Judiciário anula o ato ilegal, mas não o substitui por outro.\n\nAlternativa por alternativa:\nA) Errada: O Judiciário só age quando provocado.\nB) Certa: A anulação é possível, a substituição do mérito não.\nC) Errada: Conveniência e oportunidade são da Administração.\nD) Errada: O mérito não é apreciado pelo juiz.\nE) Errada: O abuso de poder é ilegalidade e autoriza a anulação.",
       "fundamento": "Limites do controle judicial\n\nO controle judicial é provocado, pela inércia da jurisdição, e recai sobre a legalidade, inclusive o abuso de poder. Constatado o vício, o juiz anula o ato, mas, em regra, não emite outro em seu lugar, porque a escolha cabe à Administração, sob pena de ofensa à separação dos Poderes. Há situações de determinação específica quando só existe uma solução legal, mas não se trata de substituir o mérito.",
       "macete": "Juiz anula; não administra.",
       "erroComum": "Confundir legalidade com mérito.",
@@ -306,7 +306,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "O controle jurisdicional da administração pública"
     },
     "comentario": {
-      "resolucao": "D. O controle judicial depende de provocação e é exercido por juízes independentes.\n\nAlternativa por alternativa:\nA) Errada: Errada: abrange também atos de quem exerce função pública por delegação.\nB) Errada: Errada: o juiz não reavalia conveniência e oportunidade.\nC) Errada: Errada: não é ilimitado. Por isso, não serve.\nD) Certa: Correta: inércia da jurisdição e garantias da magistratura.\nE) Errada: Errada: a fiscalização judicial não acompanha a formação do ato.",
+      "resolucao": "D. O controle judicial depende de provocação e é exercido por juízes independentes.\n\nAlternativa por alternativa:\nA) Errada: Abrange também atos de quem exerce função pública por delegação.\nB) Errada: O juiz não reavalia conveniência e oportunidade.\nC) Errada: Não é ilimitado. Por isso, não serve.\nD) Certa: Inércia da jurisdição e garantias da magistratura.\nE) Errada: A fiscalização judicial não acompanha a formação do ato.",
       "fundamento": "Características da jurisdição\n\nA jurisdição é inerte: o Judiciário atua quando provocado e decide com imparcialidade, amparado nas garantias de independência dos juízes. O controle é, em regra, posterior e voltado à legalidade, inclusive de atos de delegatários de serviço público. Não há revisão do mérito administrativo nem controle irrestrito. Também não é concomitante, como a fiscalização administrativa que acompanha o procedimento.",
       "macete": "Sem pedido, o juiz não age.",
       "erroComum": "Imaginar o juiz como fiscal permanente.",
@@ -345,7 +345,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "controle judicial dos atos administrativos, assinale a opção"
     },
     "comentario": {
-      "resolucao": "A. Em regra o controle judicial é posterior, admitindo-se o preventivo para evitar ameaça de lesão.\n\nAlternativa por alternativa:\nA) Certa: Correta: o art. 5º, XXXV, protege também contra a ameaça a direito.\nB) Errada: Errada: há exceções, como a justiça desportiva.\nC) Errada: Errada: a ação de improbidade é controle judicial de condutas, mas não é a descrição dos atos pedida.\nD) Errada: Errada: o Brasil não adota o contencioso administrativo.\nE) Errada: Errada: o Judiciário não reaprecia o mérito.",
+      "resolucao": "A. Em regra o controle judicial é posterior, admitindo-se o preventivo para evitar ameaça de lesão.\n\nAlternativa por alternativa:\nA) Certa: O art. 5º, XXXV, protege também contra a ameaça a direito.\nB) Errada: Há exceções, como a justiça desportiva.\nC) Errada: A Constituição veda a cassação de direitos políticos (art. 15); na improbidade há suspensão (art. 37, § 4º).\nD) Errada: O Brasil não adota o contencioso administrativo.\nE) Errada: O Judiciário não reaprecia o mérito.",
       "fundamento": "CF, art. 5º, XXXV\n\nComo os atos administrativos gozam de presunção de legitimidade e podem ser autoexecutórios, a regra é o exame judicial depois de editados. O texto constitucional, porém, alcança a ameaça a direito, o que permite tutela preventiva, por mandado de segurança ou liminar. Há exceções ao acesso imediato, como o art. 217, § 1º, sobre competições desportivas. A jurisdição é una, e o mérito administrativo não é reexaminado.",
       "macete": "Ameaça também autoriza ir ao juiz.",
       "erroComum": "Negar qualquer exigência de esgotamento.",
@@ -384,7 +384,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "controle externo pelo Poder Judiciário, assinale a opção correta"
     },
     "comentario": {
-      "resolucao": "C. O Judiciário exerce controle externo no sistema de jurisdição una.\n\nAlternativa por alternativa:\nA) Errada: Errada: a jurisdição una não tem paralelo de jurisdição administrativa.\nB) Errada: Errada: o Brasil não adota jurisdição dual.\nC) Certa: Correta: o Judiciário decide com força de coisa julgada as lesões a direitos.\nD) Errada: Errada: a decisão administrativa não faz coisa julgada.\nE) Errada: Errada: o Brasil não é dual e o Judiciário controla externamente.",
+      "resolucao": "C. O Judiciário exerce controle externo no sistema de jurisdição una.\n\nAlternativa por alternativa:\nA) Errada: A jurisdição una não tem paralelo de jurisdição administrativa.\nB) Errada: O Brasil não adota jurisdição dual.\nC) Certa: O Judiciário decide com força de coisa julgada as lesões a direitos.\nD) Errada: A decisão administrativa não faz coisa julgada.\nE) Errada: O Brasil não é dual e o Judiciário controla externamente.",
       "fundamento": "Jurisdição una\n\nNo sistema de jurisdição una, só o Poder Judiciário decide conflitos com definitividade, inclusive os em que a Administração é parte. Quando examina atos de outro Poder, exerce controle externo de legalidade. Decisões administrativas não produzem coisa julgada oponível ao juiz, e a ação rescisória serve para decisões judiciais. O modelo dual, próprio do contencioso administrativo, não foi acolhido pela Constituição.",
       "macete": "Uma só jurisdição com poder definitivo.",
       "erroComum": "Confundir una com dual.",
@@ -423,7 +423,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "espécie de controle externo exercido pelo Poder Judiciário"
     },
     "comentario": {
-      "resolucao": "B. O controle externo exercido pelo Judiciário é o judicial.\n\nAlternativa por alternativa:\nA) Errada: Errada: o mérito não é controlado pelo juiz.\nB) Certa: Correta: controle judicial identifica o órgão que controla.\nC) Errada: Errada: administrativo é o que a própria Administração faz.\nD) Errada: Errada: legalidade é o aspecto examinado, não a espécie pedida.\nE) Errada: Errada: constitucionalidade recai sobre normas.",
+      "resolucao": "B. O controle externo exercido pelo Judiciário é o judicial.\n\nAlternativa por alternativa:\nA) Errada: O mérito não é controlado pelo juiz.\nB) Certa: Controle judicial identifica o órgão que controla.\nC) Errada: Administrativo é o que a própria Administração faz.\nD) Errada: Legalidade é o aspecto examinado, não a espécie pedida.\nE) Errada: Constitucionalidade recai sobre normas.",
       "fundamento": "Classificação pelo órgão\n\nClassificado pelo órgão, o controle pode ser administrativo, legislativo ou judicial. O exercido pelo Judiciário sobre atos da Administração, para garantir a legalidade e os direitos, é o judicial. Legalidade é o parâmetro utilizado, e não o nome da espécie; o mérito fica com o administrador; e o controle de constitucionalidade avalia a compatibilidade de normas com a Constituição.",
       "macete": "Quem controla dá nome à espécie.",
       "erroComum": "Responder com o parâmetro, não com o órgão.",
@@ -461,7 +461,7 @@ const QUESTOES_PCPE_LOTE438 = [
       "palavraCritica": "controle judicial da administração poderá ser realizado"
     },
     "comentario": {
-      "resolucao": "A. O habeas data é ação judicial, meio de controle da Administração.\n\nAlternativa por alternativa:\nA) Certa: Correta: é remédio constitucional processado no Judiciário.\nB) Errada: Errada: reconsideração é pedido à própria autoridade.\nC) Errada: Errada: a revisão é procedimento administrativo.\nD) Errada: Errada: o direito de petição dirige-se a qualquer Poder, sem ser ação judicial.",
+      "resolucao": "A. O habeas data é ação judicial, meio de controle da Administração.\n\nAlternativa por alternativa:\nA) Certa: É remédio constitucional processado no Judiciário.\nB) Errada: Reconsideração é pedido à própria autoridade.\nC) Errada: A revisão é procedimento administrativo.\nD) Errada: O direito de petição dirige-se a qualquer Poder, sem ser ação judicial.",
       "fundamento": "Remédios constitucionais\n\nO controle judicial se realiza por ações, como mandado de segurança, habeas corpus, habeas data, mandado de injunção, ação popular e ação civil pública. O habeas data, do art. 5º, LXXII, assegura o conhecimento e a retificação de informações sobre o impetrante em registros governamentais ou de caráter público. Reconsideração e revisão são instrumentos administrativos, e o direito de petição não é ação.",
       "macete": "Ação constitucional: via judicial.",
       "erroComum": "Tratar petição como ação.",

@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "conjunção “que” introduz uma oração"
     },
     "comentario": {
-      "resolucao": "D. A oração com que é o sujeito de é preocupante.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há explicação coordenada.\nB) Errada: Errada: a principal não tem sujeito para receber predicativo.\nC) Errada: Errada: que não retoma nome algum. Por isso, não serve.\nD) Certa: Correta: aquilo que é preocupante vem na oração.\nE) Errada: Errada: não há circunstância de tempo.",
+      "resolucao": "D. A oração com que é o sujeito de é preocupante.\n\nAlternativa por alternativa:\nA) Errada: Não há explicação coordenada.\nB) Errada: A principal não tem sujeito para receber predicativo.\nC) Errada: Que não retoma nome algum. Por isso, não serve.\nD) Certa: Aquilo que é preocupante vem na oração.\nE) Errada: Não há circunstância de tempo.",
       "fundamento": "Oração substantiva subjetiva\n\nNa frase é preocupante que o país não disponha de uma política industrial clara, a principal é formada por verbo de ligação e predicativo, preocupante. Falta o sujeito, que vem na oração seguinte: isso é preocupante. Por isso é subordinada substantiva subjetiva. O teste de substituir a oração por isso e perguntar o que é preocupante confirma a função. A predicativa completaria um sujeito já expresso, como em o problema é que falta política. A adjetiva retomaria um nome, o que não ocorre. Mesmas expressões, como é necessário, é preciso e convém que, seguem o mesmo padrão e aparecem com frequência em prova.",
       "macete": "Verbo de ligação + adjetivo + que: subjetiva.",
       "erroComum": "Chamar de predicativa só porque há verbo de ligação.",
@@ -76,7 +76,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "oração em negrito é classificada"
     },
     "comentario": {
-      "resolucao": "A. Exige-se que haja planejamento: a oração é o sujeito paciente.\n\nAlternativa por alternativa:\nA) Certa: Correta: equivale a é exigido que haja planejamento.\nB) Errada: Errada: com se apassivador o termo não é objeto direto.\nC) Errada: Errada: não completa um nome. Por isso, não serve.\nD) Errada: Errada: que não retoma antecedente.\nE) Errada: Errada: não exprime tempo. Por isso, não serve.",
+      "resolucao": "A. Exige-se que haja planejamento: a oração é o sujeito paciente.\n\nAlternativa por alternativa:\nA) Certa: Equivale a é exigido que haja planejamento.\nB) Errada: Com se apassivador o termo não é objeto direto.\nC) Errada: Não completa um nome. Por isso, não serve.\nD) Errada: Que não retoma antecedente.\nE) Errada: Não exprime tempo. Por isso, não serve.",
       "fundamento": "Passiva sintética e oração sujeito\n\nExigir é transitivo direto. Acompanhado de se apassivador, o que seria objeto torna-se sujeito paciente. Exige-se que haja planejamento equivale a que haja planejamento é exigido, ou isso é exigido. A oração inteira, portanto, é subordinada substantiva subjetiva. A armadilha é pensar em objeto direto, que só existiria com um sujeito agente, como o governo exige que haja planejamento. O verbo da principal fica no singular porque o sujeito é oracional. Com verbo transitivo indireto, como em trata-se de que, o se passaria a indeterminar o sujeito.",
       "macete": "VTD + se + que: sujeito oracional.",
       "erroComum": "Marcar objetiva direta por exigir ser transitivo.",
@@ -117,7 +117,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "Considere os enunciados"
     },
     "comentario": {
-      "resolucao": "C. As duas estão na voz passiva e as orações com que são sujeitos.\n\nAlternativa por alternativa:\nA) Errada: Errada: a primeira não é ativa. Por isso, não serve.\nB) Errada: Errada: definiu-se que é passiva sintética, sem sujeito indeterminado.\nC) Certa: Correta: passiva analítica e sintética com sujeito oracional.\nD) Errada: Errada: na passiva as orações são sujeito, não objeto.\nE) Errada: Errada: há voz nas duas e o se não é reflexivo.",
+      "resolucao": "C. As duas estão na voz passiva e as orações com que são sujeitos.\n\nAlternativa por alternativa:\nA) Errada: A primeira não é ativa. Por isso, não serve.\nB) Errada: Definiu-se que é passiva sintética, sem sujeito indeterminado.\nC) Certa: Passiva analítica e sintética com sujeito oracional.\nD) Errada: Na passiva as orações são sujeito, não objeto.\nE) Errada: Há voz nas duas e o se não é reflexivo.",
       "fundamento": "Sujeito oracional na passiva\n\nFoi estabelecido que o atendimento continuaria é passiva analítica: algo foi estabelecido. Definiu-se que os serviços acompanhariam é passiva sintética, pois definir é transitivo direto e vem com se apassivador: algo foi definido. Nas duas, o algo é a oração iniciada por que, que exerce a função de sujeito e mantém o verbo da principal no singular. A indeterminação ocorreria com verbos transitivos indiretos ou intransitivos acompanhados de se, o que não é o caso. Reconheça a passiva sintética verificando se a frase admite a forma com o verbo ser e particípio.",
       "macete": "Foi feito que = sujeito oracional.",
       "erroComum": "Ver sujeito indeterminado em passiva sintética.",
@@ -158,7 +158,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "oração sublinhada exerce uma função sintática essencial"
     },
     "comentario": {
-      "resolucao": "C. Que vários agentes participem é o sujeito de é necessário.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há sujeito anterior a ser qualificado.\nB) Errada: Errada: é necessário não pede objeto direto.\nC) Certa: Correta: a oração pode ser trocada por isso, que é sujeito.\nD) Errada: Errada: não exprime finalidade. Por isso, não serve.\nE) Errada: Errada: não exprime consequência. Por isso, não serve.",
+      "resolucao": "C. Que vários agentes participem é o sujeito de é necessário.\n\nAlternativa por alternativa:\nA) Errada: Não há sujeito anterior a ser qualificado.\nB) Errada: É necessário não pede objeto direto.\nC) Certa: A oração pode ser trocada por isso, que é sujeito.\nD) Errada: Não exprime finalidade. Por isso, não serve.\nE) Errada: Não exprime consequência. Por isso, não serve.",
       "fundamento": "Teste do isso\n\nA principal é necessário tem verbo de ligação e adjetivo, sem sujeito expresso. A oração que vários agentes sociais participem do processo responde o que é necessário e pode ser substituída por isso: isso é necessário. É o sujeito, e a oração é substantiva subjetiva. O começo do período, para que a transição ocorra, é outra oração, adverbial final, mas não é a que o enunciado sublinha. Cada oração deve ser classificada pela relação com a sua própria principal. Expressões como é importante, é urgente e basta que costumam anteceder oração subjetiva.",
       "macete": "É necessário que: subjetiva.",
       "erroComum": "Confundir com a final para que do início.",
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "três segmentos infinitivos coordenados"
     },
     "comentario": {
-      "resolucao": "B. Os infinitivos identificam o objetivo: são orações predicativas reduzidas.\n\nAlternativa por alternativa:\nA) Errada: Errada: o sujeito já é o objetivo. Por isso, não serve.\nB) Certa: Correta: completam o verbo de ligação é.\nC) Errada: Errada: a finalidade está no nome objetivo, não em um conectivo.\nD) Errada: Errada: não há relação de consequência.\nE) Errada: Errada: não modificam um nome como adjetivas.",
+      "resolucao": "B. Os infinitivos identificam o objetivo: são orações predicativas reduzidas.\n\nAlternativa por alternativa:\nA) Errada: O sujeito já é o objetivo. Por isso, não serve.\nB) Certa: Completam o verbo de ligação é.\nC) Errada: A finalidade está no nome objetivo, não em um conectivo.\nD) Errada: Não há relação de consequência.\nE) Errada: Não modificam um nome como adjetivas.",
       "fundamento": "Orações predicativas\n\nA frase tem sujeito expresso, o objetivo, e verbo de ligação é. O que vem depois define o sujeito: tornar o sistema confiável, ampliar o acesso e reduzir a dependência. Essas três orações, coordenadas entre si e reduzidas de infinitivo, funcionam como predicativo do sujeito. A ideia de propósito está no próprio substantivo objetivo, o que não as torna adverbiais finais. Seriam finais se completassem uma ação já completa, como mudou o plano para tornar o sistema confiável. Reduzidas de infinitivo dispensam conjunção, e por isso o teste é olhar o verbo que as sustenta.",
       "macete": "Sujeito + é + infinitivo: predicativo.",
       "erroComum": "Deixar a palavra objetivo sugerir finalidade.",
@@ -240,7 +240,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "oração introduzida pelo conectivo \"que\""
     },
     "comentario": {
-      "resolucao": "B. Que o bom humor deve ser usado é o objeto direto de ressaltar.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há efeito ou intensidade anterior.\nB) Certa: Correta: ressaltar o quê pede complemento direto.\nC) Errada: Errada: que não retoma adjetivo. Por isso, não serve.\nD) Errada: Errada: o sujeito de é importante é ressaltar.\nE) Errada: Errada: a oração completa o verbo, não o adjetivo.",
+      "resolucao": "B. Que o bom humor deve ser usado é o objeto direto de ressaltar.\n\nAlternativa por alternativa:\nA) Errada: Não há efeito ou intensidade anterior.\nB) Certa: Ressaltar o quê pede complemento direto.\nC) Errada: Que não retoma adjetivo. Por isso, não serve.\nD) Errada: O sujeito de é importante é ressaltar.\nE) Errada: A oração completa o verbo, não o adjetivo.",
       "fundamento": "Encaixe de orações\n\nO período tem três níveis. É importante é a principal. Ressaltar é oração subjetiva reduzida de infinitivo, sujeito de é importante. E que o bom humor deve ser utilizado completa ressaltar, verbo transitivo direto: ressaltar isso. Logo, é substantiva objetiva direta. A alternativa subjetiva confunde a oração do infinitivo com a do que. Para resolver, pergunte a que palavra a oração se liga e qual pergunta ela responde. Esse encadeamento é comum em textos opinativos e costuma aparecer em provas de análise sintática.",
       "macete": "Ressaltar o quê: objetiva direta.",
       "erroComum": "Atribuir à oração com que o sujeito de é importante.",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "a reciprocidade de que a cooperação pública necessita"
     },
     "comentario": {
-      "resolucao": "D. Que retoma reciprocidade e, regido por necessitar, equivale a da qual.\n\nAlternativa por alternativa:\nA) Errada: Errada: não há causa. Por isso, não serve.\nB) Errada: Errada: a preposição é exigida por necessitar e não pode sair.\nC) Errada: Errada: que retoma o nome anterior e é pronome.\nD) Certa: Correta: antecedente, regência e substituição corretos.\nE) Errada: Errada: o sujeito de necessita é a cooperação pública.",
+      "resolucao": "D. Que retoma reciprocidade e, regido por necessitar, equivale a da qual.\n\nAlternativa por alternativa:\nA) Errada: Não há causa. Por isso, não serve.\nB) Errada: A preposição é exigida por necessitar e não pode sair.\nC) Errada: Que retoma o nome anterior e é pronome.\nD) Certa: Antecedente, regência e substituição corretos.\nE) Errada: O sujeito de necessita é a cooperação pública.",
       "fundamento": "Regência no pronome relativo\n\nNecessitar é transitivo indireto e exige a preposição de. Na oração adjetiva, o pronome que retoma reciprocidade e ocupa o lugar do complemento: a cooperação pública necessita da reciprocidade. Como o pronome é o complemento, a preposição o antecede: de que ou da qual. O sujeito é a cooperação pública. Retirar a preposição é aceito no uso informal, mas não na norma padrão exigida em prova. Antecipe a oração na ordem direta para descobrir a função.",
       "macete": "Verbo pede de: de que ou da qual.",
       "erroComum": "Ler de que como causa ou integrante.",
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "ocorrências de “que” no texto"
     },
     "comentario": {
-      "resolucao": "C. Um que é objeto direto de definem; o outro é sujeito de decide.\n\nAlternativa por alternativa:\nA) Errada: Errada: o relativo retoma critérios e é objeto direto.\nB) Errada: Errada: cuja indica posse e acompanha origem.\nC) Certa: Correta: as duas funções estão certas.\nD) Errada: Errada: o que de prova que ele seja é conjunção.\nE) Errada: Errada: por que introduz a interrogação indireta sobre o motivo.",
+      "resolucao": "C. Um que é objeto direto de definem; o outro é sujeito de decide.\n\nAlternativa por alternativa:\nA) Errada: O relativo retoma critérios e é objeto direto.\nB) Errada: Cuja indica posse e acompanha origem.\nC) Certa: As duas funções estão certas.\nD) Errada: O que de prova que ele seja é conjunção.\nE) Errada: Por que introduz a interrogação indireta sobre o motivo.",
       "fundamento": "Função do pronome relativo\n\nPara achar a função do relativo, recoloque o antecedente na oração. Em critérios que os administradores definem: os administradores definem critérios; o que é objeto direto. Em a autoridade que decide: a autoridade decide; o que é sujeito. Já cuja relaciona possuidor e coisa possuída, sempre como determinante do nome seguinte. Depois de provar, que ele seja é oração substantiva, aberta por conjunção. Em por que acolheu, por que significa por qual motivo.",
       "macete": "Recoloque o antecedente na oração.",
       "erroComum": "Achar que o nome mais próximo é o antecedente.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "classifica corretamente a oração destacada"
     },
     "comentario": {
-      "resolucao": "A. Uma vez que introduz oração adverbial causal.\n\nAlternativa por alternativa:\nA) Certa: Correta: apresenta o motivo da polarização.\nB) Errada: Errada: quando indica tempo, não proporção.\nC) Errada: Errada: acredita-se que abre oração sujeito.\nD) Errada: Errada: se indica condição, não concessão.\nE) Errada: Errada: para que indica finalidade.",
+      "resolucao": "A. Uma vez que introduz oração adverbial causal.\n\nAlternativa por alternativa:\nA) Certa: Apresenta o motivo da polarização.\nB) Errada: Quando indica tempo, não proporção.\nC) Errada: Acredita-se que abre oração sujeito.\nD) Errada: Se indica condição, não concessão.\nE) Errada: Para que indica finalidade.",
       "fundamento": "Conjunções adverbiais\n\nUma vez que equivale a porque e apresenta a causa: a polarização é estimulada porque opiniões divergentes são excluídas. Quando marca tempo; à medida que marcaria proporção. Em acredita-se que, há passiva sintética, de modo que a oração é substantiva subjetiva. Se a sociedade não mais compartilha expressa condição para o diálogo se inviabilizar. Para que aponta o objetivo de retomar o controle. Cada conectivo deve ser testado por um equivalente.",
       "macete": "Uma vez que = porque.",
       "erroComum": "Ler objetiva direta depois de verbo com se.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "forma reduzida de infinitivo"
     },
     "comentario": {
-      "resolucao": "C. Para garantir desenvolvida vira para que garanta, mantendo a finalidade.\n\nAlternativa por alternativa:\nA) Errada: Errada: visto que é causal. Por isso, não serve.\nB) Errada: Errada: à medida que é proporcional.\nC) Certa: Correta: para que é final e pede subjuntivo.\nD) Errada: Errada: contanto que é condicional.\nE) Errada: Errada: embora é concessivo. Por isso, não serve.",
+      "resolucao": "C. Para garantir desenvolvida vira para que garanta, mantendo a finalidade.\n\nAlternativa por alternativa:\nA) Errada: Visto que é causal. Por isso, não serve.\nB) Errada: À medida que é proporcional.\nC) Certa: Para que é final e pede subjuntivo.\nD) Errada: Contanto que é condicional.\nE) Errada: Embora é concessivo. Por isso, não serve.",
       "fundamento": "Orações reduzidas e desenvolvidas\n\nA oração reduzida de infinitivo introduzida pela preposição para exprime finalidade. Para desenvolvê-la, troca-se a preposição por uma conjunção final, para que ou a fim de que, e o infinitivo por forma finita no presente do subjuntivo: para que garanta. O sujeito é a seriedade. As demais conjunções mudam a relação lógica para causa, proporção, condição ou concessão, além de, em alguns casos, exigirem outro tempo verbal.",
       "macete": "Para + infinitivo = para que + subjuntivo.",
       "erroComum": "Escolher a conjunção sem olhar o sentido.",
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "oração sublinhada classifica-se"
     },
     "comentario": {
-      "resolucao": "B. A ponto de exprime o resultado do desenvolvimento: consequência.\n\nAlternativa por alternativa:\nA) Errada: Errada: a oração não explica por que se desenvolveu.\nB) Certa: Correta: o efeito do amadurecimento é uniformizar conceitos.\nC) Errada: Errada: não há oposição. Por isso, não serve.\nD) Errada: Errada: não há requisito imposto. Por isso, não serve.\nE) Errada: Errada: não há variação simultânea.",
+      "resolucao": "B. A ponto de exprime o resultado do desenvolvimento: consequência.\n\nAlternativa por alternativa:\nA) Errada: A oração não explica por que se desenvolveu.\nB) Certa: O efeito do amadurecimento é uniformizar conceitos.\nC) Errada: Não há oposição. Por isso, não serve.\nD) Errada: Não há requisito imposto. Por isso, não serve.\nE) Errada: Não há variação simultânea.",
       "fundamento": "Orações consecutivas\n\nConstruções como o suficiente a ponto de, tanto que e de tal modo que apresentam o efeito produzido pela intensidade expressa na principal. A investigação desenvolveu-se o bastante, e o resultado é a capacidade de uniformizar conceitos: relação de consequência. Na forma desenvolvida, seria que já uniformiza. A causa estaria no termo que provoca, e não no que é provocado. A proporção usaria à medida que, e a condição, caso ou desde que.",
       "macete": "Suficiente a ponto de: consequência.",
       "erroComum": "Inverter causa e efeito.",
@@ -486,7 +486,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "redução dessas orações e da nominalização"
     },
     "comentario": {
-      "resolucao": "B. A segunda série reduz e nominaliza sem mudar o sentido nem a regência.\n\nAlternativa por alternativa:\nA) Errada: Errada: mantiverem é futuro do subjuntivo, e não infinitivo de manter.\nB) Certa: Correta: intervirem e a intervenção antes da divulgação estão certos.\nC) Errada: Errada: adesão pede a preposição a, não com.\nD) Errada: Errada: somente mudou de alvo, dos peritos para o laudo.\nE) Errada: Errada: foi previsto não concorda com participação, que é feminino.",
+      "resolucao": "B. A segunda série reduz e nominaliza sem mudar o sentido nem a regência.\n\nAlternativa por alternativa:\nA) Errada: Mantiverem é futuro do subjuntivo, e não infinitivo de manter.\nB) Certa: Intervirem e a intervenção antes da divulgação estão certos.\nC) Errada: Adesão pede a preposição a, não com.\nD) Errada: Somente mudou de alvo, dos peritos para o laudo.\nE) Errada: Foi previsto não concorda com participação, que é feminino.",
       "fundamento": "Paralelismo de versões\n\nReduzir é trocar a conjunção e o verbo finito por infinitivo: que os peritos interviessem vira os peritos intervirem; antes que o relatório fosse divulgado vira antes de o relatório ser divulgado, sem contrair a preposição com o sujeito. Nominalizar é trocar verbos por substantivos: a intervenção, a divulgação. O infinitivo de manter é manterem, de modo que mantiverem está errado. Também é preciso manter a regência, adesão a, o alcance de somente e a concordância.",
       "macete": "Conferir forma verbal, regência e sentido.",
       "erroComum": "Aceitar mantiverem como infinitivo.",

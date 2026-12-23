@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "um backup completo (normal) é realizado todo domingo"
     },
     "comentario": {
-      "resolucao": "D. Para recuperar até a última cópia, restauram-se o completo de domingo e os incrementais de segunda, terça e quarta, nessa ordem, porque cada um só tem o que mudou desde o anterior.\n\nAlternativa por alternativa:\nA) Errada: O incremental de quarta só traz o que mudou desde terça.\nB) Errada: No diferencial bastam o completo e o último diferencial. Sincronização não é backup: exclusão, corrupção ou cifragem por código malicioso se propagam à cópia sincronizada, e a rotina precisa guardar versões anteriores.\nC) Errada: O incremental copia apenas o que mudou e ocupa menos.\nD) Certa: Correta: completo e todos os incrementais em sequência.\nE) Errada: Exclusão e cifragem também se propagam na sincronização.",
+      "resolucao": "D. Para recuperar até a última cópia, restauram-se o completo de domingo e os incrementais de segunda, terça e quarta, nessa ordem, porque cada um só tem o que mudou desde o anterior.\n\nAlternativa por alternativa:\nA) Errada: O incremental de quarta só traz o que mudou desde terça.\nB) Errada: No diferencial bastam o completo e o último diferencial.\nC) Errada: O incremental copia apenas o que mudou e ocupa menos.\nD) Certa: Completo e todos os incrementais em sequência.\nE) Errada: Exclusão e cifragem também se propagam na sincronização.",
       "fundamento": "Tipos de backup\n\nO backup completo copia tudo o que foi selecionado. O incremental copia só o que mudou desde o último backup de qualquer tipo, o que o torna rápido e pequeno, mas exige, na restauração, o completo e todos os incrementais seguintes, em ordem. O diferencial copia o que mudou desde o último completo, de modo que bastam o completo e o último diferencial. Sincronização não é backup: exclusão, corrupção ou cifragem por código malicioso se propagam à cópia sincronizada, e a rotina precisa guardar versões anteriores.",
       "macete": "Incremental: restaurar todos em ordem.",
       "erroComum": "Tratar incremental como diferencial.",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "O operador ______ restringe os resultados"
     },
     "comentario": {
-      "resolucao": "A. Os operadores são site:, que limita ao domínio; filetype:, que limita ao tipo de arquivo; e aspas duplas, que buscam a frase exata.\n\nAlternativa por alternativa:\nA) Certa: Correta: site:, filetype: e aspas duplas.\nB) Errada: “link:” e parênteses não cumprem essas funções.\nC) Errada: “domain:” não é o operador de domínio e o asterisco é curinga.\nD) Errada: “format:” não existe, e o menos exclui termos.\nE) Errada: “inurl:” busca no endereço, e colchetes não são operador.",
+      "resolucao": "A. Os operadores são site:, que limita ao domínio; filetype:, que limita ao tipo de arquivo; e aspas duplas, que buscam a frase exata.\n\nAlternativa por alternativa:\nA) Certa: Site:, filetype: e aspas duplas.\nB) Errada: “link:” e parênteses não cumprem essas funções.\nC) Errada: “domain:” não é o operador de domínio e o asterisco é curinga.\nD) Errada: “format:” não existe, e o menos exclui termos.\nE) Errada: “inurl:” busca no endereço, e colchetes não são operador.",
       "fundamento": "Operadores básicos\n\nOs operadores refinam a consulta: site: restringe ao sítio ou domínio; filetype: ou ext: ao formato; aspas procuram a expressão exata na ordem digitada; o sinal de menos exclui termos; OR admite alternativas; o asterisco substitui palavras; e inurl: ou intitle: procuram no endereço ou no título.",
       "macete": "site, filetype e aspas.",
       "erroComum": "Trocar as aspas por parênteses.",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "A respeito da deep web, da dark web e do perfil"
     },
     "comentario": {
-      "resolucao": "C. I e II estão corretas. A III é falsa: há crimes cibernéticos cometidos por pessoas sem conhecimento avançado, usando ferramentas prontas ou engenharia social.\n\nAlternativa por alternativa:\nA) Errada: II também está correta, além da afirmativa I.\nB) Errada: I também está correta, além da afirmativa II.\nC) Certa: Correta: apenas I e II estão certas.\nD) Errada: III é falsa, pois não há perfil invariável.\nE) Errada: III é falsa, logo a opção com as três não serve.",
+      "resolucao": "C. I e II estão corretas. A III é falsa: há crimes cibernéticos cometidos por pessoas sem conhecimento avançado, usando ferramentas prontas ou engenharia social.\n\nAlternativa por alternativa:\nA) Errada: II também está correta, além da afirmativa I.\nB) Errada: I também está correta, além da afirmativa II.\nC) Certa: Apenas I e II estão certas.\nD) Errada: III é falsa, pois não há perfil invariável.\nE) Errada: III é falsa, logo a opção com as três não serve.",
       "fundamento": "Camadas da web e anonimato\n\nA web de superfície é indexada pelos buscadores; a deep web reúne conteúdos não indexados, como áreas protegidas por senha; a dark web é uma parte que exige software específico, como o Tor, cujo roteamento em camadas separa o conhecimento de origem e destino. O delito digital não exige perfil técnico: kits prontos e golpes por engenharia social estão ao alcance de leigos.",
       "macete": "Deep não é sinônimo de dark.",
       "erroComum": "Aceitar o estereótipo do especialista.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "somente documentos no formato PDF"
     },
     "comentario": {
-      "resolucao": "C. A frase vai entre aspas, o domínio após site: e o formato após filetype:, sem sinal de menos.\n\nAlternativa por alternativa:\nA) Errada: Sem aspas não há expressão exata, e “type:” não é operador.\nB) Errada: O sinal de menos excluiria o domínio desejado.\nC) Certa: Correta: aspas, site: e filetype: combinados.\nD) Errada: Parênteses, domain: e ext= não têm essa sintaxe.\nE) Errada: OR busca uma ou outra palavra, não a frase.",
+      "resolucao": "C. A frase vai entre aspas, o domínio após site: e o formato após filetype:, sem sinal de menos.\n\nAlternativa por alternativa:\nA) Errada: Sem aspas não há expressão exata, e “type:” não é operador.\nB) Errada: O sinal de menos excluiria o domínio desejado.\nC) Certa: Aspas, site: e filetype: combinados.\nD) Errada: Parênteses, domain: e ext= não têm essa sintaxe.\nE) Errada: OR busca uma ou outra palavra, não a frase.",
       "fundamento": "Montagem da consulta\n\nAspas exigem a expressão exata; site: limita ao domínio informado; filetype: limita ao tipo de arquivo. Os operadores não levam espaço entre os dois-pontos e o valor. O sinal de menos exclui resultados e o OR amplia a busca, o que contraria o pedido de localizar somente o que tem a frase completa naquele domínio e formato.",
       "macete": "Frase em aspas, site e filetype.",
       "erroComum": "Colocar menos antes do site.",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "funcionalidades comuns aos navegadores Google Chrome"
     },
     "comentario": {
-      "resolucao": "A. Ctrl + J abre os downloads nos navegadores baseados em Chromium, como Chrome e Edge. Extensões dependem do navegador, favoritos não se sincronizam entre fabricantes e Ctrl + Shift + T reabre guias fechadas.\n\nAlternativa por alternativa:\nA) Certa: Correta: Ctrl + J abre o gerenciador de downloads.\nB) Errada: Extensões rodam dentro do navegador, não no sistema.\nC) Errada: Não há sincronização automática entre fabricantes.\nD) Errada: Ctrl + Shift + T reabre a última guia fechada.\nE) Errada: A tela cheia não altera a resolução do monitor.",
+      "resolucao": "A. Ctrl + J abre os downloads nos navegadores baseados em Chromium, como Chrome e Edge. Extensões dependem do navegador, favoritos não se sincronizam entre fabricantes e Ctrl + Shift + T reabre guias fechadas.\n\nAlternativa por alternativa:\nA) Certa: Ctrl + J abre o gerenciador de downloads.\nB) Errada: Extensões rodam dentro do navegador, não no sistema.\nC) Errada: Não há sincronização automática entre fabricantes.\nD) Errada: Ctrl + Shift + T reabre a última guia fechada.\nE) Errada: A tela cheia não altera a resolução do monitor.",
       "fundamento": "Atalhos e recursos comuns\n\nEntre os atalhos mais cobrados estão Ctrl + J para downloads, Ctrl + H para histórico, Ctrl + T para nova guia, Ctrl + Shift + T para reabrir a última guia, Ctrl + L para a barra de endereços e F11 para tela cheia. Extensões são complementos instalados em cada navegador, e favoritos sincronizam apenas pela conta do próprio navegador.",
       "macete": "J de downloads, H de histórico.",
       "erroComum": "Achar que favoritos migram sozinhos.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "o nome desse modo no Microsoft Edge"
     },
     "comentario": {
-      "resolucao": "E. No Edge a navegação privativa chama-se InPrivate.\n\nAlternativa por alternativa:\nA) Errada: Anônimo é o nome usado no Google Chrome.\nB) Errada: O modo de leitura apenas simplifica a página.\nC) Errada: O modo eficiência poupa recursos e bateria.\nD) Errada: O quiosque limita o uso do navegador a tarefa definida.\nE) Certa: Correta: InPrivate é o modo privativo do Edge.",
+      "resolucao": "E. No Edge a navegação privativa chama-se InPrivate.\n\nAlternativa por alternativa:\nA) Errada: Anônimo é o nome usado no Google Chrome.\nB) Errada: O modo de leitura apenas simplifica a página.\nC) Errada: O modo eficiência poupa recursos e bateria.\nD) Errada: O quiosque limita o uso do navegador a tarefa definida.\nE) Certa: InPrivate é o modo privativo do Edge.",
       "fundamento": "Nome do modo em cada navegador\n\nA navegação privativa, chamada anônima no Chrome e InPrivate no Edge, não guarda histórico, cookies nem dados de formulário depois de encerradas as janelas. Não criptografa o tráfego nem esconde o endereço IP: provedor, administrador da rede e sítios continuam capazes de registrar o acesso. Arquivos baixados e favoritos criados permanecem no computador. O modo serve sobretudo para quem usa equipamento compartilhado, e não substitui ferramentas de anonimização nem proteção contra programas maliciosos.",
       "macete": "Edge: InPrivate; Chrome: anônimo.",
       "erroComum": "Marcar Anônimo pelo hábito com o Chrome.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "armazenamento local de dados de navegação"
     },
     "comentario": {
-      "resolucao": "E. Cookies são arquivos de texto pedidos pelo sítio para sessão e preferências e, na navegação privativa, são descartados ao fim da sessão.\n\nAlternativa por alternativa:\nA) Errada: O modo privativo não oculta o endereço IP.\nB) Errada: Cookies não são programas executáveis.\nC) Errada: O cache não guarda senhas em texto claro por padrão.\nD) Errada: Favoritos ficam no dispositivo e podem ser sincronizados.\nE) Certa: Correta: arquivos de texto descartados ao fim da sessão privada.",
+      "resolucao": "E. Cookies são arquivos de texto pedidos pelo sítio para sessão e preferências e, na navegação privativa, são descartados ao fim da sessão.\n\nAlternativa por alternativa:\nA) Errada: O modo privativo não oculta o endereço IP.\nB) Errada: Cookies não são programas executáveis.\nC) Errada: O cache não guarda senhas em texto claro por padrão.\nD) Errada: Favoritos ficam no dispositivo e podem ser sincronizados.\nE) Certa: Arquivos de texto descartados ao fim da sessão privada.",
       "fundamento": "Dados locais do navegador\n\nA navegação privativa, chamada anônima no Chrome e InPrivate no Edge, não guarda histórico, cookies nem dados de formulário depois de encerradas as janelas. Não criptografa o tráfego nem esconde o endereço IP: provedor, administrador da rede e sítios continuam capazes de registrar o acesso. Arquivos baixados e favoritos criados permanecem no computador. O modo serve sobretudo para quem usa equipamento compartilhado, e não substitui ferramentas de anonimização nem proteção contra programas maliciosos. Cookie é texto, e o cache guarda cópias de páginas para acelerar o acesso.",
       "macete": "Cookie: texto, não programa.",
       "erroComum": "Pensar que o anônimo esconde o IP.",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "dê valores Verdadeiro (V) ou Falso (F)"
     },
     "comentario": {
-      "resolucao": "B. Ctrl + Shift + T reabre a guia (V); Ctrl + H abre o histórico, não os downloads (F); o Edge usa o Chromium (V); o modo anônimo não esconde os sites do provedor (F).\n\nAlternativa por alternativa:\nA) Errada: A segunda é falsa e a terceira verdadeira.\nB) Certa: Correta: V, F, V, F na ordem das afirmativas.\nC) Errada: A primeira é verdadeira e a quarta é falsa.\nD) Errada: A terceira é verdadeira e a quarta é falsa.\nE) Errada: A primeira é verdadeira, e Ctrl + H não abre downloads.",
+      "resolucao": "B. Ctrl + Shift + T reabre a guia (V); Ctrl + H abre o histórico, não os downloads (F); o Edge usa o Chromium (V); o modo anônimo não esconde os sites do provedor (F).\n\nAlternativa por alternativa:\nA) Errada: A segunda é falsa e a terceira verdadeira.\nB) Certa: V, F, V, F na ordem das afirmativas.\nC) Errada: A primeira é verdadeira e a quarta é falsa.\nD) Errada: A terceira é verdadeira e a quarta é falsa.\nE) Errada: A primeira é verdadeira, e Ctrl + H não abre downloads.",
       "fundamento": "Atalhos, motor e privacidade\n\nA navegação privativa, chamada anônima no Chrome e InPrivate no Edge, não guarda histórico, cookies nem dados de formulário depois de encerradas as janelas. Não criptografa o tráfego nem esconde o endereço IP: provedor, administrador da rede e sítios continuam capazes de registrar o acesso. Arquivos baixados e favoritos criados permanecem no computador. O modo serve sobretudo para quem usa equipamento compartilhado, e não substitui ferramentas de anonimização nem proteção contra programas maliciosos. Ctrl + H abre o histórico; Ctrl + J, os downloads. O Edge atual e o Chrome usam o Chromium, e o Firefox usa o Gecko.",
       "macete": "H é histórico; J é download.",
       "erroComum": "Trocar o atalho do histórico pelo de downloads.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "programas de navegação Microsoft Edge, Mozilla Firefox e Google Chrome"
     },
     "comentario": {
-      "resolucao": "B. A navegação privada não guarda histórico nem cookies no aparelho, mas não oculta a atividade ao provedor ou ao sítio.\n\nAlternativa por alternativa:\nA) Errada: O modo anônimo não criptografa o tráfego.\nB) Certa: Correta: descreve o alcance real do modo privado.\nC) Errada: Cookies são arquivos de dados, não antivírus.\nD) Errada: F5 recarrega a página; a busca na página é Ctrl + F.\nE) Errada: Limpar o cache não apaga as senhas salvas.",
+      "resolucao": "B. A navegação privada não guarda histórico nem cookies no aparelho, mas não oculta a atividade ao provedor ou ao sítio.\n\nAlternativa por alternativa:\nA) Errada: O modo anônimo não criptografa o tráfego.\nB) Certa: Descreve o alcance real do modo privado.\nC) Errada: Cookies são arquivos de dados, não antivírus.\nD) Errada: F5 recarrega a página; a busca na página é Ctrl + F.\nE) Errada: Limpar o cache não apaga as senhas salvas.",
       "fundamento": "Alcance do modo privado\n\nA navegação privativa, chamada anônima no Chrome e InPrivate no Edge, não guarda histórico, cookies nem dados de formulário depois de encerradas as janelas. Não criptografa o tráfego nem esconde o endereço IP: provedor, administrador da rede e sítios continuam capazes de registrar o acesso. Arquivos baixados e favoritos criados permanecem no computador. O modo serve sobretudo para quem usa equipamento compartilhado, e não substitui ferramentas de anonimização nem proteção contra programas maliciosos. F5 atualiza a página, Ctrl + F busca texto e Ctrl + L vai à barra de endereços.",
       "macete": "Privado no aparelho, visível na rede.",
       "erroComum": "Atribuir criptografia ao modo anônimo.",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "navegador Microsoft Edge, em sua instalação padrão"
     },
     "comentario": {
-      "resolucao": "C. O recurso Coleções reúne páginas, textos, imagens e notas em grupos, com envio para o Word ou o Excel. As demais opções erram a privacidade, a exportação, o modo IE e o Leitor Imersivo.\n\nAlternativa por alternativa:\nA) Errada: InPrivate não esconde o endereço IP de ninguém.\nB) Errada: Favoritos podem ser exportados em arquivo HTML.\nC) Certa: Correta: agrupamento temático com exportação.\nD) Errada: O modo Internet Explorer não exige instalar o IE11.\nE) Errada: O Leitor Imersivo simplifica a leitura, sem gerar PDF.",
+      "resolucao": "C. O recurso Coleções reúne páginas, textos, imagens e notas em grupos, com envio para o Word ou o Excel. As demais opções erram a privacidade, a exportação, o modo IE e o Leitor Imersivo.\n\nAlternativa por alternativa:\nA) Errada: InPrivate não esconde o endereço IP de ninguém.\nB) Errada: Favoritos podem ser exportados em arquivo HTML.\nC) Certa: Agrupamento temático com exportação.\nD) Errada: O modo Internet Explorer não exige instalar o IE11.\nE) Errada: O Leitor Imersivo simplifica a leitura, sem gerar PDF.",
       "fundamento": "Recursos do Edge\n\nO Edge oferece Favoritos, sincronizáveis pela conta Microsoft e exportáveis em HTML; Coleções, para agrupar conteúdos; modo Internet Explorer, para sítios antigos, sem instalar outro navegador; e Leitor Imersivo, que limpa a página e pode lê-la em voz alta. O InPrivate só afeta o que fica no próprio dispositivo.",
       "macete": "Coleções: agrupar e exportar.",
       "erroComum": "Confundir Leitor Imersivo com salvar em PDF.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "abriu uma janela anônima por meio do atalho Ctrl + Shift + N"
     },
     "comentario": {
-      "resolucao": "B. Arquivos baixados e favoritos criados durante a sessão anônima continuam salvos depois de fechada. O histórico e os cookies são descartados, e a rede ainda pode registrar os acessos.\n\nAlternativa por alternativa:\nA) Errada: O histórico da sessão anônima não é registrado.\nB) Certa: Correta: o PDF e o favorito permanecem no computador.\nC) Errada: O navegador não apaga arquivos baixados pelo usuário.\nD) Errada: Provedor e administrador podem registrar os acessos.\nE) Errada: Os cookies somem ao fechar todas as janelas anônimas.",
+      "resolucao": "B. Arquivos baixados e favoritos criados durante a sessão anônima continuam salvos depois de fechada. O histórico e os cookies são descartados, e a rede ainda pode registrar os acessos.\n\nAlternativa por alternativa:\nA) Errada: O histórico da sessão anônima não é registrado.\nB) Certa: O PDF e o favorito permanecem no computador.\nC) Errada: O navegador não apaga arquivos baixados pelo usuário.\nD) Errada: Provedor e administrador podem registrar os acessos.\nE) Errada: Os cookies somem ao fechar todas as janelas anônimas.",
       "fundamento": "O que o modo anônimo conserva\n\nA navegação privativa, chamada anônima no Chrome e InPrivate no Edge, não guarda histórico, cookies nem dados de formulário depois de encerradas as janelas. Não criptografa o tráfego nem esconde o endereço IP: provedor, administrador da rede e sítios continuam capazes de registrar o acesso. Arquivos baixados e favoritos criados permanecem no computador. O modo serve sobretudo para quem usa equipamento compartilhado, e não substitui ferramentas de anonimização nem proteção contra programas maliciosos.",
       "macete": "Baixou ou favoritou: fica.",
       "erroComum": "Achar que tudo da sessão é apagado.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "do correio eletrônico e de seus protocolos"
     },
     "comentario": {
-      "resolucao": "C. O IMAP mantém as mensagens no servidor e sincroniza o estado entre dispositivos. SMTP envia, POP3 recebe e anexos trafegam com codificação MIME.\n\nAlternativa por alternativa:\nA) Errada: SMTP serve ao envio das mensagens, não à recepção.\nB) Errada: Baixar e remover é o comportamento típico do POP3.\nC) Certa: Correta: mensagens no servidor, sincronizadas.\nD) Errada: POP3 é usado para receber mensagens.\nE) Errada: Anexos são possíveis, com codificação MIME.",
+      "resolucao": "C. O IMAP mantém as mensagens no servidor e sincroniza o estado entre dispositivos. SMTP envia, POP3 recebe e anexos trafegam com codificação MIME.\n\nAlternativa por alternativa:\nA) Errada: SMTP serve ao envio das mensagens, não à recepção.\nB) Errada: Baixar e remover é o comportamento típico do POP3.\nC) Certa: Mensagens no servidor, sincronizadas.\nD) Errada: POP3 é usado para receber mensagens.\nE) Errada: Anexos são possíveis, com codificação MIME.",
       "fundamento": "Protocolos de correio\n\nSMTP transfere mensagens do cliente ao servidor e entre servidores. POP3 baixa as mensagens para o dispositivo, em regra apagando-as do servidor. IMAP deixa-as no servidor, com pastas e marcação de leitura sincronizadas entre aparelhos. A extensão MIME permite enviar anexos e conteúdos não textuais.",
       "macete": "SMTP envia; POP3 baixa; IMAP sincroniza.",
       "erroComum": "Trocar as funções de envio e recepção.",
