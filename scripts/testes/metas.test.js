@@ -96,3 +96,64 @@ test("a fila do botão cobre tudo o que falta quando a meta passa do estoque do 
   const r = a.json("(() => { const p = planoEstudoDirigido(); return { fila: p.fila.length, faltam: p.hoje.restantes }; })()");
   assert.equal(r.fila, r.faltam);
 });
+
+/* Decisão do usuário, 25/12/2026: a prova da PC-PE é toda A–E, então a fila
+   do dia traz múltipla escolha primeiro e o C/E só completa. */
+const pcpe = cargo => {
+  const a = app();
+  a.rodar(`APP_STATE.config.plano = "completo"; APP_STATE.config.concursoFoco = "PCPE";
+           APP_STATE.config.cargoFoco = ${JSON.stringify(cargo)};`);
+  /* sem cargo confirmado o plano usa o modo antigo, cuja cota não fecha a meta */
+  a.chamar("confirmarCargoDoAlvo", "PCPE", cargo);
+  a.chamar("definirMetaDiaria", 40);
+  return a;
+};
+const FILA = "planoEstudoDirigido().fila.map(q => ({ id: q.id, d: q.disciplina, me: q.tipo === 'ME' }))";
+const contarPor = lista => lista.reduce((o, q) => ({ ...o, [q.d]: (o[q.d] || 0) + 1 }), {});
+
+test("PC-PE: a fila do dia é toda A–E enquanto houver estoque, sem mexer na cota", () => {
+  for (const cargo of ["Agente", "Escrivão"]) {
+    const a = pcpe(cargo);
+    const fila = a.json(FILA);
+    assert.equal(fila.length, 40);
+    assert.equal(new Set(fila.map(q => q.id)).size, 40, "fila repetiu questão");
+    assert.deepEqual(fila.filter(q => !q.me), [], cargo);
+    const cota = a.json("Object.fromEntries(planoEstudoDirigido().foco.map(f => [f.disciplina, f.questoesSugeridas]))");
+    assert.deepEqual(contarPor(fila), cota, cargo);
+  }
+});
+
+test("PC-PE: esgotada a A–E de uma disciplina, o C/E dela completa a cota", () => {
+  const a = pcpe("Agente");
+  const cota = a.json("(f => ({ d: f.disciplina, n: f.questoesSugeridas }))(planoEstudoDirigido().foco[0])");
+  assert.ok(cota.n >= 2);
+  /* deixa uma única A–E inédita na disciplina */
+  a.rodar(`globalThis.__foco = [{ disciplina: ${JSON.stringify(cota.d)}, modo: "explorar", restantesHoje: ${cota.n} }];
+    questoesDoEscopo().filter(q => q.disciplina === ${JSON.stringify(cota.d)} && q.tipo === "ME").slice(1)
+      .forEach(q => { APP_STATE.respostas[q.id] = [{ qid: q.id, resposta: q.gabarito, correta: true, branco: false, data: 1 }]; });`);
+  const fila = a.json(`montarFilaDoDia(__foco, ${cota.n}).map(q => ({ d: q.disciplina, me: q.tipo === "ME" }))`);
+  assert.equal(fila.length, cota.n);
+  assert.ok(fila.every(q => q.d === cota.d));
+  assert.deepEqual(fila.map(q => q.me), [true, ...Array(cota.n - 1).fill(false)]);
+});
+
+test("PC-PE: na revisão, os erros em A–E vêm antes dos erros em C/E", () => {
+  const a = pcpe("Agente");
+  a.rodar(`for (const tipo of ["CE", "ME"]) questoesDoEscopo()
+      .filter(q => q.disciplina === "Direito Penal" && formatoDaQuestao(q) === tipo).slice(0, 3)
+      .forEach(q => { APP_STATE.respostas[q.id] = [{ qid: q.id, resposta: "x", correta: false, branco: false, data: 1 }]; });`);
+  const f = n => a.json(`montarFilaDoDia([{ disciplina: "Direito Penal", modo: "revisar", restantesHoje: ${n} }], ${n}).map(q => q.tipo === "ME")`);
+  assert.deepEqual(f(3), [true, true, true]);
+  assert.deepEqual(f(5), [true, true, true, false, false]);
+});
+
+test("trilha com prova C/E (PC-AL) continua com a fila sem preferência de formato", () => {
+  const a = app();
+  a.rodar(`APP_STATE.config.plano = "completo"; APP_STATE.config.concursoFoco = "PCAL";`);
+  /* a prova já passou, então o plano não monta fila: chama a função direto */
+  const f = a.json(`montarFilaDoDia([{ disciplina: "Direito Penal", modo: "explorar", restantesHoje: 100 }], 100).map(q => q.tipo === "ME")`);
+  assert.equal(f.length, 100);
+  assert.ok(f.includes(false));
+  /* embaralhada: o C/E não fica todo no fim */
+  assert.ok(!f.includes(true) || f.indexOf(false) < f.lastIndexOf(true));
+});

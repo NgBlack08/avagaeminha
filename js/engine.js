@@ -2529,6 +2529,16 @@ function montarFilaDoDia(foco, restantes) {
   const escopo = questoesDoEscopo();
   const usados = new Set();
   const fila = [];
+  /* Trilha que treina em C/E mas faz prova A–E (PC-PE): dentro de cada
+     disciplina a múltipla escolha sai primeiro e o C/E só completa a cota.
+     A cota por disciplina não muda. Decisão do usuário em 25/12/2026. */
+  const primeiroME = editalDoFoco()?.formatoProva === "ME";
+  const ordenar = pool => {
+    const lista = embaralhar(pool);
+    if (!primeiroME) return lista;
+    const ehME = q => formatoDaQuestao(q) === "ME";
+    return [...lista.filter(ehME), ...lista.filter(q => !ehME(q))];
+  };
   const saca = (it, n) => {
     if (n <= 0) return;
     const pool = escopo.filter(q => {
@@ -2540,7 +2550,7 @@ function montarFilaDoDia(foco, restantes) {
       }
       return !hist.length;
     });
-    for (const q of embaralhar(pool).slice(0, n)) { usados.add(q.id); fila.push(q); }
+    for (const q of ordenar(pool).slice(0, n)) { usados.add(q.id); fila.push(q); }
   };
   /* Primeira passada respeita a cota de cada disciplina; a segunda completa
      o que sobrou quando alguma delas esgotou o próprio estoque. */

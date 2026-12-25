@@ -8,6 +8,10 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**25/12/2026 — v7.334, publicada com OK do usuário (worktree `../app-correcoes-auditoria`): fila do dia da PC-PE com A–E primeiro (decisão do usuário).**
+- `montarFilaDoDia()` em `js/engine.js`: com `formatoProva: "ME"`, cada disciplina saca múltipla escolha antes e o C/E só completa a cota; vale para inéditas e para erros. Cota por disciplina e demais trilhas não mudam. 4 testes em `metas.test.js`.
+- Fora da mudança: o Banco (e o botão "Estudar agora" do plano) continua abrindo em C/E; o bloco de 20 do alerta C continua sem preferência de formato.
+
 **25/12/2026 — v7.333, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.332): trilha PC-PE só com conteúdo programático (decisão do usuário).**
 - `EDITAIS.PCPE` em `js/data.js`: `assuntosForaDoEdital` (assunto inteiro), `questoesForaDoEdital` (assunto misto, por id) e `questoesNoEdital` (exceções). `foraDoConteudo()`/`questaoNaTrilha()` em `js/engine.js` aplicam em toda a trilha; "Ver banco completo" ainda mostra, com selo "fora do edital PC-PE". Nenhuma questão alterada; Supabase não muda.
 - `q.foraEdital` é marca da PC-AL/SESAU: na PC-PE usa-se `foraDoEditalAtivo()` (improbidade, item 9.4, voltou à questão do dia e à campanha).

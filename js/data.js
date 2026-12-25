@@ -2230,7 +2230,9 @@ const EDITAIS = {
        múltipla escolha da CEBRASPE, então `formato` fica de fora de
        propósito: o Banco continua abrindo no C/E, onde está o volume de
        treino. Simulado e Modo Prova (livre e oficial) abrem em A–E, pelo
-       `formatoProva` (decisão do usuário, 05/12/2026). Quem lê `formatoProva` é a lógica do alvo
+       `formatoProva` (decisão do usuário, 05/12/2026). A fila do dia traz
+       A–E primeiro e completa com C/E (decisão de 25/12/2026,
+       montarFilaDoDia em js/engine.js). Quem também lê `formatoProva` é a lógica do alvo
        (js/alvo-engine.js): meta por disciplina, branco contando como erro
        e projeção de nota no modelo de 5 alternativas. A projeção C/E de
        projecaoCorte() fica desligada para esta trilha.
