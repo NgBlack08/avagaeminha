@@ -756,29 +756,6 @@ const QUESTOES_PCAL_LOTE125 = [
 
   {
     ...BASE125,
-    id: "ES-354", assunto: "Probabilidade",
-    subassunto: "Mesmo grupo (leitura da banca)",
-    origem: "CEBRASPE 2025 (prova não identificada no caderno) — caderno do curso (Estatística), gabarito do material; gabarito do material; leitura condicionada a A estar num grupo",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "Um professor dividirá sua turma de sete alunos (A, B, C, D, E, F e G) em três partes: dois grupos de três alunos cada e um aluno sozinho, que fará a tarefa individualmente. A escolha será ao acaso. Julgue o item seguinte, no que se refere a cálculos de probabilidade. Nas condições apresentadas para a divisão da turma, a probabilidade de o aluno A ficar no mesmo grupo que o aluno B é superior a 29%.",
-    gabarito: "C",
-    pegadinha: "troca-numerica",
-    palavraChave: "superior a 29%",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: mesmo grupo (leitura da banca).",
-      palavraCritica: "superior a 29%",
-    },
-    comentario: {
-      resolucao: "CERTO, segundo o gabarito. Considerando A já dentro de um dos grupos de três, restam 6 colegas para as 2 vagas do grupo dele: P(B junto) = 2/6 ≈ 33%, acima de 29%. Observação: sem condicionar (A pode ficar sozinho, com probabilidade 1/7), o valor seria 6/7 × 1/3 = 2/7 ≈ 28,6%, abaixo de 29%; o gabarito do material segue a primeira leitura.",
-      fundamento: "Probabilidade condicional.",
-      macete: "Fixe A e conte as vagas restantes.",
-      erroComum: "Ignorar o caso de A sozinho.",
-      comoBancaPensa: "Limite muito próximo.",
-    },
-  },
-
-  {
-    ...BASE125,
     id: "ES-355", assunto: "Probabilidade",
     subassunto: "Dados diferentes",
     origem: "CEBRASPE 2024 (prova não identificada no caderno) — caderno do curso (Estatística), gabarito do material",
@@ -1602,29 +1579,6 @@ const QUESTOES_PCAL_LOTE125 = [
       macete: "(1 − p)^(k−1)·p.",
       erroComum: "Esquecer as falhas.",
       comoBancaPensa: "Conta direta.",
-    },
-  },
-
-  {
-    ...BASE125,
-    id: "ES-391", assunto: "Distribuição geométrica",
-    subassunto: "Primeira cara no 15.º lançamento (gabarito do material)",
-    origem: "CEBRASPE 2024 (prova não identificada no caderno) — caderno do curso (Estatística), gabarito do material; gabarito do material mantido; ver observação na resolução",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "Considere que um candidato só comece a prova após lançar uma moeda especial e obter cara, lançando-a sucessivamente até isso ocorrer. Sendo p a probabilidade de cara, julgue o item. A probabilidade de ele iniciar a prova no 15.º lançamento é P = (1 − p)¹⁴.",
-    gabarito: "C",
-    pegadinha: "troca-numerica",
-    palavraChave: "(1 − p)14",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: primeira cara no 15.º lançamento (gabarito do material).",
-      palavraCritica: "(1 − p)14",
-    },
-    comentario: {
-      resolucao: "CERTO, segundo o gabarito. Observação: pelo modelo geométrico, a probabilidade de a primeira cara ocorrer exatamente no 15.º lançamento é (1 − p)¹⁴·p (14 coroas e depois uma cara). A expressão (1 − p)¹⁴ corresponde a 14 coroas seguidas, sem o fator p; o gabarito do caderno foi mantido.",
-      fundamento: "Distribuição geométrica.",
-      macete: "Falhas antes × sucesso final.",
-      erroComum: "Esquecer o fator p.",
-      comoBancaPensa: "Fórmula incompleta.",
     },
   },
 

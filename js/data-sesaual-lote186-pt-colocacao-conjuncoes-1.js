@@ -313,32 +313,6 @@ const QUESTOES_SESAUAL_LOTE186 = [
     },
   },
   {
-    id: "PT-1281", disciplina: "Língua Portuguesa", assunto: "Classes de palavras", subassunto: "Adjetivo anteposto × posposto",
-    concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2019,
-    origem: "CEBRASPE / SEFAZ-RS / 2019 — questão do material Estratégia (Língua Portuguesa, Aula 02)",
-    tipo: "ME", dificuldade: 3, tempoIdealSeg: 170, probReaparecer: 0.65,
-    enunciado: "Cada uma das opções a seguir apresenta trecho do trecho 1A11-I seguido de uma proposta de reescrita. Assinale a opção cuja proposta preserva os sentidos do trecho e suas relações coesivas.",
-    alternativas: [
-      "“distante ano” (L.1): ano distante",
-      "“desconhecido compositor” (L.3 e 4): compositor desconhecido",
-      "“público refinado” (L.6): refinado público",
-      "“músico menor” (L.11): menor músico",
-      "“desprezo coletivo” (L.9): coletivo desprezo",
-    ],
-    gabarito: "D", pegadinha: "troca-conceito", palavraChave: "'músico menor' × 'menor músico'",
-    cognitivo: {
-      motivo: "Treinar adjetivo anteposto × posposto — ponto de classes de palavras que a banca transforma em item.",
-      palavraCritica: "'músico menor' × 'menor músico'",
-    },
-    comentario: {
-      resolucao: "D. Só em 'músico menor' × 'menor músico' o sentido muda: posposto, 'menor' significa de pouca importância; anteposto, o menor em tamanho ou idade. Nos demais pares a inversão preserva o sentido.",
-      fundamento: "Edital SESAU-AL, Língua Portuguesa — emprego dos pronomes e colocação pronominal; classes de palavras. Base: Estratégia, Língua Portuguesa, Aula 02.",
-      macete: "A posição da palavra pode mudar classe e alcance: compare as duas redações.",
-      erroComum: "Deslocar palavra sem conferir o sentido.",
-      comoBancaPensa: "Classes de palavras.",
-    },
-  },
-  {
     id: "PT-1282", disciplina: "Língua Portuguesa", assunto: "Classes de palavras", subassunto: "Deslocamento de 'ainda'",
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2022,
     origem: "CEBRASPE / PC ES / 2022 — questão do material Estratégia (Língua Portuguesa, Aula 02)",

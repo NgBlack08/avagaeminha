@@ -70,6 +70,18 @@ test("as questões do banco que repetem o caderno também ficam reservadas, e qu
   assert.equal(app.json(`cadernoDoFoco().vistasAntes`), 1);
 });
 
+test("questões da prova do Escrivão 2023 ficam reservadas, sem contar como vistas do caderno do Agente", () => {
+  const app = criarApp();
+  pcpe(app);
+  const ids = app.json(`EDITAIS.PCPE.reservaOutrasProvas`);
+  assert.equal(ids.length, 38);
+  assert.equal(new Set(ids).size, 38);
+  assert.deepEqual(app.json(`${JSON.stringify(["PCPE-3574"])}.concat(EDITAIS.PCPE.reservaOutrasProvas).filter(id => !QUESTOES.some(q => q.id === id))`), []);
+  assert.deepEqual(app.json(`filtrarQuestoes({ todoOBanco: true }).filter(q => q.id === "PCPE-3574" || EDITAIS.PCPE.reservaOutrasProvas.includes(q.id)).map(q => q.id)`), []);
+  app.rodar(`APP_STATE.respostas["PCPE-44760"] = [{ qid: "PCPE-44760", correta: true, branco: false, data: 1 }];`);
+  assert.equal(app.json(`cadernoDoFoco().vistasAntes`), 0);
+});
+
 test("cadernoDoFoco: só na trilha PC-PE, com tempo proporcional às questões válidas", () => {
   const app = criarApp();
   app.rodar(`APP_STATE.config.plano = "completo"; APP_STATE.config.concursoFoco = "PCAL";`);

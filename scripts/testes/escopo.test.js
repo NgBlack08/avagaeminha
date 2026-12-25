@@ -33,7 +33,7 @@ const escopoNaUnha = app => app.json(`(() => {
   /* Caderno reservado ao diagnóstico (q.caderno) e as questões do banco
      que são o mesmo caderno (cadernoDiagnostico.reservaTambem) nunca
      entram no escopo. */
-  const reservadas = new Set(Object.values(EDITAIS).flatMap(e => (e.cadernoDiagnostico && e.cadernoDiagnostico.reservaTambem) || []));
+  const reservadas = new Set(Object.values(EDITAIS).flatMap(e => [...((e.cadernoDiagnostico && e.cadernoDiagnostico.reservaTambem) || []), ...(e.reservaOutrasProvas || [])]));
   return QUESTOES.filter(q => questaoLiberada(q) && !q.caderno && !reservadas.has(q.id) && (!discs || discs.has(q.disciplina)) && origemOk(q)).length;
 })()`);
 

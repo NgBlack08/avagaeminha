@@ -1700,29 +1700,6 @@ const QUESTOES_PCAL_LOTE122 = [
 
   {
     ...BASE122,
-    id: "RL-577", assunto: "Determinantes",
-    subassunto: "Determinante com parâmetro (gabarito do material)",
-    origem: "CEBRASPE 2018 (prova não identificada no caderno) — caderno do curso (Raciocínio Lógico), gabarito do material; gabarito do material mantido; ver observação na resolução",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "Julgue o item, relativo a matrizes. Se a é um número real e se o determinante da matriz P = [[a, 1], [0, a − 1]] + 2·[[0, −1], [−1, 1]] for igual a zero, então a = −2 ou a = 1.",
-    gabarito: "E",
-    pegadinha: "troca-numerica",
-    palavraChave: "a = - 2 ou a = 1",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: determinante com parâmetro (gabarito do material).",
-      palavraCritica: "a = - 2 ou a = 1",
-    },
-    comentario: {
-      resolucao: "ERRADO, segundo o gabarito do material. Observação: com a matriz tal como impressa, P = [[a, 1], [0, a − 1]] + 2[[0, −1], [−1, 1]] = [[a, −1], [−2, a + 1]] e det P = a² + a − 2 = (a + 2)(a − 1), cujas raízes são −2 e 1 — o que tornaria o item correto. Na resolução do professor, o elemento (2,1) aparece como −1 (e não −2), o que dá a² + a − 1 = 0, sem as raízes −2 e 1. Mantido o gabarito do caderno; é provável diferença de transcrição em relação à prova original.",
-      fundamento: "Determinante 2×2; equação do 2.º grau.",
-      macete: "Monte P antes de calcular.",
-      erroComum: "Esquecer de multiplicar toda a matriz por 2.",
-      comoBancaPensa: "Item de cálculo.",
-    },
-  },
-
-  {
-    ...BASE122,
     id: "RL-578", assunto: "Determinantes",
     subassunto: "Matriz inversível",
     origem: "CEBRASPE 2017 (prova não identificada no caderno) — caderno do curso (Raciocínio Lógico), gabarito do material",

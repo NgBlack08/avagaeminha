@@ -235,9 +235,9 @@ const QUESTOES_PCAL_LOTE21 = [
       palavraCritica: "própria autoridade administrativa",
     },
     comentario: {
-      resolucao: "ERRADO. As sanções por improbidade administrativa (perda da função pública, suspensão dos direitos políticos, multa civil, proibição de contratar etc.) são aplicadas pelo Poder Judiciário, em ação específica de titularidade do Ministério Público, e não pela autoridade administrativa em PAD.",
+      resolucao: "ERRADO. As sanções por improbidade administrativa (perda da função pública, suspensão dos direitos políticos, multa civil, proibição de contratar etc.) são aplicadas pelo Poder Judiciário, em ação específica proposta pelo Ministério Público ou pela pessoa jurídica interessada (STF, ADIs 7.042 e 7.043), e não pela autoridade administrativa em PAD.",
       fundamento: "Lei 8.429/1992, arts. 12 e 17 (Lei 14.230/2021).",
-      macete: "Improbidade: sanção pelo Judiciário (ação do MP).",
+      macete: "Improbidade: quem aplica a sanção é o Judiciário.",
       erroComum: "Atribuir as sanções ao PAD administrativo.",
       comoBancaPensa: "Troca o sujeito competente para sancionar."
     }

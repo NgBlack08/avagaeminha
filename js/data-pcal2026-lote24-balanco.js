@@ -94,22 +94,22 @@ const QUESTOES_PCAL_LOTE24 = [
     }
   },
   {
-    id: "DA-047", disciplina: "Direito Administrativo", assunto: "Improbidade administrativa", subassunto: "Legitimidade ativa (exigência real)",
+    id: "DA-047", disciplina: "Direito Administrativo", assunto: "Improbidade administrativa", subassunto: "Legitimidade ativa (entendimento do STF)",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
-    origem: "Inédita — estilo CEBRASPE (Lei 8.429/1992, art. 17) — item de controle",
+    origem: "Inédita — estilo CEBRASPE (Lei 8.429/1992, art. 17; STF, ADIs 7.042 e 7.043)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 50, probReaparecer: 0.75,
-    enunciado: "A propositura da ação por ato de improbidade administrativa exige legitimidade ativa exclusiva do Ministério Público ou da pessoa jurídica interessada, conforme a Lei 8.429/1992.",
-    gabarito: "C", pegadinha: "exigencia-inexistente", palavraChave: "legitimidade ativa exclusiva",
+    enunciado: "Segundo o entendimento do STF, a ação por ato de improbidade administrativa pode ser proposta tanto pelo Ministério Público quanto pela pessoa jurídica interessada.",
+    gabarito: "C", pegadinha: "literalidade", palavraChave: "tanto pelo Ministério Público quanto pela pessoa jurídica interessada",
     cognitivo: {
-      motivo: "Item de CONTROLE: exigência real (Lei 14.230/2021 restringiu a legitimidade ativa).",
-      palavraCritica: "legitimidade ativa exclusiva",
+      motivo: "Separar o texto da lei, que cita só o Ministério Público, do entendimento do STF.",
+      palavraCritica: "pela pessoa jurídica interessada",
     },
     comentario: {
-      resolucao: "CERTO. Com a reforma da Lei 14.230/2021, o art. 17 da Lei 8.429/1992 restringiu a legitimidade ativa para propor a ação de improbidade ao Ministério Público e à pessoa jurídica interessada, afastando a legitimidade concorrente que antes se admitia a terceiros.",
-      fundamento: "Lei 8.429/1992, art. 17 (redação da Lei 14.230/2021).",
-      macete: "Legitimidade da ação de improbidade: só MP ou ente lesado (pós-2021).",
-      erroComum: "Achar que a legitimidade permanece ampla a qualquer interessado.",
-      comoBancaPensa: "Cobra uma restrição real e recente para testar atualização, não desconfiança automática."
+      resolucao: "CERTO. O art. 17 da Lei 8.429/1992, na redação da Lei 14.230/2021, cita apenas o Ministério Público. O STF, porém, nas ADIs 7.042 e 7.043, restabeleceu a legitimidade concorrente das pessoas jurídicas interessadas, isto é, dos entes que sofreram o prejuízo. Atenção ao comando: se o item pedir a literalidade do art. 17, a resposta muda.",
+      fundamento: "Lei 8.429/1992, art. 17 (Lei 14.230/2021); STF, ADIs 7.042 e 7.043.",
+      macete: "Texto da lei: só o MP. STF: MP e ente lesado.",
+      erroComum: "Ficar só com o texto do art. 17 e negar a legitimidade do ente lesado.",
+      comoBancaPensa: "Explora a diferença entre o texto da lei e a decisão do STF."
     }
   },
   {
@@ -151,22 +151,22 @@ const QUESTOES_PCAL_LOTE24 = [
     }
   },
   {
-    id: "DA-048", disciplina: "Direito Administrativo", assunto: "Lei de Licitações (14.133/2021)", subassunto: "Dispensa emergencial (exigência real)",
+    id: "DA-048", disciplina: "Direito Administrativo", assunto: "Lei de Licitações (14.133/2021)", subassunto: "Dispensa emergencial (falha de planejamento)",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
-    origem: "Inédita — estilo CEBRASPE (Lei 14.133/2021) — item de controle",
+    origem: "Inédita — estilo CEBRASPE (Lei 14.133/2021, art. 75)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 55, probReaparecer: 0.75,
     enunciado: "A dispensa de licitação por emergência exige que a situação urgente não tenha sido gerada por falta de planejamento, desídia ou má gestão do próprio agente público.",
-    gabarito: "C", pegadinha: "exigencia-inexistente", palavraChave: "não tenha sido gerada por falta de planejamento",
+    gabarito: "E", pegadinha: "exigencia-inexistente", palavraChave: "não tenha sido gerada por falta de planejamento",
     cognitivo: {
-      motivo: "Item de CONTROLE: exigência real e consolidada sobre a dispensa emergencial.",
+      motivo: "Cobrar o art. 75, § 6º: a falha do agente gera responsabilização, mas não impede a contratação.",
       palavraCritica: "não tenha sido gerada por falta de planejamento, desídia ou má gestão",
     },
     comentario: {
-      resolucao: "CERTO. É entendimento consolidado (doutrina e TCU) que a dispensa de licitação por emergência não pode ser invocada quando a situação de urgência decorre de falta de planejamento, desídia administrativa ou má gestão do próprio agente público — trata-se de requisito real, e não de exigência inventada.",
-      fundamento: "Lei 14.133/2021; jurisprudência do TCU sobre contratação emergencial.",
-      macete: "Emergência autoprovocada por omissão não justifica dispensa.",
-      erroComum: "Admitir a dispensa mesmo quando a urgência foi causada pela própria inércia administrativa.",
-      comoBancaPensa: "Cobra requisito real e consolidado, testando conhecimento em vez de desconfiança automática."
+      resolucao: "ERRADO. A Lei 14.133/2021 não traz essa exigência. O art. 75, § 6º, considera emergencial a contratação que mantém a continuidade do serviço público e manda adotar as providências para concluir a licitação, \"sem prejuízo de apuração de responsabilidade dos agentes públicos que deram causa à situação emergencial\". A própria lei admite, portanto, que um agente tenha causado a emergência: contrata-se para não interromper o serviço e apura-se a responsabilidade de quem falhou.",
+      fundamento: "Lei 14.133/2021, art. 75, VIII e § 6º.",
+      macete: "Emergência causada por falha: contrata e apura.",
+      erroComum: "Achar que a falta de planejamento proíbe a dispensa.",
+      comoBancaPensa: "Cria um requisito que a lei não prevê e o apresenta como regra moralizadora."
     }
   },
 

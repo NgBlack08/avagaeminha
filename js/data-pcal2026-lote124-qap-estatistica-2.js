@@ -1285,29 +1285,6 @@ const QUESTOES_PCAL_LOTE124 = [
 
   {
     ...BASE124,
-    id: "ES-299", assunto: "Assimetria",
-    subassunto: "Média = mediana (gabarito do material)",
-    origem: "CEBRASPE 2022 (prova não identificada no caderno) — caderno do curso (Estatística), gabarito do material; gabarito do material; igualdade média–mediana não garante simetria",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "Com respeito ao conjunto de dados {0, 0, 1, 1, 1, 3}, julgue o item que se segue. Como a média amostral é igual à mediana amostral, a distribuição em tela pode ser considerada como simétrica em torno da média.",
-    gabarito: "C",
-    pegadinha: "troca-conceito",
-    palavraChave: "pode ser considerada como simétrica",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: média = mediana (gabarito do material).",
-      palavraCritica: "pode ser considerada como simétrica",
-    },
-    comentario: {
-      resolucao: "CERTO, segundo o gabarito. Média e mediana valem 1, e a banca aceitou tratar a distribuição como simétrica em torno da média. Observação: igualdade entre média e mediana não garante simetria; aqui os desvios (−1, −1, 0, 0, 0, 2) não são espelhados e o 3.º momento é positivo, como reconhece o item seguinte do mesmo caderno.",
-      fundamento: "Simetria x medidas centrais.",
-      macete: "Média = mediana é indício, não prova.",
-      erroComum: "Tomar como prova.",
-      comoBancaPensa: "Gabarito discutível.",
-    },
-  },
-
-  {
-    ...BASE124,
     id: "ES-300", assunto: "Assimetria",
     subassunto: "Terceiro momento centrado",
     origem: "CEBRASPE 2022 (prova não identificada no caderno) — caderno do curso (Estatística), gabarito do material",

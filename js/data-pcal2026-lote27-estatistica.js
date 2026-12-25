@@ -58,17 +58,17 @@ const QUESTOES_PCAL_LOTE27 = [
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (probabilidade)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 50, probReaparecer: 0.76,
-    enunciado: "Se X é uma variável aleatória discreta que representa o número mensal de inquéritos policiais concluídos, então a probabilidade de X assumir um valor entre o mínimo e o máximo observados é sempre igual a 1, pois esse intervalo abrange a totalidade dos resultados possíveis da distribuição amostral considerada.",
-    gabarito: "C", pegadinha: "literalidade", palavraChave: "sempre igual a 1",
+    enunciado: "Se X é uma variável aleatória discreta que assume um número finito de valores, então a probabilidade de X assumir um valor entre o menor e o maior de seus valores possíveis, incluídos esses extremos, é igual a 1.",
+    gabarito: "C", pegadinha: "literalidade", palavraChave: "igual a 1",
     cognitivo: {
       motivo: "Cobrar o axioma de que a soma das probabilidades no espaço amostral é 1.",
-      palavraCritica: "sempre igual a 1",
+      palavraCritica: "valores possíveis, incluídos esses extremos",
     },
     comentario: {
-      resolucao: "CERTO. Por definição, se o intervalo entre o valor mínimo e o valor máximo observados contém todo o suporte da variável aleatória X (ou seja, todos os valores possíveis), a probabilidade de X pertencer a esse intervalo é igual a 1, já que a soma das probabilidades de todos os valores possíveis de uma variável aleatória é sempre 1 (axioma da probabilidade total).",
+      resolucao: "CERTO. O intervalo entre o menor e o maior valor possíveis, com os extremos, contém todos os valores que X pode assumir. Como a soma das probabilidades de todos os valores é 1, o evento é certo. Cuidado com a diferença: o mínimo e o máximo observados em uma amostra não garantem isso, porque uma nova observação pode ficar fora deles.",
       fundamento: "Teoria da probabilidade — axiomas de Kolmogorov (soma das probabilidades = 1).",
       macete: "Todo o suporte da variável = evento certo = probabilidade 1.",
-      erroComum: "Supor que há probabilidade fora do intervalo observado.",
+      erroComum: "Confundir valores possíveis da variável com valores observados em uma amostra.",
       comoBancaPensa: "Testa a compreensão do conceito de espaço amostral completo."
     }
   },

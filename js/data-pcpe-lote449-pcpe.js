@@ -35,7 +35,7 @@ const QUESTOES_PCPE_LOTE449 = [
     },
     "comentario": {
       "resolucao": "C. O prazo é o mesmo para os três, e a sentença condenatória interrompe a prescrição.\n\nAlternativa por alternativa:\nA) Errada: O processo administrativo suspende, não interrompe, o prazo.\nB) Errada: O ajuizamento interrompe o prazo, e não o suspende.\nC) Certa: Prazo único e interrupção pela publicação da sentença condenatória.\nD) Errada: Mandato eletivo não tem prazo próprio na lei reformada.\nE) Errada: Os três seguem o mesmo regime.",
-      "fundamento": "Lei 8.429/1992, art. 23\n\nCom a Lei 14.230/2021, o art. 23 unificou o prazo em oito anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência, sem distinguir mandato, cargo em comissão ou função de confiança. A instauração de inquérito civil ou processo administrativo suspende o prazo por até 180 dias. Interrompem-no o ajuizamento da ação e a publicação de sentença condenatória, entre outros marcos, com a contagem retomada pela metade.",
+      "fundamento": "Lei 8.429/1992, art. 23\n\nCom a Lei 14.230/2021, o art. 23 unificou o prazo em oito anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência, sem distinguir mandato, cargo em comissão ou função de confiança. A instauração de inquérito civil ou processo administrativo suspende o prazo por até 180 dias. Interrompem-no o ajuizamento da ação e a publicação de sentença condenatória, entre outros marcos. O § 5º mandava retomar a contagem pela metade. Em 2026, ao julgar as ADIs 7.156 e 7.236, o STF derrubou essa redução: o prazo recomeça por inteiro, com oito anos.",
       "macete": "Um só prazo de oito anos para todos.",
       "erroComum": "Manter a distinção antiga por tipo de vínculo.",
       "comoBancaPensa": "Suspensão e interrupção em um item."
@@ -195,45 +195,6 @@ const QUESTOES_PCPE_LOTE449 = [
       "macete": "Afastamento cautelar é permitido.",
       "erroComum": "Confundir afastamento com perda da função.",
       "comoBancaPensa": "Quatro itens sobre regras atuais."
-    }
-  },
-  {
-    "id": "PCPE-65173",
-    "disciplina": "Direito Administrativo",
-    "assunto": "Improbidade administrativa",
-    "subassunto": "Limite da indisponibilidade",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão"
-    ],
-    "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "Em junho de 2024, o Ministério Público de determinado estado da Federação ajuizou ação de improbidade administrativa contra três servidores públicos municipais que haviam praticado conduta dolosa prevista na Lei de Improbidade Administrativa (Lei n.º 8.429/1992) e, com isso, causado lesão ao erário, conforme apurado administrativamente. Na petição inicial, o autor, embora tenha reconhecido não ter havido o enriquecimento ilícito dos réus, tendo ocorrido apenas imputação de lesão ao erário, requereu a indisponibilidade dos bens relativos a cada um deles, a fim de garantir a integral recomposição do dano causado ao erário.\n\nConsiderando essa situação hipotética, assinale a opção correta à luz da Lei de Improbidade Administrativa.",
-    "alternativas": [
-      "É vedado ao magistrado, em qualquer circunstância, deferir a medida de indisponibilidade dos bens dos réus antes da oitiva prévia de, pelo menos, um deles.",
-      "O pedido de indisponibilidade dos bens dos réus deve ser indeferido, porque a tutela provisória de indisponibilidade dos bens dos réus somente seria admitida se tivesse havido o manifesto enriquecimento ilícito deles.",
-      "Como o pedido de indisponibilidade de bens somente pode ser deferido quando requerido em caráter antecedente, o juiz deve determinar a emenda da petição inicial.",
-      "A concessão da indisponibilidade dos bens dos réus independe da demonstração de perigo de dano irreparável no caso concreto.",
-      "Caso o pedido de indisponibilidade dos bens dos réus seja deferido, o somatório dos valores declarados indisponíveis não poderá ultrapassar o montante total do prejuízo causado ao erário."
-    ],
-    "gabarito": "E",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "indisponibilidade dos bens relativos a cada um deles",
-    "cognitivo": {
-      "motivo": "Caso concreto com o art. 16.",
-      "palavraCritica": "indisponibilidade dos bens relativos a cada um deles"
-    },
-    "comentario": {
-      "resolucao": "E. A indisponibilidade, somada entre os réus, não passa do valor do dano.\n\nAlternativa por alternativa:\nA) Errada: A lei admite liminar sem oitiva quando o contraditório frustraria a medida.\nB) Errada: O dano ao erário também permite a indisponibilidade.\nC) Errada: Pode ser pedida de forma antecedente ou incidental.\nD) Errada: Exige-se demonstração de perigo.\nE) Certa: O total bloqueado respeita o montante do prejuízo.",
-      "fundamento": "Lei 8.429/1992, art. 16\n\nCom a Lei 14.230/2021, o art. 16 exige, para a indisponibilidade, demonstração de perigo de dano irreparável ou de risco ao resultado útil e probabilidade dos atos descritos, admitindo a decisão sem oitiva quando esta puder frustrar a medida. O § 5º determina que, havendo mais de um réu, a somatória dos valores não pode superar o montante indicado como dano ao erário ou como enriquecimento ilícito. A medida recai sobre bens que garantam a reparação, sem alcançar a multa civil.",
-      "macete": "A soma não ultrapassa o dano.",
-      "erroComum": "Bloquear o valor integral de cada réu.",
-      "comoBancaPensa": "Caso concreto com o art. 16."
     }
   },
   {

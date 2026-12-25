@@ -551,16 +551,16 @@ const QUESTOES_PCAL_LOTE4 = [
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026, origem: "Inédita — estilo CEBRASPE (edital PC-AL 2026)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 45, probReaparecer: 0.78,
     enunciado: "O ciclo de polícia administrativa compreende as fases de ordem, consentimento, fiscalização e sanção; segundo o STF, a fase de sanção pode ser delegada a pessoas jurídicas de direito privado integrantes da Administração indireta.",
-    gabarito: "E", pegadinha: "troca-conceito", palavraChave: "sanção pode ser delegada",
+    gabarito: "C", pegadinha: "troca-conceito", palavraChave: "sanção pode ser delegada",
     cognitivo: {
       motivo: "Cobrar o ciclo de polícia e os limites de delegação (STF, RE 633.782).",
-      palavraCritica: "sanção (indelegável)",
+      palavraCritica: "fase de sanção pode ser delegada",
     },
     comentario: {
-      resolucao: "ERRADO. STF (RE 633.782, Tema 532): é constitucional a delegação, a estatais de capital majoritariamente público que prestem serviço exclusivo do Estado, apenas das fases de CONSENTIMENTO e FISCALIZAÇÃO. As fases de ORDEM (legislar) e SANÇÃO permanecem indelegáveis. A assertiva inverteu.",
+      resolucao: "CERTO. No RE 633.782 (Tema 532), o STF admitiu a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado da Administração indireta com capital social majoritariamente público, que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial. A delegação alcança consentimento, fiscalização e sanção: o caso tratava de multas de trânsito aplicadas por sociedade de economia mista. Só a ordem de polícia, que é a fase de legislar, continua indelegável.",
       fundamento: "STF, RE 633.782 (Tema 532); ciclo de polícia (doutrina).",
-      macete: "Ciclo OCFS: só Consentimento e Fiscalização (o meio) podem ser delegados.",
-      erroComum: "Admitir a delegação da sanção ou da ordem.",
+      macete: "Ciclo de polícia: Ordem, Consentimento, Fiscalização, Sanção. Indelegável: só a ordem.",
+      erroComum: "Achar que a sanção não pode ser delegada, posição que o STF superou no Tema 532.",
       comoBancaPensa: "Cruza ciclo de polícia + tese do STF, manipulando qual fase é delegável."
     }
   },

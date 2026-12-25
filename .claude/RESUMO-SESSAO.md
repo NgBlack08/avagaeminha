@@ -8,6 +8,13 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**25/12/2026 — v7.332: correções da auditoria, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, a partir da v7.331).** Correções da auditoria (`../analises/auditoria-2026-12-25/RELATORIO.md`):
+- Retiradas (12): RL-237, 247, 279, 577; ES-160, 236, 299, 354, 391; PT-1281; PCPE-62947 (anulada); PCPE-65173 (duas respostas após o STF; rever quando o acórdão sair).
+- Gabarito trocado: DP-125 E→C, DA-009 E→C, DA-048 C→E. Reescritas sem trocar gabarito: ES-026, DA-047, PCPE-10472 (anulada, com aviso). Comentários de improbidade: DA-044, PCPE-60060, 53248, 2512, 53253, 54735, 57569, 54736, 54733.
+- Reserva: PCPE-3574 em `reservaTambem`; 38 da prova do Escrivão 2023 em `EDITAIS.PCPE.reservaOutrasProvas`.
+- Supabase: `public.gabaritos` com as 3 trocas e sem as 12 retiradas (atualizar logo após o push).
+- Os specs em `../material/RadarDSO-PCPE/comentarios-piloto/lotes` NÃO foram corrigidos: regerar os lotes 315, 448, 449, 459, 460 e 471 desfaz estas correções.
+
 **23/12/2026 — v7.330: lotes PC-PE 296 a 482 (commit e push pedidos pelo usuário).** Lotes 462–468 e 481 sem arquivo de dados. Feito por worktree a partir de origin/main (v7.329); a pasta local segue atrás do origin. Sem auditoria do professor-banca nos lotes 296–482; bloqueadas e itens a conferir nas notas LOTES-passagem.md e em lotes/parecer-N.json. Gabaritos dos 1.985 itens novos gravados no Supabase em 23/12 (conferidos por md5). Os 53 PCPE23A- (prova oficial 2023) também incluídos a pedido do usuário; tabela = 13.388, igual ao site.
 
 **21/12/2026 — v7.328 (`bc4f568`): trechos literais da lei nos comentários da PC-PE (398 alterados, lotes 212 a 295).** Leis oficiais e ferramentas em `material/leis-oficiais`. Gabaritos PCPE-/PMBA- gravados no Supabase. Pendente: 33 questões de Direito/Legislação sem trecho literal, julgados não conferidos na fonte, lote 296 sem auditoria (só na pasta local), PCPE-45561 bloqueada, modo offline a testar no Chrome.

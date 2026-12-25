@@ -296,29 +296,6 @@ const QUESTOES_PCAL_LOTE123 = [
 
   {
     ...BASE123,
-    id: "ES-160", assunto: "Gráficos e tabelas",
-    subassunto: "Tendência nas escolas especiais (gabarito do material)",
-    origem: "CEBRASPE 2015 (prova não identificada no caderno) — caderno do curso (Estatística), gabarito do material; gabarito do material mantido; ver observação na resolução",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "Um gráfico mostra o número de estudantes surdos matriculados em escolas regulares e especiais, entre 2007 e 2012, no Brasil. Nas escolas regulares, o número parte de cerca de 16.407 (2007), fica praticamente estável de 2008 a 2009 e sobe até 27.540 (2012). Nas escolas especiais, parte de cerca de 16.120 (2007) e cai ano a ano até 8.910 (2012). Com base nesse gráfico, julgue o item que se segue. De 2007 a 2012 ocorreu decréscimo de estudantes surdos nas escolas especiais.",
-    gabarito: "E",
-    pegadinha: "troca-conceito",
-    palavraChave: "decréscimo",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: tendência nas escolas especiais (gabarito do material).",
-      palavraCritica: "decréscimo",
-    },
-    comentario: {
-      resolucao: "ERRADO, segundo o gabarito do material. Observação: pelo gráfico, as matrículas nas escolas especiais caem de cerca de 16 mil para 8.910, o que configuraria decréscimo. A anotação do professor troca 'decréscimo' por 'acréscimo' e soma as duas redes (de 32.527 para 36.450 estudantes). O gabarito do caderno foi mantido; pela leitura literal do gráfico, o item estaria correto.",
-      fundamento: "Leitura de gráfico de linhas.",
-      macete: "Leia a série pedida no item.",
-      erroComum: "Misturar as duas séries.",
-      comoBancaPensa: "Explora a leitura do total x da série.",
-    },
-  },
-
-  {
-    ...BASE123,
     id: "ES-161", assunto: "Gráficos e tabelas",
     subassunto: "Estabilidade só em uma série",
     origem: "CEBRASPE 2015 (prova não identificada no caderno) — caderno do curso (Estatística), gabarito do material",
@@ -2039,29 +2016,6 @@ const QUESTOES_PCAL_LOTE123 = [
       macete: "Bloco grande de valores iguais absorve os quartis.",
       erroComum: "Achar que Q1 < Q3 sempre.",
       comoBancaPensa: "Dados concentrados.",
-    },
-  },
-
-  {
-    ...BASE123,
-    id: "ES-236", assunto: "Medidas de tendência central",
-    subassunto: "Média, mediana e moda (gabarito do material)",
-    origem: "CEBRASPE 2024 (prova não identificada no caderno) — caderno do curso (Estatística), gabarito do material; gabarito do material mantido; ver observação na resolução",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "Um gráfico de pontos mostra a distribuição de frequências de uma variável X em uma amostra aleatória simples de tamanho 16: X = 0 — 2 observações; X = 1 — 1; X = 2 — 11; X = 3 — 1; X = 6 — 1. Julgue o item. A média, a mediana e a moda do conjunto de dados em questão são iguais a 2.",
-    gabarito: "E",
-    pegadinha: "troca-numerica",
-    palavraChave: "iguais a 2",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: média, mediana e moda (gabarito do material).",
-      palavraCritica: "iguais a 2",
-    },
-    comentario: {
-      resolucao: "ERRADO, segundo o gabarito do material. Observação: com 2 zeros, um 1, onze 2, um 3 e um 6, a soma é 0 + 1 + 22 + 3 + 6 = 32 e a média é 32/16 = 2; mediana e moda também valem 2, o que tornaria o item correto. A anotação do professor soma 30 (média 1,875), o que parece erro de conta. O gabarito do caderno foi mantido.",
-      fundamento: "Média, mediana e moda.",
-      macete: "Some valor × frequência com cuidado.",
-      erroComum: "Errar a soma.",
-      comoBancaPensa: "Item de cálculo.",
     },
   },
 

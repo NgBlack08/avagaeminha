@@ -371,12 +371,12 @@ const QUESTOES_PCPE_LOTE471 = [
       "Escrivão"
     ],
     "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
+    "origem": "CEBRASPE, PC-PE 2023, Agente, questão 54 (anulada por erro de redação); enunciado corrigido; comentário QuestLab",
     "tipo": "ME",
     "dificuldade": 2,
     "tempoIdealSeg": 90,
     "probReaparecer": 0.65,
-    "enunciado": "A tabela precedente apresenta uma amostra de X ocorrências de furtos em comércios locais registradas em nove dias e selecionadas aleatoriamente. Se Me denota a média amostral e Md representa a mediana amostral de X , sabe-se que a diferença D = Me − Md se relaciona com uma medida de assimetria. Para esse conjunto de dados, o valor D é igual a",
+    "enunciado": "A tabela precedente apresenta uma amostra da variável X, número de ocorrências de furtos em comércios locais, registrada em nove dias selecionados aleatoriamente. Se Me denota a média amostral e Md representa a mediana amostral de X, sabe-se que a diferença D = Me − Md se relaciona com uma medida de assimetria. Para esse conjunto de dados, o valor D é igual a",
     "alternativas": [
       "-2",
       "-1",
@@ -393,7 +393,7 @@ const QUESTOES_PCPE_LOTE471 = [
     },
     "comentario": {
       "resolucao": "D. A média é 36/9 = 4 e a mediana é 3, portanto D = 4 – 3 = 1.\n\nAlternativa por alternativa:\nA) Errada: –2 exigiria mediana dois pontos acima da média.\nB) Errada: –1 inverte a subtração pedida.\nC) Errada: 0 ocorreria se média e mediana coincidissem.\nD) Certa: 4 menos 3 é igual a +1. É a resposta.\nE) Errada: +2 não decorre dos valores da amostra.",
-      "fundamento": "Estatística descritiva — média e mediana\n\nA média amostral é a soma dividida pelo número de observações: 5 + 7 + 3 + 0 + 2 + 1 + 7 + 8 + 3 = 36, e 36/9 = 4. Para a mediana, ordena-se a amostra: 0, 1, 2, 3, 3, 5, 7, 7, 8. Com nove dados, o termo central é o quinto, igual a 3. O enunciado chama a média de Me e a mediana de Md, ao contrário do hábito de muitos livros, que usam Me para mediana; a ordem D = Me – Md é, portanto, média menos mediana, e vale +1. Diferença positiva sugere cauda mais longa à direita, isto é, assimetria positiva.",
+      "fundamento": "Estatística descritiva — média e mediana\n\nA média amostral é a soma dividida pelo número de observações: 5 + 7 + 3 + 0 + 2 + 1 + 7 + 8 + 3 = 36, e 36/9 = 4. Para a mediana, ordena-se a amostra: 0, 1, 2, 3, 3, 5, 7, 7, 8. Com nove dados, o termo central é o quinto, igual a 3. O enunciado chama a média de Me e a mediana de Md, ao contrário do hábito de muitos livros, que usam Me para mediana; a ordem D = Me – Md é, portanto, média menos mediana, e vale +1. A banca anulou a questão original pela redação do enunciado, corrigida aqui; a conta não muda. Diferença positiva sugere cauda mais longa à direita, isto é, assimetria positiva.",
       "macete": "Leia o nome de cada sigla antes de subtrair.",
       "erroComum": "Supor que Me é a mediana e obter –1.",
       "comoBancaPensa": "A troca de siglas é a armadilha do item."

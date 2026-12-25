@@ -1167,7 +1167,10 @@ let reservaCadernoMemo = null;
 function idsReservadosPorCaderno() {
   if (!reservaCadernoMemo) {
     reservaCadernoMemo = new Set(Object.values(EDITAIS)
-      .flatMap(e => (e.cadernoDiagnostico && e.cadernoDiagnostico.reservaTambem) || []));
+      .flatMap(e => [
+        ...((e.cadernoDiagnostico && e.cadernoDiagnostico.reservaTambem) || []),
+        ...(e.reservaOutrasProvas || []),
+      ]));
   }
   return reservaCadernoMemo;
 }

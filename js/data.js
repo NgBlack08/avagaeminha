@@ -2135,12 +2135,25 @@ const EDITAIS = {
          + origem PC-PE 2024). TI-243 é da questão 35, anulada: fica no banco. */
       reservaTambem: ["DA-083", "DA-084", "DA-085", "DC-122", "ES-138", "CT-084", "CT-085",
         "PT-475", "PT-791", "PT-918", "PT-919", "PT-1056", "PT-1148", "PT-1155", "PT-1156",
-        "PT-1157", "PT-1158", "PT-1159", "PT-1160", "PT-1161", "PT-1167"],
+        "PT-1157", "PT-1158", "PT-1159", "PT-1160", "PT-1161", "PT-1167",
+        "PCPE-3574"], /* questão 23; auditoria de 25/12/2026 */
       referencia: {
         corteRedacao: 42, mediana: 44, p90: 47, medianaP1: 17, medianaP2: 28,
         fonte: "PC-PE 2023, Agente, ampla concorrência com discursiva corrigida (Edital nº 5, de 1º/4/2024; material/PC-PE-2023-prova/MEDICAO.md)",
       },
     },
+    /* Questões da prova do Escrivão 2023 que entraram no banco por outros
+       lotes (25 A–E e 13 conversões). Ficam fora do Banco, da revisão e
+       dos simulados até o caderno do Escrivão, previsto para fevereiro de
+       2027 (auditoria de 25/12/2026). Lista separada de reservaTambem,
+       que alimenta o aviso "já vistas" do caderno do Agente. */
+    reservaOutrasProvas: ["PCPE-44760", "PCPE-31423", "PCPE-5079", "PCPE-30958", "PCPE-31607", "PCPE-1959",
+      "PCPE-30788", "PCPE-5468", "PCPE-30565", "PCPE-3571", "PCPE-3570", "PCPE-3568",
+      "PCPE-3567", "PCPE-3566", "PCPE-3565", "PCPE-67059", "PCPE-2824", "PCPE-10289",
+      "PCPE-2822", "PCPE-10300", "PCPE-10301", "PCPE-10280", "PCPE-37134", "PCPE-37375",
+      "PCPE-30655", "DP-227", "PT-743", "PT-758", "PT-899", "PT-907",
+      "PT-908", "PT-909", "PT-1166", "PT-1169", "PT-1170", "PT-1182",
+      "PT-1183", "PT-1184"],
     /* Assuntos do banco (vindos da PC-AL) que o conteúdo da PC-PE não cobra.
        Saem da questão do dia (js/alertas-engine.js); continuam no Banco.
        Lista do professor-banca, 05/12/2026, conferida contra o edital PE

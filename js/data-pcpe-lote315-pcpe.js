@@ -290,47 +290,6 @@ const QUESTOES_PCPE_LOTE315 = [
     "textoApoio": "Texto CB2A7\n\n     A 30.ª Conferência do Clima da ONU (COP 30), realizada em Belém – PA, em novembro de 2025, teve como eixo central a implementação dos objetivos do Acordo de Paris. Sob a presidência brasileira, 195 países aprovaram por consenso o “Pacote de Belém” — 29 decisões que renovaram compromissos em temas como transição justa, financiamento da adaptação, gênero e tecnologia.\n\n     O presidente da COP 30, André Corrêa do Lago, ressaltou, em seu discurso de encerramento, que o momento em Belém “não deve ser lembrado como o fim de uma conferência, mas como o início de uma década de mudança”. Em meio a um clima político tenso — com intensos debates sobre o futuro dos combustíveis fósseis e pressões de nações produtoras — ficou evidente que o foco brasileiro foi integrar agendas ambientais, sociais e econômicas. Desde o início, representantes brasileiros destacaram que “a proteção de florestas, oceanos e territórios indígenas não é apenas conservação — é estratégia climática global”, que une justiça social, inclusão de comunidades tradicionais e combate às mudanças climáticas em uma mesma agenda.\n\n     Essa ênfase se refletiu em anúncios concretos: no Dia dos Povos Indígenas, o governo do Brasil demarcou dez novas terras indígenas, ampliando áreas protegidas e fortalecendo a mitigação de emissões.\n\n     Por outro lado, o impasse negociador levou o presidente da COP a assumir compromissos paralelos, como a promessa de elaborar, nos próximos 12 meses, “dois mapas do caminho”: um para frear e reverter o desmatamento e outro para afastar gradativamente os combustíveis fósseis. Esses temas, embora apoiados por muitos países, não foram incorporados ao texto final por falta de unanimidade. Em suma, a COP 30 selou avanços significativos em implementação — da cooperação internacional à justiça climática — ao mesmo tempo em que assumiu a tarefa de manter a pressão política sobre os pontos pendentes.\n\nInternet: <www.gdd.eco>. (com adaptações)."
   },
   {
-    "id": "PCPE-62947",
-    "disciplina": "Língua Portuguesa",
-    "assunto": "Sintaxe da oração",
-    "subassunto": "Advérbio que modifica adjetivo",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente",
-      "Escrivão",
-      "Especialista em Saúde — Fisioterapia"
-    ],
-    "ano": 2024,
-    "origem": "CEBRASPE 2024, prova não identificada; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "No texto 1A1-I, o vocábulo “exclusivamente” (primeiro período do segundo parágrafo) exerce, no período em que se insere, a mesma função sintática que o termo",
-    "alternativas": [
-      "“primeira”, no primeiro período do primeiro parágrafo.",
-      "“letal”, no segundo período do primeiro parágrafo.",
-      "“mais”, no terceiro período do primeiro parágrafo.",
-      "“maior”, no terceiro período do primeiro parágrafo.",
-      "“forte”, no quarto período do primeiro parágrafo."
-    ],
-    "gabarito": "C",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "exerce, no período em que se insere, a mesma função sintática",
-    "cognitivo": {
-      "motivo": "A banca alinha várias palavras pré-nominais, das quais só uma é advérbio.",
-      "palavraCritica": "exerce, no período em que se insere, a mesma função sintática"
-    },
-    "comentario": {
-      "resolucao": "C. Em “não é uma tendência exclusivamente brasileira”, o advérbio “exclusivamente” modifica o adjetivo “brasileira” e funciona como adjunto adverbial. Em “mais panorâmica leitura”, o advérbio “mais” intensifica o adjetivo “panorâmica”, exercendo a mesma função.\n\nAlternativa por alternativa:\nA) Errada: “Primeira” é numeral que determina “leitura”, sendo adjunto adnominal.\nB) Errada: “Letal” qualifica o substantivo “violência”, adjunto adnominal.\nC) Certa: Intensifica um adjetivo, assim como “exclusivamente” o delimita.\nD) Errada: “Maior” qualifica o substantivo “atenção”, portanto é adjetivo adnominal.\nE) Errada: “Forte” qualifica “reconfiguração”, também adjunto adnominal.",
-      "fundamento": "Classe e função das palavras\n\nAdvérbios modificam verbos, adjetivos ou outros advérbios e exercem a função de adjunto adverbial. Palavras que modificam substantivos, como adjetivos, numerais e artigos, são adjuntos adnominais. Termos com forma comparativa exigem atenção: mais, antes de adjetivo, é advérbio de intensidade, mas pode ser pronome indefinido antes de substantivo, como em mais leituras. O teste é localizar a palavra que o termo modifica: se for nome substantivo, a função é adnominal.",
-      "macete": "Modificou adjetivo: é adjunto adverbial.",
-      "erroComum": "Escolher outro adjetivo por estar na mesma posição antes do nome.",
-      "comoBancaPensa": "A banca alinha várias palavras pré-nominais, das quais só uma é advérbio."
-    },
-    "textoApoio": "Texto 1A1-I\n\n    De modo geral, os dados sobre crime e segurança pública divulgados na edição de 2022 do Anuário Brasileiro de Segurança Pública são reveladores de um quadro que, em uma primeira leitura, rende boas notícias para governos e sociedade. A violência letal, aquela que envolve, sob diferentes tipos jurídicos possíveis, situações em que uma pessoa mata a outra, manteve a tendência nacional de queda iniciada em 2018, mesmo que os números de 2022 indiquem uma curva de desaceleração. Porém, em uma segunda e mais panorâmica leitura do cenário sobre crime e violência no Brasil, há movimentos preocupantes e tendências que começam a ganhar corpo e merecem maior atenção dos profissionais da segurança pública, dos tomadores de decisão política e dos pesquisadores. Esse é o caso dos crimes patrimoniais, cujos movimentos sinalizam uma forte reconfiguração de como tais crimes são cometidos, sobretudo a partir da pandemia de covid-19, incluindo-se a migração dos roubos para modalidades como furtos, estelionatos e golpes virtuais.\n\n    Vale ressaltar, no entanto, que essa não é uma tendência exclusivamente brasileira. As oportunidades para o cometimento de ilícitos variam de acordo com as modalidades criminais. Roubos e furtos, por exemplo, dependem em grande medida do fluxo de pessoas que circulam pelas cidades, o que foi severamente restringido pelas medidas de isolamento social em todo o mundo. Já crimes que envolvem roubo e invasão de residências tornaram-se mais complexos para os criminosos, já que as famílias passaram mais tempo dentro de suas casas. Um estudo que analisou dados criminais de 27 cidades em 23 países, para compreender o impacto da pandemia e das medidas de isolamento social nas dinâmicas criminais, constatou redução de 37% nos crimes globalmente. Agressões tiveram queda de 35% em decorrência das restrições de circulação e os homicídios tiveram, em média, queda de 14%, com apenas três cidades com crescimento. As violações de domicílio caíram cerca de 28% após a implementação das restrições e os roubos de veículos apresentaram redução de 39%.\n\n    No Brasil, o mesmo contexto foi observado, com queda generalizada dos indicadores de crimes patrimoniais nos anos de 2020 e 2021. A partir de 2022, no entanto, algumas modalidades criminais retomaram tendências pré-pandemia, com crescimento dos roubos e furtos de celulares e de veículos. Outras, entretanto, seguem em queda, como é o caso de roubos a instituições financeiras (-21,9%), de carga (-4,4%), a estabelecimentos comerciais (-15,6%) e a residências (-13,3%).\n\nRenato Sérgio de Lima e Samira Bueno. As novas configurações dos crimes patrimoniais no Brasil. In: Anuário Brasileiro de Segurança Pública / Fórum Brasileiro de Segurança Pública. São Paulo: FBSP, 2023, pp. 90-91 (com adaptações)"
-  },
-  {
     "id": "PCPE-63687",
     "disciplina": "Língua Portuguesa",
     "assunto": "Sintaxe da oração",

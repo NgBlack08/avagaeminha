@@ -90,29 +90,6 @@ const QUESTOES_PCAL_LOTE119 = [
 
   {
     ...BASE119,
-    id: "RL-237", assunto: "Negação de proposições",
-    subassunto: "Negação do consequente (gabarito do material)",
-    origem: "CEBRASPE 2025 (prova não identificada no caderno) — caderno do curso (Raciocínio Lógico), gabarito do material; gabarito do material mantido; ver observação na resolução",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "À luz da lógica sentencial, julgue o item a seguir, acerca da proposição P: “Se o investigador não cumprir o procedimento ou identificar o suspeito errado, o juiz anulará a prova e soltará o acusado.”. A negação do consequente de P pode ser expressa por “O juiz não anulará a prova ou não soltará o acusado.”.",
-    gabarito: "E",
-    pegadinha: "negacao-dupla",
-    palavraChave: "não anulará a prova ou não soltará",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: negação do consequente (gabarito do material).",
-      palavraCritica: "não anulará a prova ou não soltará",
-    },
-    comentario: {
-      resolucao: "ERRADO, segundo o gabarito do material. Observação: o consequente de P é 'o juiz anulará a prova e soltará o acusado' (A ∧ S); por De Morgan, sua negação é ¬A ∨ ¬S — 'o juiz não anulará a prova ou não soltará o acusado', o que coincide com a frase do item. A anotação do professor nega a proposição P inteira (¬(¬C ∨ I) … ∧ (¬A ∨ ¬S)), e não apenas o consequente. O gabarito do caderno foi mantido, mas pela regra de De Morgan o item estaria correto.",
-      fundamento: "De Morgan: ¬(A ∧ S) ≡ ¬A ∨ ¬S.",
-      macete: "Negar a conjunção dá disjunção com as partes negadas.",
-      erroComum: "Confundir negação do consequente com negação da proposição inteira.",
-      comoBancaPensa: "Pede a negação de uma parte, não do todo.",
-    },
-  },
-
-  {
-    ...BASE119,
     id: "RL-238", assunto: "Equivalências lógicas",
     subassunto: "Contrapositiva dentro de uma conjunção",
     origem: "CEBRASPE 2025 (prova não identificada no caderno) — caderno do curso (Raciocínio Lógico), gabarito do material",
@@ -315,29 +292,6 @@ const QUESTOES_PCAL_LOTE119 = [
       macete: "Mantém a primeira, troca por 'e', nega a segunda.",
       erroComum: "Negar também o antecedente.",
       comoBancaPensa: "Testa a regra com antecedente negativo.",
-    },
-  },
-
-  {
-    ...BASE119,
-    id: "RL-247", assunto: "Equivalências lógicas",
-    subassunto: "Exportação (gabarito do material)",
-    origem: "CEBRASPE 2025 (prova não identificada no caderno) — caderno do curso (Raciocínio Lógico), gabarito do material; gabarito do material mantido; ver observação na resolução",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "P: “Quando você pergunta se estou estressado, se eu não estava antes da pergunta, o fico após ela.” Considerando a proposição P e aspectos atinentes à lógica sentencial, julgue o item seguinte. P é logicamente equivalente a “Se você pergunta se estou estressado e eu não estava antes da pergunta, o fico após ela.”.",
-    gabarito: "E",
-    pegadinha: "troca-conceito",
-    palavraChave: "e eu não estava antes da pergunta",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: exportação (gabarito do material).",
-      palavraCritica: "e eu não estava antes da pergunta",
-    },
-    comentario: {
-      resolucao: "ERRADO, segundo o gabarito do material. Observação: com A = 'você pergunta se estou estressado', B = 'eu estava antes' e C = 'fico após', P é A → (¬B → C). Pela lei da exportação, A → (¬B → C) ≡ (A ∧ ¬B) → C, que é a frase do item; em leitura formal estrita as duas seriam equivalentes. O caderno marca ERRADO sem detalhar; o gabarito foi mantido.",
-      fundamento: "Lei da exportação: A → (B → C) ≡ (A ∧ B) → C.",
-      macete: "Dois 'se' em cascata = um 'se' com 'e'.",
-      erroComum: "Desconhecer a exportação.",
-      comoBancaPensa: "Cobra uma equivalência pouco usual.",
     },
   },
 
@@ -1051,29 +1005,6 @@ const QUESTOES_PCAL_LOTE119 = [
       macete: "Negar 'ou' dá 'e' com todas negadas.",
       erroComum: "Esquecer de trocar o conectivo.",
       comoBancaPensa: "Três termos para testar atenção.",
-    },
-  },
-
-  {
-    ...BASE119,
-    id: "RL-279", assunto: "Negação de proposições",
-    subassunto: "Negação de P6 (gabarito do material)",
-    origem: "CEBRASPE 2023 (prova não identificada no caderno) — caderno do curso (Raciocínio Lógico), gabarito do material; gabarito do material mantido; ver observação na resolução",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "P1: Não há uma prova com o nome do aluno nos arquivos do professor. P2: Se não há uma prova com o nome do aluno nos arquivos do professor, então o aluno esqueceu-se de colocar seu nome na prova, não a fez ou, se a fez, o professor perdeu a prova dele. P3: Não há prova sem nome nos arquivos do professor. P4: Se não há prova sem nome nos arquivos do professor, então o aluno não se esqueceu de colocar seu nome na prova. P5: A assinatura do aluno não consta da lista de presença do dia da prova. P6: Se a assinatura do aluno não consta da lista de presença do dia da prova, então o aluno não fez a prova. Tendo como referência as proposições P1 a P6, anteriormente apresentadas, julgue o item a seguir. A negação da proposição P6 pode ser corretamente expressa por “a assinatura do aluno não consta da lista de presença do dia da prova, mas o aluno não deixou de fazer a prova”.",
-    gabarito: "E",
-    pegadinha: "negacao-dupla",
-    palavraChave: "não deixou de fazer a prova",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: negação de P6 (gabarito do material).",
-      palavraCritica: "não deixou de fazer a prova",
-    },
-    comentario: {
-      resolucao: "ERRADO, segundo o gabarito do material. Observação: P6 = A → ¬F ('se a assinatura não consta da lista, o aluno não fez a prova'); a negação é A ∧ F — a assinatura não consta e o aluno fez a prova. 'Não deixou de fazer a prova' significa 'fez a prova', de modo que, pelo sentido da frase, o item expressaria a negação correta. O professor anota 'fez' no lugar da expressão; o gabarito do caderno foi mantido.",
-      fundamento: "¬(A → B) ≡ A ∧ ¬B; dupla negação.",
-      macete: "'Não deixou de fazer' = 'fez'.",
-      erroComum: "Ler a dupla negação como negação simples.",
-      comoBancaPensa: "Usa dupla negação na linguagem.",
     },
   },
 
