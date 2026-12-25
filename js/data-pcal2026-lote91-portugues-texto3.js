@@ -763,7 +763,7 @@ const QUESTOES_PCAL_LOTE91 = [
       fundamento: "Compreensão de texto — fidelidade ao alcance da afirmação.",
       macete: "Antes de reagir ao 'toda', procure a frase no texto. Se o autor generalizou, o item pode generalizar.",
       erroComum: "Marcar ERRADO por reflexo diante do quantificador universal.",
-      comoBancaPensa: "Terceira contraprova do reflexo neste conjunto de lotes — a banca cobra literalidade, e literalidade às vezes é absoluta."
+      comoBancaPensa: "O 'toda' é do autor; a banca repete a frase final."
     }
   },
   {

@@ -44,7 +44,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DP-314", disciplina: "Direito Penal", assunto: "Aplicação da lei penal",
-    subassunto: "Derivado de DP-220, DP-230, DP-231, DP-235 — tempo, lugar e extraterritorialidade",
+    subassunto: "Tempo, lugar e extraterritorialidade",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da aplicação da lei penal no tempo e no espaço, considere as seguintes afirmações:\n\nI. De acordo com a teoria que determina o tempo do crime, para efeitos penais, não se computa no prazo o dia em que este se inicia, incluindo-se, porém, o dia de seu vencimento.\nII. Segundo o entendimento do STF, no caso de lei posterior que beneficie, em parte, o acusado e, em outra, o prejudique, deve o juiz da causa ou da execução aplicar, em sua integralidade, a lei que seja mais benéfica.\nIII. Segundo a teoria da ubiquidade, adotada pelo Código Penal brasileiro, considera-se praticado o crime tanto no lugar em que ocorreu a ação ou omissão, quanto no local onde se produziu ou deveria se produzir o resultado.\nIV. Em caso de crime que, por tratado, o Brasil se obrigue a reprimir, há extraterritorialidade incondicionada.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -71,7 +71,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DP-315", disciplina: "Direito Penal", assunto: "Princípios penais",
-    subassunto: "Derivado de DP-238, DP-240, DP-241, DP-242 — intranscendência, humanidade, insignificância e consunção",
+    subassunto: "Intranscendência, humanidade, insignificância e consunção",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos princípios do direito penal, considere as seguintes afirmações:\n\nI. Nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens serem estendidas aos sucessores e contra eles executadas até o limite do valor do patrimônio transferido.\nII. No Direito Penal, o respeito à integridade física e moral do preso, bem como a vedação à aplicação de penas de natureza cruel ou degradante se traduzem no princípio da individualização da pena.\nIII. O princípio da insignificância ou bagatela própria é uma causa supralegal de exclusão da tipicidade material.\nIV. Com previsão expressa na parte geral do Código Penal brasileiro, o princípio da consunção pode ser caracterizado como um subprincípio do princípio da intervenção mínima.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -98,7 +98,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DP-316", disciplina: "Direito Penal", assunto: "Teoria do crime",
-    subassunto: "Derivado de DP-244, DP-245, DP-247, DP-248 — finalismo, culpa, tentativa e arrependimento posterior",
+    subassunto: "Finalismo, culpa, tentativa e arrependimento posterior",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da teoria do crime, considere as seguintes afirmações:\n\nI. Segundo a teoria adotada pelo Código Penal brasileiro, a conduta humana, comissiva ou omissiva, é sempre projetada a um fim e iluminada pelo acolhimento ou desprezo a um valor reconhecido pelo direito.\nII. O crime culposo pode ocorrer por imprudência, negligência ou imperícia, sendo esta última caracterizada pelo comportamento positivo em um ato sem o cuidado necessário, ou seja, uma ação descuidada.\nIII. Caracteriza-se como tentativa branca ou incruenta a de crime que não se consuma por absoluta ineficácia do meio empregado.\nIV. Deve-se aplicar o arrependimento posterior quando o acusado de crime cometido sem violência ou grave ameaça à pessoa reparar, integral e voluntariamente, o dano até o momento da prolação da sentença.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -125,7 +125,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DP-317", disciplina: "Direito Penal", assunto: "Crimes contra a Administração Pública",
-    subassunto: "Derivado de DP-279, DP-281, DP-285, DP-288 — concussão, funcionário por equiparação, consunção e desobediência",
+    subassunto: "Concussão, funcionário por equiparação, consunção e desobediência",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos crimes contra a administração pública, considere as seguintes afirmações:\n\nI. Um agente público estadual que, no exercício de suas funções e em razão delas, exige vantagem de um particular, visando beneficiar outra pessoa, pratica o crime de corrupção passiva.\nII. Para fins penais, não se considera funcionário público o empregado que trabalha para empresa particular prestadora de serviço contratada ou conveniada para a execução de atividade típica da administração pública.\nIII. De acordo com o entendimento do STJ, quando o falso se exaure no descaminho, sem mais potencialidade lesiva, é por este absorvido, como crime-fim, condição que não se altera por ser menor a pena cominada ao descaminho.\nIV. A fuga do réu após a ordem de parada dos policiais para abordagem configura crime de desobediência.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -152,7 +152,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DP-318", disciplina: "Direito Penal", assunto: "Crimes contra as finanças públicas",
-    subassunto: "Derivado de DP-297, DP-300, DP-310, DP-312 — finanças públicas e licitações",
+    subassunto: "Finanças públicas e licitações",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos crimes contra as finanças públicas e dos crimes em licitações e contratos administrativos, considere as seguintes afirmações:\n\nI. No que tange aos crimes contra as finanças públicas, por força de dispositivo expresso constante no CP, a caracterização desses crimes depende de pronunciamento definitivo da corte de contas.\nII. Autorizar a inscrição em restos a pagar de despesa que tenha sido previamente empenhada não é uma conduta tipificada como crime contra as finanças públicas.\nIII. A conduta de devassar o sigilo de proposta apresentada em processo licitatório ou proporcionar a terceiro o ensejo de devassá-lo configura o crime de violação de sigilo em licitação.\nIV. É atípica a conduta do profissional que, declarado inidôneo, venha a participar de licitação.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -179,7 +179,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DP-319", disciplina: "Direito Penal", assunto: "Crimes contra a fé pública",
-    subassunto: "Derivado de DP-292, DP-293, DP-294, DP-296 — falsidades documentais",
+    subassunto: "Falsidades documentais",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos crimes contra a fé pública, considerando o entendimento dos tribunais superiores, considere as seguintes afirmações:\n\nI. De acordo com o entendimento dos tribunais superiores, a prática da clonagem de cartão de crédito constitui o crime de falsidade ideológica.\nII. De acordo com o entendimento dos tribunais superiores, o uso de documento falso para ocultar situação irregular no país é considerado conduta atípica em razão do exercício da autodefesa do agente.\nIII. A conduta do comerciante de dolosamente alterar parte das informações dos livros mercantis da sua empresa configura o crime de falsificação de documento particular.\nIV. No crime de falsidade ideológica, a forma material do documento é inalterada, sendo falso apenas o conteúdo nele inserido.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -206,7 +206,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "PP-156", disciplina: "Processo Penal", assunto: "Princípios constitucionais do processo penal",
-    subassunto: "Derivado de PP-117, PP-118, PP-119, PP-152 — analogia, não culpabilidade, publicidade e juiz natural",
+    subassunto: "Analogia, não culpabilidade, publicidade e juiz natural",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos princípios e das disposições preliminares do processo penal, considere as seguintes afirmações:\n\nI. A lei processual penal não admite interpretação extensiva e aplicação analógica.\nII. Fere o princípio constitucional da não culpabilidade a definição de maus antecedentes na aplicação da pena, se feita com base em outros processos criminais em curso.\nIII. A lei não poderá restringir a divulgação de nenhum ato processual penal, sob pena de ferir o princípio da publicidade.\nIV. Ninguém será processado nem sentenciado, senão pela autoridade competente, em respeito ao princípio constitucional do juiz natural.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -233,7 +233,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "PP-157", disciplina: "Processo Penal", assunto: "Inquérito policial",
-    subassunto: "Derivado de PP-121, PP-122, PP-127, PP-138 — natureza, indisponibilidade, ação privada e flagrante preparado",
+    subassunto: "Natureza, indisponibilidade, ação privada e flagrante preparado",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca do inquérito policial e da prisão em flagrante, considere as seguintes afirmações:\n\nI. O princípio da ampla defesa e do contraditório é amplamente aplicável ao inquérito policial, uma vez que este é procedimento meramente administrativo.\nII. Uma das principais características do inquérito policial é a sua indisponibilidade, não podendo a autoridade policial proceder ao seu arquivamento, ainda que o fato apurado não configure crime.\nIII. O inquérito policial é um procedimento administrativo que visa à apuração de infrações penais bem como a sua autoria, sendo conduzido pela autoridade policial, com exceção dos crimes que exigem ação penal privada.\nIV. Caracteriza-se como flagrante preparado a situação em que os policiais provocam ou induzem o cometimento do crime pelo agente.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -260,7 +260,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "PP-158", disciplina: "Processo Penal", assunto: "Prisão em flagrante",
-    subassunto: "Derivado de PP-134, PP-136, PP-142, PP-145 — flagrante facultativo, auto de prisão, revogação da preventiva e temporária",
+    subassunto: "Flagrante facultativo, auto de prisão, revogação da preventiva e temporária",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da prisão em flagrante e das prisões cautelares, considere as seguintes afirmações:\n\nI. Considerando os aspectos legais previstos no Código de Processo Penal, a prisão em flagrante pode ser efetuada por qualquer pessoa do povo nas hipóteses em que a infração penal esteja acontecendo ou tenha acabado de acontecer.\nII. Quando o preso se recusar a assinar ou não souber fazê-lo, o fato será consignado ao final do auto de prisão em flagrante e certificada a leitura pela autoridade policial.\nIII. O Ministério Público pode formular requerimento de revogação da prisão preventiva, podendo o juiz atendê-lo de ofício, caso verifique a falta de motivo para sua manutenção.\nIV. A prisão temporária terá o prazo de cinco dias, prorrogável, de forma automática, por igual período.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -287,7 +287,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "PP-159", disciplina: "Processo Penal", assunto: "Prisão e medidas cautelares",
-    subassunto: "Derivado de PP-144, PP-153, PP-154, PP-135 — temporária, lei processual no tempo e auto de prisão",
+    subassunto: "Temporária, lei processual no tempo e auto de prisão",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca das prisões e da aplicação da lei processual penal no tempo, considere as seguintes afirmações:\n\nI. No que tange às modalidades de prisão previstas no ordenamento jurídico brasileiro, a prisão temporária poderá ser decretada somente em determinados crimes, não abrangendo toda e qualquer infração penal.\nII. Uma norma processual penal só terá aplicabilidade aos crimes que forem praticados após sua entrada em vigor.\nIII. Em relação ao processo penal, lei nova mais benéfica, quando modifica procedimentos no processo penal, retroage e impõe a renovação dos atos já praticados.\nIV. Lavrado o auto de prisão em flagrante, caso o preso se recuse a assiná-lo, a autoridade policial deverá colher a assinatura de duas testemunhas que tenham ouvido a sua leitura na presença da pessoa presa.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -314,7 +314,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DA-196", disciplina: "Direito Administrativo", assunto: "Atos administrativos",
-    subassunto: "Derivado de DA-098, DA-100, DA-101, DA-116 — elementos e atributos",
+    subassunto: "Elementos e atributos",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos elementos e dos atributos do ato administrativo, considere as seguintes afirmações:\n\nI. Os elementos do ato administrativo são a competência, o objeto, a forma, o motivo e a finalidade.\nII. A finalidade é um requisito necessário à formação do ato administrativo, e se refere ao poder legal atribuído ao agente público para praticar o referido ato.\nIII. Os atributos dos atos administrativos sintetizam-se na imperatividade, na revogabilidade, na tipicidade e na estabilidade.\nIV. Em razão da tipicidade, a administração pública é impedida de praticar um ato unilateral e coercitivo sem previsão legal.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -341,7 +341,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DA-197", disciplina: "Direito Administrativo", assunto: "Atos administrativos",
-    subassunto: "Derivado de DA-104, DA-105, DA-107, DA-108 — espécies e classificações",
+    subassunto: "Espécies e classificações",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca das espécies e classificações dos atos administrativos, considere as seguintes afirmações:\n\nI. Ato administrativo declaratório é aquele que implanta uma nova situação jurídica ou modifica ou extingue uma situação existente.\nII. O fato que não produz qualquer efeito jurídico para os fins do direito administrativo recebe a designação de fato da administração.\nIII. Segundo o STF, o ato que concede aposentadoria a servidor público é um ato administrativo complexo, pois depende da atuação do ente a que o agente é subordinado e da aprovação do Tribunal de Contas.\nIV. Resolução é uma espécie de ato administrativo por meio do qual os órgãos consultivos da administração pública emitem opinião sobre assuntos técnicos ou jurídicos de sua competência.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -368,7 +368,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DA-198", disciplina: "Direito Administrativo", assunto: "Controle da Administração",
-    subassunto: "Derivado de DA-119, DA-121, DA-123, DA-129 — autotutela, controle legislativo e controle judicial",
+    subassunto: "Autotutela, controle legislativo e controle judicial",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca do controle da administração pública, considere as seguintes afirmações:\n\nI. A anulação de um ato administrativo pela própria administração pública, quando constatada alguma ilegalidade, configura forma de controle interno cuja realização independe de provocação.\nII. O controle realizado pelo Poder Legislativo limita-se ao controle parlamentar e político, sendo reservado ao Judiciário o controle da legalidade de atos administrativos.\nIII. O controle do Poder Legislativo sobre o Executivo assume viés político nas situações em que o Congresso Nacional susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar.\nIV. Compete ao Poder Judiciário realizar controle da conveniência e da oportunidade (controle de mérito) nos atos discricionários.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -395,7 +395,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DA-199", disciplina: "Direito Administrativo", assunto: "Organização administrativa",
-    subassunto: "Derivado de DA-131, DA-141, DA-146, DA-148 — desconcentração, personalidade e descentralização",
+    subassunto: "Desconcentração, personalidade e descentralização",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da organização administrativa, considere as seguintes afirmações:\n\nI. A distribuição de competências entre os órgãos internos sem personalidade jurídica que pertençam a uma mesma pessoa jurídica denomina-se desconcentração.\nII. Com base no que dispõe o Decreto-Lei n.º 200/1967, são dotadas de personalidade jurídica de direito público as fundações públicas, as autarquias e as empresas públicas.\nIII. Mesmo sendo parte integrante da estrutura do Estado, os órgãos públicos têm personalidade jurídica e vontade próprias.\nIV. No tocante à organização administrativa, ocorre descentralização administrativa quando o Estado concede ao particular determinado serviço público mediante celebração de um contrato.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -422,7 +422,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DA-200", disciplina: "Direito Administrativo", assunto: "Poderes administrativos",
-    subassunto: "Derivado de DA-157, DA-160, DA-162, DA-163 — regulamentar, polícia e abuso de poder",
+    subassunto: "Regulamentar, polícia e abuso de poder",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos poderes administrativos, considere as seguintes afirmações:\n\nI. No exercício do poder regulamentar, o chefe do Poder Executivo é autorizado a editar atos normativos primários, podendo inovar livremente na ordem jurídica sempre que necessário à execução das leis.\nII. São atributos do poder de polícia a discricionariedade, a autoexecutoriedade e a coercibilidade.\nIII. Segundo a jurisprudência do STF, o poder de polícia fragmenta-se em cinco etapas: ordem, consentimento, fiscalização, apuração e sanção, sendo somente a última impassível de delegação a pessoa jurídica de direito privado.\nIV. O excesso de poder e o desvio de poder são espécies de abuso de poder que se diferenciam porque, no primeiro, a atuação do agente público é eivada de vício de competência, enquanto, no segundo, há vício de finalidade.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -449,7 +449,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DA-201", disciplina: "Direito Administrativo", assunto: "Lei de Licitações (14.133/2021)",
-    subassunto: "Derivado de DA-169, DA-173, DA-178, DA-179 — objetivos, modalidades, inexigibilidade e dispensa",
+    subassunto: "Objetivos, modalidades, inexigibilidade e dispensa",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da Lei n.º 14.133/2021, considere as seguintes afirmações:\n\nI. Entre os objetivos do processo licitatório está o incentivo à inovação e ao desenvolvimento nacional sustentável.\nII. A Lei n.º 14.133/2021 estabelece como modalidades de licitação o pregão, a concorrência, o concurso, o leilão, o diálogo competitivo e a tomada de preços.\nIII. É inexigível a licitação nos casos de contratação, com profissionais ou empresas de notória especialização, de serviços técnicos especializados relativos a fiscalização, supervisão ou gerenciamento de obras.\nIV. É dispensável a realização de licitação, quando inviável a competição, nos casos de aquisição de materiais ou equipamentos que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -476,7 +476,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DA-202", disciplina: "Direito Administrativo", assunto: "Responsabilidade civil do Estado",
-    subassunto: "Derivado de DA-185, DA-189, DA-192, DA-195 — teorias, omissão, excludentes e dano nuclear",
+    subassunto: "Teorias, omissão, excludentes e dano nuclear",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da responsabilidade civil do Estado, considere as seguintes afirmações:\n\nI. A responsabilidade civil do Estado no Brasil é objetiva, fundada na teoria do risco integral, bastando a demonstração da ocorrência do dano.\nII. Para a caracterização da responsabilidade por omissão estatal, é necessária a violação de um dever jurídico específico de agir do Estado.\nIII. A respeito da responsabilidade civil do Estado, caso fortuito, força maior e culpa concorrente da vítima são causas excludentes da responsabilidade do Estado.\nIV. A responsabilidade civil por danos nucleares, tenham eles sido causados por ato comissivo ou omissivo, independe da existência de culpa.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -503,7 +503,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DC-197", disciplina: "Direito Constitucional", assunto: "Direitos e garantias fundamentais",
-    subassunto: "Derivado de DC-138, DC-146, DC-150, DC-152 — anonimato, associações, pena de morte e reunião",
+    subassunto: "Anonimato, associações, pena de morte e reunião",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos direitos e das garantias fundamentais previstos na Constituição Federal, considere as seguintes afirmações:\n\nI. A CF, ao prever a liberdade de manifestação do pensamento como garantia fundamental, veda o anonimato.\nII. As associações somente poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial com trânsito em julgado.\nIII. A pena de morte é vedada em qualquer hipótese pela Constituição Federal.\nIV. À luz da CF e da jurisprudência do STF, o exercício do direito de reunião exige a prévia notificação pessoal ou registrada do poder público.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -530,7 +530,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DC-198", disciplina: "Direito Constitucional", assunto: "Direitos e garantias fundamentais",
-    subassunto: "Derivado de DC-148, DC-151, DC-157, DC-162 — aplicabilidade, reunião, domicílio e mandado de injunção",
+    subassunto: "Aplicabilidade, reunião, domicílio e mandado de injunção",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos direitos fundamentais e dos remédios constitucionais, considere as seguintes afirmações:\n\nI. As disposições constitucionais definidoras dos direitos e das garantias fundamentais carecem da atuação do legislador infraconstitucional para a viabilização dos direitos nelas veiculados.\nII. Mediante prévio aviso à autoridade competente e desde que não frustre reunião já convocada para o mesmo local, um grupo de pessoas pode se reunir pacificamente na Esplanada dos Ministérios.\nIII. Não obstante a previsão constitucional de inviolabilidade da casa do indivíduo, é permitido nela adentrar, a qualquer hora do dia ou da noite, para o cumprimento de mandado judicial que tenha decretado prisão preventiva.\nIV. O mandado de injunção é cabível diante da ausência, total ou parcial, de norma regulamentadora que inviabilize o exercício dos direitos e das liberdades constitucionais.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -557,7 +557,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DC-199", disciplina: "Direito Constitucional", assunto: "Direitos sociais",
-    subassunto: "Derivado de DC-163, DC-165, DC-167, DC-169 — rol do art. 6º, renda básica, aviso prévio e domésticos",
+    subassunto: "Rol do art. 6º, renda básica, aviso prévio e domésticos",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos direitos sociais previstos na Constituição Federal, considere as seguintes afirmações:\n\nI. A segurança é um direito social assegurado expressamente na CF.\nII. A renda básica familiar é direito de todos os brasileiros, a ser garantido pelo poder público em programa permanente de transferência de renda.\nIII. Aos trabalhadores urbanos e rurais é garantido o direito ao aviso prévio de, no máximo, 30 dias, independentemente do tempo de serviço.\nIV. Não se estende aos trabalhadores domésticos a integralidade dos direitos trabalhistas estabelecidos pela CF para os trabalhadores urbanos e rurais.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -584,7 +584,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DC-200", disciplina: "Direito Constitucional", assunto: "Nacionalidade",
-    subassunto: "Derivado de DC-171, DC-173, DC-174, DC-176 — opção, naturalização, renúncia e extradição",
+    subassunto: "Opção, naturalização, renúncia e extradição",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da nacionalidade, à luz da Constituição Federal, considere as seguintes afirmações:\n\nI. O nascido no estrangeiro, com pai brasileiro ou mãe brasileira, que venha a residir no Brasil adquire automaticamente a condição de brasileiro nato ao atingir a maioridade civil.\nII. O cancelamento da naturalização por sentença judicial transitada em julgado tem por consequência a cassação dos direitos políticos.\nIII. A renúncia da nacionalidade brasileira, por meio de pedido expresso à autoridade brasileira competente, não impede o interessado de readquirir sua nacionalidade brasileira originária, nos termos da lei.\nIV. O brasileiro nato somente poderá ser extraditado na hipótese de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -611,7 +611,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DC-201", disciplina: "Direito Constitucional", assunto: "Direitos políticos",
-    subassunto: "Derivado de DC-178, DC-179, DC-182, DC-187 — alistamento, inalistáveis, improbidade e partidos",
+    subassunto: "Alistamento, inalistáveis, improbidade e partidos",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos direitos políticos e dos partidos políticos, considere as seguintes afirmações:\n\nI. Para os maiores de dezesseis e menores de dezoito anos de idade, é facultativo o voto, mas obrigatório o alistamento eleitoral.\nII. A alistabilidade, que se refere à capacidade do indivíduo de ser eleitor, com direito de participar da escolha dos mandatários, é vedada aos estrangeiros e, durante o período do serviço militar obrigatório, aos conscritos.\nIII. A condenação por improbidade administrativa tem como consequência inerente a cassação dos direitos políticos.\nIV. Conforme disposto na CF, os partidos políticos submetem-se ao dever de prestar contas à justiça eleitoral e aos tribunais de contas.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -638,7 +638,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DC-202", disciplina: "Direito Constitucional", assunto: "Segurança pública",
-    subassunto: "Derivado de DC-189, DC-190, DC-191, DC-193 — PF, polícias civis e greve",
+    subassunto: "PF, polícias civis e greve",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da segurança pública na Constituição Federal, considere as seguintes afirmações:\n\nI. No sistema de segurança pública constitucionalmente instituído, à Polícia Federal cabe o exercício das funções de polícia marítima, aeroportuária, rodoviária, judiciária da União e de fronteiras.\nII. O exercício das funções de polícia judiciária da União é de competência exclusiva da Polícia Federal.\nIII. Às polícias civis incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, administrativas e, eventualmente, militares.\nIV. O exercício do direito de greve é vedado aos policiais civis que atuem diretamente na área de segurança pública.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -654,7 +654,7 @@ const QUESTOES_PCAL_LOTE106 = [
       palavraCritica: "eventualmente, militares",
     },
     comentario: {
-      resolucao: "GABARITO C. Afirmativa I incorreta: o patrulhamento das rodovias federais é da PRF; a PF tem polícia marítima, aeroportuária, de fronteiras e judiciária da União. Afirmativa II correta: o art. 144, § 1º, IV, dá à PF, com exclusividade, a polícia judiciária da União. Afirmativa III incorreta: às polícias civis cabe a apuração de infrações penais, EXCETO as militares (art. 144, § 4º). Afirmativa IV correta: o STF vedou a greve aos policiais civis e servidores que atuam diretamente na segurança pública (Tema 541). Resta(m) apenas as afirmativas II e IV.",
+      resolucao: "GABARITO C. Afirmativa I incorreta: o patrulhamento das rodovias federais é da PRF; a PF tem polícia marítima, aeroportuária, de fronteiras e judiciária da União. Afirmativa II correta: o art. 144, § 1º, IV, dá à PF, com exclusividade, a polícia judiciária da União. Afirmativa III incorreta: às polícias civis cabe a apuração de infrações penais, EXCETO as militares (art. 144, § 4º). Afirmativa IV correta: o STF vedou a greve aos policiais civis e servidores que atuam diretamente na segurança pública (Tema 541). Resta(m) apenas as afirmativas II e IV. Atualização: a EC 142, de 3/12/2026, alterou este dispositivo. Na PC-PE vale o texto da data do edital (item 21.32).",
       fundamento: "CF, art. 144, §§ 1º, 2º e 4º; STF, ARE 654.432.",
       macete: "PF: mar, ar, fronteira, judiciária da União. Polícia civil: penais, exceto militares.",
       erroComum: "Somar 'rodoviária' à lista da PF.",
@@ -665,7 +665,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DH-278", disciplina: "Direitos Humanos", assunto: "Direitos humanos na Constituição",
-    subassunto: "Derivado de DH-246, DH-250, DH-257, DH-258 — CF, tratados e dimensões",
+    subassunto: "CF, tratados e dimensões",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos direitos humanos na Constituição Federal e de sua teoria geral, considere as seguintes afirmações:\n\nI. Um dos objetivos fundamentais da República Federativa do Brasil é a prevalência dos direitos humanos.\nII. Os tratados e convenções internacionais sobre direitos humanos que forem aprovados pelo Congresso Nacional por maioria simples serão equivalentes às emendas constitucionais.\nIII. Os direitos humanos não são absolutos, podendo sofrer limitações no caso de confronto com outros direitos, na medida em que possam ser relativizados.\nIV. Os direitos humanos de segunda dimensão correspondem aos direitos sociais, que visam a oferecer os meios materiais imprescindíveis à efetivação dos direitos individuais.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -692,7 +692,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "DH-279", disciplina: "Direitos Humanos", assunto: "Convenção Americana sobre Direitos Humanos",
-    subassunto: "Derivado de DH-259, DH-260, DH-262, DH-266 — gerações, pena de morte, direitos políticos e publicidade",
+    subassunto: "Gerações, pena de morte, direitos políticos e publicidade",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da Convenção Americana sobre Direitos Humanos e da evolução dos direitos humanos, considere as seguintes afirmações:\n\nI. Os direitos de terceira geração resultam da globalização dos direitos humanos e correspondem aos direitos de participação democrática, pluralismo, bioética e limites à manipulação genética.\nII. O Pacto de São José da Costa Rica veda a execução da pena de morte enquanto pendente a decisão da autoridade competente para a apreciação do seu pedido.\nIII. À luz da Convenção Americana dos Direitos Humanos, todos os cidadãos devem possuir o direito de participar da direção dos assuntos públicos.\nIV. A respeito do Pacto de São José da Costa Rica (Convenção Americana sobre Direitos Humanos), em atenção às garantias à intimidade e à vida privada, o processo penal deve ser prioritariamente sigiloso.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -719,7 +719,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "LE-398", disciplina: "Legislação Especial", assunto: "Lei de Tortura",
-    subassunto: "Derivado de LE-335, LE-336, LE-337, LE-339 — espécies, intensidade, majorantes e efeitos",
+    subassunto: "Espécies, intensidade, majorantes e efeitos",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da Lei n.º 9.455/1997 (Lei de Tortura), considere as seguintes afirmações:\n\nI. Caracteriza uma das espécies do crime de tortura a conduta consistente em, com emprego de grave ameaça, constranger outrem em razão de discriminação racial, causando-lhe sofrimento mental.\nII. Praticam o crime de tortura policiais rodoviários federais que, dentro de um posto policial, submetem o autor de crime a sofrimento físico, independentemente de sua intensidade.\nIII. De acordo com a Lei n.º 9.455/1997 (Lei de Tortura), o cometimento de crime de tortura no período noturno é causa de aumento de pena de um sexto a um terço.\nIV. Tendo como referência a legislação penal extravagante, a condenação pela prática de crime de tortura acarretará a perda do cargo, função ou emprego público e a interdição para o seu exercício por prazo igual ao da pena aplicada.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -746,7 +746,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "LE-399", disciplina: "Legislação Especial", assunto: "Crimes Hediondos",
-    subassunto: "Derivado de LE-341, LE-342, LE-344, LE-362 — critério legal, rol, temporária e lavagem com ativo virtual",
+    subassunto: "Critério legal, rol, temporária e lavagem com ativo virtual",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da legislação penal especial, considere as seguintes afirmações:\n\nI. O ordenamento jurídico nacional adotou o critério legal para a tipificação dos crimes hediondos, sendo vedado ao juiz, em caso concreto, fixar a hediondez de um delito ou excluí-la em razão de sua gravidade ou forma de execução.\nII. Referente aos crimes hediondos, entre outros delitos, podem ser apontados como crimes hediondos o estupro de vulnerável, o roubo qualificado pelo resultado lesão corporal grave ou morte e o contrabando.\nIII. Acerca da Lei n.º 8.072/1990 (Lei de Crimes Hediondos), nos crimes hediondos, a prisão temporária terá o prazo de trinta dias, podendo ser prorrogada, de forma automática, por igual período.\nIV. Com base no Código Penal e na Lei n.º 9.613/1998, a utilização de criptomoeda no crime de lavagem de dinheiro praticado de forma reiterada é causa de aumento de pena de 1/3 a 2/3.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -773,7 +773,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "LE-400", disciplina: "Legislação Especial", assunto: "Crimes de Racismo",
-    subassunto: "Derivado de LE-329, LE-331, LE-332, LE-380 — injúria racial, racismo recreativo, nazismo e discriminação de PcD",
+    subassunto: "Injúria racial, racismo recreativo, nazismo e discriminação de PcD",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos crimes resultantes de preconceito e de discriminação, considere as seguintes afirmações:\n\nI. Considerando a jurisprudência do STF e a Lei n.º 7.716/1989, a injúria racial configura prática de racismo e, portanto, é uma infração penal inafiançável e imprescritível.\nII. À luz da Lei n.º 7.716/1989, se alguém pratica crime resultante de preconceito racial com intuito de descontração, diversão ou recreação, a sua pena será aumentada de um terço à metade.\nIII. À luz da Lei n.º 7.716/1989, configura crime o ato de veicular ornamento ou propaganda que utilize a cruz suástica ou gamada, com a finalidade de divulgação do nazismo.\nIV. Acerca do Estatuto da Pessoa com Deficiência, a pena prevista para quem discriminar pessoa em razão de sua deficiência será a mesma se o ato ocorrer por intermédio de meios de comunicação social ou não.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -800,7 +800,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "LE-401", disciplina: "Legislação Especial", assunto: "Abuso de Autoridade",
-    subassunto: "Derivado de LE-369, LE-371, LE-372, LE-377 — ação penal, sujeito ativo, perda do cargo e crimes contra o idoso",
+    subassunto: "Ação penal, sujeito ativo, perda do cargo e crimes contra o idoso",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da Lei de Abuso de Autoridade e do Estatuto da Pessoa Idosa, considere as seguintes afirmações:\n\nI. Relativos às condutas tipificadas na Lei n.º 13.869/2019, que trata dos crimes de abuso de autoridade, os crimes previstos nessa lei são de ação penal pública incondicionada, sendo incabível a queixa subsidiária.\nII. Acerca do crime de abuso de autoridade, o crime de abuso de autoridade é passível de cometimento por particular que venha a exercer função pública, transitoriamente e sem remuneração.\nIII. Acerca do crime de abuso de autoridade, um dos efeitos da condenação pelo crime de abuso de autoridade é a perda do cargo público. Porém, esse efeito somente ocorrerá no caso de reincidência em crimes dessa mesma natureza.\nIV. Com base na Lei n.º 10.741/2003, a negativa de crédito bancário à pessoa idosa motivada por superendividamento constitui crime previsto no Estatuto da Pessoa Idosa.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -827,7 +827,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "LE-402", disciplina: "Legislação Especial", assunto: "Lavagem de Dinheiro",
-    subassunto: "Derivado de LE-361, LE-363, LE-393, LE-394 — autonomia, colaboração e organização criminosa",
+    subassunto: "Autonomia, colaboração e organização criminosa",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da lavagem de dinheiro e das organizações criminosas, considere as seguintes afirmações:\n\nI. Com base na Lei n.º 9.613/1998, para que se configure o crime de lavagem de dinheiro, é necessário que o agente tenha participado do crime antecedente, seja como autor, seja como partícipe.\nII. De acordo com a Lei n.º 9.613/1998, a colaboração premiada, no âmbito do processo penal por crime de lavagem de dinheiro, exige acordo homologado judicialmente antes do oferecimento da denúncia, sob pena de nulidade.\nIII. Com base na Lei n.º 12.850/2013, o fato de o produto de infração praticada por organização criminosa destinar-se, mesmo que em parte, ao exterior é causa de aumento de pena.\nIV. Com base na Lei n.º 12.850/2013, a ação controlada será previamente comunicada, com distribuição sigilosa, ao juiz competente, que estabelecerá os limites e comunicará ao Ministério Público.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -854,7 +854,7 @@ const QUESTOES_PCAL_LOTE106 = [
   {
     ...BASE106,
     id: "LE-403", disciplina: "Legislação Especial", assunto: "Crimes Ambientais",
-    subassunto: "Derivado de LE-309, LE-311, LE-315, LE-358 — ambientais, ordem tributária e falências",
+    subassunto: "Ambientais, ordem tributária e falências",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da legislação penal especial, considere as seguintes afirmações:\n\nI. No que se refere à prática de crimes ambientais, são circunstâncias atenuantes, entre outras, o baixo grau de instrução ou escolaridade do agente e o arrependimento do infrator, manifestado pela espontânea reparação do dano.\nII. A suspensão condicional da pena pode ser aplicada em casos de condenação a pena privativa de liberdade não superior a três anos quanto a condutas criminosas e atividades lesivas ao meio ambiente previstas na Lei n.º 9.605/1998.\nIII. A respeito de crimes contra a ordem tributária, o recolhimento de valores a menor relativos a tributos, ainda que não comprovada fraude dolosa, configura ilícito fiscal passível de pena de reclusão.\nIV. Nos termos da Lei de Falências e Recuperação de Empresas, os crimes falimentares são de ação penal pública condicionada à representação do administrador judicial ou da assembleia de credores.\n\nAssinale a alternativa correta:",
     alternativas: [

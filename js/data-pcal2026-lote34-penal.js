@@ -64,7 +64,7 @@ const QUESTOES_PCAL_LOTE34 = [
     },
     comentario: {
       resolucao: "CERTO. A Lei nº 14.994/2024 (conhecida como 'Pacote Antifeminicídio') alterou o Código Penal para transformar o feminicídio, antes qualificadora do homicídio (art. 121, §2º, VI), em crime autônomo (art. 121-A, pena de reclusão de 20 a 40 anos), mantendo a presunção das razões da condição do sexo feminino nos casos de violência doméstica e familiar ou de menosprezo/discriminação à condição de mulher — fenômeno de continuidade normativo-típica, sem abolitio criminis.",
-      fundamento: "Código Penal, art. 121-A, com redação dada pela Lei nº 14.994/2024 ('Pacote Antifeminicídio').",
+      fundamento: "Código Penal, art. 121-A, incluído pela Lei nº 14.994/2024 ('Pacote Antifeminicídio').",
       macete: "Feminicídio hoje é crime autônomo (art. 121-A), não mais qualificadora.",
       erroComum: "Manter o entendimento anterior à Lei 14.994/2024, tratando o feminicídio apenas como qualificadora.",
       comoBancaPensa: "Cobra atualização legislativa recente, testando se o candidato acompanha as mudanças do Código Penal."
@@ -177,9 +177,9 @@ const QUESTOES_PCAL_LOTE34 = [
       palavraCritica: "não extingue ... diferentemente ... culposo",
     },
     comentario: {
-      resolucao: "CERTO. A extinção de punibilidade pela reparação do dano é exclusiva do peculato CULPOSO (art. 312, §3º, CP), quando a reparação precede a sentença irrecorrível. No peculato-apropriação (doloso, caput), a reparação integral do dano antes do recebimento da denúncia não extingue a punibilidade, podendo, no máximo, funcionar como atenuante genérica.",
-      fundamento: "Código Penal, art. 312, caput e §3º.",
-      macete: "Peculato culposo: reparação extingue (se antes da sentença). Peculato doloso: reparação NÃO extingue.",
+      resolucao: "CERTO. A extinção de punibilidade pela reparação do dano é exclusiva do peculato CULPOSO (art. 312, §3º, CP), quando a reparação precede a sentença irrecorrível. No peculato-apropriação (doloso, caput), a reparação integral do dano antes do recebimento da denúncia não extingue a punibilidade. Mas reduz a pena de um a dois terços: é o arrependimento posterior (art. 16). Reparado o dano só depois do recebimento da denúncia, resta a atenuante do art. 65, III, 'b'.",
+      fundamento: "Código Penal, arts. 16, 65, III, 'b', e 312, caput e § 3º.",
+      macete: "Culposo: reparou antes da sentença irrecorrível, extingue. Doloso: reparou até o recebimento da denúncia, só reduz a pena.",
       erroComum: "Estender ao peculato doloso o benefício de extinção de punibilidade exclusivo do peculato culposo.",
       comoBancaPensa: "Testa a distinção fina entre os regimes do peculato doloso e culposo quanto à reparação do dano."
     }

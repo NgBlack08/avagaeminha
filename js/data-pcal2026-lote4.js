@@ -366,14 +366,14 @@ const QUESTOES_PCAL_LOTE4 = [
     id: "TI-007", disciplina: "TI e Segurança Cibernética", assunto: "Segurança de rede", subassunto: "Firewall × IDS × IPS",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026, origem: "Inédita — estilo CEBRASPE (edital PC-AL 2026)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 40, probReaparecer: 0.8,
-    enunciado: "O IDS (Intrusion Detection System) atua de forma reativa apenas detectando e alertando sobre atividades suspeitas, ao passo que o IPS (Intrusion Prevention System) pode bloquear ativamente o tráfego malicioso.",
+    enunciado: "O IDS (Intrusion Detection System) atua de forma passiva, apenas detectando e alertando sobre atividades suspeitas, ao passo que o IPS (Intrusion Prevention System) pode bloquear ativamente o tráfego malicioso.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "IDS detecta / IPS bloqueia",
     cognitivo: {
       motivo: "Distinguir IDS (detecção) de IPS (prevenção) e de firewall.",
       palavraCritica: "IDS = detecta; IPS = previne/bloqueia",
     },
     comentario: {
-      resolucao: "CERTO. O IDS monitora e alerta sobre atividades suspeitas (papel passivo/reativo); o IPS, além de detectar, atua ativamente bloqueando o tráfego malicioso. O firewall, por sua vez, filtra o tráfego conforme regras predefinidas.",
+      resolucao: "CERTO. O IDS monitora e alerta sobre atividades suspeitas (papel passivo); o IPS, além de detectar, atua ativamente bloqueando o tráfego malicioso. O firewall, por sua vez, filtra o tráfego conforme regras predefinidas.",
       fundamento: "Segurança de redes — sistemas de detecção e prevenção de intrusão.",
       macete: "IDS Detecta, IPS Previne. A inicial já entrega a função.",
       erroComum: "Inverter os papéis de IDS e IPS.",
@@ -447,7 +447,7 @@ const QUESTOES_PCAL_LOTE4 = [
       palavraCritica: "polícias penais (EC 104/2019)",
     },
     comentario: {
-      resolucao: "CERTO. A EC 104/2019 incluiu as polícias penais (federal, estaduais e distrital) no art. 144 da CF, vinculadas ao órgão administrador do sistema penal. O rol constitucional dos órgãos de segurança pública é considerado taxativo pelo STF.",
+      resolucao: "CERTO. A EC 104/2019 incluiu as polícias penais (federal, estaduais e distrital) no art. 144 da CF, vinculadas ao órgão administrador do sistema penal. O rol constitucional dos órgãos de segurança pública é considerado taxativo pelo STF. Atualização: a EC 142, de 3/12/2026, alterou este dispositivo. Na PC-PE vale o texto da data do edital (item 21.32).",
       fundamento: "CF, art. 144, incisos e § 5º-A (EC 104/2019); jurisprudência do STF (rol taxativo).",
       macete: "Polícia penal 'substituiu' o antigo agente penitenciário no plano constitucional.",
       erroComum: "Ignorar a EC 104/2019 e negar a previsão das polícias penais.",

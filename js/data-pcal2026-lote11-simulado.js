@@ -179,9 +179,9 @@ const QUESTOES_PCAL_LOTE11 = [
       palavraCritica: "apreender ≠ acessar conteúdo",
     },
     comentario: {
-      resolucao: "ERRADO. A apreensão lícita do aparelho NÃO autoriza, por si só, o acesso ao seu conteúdo. Conforme o STJ, a devassa de dados e conversas armazenadas em celular sem autorização judicial é ilícita, por violação à intimidade e ao sigilo de dados (CF, art. 5º, X e XII), contaminando a prova dela derivada.",
+      resolucao: "ERRADO. A apreensão lícita do aparelho NÃO autoriza, por si só, o acesso ao seu conteúdo. Conforme o STJ, a devassa de dados e conversas armazenadas em celular sem consentimento expresso do titular nem autorização judicial é ilícita, por violação à intimidade e ao sigilo de dados (CF, art. 5º, X e XII), contaminando a prova dela derivada. O STF fixou a mesma regra para o aparelho apreendido com o suspeito (Tema 977).",
       fundamento: "CF, art. 5º, X e XII; CPP, arts. 157 e 240; jurisprudência do STJ; Marco Civil da Internet.",
-      macete: "Apreendeu: ok. Vai ler o WhatsApp: só com ordem judicial.",
+      macete: "Apreender pode. Abrir o conteúdo: só com consentimento expresso ou ordem judicial.",
       erroComum: "Confundir a licitude da apreensão com a do acesso ao conteúdo.",
       comoBancaPensa: "Verdade + falso emendado: a premissa correta 'carrega' a conclusão errada."
     }

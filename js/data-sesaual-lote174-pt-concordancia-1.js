@@ -484,7 +484,7 @@ const QUESTOES_SESAUAL_LOTE174 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2017,
     origem: "CEBRASPE / PREF. SÃO LUIS-MA / 2017 — item do material Estratégia (Língua Portuguesa, Aula 07)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 85, probReaparecer: 0.7,
-    enunciado: "A estrutura administrativa e financeira era amparada por um conceito novo nos anos 60... No trecho do trecho, a expressão “era amparada” está no singular para concordar com a palavra “estrutura”, que é núcleo do sujeito.",
+    enunciado: "A estrutura administrativa e financeira era amparada por um conceito novo nos anos 60... No trecho, a expressão “era amparada” está no singular para concordar com a palavra “estrutura”, que é núcleo do sujeito.",
     gabarito: "C", pegadinha: "troca-conceito", palavraChave: "singular",
     cognitivo: {
       motivo: "Treinar 'era amparada' — núcleo 'estrutura' — ponto de voz passiva e locução verbal que a banca transforma em item.",
@@ -650,32 +650,6 @@ const QUESTOES_SESAUAL_LOTE174 = [
     },
     comentario: {
       resolucao: "D. 'há gravuras' = 'existem gravuras': o sentido e a correção se mantêm. 'podem haver' é erro; 'tinham' e 'existiu' mudam tempo ou concordância.",
-      fundamento: "Edital SESAU-AL, Língua Portuguesa — concordância verbal e nominal. Base: Estratégia, Língua Portuguesa, Aula 07.",
-      macete: "Ache o núcleo do sujeito ou o antecedente do 'que'.",
-      erroComum: "Concordar com o termo mais próximo.",
-      comoBancaPensa: "Concordância CEBRASPE.",
-    },
-  },
-  {
-    id: "PT-626", disciplina: "Língua Portuguesa", assunto: "Verbos impessoais (haver, fazer) × existir", subassunto: "'haja milho' — tempo e modo",
-    concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2023,
-    origem: "CEBRASPE / TJ-CE / 2023 — questão do material Estratégia (Língua Portuguesa, Aula 07)",
-    tipo: "ME", dificuldade: 3, tempoIdealSeg: 170, probReaparecer: 0.65,
-    enunciado: "Mas ninguém espere muito de um inverno assim tardio. Já se agradece de joelhos o pasto aparentemente garantido, o gado salvo. Mas não se espera que haja milho. Talvez feijão, desse precoce que dá em dois meses. E o algodão aguenta, provavelmente. Nada mais. Sem alteração da coerência das ideias do trecho CGIAl-I, a expressão de tempo e de modo verbal da oração \"haja milho\" (terceiro período do trecho) seria preservada caso a forma verbal \"haja\" fosse substituída por",
-    alternativas: [
-      "surge.",
-      "ocorrerá.",
-      "terá.",
-      "existira.",
-      "apareça.",
-    ],
-    gabarito: "E", pegadinha: "troca-conceito", palavraChave: "presente do subjuntivo",
-    cognitivo: {
-      motivo: "Treinar 'haja milho' — tempo e modo — ponto de verbos impessoais (haver, fazer) × existir que a banca transforma em item.",
-      palavraCritica: "presente do subjuntivo",
-    },
-    comentario: {
-      resolucao: "E. 'haja' está no presente do subjuntivo; só 'apareça' preserva o mesmo tempo e modo. As demais estão no indicativo ou em outro tempo.",
       fundamento: "Edital SESAU-AL, Língua Portuguesa — concordância verbal e nominal. Base: Estratégia, Língua Portuguesa, Aula 07.",
       macete: "Ache o núcleo do sujeito ou o antecedente do 'que'.",
       erroComum: "Concordar com o termo mais próximo.",
@@ -872,7 +846,7 @@ const QUESTOES_SESAUAL_LOTE174 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2023,
     origem: "CEBRASPE / CGDF / 2023 — questão do material Estratégia (Língua Portuguesa, Aula 07)",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 170, probReaparecer: 0.65,
-    enunciado: "As contribuições são o dispositivo previsto em lei para que a União faça frente às despesas da seguridade social, que compreende, como estabelecido na CF, os direitos relativos à previdência, à assistência social e à saúde. No trecho do trecho CB1A1-II, a flexão da forma verbal “compreende” na terceira pessoa do singular justifica-se, do ponto de vista semântico e sintático, pela concordância do verbo com o vocábulo",
+    enunciado: "As contribuições são o dispositivo previsto em lei para que a União faça frente às despesas da seguridade social, que compreende, como estabelecido na CF, os direitos relativos à previdência, à assistência social e à saúde. No trecho CB1A1-II, a flexão da forma verbal “compreende” na terceira pessoa do singular justifica-se, do ponto de vista semântico e sintático, pela concordância do verbo com o vocábulo",
     alternativas: [
       "“União”.",
       "“dispositivo”.",
@@ -897,7 +871,7 @@ const QUESTOES_SESAUAL_LOTE174 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2023,
     origem: "CEBRASPE / Prefeitura de São Cristóvão - SE / 2023 — questão do material Estratégia (Língua Portuguesa, Aula 07)",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 150, probReaparecer: 0.65,
-    enunciado: "Para chegar ao índice, a CMED observa fatores como a inflação dos últimos doze meses, mediante o Índice de Preços ao Consumidor Amplo (IPCA), a produtividade das indústrias de medicamentos, custos não captados pela inflação, como câmbio e tarifa de energia elétrica, e a concorrência de mercado, conforme determina o cálculo utilizado desde 2015. No trecho do trecho CB2A1-I, a forma verbal “determina” está flexionada na terceira pessoa do singular porque concorda com o termo",
+    enunciado: "Para chegar ao índice, a CMED observa fatores como a inflação dos últimos doze meses, mediante o Índice de Preços ao Consumidor Amplo (IPCA), a produtividade das indústrias de medicamentos, custos não captados pela inflação, como câmbio e tarifa de energia elétrica, e a concorrência de mercado, conforme determina o cálculo utilizado desde 2015. No trecho CB2A1-I, a forma verbal “determina” está flexionada na terceira pessoa do singular porque concorda com o termo",
     alternativas: [
       "“CMED”.",
       "“cálculo”.",

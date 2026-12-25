@@ -295,9 +295,9 @@ const QUESTOES_PCAL_LOTE131 = [
       palavraCritica: "facultativo",
     },
     comentario: {
-      resolucao: "ERRADO. \"Caber\" rege a preposição \"a\" (cabe A alguém), e \"gestão superior\" admite artigo: a + a gestão = à gestão. A crase é obrigatória. Facultativa ela só é diante de pronome possessivo, nome próprio feminino ou depois de \"até\".",
+      resolucao: "ERRADO. \"Caber\" rege a preposição \"a\" (cabe A alguém), e \"gestão superior\" admite artigo: a + a gestão = à gestão. A crase é obrigatória. Facultativa ela só é diante de possessivo feminino no singular, nome próprio feminino ou depois de \"até\".",
       fundamento: "Crase obrigatória.",
-      macete: "Casos facultativos: possessivo, nome de mulher, 'até'. Fora disso, decida pela regência.",
+      macete: "Casos facultativos: possessivo feminino no singular, nome de mulher, 'até'. Fora disso, decida pela regência.",
       erroComum: "Generalizar a facultatividade.",
       comoBancaPensa: "Aplica a facultatividade fora dos seus casos.",
     },

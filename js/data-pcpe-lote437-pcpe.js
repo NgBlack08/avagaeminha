@@ -282,7 +282,7 @@ const QUESTOES_PCPE_LOTE437 = [
     "comentario": {
       "resolucao": "D. A inteligência emocional ajuda nas relações consigo e com os outros.\n\nAlternativa por alternativa:\nA) Errada: Goleman popularizou o conceito, não o formulou em 1990.\nB) Errada: O texto trata de capacidade que se desenvolve e interfere no pensamento.\nC) Errada: Abrange também as emoções alheias.\nD) Certa: Orienta pensamento e comportamento e melhora o trato com outras pessoas.\nE) Errada: O texto não diz que seja o único fator de sucesso.",
       "fundamento": "Compreensão global\n\nO texto define inteligência emocional como a capacidade de reconhecer, compreender, usar e gerenciar emoções próprias e alheias, para orientar pensamento e comportamento e agir com empatia. Disso decorre sua utilidade nas relações internas e nas relações com os outros. Afirmações com “unicamente”, “exclusivamente” e “imutável” exageram o conteúdo, e a autoria científica de 1990 não é atribuída a Goleman. Por isso, só a alternativa D fica dentro do que o trecho efetivamente sustenta, sem extrapolar.",
-      "macete": "Cuidado com palavras absolutas.",
+      "macete": "Confira quem criou, quem divulgou e até onde vai cada afirmação.",
       "erroComum": "Confundir quem popularizou com quem criou.",
       "comoBancaPensa": "Contrasta o dito e o exagero."
     },

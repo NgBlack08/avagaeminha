@@ -74,7 +74,7 @@ const QUESTOES_PCAL_LOTE98 = [
 
   {
     ...BASE98,
-    id: "DP-212", subassunto: "Derivado de DP-176, DP-169, DP-203 e DP-205 — fontes e reserva legal",
+    id: "DP-212", subassunto: "Fontes e reserva legal",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca do princípio da legalidade penal e das fontes do Direito Penal, considere as seguintes afirmações:\n\nI. Decretos regulamentares podem prever penas, desde que baseados na lei.\nII. As medidas provisórias são admitidas em matéria penal apenas se conferirem tratamento mais favorável ao réu.\nIII. Em razão do princípio da legalidade, os costumes não podem ser fonte formal imediata do Direito Penal, de modo que não criam nem agravam condutas puníveis.\nIV. A Constituição Federal de 1988 cria diretamente tipos penais ao estabelecer que a prática do racismo constitui crime inafiançável e imprescritível.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -100,7 +100,7 @@ const QUESTOES_PCAL_LOTE98 = [
 
   {
     ...BASE98,
-    id: "DP-213", subassunto: "Derivado de DP-206, DP-164, DP-158 e DP-168 — alcance da legalidade",
+    id: "DP-213", subassunto: "Alcance da legalidade",
     dificuldade: 3, tempoIdealSeg: 125,
     enunciado: "Acerca do alcance do princípio da legalidade penal, considere as seguintes afirmações:\n\nI. O princípio da anterioridade é desdobramento essencial da legalidade e encontra fundamento no mesmo dispositivo constitucional que a consagra.\nII. O princípio da legalidade impede a retroatividade da lei penal, mesmo se mais benéfica.\nIII. Em razão do princípio da legalidade penal, a tipificação de conduta como crime deve ser feita por meio de lei em sentido material, não se exigindo, em regra, a lei em sentido formal.\nIV. O princípio da legalidade limita o uso da analogia em matéria penal.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -126,7 +126,7 @@ const QUESTOES_PCAL_LOTE98 = [
 
   {
     ...BASE98,
-    id: "DP-214", subassunto: "Derivado de DP-160, DP-066, DP-211 e DP-185 — princípios limitadores da tipicidade",
+    id: "DP-214", subassunto: "Princípios limitadores da tipicidade",
     dificuldade: 3, tempoIdealSeg: 135,
     enunciado: "Acerca dos princípios que limitam a tipicidade penal, considere as seguintes afirmações:\n\nI. Conforme jurisprudência assente do STF, o princípio da insignificância descaracteriza a tipicidade penal em seu caráter material.\nII. Conforme o STF, a aplicação do princípio da insignificância exige apenas a constatação do pequeno valor econômico da coisa subtraída.\nIII. O princípio da adequação social autoriza o julgador a revogar o tipo penal incriminador sempre que a conduta descrita for amplamente tolerada pela sociedade.\nIV. O STF e o STJ admitem os crimes de perigo abstrato, desde que a experiência demonstre que a conduta é, por si, perigosa.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -152,7 +152,7 @@ const QUESTOES_PCAL_LOTE98 = [
 
   {
     ...BASE98,
-    id: "DP-215", subassunto: "Derivado de DP-155, DP-190, DP-183 e DP-069 — alteridade, intranscendência e humanidade",
+    id: "DP-215", subassunto: "Alteridade, intranscendência e humanidade",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos princípios da alteridade, da intranscendência e da humanidade, considere as seguintes afirmações:\n\nI. Um jovem que pratica a automutilação devido a penitências religiosas será punido por ofender a sua integridade física, consoante os princípios da lesividade e alteridade.\nII. O princípio da intranscendência pressupõe que o Direito Penal só pode incidir nas hipóteses em que há lesão ou risco de lesão a um bem jurídico.\nIII. Os efeitos civis do crime podem atingir os sucessores do condenado, até o limite do valor do patrimônio herdado.\nIV. A vedação a que alguém seja submetido a tortura ou a tratamento desumano ou degradante não admite exceção, ainda que em estado de defesa ou de sítio.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -178,7 +178,7 @@ const QUESTOES_PCAL_LOTE98 = [
 
   {
     ...BASE98,
-    id: "DP-216", subassunto: "Derivado de DP-154, DP-208, DP-178 e DP-182 — princípios constitucionais penais",
+    id: "DP-216", subassunto: "Princípios constitucionais penais",
     dificuldade: 2, tempoIdealSeg: 120,
     enunciado: "Acerca dos princípios constitucionais aplicáveis ao Direito Penal, considere as seguintes afirmações:\n\nI. O princípio da individualização da pena se manifesta nas fases legislativa, judicial e administrativa.\nII. Em razão do princípio da isonomia, a lei não pode estabelecer distinções entre adultos e adolescentes no regime de responsabilização por atos infracionais e crimes.\nIII. Os mandados de criminalização impõem ao legislador o dever de criminalizar condutas que atentem contra bens fundamentais.\nIV. O princípio da humanidade veda as penas de morte, de caráter perpétuo e de banimento, mesmo em caso de guerra declarada.\n\nAssinale a alternativa correta:",
     alternativas: [

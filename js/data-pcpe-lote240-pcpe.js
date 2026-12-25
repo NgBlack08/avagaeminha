@@ -367,7 +367,7 @@ const QUESTOES_PCPE_LOTE240 = [
     "dificuldade": 2,
     "tempoIdealSeg": 90,
     "probReaparecer": 0.65,
-    "enunciado": "Uma corregedoria pretende avaliar a percepção dos profissionais de segurança pública sobre a eficácia dos treinamentos de abordagem e uso progressivo da força realizados no estado. Para isso, seria necessário ouvir policiais de diferentes instituições, níveis hierárquicos e regiões de atuação.\n\nEntretanto, o número total de profissionais é muito elevado, e não há recursos suficientes para entrevistar todos. A fim de garantir que os principais grupos existentes na população sejam proporcionalmente representados na pesquisa, a equipe responsável deverá dividir os policiais em grupos — por exemplo, Polícia Militar, Polícia Civil, Polícia Penal e Polícia Técnico-Científica — e selecionar participantes de cada grupo.",
+    "enunciado": "Uma corregedoria pretende avaliar a percepção dos profissionais de segurança pública sobre a eficácia dos treinamentos de abordagem e uso progressivo da força realizados no estado. Para isso, seria necessário ouvir policiais de diferentes instituições, níveis hierárquicos e regiões de atuação.\n\nEntretanto, o número total de profissionais é muito elevado, e não há recursos suficientes para entrevistar todos. A fim de garantir que os principais grupos existentes na população sejam proporcionalmente representados na pesquisa, a equipe responsável deverá dividir os policiais em grupos — por exemplo, Polícia Militar, Polícia Civil, Polícia Penal e Polícia Técnico-Científica — e selecionar participantes de cada grupo.\n\nNessa situação, a técnica de amostragem mais adequada é a",
     "alternativas": [
       "amostragem aleatória simples.",
       "amostragem sistemática.",

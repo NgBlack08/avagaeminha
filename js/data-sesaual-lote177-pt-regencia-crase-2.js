@@ -187,7 +187,7 @@ const QUESTOES_SESAUAL_LOTE177 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2018,
     origem: "CEBRASPE / ABIN / 2018 — item do material Estratégia (Língua Portuguesa, Aula 08)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 100, probReaparecer: 0.7,
-    enunciado: "Se praticada por autoridade superior, a espionagem pode configurar, além de infração penal, crime de responsabilidade, que, a despeito do nome, não tem natureza de crime em sentido técnico, mas, sim, de infração política sujeita a cassação de mandato e suspensão de direitos políticos. O paralelismo sintático do trecho do trecho seria prejudicado se fosse inserido sinal indicativo de crase em “a cassação”.",
+    enunciado: "Se praticada por autoridade superior, a espionagem pode configurar, além de infração penal, crime de responsabilidade, que, a despeito do nome, não tem natureza de crime em sentido técnico, mas, sim, de infração política sujeita a cassação de mandato e suspensão de direitos políticos. O paralelismo sintático do trecho seria prejudicado se fosse inserido sinal indicativo de crase em “a cassação”.",
     gabarito: "C", pegadinha: "troca-conceito", palavraChave: "paralelismo",
     cognitivo: {
       motivo: "Treinar 'sujeita a cassação ... e suspensão' — ponto de crase que a banca transforma em item.",

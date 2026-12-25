@@ -61,7 +61,7 @@ const QUESTOES_PCAL_LOTE86 = [
       palavraCritica: "em benefício do interesse público",
     },
     comentario: {
-      resolucao: "CERTO. O art. 78 do CTN define poder de polícia como a atividade da administração que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato em razão de interesse público concernente à segurança, à higiene, à ordem, aos costumes, entre outros. O enunciado é a síntese doutrinária dessa definição. Guarde os quatro atributos do poder de polícia, que costumam ser cobrados em seguida: discricionariedade (nem sempre), autoexecutoriedade (nem sempre), coercibilidade e exigibilidade.",
+      resolucao: "CERTO. O art. 78 do CTN define poder de polícia como a atividade da administração que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato em razão de interesse público concernente à segurança, à higiene, à ordem, aos costumes, entre outros. O enunciado é a síntese doutrinária dessa definição. Guarde os atributos do poder de polícia: discricionariedade (nem sempre), autoexecutoriedade (nem sempre) e coercibilidade.",
       fundamento: "CTN, art. 78.",
       macete: "Poder de polícia limita a liberdade individual em nome do interesse coletivo.",
       erroComum: "Confundir com poder disciplinar, que se volta para dentro da administração.",
@@ -130,8 +130,8 @@ const QUESTOES_PCAL_LOTE86 = [
       palavraCritica: "chefe de repartição",
     },
     comentario: {
-      resolucao: "CERTO. O art. 141, III, da Lei 8.112/1990 atribui ao CHEFE DA REPARTIÇÃO e às demais autoridades na forma dos regimentos ou regulamentos a aplicação das penalidades de advertência e de suspensão de até 30 dias. Sendo a autoridade legalmente indicada, o elemento COMPETÊNCIA (ou sujeito) está satisfeito. Vale reter a escala completa, que a banca costuma embaralhar: demissão, cassação de aposentadoria e destituição de cargo em comissão cabem ao Presidente da República, aos Presidentes das Casas do Legislativo e dos Tribunais Federais e ao Procurador-Geral da República (inciso I); suspensão superior a 30 dias, às autoridades administrativas de hierarquia imediatamente inferior (inciso II).",
-      fundamento: "Lei 8.112/1990, art. 141, I a III.",
+      resolucao: "CERTO. O art. 141, III, da Lei 8.112/1990 atribui ao CHEFE DA REPARTIÇÃO e às demais autoridades na forma dos regimentos ou regulamentos a aplicação das penalidades de advertência e de suspensão de até 30 dias. Sendo a autoridade legalmente indicada, o elemento COMPETÊNCIA (ou sujeito) está satisfeito. Vale reter a escala completa, que a banca costuma embaralhar: demissão e cassação de aposentadoria ou disponibilidade cabem ao Presidente da República, aos Presidentes das Casas do Legislativo e dos Tribunais Federais e ao Procurador-Geral da República (inciso I); suspensão superior a 30 dias, às autoridades administrativas de hierarquia imediatamente inferior (inciso II); destituição de cargo em comissão, a quem fez a nomeação (inciso IV).",
+      fundamento: "Lei 8.112/1990, art. 141, I a IV.",
       macete: "Advertência e suspensão até 30 dias: chefe da repartição.",
       erroComum: "Supor que toda punição disciplinar exige autoridade máxima.",
       comoBancaPensa: "Traz um dos cinco elementos do ato e um caso simples; a próxima versão troca a penalidade por demissão.",
@@ -316,7 +316,7 @@ const QUESTOES_PCAL_LOTE86 = [
       palavraCritica: "finalidade genérica",
     },
     comentario: {
-      resolucao: "CERTO. O princípio da ESPECIALIDADE rege a administração indireta: as entidades descentralizadas são criadas por lei, ou têm sua criação autorizada por lei, para desempenhar finalidade ESPECÍFICA e determinada, e não podem se desviar dela. Uma empresa pública com objeto genérico frustraria o controle do Legislativo sobre a descentralização — a lei autorizadora perderia o sentido se a entidade pudesse atuar em qualquer campo. Daí decorre também a necessidade de nova lei para alterar a finalidade e a exigência de autorização legislativa específica para criar subsidiárias (CF, art. 37, XX).",
+      resolucao: "CERTO. O princípio da ESPECIALIDADE rege a administração indireta: as entidades descentralizadas são criadas por lei, ou têm sua criação autorizada por lei, para desempenhar finalidade ESPECÍFICA e determinada, e não podem se desviar dela. Uma empresa pública com objeto genérico frustraria o controle do Legislativo sobre a descentralização — a lei autorizadora perderia o sentido se a entidade pudesse atuar em qualquer campo. Daí decorre também a necessidade de nova lei para alterar a finalidade e a exigência de autorização legislativa para criar subsidiárias (CF, art. 37, XX).",
       fundamento: "CF, art. 37, XIX e XX; princípio da especialidade.",
       macete: "Entidade descentralizada nasce com endereço fixo: a finalidade da lei que a autorizou.",
       erroComum: "Confundir especialidade com especialização técnica do quadro de pessoal.",
@@ -412,7 +412,7 @@ const QUESTOES_PCAL_LOTE86 = [
       palavraCritica: "desde que explique",
     },
     comentario: {
-      resolucao: "ERRADO. A Constituição não exige justificativa alguma. O art. 5º, LXII, determina que a prisão de qualquer pessoa e o local onde se encontre sejam comunicados imediatamente ao juiz competente E À FAMÍLIA DO PRESO OU À PESSOA POR ELE INDICADA; e o LXIII assegura ao preso a assistência da família e de advogado. A indicação é livre — pode recair sobre amigo, vizinho, empregador, quem o preso quiser —, e condicioná-la a explicações esvaziaria a garantia justamente para quem mais precisa dela, o preso sem vínculos familiares próximos. Mesma família de pegadinha do LE-301: enxertar um 'desde que' onde a norma nada condiciona.",
+      resolucao: "ERRADO. A Constituição não exige justificativa alguma. O art. 5º, LXII, determina que a prisão de qualquer pessoa e o local onde se encontre sejam comunicados imediatamente ao juiz competente E À FAMÍLIA DO PRESO OU À PESSOA POR ELE INDICADA; e o LXIII assegura ao preso a assistência da família e de advogado. A indicação é livre — pode recair sobre amigo, vizinho, empregador, quem o preso quiser —, e condicioná-la a explicações esvaziaria a garantia justamente para quem mais precisa dela, o preso sem vínculos familiares próximos. A pegadinha é enxertar um 'desde que' onde a norma nada condiciona.",
       fundamento: "CF, art. 5º, LXII e LXIII.",
       macete: "A pessoa indicada é escolha livre do preso, sem prestação de contas.",
       erroComum: "Aceitar a condicionante por soar razoável do ponto de vista administrativo.",

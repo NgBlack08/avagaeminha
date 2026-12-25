@@ -371,7 +371,7 @@ const QUESTOES_PCPE_LOTE323 = [
     "probReaparecer": 0.65,
     "enunciado": "João prestou concurso público para o cargo de Agente da Polícia Civil de Pernambuco, regido pela LC nº 137. Ele foi aprovado nas provas objetivas e discursivas, mas ficou fora do quantitativo de candidatos convocáveis para a segunda etapa. Maria, já servidora da carreira e estável, encontra-se em processo de desenvolvimento funcional. Ela concluiu um curso de pós-graduação lato sensu e, simultaneamente, encontra-se cumprindo período de suspensão disciplinar aplicada há dois meses. Já o servidor Carlos pretende concorrer à progressão por elevação de nível, apresentando um certificado de curso de pós-graduação que já havia sido utilizado quando participou do concurso público para ingresso na carreira.\n\nCom base na LC nº 137/2008, é correto afirmar que:",
     "alternativas": [
-      "oão tem direito subjetivo de participar do curso de formação, pois foi aprovado na primeira etapa, independentemente do quantitativo previsto em edital.",
+      "João tem direito subjetivo de participar do curso de formação, pois foi aprovado na primeira etapa, independentemente do quantitativo previsto em edital.",
       "Maria pode concorrer à progressão funcional, pois o curso de pós-graduação lato sensu atende ao requisito de qualificação previsto na lei.",
       "A suspensão disciplinar não impede a participação de Maria na progressão, desde que o curso tenha relação com suas funções.",
       "Carlos poderá utilizar o mesmo certificado para nova progressão, desde que tenha sido apresentado há mais de dois anos.",

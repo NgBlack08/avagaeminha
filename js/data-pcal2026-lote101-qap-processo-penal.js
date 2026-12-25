@@ -354,8 +354,8 @@ const QUESTOES_PCAL_LOTE101 = [
       palavraCritica: "de ofício",
     },
     comentario: {
-      resolucao: "ERRADO. Nos crimes de ação pública condicionada à representação, como a ameaça (CP, art. 147, parágrafo único), o inquérito NÃO PODERÁ SEM ELA SER INICIADO (CPP, art. 5º, § 4º). A autoridade não age de ofício: depende da manifestação de vontade da vítima. Sendo crime de menor potencial ofensivo, o procedimento será o termo circunstanciado da Lei 9.099/1995, que também exige a representação para prosseguir.",
-      fundamento: "CPP, art. 5º, § 4º; CP, art. 147; Lei 9.099/1995, arts. 69 e 75.",
+      resolucao: "ERRADO. Nos crimes de ação pública condicionada à representação, como a ameaça (CP, art. 147, § 2º), o inquérito NÃO PODERÁ SEM ELA SER INICIADO (CPP, art. 5º, § 4º). A autoridade não age de ofício: depende da manifestação de vontade da vítima. Sendo crime de menor potencial ofensivo, o procedimento será o termo circunstanciado da Lei 9.099/1995, que também exige a representação para prosseguir. Exceção: a ameaça contra a mulher por razões da condição do sexo feminino é de ação incondicionada (CP, art. 147, §§ 1º e 2º).",
+      fundamento: "CPP, art. 5º, § 4º; CP, art. 147, § 2º; Lei 9.099/1995, arts. 69 e 75.",
       macete: "Condicionada: sem representação, nem inquérito.",
       erroComum: "Achar que o flagrante dispensa a representação.",
       comoBancaPensa: "O próprio comando dá a pista (ação condicionada), e o item a ignora.",
@@ -423,8 +423,8 @@ const QUESTOES_PCAL_LOTE101 = [
       palavraCritica: "dados cadastrais",
     },
     comentario: {
-      resolucao: "CERTO. O art. 13-A do CPP, incluído pela Lei 13.344/2016, permite ao membro do Ministério Público ou ao delegado de polícia requisitar, de quaisquer órgãos do poder público ou de EMPRESAS DA INICIATIVA PRIVADA, dados e informações cadastrais da vítima ou de suspeitos, nos crimes dos arts. 148, 149, 149-A, 158, § 3º, e 159 do CP. A extorsão mediante sequestro (art. 159) está na lista. Dados cadastrais (nome, filiação, endereço) não são protegidos pela reserva de jurisdição; o conteúdo de comunicações e a localização por sinal de celular (art. 13-B) seguem outro regime.",
-      fundamento: "CPP, arts. 13-A e 13-B (Lei 13.344/2016); CP, art. 159.",
+      resolucao: "CERTO. O art. 13-A do CPP, incluído pela Lei 13.344/2016, permite ao membro do Ministério Público ou ao delegado de polícia requisitar, de quaisquer órgãos do poder público ou de EMPRESAS DA INICIATIVA PRIVADA, dados e informações cadastrais da vítima ou de suspeitos, nos crimes dos arts. 148, 149, 149-A, 158, § 3º, e 159 do CP e no art. 239 do ECA. A extorsão mediante sequestro (art. 159) está na lista. Dados cadastrais (nome, filiação, endereço) não são protegidos pela reserva de jurisdição; o conteúdo de comunicações e a localização por sinal de celular (art. 13-B) seguem outro regime.",
+      fundamento: "CPP, arts. 13-A e 13-B (Lei 13.344/2016); CP, art. 159; ECA, art. 239.",
       macete: "Sequestro, cárcere, tráfico de pessoas, extorsão com restrição de liberdade: dados cadastrais sem juiz.",
       erroComum: "Exigir ordem judicial para qualquer dado de pessoa.",
       comoBancaPensa: "Expressão forte ('independentemente de autorização judicial') que soa como erro e é a letra da lei.",
@@ -636,11 +636,11 @@ const QUESTOES_PCAL_LOTE101 = [
       palavraCritica: "identidade civil",
     },
     comentario: {
-      resolucao: "CERTO. Embora o furto simples tenha pena máxima de 4 anos (o que, em regra, não admitiria preventiva pelo art. 313, I), o § 1º do art. 313 do CPP admite a prisão preventiva quando houver dúvida sobre a identidade civil da pessoa ou quando esta não fornecer elementos suficientes para esclarecê-la. O preso deve ser colocado imediatamente em liberdade após a identificação, salvo se outra hipótese recomendar a manutenção.",
+      resolucao: "CERTO. O § 1º do art. 313 do CPP admite a prisão preventiva quando houver dúvida sobre a identidade civil da pessoa ou quando esta não fornecer elementos suficientes para esclarecê-la. O preso deve ser colocado imediatamente em liberdade após a identificação, salvo se outra hipótese recomendar a manutenção. Atualização: a Lei 15.397/2026 elevou a pena máxima do furto simples de 4 para 6 anos, de modo que hoje o crime também cabe no art. 313, I (pena máxima superior a 4 anos). A hipótese do § 1º continua autônoma e não depende da pena.",
       fundamento: "CPP, art. 313, I e § 1º.",
       macete: "Sem saber quem é: preventiva possível, até identificar.",
-      erroComum: "Descartar a preventiva só porque a pena máxima não passa de 4 anos.",
-      comoBancaPensa: "Usa crime de pena baixa para o candidato descartar a preventiva sem lembrar da hipótese do § 1º.",
+      erroComum: "Descartar a preventiva por achar que o furto simples ainda tem pena máxima de 4 anos.",
+      comoBancaPensa: "Cobra a hipótese do § 1º num crime que o candidato associa a pena baixa.",
     },
   },
 
@@ -706,7 +706,7 @@ const QUESTOES_PCAL_LOTE101 = [
       palavraCritica: "somente",
     },
     comentario: {
-      resolucao: "CERTO. A prisão temporária (Lei 7.960/1989) só cabe nos crimes listados no art. 1º, III, da lei (homicídio doloso, sequestro, roubo, extorsão, estupro, tráfico, organização criminosa etc.) e nos hediondos e equiparados (Lei 8.072/1990, art. 2º, § 4º). Além disso, o STF (ADIs 3.360 e 4.109) exigiu a soma dos requisitos: imprescindibilidade para a investigação, fundadas razões de autoria ou participação num dos crimes do rol, fatos novos ou contemporâneos e adequação da medida.",
+      resolucao: "CERTO. A prisão temporária (Lei 7.960/1989) só cabe nos crimes listados no art. 1º, III, da lei (homicídio doloso, sequestro, roubo, extorsão, estupro, tráfico, associação criminosa — no texto, 'quadrilha ou bando' —, terrorismo etc.) e nos hediondos e equiparados (Lei 8.072/1990, art. 2º, § 4º). Além disso, o STF (ADIs 3.360 e 4.109) exigiu a soma dos requisitos: imprescindibilidade para a investigação, fundadas razões de autoria ou participação num dos crimes do rol, fatos novos ou contemporâneos e adequação da medida. Organização criminosa não está no rol da Lei 7.960: só entra quando é hedionda (Lei 8.072/1990, arts. 1º, parágrafo único, V, e 2º, § 4º).",
       fundamento: "Lei 7.960/1989, art. 1º; Lei 8.072/1990, art. 2º, § 4º; STF, ADIs 3.360 e 4.109.",
       macete: "Temporária: só no inquérito, só nos crimes da lista.",
       erroComum: "Marcar ERRADO por causa do 'somente'.",
@@ -777,7 +777,7 @@ const QUESTOES_PCAL_LOTE101 = [
     },
     comentario: {
       resolucao: "ERRADO. Há dois problemas. Primeiro, o juiz não pode converter o flagrante em preventiva de ofício: a medida depende de requerimento do MP ou de representação da autoridade policial (CPP, arts. 282, § 2º, 311; STF, HC 188.888). Segundo, a gravidade abstrata do crime — tráfico, no caso — não fundamenta, sozinha, a prisão preventiva; é preciso demonstrar concretamente o perigo gerado pelo estado de liberdade (art. 312 e art. 315, § 2º). A hediondez ou a equiparação a hediondo não altera isso.",
-      fundamento: "CPP, arts. 282, § 2º, 311, 312 e 315, § 2º; STF, HC 188.888.",
+      fundamento: "CPP, arts. 282, § 2º, 311, 312, caput e § 4º (Lei 15.272/2025), e 315, § 2º; STF, HC 188.888.",
       macete: "Preventiva: precisa de pedido e de fundamento concreto.",
       erroComum: "Aceitar a gravidade do crime como fundamento suficiente.",
       comoBancaPensa: "Dá uma justificativa que soa razoável, mas que a lei e os tribunais rejeitam.",
@@ -802,8 +802,8 @@ const QUESTOES_PCAL_LOTE101 = [
       palavraCritica: "por si só",
     },
     comentario: {
-      resolucao: "CERTO. A CF (art. 5º, XLIII) torna inafiançáveis o racismo, a tortura, o tráfico, o terrorismo e os hediondos, mas inafiançável quer dizer apenas que não se concede liberdade MEDIANTE FIANÇA. Nada impede a liberdade provisória SEM fiança, com ou sem medidas cautelares. O STF declarou inconstitucionais as vedações abstratas de liberdade provisória (ADI 3.112, no Estatuto do Desarmamento; HC 104.339, na Lei de Drogas), e a Lei 11.464/2007 retirou essa vedação da Lei dos Crimes Hediondos. A prisão só se mantém se houver fundamento concreto do art. 312.",
-      fundamento: "CF, art. 5º, XLIII; CPP, arts. 310, III, e 312; STF, ADI 3.112 e HC 104.339.",
+      resolucao: "CERTO. A CF torna inafiançáveis o racismo (art. 5º, XLII), a tortura, o tráfico, o terrorismo e os hediondos (XLIII), mas inafiançável quer dizer apenas que não se concede liberdade MEDIANTE FIANÇA. Nada impede a liberdade provisória SEM fiança, com ou sem medidas cautelares. O STF declarou inconstitucionais as vedações abstratas de liberdade provisória (ADI 3.112, no Estatuto do Desarmamento; HC 104.339, na Lei de Drogas), e a Lei 11.464/2007 retirou essa vedação da Lei dos Crimes Hediondos. A prisão só se mantém se houver fundamento concreto do art. 312.",
+      fundamento: "CF, art. 5º, XLII e XLIII; CPP, arts. 310, III, e 312; STF, ADI 3.112 e HC 104.339.",
       macete: "Inafiançável ≠ não pode ser solto. Pode, sem fiança.",
       erroComum: "Concluir que crime hediondo impede liberdade provisória.",
       comoBancaPensa: "Item longo e verdadeiro sobre um tema em que o reflexo leva ao erro.",

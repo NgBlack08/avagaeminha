@@ -939,28 +939,6 @@ const QUESTOES_PCAL_LOTE119 = [
     },
   },
 
-  {
-    ...BASE119,
-    id: "RL-276", assunto: "Equivalências lógicas",
-    subassunto: "Construção a partir de duas proposições (gabarito do material)",
-    origem: "CEBRASPE 2023 (prova não identificada no caderno) — caderno do curso (Raciocínio Lógico), gabarito do material",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "P: “Se a pessoa trabalha com o que gosta e está de férias, então é feliz ou está de férias.” Considerando a proposição P precedente, julgue o item seguinte. A proposição P pode ser obtida pela aplicação da propriedade distributiva da conjunção sobre a condicional, utilizando-se as proposições “A pessoa está de férias.” e “Se a pessoa trabalha com o que gosta, é feliz.”.",
-    gabarito: "C",
-    pegadinha: "troca-conceito",
-    palavraChave: "propriedade distributiva",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: construção a partir de duas proposições (gabarito do material).",
-      palavraCritica: "propriedade distributiva",
-    },
-    comentario: {
-      resolucao: "CERTO, segundo o gabarito. Com F = 'está de férias' e (T → H) = 'se trabalha com o que gosta, é feliz', a banca entende que 'distribuir' a conjunção com F sobre o condicional põe F nos dois lados: (T ∧ F) → (H ∨ F), que é a proposição P. Trata-se de uma construção formal aceita pela banca, e não de uma equivalência usual de manual.",
-      fundamento: "Distributividade (como aplicada pela banca).",
-      macete: "Siga a montagem: F entra com 'e' no antecedente e com 'ou' no consequente.",
-      erroComum: "Procurar uma equivalência clássica e não achar.",
-      comoBancaPensa: "Usa nomenclatura pouco comum.",
-    },
-  },
 
   {
     ...BASE119,

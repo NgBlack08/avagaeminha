@@ -14,7 +14,7 @@ const QUESTOES_SESAUAL_LOTE175 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2024,
     origem: "CEBRASPE / PREFEITURA CAMAÇARI / 2024 — questão do material Estratégia (Língua Portuguesa, Aula 07)",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 150, probReaparecer: 0.65,
-    enunciado: "A respeito de ambientes saudáveis para o trabalho, 66% dos trabalhadores disseram que as empresas em que trabalham estabelecem limites de horas de trabalho ou número de turnos, e 55% afirmaram que seus empregadores permitem flexibilidade e pausas para descanso ou prática de exercícios. No primeiro período do trecho do trecho CG1A1, a flexão da forma verbal “estabelecem” na terceira pessoa do plural justifica-se pela sua concordância com",
+    enunciado: "A respeito de ambientes saudáveis para o trabalho, 66% dos trabalhadores disseram que as empresas em que trabalham estabelecem limites de horas de trabalho ou número de turnos, e 55% afirmaram que seus empregadores permitem flexibilidade e pausas para descanso ou prática de exercícios. No primeiro período do trecho CG1A1, a flexão da forma verbal “estabelecem” na terceira pessoa do plural justifica-se pela sua concordância com",
     alternativas: [
       "“limites”.",
       "“ambientes”.",
@@ -795,7 +795,7 @@ const QUESTOES_SESAUAL_LOTE175 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2016,
     origem: "CEBRASPE / FUB / 2016 — item do material Estratégia (Língua Portuguesa, Aula 07)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 85, probReaparecer: 0.7,
-    enunciado: "De acordo com o texto acima, julgue o seguinte item. Mantêm-se a correção gramatical e as informações originais do trecho ao se substituir “Trata-se de normas indumentárias” por Situações como essas se tratam de.",
+    enunciado: "Julgue o seguinte item. Mantêm-se a correção gramatical e as informações originais do trecho ao se substituir “Trata-se de normas indumentárias” por Situações como essas se tratam de.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "trata-se de",
     cognitivo: {
       motivo: "Treinar 'Situações ... se tratam de' — ponto de tratar-se de e sujeito indeterminado que a banca transforma em item.",

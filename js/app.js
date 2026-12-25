@@ -2105,6 +2105,12 @@ function iniciarTimersVisiveis() {
   }, 1000);
 }
 
+/* Em cerca de mil comentários de Português o "fundamento" é só a citação da
+   fonte ("Edital SESAU-AL… Aula 10"): não ensina nada e, no modo compacto,
+   era a única explicação à vista. Mesma regra da ficha (RE_CITACAO). */
+function fundamentoUtil(c) {
+  return !!(c && c.fundamento) && !RE_CITACAO.test(c.fundamento);
+}
 async function responder(qid, resposta) {
   const ui = qUI[qid];
   if (!ui || ui.respondida) return;
@@ -2260,7 +2266,7 @@ async function responder(qid, resposta) {
       <div class="comentario">
         ${vigenciaBlocoHtml(q)}
         <section class="bloco por-que"><b>Por quê</b><p>${escapeHtml(c.resolucao)}</p>
-          ${c.fundamento ? `<blockquote class="q-fund">${escapeHtml(c.fundamento)}<span class="src">Fundamento</span></blockquote>` : ""}
+          ${fundamentoUtil(c) ? `<blockquote class="q-fund">${escapeHtml(c.fundamento)}<span class="src">Fundamento</span></blockquote>` : ""}
         </section>
         ${c.erroComum ? `<section class="bloco pegadinha"><b>A pegadinha</b><p>${escapeHtml(c.erroComum)}</p></section>` : ""}
         ${mais.trim() ? `<details class="mais-item"><summary>Mais sobre este item</summary><div class="mais-corpo">${mais}</div></details>` : ""}
@@ -2269,7 +2275,7 @@ async function responder(qid, resposta) {
     slot.innerHTML = (andaime.compacto ? `
       <div class="comentario andaime-compacto" data-andaime="avancado">
         <div class="andaime-cab"><span class="andaime-selo">Domínio confirmado · Modo compacto</span><span class="hint">Acerto com certeza em tema forte</span></div>
-        ${c.fundamento
+        ${fundamentoUtil(c)
           ? `<blockquote class="q-fund">${escapeHtml(c.fundamento)}<span class="src">Fundamento</span></blockquote>`
           : `<section class="bloco por-que"><b>Por quê</b><p>${escapeHtml(c.resolucao)}</p></section>`}
         <div class="andaime-rodape">
@@ -3064,7 +3070,7 @@ function provaRevisaoHtml(d, i) {
     ${!c ? `<div class="comentario"><div class="bloco">Explicação indisponível — não foi possível carregar os comentários desta disciplina. Recarregue a página para tentar de novo.</div></div>` : `
     <div class="comentario">
       <div class="bloco"><b>Resolução</b><span class="pre">${escapeHtml(c.resolucao)}</span></div>
-      <div class="bloco"><b>Fundamento legal</b><span class="pre">${escapeHtml(c.fundamento)}</span></div>
+      ${fundamentoUtil(c) ? `<div class="bloco"><b>Fundamento legal</b><span class="pre">${escapeHtml(c.fundamento)}</span></div>` : ""}
       ${c.jurisprudencia ? `<div class="bloco"><b>Jurisprudência</b>${escapeHtml(c.jurisprudencia)}</div>` : ""}
       <div class="bloco"><b>Macete</b>${escapeHtml(c.macete)}</div>
       <div class="bloco"><b>Como a banca pensa</b>${escapeHtml(c.comoBancaPensa)}</div>

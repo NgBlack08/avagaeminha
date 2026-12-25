@@ -20,18 +20,18 @@ const QUESTOES_PCAL_LOTE42 = [
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (padrão de provas anteriores em Windows 10/11)",
     tipo: "CE", dificuldade: 1, tempoIdealSeg: 45, probReaparecer: 0.82,
-    enunciado: "No Menu Iniciar do Windows 11, é possível arrastar um ícone de aplicativo fixado sobre outro para criar automaticamente uma pasta, recurso que não existia da mesma forma no Windows 10, o qual organizava os aplicativos em grupos de blocos dinâmicos (Live Tiles).",
+    enunciado: "No Menu Iniciar do Windows 11, é possível arrastar um ícone de aplicativo fixado sobre outro para criar automaticamente uma pasta.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "arrastar um ícone sobre outro ... criar automaticamente uma pasta",
     cognitivo: {
-      motivo: "Cobrar o recurso de criação de pastas no Menu Iniciar do Windows 11 e a diferença em relação ao Windows 10.",
-      palavraCritica: "criar automaticamente uma pasta ... Live Tiles",
+      motivo: "Cobrar a criação de pastas no Menu Iniciar do Windows 11.",
+      palavraCritica: "criar automaticamente uma pasta",
     },
     comentario: {
-      resolucao: "CERTO. No Windows 11, arrastar um ícone sobre outro na seção de aplicativos fixados cria automaticamente uma pasta, recurso que não existia dessa forma no Windows 10, que organizava os aplicativos fixados apenas em grupos de blocos dinâmicos (Live Tiles).",
+      resolucao: "CERTO. No Windows 11, arrastar um ícone sobre outro na seção de aplicativos fixados cria automaticamente uma pasta, que pode ser renomeada.",
       fundamento: "Doutrina de Informática — Sistemas Operacionais (recursos do Menu Iniciar do Windows 11).",
-      macete: "Pastas no Menu Iniciar = novidade do Windows 11, não existia no 10.",
-      erroComum: "Achar que o recurso de pastas por arraste também existia no Windows 10.",
-      comoBancaPensa: "Item 'limpo' que descreve corretamente uma novidade visual do Windows 11 em comparação ao antecessor."
+      macete: "Menu Iniciar do Windows 11: ícone sobre ícone = pasta.",
+      erroComum: "Achar que os aplicativos fixados não podem ser agrupados em pastas.",
+      comoBancaPensa: "Descreve corretamente um recurso de organização do Menu Iniciar."
     }
   },
   {
@@ -39,18 +39,18 @@ const QUESTOES_PCAL_LOTE42 = [
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (padrão de provas anteriores em Windows 10/11); o ponto coincide com item dos cadernos do curso (TI, Ricardo Beck — caderno Windows, questão 1)",
     tipo: "CE", dificuldade: 1, tempoIdealSeg: 45, probReaparecer: 0.78,
-    enunciado: "O Menu Iniciar do Windows 11 não permite a criação de pastas para organizar os ícones dos aplicativos fixados, sendo esse recurso exclusivo do Windows 10, que já disponibilizava tal funcionalidade por meio da seção de grupos de blocos dinâmicos (Live Tiles).",
-    gabarito: "E", pegadinha: "troca-sujeito", palavraChave: "não permite ... exclusivo do Windows 10",
+    enunciado: "O Menu Iniciar do Windows 11 não permite a criação de pastas para organizar os ícones dos aplicativos fixados.",
+    gabarito: "E", pegadinha: "troca-conceito", palavraChave: "não permite a criação de pastas",
     cognitivo: {
-      motivo: "Cobrar, na forma invertida, que é justamente o Windows 11 (e não o 10) que introduziu as pastas de aplicativos fixados.",
-      palavraCritica: "exclusivo do Windows 10",
+      motivo: "Cobrar, na forma invertida, a criação de pastas no Menu Iniciar do Windows 11.",
+      palavraCritica: "não permite",
     },
     comentario: {
-      resolucao: "ERRADO. É o Windows 11, e não o Windows 10, que permite a criação de pastas para organizar os ícones dos aplicativos fixados no Menu Iniciar. O Windows 10 organizava os aplicativos fixados apenas em grupos de blocos dinâmicos (Live Tiles), sem essa estrutura de pastas.",
+      resolucao: "ERRADO. O Windows 11 permite agrupar em pastas os aplicativos fixados no Menu Iniciar: basta arrastar um ícone sobre outro.",
       fundamento: "Doutrina de Informática — Sistemas Operacionais (recursos do Menu Iniciar do Windows 11).",
-      macete: "Pastas no Menu Iniciar = Windows 11 (novidade), não o Windows 10.",
-      erroComum: "Inverter qual versão do Windows introduziu o recurso de pastas no Menu Iniciar.",
-      comoBancaPensa: "Troca o sujeito da afirmação (Windows 11 → Windows 10) para induzir o erro."
+      macete: "Menu Iniciar do Windows 11: ícone sobre ícone = pasta.",
+      erroComum: "Achar que os aplicativos fixados não podem ser agrupados em pastas.",
+      comoBancaPensa: "Nega um recurso existente do Menu Iniciar."
     }
   },
 
@@ -260,14 +260,14 @@ const QUESTOES_PCAL_LOTE42 = [
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (padrão de provas anteriores em Windows 10/11); o ponto coincide com item dos cadernos do curso (TI, Ricardo Beck — caderno Windows, questão 7)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 55, probReaparecer: 0.78,
-    enunciado: "No Windows 11, o aplicativo Relógio disponibiliza o recurso Sessões de foco, por meio do qual o usuário pode definir um período de tempo para bloquear temporariamente notificações, sons e alertas de aplicativos, integrando-se ao recurso Assistente de Foco (Não Perturbe).",
-    gabarito: "C", pegadinha: "literalidade", palavraChave: "aplicativo Relógio ... Sessões de foco ... Assistente de Foco",
+    enunciado: "No Windows 11, o aplicativo Relógio disponibiliza o recurso Sessões de foco, por meio do qual o usuário pode definir um período de tempo para bloquear temporariamente notificações, sons e alertas de aplicativos, integrando-se ao recurso Não incomodar.",
+    gabarito: "C", pegadinha: "literalidade", palavraChave: "aplicativo Relógio ... Sessões de foco ... Não incomodar",
     cognitivo: {
-      motivo: "Cobrar a localização correta do recurso Sessões de foco (app Relógio) e sua integração com o Assistente de Foco.",
+      motivo: "Cobrar a localização correta do recurso Sessões de foco (app Relógio) e sua integração com o Não incomodar.",
       palavraCritica: "aplicativo Relógio",
     },
     comentario: {
-      resolucao: "CERTO. O aplicativo Relógio do Windows 11 disponibiliza o recurso Sessões de foco, que permite bloquear temporariamente notificações, sons e alertas de aplicativos por um período definido, integrando-se ao Assistente de Foco (Não Perturbe).",
+      resolucao: "CERTO. O aplicativo Relógio do Windows 11 disponibiliza o recurso Sessões de foco, que permite bloquear temporariamente notificações, sons e alertas de aplicativos por um período definido, integrando-se ao recurso Não incomodar (antes chamado Assistente de Foco).",
       fundamento: "Doutrina de Informática — Sistemas Operacionais (Sessões de foco no Windows 11).",
       macete: "Sessões de foco = app Relógio, não Painel de Controle.",
       erroComum: "Localizar o recurso de bloqueio de notificações em um app diferente do Relógio.",
@@ -376,21 +376,21 @@ const QUESTOES_PCAL_LOTE42 = [
 
   /* ===== COMPACTAÇÃO ZIP NATIVA ===== */
   {
-    id: "TI-078", disciplina: "TI e Segurança Cibernética", assunto: "Sistemas operacionais", subassunto: "Windows — compactação de arquivos (ZIP)",
+    id: "TI-078", disciplina: "TI e Segurança Cibernética", assunto: "Sistemas operacionais", subassunto: "Windows 10 — compactação de arquivos (ZIP)",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (padrão de provas anteriores em Windows 10/11); o ponto coincide com item dos cadernos do curso (TI, Ricardo Beck — caderno Windows, questão 10)",
     tipo: "CE", dificuldade: 1, tempoIdealSeg: 40, probReaparecer: 0.82,
-    enunciado: "O Windows possui suporte nativo para arquivos no formato ZIP, sendo possível compactar (por meio da opção Enviar para > Pasta compactada) e descompactar arquivos nesse formato sem a necessidade de instalar programas adicionais, ao contrário de formatos como RAR e 7z, que exigem software específico.",
+    enunciado: "O Windows 10 possui suporte nativo para arquivos no formato ZIP, sendo possível compactar (por meio da opção Enviar para > Pasta compactada) e descompactar arquivos nesse formato sem a necessidade de instalar programas adicionais, ao contrário de formatos como RAR e 7z, que exigem software específico.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "suporte nativo ... ZIP ... RAR e 7z ... exigem software específico",
     cognitivo: {
-      motivo: "Cobrar que o Windows compacta/descompacta ZIP nativamente, ao contrário de RAR e 7z.",
+      motivo: "Cobrar que o Windows 10 compacta e descompacta ZIP nativamente, ao contrário de RAR e 7z.",
       palavraCritica: "suporte nativo ... RAR e 7z ... exigem software específico",
     },
     comentario: {
-      resolucao: "CERTO. O Windows possui suporte nativo ao formato ZIP, permitindo compactar e descompactar arquivos sem programas adicionais — ao contrário dos formatos RAR e 7z, que exigem a instalação de softwares específicos, como o WinRAR e o 7-Zip.",
+      resolucao: "CERTO. O Windows 10 abre e cria arquivos ZIP sem programas adicionais, mas não abre RAR nem 7z, que exigem software específico, como o WinRAR e o 7-Zip. Atenção: no Windows 11 atual, o Explorador já abre RAR, 7z e TAR.",
       fundamento: "Doutrina de Informática — Sistemas Operacionais (compactação de arquivos no Windows).",
-      macete: "ZIP é nativo; RAR e 7z não são.",
-      erroComum: "Achar que RAR e 7z também possuem suporte nativo no Windows, como o ZIP.",
+      macete: "ZIP é nativo. RAR e 7z: só no Windows 11 atualizado.",
+      erroComum: "Estender ao Windows 10 o suporte a RAR e 7z que só chegou ao Windows 11.",
       comoBancaPensa: "Item 'limpo' que contrasta corretamente o suporte nativo do ZIP com a dependência de software do RAR/7z."
     }
   },
@@ -406,11 +406,11 @@ const QUESTOES_PCAL_LOTE42 = [
       palavraCritica: "inclusive para arquivos ZIP",
     },
     comentario: {
-      resolucao: "ERRADO. O Windows possui suporte nativo ao formato ZIP, permitindo compactar e descompactar arquivos sem qualquer programa adicional. A exigência de softwares de terceiros, como WinRAR ou 7-Zip, aplica-se apenas a formatos como RAR e 7z — não ao ZIP.",
+      resolucao: "ERRADO. O Windows possui suporte nativo ao formato ZIP, permitindo compactar e descompactar arquivos sem qualquer programa adicional. No Windows 10, softwares de terceiros, como WinRAR ou 7-Zip, só são necessários para formatos como RAR e 7z. No Windows 11 atual, o Explorador já abre RAR, 7z e TAR.",
       fundamento: "Doutrina de Informática — Sistemas Operacionais (compactação de arquivos no Windows).",
       macete: "ZIP nunca precisou de programa de terceiros no Windows.",
-      erroComum: "Estender a exigência de software de terceiros (válida para RAR/7z) também ao formato ZIP.",
-      comoBancaPensa: "Generaliza indevidamente uma exigência real (RAR/7z) para um formato que já é suportado nativamente (ZIP)."
+      erroComum: "Estender ao ZIP a necessidade de software de terceiros.",
+      comoBancaPensa: "Nega um recurso nativo do Windows e cita programas conhecidos para dar credibilidade."
     }
   },
 

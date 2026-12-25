@@ -94,28 +94,6 @@ const QUESTOES_PCAL_LOTE143 = [
     },
   },
 
-  {
-    ...BASE143,
-    id: "TI-531", assunto: "Correio eletrônico",
-    subassunto: "Outlook — exibições que agrupam anexos",
-    origem: "CEBRASPE (prova não identificada no caderno) — caderno do curso (Bônus TI, Ricardo Beck — Aula em Estúdio), gabarito do material; gabarito impresso C, confirmado na versão comentada; redação imprecisa (exibições, não pastas)",
-    dificuldade: 3, tempoIdealSeg: 70,
-    enunciado: "Ao acessar o e-mail, a maioria das ferramentas está localizada à esquerda da tela, incluindo Enviados, Spam ou Lixo Eletrônico, Excluir ou Lixeira e Chat. Automaticamente, o Outlook agrupa as mensagens com anexos, organizando-as com base em seu conteúdo. Por exemplo, mensagens com fotos são direcionadas para uma pasta específica.",
-    gabarito: "C",
-    pegadinha: "verdade-mais-falso",
-    palavraChave: "Automaticamente",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: outlook — exibições que agrupam anexos.",
-      palavraCritica: "Automaticamente",
-    },
-    comentario: {
-      resolucao: "CERTO, segundo o gabarito do material. O item descreve a interface do Outlook na web: ferramentas na lateral esquerda e exibições que reúnem mensagens com anexos por tipo (como fotos e documentos). A redação é imprecisa — são exibições e filtros, não pastas físicas —, mas a banca a aceitou.",
-      fundamento: "Outlook na web — painel de pastas e exibições.",
-      macete: "Na dúvida em item descritivo de interface, veja se há erro claro de função.",
-      erroComum: "Marcar errado só pela palavra 'automaticamente'.",
-      comoBancaPensa: "Item descritivo, de redação frouxa, com gabarito C.",
-    },
-  },
 
   {
     ...BASE143,

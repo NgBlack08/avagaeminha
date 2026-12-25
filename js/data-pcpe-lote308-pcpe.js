@@ -193,44 +193,6 @@ const QUESTOES_PCPE_LOTE308 = [
     }
   },
   {
-    "id": "PCPE-59745",
-    "disciplina": "Contabilidade e Análise Financeira",
-    "assunto": "Mensuração contábil",
-    "subassunto": "Custo de mercadorias com frete",
-    "concurso": "PCPE",
-    "cargo": [
-      "Agente"
-    ],
-    "ano": 2026,
-    "origem": "Item inédito 2026; gabarito conferido; comentário QuestLab",
-    "tipo": "ME",
-    "dificuldade": 2,
-    "tempoIdealSeg": 90,
-    "probReaparecer": 0.65,
-    "enunciado": "Uma sociedade empresária, contribuinte do ICMS, adquiriu mercadorias para revenda pelo valor total de R$ 120.000, a prazo. O valor da operação inclui ICMS recuperável de R$ 21.600. Além disso, a adquirente pagou R$ 4.000 de frete para transportar as mercadorias até o seu estabelecimento, não havendo tributos recuperáveis incidentes sobre esse frete. Considerando exclusivamente as informações apresentadas, o valor a ser reconhecido no estoque de mercadorias é de",
-    "alternativas": [
-      "R$ 98.400.",
-      "R$ 102.400.",
-      "R$ 120.000.",
-      "R$ 124.000.",
-      "R$ 145.600."
-    ],
-    "gabarito": "B",
-    "pegadinha": "troca-conceito",
-    "palavraChave": "Considerando exclusivamente as informações apresentadas, o valor a ser reconhecido no estoque de mercadorias",
-    "cognitivo": {
-      "motivo": "O item repete o roteiro com outro distrator de 98.400.",
-      "palavraCritica": "Considerando exclusivamente as informações apresentadas, o valor a ser reconhecido no estoque de mercadorias"
-    },
-    "comentario": {
-      "resolucao": "B. Do preço de 120.000 deduz-se o ICMS recuperável de 21.600 e acrescenta-se o frete de 4.000: R$ 102.400.\n\nAlternativa por alternativa:\nA) Errada: R$ 98.400 subtrai o ICMS e não soma o frete.\nB) Certa: 120.000 menos 21.600 mais 4.000.\nC) Errada: R$ 120.000 usa o preço bruto, com ICMS e sem frete.\nD) Errada: R$ 124.000 soma o frete ao preço bruto.\nE) Errada: R$ 145.600 soma o ICMS, que é recuperável.",
-      "fundamento": "Estoques: imposto recuperável fica fora do custo\n\nSegundo o CPC 16 (R1), impostos recuperáveis são excluídos do custo de aquisição, pois serão compensados. O frete de compra, sem tributo recuperável, integra o custo. Lançamento: D – Estoques 102.400; D – ICMS a recuperar 21.600; C – Fornecedores 120.000; C – Caixa 4.000. Quem é contribuinte do ICMS compensa o imposto pago na entrada com o devido na saída, por isso ele vira direito, e não custo. Se a empresa não pudesse recuperá-lo, o imposto integraria o estoque e o total seria 124.000.",
-      "macete": "Estoque: líquido de ICMS, mais frete.",
-      "erroComum": "Deixar o frete em despesa de vendas.",
-      "comoBancaPensa": "O item repete o roteiro com outro distrator de 98.400."
-    }
-  },
-  {
     "id": "PCPE-61421",
     "disciplina": "Contabilidade e Análise Financeira",
     "assunto": "Mensuração contábil",

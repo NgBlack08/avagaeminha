@@ -394,7 +394,7 @@ const QUESTOES_SESAUAL_LOTE178 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2024,
     origem: "CEBRASPE / FINEP / 2024 — questão do material Estratégia (Língua Portuguesa, Aula 09)",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 130, probReaparecer: 0.65,
-    enunciado: "O documento demonstra que temos muito o que avançar e até reconstruir: pela primeira vez, o valor do IDH mundial diminuiu por dois anos consecutivos, voltando aos níveis de 2016. Nem na crise financeira global de 2008/2009 houve retração no IDH global. A crise humanitária se agravou em diversas regiões, tendo atingido particularmente a América Latina, o Caribe, a África Subsaariana e o sul da Ásia. No último período do trecho do trecho CG1A1-II, o verbo agravar significa o mesmo que",
+    enunciado: "O documento demonstra que temos muito o que avançar e até reconstruir: pela primeira vez, o valor do IDH mundial diminuiu por dois anos consecutivos, voltando aos níveis de 2016. Nem na crise financeira global de 2008/2009 houve retração no IDH global. A crise humanitária se agravou em diversas regiões, tendo atingido particularmente a América Latina, o Caribe, a África Subsaariana e o sul da Ásia. No último período do trecho CG1A1-II, o verbo agravar significa o mesmo que",
     alternativas: [
       "sopesar.",
       "piorar.",
@@ -560,7 +560,7 @@ const QUESTOES_SESAUAL_LOTE178 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2018,
     origem: "CEBRASPE / IFF / 2018 — item do material Estratégia (Língua Portuguesa, Aula 09)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 85, probReaparecer: 0.7,
-    enunciado: "Com base no trecho a seguir e considerando os sentidos das palavras e as relações de coesão e de referência nele estabelecidas, julgue o item. Posso conceber um homem sem mãos, pés, cabeça; mas não posso conceber um homem sem pensamento: seria uma pedra ou um animal. No trecho do trecho, o verbo “conceber” veicula o mesmo sentido de gerar.",
+    enunciado: "Com base no trecho a seguir e considerando os sentidos das palavras e as relações de coesão e de referência nele estabelecidas, julgue o item. Posso conceber um homem sem mãos, pés, cabeça; mas não posso conceber um homem sem pensamento: seria uma pedra ou um animal. No trecho, o verbo “conceber” veicula o mesmo sentido de gerar.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "imaginar",
     cognitivo: {
       motivo: "Treinar 'conceber' × 'gerar' — ponto de semântica e sentido contextual que a banca transforma em item.",
@@ -1011,7 +1011,7 @@ const QUESTOES_SESAUAL_LOTE178 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2024,
     origem: "CEBRASPE / PC-PE / 2024 — item do material Estratégia (Língua Portuguesa, Aula 09)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 85, probReaparecer: 0.7,
-    enunciado: "Uma pesquisa identificou que cerca de 65% dos executivos têm objeções à contratação de profissionais obesos. A vida das pessoas gordas é minada por diversas perdas de direitos. Se essas pessoas são privadas de dignidade, de acesso pleno aos sistemas de saúde e de concorrência justa aos postos de trabalho e submetidas a chacotas e opressões que deterioram sua autoestima e saúde mental, é no mínimo perverso dizer que elas são culpadas pela própria obesidade. Quem deve dizer se o excesso de peso de uma pessoa é um problema para a saúde dela é um profissional de saúde, amparado por tantos exames quanto forem necessários. Em relação a aspectos linguísticos do terceiro período do trecho do trecho 2A1-I, julgue o item a seguir. A inclusão da forma pronominal sua imediatamente antes de “saúde mental” preservaria a correção gramatical do trecho.",
+    enunciado: "Uma pesquisa identificou que cerca de 65% dos executivos têm objeções à contratação de profissionais obesos. A vida das pessoas gordas é minada por diversas perdas de direitos. Se essas pessoas são privadas de dignidade, de acesso pleno aos sistemas de saúde e de concorrência justa aos postos de trabalho e submetidas a chacotas e opressões que deterioram sua autoestima e saúde mental, é no mínimo perverso dizer que elas são culpadas pela própria obesidade. Quem deve dizer se o excesso de peso de uma pessoa é um problema para a saúde dela é um profissional de saúde, amparado por tantos exames quanto forem necessários. Em relação a aspectos linguísticos do terceiro período do trecho 2A1-I, julgue o item a seguir. A inclusão da forma pronominal sua imediatamente antes de “saúde mental” preservaria a correção gramatical do trecho.",
     gabarito: "C", pegadinha: "troca-conceito", palavraChave: "elipse desfeita",
     cognitivo: {
       motivo: "Treinar inserir 'sua' antes de 'saúde mental' — ponto de coesão referencial que a banca transforma em item.",
@@ -1201,7 +1201,7 @@ const QUESTOES_SESAUAL_LOTE178 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2024,
     origem: "CEBRASPE / PC-PE / 2024 — item do material Estratégia (Língua Portuguesa, Aula 09)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 85, probReaparecer: 0.7,
-    enunciado: "Uma pesquisa identificou que cerca de 65% dos executivos têm objeções à contratação de profissionais obesos. A vida das pessoas gordas é minada por diversas perdas de direitos. Se essas pessoas são privadas de dignidade, de acesso pleno aos sistemas de saúde e de concorrência justa aos postos de trabalho e submetidas a chacotas e opressões que deterioram sua autoestima e saúde mental, é no mínimo perverso dizer que elas são culpadas pela própria obesidade. Quem deve dizer se o excesso de peso de uma pessoa é um problema para a saúde dela é um profissional de saúde, amparado por tantos exames quanto forem necessários. Em relação a aspectos linguísticos do terceiro período do trecho do trecho 2A1-I, julgue o item a seguir. A correção gramatical do período seria mantida se fosse eliminada a forma pronominal “elas”.",
+    enunciado: "Uma pesquisa identificou que cerca de 65% dos executivos têm objeções à contratação de profissionais obesos. A vida das pessoas gordas é minada por diversas perdas de direitos. Se essas pessoas são privadas de dignidade, de acesso pleno aos sistemas de saúde e de concorrência justa aos postos de trabalho e submetidas a chacotas e opressões que deterioram sua autoestima e saúde mental, é no mínimo perverso dizer que elas são culpadas pela própria obesidade. Quem deve dizer se o excesso de peso de uma pessoa é um problema para a saúde dela é um profissional de saúde, amparado por tantos exames quanto forem necessários. Em relação a aspectos linguísticos do terceiro período do trecho 2A1-I, julgue o item a seguir. A correção gramatical do período seria mantida se fosse eliminada a forma pronominal “elas”.",
     gabarito: "C", pegadinha: "troca-conceito", palavraChave: "referente evidente",
     cognitivo: {
       motivo: "Treinar eliminar 'elas' — ponto de coesão referencial que a banca transforma em item.",

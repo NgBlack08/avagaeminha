@@ -62,7 +62,7 @@ const QUESTOES_PCAL_LOTE21 = [
     },
     comentario: {
       resolucao: "CERTO. O ciclo de polícia tem quatro fases: ordem (normas), consentimento (licenças e autorizações), fiscalização e sanção. As duas primeiras são preventivas; a sanção é repressiva. Polícia administrativa atua antes e depois da infração.",
-      fundamento: "Doutrina; Lei 13.874/2019 (ciclo de polícia).",
+      fundamento: "Doutrina; STF, RE 633.782 (Tema 532).",
       macete: "Ciclo de polícia: ordem, consentimento, fiscalização, sanção.",
       erroComum: "Reduzir o poder de polícia à aplicação de multas.",
       comoBancaPensa: "Item correto sobre o alcance do poder."

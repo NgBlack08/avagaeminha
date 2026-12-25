@@ -86,7 +86,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-133", subassunto: "DP-18 — legalidade penal",
+    id: "DP-133", subassunto: "Legalidade penal",
     dificuldade: 2, tempoIdealSeg: 110,
     enunciado: "Acerca do princípio da legalidade penal, considere as seguintes afirmações:\n\nI. Exige que os crimes e penas estejam previamente definidos em lei.\nII. Está previsto tanto na Constituição Federal quanto no Código Penal.\nIII. Autoriza, excepcionalmente, a criação de crimes por decretos presidenciais.\nIV. Impede a retroatividade da lei penal, mesmo se mais benéfica.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -112,7 +112,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-134", subassunto: "DP-19 — analogia",
+    id: "DP-134", subassunto: "Analogia",
     dificuldade: 2, tempoIdealSeg: 110,
     enunciado: "No que se refere ao uso da analogia no Direito Penal, analise as proposições abaixo:\n\nI. A analogia é vedada quando utilizada para prejudicar o réu.\nII. Pode ser empregada de forma benéfica, desde que respeite os princípios constitucionais.\nIII. É admitida para suprir lacunas legislativas, mesmo se prejudicar o acusado.\nIV. O princípio da legalidade limita o uso da analogia em matéria penal.\n\nEstá correto o que se afirma em:",
     alternativas: [
@@ -138,7 +138,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-135", subassunto: "DP-20 — medidas provisórias",
+    id: "DP-135", subassunto: "Medidas provisórias",
     dificuldade: 3, tempoIdealSeg: 95,
     enunciado: "A respeito das medidas provisórias no contexto penal, assinale a alternativa correta:",
     alternativas: [
@@ -164,7 +164,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-136", subassunto: "DP-21 — taxatividade (assinale a incorreta)",
+    id: "DP-136", subassunto: "Taxatividade (assinale a incorreta)",
     dificuldade: 2, tempoIdealSeg: 90,
     enunciado: "Em relação ao princípio da taxatividade, assinale a alternativa INCORRETA:",
     alternativas: [
@@ -190,7 +190,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-137", subassunto: "DP-22 — anterioridade",
+    id: "DP-137", subassunto: "Anterioridade",
     dificuldade: 2, tempoIdealSeg: 90,
     enunciado: "Sobre o princípio da anterioridade da lei penal, assinale a alternativa correta:",
     alternativas: [
@@ -216,7 +216,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-138", subassunto: "DP-23 — legalidade e reserva legal",
+    id: "DP-138", subassunto: "Legalidade e reserva legal",
     dificuldade: 2, tempoIdealSeg: 105,
     enunciado: "Com base no princípio da legalidade, analise os itens a seguir:\n\nI. Apenas a lei em sentido estrito pode criar infrações penais.\nII. Decretos regulamentares podem prever penas, desde que baseados na lei.\nIII. A criação de crimes exige processo legislativo formal.\nIV. A jurisprudência pode inovar na definição de condutas criminosas, desde que com respaldo social.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -242,7 +242,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-139", subassunto: "DP-24 — mandados de criminalização",
+    id: "DP-139", subassunto: "Mandados de criminalização",
     dificuldade: 3, tempoIdealSeg: 95,
     enunciado: "Os chamados mandados de criminalização previstos na Constituição Federal:",
     alternativas: [
@@ -268,7 +268,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-140", subassunto: "DP-25 — costumes",
+    id: "DP-140", subassunto: "Costumes",
     dificuldade: 2, tempoIdealSeg: 95,
     enunciado: "Sobre o uso de costumes no Direito Penal, assinale a alternativa correta:",
     alternativas: [
@@ -294,7 +294,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-141", subassunto: "DP-44 — princípio da humanidade",
+    id: "DP-141", subassunto: "Princípio da humanidade",
     dificuldade: 3, tempoIdealSeg: 110,
     enunciado: "Em relação ao princípio da humanidade no Direito Penal, é correto afirmar que:",
     alternativas: [
@@ -320,7 +320,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-142", subassunto: "DP-45 — intranscendência da pena",
+    id: "DP-142", subassunto: "Intranscendência da pena",
     dificuldade: 3, tempoIdealSeg: 115,
     enunciado: "Analise as afirmações abaixo sobre o princípio da intranscendência da pena:\n\nI. A pena não pode ultrapassar a pessoa do condenado.\nII. Os efeitos civis do crime podem atingir os sucessores, até o limite do valor herdado.\nIII. A multa penal deve ser obrigatoriamente cobrada dos herdeiros.\nIV. A reparação do dano pode ser exigida dos sucessores, desde que respeitado o limite da herança.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -346,7 +346,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-143", subassunto: "DP-46 — individualização da pena",
+    id: "DP-143", subassunto: "Individualização da pena",
     dificuldade: 2, tempoIdealSeg: 95,
     enunciado: "O princípio da individualização da pena, previsto na Constituição Federal, garante que:",
     alternativas: [
@@ -372,7 +372,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-144", subassunto: "DP-47 — ofensividade e perigo abstrato",
+    id: "DP-144", subassunto: "Ofensividade e perigo abstrato",
     dificuldade: 3, tempoIdealSeg: 105,
     enunciado: "Com base no princípio da ofensividade, analise os itens a seguir:\n\nI. O Direito Penal deve punir apenas condutas que causem lesão ou ameaça concreta a um bem jurídico.\nII. O princípio veda a criminalização de condutas inofensivas.\nIII. STF e STJ admitem crimes de perigo abstrato, desde que a experiência demonstre que a conduta é, por si, perigosa.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -398,7 +398,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-145", subassunto: "DP-48 — isonomia",
+    id: "DP-145", subassunto: "Isonomia",
     dificuldade: 2, tempoIdealSeg: 95,
     enunciado: "O princípio da isonomia, aplicado ao Direito Penal, adverte que:",
     alternativas: [
@@ -424,7 +424,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-146", subassunto: "DP-49 — alteridade",
+    id: "DP-146", subassunto: "Alteridade",
     dificuldade: 2, tempoIdealSeg: 95,
     enunciado: "O princípio da alteridade impede que o Direito Penal:",
     alternativas: [
@@ -440,7 +440,7 @@ const QUESTOES_PCAL_LOTE96 = [
       palavraCritica: "exclusivamente o próprio agente",
     },
     comentario: {
-      resolucao: "GABARITO C. A alteridade — também chamada transcendência do resultado — exige que a conduta lese ou ameace bem jurídico de TERCEIRO. Por isso o que prejudica apenas o próprio agente é penalmente irrelevante: autolesão por motivo religioso, uso pessoal de drogas, tentativa de suicídio. As alternativas A e B tratam de condutas que atingem bens alheios; a D fala de penas civis, tema estranho ao princípio; e a E descreve a pessoalidade (intranscendência) da pena, não a alteridade.",
+      resolucao: "GABARITO C. A alteridade — também chamada transcendência do resultado — exige que a conduta lese ou ameace bem jurídico de TERCEIRO. Por isso o que prejudica apenas o próprio agente é penalmente irrelevante: autolesão por motivo religioso, tentativa de suicídio. As alternativas A e B tratam de condutas que atingem bens alheios; a D fala de penas civis, tema estranho ao princípio; e a E descreve a pessoalidade (intranscendência) da pena, não a alteridade. Cuidado: a POSSE de droga para consumo pessoal continua na Lei 11.343/2006 (art. 28); só a da maconha deixou de ser infração penal (STF, Tema 506).",
       fundamento: "Princípio da alteridade (transcendência do resultado).",
       macete: "Alteridade pede o OUTRO. Sem terceiro atingido, não há crime.",
       erroComum: "Marcar E, confundindo alteridade com intranscendência — os nomes se parecem, os conteúdos não.",
@@ -450,7 +450,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-147", subassunto: "EF-DP02 — presunção de inocência",
+    id: "DP-147", subassunto: "Presunção de inocência",
     dificuldade: 1, tempoIdealSeg: 70,
     enunciado: "O indivíduo autuado em flagrante pela prática de um crime não poderá ser considerado culpado até o trânsito em julgado de sentença penal condenatória, em razão do princípio",
     alternativas: [
@@ -476,7 +476,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-148", subassunto: "EF-DP03 — princípios penais (identificação)",
+    id: "DP-148", subassunto: "Princípios penais (identificação)",
     dificuldade: 3, tempoIdealSeg: 120,
     enunciado: "Acerca dos princípios penais, assinale a afirmativa correta.",
     alternativas: [
@@ -502,7 +502,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-149", subassunto: "EF-DP04 — individualização (identificação)",
+    id: "DP-149", subassunto: "Individualização (identificação)",
     dificuldade: 2, tempoIdealSeg: 85,
     enunciado: "Assinale a opção em que é apresentado o princípio do direito penal que obsta a padronização da sanção penal e preconiza a variação da pena de acordo com a personalidade e os meios de execução do agente.",
     alternativas: [
@@ -528,7 +528,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...ME96,
-    id: "DP-150", subassunto: "EF-DP01 — insignificância (efeito)",
+    id: "DP-150", subassunto: "Insignificância (efeito)",
     dificuldade: 2, tempoIdealSeg: 90,
     enunciado: "Sandro foi preso em flagrante ao subtrair um pacote de macarrão, cujo valor era R$ 9,00, de um hipermercado do bairro onde morava. O Ministério Público ofereceu denúncia em face de Sandro, mas o magistrado rejeitou a peça acusatória, reconhecendo a incidência do princípio da bagatela ou insignificância. O referido princípio exclui a",
     alternativas: [
@@ -558,7 +558,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...CE96,
-    id: "DP-151", subassunto: "DP-26 — taxatividade",
+    id: "DP-151", subassunto: "Taxatividade",
     dificuldade: 2, tempoIdealSeg: 60,
     enunciado: "O princípio da taxatividade exige que a lei penal apresente a descrição das condutas proibidas de maneira precisa e inequívoca. Dessa forma, tipos penais que utilizem expressões vagas ou genéricas são considerados compatíveis com o Direito Penal, pois permitem ao intérprete maior flexibilidade na interpretação.",
     gabarito: "E", pegadinha: "verdade-mais-falso", palavraChave: "expressões vagas",
@@ -577,7 +577,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...CE96,
-    id: "DP-152", subassunto: "DP-27 — analogia in malam partem",
+    id: "DP-152", subassunto: "Analogia in malam partem",
     dificuldade: 2, tempoIdealSeg: 60,
     enunciado: "No Direito Penal, a analogia é utilizada como forma de integração normativa. Todavia, a aplicação da analogia in malam partem é admitida apenas em hipóteses excepcionais, especialmente quando se busca suprir lacunas relacionadas a bens jurídicos de relevância constitucional.",
     gabarito: "E", pegadinha: "exigencia-inexistente", palavraChave: "in malam partem",
@@ -596,7 +596,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...CE96,
-    id: "DP-153", subassunto: "DP-50 — humanidade e trabalhos forçados",
+    id: "DP-153", subassunto: "Humanidade e trabalhos forçados",
     dificuldade: 1, tempoIdealSeg: 45,
     enunciado: "O princípio da humanidade autoriza o uso de trabalhos forçados como forma de ressocialização.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "trabalhos forçados",
@@ -615,7 +615,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...CE96,
-    id: "DP-154", subassunto: "DP-51 — as três fases da individualização",
+    id: "DP-154", subassunto: "As três fases da individualização",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "O princípio da individualização da pena se manifesta nas fases legislativa, judicial e administrativa.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "três fases",
@@ -634,7 +634,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...CE96,
-    id: "DP-155", subassunto: "DP-52 — automutilação e alteridade",
+    id: "DP-155", subassunto: "Automutilação e alteridade",
     dificuldade: 2, tempoIdealSeg: 60,
     enunciado: "Um jovem que pratica a automutilação devido a penitências religiosas será punido por ofender a sua integridade física consoante os princípios da lesividade e alteridade.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "automutilação",
@@ -653,7 +653,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...CE96,
-    id: "DP-156", subassunto: "DP-53 — intranscendência e efeitos patrimoniais",
+    id: "DP-156", subassunto: "Intranscendência e efeitos patrimoniais",
     dificuldade: 3, tempoIdealSeg: 75,
     enunciado: "O princípio da intranscendência da pena não permite que sucessores sejam responsabilizados patrimonialmente por conduta do condenado, nem que sejam submetidos a efeitos patrimoniais indiretos como pagamento de multa penal ou reparações indenizatórias cíveis.",
     gabarito: "E", pegadinha: "generalizacao", palavraChave: "reparações indenizatórias",
@@ -673,7 +673,7 @@ const QUESTOES_PCAL_LOTE96 = [
   {
     ...CE96,
     origem: "Material do usuário — Exercícios de Fixação: Princípios do Direito Penal (CERTO/ERRADO, redação original); item da CEBRASPE, MPE-SC 2021 (Promotor de Justiça), segundo o caderno do curso, com o mesmo gabarito",
-    id: "DP-157", subassunto: "EF-DP05 — alteridade e tentativa de suicídio",
+    id: "DP-157", subassunto: "Alteridade e tentativa de suicídio",
     dificuldade: 3, tempoIdealSeg: 70,
     enunciado: "Nenhum dos princípios que regem o direito penal veda a criminalização, pelo legislador, da tentativa de suicídio, embora, no momento, esta conduta não esteja tipificada.",
     gabarito: "E", pegadinha: "termo-absoluto", palavraChave: "nenhum dos princípios",
@@ -686,14 +686,14 @@ const QUESTOES_PCAL_LOTE96 = [
       fundamento: "Princípio da alteridade; doutrina (Masson).",
       macete: "O princípio não amarra só o juiz: amarra o legislador antes dele.",
       erroComum: "Raciocinar \"não está tipificado, logo nada impede tipificar\" — o que confunde ausência de lei com ausência de limite.",
-      comoBancaPensa: "Abre com \"nenhum dos princípios\", absoluto que costuma ser falso, e apoia numa verdade lateral.",
+      comoBancaPensa: "Abre com \"nenhum dos princípios\" e apoia numa verdade lateral.",
     },
   },
 
   {
     ...CE96,
     origem: "Material do usuário — Exercícios de Fixação: Princípios do Direito Penal (CERTO/ERRADO, redação original); item da CEBRASPE, PC-SE 2018 (Delegado), segundo o caderno do curso, com o mesmo gabarito",
-    id: "DP-158", subassunto: "EF-DP06 — lei em sentido material × formal",
+    id: "DP-158", subassunto: "Lei em sentido material × formal",
     dificuldade: 3, tempoIdealSeg: 70,
     enunciado: "Em razão do princípio da legalidade penal, a tipificação de conduta como crime deve ser feita por meio de lei em sentido material, não se exigindo, em regra, a lei em sentido formal.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "lei em sentido formal",
@@ -712,7 +712,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...CE96,
-    id: "DP-159", subassunto: "EF-DP07 — adequação social (caso concreto)",
+    id: "DP-159", subassunto: "Adequação social (caso concreto)",
     dificuldade: 3, tempoIdealSeg: 80,
     textoApoio: "A fim de garantir o sustento de sua família, Pedro adquiriu 500 CDs e DVDs piratas para posteriormente revendê-los. Certo dia, enquanto expunha os produtos para venda em determinada praça pública de uma cidade brasileira, Pedro foi surpreendido por policiais, que apreenderam a mercadoria e o conduziram coercitivamente até a delegacia.",
     enunciado: "Com referência a essa situação hipotética, julgue o item subsequente. O princípio da adequação social se aplica à conduta de Pedro, de modo que se revoga o tipo penal incriminador em razão de se tratar de comportamento socialmente aceito.",
@@ -732,7 +732,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   {
     ...CE96,
-    id: "DP-160", subassunto: "EF-DP08 — insignificância e tipicidade material",
+    id: "DP-160", subassunto: "Insignificância e tipicidade material",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "Conforme jurisprudência assente do STF, o princípio da insignificância descaracteriza a tipicidade penal em seu caráter material.",
     gabarito: "C", pegadinha: "juris-mais-lei", palavraChave: "caráter material",
@@ -759,7 +759,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-18 (legalidade) ---- */
   {
-    ...ADAPT96, id: "DP-161", subassunto: "DP-18, afirmativa I — legalidade",
+    ...ADAPT96, id: "DP-161", subassunto: "Legalidade",
     dificuldade: 1, tempoIdealSeg: 40,
     enunciado: "O princípio da legalidade penal exige que os crimes e as penas estejam previamente definidos em lei.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "previamente definidos",
@@ -773,7 +773,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-162", subassunto: "DP-18, afirmativa II — dupla previsão",
+    ...ADAPT96, id: "DP-162", subassunto: "Dupla previsão",
     dificuldade: 1, tempoIdealSeg: 40,
     enunciado: "O princípio da legalidade penal está previsto tanto na Constituição Federal quanto no Código Penal.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "dupla previsão",
@@ -787,7 +787,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-163", subassunto: "DP-18, afirmativa III — decreto",
+    ...ADAPT96, id: "DP-163", subassunto: "Decreto",
     dificuldade: 1, tempoIdealSeg: 45,
     enunciado: "O princípio da legalidade autoriza, excepcionalmente, a criação de crimes por decretos presidenciais.",
     gabarito: "E", pegadinha: "exigencia-inexistente", palavraChave: "decretos presidenciais",
@@ -801,7 +801,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-164", subassunto: "DP-18, afirmativa IV — retroatividade",
+    ...ADAPT96, id: "DP-164", subassunto: "Retroatividade",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "O princípio da legalidade impede a retroatividade da lei penal, mesmo se mais benéfica.",
     gabarito: "E", pegadinha: "generalizacao", palavraChave: "mesmo se mais benéfica",
@@ -817,7 +817,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-19 (analogia) ---- */
   {
-    ...ADAPT96, id: "DP-165", subassunto: "DP-19, afirmativa I — analogia in malam partem",
+    ...ADAPT96, id: "DP-165", subassunto: "Analogia in malam partem",
     dificuldade: 1, tempoIdealSeg: 40,
     enunciado: "A analogia é vedada quando utilizada para prejudicar o réu.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "prejudicar o réu",
@@ -831,7 +831,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-166", subassunto: "DP-19, afirmativa II — analogia in bonam partem",
+    ...ADAPT96, id: "DP-166", subassunto: "Analogia in bonam partem",
     dificuldade: 2, tempoIdealSeg: 45,
     enunciado: "A analogia pode ser empregada de forma benéfica no Direito Penal, desde que respeite os princípios constitucionais.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "in bonam partem",
@@ -845,13 +845,13 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-167", subassunto: "DP-19, afirmativa III — analogia contra o acusado",
+    ...ADAPT96, id: "DP-167", subassunto: "Analogia contra o acusado",
     dificuldade: 1, tempoIdealSeg: 45,
     enunciado: "A analogia é admitida para suprir lacunas legislativas, mesmo se prejudicar o acusado.",
     gabarito: "E", pegadinha: "generalizacao", palavraChave: "mesmo se prejudicar",
     cognitivo: { motivo: "Negar a analogia in malam partem na formulação positiva.", palavraCritica: "mesmo se prejudicar" },
     comentario: {
-      resolucao: "ERRADO. Suprir lacuna é a função da analogia no direito em geral, mas em matéria penal ela para diante da legalidade: se o resultado prejudica o acusado, é vedada. Lacuna que only poderia ser preenchida em desfavor do réu simplesmente permanece — e o fato fica atípico.",
+      resolucao: "ERRADO. Suprir lacuna é a função da analogia no direito em geral, mas em matéria penal ela para diante da legalidade: se o resultado prejudica o acusado, é vedada. Lacuna que só poderia ser preenchida em desfavor do réu simplesmente permanece — e o fato fica atípico.",
       fundamento: "Vedação da analogia in malam partem.",
       macete: "Lacuna penal contra o réu não se preenche: fica atípico mesmo.",
       erroComum: "Transportar para o Penal a lógica de integração do direito civil.",
@@ -859,7 +859,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-168", subassunto: "DP-19, afirmativa IV — legalidade limita a analogia",
+    ...ADAPT96, id: "DP-168", subassunto: "Legalidade limita a analogia",
     dificuldade: 2, tempoIdealSeg: 45,
     enunciado: "O princípio da legalidade limita o uso da analogia em matéria penal.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "limita",
@@ -875,7 +875,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-20 (medidas provisórias) ---- */
   {
-    ...ADAPT96, id: "DP-169", subassunto: "DP-20, alternativa C — MP mais favorável",
+    ...ADAPT96, id: "DP-169", subassunto: "MP mais favorável",
     dificuldade: 3, tempoIdealSeg: 60,
     enunciado: "As medidas provisórias são admitidas em matéria penal apenas se conferirem tratamento mais favorável ao réu.",
     gabarito: "C", pegadinha: "juris-mais-lei", palavraChave: "mais favorável",
@@ -889,7 +889,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-170", subassunto: "DP-20, alternativa B — vedação absoluta",
+    ...ADAPT96, id: "DP-170", subassunto: "Vedação absoluta",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "As medidas provisórias não podem, em nenhuma hipótese, tratar de matéria penal.",
     gabarito: "E", pegadinha: "termo-absoluto", palavraChave: "em nenhuma hipótese",
@@ -905,7 +905,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-21 (taxatividade) ---- */
   {
-    ...ADAPT96, id: "DP-171", subassunto: "DP-21, alternativa E — tipos vagos",
+    ...ADAPT96, id: "DP-171", subassunto: "Tipos vagos",
     dificuldade: 1, tempoIdealSeg: 45,
     enunciado: "O princípio da taxatividade permite a formulação de tipos penais vagos, a fim de facilitar a atuação do juiz.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "tipos vagos",
@@ -919,7 +919,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-172", subassunto: "DP-21, alternativa A — desdobramento da legalidade",
+    ...ADAPT96, id: "DP-172", subassunto: "Desdobramento da legalidade",
     dificuldade: 1, tempoIdealSeg: 40,
     enunciado: "O princípio da taxatividade é um desdobramento do princípio da legalidade.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "desdobramento",
@@ -935,7 +935,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-22 (anterioridade) ---- */
   {
-    ...ADAPT96, id: "DP-173", subassunto: "DP-22, alternativa C — conduta atípica na data do fato",
+    ...ADAPT96, id: "DP-173", subassunto: "Conduta atípica na data do fato",
     dificuldade: 1, tempoIdealSeg: 45,
     enunciado: "O princípio da anterioridade garante que ninguém será punido por conduta não tipificada como crime na data do fato.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "na data do fato",
@@ -949,7 +949,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-174", subassunto: "DP-22, alternativa B — qualquer lei posterior",
+    ...ADAPT96, id: "DP-174", subassunto: "Qualquer lei posterior",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "O princípio da anterioridade impede a aplicação de qualquer lei posterior ao crime praticado.",
     gabarito: "E", pegadinha: "termo-absoluto", palavraChave: "qualquer lei posterior",
@@ -965,7 +965,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-23 (reserva legal) ---- */
   {
-    ...ADAPT96, id: "DP-175", subassunto: "DP-23, afirmativa I — lei em sentido estrito",
+    ...ADAPT96, id: "DP-175", subassunto: "Lei em sentido estrito",
     dificuldade: 1, tempoIdealSeg: 40,
     enunciado: "Apenas a lei em sentido estrito pode criar infrações penais.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "sentido estrito",
@@ -979,7 +979,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-176", subassunto: "DP-23, afirmativa II — decreto regulamentar",
+    ...ADAPT96, id: "DP-176", subassunto: "Decreto regulamentar",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "Decretos regulamentares podem prever penas, desde que baseados na lei.",
     gabarito: "E", pegadinha: "exigencia-inexistente", palavraChave: "decretos regulamentares",
@@ -993,7 +993,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-177", subassunto: "DP-23, afirmativa IV — jurisprudência",
+    ...ADAPT96, id: "DP-177", subassunto: "Jurisprudência",
     dificuldade: 1, tempoIdealSeg: 45,
     enunciado: "A jurisprudência pode inovar na definição de condutas criminosas, desde que com respaldo social.",
     gabarito: "E", pegadinha: "troca-sujeito", palavraChave: "jurisprudência",
@@ -1009,7 +1009,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-24 (mandados de criminalização) ---- */
   {
-    ...ADAPT96, id: "DP-178", subassunto: "DP-24, alternativa B — dever do legislador",
+    ...ADAPT96, id: "DP-178", subassunto: "Dever do legislador",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "Os mandados de criminalização impõem ao legislador o dever de criminalizar condutas que atentem contra bens fundamentais.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "mandados de criminalização",
@@ -1023,7 +1023,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-179", subassunto: "DP-24, alternativa E — força vinculante",
+    ...ADAPT96, id: "DP-179", subassunto: "Força vinculante",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "Os mandados de criminalização são diretrizes simbólicas, sem força jurídica vinculante ao legislador infraconstitucional.",
     gabarito: "E", pegadinha: "restricao-indevida", palavraChave: "simbólicas",
@@ -1039,7 +1039,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-25 (costumes) ---- */
   {
-    ...ADAPT96, id: "DP-180", subassunto: "DP-25, alternativa E — costume interpretativo",
+    ...ADAPT96, id: "DP-180", subassunto: "Costume interpretativo",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "Os costumes podem ser utilizados como critério de interpretação de conceitos legais indeterminados no Direito Penal.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "conceitos legais indeterminados",
@@ -1055,7 +1055,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-44 (humanidade) ---- */
   {
-    ...ADAPT96, id: "DP-181", subassunto: "DP-44, alternativa D — integridade do preso",
+    ...ADAPT96, id: "DP-181", subassunto: "Integridade do preso",
     dificuldade: 1, tempoIdealSeg: 45,
     enunciado: "O princípio da humanidade assegura ao preso o respeito à sua integridade física e moral, sendo cláusula constitucional expressa.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "integridade física e moral",
@@ -1069,7 +1069,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-182", subassunto: "DP-44, alternativa C — pena de morte",
+    ...ADAPT96, id: "DP-182", subassunto: "Pena de morte",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "O princípio da humanidade veda as penas de morte, de caráter perpétuo e de banimento, mesmo em caso de guerra declarada.",
     gabarito: "E", pegadinha: "termo-absoluto", palavraChave: "guerra declarada",
@@ -1085,7 +1085,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-45 (intranscendência) ---- */
   {
-    ...ADAPT96, id: "DP-183", subassunto: "DP-45, afirmativa II — efeitos civis",
+    ...ADAPT96, id: "DP-183", subassunto: "Efeitos civis",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "Os efeitos civis do crime podem atingir os sucessores do condenado, até o limite do valor do patrimônio herdado.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "limite do valor herdado",
@@ -1101,7 +1101,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-46 (individualização) ---- */
   {
-    ...ADAPT96, id: "DP-184", subassunto: "DP-46, alternativa A — ajuste ao caso concreto",
+    ...ADAPT96, id: "DP-184", subassunto: "Ajuste ao caso concreto",
     dificuldade: 1, tempoIdealSeg: 45,
     enunciado: "O princípio da individualização da pena garante que a sanção seja ajustada às circunstâncias do fato e às condições do condenado.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "ajustada",
@@ -1117,7 +1117,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-47 (ofensividade) ---- */
   {
-    ...ADAPT96, id: "DP-185", subassunto: "DP-47, afirmativa III — perigo abstrato",
+    ...ADAPT96, id: "DP-185", subassunto: "Perigo abstrato",
     dificuldade: 3, tempoIdealSeg: 65,
     enunciado: "O STF e o STJ admitem os crimes de perigo abstrato, desde que a experiência demonstre que a conduta é, por si, perigosa.",
     gabarito: "C", pegadinha: "juris-mais-lei", palavraChave: "perigo abstrato",
@@ -1133,7 +1133,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-48 (isonomia) ---- */
   {
-    ...ADAPT96, id: "DP-186", subassunto: "DP-48, alternativa B — isonomia material",
+    ...ADAPT96, id: "DP-186", subassunto: "Isonomia material",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "Pelo princípio da isonomia, a mesma norma penal é aplicada a todos, respeitadas as diferenças concretas entre os réus.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "diferenças concretas",
@@ -1149,13 +1149,13 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de DP-49 (alteridade) ---- */
   {
-    ...ADAPT96, id: "DP-187", subassunto: "DP-49, alternativa C — autolesão",
+    ...ADAPT96, id: "DP-187", subassunto: "Autolesão",
     dificuldade: 2, tempoIdealSeg: 50,
     enunciado: "O princípio da alteridade impede que o Direito Penal puna condutas que afetam exclusivamente o próprio agente, sem lesar terceiros.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "exclusivamente o próprio agente",
     cognitivo: { motivo: "Fixar a exigência de lesão a bem jurídico alheio.", palavraCritica: "sem lesar terceiros" },
     comentario: {
-      resolucao: "CERTO. A alteridade, ou transcendência do resultado, exige que a conduta lese ou ameace bem jurídico de terceiro. Autolesão por motivo religioso, uso pessoal de drogas e tentativa de suicídio ficam fora do Direito Penal por essa razão — o mal se esgota no próprio agente.",
+      resolucao: "CERTO. A alteridade, ou transcendência do resultado, exige que a conduta lese ou ameace bem jurídico de terceiro. Autolesão por motivo religioso e tentativa de suicídio ficam fora do Direito Penal por essa razão — o mal se esgota no próprio agente. Cuidado: a POSSE de droga para consumo pessoal continua na Lei 11.343/2006 (art. 28); só a da maconha deixou de ser infração penal (STF, Tema 506).",
       fundamento: "Princípio da alteridade (transcendência do resultado).",
       macete: "Sem outro atingido, não há crime.",
       erroComum: "Confundir com intranscendência, que trata de até onde vai a pena, não de quem é a vítima.",
@@ -1165,7 +1165,7 @@ const QUESTOES_PCAL_LOTE96 = [
 
   /* ---- de EF-DP02, EF-DP03, EF-DP01 ---- */
   {
-    ...ADAPT96, id: "DP-188", subassunto: "EF-DP02, alternativa C — presunção de inocência",
+    ...ADAPT96, id: "DP-188", subassunto: "Presunção de inocência",
     dificuldade: 1, tempoIdealSeg: 45,
     enunciado: "O indivíduo autuado em flagrante pela prática de um crime não poderá ser considerado culpado até o trânsito em julgado de sentença penal condenatória, em razão do princípio da presunção de inocência.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "presunção de inocência",
@@ -1179,7 +1179,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-189", subassunto: "EF-DP03, alternativa C — insignificância e tipicidade formal",
+    ...ADAPT96, id: "DP-189", subassunto: "Insignificância e tipicidade formal",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "O princípio da insignificância exclui a tipicidade formal em razão de lesão ou risco de lesão irrelevante ao bem jurídico tutelado.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "tipicidade formal",
@@ -1193,7 +1193,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-190", subassunto: "EF-DP03, alternativa A — intranscendência × ofensividade",
+    ...ADAPT96, id: "DP-190", subassunto: "Intranscendência × ofensividade",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "O princípio da intranscendência pressupõe que o Direito Penal só pode incidir nas hipóteses em que há lesão ou risco de lesão a um bem jurídico.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "intranscendência",
@@ -1207,7 +1207,7 @@ const QUESTOES_PCAL_LOTE96 = [
     },
   },
   {
-    ...ADAPT96, id: "DP-191", subassunto: "EF-DP01, alternativa D — efeito da bagatela",
+    ...ADAPT96, id: "DP-191", subassunto: "Efeito da bagatela",
     dificuldade: 1, tempoIdealSeg: 45,
     enunciado: "O princípio da bagatela, também chamado de insignificância, exclui a tipicidade material da conduta.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "tipicidade material",
@@ -1271,7 +1271,7 @@ const QUESTOES_PCAL_LOTE96 = [
       fundamento: "CF, art. 5º, XL; CP, art. 2º, parágrafo único.",
       macete: "A coisa julgada não segura lei nova mais benéfica.",
       erroComum: "Marcar D, supondo que o trânsito em julgado encerraria o assunto.",
-      comoBancaPensa: "Coloca o absoluto e a ressalva lado a lado; a ressalva é quase sempre a resposta.",
+      comoBancaPensa: "Coloca o absoluto e a ressalva lado a lado: quem conhece o inciso XL encontra a ressalva.",
     },
   },
   {
@@ -1315,7 +1315,7 @@ const QUESTOES_PCAL_LOTE96 = [
       palavraCritica: "convicção",
     },
     comentario: {
-      resolucao: "GABARITO B. O costume tem dois elementos: o OBJETIVO, que é a prática reiterada da conduta social (alternativa A), e o SUBJETIVO, que é a convicção de sua obrigatoriedade jurídica. Reunidos, ainda assim o costume não cria nem agrava crime, por força da legalidade — mas serve para interpretar conceitos legais indeterminados, como o \"repouso noturno\" do furto qualificado.",
+      resolucao: "GABARITO B. O costume tem dois elementos: o OBJETIVO, que é a prática reiterada da conduta social (alternativa A), e o SUBJETIVO, que é a convicção de sua obrigatoriedade jurídica. Reunidos, ainda assim o costume não cria nem agrava crime, por força da legalidade — mas serve para interpretar conceitos legais indeterminados, como o \"repouso noturno\", majorante do furto (art. 155, § 1º; hoje aumento de metade, pela Lei 15.397/2026).",
       fundamento: "Fontes do Direito Penal — costume; CP, art. 155, § 1º.",
       macete: "Objetivo é o que se faz. Subjetivo é achar que se deve fazer.",
       erroComum: "Marcar A, que é o elemento objetivo, por ser a definição mais lembrada.",
@@ -1363,7 +1363,7 @@ const QUESTOES_PCAL_LOTE96 = [
       palavraCritica: "exclusivamente",
     },
     comentario: {
-      resolucao: "GABARITO C. A tentativa de suicídio lesa apenas quem a pratica e, pela alteridade, fica fora do Direito Penal — o mesmo vale para a autolesão por motivo religioso e para o uso pessoal de drogas. As demais alternativas descrevem condutas que atingem bens jurídicos alheios ou coletivos: porte ilegal de arma e embriaguez ao volante são crimes de perigo abstrato admitidos pelos tribunais; a venda de mercadoria falsificada atinge o consumidor e o titular do direito; e o não recolhimento de tributo lesa o erário.",
+      resolucao: "GABARITO C. A tentativa de suicídio lesa apenas quem a pratica e, pela alteridade, fica fora do Direito Penal — o mesmo vale para a autolesão por motivo religioso. As demais alternativas descrevem condutas que atingem bens jurídicos alheios ou coletivos: porte ilegal de arma e embriaguez ao volante são crimes de perigo abstrato admitidos pelos tribunais; a venda de mercadoria falsificada atinge o consumidor e o titular do direito; e o não recolhimento de tributo lesa o erário. Cuidado: a POSSE de droga para consumo pessoal continua na Lei 11.343/2006 (art. 28); só a da maconha deixou de ser infração penal (STF, Tema 506).",
       fundamento: "Princípio da alteridade; crimes de perigo abstrato na jurisprudência.",
       macete: "Procure a vítima. Se a única vítima é o próprio agente, não é crime.",
       erroComum: "Marcar embriaguez ao volante por não haver vítima identificada — mas o bem jurídico é a segurança viária.",
@@ -1455,8 +1455,8 @@ const QUESTOES_PCAL_LOTE96 = [
     gabarito: "E", pegadinha: "generalizacao", palavraChave: "revogar tipos penais",
     cognitivo: { motivo: "Testar o limite da MP em matéria penal na direção da revogação.", palavraCritica: "independentemente" },
     comentario: {
-      resolucao: "ERRADO. Medida provisória não é lei em sentido estrito e não revoga tipo penal por conta própria. A exceção admitida pelo STF é outra e mais estreita: MP em matéria penal quando a norma BENEFICIA o réu, o que não se confunde com autorizar a revogação livre de incriminações por ato do Executivo.",
-      fundamento: "CF, art. 62, § 1º, I, \"b\"; jurisprudência do STF.",
+      resolucao: "ERRADO. Medida provisória não é lei em sentido estrito e não revoga tipo penal por conta própria. A exceção admitida pelo STF é outra e mais estreita: MP em matéria penal quando a norma BENEFICIA o réu, o que não se confunde com autorizar a revogação livre de incriminações por ato do Executivo. Além disso, a MP não convertida em lei perde eficácia desde a edição (CF, art. 62, § 3º).",
+      fundamento: "CF, art. 62, §§ 1º, I, \"b\", e 3º; jurisprudência do STF.",
       macete: "Da MP em Penal só passa o que ajuda o réu, e ainda assim excepcionalmente.",
       erroComum: "Deduzir de \"força de lei\" um poder de revogação equivalente ao da lei.",
       comoBancaPensa: "Parte de uma premissa verdadeira (força de lei) para uma consequência que ela não sustenta.",
@@ -1568,7 +1568,7 @@ const QUESTOES_PCAL_LOTE96 = [
     cognitivo: { motivo: "Fixar onde atua o princípio da insignificância.", palavraCritica: "tipicidade" },
     comentario: {
       resolucao: "CERTO. A insignificância opera na TIPICIDADE, em sua dimensão material: a lesão ao bem jurídico é tão pequena que a conduta deixa de ser típica. Por isso nem se chega a discutir ilicitude ou culpabilidade.",
-      fundamento: "Princípio da insignificância; CP, art. 23.",
+      fundamento: "Princípio da insignificância; STF, HC 84.412.",
       macete: "Insignificância = atipicidade material.",
       erroComum: "Deslocar a insignificância para a ilicitude.",
       comoBancaPensa: "Item correto sobre a natureza do princípio.",

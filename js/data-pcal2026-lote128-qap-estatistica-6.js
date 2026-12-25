@@ -271,28 +271,6 @@ const QUESTOES_PCAL_LOTE128 = [
     },
   },
 
-  {
-    ...BASE128,
-    id: "ES-660", assunto: "Técnicas de amostragem",
-    subassunto: "Alocação proporcional (visão da banca)",
-    origem: "CEBRASPE 2025 (prova não identificada no caderno) — caderno do curso (Estatística), gabarito do material; gabarito do material; há outras formas de alocação",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "Julgue o item a seguir a respeito de técnicas de amostragem. Na amostragem estratificada, o tamanho amostral em cada estrato deve ser proporcional ao tamanho do estrato na população.",
-    gabarito: "C",
-    pegadinha: "troca-conceito",
-    palavraChave: "deve ser proporcional",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: alocação proporcional (visão da banca).",
-      palavraCritica: "deve ser proporcional",
-    },
-    comentario: {
-      resolucao: "CERTO, segundo o gabarito. A banca tomou como referência a alocação proporcional, a mais usual. Observação: existem outras alocações legítimas (uniforme, ótima de Neyman), de modo que a proporcionalidade não é obrigatória em toda amostra estratificada.",
-      fundamento: "Alocação na estratificação.",
-      macete: "Proporcional é a alocação padrão.",
-      erroComum: "Esquecer as outras alocações.",
-      comoBancaPensa: "Afirmação forte.",
-    },
-  },
 
   {
     ...BASE128,

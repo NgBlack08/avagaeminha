@@ -8,6 +8,12 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**25/12/2026 — v7.335, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.334): demais achados do anexo da auditoria (pedido do usuário).**
+- Retiradas (20): PP-054, 079, 097; DA-154; CT-075, 228; ES-660; RL-155, 276; TI-531; PCPE-59745; PT-1462; e PT-553, 556, 626, 1047, 1187, 1282, 1320, 1385 (repetem uma PCPE). Nenhum gabarito trocado. Banco: 13.378 → 13.358. Ao publicar: apagar as 20 de `public.gabaritos`.
+- Reescritas/ajustadas: 65 enunciados e 144 comentários; subassunto sem código interno (183); "trecho do trecho" (37); estratégia `sumula-existe` sem a premissa de súmula inventada; `lacunas` de redação oficial; `fundamentoUtil()` em `js/app.js` esconde fundamento que só cita edital/aula. Testes em `anexo-auditoria.test.js`.
+- Specs dos lotes PC-PE NÃO corrigidos: regerar 213, 218, 233, 240, 243, 257, 259, 308, 317, 323, 325, 340, 342, 348, 349, 352, 383, 389, 410, 435 ou 437 desfaz as correções.
+- Fora: encurtar a alternativa certa de 60 inéditas de PE (`dados/cortar-certa-P2.json`), pares repetidos de PE e pares-espelho no mesmo simulado, fusão de assuntos, lotes novos; códigos internos em 14 comentários antigos (RL-004, DH-005, ES-006 etc.). Decreto 9.758/2019: sem notícia de revogação, não confirmado. ADI 7.236 continua à espera do acórdão.
+
 **25/12/2026 — v7.334, publicada com OK do usuário (worktree `../app-correcoes-auditoria`): fila do dia da PC-PE com A–E primeiro (decisão do usuário).**
 - `montarFilaDoDia()` em `js/engine.js`: com `formatoProva: "ME"`, cada disciplina saca múltipla escolha antes e o C/E só completa a cota; vale para inéditas e para erros. Cota por disciplina e demais trilhas não mudam. 4 testes em `metas.test.js`.
 - Fora da mudança: o Banco (e o botão "Estudar agora" do plano) continua abrindo em C/E; o bloco de 20 do alerta C continua sem preferência de formato.

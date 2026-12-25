@@ -20,7 +20,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-381", disciplina: "Contabilidade e Análise Financeira", assunto: "Conceitos contábeis",
-    subassunto: "Derivado de CT-088, CT-089, CT-091, CT-105 — objeto, aspectos e escolas",
+    subassunto: "Objeto, aspectos e escolas",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos conceitos fundamentais da contabilidade, considere as seguintes afirmações:\n\nI. As entidades com fins sociais, também denominadas instituições, estão fora do campo de aplicação da contabilidade.\nII. São objetivos da contabilidade o estudo e o controle do patrimônio e de suas variações.\nIII. A contabilidade exclui o estudo do patrimônio em seu aspecto qualitativo.\nIV. A concepção da contabilidade como ciência do patrimônio pertence à escola contábil patrimonialista.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -47,7 +47,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-382", disciplina: "Contabilidade e Análise Financeira", assunto: "Regimes contábeis",
-    subassunto: "Derivado de CT-120, CT-124, CT-128, CT-129 — regimes de competência e de caixa",
+    subassunto: "Regimes de competência e de caixa",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "A respeito dos regimes contábeis, considere as seguintes afirmações:\n\nI. O regime de escrituração no qual se considera o conjunto completo de eventos que afetam o resultado da entidade em dado exercício social é denominado regime de caixa.\nII. O regime de competência permite o reconhecimento das despesas no momento em que ocorrem, independentemente do fluxo de caixa.\nIII. O regime de competência proporciona uma visão fiel da situação patrimonial e do desempenho econômico da organização.\nIV. O referido regime é aplicável somente a empresas de grande porte, não se aplicando às pequenas e médias empresas.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -74,7 +74,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-383", disciplina: "Contabilidade e Análise Financeira", assunto: "Contas contábeis",
-    subassunto: "Derivado de CT-138, CT-139, CT-141, CT-145 — natureza e classificação das contas",
+    subassunto: "Natureza e classificação das contas",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Com relação às contas contábeis, considere as seguintes afirmações:\n\nI. As contas de receitas e despesas são classificadas como contas de resultado, assim como a conta de lucros acumulados.\nII. As contas redutoras apresentam natureza diversa das demais contas do grupo em que estão classificadas.\nIII. Os grupos patrimoniais ativo e passivo são compostos tanto por contas devedoras quanto por contas credoras.\nIV. A conta despesas antecipadas é conta de resultado, cuja função é registrar as despesas pagas, mas ainda não incorridas no período.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -101,7 +101,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-384", disciplina: "Contabilidade e Análise Financeira", assunto: "Método das partidas dobradas",
-    subassunto: "Derivado de CT-155, CT-158, CT-160, CT-168 — história e funcionamento do método",
+    subassunto: "História e funcionamento do método",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Sobre o método das partidas dobradas, considere as seguintes afirmações:\n\nI. As partidas dobradas constituem-se em uma das técnicas da ciência contábil.\nII. O frei Luca Pacioli inventou o método das partidas dobradas e o registrou em seu tratado intitulado De Computis et Scripturis.\nIII. O método das partidas dobradas também é conhecido como método digráfico.\nIV. Para vários créditos, é desnecessário que existam vários débitos, basta que os valores das aplicações e das fontes de recursos sejam exatamente iguais. Tal regra é denominada partida simples.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -128,7 +128,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-385", disciplina: "Contabilidade e Análise Financeira", assunto: "Despesas e receitas antecipadas",
-    subassunto: "Derivado de CT-191, CT-197, CT-206, CT-209 — antecipações e capital social",
+    subassunto: "Antecipações e capital social",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Quanto a despesas antecipadas e ao capital social, considere as seguintes afirmações:\n\nI. Com base na Lei n.º 6.404/1976 e suas alterações, julgue o item a seguir. Os recursos aplicados em despesas do exercício seguinte são ativos cuja classificação no balanço patrimonial deve ser feita no grupo de contas denominado ativo circulante.\nII. Despesas antecipadas representam despesas já incorridas que são ativadas no balanço patrimonial para apropriação ao resultado em exercícios futuros.\nIII. Capital social é a diferença entre o total de investimentos e o total de fontes de recursos de terceiros aplicados nesses investimentos.\nIV. O aumento de capital mediante subscrição de novas ações deve ser contabilizado como receita operacional.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -155,7 +155,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-386", disciplina: "Contabilidade e Análise Financeira", assunto: "Operações diversas",
-    subassunto: "Derivado de CT-210, CT-212, CT-220, CT-256 — capital a integralizar, PECLD, adiantamentos e livros",
+    subassunto: "Capital a integralizar, PECLD, adiantamentos e livros",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Com relação a operações contábeis diversas, considere as seguintes afirmações:\n\nI. O capital social a integralizar corresponde ao capital social subscrito menos o capital social integralizado.\nII. A baixa de duplicata incobrável cujo valor já foi integralmente coberto por perda estimada em créditos de liquidação duvidosa deve ser feita a débito de despesas com baixa de duplicatas incobráveis e a crédito de duplicatas a receber.\nIII. No momento em que recebe o pagamento de assinaturas para os próximos três anos, a revista deve debitar caixa e creditar uma conta de receita.\nIV. O livro diário é indispensável para a escrituração contábil, mas a entidade pode adotar tantos livros quantos considere necessários a essa atividade.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -182,7 +182,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-387", disciplina: "Contabilidade e Análise Financeira", assunto: "Ativo imobilizado",
-    subassunto: "Derivado de CT-240, CT-248, CT-249, CT-251 — depreciação e livros contábeis",
+    subassunto: "Depreciação e livros contábeis",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da depreciação e dos livros contábeis, considere as seguintes afirmações:\n\nI. Se um bem de valor bruto de R$ 11.000, com valor residual de R$ 1.000, é depreciado a 10% ao ano, a depreciação segue o método da taxa constante.\nII. No método de depreciação por quotas crescentes, considera-se o menor desgaste para um bem no começo de sua vida útil, e o maior desgaste desse bem, ao final deste período.\nIII. Por si só, o fato de um ativo ter se tornado ocioso justifica que a companhia aberta cesse a sua depreciação.\nIV. O agrupamento racional de valores em contas de mesma natureza é encontrado no livro-razão, cuja adoção é facultativa.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -209,7 +209,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-388", disciplina: "Contabilidade e Análise Financeira", assunto: "Balanço patrimonial",
-    subassunto: "Derivado de CT-261, CT-265, CT-266, CT-270 — grupos do balanço",
+    subassunto: "Grupos do balanço",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Em relação ao balanço patrimonial, considere as seguintes afirmações:\n\nI. Com base na Lei n.º 6.404/1976 e suas alterações, julgue o item subsequente. É vedado às sociedades por ações transferir valores registrados na conta ajustes de avaliação patrimonial para contas de resultado do exercício.\nII. O ativo realizável a longo prazo tem, em essência, a mesma natureza do ativo circulante, diferenciando-se deste pelo prazo de realização.\nIII. No balanço patrimonial, os impostos diferidos ativos integram o grupo de ativos circulantes.\nIV. Se o ciclo operacional da companhia dura seis meses, suas obrigações são classificadas no passivo circulante quando vencerem no exercício social subsequente.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -236,7 +236,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-389", disciplina: "Contabilidade e Análise Financeira", assunto: "Demonstração do Resultado",
-    subassunto: "Derivado de CT-279, CT-282, CT-284, CT-285 — estrutura da DRE",
+    subassunto: "Estrutura da DRE",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "A respeito da demonstração do resultado do exercício, considere as seguintes afirmações:\n\nI. O ICMS sobre vendas deve ser reconhecido como despesa operacional da empresa.\nII. A DRE é uma demonstração dinâmica que relata, de forma dedutiva, como o resultado do exercício foi obtido.\nIII. Segundo as Normas Brasileiras de Contabilidade, a DRE deve apresentar os resultados das operações em continuidade, deixando de evidenciar as operações descontinuadas.\nIV. Na empresa comercial, o custo das mercadorias vendidas é deduzido das receitas líquidas para obter o lucro bruto do período.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -263,7 +263,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-390", disciplina: "Contabilidade e Análise Financeira", assunto: "Estoques",
-    subassunto: "Derivado de CT-290, CT-291, CT-294, CT-298 — mensuração e custo dos estoques",
+    subassunto: "Mensuração e custo dos estoques",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Com base no CPC 16 (Estoques), considere as seguintes afirmações:\n\nI. Segundo o CPC 16, quando o valor realizável líquido de um estoque fica abaixo do seu custo, a entidade deve ajustar o estoque ao valor realizável líquido, reconhecendo a perda.\nII. Os custos dos estoques produzidos por uma entidade não devem contemplar quaisquer espécies de gasto que decorram do desperdício de materiais, de mão de obra ou de outros insumos de produção.\nIII. Para mitigar o risco de superavaliação de estoques, é adequado capitalizar despesas de venda, publicidade e comissões no custo dos estoques.\nIV. Em uma revenda de automóveis, um critério adequado de avaliação de um item em estoque é o custo específico desse item.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -290,7 +290,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-391", disciplina: "Contabilidade e Análise Financeira", assunto: "Análise de demonstrações contábeis",
-    subassunto: "Derivado de CT-310, CT-311, CT-315, CT-316 — indicadores de liquidez e rentabilidade",
+    subassunto: "Indicadores de liquidez e rentabilidade",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos indicadores econômico-financeiros, considere as seguintes afirmações:\n\nI. A liquidez imediata é o indicador mais restritivo de capacidade de pagamento de curto prazo, porque relaciona apenas as disponibilidades ao passivo circulante.\nII. A liquidez geral mede apenas a capacidade de pagamento imediata da entidade, relacionando o disponível às obrigações de curto prazo.\nIII. O retorno sobre o patrimônio líquido (ROE) mede a capacidade de gerar retorno sobre todos os recursos aplicados no ativo.\nIV. Empresas com o mesmo lucro líquido podem ter rentabilidades diferentes, porque o retorno se mede em relação aos recursos empregados para gerar o lucro.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -317,7 +317,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-392", disciplina: "Contabilidade e Análise Financeira", assunto: "Gestão de riscos financeiros",
-    subassunto: "Derivado de CT-319, CT-321, CT-324, CT-330 — tipos e tratamento de riscos",
+    subassunto: "Tipos e tratamento de riscos",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Sobre a gestão de riscos financeiros, considere as seguintes afirmações:\n\nI. Constatar que as vendas a prazo de uma entidade se concentram em poucos clientes basta para concluir que ela já sofreu perda por risco de crédito.\nII. A inadimplência de clientes pode manifestar o risco de crédito e, ao mesmo tempo, agravar o risco de liquidez da entidade.\nIII. A diversificação da carteira de clientes reduz a exposição ao risco de crédito decorrente da concentração de vendas, sem que isso implique eliminação integral desse risco.\nIV. Perda decorrente do cadastramento incorreto dos dados bancários de um fornecedor deve ser classificada como risco de mercado, por produzir consequência financeira.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -344,7 +344,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-393", disciplina: "Contabilidade e Análise Financeira", assunto: "Orçamento empresarial",
-    subassunto: "Derivado de CT-335, CT-337, CT-338, CT-342 — modalidades e controle orçamentário",
+    subassunto: "Modalidades e controle orçamentário",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "A respeito do orçamento empresarial, considere as seguintes afirmações:\n\nI. Na preparação do orçamento, a inflação estimada para o próximo ano é uma meta da empresa, e o crescimento de vendas que a administração pretende alcançar é uma premissa externa.\nII. Manter um horizonte de doze meses, incluindo um novo mês ao fim de cada mês encerrado, caracteriza o orçamento contínuo, ainda que se atualizem as estimativas dos meses remanescentes.\nIII. Gasto realizado abaixo do orçado comprova eficiência da gestão, mesmo quando decorre da não execução de atividades previstas.\nIV. O orçamento elaborado a partir dos gastos do ano anterior, com ajustes distintos por inflação, demanda e mudanças operacionais, é incremental e admite valores inferiores à base quando as condições justificarem.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -371,7 +371,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-394", disciplina: "Contabilidade e Análise Financeira", assunto: "Contabilidade e crimes tributários",
-    subassunto: "Derivado de CT-351, CT-352, CT-356, CT-359 — fraude, erro e planejamento",
+    subassunto: "Fraude, erro e planejamento",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Considerando a relação entre contabilidade e crimes contra a ordem tributária, considere as seguintes afirmações:\n\nI. Identificar erro ou inconsistência nos registros contábeis caracteriza fraude tributária, porque escrituração incorreta implica necessariamente tentativa de reduzir ou suprimir tributos.\nII. A omissão de informações ou a prestação de declarações falsas às autoridades fazendárias, com a finalidade de suprimir ou reduzir tributos, pode configurar crime contra a ordem tributária.\nIII. Toda redução da carga tributária obtida por uma entidade caracteriza fraude contra a ordem tributária, independentemente dos meios empregados.\nIV. A falta de registro contábil de vendas efetivamente realizadas, também desacompanhadas de documento fiscal, pode fazer as demonstrações não refletirem a realidade econômica e indicar ocultação de receitas.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -398,7 +398,7 @@ const QUESTOES_PCAL_LOTE117 = [
   {
     ...BASE117,
     id: "CT-395", disciplina: "Contabilidade e Análise Financeira", assunto: "Conciliações contábeis",
-    subassunto: "Derivado de CT-371, CT-375, CT-376, CT-377 — conciliações e divergências",
+    subassunto: "Conciliações e divergências",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Quanto às conciliações contábeis, considere as seguintes afirmações:\n\nI. A rotina mensal de confrontar os extratos bancários com os lançamentos contábeis, para identificar divergências, pendências e erros de classificação, é a conciliação bancária.\nII. Se a conciliação da conta fornecedores revela nota fiscal de compra registrada no controle de compras e ausente na contabilidade, há indício principal de superavaliação das despesas operacionais do período.\nIII. Mercadoria registrada na contabilidade e não localizada no inventário físico indica, necessariamente, fraude praticada por empregados da entidade.\nIV. A conciliação que revela ICMS escriturado nos livros fiscais acima do reconhecido na contabilidade tem como objetivo principal identificar inconsistências entre os controles fiscais e os registros contábeis.\n\nAssinale a alternativa correta:",
     alternativas: [

@@ -371,7 +371,7 @@ const QUESTOES_PCAL_LOTE89 = [
       fundamento: "Mecanismo de débito e crédito; contas retificadoras.",
       macete: "Retificadora tem sempre o sinal contrário ao do grupo que ela corrige.",
       erroComum: "Classificar tudo pelo grupo (ativo devedor, passivo credor) e ignorar as retificadoras.",
-      comoBancaPensa: "Monta a lista para que o resultado só empate se todas as retificadoras forem classificadas certo.",
+      comoBancaPensa: "Quem classifica só pelo grupo erra as quatro retificadoras e ainda chega a 6 a 6. A lista derruba quem acerta só parte delas.",
     },
   },
 
@@ -530,7 +530,7 @@ const QUESTOES_PCAL_LOTE89 = [
       palavraCritica: "aleatoriamente duas",
     },
     comentario: {
-      resolucao: "CERTO. Casos possíveis: escolher 2 entre 5 sem importar a ordem, ou seja, C(5,2) = 10. Casos favoráveis: escolher exatamente os 2 culpados, C(2,2) = 1. Logo P = 1/10. Confira pelo caminho da multiplicação de probabilidades, que costuma ser mais seguro: a chance de o primeiro escolhido ser culpado é 2/5; dado isso, a de o segundo também ser é 1/4; e (2/5) x (1/4) = 2/20 = 1/10. Os dois métodos coincidem porque ambos tratam a escolha como não ordenada. Usar arranjo no lugar de combinação daria 20 no denominador e 2 no numerador — mesma fração, desde que a alteração seja feita nos dois lados.",
+      resolucao: "CERTO. Casos possíveis: escolher 2 entre 5 sem importar a ordem, ou seja, C(5,2) = 10. Casos favoráveis: escolher exatamente os 2 culpados, C(2,2) = 1. Logo P = 1/10. Confira pelo caminho da multiplicação de probabilidades, que costuma ser mais seguro: a chance de o primeiro escolhido ser culpado é 2/5; dado isso, a de o segundo também ser é 1/4; e (2/5) x (1/4) = 2/20 = 1/10. Os dois métodos coincidem porque a ordem multiplica por 2 os casos favoráveis e os possíveis, e o fator se cancela.",
       fundamento: "Probabilidade clássica; combinações.",
       macete: "Escolha sem ordem é combinação. C(5,2) = 10 casos possíveis.",
       erroComum: "Misturar arranjo no denominador com combinação no numerador.",

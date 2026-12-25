@@ -197,8 +197,8 @@ const QUESTOES_PCAL_LOTE44 = [
       palavraCritica: "racismo ... admite graça e indulto ... terrorismo ... insuscetível de anistia, graça ou indulto",
     },
     comentario: {
-      resolucao: "CERTO. O racismo (art. 5º, XLII) é inafiançável e imprescritível, mas a Constituição não veda a ele graça ou indulto. Já a tortura, o tráfico, o terrorismo e os hediondos (art. 5º, XLIII) são inafiançáveis e insuscetíveis de graça ou anistia, mas prescrevem — são regimes jurídicos distintos, e a assertiva reproduz corretamente essa distinção.",
-      fundamento: "CF/88, art. 5º, XLII, XLIII e XLIV.",
+      resolucao: "CERTO. O racismo (art. 5º, XLII) é inafiançável e imprescritível, mas a Constituição não veda a ele graça ou indulto. Já a tortura, o tráfico, o terrorismo e os hediondos (art. 5º, XLIII) são inafiançáveis e insuscetíveis de graça ou anistia (CF) e de indulto (Lei 8.072/1990, art. 2º, I), mas prescrevem — são regimes jurídicos distintos, e a assertiva reproduz corretamente essa distinção.",
+      fundamento: "CF/88, art. 5º, XLII, XLIII e XLIV; Lei 8.072/1990, art. 2º, I.",
       macete: "Imprescritíveis: RA-GA (Racismo, Ação de Grupos Armados). Sem graça/anistia (mas prescritíveis): 3T+H (Tortura, Tráfico, Terrorismo, Hediondos).",
       erroComum: "Confundir imprescritibilidade com vedação a graça/anistia, tratando-as como a mesma coisa.",
       comoBancaPensa: "Testa o cruzamento fino entre dois regimes jurídicos do mesmo artigo — quem decora sem entender erra."
@@ -216,8 +216,8 @@ const QUESTOES_PCAL_LOTE44 = [
       palavraCritica: "insuscetível de graça ... por força de sua imprescritibilidade ... admite anistia, graça ou indulto",
     },
     comentario: {
-      resolucao: "ERRADO. A relação está invertida: o racismo é imprescritível, mas a CF NÃO veda a ele graça ou indulto (art. 5º, XLII). Já o terrorismo, embora prescritível, é expressamente insuscetível de graça, indulto ou anistia (art. 5º, XLIII) — o oposto do que a assertiva afirma.",
-      fundamento: "CF/88, art. 5º, XLII e XLIII.",
+      resolucao: "ERRADO. A relação está invertida: o racismo é imprescritível, mas a CF NÃO veda a ele graça ou indulto (art. 5º, XLII). Já o terrorismo, embora prescritível, é insuscetível de graça ou anistia (CF, art. 5º, XLIII) e de indulto (Lei 8.072/1990, art. 2º, I) — o oposto do que a assertiva afirma.",
+      fundamento: "CF/88, art. 5º, XLII e XLIII; Lei 8.072/1990, art. 2º, I.",
       macete: "Imprescritibilidade (racismo) e vedação a graça/anistia (terrorismo e outros) são regimes distintos — nunca decorrem um do outro.",
       erroComum: "Tratar imprescritibilidade e vedação a graça/anistia como consequências automáticas uma da outra.",
       comoBancaPensa: "Inverte deliberadamente as restrições entre os dois crimes para testar se o candidato decorou sem entender o cruzamento."

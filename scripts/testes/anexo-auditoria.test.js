@@ -1,0 +1,38 @@
+/*
+ * Correções do anexo da auditoria de 25/12/2026: textos que o aluno vê não
+ * podem trazer código interno, sobra de extração nem súmula de número
+ * inventado, e "fundamento" que só cita a fonte não vale como explicação.
+ */
+
+const { test } = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("fs");
+const path = require("path");
+const { carregarDados, sincronizarManifesto } = require("../fontes.js");
+
+const { QUESTOES } = carregarDados(sincronizarManifesto({ gravar: false }));
+const ids = f => Array.from(QUESTOES).filter(f).map(q => q.id);
+
+test("subassunto não mostra código interno de questão", () => {
+  assert.deepEqual(ids(q => /^(Derivado de |EF-|(DP|PP|DC|DA|DH|RL|ES|CT|TI|PT|LE)-\d)/.test(q.subassunto || "")), []);
+});
+
+test("enunciado sem sobra de extração", () => {
+  assert.deepEqual(ids(q => /trecho do trecho|Somente em PDF/i.test(q.enunciado)), []);
+});
+
+test("nenhuma questão cita súmula de número inventado", () => {
+  assert.deepEqual(ids(q => /Súmula (1\.200|780) do STF|Súmula 912 do STJ|Súmula Vinculante 74\b/.test(q.enunciado)), []);
+});
+
+test("fundamento que só cita edital ou aula não é exibido como explicação", () => {
+  const app = fs.readFileSync(path.join(__dirname, "../../js/app.js"), "utf8");
+  const jornada = fs.readFileSync(path.join(__dirname, "../../js/jornada.js"), "utf8");
+  const re = jornada.match(/^const RE_CITACAO = .*$/m)[0];
+  const fn = app.match(/function fundamentoUtil\(c\) \{[\s\S]*?\n\}/)[0];
+  const util = new Function(`${re}\n${fn}\nreturn fundamentoUtil;`)();
+  assert.equal(util({ fundamento: "Edital SESAU-AL, Língua Portuguesa — crase. Base: Estratégia, Língua Portuguesa, Aula 08." }), false);
+  assert.equal(util({ fundamento: "CP, art. 339 (Lei 14.110/2020)." }), true);
+  assert.equal(util({}), false);
+  assert.equal((app.match(/\$\{c\.fundamento \?|\$\{c\.fundamento\n/g) || []).length, 0);
+});

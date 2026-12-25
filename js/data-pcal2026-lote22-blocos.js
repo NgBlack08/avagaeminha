@@ -170,7 +170,7 @@ const QUESTOES_PCAL_LOTE22 = [
       palavraCritica: "integralmente em regime fechado",
     },
     comentario: {
-      resolucao: "ERRADO. Ainda que hediondo, o feminicídio admite progressão de regime. A vedação ao regime integralmente fechado foi declarada inconstitucional pelo STF (HC 82.959), aplicando-se hoje os percentuais do art. 112 da LEP.",
+      resolucao: "ERRADO. Ainda que hediondo, o feminicídio admite progressão de regime. A IMPOSIÇÃO do regime integralmente fechado foi declarada inconstitucional pelo STF (HC 82.959). Hoje a condenação por feminicídio, se o réu é primário, progride após 75% da pena, vedado o livramento condicional (LEP, art. 112, VI, 'd', da Lei 15.358/2026).",
       fundamento: "Lei 8.072/1990; STF, HC 82.959; LEP, art. 112.",
       jurisprudencia: "STF, HC 82.959.",
       macete: "Hediondo progride; integral fechado é passado.",

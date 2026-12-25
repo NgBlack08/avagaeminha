@@ -23,7 +23,7 @@ const QUESTOES_PCAL_LOTE9 = [
       palavraCritica: "sempre",
     },
     comentario: {
-      resolucao: "ERRADO. Média e mediana só coincidem em distribuições simétricas. Em conjuntos assimétricos (ou com valores extremos), elas diferem — a média é influenciada por outliers, ao passo que a mediana é resistente a eles.",
+      resolucao: "ERRADO. Média e mediana coincidem nas distribuições simétricas, mas também podem coincidir em conjuntos assimétricos, como {0, 0, 5, 7, 13}, em que ambas valem 5. O que não existe é igualdade obrigatória: com valores extremos, em regra elas diferem — a média é influenciada por outliers, ao passo que a mediana é resistente a eles.",
       fundamento: "Estatística descritiva — medidas de posição.",
       macete: "Salário com um bilionário na sala: a média dispara, a mediana quase não muda.",
       erroComum: "Achar que média e mediana são sempre iguais.",
@@ -153,9 +153,9 @@ const QUESTOES_PCAL_LOTE9 = [
       palavraCritica: "mera recomendação (superado)",
     },
     comentario: {
-      resolucao: "ERRADO. O STJ (a partir do HC 598.886/SC, 2020) passou a exigir a observância das formalidades do art. 226 do CPP como regra de garantia — não mais 'mera recomendação'. O reconhecimento realizado em desconformidade é inválido e não pode fundamentar, isoladamente, a condenação.",
-      fundamento: "CPP, art. 226; STJ, HC 598.886/SC.",
-      macete: "Reconhecimento fora do rito do art. 226 = prova frágil/inválida (novo entendimento).",
+      resolucao: "ERRADO. O STJ (a partir do HC 598.886/SC, 2020) passou a exigir a observância das formalidades do art. 226 do CPP como regra de garantia — não mais 'mera recomendação'. O reconhecimento realizado em desconformidade é inválido e não pode fundamentar, isoladamente, a condenação. Em 2025, o STJ confirmou a regra em recurso repetitivo (Tema 1.258).",
+      fundamento: "CPP, art. 226; STJ, HC 598.886/SC e Tema 1.258.",
+      macete: "Reconhecimento fora do rito do art. 226 = inválido.",
       erroComum: "Aplicar o entendimento antigo (formalidades dispensáveis).",
       comoBancaPensa: "Explora quem estudou pela jurisprudência antiga."
     }

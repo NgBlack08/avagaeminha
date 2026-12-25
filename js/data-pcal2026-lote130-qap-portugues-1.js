@@ -111,7 +111,7 @@ const QUESTOES_PCAL_LOTE130 = [
       palavraCritica: "decorre do uso de \"for\"",
     },
     comentario: {
-      resolucao: "ERRADO. Em \"Seja lá o que for que aconteça\", o subjuntivo de \"aconteça\" vem da própria estrutura indefinida e concessiva (qualquer que seja o acontecimento), que exige subjuntivo na oração adjetiva com antecedente indeterminado. Não é uma concordância de modo com \"for\". Também não se trata de hipótese, mas de indeterminação: aconteça o que acontecer.",
+      resolucao: "ERRADO. Em \"Seja lá o que for que aconteça\", o subjuntivo de \"aconteça\" vem da própria estrutura indefinida e concessiva (qualquer que seja o acontecimento), que exige subjuntivo na oração adjetiva com antecedente indeterminado. Não é uma concordância de modo com \"for\". A estrutura exige o subjuntivo com ou sem o 'for'.",
       fundamento: "Emprego do subjuntivo em orações adjetivas e concessivas.",
       macete: "Antecedente indefinido ('o que for', 'qualquer que') pede subjuntivo por si só.",
       erroComum: "Achar que um subjuntivo 'puxa' outro.",

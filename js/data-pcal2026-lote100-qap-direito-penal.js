@@ -460,8 +460,8 @@ const QUESTOES_PCAL_LOTE100 = [
       palavraCritica: "a honra",
     },
     comentario: {
-      resolucao: "ERRADO. O art. 7º, I, 'a', do CP prevê extraterritorialidade incondicionada para os crimes contra a VIDA ou a LIBERDADE do Presidente da República. Crimes contra a honra não estão nessa lista. Por isso não se aplica a regra do § 1º ('ainda que absolvido ou condenado no estrangeiro'). A injúria contra o Presidente, praticada por estrangeiro no exterior, só poderia ser alcançada pelas hipóteses condicionadas do art. 7º, e com as condições do § 2º.",
-      fundamento: "CP, art. 7º, I, 'a', e § 1º.",
+      resolucao: "ERRADO. O art. 7º, I, 'a', do CP prevê extraterritorialidade incondicionada para os crimes contra a VIDA ou a LIBERDADE do Presidente da República. Crimes contra a honra não estão nessa lista. Por isso não se aplica a regra do § 1º ('ainda que absolvido ou condenado no estrangeiro'). A injúria contra o Presidente, praticada por estrangeiro no exterior, só poderia ser alcançada pelo art. 7º, § 3º: condições do § 2º, extradição não pedida ou negada e requisição do Ministro da Justiça.",
+      fundamento: "CP, art. 7º, I, 'a', e §§ 1º a 3º.",
       macete: "Presidente: vida e liberdade, sim. Honra, não.",
       erroComum: "Estender a proteção a qualquer crime contra o Presidente.",
       comoBancaPensa: "Troca o bem jurídico por um 'vizinho' (honra) e mantém todo o resto do texto legal.",
@@ -669,7 +669,7 @@ const QUESTOES_PCAL_LOTE100 = [
       palavraCritica: "exclusivamente",
     },
     comentario: {
-      resolucao: "CERTO. O item descreve o princípio da lesividade (ou ofensividade): só pode ser crime a conduta que lese ou, ao menos, exponha a perigo um bem jurídico. Disso decorre a proibição de punir pensamentos e intenções não exteriorizados (cogitatio poenam nemo patitur) e de punir modos de ser ou de viver — o chamado direito penal do autor, incompatível com o direito penal do fato adotado pela CF. O 'exclusivamente', que costuma ser sinal de erro, aqui está correto: na concepção dominante, a função do direito penal é a proteção de bens jurídicos.",
+      resolucao: "CERTO. O item descreve o princípio da lesividade (ou ofensividade): só pode ser crime a conduta que lese ou, ao menos, exponha a perigo um bem jurídico. Disso decorre a proibição de punir pensamentos e intenções não exteriorizados (cogitatio poenam nemo patitur) e de punir modos de ser ou de viver — o chamado direito penal do autor, incompatível com o direito penal do fato adotado pela CF. O 'exclusivamente' está correto: na concepção dominante, a função do direito penal é a proteção de bens jurídicos.",
       fundamento: "CF, art. 5º, XXXIX e XLVI; doutrina (Roxin; princípio da ofensividade).",
       macete: "Direito penal do FATO: pune o que você faz, não o que você é ou pensa.",
       erroComum: "Marcar ERRADO só por causa do 'exclusivamente'.",
@@ -1323,8 +1323,8 @@ const QUESTOES_PCAL_LOTE100 = [
       palavraCritica: "em razão da primariedade",
     },
     comentario: {
-      resolucao: "ERRADO, segundo o gabarito do material. O furto mediante fraude cometido por meio de dispositivo eletrônico ou informático, conectado ou não à rede de computadores, é a qualificadora do § 4º-B do art. 155 do CP (reclusão de 4 a 8 anos, incluída pela Lei 14.155/2021). O privilégio do § 2º (substituir a reclusão por detenção, reduzir a pena ou aplicar só multa) é faculdade do juiz e depende de dois requisitos somados — primariedade E pequeno valor da coisa —, não da primariedade isoladamente. A Súmula 511 do STJ admite o furto privilegiado-qualificado apenas quando a qualificadora é de ordem objetiva, e a aplicação ao furto por fraude eletrônica, com pena autônoma muito mais grave, não é tranquila. O item afirma o cabimento como automático e o fundamenta só na primariedade.",
-      fundamento: "CP, art. 155, §§ 2º e 4º-B (Lei 14.155/2021); STJ, Súmula 511.",
+      resolucao: "ERRADO, segundo o gabarito do material. O furto mediante fraude cometido por meio de dispositivo eletrônico ou informático, conectado ou não à rede de computadores, é a qualificadora do § 4º-B do art. 155 do CP (incluída pela Lei 14.155/2021; a pena era de 4 a 8 anos e hoje é de reclusão de 4 a 10 anos, pela Lei 15.397/2026). O privilégio do § 2º (substituir a reclusão por detenção, reduzir a pena ou aplicar só multa) é faculdade do juiz e depende de dois requisitos somados — primariedade E pequeno valor da coisa —, não da primariedade isoladamente. A Súmula 511 do STJ admite o furto privilegiado-qualificado apenas quando a qualificadora é de ordem objetiva, e a aplicação ao furto por fraude eletrônica, com pena autônoma muito mais grave, não é tranquila. O item afirma o cabimento como automático e o fundamenta só na primariedade.",
+      fundamento: "CP, art. 155, §§ 2º e 4º-B (Leis 14.155/2021 e 15.397/2026); STJ, Súmula 511.",
       macete: "Privilégio do furto: primário + pequeno valor, e o juiz PODE. Nunca 'em razão' de um requisito só.",
       erroComum: "Aplicar o § 2º a qualquer furto de réu primário.",
       comoBancaPensa: "Junta um requisito verdadeiro a uma conclusão automática, num tipo qualificado recente.",
@@ -1369,7 +1369,7 @@ const QUESTOES_PCAL_LOTE100 = [
       palavraCritica: "roubo simples",
     },
     comentario: {
-      resolucao: "ERRADO. O Pacote Anticrime incluiu o inciso VII no § 2º do art. 157 do CP: a pena aumenta de 1/3 até a metade 'se a violência ou grave ameaça é exercida com emprego de arma branca'. Basta que a faca seja usada para intimidar; não se exige lesão. A lesão corporal grave ou a morte levam a outra figura, o § 3º (roubo qualificado pelo resultado). O caso é roubo majorado pela arma branca.",
+      resolucao: "ERRADO. O Pacote Anticrime incluiu o inciso VII no § 2º do art. 157 do CP: a pena aumenta de 1/3 até a metade 'se a violência ou grave ameaça é exercida com emprego de arma branca'. Basta que a faca seja usada para intimidar; não se exige lesão. A lesão corporal grave ou a morte levam a outra figura, o § 3º (roubo qualificado pelo resultado). O caso é roubo majorado pela arma branca. Desde 4/5/2026, subtrair aparelho celular também majora o roubo (§ 2º, IX, da Lei 15.397/2026).",
       fundamento: "CP, art. 157, § 2º, VII (Lei 13.964/2019).",
       macete: "Arma branca na ameaça = majorante. Lesão não é requisito.",
       erroComum: "Exigir resultado lesivo para aplicar a majorante.",
@@ -2061,7 +2061,7 @@ const QUESTOES_PCAL_LOTE100 = [
   {
     ...BASE100,
     id: "DP-303", assunto: "Crimes contra a Previdência Social",
-    subassunto: "Apropriação indébita previdenciária — omissivo próprio",
+    subassunto: "Apropriação indébita previdenciária — crime omissivo",
     origem: "CESPE / CEBRASPE - 2022 - INSS - Técnico do Seguro Social Julgue o item seguinte, relativos aos crimes contra a segurid — caderno do curso (Direitos), gabarito do material",
     dificuldade: 2, tempoIdealSeg: 60,
     enunciado: "O crime de apropriação indébita previdenciária é crime comissivo comum, tendo em vista que qualquer pessoa pode deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e na forma legal ou convencional.",
@@ -2073,9 +2073,9 @@ const QUESTOES_PCAL_LOTE100 = [
       palavraCritica: "comissivo",
     },
     comentario: {
-      resolucao: "ERRADO. O núcleo do art. 168-A do CP é 'DEIXAR DE REPASSAR', verbo que descreve uma omissão. A apropriação indébita previdenciária é crime OMISSIVO PRÓPRIO, que se consuma com a simples falta do repasse no prazo e na forma legal ou convencional, com dolo genérico — o STJ dispensa a intenção de ficar com o dinheiro. O próprio item reproduz o verbo e, ao mesmo tempo, chama o crime de comissivo. Quanto ao sujeito ativo, a doutrina majoritária o trata como crime próprio do substituto tributário (o responsável pelo recolhimento), e não de 'qualquer pessoa'.",
-      fundamento: "CP, art. 168-A; STJ, AgRg no AREsp 899.927.",
-      macete: "'Deixar de' = omissivo próprio.",
+      resolucao: "ERRADO. O núcleo do art. 168-A do CP é 'DEIXAR DE REPASSAR', verbo que descreve uma omissão. A apropriação indébita previdenciária é crime OMISSIVO, e basta o dolo genérico: o STJ dispensa a intenção de ficar com o dinheiro. Quanto à consumação, o STJ o trata hoje como omissivo MATERIAL: exige a constituição definitiva do crédito na via administrativa, na lógica da Súmula Vinculante 24 (Tema 1.166). O próprio item reproduz o verbo e, ao mesmo tempo, chama o crime de comissivo. Quanto ao sujeito ativo, a doutrina majoritária o trata como crime próprio do substituto tributário (o responsável pelo recolhimento), e não de 'qualquer pessoa'.",
+      fundamento: "CP, art. 168-A; STJ, Tema 1.166 e AgRg no AREsp 899.927.",
+      macete: "'Deixar de' = omissivo, nunca comissivo.",
       erroComum: "Classificar pelo nome ('apropriação') e não pelo verbo ('deixar de repassar').",
       comoBancaPensa: "O próprio enunciado entrega o verbo omissivo e diz que o crime é comissivo.",
     },
@@ -2097,7 +2097,7 @@ const QUESTOES_PCAL_LOTE100 = [
       palavraCritica: "antes do início da ação fiscal",
     },
     comentario: {
-      resolucao: "CERTO. Pedro praticou apropriação indébita previdenciária (CP, art. 168-A): recebeu o valor descontado dos empregados e, com dolo, não o repassou. O § 2º do mesmo artigo prevê que é extinta a punibilidade se o agente, ESPONTANEAMENTE, DECLARA, CONFESSA E EFETUA O PAGAMENTO das contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, ANTES DO INÍCIO DA AÇÃO FISCAL. É exatamente a hipótese do item. Depois do início da ação fiscal, o pagamento integral do débito também extingue a punibilidade, mas com base em lei especial (Lei 10.684/2003, art. 9º, § 2º).",
+      resolucao: "CERTO. Pedro praticou apropriação indébita previdenciária (CP, art. 168-A): recebeu o valor descontado dos empregados e, com dolo, não o repassou. O § 2º do mesmo artigo prevê que é extinta a punibilidade se o agente, ESPONTANEAMENTE, DECLARA, CONFESSA E EFETUA O PAGAMENTO das contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, ANTES DO INÍCIO DA AÇÃO FISCAL. É exatamente a hipótese do item. Depois do início da ação fiscal, o pagamento integral do débito também extingue a punibilidade, mas com base em lei especial (Lei 10.684/2003, art. 9º, § 2º). O benefício não vale para devedor contumaz inscrito no Cadin (§ 5º, incluído pela LC 225/2026).",
       fundamento: "CP, art. 168-A, § 2º; Lei 10.684/2003, art. 9º, § 2º.",
       macete: "168-A: declarou, confessou e pagou antes da fiscalização = extinção da punibilidade.",
       erroComum: "Confundir com o perdão judicial do § 3º, que depende de primariedade e de pequeno valor.",
@@ -2120,11 +2120,11 @@ const QUESTOES_PCAL_LOTE100 = [
       palavraCritica: "reduzida pela metade",
     },
     comentario: {
-      resolucao: "ERRADO. O art. 337-A do CP não prevê redução de pena pela metade para quem confessa e paga antes da sentença. O § 1º prevê EXTINÇÃO DA PUNIBILIDADE se o agente, espontaneamente, declara e confessa as contribuições e presta as informações devidas à previdência ANTES DO INÍCIO DA AÇÃO FISCAL. O § 2º faculta ao juiz o perdão judicial ou a aplicação só da multa, se o agente for primário, de bons antecedentes e o valor for pequeno. Na prática, o pagamento integral, mesmo depois, pode extinguir a punibilidade pela Lei 10.684/2003, mas a fração 'metade' não existe no tipo.",
-      fundamento: "CP, art. 337-A, §§ 1º e 2º; Lei 10.684/2003, art. 9º, § 2º.",
-      macete: "337-A: antes da fiscalização extingue; pequeno valor permite perdão ou só multa. 'Metade' não existe.",
-      erroComum: "Inventar redução proporcional por analogia ao arrependimento posterior.",
-      comoBancaPensa: "Cria um benefício com fração inventada, num enunciado longo e técnico.",
+      resolucao: "ERRADO. O art. 337-A do CP não prevê redução de pena pela metade para quem confessa e paga antes da sentença. O § 1º prevê EXTINÇÃO DA PUNIBILIDADE se o agente, espontaneamente, declara e confessa as contribuições e presta as informações devidas à previdência ANTES DO INÍCIO DA AÇÃO FISCAL. O § 2º faculta ao juiz o perdão judicial ou a aplicação só da multa, se o agente for primário, de bons antecedentes e o valor for pequeno. Na prática, o pagamento integral, mesmo depois, pode extinguir a punibilidade pela Lei 10.684/2003. A redução de um terço até a metade existe no § 3º, mas só para empregador que não é pessoa jurídica e cuja folha mensal não passa do limite legal. A Silva & Silva é Ltda., isto é, pessoa jurídica.",
+      fundamento: "CP, art. 337-A, §§ 1º, 2º e 3º; Lei 10.684/2003, art. 9º, § 2º.",
+      macete: "337-A: confessou antes da fiscalização, extingue. Valor pequeno: perdão ou só multa. Um terço até metade: só empregador que não é pessoa jurídica.",
+      erroComum: "Aplicar a redução do § 3º a uma sociedade limitada.",
+      comoBancaPensa: "Desloca a redução do § 3º para quem confessa antes da sentença.",
     },
   },
 

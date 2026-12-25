@@ -137,28 +137,6 @@ const QUESTOES_PCAL_LOTE118 = [
     },
   },
 
-  {
-    ...BASE118,
-    id: "RL-155", assunto: "Lógica de predicados",
-    subassunto: "Gabarito do caderno: 'todo cardiologista sabe biologia'",
-    origem: "CEBRASPE 2024 (prova não identificada no caderno) — caderno do curso (Raciocínio Lógico), gabarito do material; gabarito discutível em leitura formal estrita; mantido o do material",
-    dificuldade: 2, tempoIdealSeg: 90,
-    enunciado: "Considerando que “todo médico sabe muito de biologia” e que “há médicos que são cardiologistas”, julgue o item que se segue. Todo cardiologista sabe muito de biologia.",
-    gabarito: "C",
-    pegadinha: "generalizacao",
-    palavraChave: "Todo cardiologista",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: gabarito do caderno: 'todo cardiologista sabe biologia'.",
-      palavraCritica: "Todo cardiologista",
-    },
-    comentario: {
-      resolucao: "CERTO, segundo o gabarito do material. Pela lógica formal estrita, as premissas só garantem que os cardiologistas QUE SÃO MÉDICOS sabem muito de biologia; a conclusão sobre todos os cardiologistas dependeria de assumir que todo cardiologista é médico — o que é o sentido usual da palavra (cardiologia é especialidade médica). A banca considerou esse conhecimento de mundo, e o item foi mantido como CERTO no caderno. Observação: em leitura puramente formal o item seria discutível.",
-      fundamento: "Lógica de predicados — silogismo; uso do significado usual dos termos.",
-      macete: "Cardiologista é, por definição, médico; daí todo cardiologista estar dentro de 'médicos'.",
-      erroComum: "Tratar 'cardiologista' como conjunto que pode ter não médicos.",
-      comoBancaPensa: "Cobra a leitura do termo no sentido comum da língua.",
-    },
-  },
 
   {
     ...BASE118,
@@ -1442,7 +1420,7 @@ const QUESTOES_PCAL_LOTE118 = [
     comentario: {
       resolucao: "ERRADO. 'O monte Roraima e o monte Caburaí são exemplos de formações geológicas…' afirma o mesmo predicado de dois sujeitos (no máximo, P ∧ Q). Não há condicional; R → (P ∧ Q) não a representa.",
       fundamento: "Tradução simbólica.",
-      macete: "Sujeito composto → conjunção, nunca condicional.",
+      macete: "Predicado que vale para cada sujeito: P ∧ Q. Predicado que só vale para o par ('são irmãos'): proposição simples.",
       erroComum: "Ver causa em 'decorrentes de'.",
       comoBancaPensa: "Inventa um antecedente.",
     },

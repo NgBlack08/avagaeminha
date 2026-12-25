@@ -95,7 +95,7 @@ const QUESTOES_SESAUAL_LOTE188 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2018,
     origem: "CEBRASPE / POLÍCIA FEDERAL / 2018 — item do material Estratégia (Língua Portuguesa, Aula 04)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 100, probReaparecer: 0.7,
-    enunciado: "No fim do século XVIII e começo do XIX, a despeito de algumas grandes fogueiras, a melancólica festa de punição de condenados foi-se extinguindo. Em algumas dezenas de anos, desapareceu o corpo como alvo principal da repressão penal... A punição vai-se tornando a parte mais velada do processo penal, provocando várias consequências: deixa o campo da percepção quase diária e entra no da consciência abstrata; sua eficácia é atribuída à sua fatalidade, não à sua intensidade visível; a certeza de ser punido é que deve desviar o homem do crime, e não mais o abominável teatro. Embora tanto o primeiro quanto o trecho do trecho tratem de acontecimentos passados, o emprego do presente no trecho tem o efeito de aproximar os acontecimentos mencionados ao tempo atual, o presente.",
+    enunciado: "No fim do século XVIII e começo do XIX, a despeito de algumas grandes fogueiras, a melancólica festa de punição de condenados foi-se extinguindo. Em algumas dezenas de anos, desapareceu o corpo como alvo principal da repressão penal... A punição vai-se tornando a parte mais velada do processo penal, provocando várias consequências: deixa o campo da percepção quase diária e entra no da consciência abstrata; sua eficácia é atribuída à sua fatalidade, não à sua intensidade visível; a certeza de ser punido é que deve desviar o homem do crime, e não mais o abominável teatro. Embora tanto o primeiro quanto o trecho tratem de acontecimentos passados, o emprego do presente no trecho tem o efeito de aproximar os acontecimentos mencionados ao tempo atual, o presente.",
     gabarito: "C", pegadinha: "troca-conceito", palavraChave: "aproximação",
     cognitivo: {
       motivo: "Treinar presente histórico — ponto de tempos e modos verbais que a banca transforma em item.",
@@ -247,7 +247,7 @@ const QUESTOES_SESAUAL_LOTE188 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2023,
     origem: "CEBRASPE / TJ-CE / 2023 — questão do material Estratégia (Língua Portuguesa, Aula 04)",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 150, probReaparecer: 0.65,
-    enunciado: "Eu estava lá. Assisti mais uma vez à mágica transformação do deserto em jardim do paraíso. E vendo o céu escurecer bonito, depois de tantos meses de desesperança, os compadres diziam que eu lhes levara o inverno nas malas. O fato é que, durante a viagem de ida, enquanto o \"Constellation\" da Panair voava por cima do colchão compacto de nuvens carregadas de água, me dava uma vontade desesperada de rebocá-las todas, lá para onde tanta falta faziam, levá-las como rebanho de golfinhos prisioneiros e despejá-las em cheio sobre os serrotes do Quixadá. No terceiro período do trecho do trecho CGIAl-I, a forma verbal \"levara\" está flexionada no",
+    enunciado: "Eu estava lá. Assisti mais uma vez à mágica transformação do deserto em jardim do paraíso. E vendo o céu escurecer bonito, depois de tantos meses de desesperança, os compadres diziam que eu lhes levara o inverno nas malas. O fato é que, durante a viagem de ida, enquanto o \"Constellation\" da Panair voava por cima do colchão compacto de nuvens carregadas de água, me dava uma vontade desesperada de rebocá-las todas, lá para onde tanta falta faziam, levá-las como rebanho de golfinhos prisioneiros e despejá-las em cheio sobre os serrotes do Quixadá. No terceiro período do trecho CGIAl-I, a forma verbal \"levara\" está flexionada no",
     alternativas: [
       "tempo pretérito perfeito do modo indicativo, expressando que a ação de levar acontecia com frequência no passado.",
       "tempo futuro do modo indicativo, expressando que a ação de levar ainda acontecerá.",
@@ -520,7 +520,7 @@ const QUESTOES_SESAUAL_LOTE188 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2023,
     origem: "CEBRASPE / AGER - MATO GROSSO / 2023 — questão do material Estratégia (Língua Portuguesa, Aula 04)",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 130, probReaparecer: 0.65,
-    enunciado: "O mundo vegetal não é um silêncio absoluto, só quebrado pela ação do vento nas folhas ou de abelhas zumbindo próximas. Plantas com “sede” ou “feridas” podem murchar e empalidecer, mas agora sabemos que elas também emitem sons quando passam por situações de estresse. No segundo período do trecho do trecho CB2A1, a oração “Plantas com ‘sede’ ou ‘feridas’ podem murchar e empalidecer” expressa uma",
+    enunciado: "O mundo vegetal não é um silêncio absoluto, só quebrado pela ação do vento nas folhas ou de abelhas zumbindo próximas. Plantas com “sede” ou “feridas” podem murchar e empalidecer, mas agora sabemos que elas também emitem sons quando passam por situações de estresse. No segundo período do trecho CB2A1, a oração “Plantas com ‘sede’ ou ‘feridas’ podem murchar e empalidecer” expressa uma",
     alternativas: [
       "afirmação categórica.",
       "imperatividade.",

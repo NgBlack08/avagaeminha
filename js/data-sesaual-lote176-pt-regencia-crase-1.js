@@ -459,7 +459,7 @@ const QUESTOES_SESAUAL_LOTE176 = [
       palavraCritica: "complemento nominal",
     },
     comentario: {
-      resolucao: "ERRADO. 'à IA' completa o substantivo 'exposição' (exposição a algo), não a forma verbal 'avaliou'.",
+      resolucao: "ERRADO. 'à IA' completa o substantivo 'exposição' (exposição a algo), não a forma verbal 'avaliou'. O verbo 'avaliou' está em trecho anterior do texto, não reproduzido aqui.",
       fundamento: "Edital SESAU-AL, Língua Portuguesa — regência verbal e nominal; emprego do sinal indicativo de crase. Base: Estratégia, Língua Portuguesa, Aula 08.",
       macete: "Pergunte ao verbo/nome: exige preposição? Qual? Com o relativo, ela vai antes do 'que'.",
       erroComum: "Seguir o uso coloquial da regência.",
@@ -718,7 +718,7 @@ const QUESTOES_SESAUAL_LOTE176 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2024,
     origem: "CEBRASPE / PC-PE / 2024 — questão do material Estratégia (Língua Portuguesa, Aula 08)",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 150, probReaparecer: 0.65,
-    enunciado: "Os fiscais do corpo alheio que se convencem de que estão apenas incentivando as pessoas a emagrecerem podem não estar ajudando em nada. O estigma social em torno do corpo gordo leva as pessoas a buscar medidas extremas, não para alcançar a saúde, mas a magreza. Disso decorrem diversos transtornos alimentares e até o próprio agravamento da obesidade. Em relação ao período “Disso decorrem diversos transtornos alimentares e até o próprio agravamento da obesidade.”, no final do trecho do trecho 2A1-I, assinale a opção correta.",
+    enunciado: "Os fiscais do corpo alheio que se convencem de que estão apenas incentivando as pessoas a emagrecerem podem não estar ajudando em nada. O estigma social em torno do corpo gordo leva as pessoas a buscar medidas extremas, não para alcançar a saúde, mas a magreza. Disso decorrem diversos transtornos alimentares e até o próprio agravamento da obesidade. Em relação ao período “Disso decorrem diversos transtornos alimentares e até o próprio agravamento da obesidade.”, no final do trecho 2A1-I, assinale a opção correta.",
     alternativas: [
       "O termo “Disso” retoma “a magreza”, presente no período imediatamente anterior.",
       "O termo “Disso” funciona como sujeito da oração que forma o período em questão.",

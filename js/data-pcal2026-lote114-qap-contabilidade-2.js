@@ -357,9 +357,9 @@ const QUESTOES_PCAL_LOTE114 = [
     ...BASE114,
     id: "CT-195", assunto: "Despesas e receitas antecipadas",
     subassunto: "Aluguéis pagos antecipadamente",
-    origem: "CESPE/CEBRASPE (prova não identificada no caderno) — caderno do curso (Contabilidade), gabarito do material",
+    origem: "Adaptada de CESPE/CEBRASPE (prova não identificada no caderno) — caderno do curso (Contabilidade)",
     dificuldade: 3, tempoIdealSeg: 50,
-    enunciado: "Julgue o seguinte item, a respeito da contabilização de operações contábeis diversas. Os aluguéis já pagos relativos a períodos de utilização do imóvel até a data de encerramento do balanço são considerados despesas pagas antecipadamente e devem ser registrados no ativo circulante.",
+    enunciado: "Julgue o seguinte item, a respeito da contabilização de operações contábeis diversas. Os aluguéis já pagos relativos a períodos de utilização do imóvel posteriores à data de encerramento do balanço são considerados despesas pagas antecipadamente e devem ser registrados no ativo circulante.",
     gabarito: "C",
     pegadinha: "verdade-mais-falso",
     palavraChave: "despesas pagas antecipadamente",
@@ -368,11 +368,11 @@ const QUESTOES_PCAL_LOTE114 = [
       palavraCritica: "despesas pagas antecipadamente",
     },
     comentario: {
-      resolucao: "CERTO, segundo o gabarito do material. Aluguéis pagos referentes a períodos de uso POSTERIORES ao encerramento do balanço são despesas antecipadas, no ativo circulante. Observação: o caderno traz 'até a data de encerramento'. Aluguéis de períodos já transcorridos seriam despesa do exercício. O gabarito foi mantido, entendendo-se que o item trata dos aluguéis pagos que ainda não foram apropriados na data do balanço.",
+      resolucao: "CERTO. Aluguéis pagos referentes a períodos de uso POSTERIORES ao encerramento do balanço são despesas antecipadas e ficam no ativo circulante até serem apropriados. Aluguéis de períodos já transcorridos são despesa do exercício.",
       fundamento: "Lei 6.404/1976, art. 179, I; CPC 00 (R2).",
       macete: "Período futuro pago: ativo.",
       erroComum: "Ler mal o período de referência.",
-      comoBancaPensa: "A redação do caderno é imprecisa.",
+      comoBancaPensa: "Cobra o regime de competência: o que define a despesa é o período de uso, não a data do pagamento.",
     },
   },
 
@@ -1118,28 +1118,6 @@ const QUESTOES_PCAL_LOTE114 = [
     },
   },
 
-  {
-    ...BASE114,
-    id: "CT-228", assunto: "Duplicatas descontadas",
-    subassunto: "Desconto de duplicatas e situação líquida",
-    origem: "CESPE/CEBRASPE (prova não identificada no caderno) — caderno do curso (Contabilidade), gabarito do material",
-    dificuldade: 3, tempoIdealSeg: 60,
-    enunciado: "No que se refere às noções básicas de contabilidade, julgue o item que se segue. O fato contábil consistente no desconto de duplicatas junto a um banco resulta em redução da situação patrimonial líquida da empresa.",
-    gabarito: "C",
-    pegadinha: "juris-mais-lei",
-    palavraChave: "redução da situação patrimonial líquida",
-    cognitivo: {
-      motivo: "Reconhecer o ponto: desconto de duplicatas e situação líquida.",
-      palavraCritica: "redução da situação patrimonial líquida",
-    },
-    comentario: {
-      resolucao: "CERTO, segundo o gabarito do material. Pela visão que reconhece os encargos do desconto como despesa, a operação reduz o patrimônio líquido no montante dos juros. Observação: pela técnica atual (CPC 08 e 48), os encargos vão primeiro a conta retificadora do passivo e reduzem o PL ao longo do prazo, à medida que são apropriados. Comparar com CT-179, em que o desconto, no ato, é classificado como fato permutativo.",
-      fundamento: "CPC 08; CPC 48; doutrina tradicional.",
-      macete: "Encargos do desconto reduzem o PL (no tempo).",
-      erroComum: "Ignorar o custo da operação.",
-      comoBancaPensa: "Cobra o efeito econômico final.",
-    },
-  },
 
   {
     ...BASE114,

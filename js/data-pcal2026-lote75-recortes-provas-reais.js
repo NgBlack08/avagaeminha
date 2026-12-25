@@ -263,26 +263,6 @@ const QUESTOES_PCAL_LOTE75 = [
     },
   },
   {
-    id: "PP-097", disciplina: "Processo Penal", assunto: "Prisão e liberdade provisória",
-    subassunto: "Fiança concedida pela autoridade policial",
-    concurso: "PCAL", cargo: ["Agente", "Escrivão"], ano: 2026,
-    origem: "Inédita — estilo CEBRASPE (CPP, art. 322); reescrito na calibragem de 10/2026: o erro do item foi corrigido, gabarito passou a CERTO",
-    tipo: "CE", dificuldade: 3, tempoIdealSeg: 65, probReaparecer: 0.88,
-    enunciado: "A autoridade policial pode conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a quatro anos.",
-    gabarito: "C", pegadinha: "troca-sujeito", palavraChave: "autoridade policial",
-    cognitivo: {
-      motivo: "Fixar quem concede fiança (CPP, art. 322).",
-      palavraCritica: "quatro anos",
-    },
-    comentario: {
-      resolucao: "CERTO. Pelo art. 322 do CPP, o delegado concede fiança quando a pena máxima não passa de quatro anos. Acima disso, a fiança é requerida ao juiz, que decide em 48 horas.",
-      fundamento: "CPP, art. 322 e parágrafo único.",
-      macete: "Até 4 anos: delegado. Acima: juiz.",
-      erroComum: "Achar que fiança é sempre judicial.",
-      comoBancaPensa: "Item correto sobre competência.",
-    },
-  },
-  {
     id: "PP-098", disciplina: "Processo Penal", assunto: "Prisão em flagrante",
     subassunto: "Flagrante presumido (ficto)",
     concurso: "PCAL", cargo: ["Agente", "Escrivão"], ano: 2026,
@@ -441,8 +421,8 @@ const QUESTOES_PCAL_LOTE75 = [
       palavraCritica: "automaticamente",
     },
     comentario: {
-      resolucao: "ERRADO. A calamidade não dispensa licitação em bloco. O art. 75, VIII, da Lei 14.133/2021 autoriza a contratação direta apenas para bens, serviços e obras NECESSÁRIOS AO ATENDIMENTO da situação, limitados à parcela indispensável e ao prazo máximo de um ano, vedada a prorrogação e a recontratação. Ou seja: a dispensa é pontual, finalística e temporária — nunca automática nem geral.",
-      fundamento: "Lei 14.133/2021, art. 75, VIII.",
+      resolucao: "ERRADO. A calamidade não dispensa licitação em bloco. O art. 75, VIII, da Lei 14.133/2021 autoriza a contratação direta apenas para bens, serviços e obras NECESSÁRIOS AO ATENDIMENTO da situação, limitados à parcela indispensável e ao prazo máximo de um ano, vedada a prorrogação e a recontratação. Ou seja: a dispensa é pontual, finalística e temporária — nunca automática nem geral. Segundo o STF, a vedação de recontratar vale para a mesma emergência, quando o total ultrapassa 1 ano (ADI 6.890).",
+      fundamento: "Lei 14.133/2021, art. 75, VIII; STF, ADI 6.890.",
       macete: "Dispensa emergencial: só o necessário, só por 1 ano.",
       erroComum: "Ler o decreto de calamidade como salvo-conduto para contratar sem licitar.",
       comoBancaPensa: "Transforma exceção delimitada em regra geral automática.",

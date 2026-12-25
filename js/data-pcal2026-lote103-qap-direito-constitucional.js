@@ -440,7 +440,7 @@ const QUESTOES_PCAL_LOTE103 = [
       palavraCritica: "ilícita",
     },
     comentario: {
-      resolucao: "CERTO. No RE 1.116.949 (Tema 1.041), o STF fixou que, sem autorização judicial ou fora das hipóteses legais, é ilícita a prova obtida mediante abertura de carta, telegrama, pacote ou meio análogo. A tese aplica o art. 5º, XII, que protege o sigilo da correspondência, e o LVI, que veda provas ilícitas.",
+      resolucao: "CERTO. No RE 1.116.949 (Tema 1.041), o STF fixou que, sem autorização judicial ou fora das hipóteses legais, é ilícita a prova obtida mediante abertura de carta, telegrama, pacote ou meio análogo. A tese aplica o art. 5º, XII, que protege o sigilo da correspondência, e o LVI, que veda provas ilícitas. Em 2023, o STF ajustou a tese: admitiu a abertura em presídio, com indícios fundamentados de ilícito, e a de encomenda postada nos Correios, com fundados indícios e formalização das providências.",
       fundamento: "CF, art. 5º, XII e LVI; STF, RE 1.116.949 (Tema 1.041).",
       macete: "Abrir pacote sem ordem judicial ou previsão legal: prova ilícita.",
       erroComum: "Achar que o sigilo de correspondência é absoluto ou que pode ser quebrado livremente pela polícia.",
@@ -1021,12 +1021,12 @@ const QUESTOES_PCAL_LOTE103 = [
     pegadinha: "juris-mais-lei",
     palavraChave: "não tenham filiação partidária",
     cognitivo: {
-      motivo: "Lembrar que a filiação é condição de elegibilidade e que o STF não admitiu candidatura avulsa.",
+      motivo: "Lembrar que a filiação é condição de elegibilidade e que o STF rejeitou a candidatura avulsa.",
       palavraCritica: "não tenham",
     },
     comentario: {
-      resolucao: "ERRADO, segundo o gabarito do material. A filiação partidária é condição de elegibilidade expressa (CF, art. 14, § 3º, V), e o sistema brasileiro não admite candidatura avulsa para cargo algum. A discussão sobre candidaturas avulsas chegou ao STF (ARE 1.054.490, Tema 974), sem que a Corte tenha reconhecido esse direito.",
-      fundamento: "CF, art. 14, § 3º, V; STF, ARE 1.054.490.",
+      resolucao: "ERRADO, segundo o gabarito do material. A filiação partidária é condição de elegibilidade expressa (CF, art. 14, § 3º, V), e o sistema brasileiro não admite candidatura avulsa para cargo algum. Em 2025, o STF fixou a tese de que não são admitidas candidaturas avulsas no sistema eleitoral brasileiro (RE 1.238.853, Tema 974).",
+      fundamento: "CF, art. 14, § 3º, V; STF, RE 1.238.853 (Tema 974).",
       macete: "Sem partido, sem candidatura.",
       erroComum: "Achar que o Pacto de São José autoriza candidatura avulsa no Brasil.",
       comoBancaPensa: "Invoca a jurisprudência para dar ares de novidade a uma tese não acolhida.",
@@ -1094,7 +1094,7 @@ const QUESTOES_PCAL_LOTE103 = [
       palavraCritica: "cassação",
     },
     comentario: {
-      resolucao: "ERRADO. O art. 15 da CF começa justamente dizendo que É VEDADA A CASSAÇÃO DE DIREITOS POLÍTICOS, cuja PERDA OU SUSPENSÃO só se dará nos casos listados. A lista do item reproduz os cinco incisos, mas o enunciado troca 'suspensão' por 'cassação' — o que a CF proíbe.",
+      resolucao: "ERRADO. O art. 15 da CF começa justamente dizendo que É VEDADA A CASSAÇÃO DE DIREITOS POLÍTICOS, cuja PERDA OU SUSPENSÃO só se dará nos casos listados. A lista do item reproduz os cinco incisos, mas o enunciado troca 'suspensão' por 'cassação' — o que a CF proíbe. Atualização: a EC 142, de 3/12/2026, alterou este dispositivo. Na PC-PE vale o texto da data do edital (item 21.32).",
       fundamento: "CF, art. 15.",
       macete: "Art. 15: perda ou suspensão. Cassação: proibida.",
       erroComum: "Validar o item pela lista correta.",
@@ -1211,7 +1211,7 @@ const QUESTOES_PCAL_LOTE103 = [
       palavraCritica: "polícias penais",
     },
     comentario: {
-      resolucao: "CERTO. É o rol do art. 144 da CF: polícia federal, polícia rodoviária federal, polícia ferroviária federal, polícias civis, polícias militares e corpos de bombeiros militares, e as polícias penais federal, estaduais e distrital (inciso VI, incluído pela EC 104/2019). O rol é taxativo para os Estados: não podem criar outros órgãos de segurança pública.",
+      resolucao: "CERTO. É o rol do art. 144 da CF: polícia federal, polícia rodoviária federal, polícia ferroviária federal, polícias civis, polícias militares e corpos de bombeiros militares, e as polícias penais federal, estaduais e distrital (inciso VI, incluído pela EC 104/2019). O rol é taxativo para os Estados: não podem criar outros órgãos de segurança pública. Atualização: a EC 142, de 3/12/2026, alterou este dispositivo. Na PC-PE vale o texto da data do edital (item 21.32).",
       fundamento: "CF, art. 144, I a VI (EC 104/2019).",
       macete: "PF, PRF, PFF, PC, PM/CBM e polícias penais.",
       erroComum: "Incluir guardas municipais no caput ou esquecer as polícias penais.",
@@ -1234,7 +1234,7 @@ const QUESTOES_PCAL_LOTE103 = [
       palavraCritica: "rodoviária",
     },
     comentario: {
-      resolucao: "ERRADO. O art. 144, § 1º, da CF atribui à Polícia Federal, entre outras funções, exercer as funções de POLÍCIA MARÍTIMA, AEROPORTUÁRIA E DE FRONTEIRAS (III) e exercer, com exclusividade, as funções de POLÍCIA JUDICIÁRIA DA UNIÃO (IV). O patrulhamento ostensivo das rodovias federais é da POLÍCIA RODOVIÁRIA FEDERAL (§ 2º). O item insere 'rodoviária' na lista da PF.",
+      resolucao: "ERRADO. O art. 144, § 1º, da CF atribui à Polícia Federal, entre outras funções, exercer as funções de POLÍCIA MARÍTIMA, AEROPORTUÁRIA E DE FRONTEIRAS (III) e exercer, com exclusividade, as funções de POLÍCIA JUDICIÁRIA DA UNIÃO (IV). O patrulhamento ostensivo das rodovias federais é da POLÍCIA RODOVIÁRIA FEDERAL (§ 2º). O item insere 'rodoviária' na lista da PF. Atualização: a EC 142, de 3/12/2026, alterou este dispositivo. Na PC-PE vale o texto da data do edital (item 21.32).",
       fundamento: "CF, art. 144, §§ 1º e 2º.",
       macete: "PF: mar, ar, fronteira e judiciária da União. PRF: rodovias.",
       erroComum: "Atribuir à PF o policiamento das rodovias.",
@@ -1305,7 +1305,7 @@ const QUESTOES_PCAL_LOTE103 = [
       palavraCritica: "apuração",
     },
     comentario: {
-      resolucao: "ERRADO. O art. 144, § 5º-A, da CF (EC 104/2019) atribui às polícias penais, vinculadas ao órgão administrador do sistema penal, a SEGURANÇA DOS ESTABELECIMENTOS PENAIS. A apuração de infrações penais, mesmo as ocorridas dentro do presídio, é função de polícia judiciária — da polícia civil, ou da federal quando a competência for da União. O policial penal deve comunicar o fato e preservar a cena, não instaurar a investigação.",
+      resolucao: "ERRADO. O art. 144, § 5º-A, da CF (EC 104/2019) atribui às polícias penais, vinculadas ao órgão administrador do sistema penal, a SEGURANÇA DOS ESTABELECIMENTOS PENAIS. A apuração de infrações penais, mesmo as ocorridas dentro do presídio, é função de polícia judiciária — da polícia civil, ou da federal quando a competência for da União. O policial penal deve comunicar o fato e preservar a cena, não instaurar a investigação. Atualização: a EC 142, de 3/12/2026, alterou este dispositivo. Na PC-PE vale o texto da data do edital (item 21.32).",
       fundamento: "CF, art. 144, §§ 1º, 4º e 5º-A.",
       macete: "Polícia penal: guarda o presídio; quem investiga é a polícia judiciária.",
       erroComum: "Estender às polícias penais a função investigativa.",
@@ -1377,7 +1377,7 @@ const QUESTOES_PCAL_LOTE103 = [
       palavraCritica: "ostensivo",
     },
     comentario: {
-      resolucao: "CERTO. O art. 144, § 2º, da CF define a PRF como órgão destinado ao PATRULHAMENTO OSTENSIVO das rodovias federais. A ostensividade — presença visível, fardada e identificada — é o traço do policiamento preventivo e está entre os princípios que orientam a atividade operacional da corporação.",
+      resolucao: "CERTO. O art. 144, § 2º, da CF define a PRF como órgão destinado ao PATRULHAMENTO OSTENSIVO das rodovias federais. A ostensividade — presença visível, fardada e identificada — é o traço do policiamento preventivo e está entre os princípios que orientam a atividade operacional da corporação. Atualização: a EC 142, de 3/12/2026, alterou este dispositivo. Na PC-PE vale o texto da data do edital (item 21.32).",
       fundamento: "CF, art. 144, § 2º.",
       macete: "PRF: patrulha ostensiva nas rodovias federais.",
       erroComum: "Confundir com atividade investigativa.",
@@ -1400,8 +1400,8 @@ const QUESTOES_PCAL_LOTE103 = [
       palavraCritica: "guarda municipal",
     },
     comentario: {
-      resolucao: "CERTO. O art. 144, § 5º, atribui às polícias militares a polícia ostensiva e a preservação da ordem pública; o § 8º permite aos Municípios constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei. O STF reconheceu as guardas como integrantes do sistema de segurança pública (ADPF 995) e admitiu, em 2025, sua atuação em policiamento preventivo, sem funções de polícia judiciária.",
-      fundamento: "CF, art. 144, §§ 5º e 8º; Lei 13.022/2014; STF, ADPF 995.",
+      resolucao: "CERTO. O art. 144, § 5º, atribui às polícias militares a polícia ostensiva e a preservação da ordem pública; o § 8º permite aos Municípios constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei. O STF reconheceu as guardas como integrantes do sistema de segurança pública (ADPF 995) e admitiu, em 2025, sua atuação em policiamento ostensivo e comunitário, sem funções de polícia judiciária (RE 608.588, Tema 656). Atualização: a EC 142, de 3/12/2026, alterou este dispositivo. Na PC-PE vale o texto da data do edital (item 21.32).",
+      fundamento: "CF, art. 144, §§ 5º e 8º; Lei 13.022/2014; STF, ADPF 995 e RE 608.588 (Tema 656).",
       macete: "PM: ostensivo e ordem pública. Guarda: bens, serviços e instalações do Município.",
       erroComum: "Atribuir às guardas a polícia judiciária.",
       comoBancaPensa: "Literalidade constitucional.",

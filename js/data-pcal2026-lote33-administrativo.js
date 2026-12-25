@@ -138,7 +138,7 @@ const QUESTOES_PCAL_LOTE33 = [
       palavraCritica: "ressalvadas ... reserva de jurisdição",
     },
     comentario: {
-      resolucao: "CERTO. A autoexecutoriedade é atributo do poder de polícia que dispensa, em regra, prévia autorização judicial para a Administração executar suas decisões — mas essa regra cede nas hipóteses de reserva de jurisdição expressamente estabelecidas pelo ordenamento (ex.: inviolabilidade de domicílio à noite, que exige ordem judicial).",
+      resolucao: "CERTO. A autoexecutoriedade é atributo do poder de polícia que dispensa, em regra, prévia autorização judicial para a Administração executar suas decisões — mas essa regra cede nas hipóteses de reserva de jurisdição expressamente estabelecidas pelo ordenamento (ex.: busca em domicílio sem consentimento, que depende de ordem judicial e só pode ocorrer durante o dia).",
       fundamento: "Doutrina de Direito Administrativo — poder de polícia (atributos); Constituição Federal, art. 5º, XI.",
       macete: "Autoexecutoriedade é a regra, mas tem exceções de reserva de jurisdição.",
       erroComum: "Generalizar a autoexecutoriedade como absoluta, ignorando as hipóteses de reserva de jurisdição.",

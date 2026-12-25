@@ -70,7 +70,7 @@ const QUESTOES_SESAUAL_LOTE183 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2024,
     origem: "CEBRASPE / MPE-TO / 2024 — item do material Estratégia (Língua Portuguesa, Aula 11)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 100, probReaparecer: 0.7,
-    enunciado: "Considerando a norma-padrão da língua portuguesa e os aspectos gramaticais e semânticos do trecho em análise, julgue o item a seguir. Diversamente, Bergson, ao analisar o desenvolvimento do impulso vital na obra Evolução criadora, observa que “torpor vegetativo, instinto e inteligência” são os elementos comuns às plantas e aos animais. E, definindo a inteligência pela fabricação de objetos, fenômeno identificado como comum aos animais, encontra no ser humano a particularidade da fabricação de objetos artificiais, o que lhe permite avançar à seguinte conclusão: “Se pudéssemos nos despir de todo orgulho, se, para definir nossa espécie, nos ativéssemos estritamente ao que a história e a pré-história nos apresentam como a característica constante do ser humano e da inteligência, talvez não disséssemos Homo sapiens, mas Homo faber. Em conclusão, a inteligência, encarada no que parece ser o seu empenho original, é a faculdade de fabricar objetos artificiais, sobretudo ferramentas para fazer ferramentas, e de diversificar ao infinito a fabricação delas.”. No trecho do trecho, o termo que funciona como sujeito das orações expressas pelas formas verbais “observa” (primeiro período) e “encontra” (segundo período) está elíptico.",
+    enunciado: "Considerando a norma-padrão da língua portuguesa e os aspectos gramaticais e semânticos do trecho em análise, julgue o item a seguir. Diversamente, Bergson, ao analisar o desenvolvimento do impulso vital na obra Evolução criadora, observa que “torpor vegetativo, instinto e inteligência” são os elementos comuns às plantas e aos animais. E, definindo a inteligência pela fabricação de objetos, fenômeno identificado como comum aos animais, encontra no ser humano a particularidade da fabricação de objetos artificiais, o que lhe permite avançar à seguinte conclusão: “Se pudéssemos nos despir de todo orgulho, se, para definir nossa espécie, nos ativéssemos estritamente ao que a história e a pré-história nos apresentam como a característica constante do ser humano e da inteligência, talvez não disséssemos Homo sapiens, mas Homo faber. Em conclusão, a inteligência, encarada no que parece ser o seu empenho original, é a faculdade de fabricar objetos artificiais, sobretudo ferramentas para fazer ferramentas, e de diversificar ao infinito a fabricação delas.”. No trecho, o termo que funciona como sujeito das orações expressas pelas formas verbais “observa” (primeiro período) e “encontra” (segundo período) está elíptico.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "expresso e elíptico",
     cognitivo: {
       motivo: "Treinar sujeitos de 'observa' e 'encontra' — ponto de sintaxe que a banca transforma em item.",
@@ -210,7 +210,7 @@ const QUESTOES_SESAUAL_LOTE183 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2024,
     origem: "CEBRASPE / PC-PE / 2024 — item do material Estratégia (Língua Portuguesa, Aula 11)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 85, probReaparecer: 0.7,
-    enunciado: "Somente em PDF A vida das pessoas gordas é minada por diversas perdas de direitos. Se essas pessoas são privadas de dignidade, de acesso pleno aos sistemas de saúde e de concorrência justa aos postos de trabalho Os termos “de dignidade”, “de acesso pleno aos sistemas de saúde” e “de concorrência justa aos postos de trabalho” são regidos sintaticamente pelo termo “privadas”.",
+    enunciado: "A vida das pessoas gordas é minada por diversas perdas de direitos. Se essas pessoas são privadas de dignidade, de acesso pleno aos sistemas de saúde e de concorrência justa aos postos de trabalho Os termos “de dignidade”, “de acesso pleno aos sistemas de saúde” e “de concorrência justa aos postos de trabalho” são regidos sintaticamente pelo termo “privadas”.",
     gabarito: "C", pegadinha: "troca-conceito", palavraChave: "complemento nominal",
     cognitivo: {
       motivo: "Treinar 'privadas de dignidade...' — ponto de sintaxe que a banca transforma em item.",
@@ -263,32 +263,6 @@ const QUESTOES_SESAUAL_LOTE183 = [
     },
     comentario: {
       resolucao: "CERTO. Os dois-pontos introduzem o desdobramento da ideia anterior, que pode vir em período próprio; já as vírgulas após 'PNUD' e 'publicou' formam pares que não admitem supressão isolada.",
-      fundamento: "Edital SESAU-AL, Língua Portuguesa — sintaxe da oração e do período, pontuação, concordância, emprego dos pronomes. Base: Estratégia, Língua Portuguesa, Aula 11.",
-      macete: "Vírgula em par isola termo intercalado: tirar uma só quebra a estrutura.",
-      erroComum: "Achar que toda vírgula é facultativa.",
-      comoBancaPensa: "Pontuação.",
-    },
-  },
-  {
-    id: "PT-1187", disciplina: "Língua Portuguesa", assunto: "Pontuação", subassunto: "Itens sobre o texto do TST",
-    concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2024,
-    origem: "CEBRASPE / TST / 2024 — questão do material Estratégia (Língua Portuguesa, Aula 11)",
-    tipo: "ME", dificuldade: 3, tempoIdealSeg: 170, probReaparecer: 0.65,
-    enunciado: "Os primeiros registros dos impactos da desinformação em processos políticos datam da Roma Antiga, quando Otaviano valeu-se de frases curtas cunhadas em moedas para difamar inimigos e se tornar o primeiro governante do Império Romano. Mas, segundo o historiador português Fernando Catroga, da Universidade de Coimbra, a emergência de tecnologias digitais fez o fenômeno ganhar novas roupagens, sendo uma de suas características atuais o impulso de ir além da manipulação dos fatos, em busca de substituir a própria realidade. Com foco nessa questão, um estudo desenvolvido entre abril de 2020 e junho de 2021 por pesquisadores da Faculdade de Direito da Universidade de São Paulo (FD-USP) analisou como organizações jurídicas brasileiras reagiram a informações falaciosas espalhadas por plataformas digitais. A ausência de consenso em torno do conceito de desinformação e as dificuldades para mensurar suas consequências foram identificadas como centrais para o estabelecimento de uma legislação. Coordenador do estudo, o jurista Celso Fernandes Campilongo, da FD-USP, observa que, há 15 anos, a formação da opinião pública era influenciada, majoritariamente, por análises longas e reflexivas, divulgadas de forma centralizada por veículos da grande imprensa. “Hoje a opinião pública tem de lidar com uma avalanche de informações curtas e descontínuas, publicadas por pessoas com forte presença nas mídias sociais. Com isso, de certa forma, os memes e as piadas substituíram o texto analítico”, compara. Ao destacar que o acesso às redes sociais pode ser visto como mais democrático, Campilongo cita a Pesquisa Nacional por Amostra de Domicílios Contínua — Tecnologia da Informação e Comunicação (PNAD Contínua — TIC), publicada em abril de 2020 pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Em 2019, conforme indicam seus dados, três em cada quatro brasileiros utilizavam a Internet, e o celular foi o equipamento usado com mais frequência para essa finalidade. Além disso, o levantamento mostra que 95,7% dos cidadãos do país com acesso à Web valiam-se da rede para enviar ou receber mensagens de texto e de voz ou imagens por aplicativos. Em relação aos aspectos linguísticos do trecho CB2A1, julgue os itens a seguir. I- A correção gramatical do primeiro período do trecho seria mantida se a forma pronominal “se” fosse deslocada para imediatamente antes da forma verbal “valeu” — se valeu. II- A correção gramatical do primeiro período do trecho seria mantida caso a vírgula empregada imediatamente após “reflexivas” fosse suprimida. III- No quinto período do trecho, o pronome “seus” refere-se a “Campilongo”. IV- A correção gramatical e a coerência do quinto período do trecho seria mantida caso a vírgula empregada logo depois de “Internet” fosse suprimida. Estão certos apenas os itens",
-    alternativas: [
-      "I e II.",
-      "II, III e IV.",
-      "I e IV.",
-      "III e IV.",
-      "I, II e III. - Somente em PDF",
-    ],
-    gabarito: "A", pegadinha: "troca-conceito", palavraChave: "I e II certos",
-    cognitivo: {
-      motivo: "Treinar itens sobre o texto do TST — ponto de pontuação que a banca transforma em item.",
-      palavraCritica: "I e II certos",
-    },
-    comentario: {
-      resolucao: "A. I: 'quando' atrai o pronome — 'quando Otaviano se valeu'. II: sem a vírgula após 'reflexivas', a oração reduzida passa de explicativa a restritiva, sem erro gramatical. III: 'seus' retoma a PNAD Contínua, não Campilongo. IV: sem a vírgula após 'Internet', a coerência ficaria prejudicada.",
       fundamento: "Edital SESAU-AL, Língua Portuguesa — sintaxe da oração e do período, pontuação, concordância, emprego dos pronomes. Base: Estratégia, Língua Portuguesa, Aula 11.",
       macete: "Vírgula em par isola termo intercalado: tirar uma só quebra a estrutura.",
       erroComum: "Achar que toda vírgula é facultativa.",

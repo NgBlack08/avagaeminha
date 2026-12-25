@@ -264,7 +264,7 @@ const QUESTOES_PCPE_LOTE352 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "Servidores em teletrabalho precisam acessar sistemas internos",
     "cognitivo": {
-      "motivo": "Quatro opções usam “dispensa” ou “substitui”, sinal típico de generalização falsa.",
+      "motivo": "Cada distrator põe um controle no lugar de outro: firewall no lugar do antivírus, cliente de VPN no lugar da autenticação.",
       "palavraCritica": "Servidores em teletrabalho precisam acessar sistemas internos"
     },
     "comentario": {
@@ -272,7 +272,7 @@ const QUESTOES_PCPE_LOTE352 = [
       "fundamento": "Defesa em camadas no acesso remoto\n\nConfidencialidade e integridade no caminho vêm do túnel criptografado; o controle do que entra e sai vem das regras do firewall. Cada camada cobre um risco: autenticação forte identifica o usuário, antivírus trata códigos maliciosos, atualizações fecham falhas e registros permitem auditoria. Quando a alternativa diz que um controle dispensa outro, costuma estar errada, porque segurança se constrói somando barreiras.",
       "macete": "Um controle não dispensa os demais.",
       "erroComum": "Acreditar que VPN é antivírus.",
-      "comoBancaPensa": "Quatro opções usam “dispensa” ou “substitui”, sinal típico de generalização falsa."
+      "comoBancaPensa": "Cada distrator põe um controle no lugar de outro: firewall no lugar do antivírus, cliente de VPN no lugar da autenticação."
     }
   },
   {

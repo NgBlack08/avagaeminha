@@ -323,7 +323,7 @@ const QUESTOES_PCAL_LOTE19 = [
     },
     comentario: {
       resolucao: "CERTO. Injúria (CP, art. 140) ofende a honra subjetiva: dignidade ou decoro, por atribuição de qualidade negativa. Calúnia imputa falsamente fato definido como crime; difamação imputa fato ofensivo à reputação.",
-      fundamento: "CP, arts. 138 e 140.",
+      fundamento: "CP, arts. 138, 139 e 140.",
       macete: "Calúnia: crime falso. Difamação: fato. Injúria: qualidade.",
       erroComum: "Trocar os três crimes contra a honra.",
       comoBancaPensa: "Item correto e conceitual."

@@ -327,7 +327,7 @@ const QUESTOES_PCAL_LOTE102 = [
       palavraCritica: "compostos",
     },
     comentario: {
-      resolucao: "ERRADO. A definição de ato simples está certa. Mas o ato formado por MAIS DE UMA VONTADE AUTÔNOMA, de órgãos diferentes, que se fundem num ato único, é o ato COMPLEXO (ex.: nomeação de ministro do STF, com indicação do Presidente e aprovação do Senado). O ato COMPOSTO tem uma só vontade principal, de um órgão, e outra acessória, que apenas a confirma ou lhe dá eficácia (ex.: ato que depende de visto ou homologação da autoridade superior).",
+      resolucao: "ERRADO. A definição de ato simples está certa. Mas o ato formado por MAIS DE UMA VONTADE AUTÔNOMA, de órgãos diferentes, que se fundem num ato único, é o ato COMPLEXO (ex.: aposentadoria, que só se completa com o registro no Tribunal de Contas). O ato COMPOSTO tem uma só vontade principal, de um órgão, e outra acessória, que apenas a confirma ou lhe dá eficácia (ex.: ato que depende de visto ou homologação da autoridade superior).",
       fundamento: "Doutrina (Hely Lopes Meirelles; Di Pietro).",
       macete: "Complexo: duas vontades iguais que se fundem. Composto: uma principal e uma acessória.",
       erroComum: "Associar 'composto' a 'mais de uma vontade'.",
@@ -350,7 +350,7 @@ const QUESTOES_PCAL_LOTE102 = [
       palavraCritica: "declaratório",
     },
     comentario: {
-      resolucao: "ERRADO. O ato que cria, modifica ou extingue situação jurídica é o CONSTITUTIVO (uma nomeação, uma demissão, uma licença). O ato DECLARATÓRIO apenas reconhece ou afirma uma situação preexistente (uma certidão, a declaração de que o servidor completou o tempo para aposentadoria).",
+      resolucao: "ERRADO. O ato que cria, modifica ou extingue situação jurídica é o CONSTITUTIVO (uma nomeação, uma demissão, uma permissão). O ato DECLARATÓRIO apenas reconhece ou afirma uma situação preexistente (uma certidão, uma licença, a declaração de que o servidor completou o tempo para aposentadoria).",
       fundamento: "Doutrina (classificação quanto aos efeitos).",
       macete: "Constitutivo cria. Declaratório reconhece o que já existia.",
       erroComum: "Trocar as duas espécies.",
@@ -1493,28 +1493,6 @@ const QUESTOES_PCAL_LOTE102 = [
     },
   },
 
-  {
-    ...BASE102,
-    id: "DA-154", assunto: "Organização administrativa",
-    subassunto: "Delegação de competência — limites",
-    origem: "CEBRASPE (CESPE) - 2025 - Analista Judiciário (TRT 10ª Região)/Judiciária/\"Sem Especialidade\" — caderno do curso (Direitos), gabarito do material; gabarito mantido; ver observação no comentário sobre quem responde pelo ato delegado",
-    dificuldade: 3, tempoIdealSeg: 70,
-    enunciado: "No âmbito da administração pública, admite-se a delegação de competências desde que ela não implique a transferência de prerrogativas essenciais à atividade estatal e que o delegante responda pelos atos praticados.",
-    gabarito: "C",
-    pegadinha: "literalidade",
-    palavraChave: "o delegante responda pelos atos praticados",
-    cognitivo: {
-      motivo: "Conhecer os limites da delegação e saber quem responde pelo ato delegado.",
-      palavraCritica: "o delegante responda",
-    },
-    comentario: {
-      resolucao: "CERTO, segundo o gabarito do material. A delegação é admitida como exceção à irrenunciabilidade da competência (Lei 9.784/1999, arts. 11 e 12), e não pode alcançar atos normativos, decisão de recursos administrativos e matérias de competência exclusiva (art. 13) — é o sentido da vedação de transferir prerrogativas essenciais. OBSERVAÇÃO: o art. 14, § 3º, da mesma lei diz que as decisões adotadas por delegação consideram-se editadas pelo DELEGADO, e a Súmula 510 do STF afirma que, praticado o ato por autoridade no exercício de competência delegada, contra ela cabe o mandado de segurança. O material lê a parte final do item como 'o delegante responde pelos atos que ele próprio pratica'; quem decide por delegação responde pelo que decidiu.",
-      fundamento: "Lei 9.784/1999, arts. 11 a 14; STF, Súmula 510.",
-      macete: "Delegável: quase tudo, menos norma, recurso e competência exclusiva. Ato delegado é do delegado.",
-      erroComum: "Achar que a delegação transfere a titularidade da competência.",
-      comoBancaPensa: "Item com redação ambígua na parte final; o gabarito oficial é CERTO.",
-    },
-  },
 
   /* ===== PODERES ADMINISTRATIVOS ===== */
 
@@ -2135,8 +2113,8 @@ const QUESTOES_PCAL_LOTE102 = [
       palavraCritica: "dispensa",
     },
     comentario: {
-      resolucao: "CERTO. É o art. 75, VIII, da Lei 14.133/2021. A contratação emergencial é limitada às parcelas necessárias para atender à situação, com prazo máximo de 1 ano contado da ocorrência, vedadas a prorrogação e a recontratação da mesma empresa.",
-      fundamento: "Lei 14.133/2021, art. 75, VIII.",
+      resolucao: "CERTO. É o art. 75, VIII, da Lei 14.133/2021. A contratação emergencial é limitada às parcelas necessárias para atender à situação, com prazo máximo de 1 ano contado da ocorrência, vedadas a prorrogação e a recontratação da mesma empresa. Segundo o STF, a vedação de recontratar vale para a mesma emergência, quando o total ultrapassa 1 ano (ADI 6.890).",
+      fundamento: "Lei 14.133/2021, art. 75, VIII; STF, ADI 6.890.",
       macete: "Emergência: dispensa por até 1 ano, sem prorrogação.",
       erroComum: "Classificar como inexigibilidade.",
       comoBancaPensa: "Literalidade de hipótese de dispensa.",

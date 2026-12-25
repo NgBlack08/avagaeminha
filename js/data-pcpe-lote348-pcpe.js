@@ -201,7 +201,7 @@ const QUESTOES_PCPE_LOTE348 = [
     "comentario": {
       "resolucao": "A. Só I está certo. II fala em próclise obrigatória, mas a ênclise continua aceita após o trecho intercalado. III altera a posição do pronome, que pertence ao verbo causativo “faria”.\n\nAlternativa por alternativa:\nA) Certa: Somente o item I está certo entre os três.\nB) Errada: III está errado pela posição do pronome no causativo.\nC) Errada: O item II erra: a próclise não é obrigatória ali.\nD) Errada: Os itens II e III estão errados, ambos.\nE) Errada: Nem todos estão certos: II e III têm falhas.",
       "fundamento": "Pronome em locuções e após intercalação\n\n“E botei-a num papel” é ênclise normal. Depois de uma oração intercalada entre vírgulas, a ênclise continua possível (“e, assim que acordei, anotei-a”), de modo que a próclise não é obrigatória. Para a banca, o “me” deve ficar junto do causativo “faria”, e as duas reescritas do item III foram rejeitadas. O ponto é discutível; mas, como I está certo, II está errado e não há opção “I e III”, a resposta é A. No item I, substituir “a ideia” pelo pronome “a” preserva a função de objeto direto, e a posição depois de “botei” respeita o início de oração coordenada.",
-      "macete": "Obrigatória é palavra forte: desconfie.",
+      "macete": "Depois de trecho intercalado entre vírgulas, a ênclise continua aceita.",
       "erroComum": "Deslocar o pronome do causativo para o infinitivo.",
       "comoBancaPensa": "A banca usa o advérbio obrigatoriamente para derrubar o item."
     },

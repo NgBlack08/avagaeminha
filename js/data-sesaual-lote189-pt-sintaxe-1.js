@@ -552,25 +552,6 @@ const QUESTOES_SESAUAL_LOTE189 = [
     },
   },
   {
-    id: "PT-1462", disciplina: "Língua Portuguesa", assunto: "Período composto", subassunto: "'a paz que lhe interessa'",
-    concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2025,
-    origem: "CEBRASPE / INOVERSASUL / 2025 — item do material Estratégia (Língua Portuguesa, Aula 05)",
-    tipo: "CE", dificuldade: 3, tempoIdealSeg: 100, probReaparecer: 0.7,
-    enunciado: "Considerando a norma-padrão da língua portuguesa e os aspectos gramaticais e semânticos do trecho em análise, julgue o item a seguir. No trecho “Não é a paz que lhe interessa” (trecho), o vocábulo “que” desempenha a função sintática de complemento direto da forma verbal “interessa”.",
-    gabarito: "E", pegadinha: "troca-conceito", palavraChave: "relativo sujeito",
-    cognitivo: {
-      motivo: "Treinar 'a paz que lhe interessa' — ponto de período composto que a banca transforma em item.",
-      palavraCritica: "relativo sujeito",
-    },
-    comentario: {
-      resolucao: "ERRADO. O 'que' retoma 'a paz' ('a paz lhe interessa'): é sujeito de 'interessa'; 'lhe' é o complemento. Observação: no gabarito oficial a banca deu CERTO; o material mantém ERRADO, por ser a análise gramatical correta.",
-      fundamento: "Edital SESAU-AL, Língua Portuguesa — sintaxe da oração e do período; termos da oração; funções de 'que' e 'se'. Base: Estratégia, Língua Portuguesa, Aula 05.",
-      macete: "Troque a oração por 'isso' (substantiva), pelo antecedente (adjetiva) ou por um conectivo de sentido claro (adverbial).",
-      erroComum: "Classificar o 'que' e o 'se' sem testar a substituição.",
-      comoBancaPensa: "Período composto.",
-    },
-  },
-  {
     id: "PT-1463", disciplina: "Língua Portuguesa", assunto: "Período composto", subassunto: "'alunos que estão' × 'dizendo que precisam'",
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2023,
     origem: "CEBRASPE / SEE-PE / 2023 — item do material Estratégia (Língua Portuguesa, Aula 05)",

@@ -103,7 +103,7 @@ const QUESTOES_PCAL_LOTE53 = [
       palavraCritica: "interesse público ou privado",
     },
     comentario: {
-      resolucao: "ERRADO. As fundações públicas são, de fato, criadas mediante autorização legislativa e podem adquirir personalidade jurídica de direito público ou de direito privado, sem fins lucrativos — mas sua finalidade é sempre o desenvolvimento de atividade de interesse público/social, nunca de interesse privado, como incorretamente afirma o item.",
+      resolucao: "ERRADO. As fundações públicas podem ter personalidade jurídica de direito público (criadas por lei) ou de direito privado (criação autorizada por lei; CF, art. 37, XIX), sem fins lucrativos — mas sua finalidade é sempre o desenvolvimento de atividade de interesse público/social, nunca de interesse privado, como incorretamente afirma o item.",
       fundamento: "Decreto-Lei nº 200/1967, art. 5º, IV; Alexandrino, Marcelo; Paulo, Vicente. Direito Administrativo Descomplicado.",
       macete: "Fundação pública pode ter personalidade privada, mas finalidade é sempre de interesse público/social.",
       erroComum: "Confundir o regime jurídico (que pode ser privado) com a finalidade institucional (sempre pública/social).",
@@ -199,15 +199,15 @@ const QUESTOES_PCAL_LOTE53 = [
     enunciado: "Como a instituição de uma empresa pública já depende de autorização legislativa específica, a Constituição Federal dispensa a exigência de nova autorização legislativa para a criação de empresas subsidiárias dessa mesma empresa pública.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "dispensa a exigência de nova autorização",
     cognitivo: {
-      motivo: "Fixar que a autorização legislativa para criar a empresa-mãe e a autorização para criar cada subsidiária são exigências constitucionais AUTÔNOMAS e distintas.",
+      motivo: "Fixar que criar subsidiária depende de autorização legislativa, que pode constar da lei da empresa-mãe.",
       palavraCritica: "dispensa a exigência",
     },
     comentario: {
-      resolucao: "ERRADO. A Constituição Federal, em seu art. 37, XX, exige autorização legislativa específica, em cada caso, para a criação de subsidiárias de empresas públicas, sociedades de economia mista, autarquias e fundações — trata-se de exigência autônoma, que não é dispensada pelo fato de a empresa-mãe já ter sido criada mediante autorização legislativa anterior (art. 37, XIX).",
-      fundamento: "CF, art. 37, XIX e XX.",
-      macete: "Cada subsidiária exige SUA PRÓPRIA autorização legislativa — a da empresa-mãe não basta.",
-      erroComum: "Achar que, uma vez autorizada a criação da empresa pública, suas futuras subsidiárias ficam automaticamente autorizadas.",
-      comoBancaPensa: "Funde duas exigências constitucionais distintas (art. 37, XIX e XX) em uma só, testando se o candidato as trata separadamente."
+      resolucao: "ERRADO. O art. 37, XX, da CF exige autorização legislativa para criar subsidiárias de empresas públicas, sociedades de economia mista, autarquias e fundações. O STF aceita que essa autorização já venha na própria lei da empresa-mãe (ADIs 1.649 e 5.624), mas ela precisa existir: a Constituição não a dispensa.",
+      fundamento: "CF, art. 37, XIX e XX; STF, ADIs 1.649 e 5.624.",
+      macete: "Subsidiária: a autorização pode vir na lei da empresa-mãe, mas não se presume.",
+      erroComum: "Achar que a lei que criou a empresa pública autoriza, mesmo em silêncio, as futuras subsidiárias.",
+      comoBancaPensa: "Transforma a autorização que pode vir na lei da empresa-mãe em dispensa de autorização."
     }
   }
 

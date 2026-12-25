@@ -40,7 +40,7 @@ const QUESTOES_PCAL_LOTE5 = [
       palavraCritica: "não pode de ofício",
     },
     comentario: {
-      resolucao: "CERTO. CP­P, art. 311 (redação da Lei 13.964/2019): a preventiva pode ser decretada em qualquer fase da investigação ou do processo, a requerimento do MP, do querelante ou do assistente, ou por representação da autoridade policial — nunca de ofício pelo juiz.",
+      resolucao: "CERTO. CPP, art. 311 (redação da Lei 13.964/2019): a preventiva pode ser decretada em qualquer fase da investigação ou do processo, a requerimento do MP, do querelante ou do assistente, ou por representação da autoridade policial — nunca de ofício pelo juiz.",
       fundamento: "CPP, art. 311 (Lei 13.964/2019); art. 3º-A (sistema acusatório).",
       macete: "Juiz não 'prende sozinho' — precisa de alguém pedindo.",
       erroComum: "Admitir a decretação de ofício.",

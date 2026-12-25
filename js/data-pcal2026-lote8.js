@@ -99,7 +99,7 @@ const QUESTOES_PCAL_LOTE8 = [
     },
     comentario: {
       resolucao: "CERTO. Súmula 593/STJ: o crime de estupro de vulnerável (art. 217-A do CP) configura-se com conjunção carnal ou ato libidinoso com menor de 14 anos, sendo irrelevantes o consentimento da vítima, sua eventual experiência sexual anterior ou a existência de relacionamento amoroso. A presunção é absoluta.",
-      fundamento: "CP, art. 217-A; Súmula 593/STJ.",
+      fundamento: "CP, art. 217-A, caput e § 4º-A (Lei 15.353/2026: presunção absoluta); Súmula 593/STJ.",
       macete: "Menor de 14 = vulnerabilidade absoluta. Consentimento não conta.",
       erroComum: "Aceitar o consentimento do menor como excludente.",
       comoBancaPensa: "Tema com súmula é cobrado contra a intuição de 'relativizar' o consentimento."
@@ -203,15 +203,15 @@ const QUESTOES_PCAL_LOTE8 = [
     id: "DP-035", disciplina: "Direito Penal", assunto: "Crimes contra a Administração da Justiça", subassunto: "Denunciação caluniosa",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026, origem: "Inédita — estilo CEBRASPE (edital PC-AL 2026)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 45, probReaparecer: 0.75,
-    enunciado: "Pratica denunciação caluniosa quem dá causa à instauração de investigação policial, de processo judicial, de investigação administrativa, de inquérito civil ou de ação de improbidade administrativa contra alguém, imputando-lhe crime de que o sabe inocente.",
-    gabarito: "C", pegadinha: "literalidade", palavraChave: "imputando crime de que o sabe inocente",
+    enunciado: "Pratica denunciação caluniosa quem dá causa à instauração de inquérito policial, de procedimento investigatório criminal, de processo judicial, de processo administrativo disciplinar, de inquérito civil ou de ação de improbidade administrativa contra alguém, imputando-lhe crime, infração ético-disciplinar ou ato ímprobo de que o sabe inocente.",
+    gabarito: "C", pegadinha: "literalidade", palavraChave: "de que o sabe inocente",
     cognitivo: {
       motivo: "Cobrar o tipo da denunciação caluniosa (art. 339 do CP).",
-      palavraCritica: "dá causa à investigação + sabe inocente",
+      palavraCritica: "dá causa à instauração + sabe inocente",
     },
     comentario: {
-      resolucao: "CERTO. CP, art. 339: dar causa à instauração de investigação policial, processo judicial, investigação administrativa, inquérito civil ou ação de improbidade, imputando a alguém crime de que o sabe inocente. Exige dolo direto ('sabe inocente') e a efetiva movimentação do aparato estatal.",
-      fundamento: "CP, art. 339.",
+      resolucao: "CERTO. É o texto atual do art. 339 do CP, com a redação da Lei 14.110/2020. O crime exige saber que a pessoa é inocente (dolo direto) e a instauração efetiva do procedimento. Desde 2020, a imputação falsa pode ser de crime, de infração ético-disciplinar ou de ato ímprobo.",
+      fundamento: "CP, art. 339 (Lei 14.110/2020).",
       macete: "Denunciação caluniosa = acionar o Estado contra inocente. Difere da calúnia (só honra).",
       erroComum: "Dispensar o 'sabe inocente' ou confundir com calúnia.",
       comoBancaPensa: "O dolo direto e a movimentação estatal são os pontos cobrados."
@@ -509,7 +509,7 @@ const QUESTOES_PCAL_LOTE8 = [
       palavraCritica: "aos Governadores",
     },
     comentario: {
-      resolucao: "CERTO. CF, art. 144, § 6º: as polícias militares e corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do DF e dos Territórios.",
+      resolucao: "CERTO. CF, art. 144, § 6º: as polícias militares e corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do DF e dos Territórios. Atualização: a EC 142, de 3/12/2026, alterou este dispositivo. Na PC-PE vale o texto da data do edital (item 21.32).",
       fundamento: "CF, art. 144, § 6º.",
       macete: "Polícias estaduais respondem ao Governador (subordinação administrativa).",
       erroComum: "Subordinar as polícias ao Judiciário ou à União.",

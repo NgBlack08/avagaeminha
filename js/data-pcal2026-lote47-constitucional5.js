@@ -86,7 +86,7 @@ const QUESTOES_PCAL_LOTE47 = [
       palavraCritica: "ampliando o rol ... para além dessas duas hipóteses",
     },
     comentario: {
-      resolucao: "ERRADO. O rol de inalistáveis do art. 14, § 2º, da CF é taxativo e fechado, limitado aos estrangeiros e, durante o serviço militar obrigatório, aos conscritos — a Constituição não veda a alistabilidade de presos provisórios nem de pessoas com deficiência.",
+      resolucao: "ERRADO. O rol de inalistáveis do art. 14, § 2º, da CF é taxativo e fechado, limitado aos estrangeiros e, durante o serviço militar obrigatório, aos conscritos — a Constituição não veda a alistabilidade de presos provisórios nem de pessoas com deficiência. Atualização: a EC 142, de 3/12/2026, alterou este dispositivo. Na PC-PE vale o texto da data do edital (item 21.32).",
       fundamento: "CF/88, art. 14, § 2º.",
       macete: "O rol de inalistáveis tem só duas hipóteses — qualquer categoria a mais é invenção da banca.",
       erroComum: "Acrescentar categorias inexistentes (presos provisórios, pessoas com deficiência) ao rol fechado de inalistáveis.",

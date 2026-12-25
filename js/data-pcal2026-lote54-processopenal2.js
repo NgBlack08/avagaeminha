@@ -170,25 +170,6 @@ const QUESTOES_PCAL_LOTE54 = [
     }
   },
   {
-    id: "PP-079", disciplina: "Processo Penal", assunto: "Disposições preliminares", subassunto: "Aplicação imediata da lei processual penal (tempus regit actum)",
-    concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
-    origem: "Inédita — estilo CEBRASPE (CPP, art. 2º)",
-    tipo: "CE", dificuldade: 2, tempoIdealSeg: 55, probReaparecer: 0.9,
-    enunciado: "Uma norma processual penal só terá aplicabilidade aos crimes que forem praticados após sua entrada em vigor, tal como ocorre com a lei penal material.",
-    gabarito: "E", pegadinha: "troca-conceito", palavraChave: "tal como ocorre com a lei penal material",
-    cognitivo: {
-      motivo: "Fixar a distinção entre tempus regit actum (lei processual, rege o ATO) e tempus delicti (lei penal material, rege o CRIME).",
-      palavraCritica: "tal como ocorre com a lei penal material",
-    },
-    comentario: {
-      resolucao: "ERRADO. A lei processual penal aplica-se desde logo (CPP, art. 2º), inclusive aos processos em curso, em razão do princípio tempus regit actum: o que importa é a data do ato processual, e não a data do crime — a nova lei alcança os atos praticados após sua vigência, ainda que o crime seja anterior a ela. O item erra ao equiparar essa lógica à do direito penal material, que se rege pelo tempus delicti (lei vigente ao tempo do crime).",
-      fundamento: "CPP, art. 2º.",
-      macete: "Lei processual olha para o ATO; lei penal material olha para o CRIME. Lógicas opostas.",
-      erroComum: "Aplicar à lei processual penal o mesmo critério temporal (data do crime) usado no direito penal material.",
-      comoBancaPensa: "Importa, de forma incorreta, a lógica do tempus delicti (direito penal material) para o campo da lei processual, testando se o candidato distingue os dois regimes."
-    }
-  },
-  {
     id: "PP-080", disciplina: "Processo Penal", assunto: "Disposições preliminares", subassunto: "Não retroatividade da lei processual penal",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (CPP, art. 2º; CP, art. 2º, parágrafo único)",

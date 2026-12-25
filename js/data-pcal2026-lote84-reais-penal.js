@@ -113,7 +113,7 @@ const QUESTOES_PCAL_LOTE84 = [
       palavraCritica: "conseguir pegar",
     },
     comentario: {
-      resolucao: "CERTO. No furto mediante fraude, o ardil serve para BAIXAR A GUARDA da vítima, e é o próprio agente quem subtrai a coisa — a vítima não entrega nada, apenas deixa de vigiar. No estelionato (art. 171), a fraude é o meio pelo qual a vítima é induzida a ENTREGAR espontaneamente o bem. O divisor é esse: fraude que afasta a vigilância e subtração pelo agente = furto qualificado; fraude que provoca a entrega = estelionato. O caso escolar é o do falso mecânico que pede a chave para 'testar' o carro e sai dirigindo.",
+      resolucao: "CERTO. No furto mediante fraude, o ardil serve para BAIXAR A GUARDA da vítima, e é o próprio agente quem subtrai a coisa — a vítima não entrega nada, apenas deixa de vigiar. No estelionato (art. 171), a fraude é o meio pelo qual a vítima é induzida a ENTREGAR espontaneamente o bem. O divisor é esse: fraude que afasta a vigilância e subtração pelo agente = furto qualificado; fraude que provoca a entrega = estelionato. Exemplo: o agente distrai o dono da loja e pega o celular do balcão. Já o falso mecânico que RECEBE o carro das mãos do dono pratica estelionato.",
       fundamento: "CP, art. 155, § 4º, II; contraste com o art. 171.",
       macete: "Quem tirou o bem? Agente = furto com fraude. Vítima entregou = estelionato.",
       erroComum: "Ver a palavra 'fraude' e responder estelionato automaticamente.",
@@ -302,7 +302,7 @@ const QUESTOES_PCAL_LOTE84 = [
       palavraCritica: "atitude negativa",
     },
     comentario: {
-      resolucao: "CERTO nas duas afirmações. Quanto ao tipo: a desobediência (art. 330) é a oposição PASSIVA — o agente simplesmente não cumpre a ordem legal, sem violência nem ameaça; quando há violência ou grave ameaça contra o funcionário, o crime passa a ser resistência (art. 329). Quanto às penas, a comparação confirma o enunciado: desobediência é detenção de 15 dias a 6 meses, e multa; resistência é detenção de 2 meses a 2 anos. A resposta passiva é punida mais brandamente justamente porque não agride a integridade do agente público.",
+      resolucao: "CERTO nas duas afirmações. Quanto ao tipo: a desobediência (art. 330) é a oposição PASSIVA — o agente simplesmente não cumpre a ordem legal, sem violência nem ameaça; quando há violência ou ameaça contra o funcionário, o crime passa a ser resistência (art. 329). Quanto às penas, a comparação confirma o enunciado: desobediência é detenção de 15 dias a 6 meses, e multa; resistência é detenção de 2 meses a 2 anos. A resposta passiva é punida mais brandamente justamente porque não agride a integridade do agente público.",
       fundamento: "CP, arts. 329 e 330.",
       macete: "Sem violência = desobediência, pena menor. Com violência = resistência, pena maior.",
       erroComum: "Acertar a distinção conceitual e errar a comparação das penas, que é a segunda metade do item.",
@@ -367,7 +367,7 @@ const QUESTOES_PCAL_LOTE84 = [
     pegadinha: "troca-conceito",
     palavraChave: "cedendo a pedido ou influência de outrem",
     cognitivo: {
-      motivo: "Par direto com DP-128: o que muda o tipo é a origem do impulso — interno (prevaricação) ou externo (corrupção privilegiada).",
+      motivo: "O que muda o tipo é a origem do impulso: interno (prevaricação) ou externo (corrupção privilegiada).",
       palavraCritica: "a pedido ou influência de outrem",
     },
     comentario: {
@@ -440,8 +440,8 @@ const QUESTOES_PCAL_LOTE84 = [
       palavraCritica: "não é computado",
     },
     comentario: {
-      resolucao: "ERRADO. O art. 10 do CP determina que O DIA DO COMEÇO INCLUI-SE NO CÔMPUTO DO PRAZO — o dia da prisão conta integralmente, ainda que o agente tenha sido preso às 23h50. Curiosamente, a justificativa que o enunciado apresenta está correta e é do mesmo artigo (contam-se os dias pelo calendário comum, desprezando-se as frações), mas ela produz o efeito OPOSTO ao afirmado: é justamente por se desprezar a fração que o dia incompleto é contado como dia inteiro, em favor do réu. Não confunda com o prazo processual do art. 798, § 1º, do CPP, em que o dia do começo se exclui.",
-      fundamento: "CP, art. 10; contraste com o CPP, art. 798, § 1º.",
+      resolucao: "ERRADO. O art. 10 do CP determina que O DIA DO COMEÇO INCLUI-SE NO CÔMPUTO DO PRAZO — o dia da prisão conta integralmente, ainda que o agente tenha sido preso às 23h50. Curiosamente, a justificativa que o enunciado apresenta está correta: os dias contam-se pelo calendário comum (art. 10) e desprezam-se as frações de dia (art. 11), mas ela produz o efeito OPOSTO ao afirmado: é justamente por se desprezar a fração que o dia incompleto é contado como dia inteiro, em favor do réu. Não confunda com o prazo processual do art. 798, § 1º, do CPP, em que o dia do começo se exclui.",
+      fundamento: "CP, arts. 10 e 11; contraste com o CPP, art. 798, § 1º.",
       macete: "Prazo penal inclui o primeiro dia. Prazo processual exclui.",
       erroComum: "Transportar a regra processual (exclui o dia inicial) para a contagem da pena.",
       comoBancaPensa: "Anexa à afirmação falsa uma justificativa verdadeira, para que o candidato valide o todo pela parte.",

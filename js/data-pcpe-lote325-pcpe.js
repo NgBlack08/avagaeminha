@@ -28,7 +28,7 @@ const QUESTOES_PCPE_LOTE325 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "característica distintiva dos documentos classificados",
     "cognitivo": {
-      "motivo": "A banca usa palavras absolutas para marcar as erradas.",
+      "motivo": "Troca o critério do documento de arquivo (função e valor) por prazo curto, formato digital ou circulação interna.",
       "palavraCritica": "característica distintiva dos documentos classificados"
     },
     "comentario": {
@@ -36,7 +36,7 @@ const QUESTOES_PCPE_LOTE325 = [
       "fundamento": "Valor primário e secundário\n\nO documento de arquivo nasce da atividade de uma entidade ou pessoa e serve primeiro a ela, pelo valor primário, administrativo, legal ou fiscal; depois pode adquirir valor secundário, probatório ou informativo, que justifica a guarda permanente. Por isso a retenção é fixada por avaliação, e não por regra única: alguns são eliminados cumprido o prazo, outros preservados para sempre. O suporte não altera a natureza arquivística.",
       "macete": "Arquivo guarda por valor, não por formato.",
       "erroComum": "Ler a alternativa como se todo documento fosse permanente.",
-      "comoBancaPensa": "A banca usa palavras absolutas para marcar as erradas."
+      "comoBancaPensa": "Troca o critério do documento de arquivo (função e valor) por prazo curto, formato digital ou circulação interna."
     }
   },
   {

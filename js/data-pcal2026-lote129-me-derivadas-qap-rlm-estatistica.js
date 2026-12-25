@@ -22,7 +22,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "RL-627", disciplina: "Raciocínio Lógico-Matemático", assunto: "Negação e equivalência",
-    subassunto: "Derivado de RL-159, RL-242, RL-272, RL-283 — negação e equivalências do condicional",
+    subassunto: "Negação e equivalências do condicional",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de negações e equivalências lógicas, considere as seguintes afirmações:\n\nI. A negação da afirmação “Todos os amigos de Bianca são naturais de São Paulo” é: “Nenhum amigo de Bianca é natural de São Paulo”.\nII. A proposição lógica (Q → R) ˄ P é equivalente à proposição lógica (~Q ˄ P) ˅ (R ˄ P).\nIII. A expressão Q ∧ (∼P) é equivalente à expressão ∼(P→Q).\nIV. A proposição lógica P ∧ Q é equivalente à negação da proposição P → (∼Q).\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -49,7 +49,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "RL-628", disciplina: "Raciocínio Lógico-Matemático", assunto: "Conceito de proposição",
-    subassunto: "Derivado de RL-166, RL-185, RL-195, RL-180 — proposições simples, compostas e tautologias",
+    subassunto: "Proposições simples, compostas e tautologias",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Com relação a proposições lógicas, considere as seguintes afirmações:\n\nI. A sentença “As mudanças nas correntes marítimas são consequências das fases da Lua.” pode ser representada corretamente pela proposição lógica P → Q.\nII. A frase “Como Cachoeiro do Itapemirim é uma linda cidade, ela possui vários pontos turísticos.” é uma proposição simples.\nIII. A seguinte sentença é uma proposição lógica composta: “Todas as metodologias de ensino que promovem o crescimento do indivíduo tanto academicamente quanto em sua cidadania devem ser estudadas.”.\nIV. A proposição lógica a seguir é uma tautologia. ~(Q → P) ˅ [(~B) ˅ (~C)] ↔ ~[(B ˄ C) ˄ (Q → P)]\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -76,7 +76,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "RL-629", disciplina: "Raciocínio Lógico-Matemático", assunto: "Matrizes",
-    subassunto: "Derivado de RL-554, RL-555, RL-556, RL-565 — propriedades de matrizes",
+    subassunto: "Propriedades de matrizes",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de matrizes, considere as seguintes afirmações:\n\nI. Uma matriz identidade é caracterizada por ter todos os elementos iguais a 1.\nII. A transposta de uma matriz é obtida invertendo-se suas linhas e colunas.\nIII. A multiplicação de matrizes é uma operação comutativa, ou seja, A × B = B × A.\nIV. Se P for uma matriz simétrica, então P será inversível.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -103,7 +103,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "RL-630", disciplina: "Raciocínio Lógico-Matemático", assunto: "Porcentagem",
-    subassunto: "Derivado de RL-437, RL-438, RL-448, RL-459 — variações percentuais sucessivas",
+    subassunto: "Variações percentuais sucessivas",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de porcentagens, considere as seguintes afirmações:\n\nI. Se for de 25% a margem de lucro sobre uma mercadoria que é vendida com 25% de desconto, então, antes do desconto, a margem de lucro na venda da mercadoria era superior a 65%.\nII. Se a produção de carros de certa empresa tiver crescido 10% em cada um dos últimos três anos, então o crescimento acumulado durante esse período será de 30%.\nIII. Se o preço inicial de um produto for corrigido anualmente em 30% de seu valor vigente, então, após dois anos, o preço do produto terá correção de 69% sobre o seu valor inicial.\nIV. Se uma corda de 30 metros de comprimento é dividida em duas partes, cujos comprimentos estão na razão 2:3, então o comprimento da menor parte é inferior a 14 metros.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -130,7 +130,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "RL-631", disciplina: "Raciocínio Lógico-Matemático", assunto: "Progressões",
-    subassunto: "Derivado de RL-508, RL-526, RL-527, RL-529 — progressões aritméticas e geométricas",
+    subassunto: "Progressões aritméticas e geométricas",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de progressões, considere as seguintes afirmações:\n\nI. Em uma progressão aritmética em que o segundo termo é 21 e o quinto termo é 42, o 12.º termo da sequência será 91.\nII. Existe uma sequência (an) que é, simultaneamente, uma progressão aritmética e uma progressão geométrica.\nIII. Se os números 2, a e b estão em progressão aritmética e os números 2, (a - 4) e b estão em progressão geométrica, então existem a e b tais que a progressão geométrica 2, (a - 4) e b tem razão −1.\nIV. Se a sequência for uma progressão geométrica (PG), em que a1 = 5 e a4 = 135, então a razão dessa PG será maior que 4.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -157,7 +157,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "RL-632", disciplina: "Raciocínio Lógico-Matemático", assunto: "Regra de três e divisão proporcional",
-    subassunto: "Derivado de RL-416, RL-422, RL-472, RL-457 — proporcionalidade direta e inversa",
+    subassunto: "Proporcionalidade direta e inversa",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de proporcionalidade, considere as seguintes afirmações:\n\nI. Para se ouvir um áudio na velocidade 1,5 são necessários 20 minutos. Nessa situação, a duração original desse áudio é de 25 minutos.\nII. Caso, para executar uma mesma tarefa, a máquina A seja 25% mais eficiente que a máquina B, então, se a máquina B levar 12 horas para executar a tarefa, a máquina A levará 9 horas e 36 minutos.\nIII. Dividir a quantia de R$ 3.520 em partes inversamente proporcionais a 1, 2 e 3 resulta, respectivamente, nas partes R$ 1.920, R$ 960 e R$ 640.\nIV. Se, em uma aula de dança, houver 45 pessoas, entre moças e rapazes, e se a razão entre o número de moças e o número de rapazes for igual a 5/4, então 8 moças ficarão sem par.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -184,7 +184,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "ES-750", disciplina: "Estatística", assunto: "Tipos de variáveis",
-    subassunto: "Derivado de ES-171, ES-172, ES-174, ES-175 — classificação de variáveis",
+    subassunto: "Classificação de variáveis",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Em relação aos tipos de variáveis, considere as seguintes afirmações:\n\nI. Variáveis quantitativas contínuas podem assumir qualquer valor numérico, mesmo que ele não corresponda a um número inteiro.\nII. A variável dicotômica é um tipo de variável qualitativa à qual podem ser atribuídos valores numéricos.\nIII. Uma variável qualitativa expressa por três categorias pode ser representada por uma variável dummy.\nIV. Para o cálculo da média, a variável deve ser necessariamente do tipo métrica.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -211,7 +211,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "ES-751", disciplina: "Estatística", assunto: "Visualização de dados",
-    subassunto: "Derivado de ES-178, ES-180, ES-181, ES-190 — gráficos e tabelas de frequência",
+    subassunto: "Gráficos e tabelas de frequência",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de visualização e resumo de dados, considere as seguintes afirmações:\n\nI. A escolha das cores em um gráfico tem pouca influência na interpretação dos dados.\nII. Gráficos de barras são adequados para comparar diferentes categorias de dados.\nIII. Gráfico de pizza é a melhor escolha para a visualização de grandes conjuntos de dados complexos.\nIV. A partir de uma tabela de frequências absolutas de uma variável qualitativa nominal, é possível recuperar os valores originais da série de dados.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -238,7 +238,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "ES-752", disciplina: "Estatística", assunto: "Assimetria e curtose",
-    subassunto: "Derivado de ES-286, ES-289, ES-290, ES-307 — medidas de forma",
+    subassunto: "Medidas de forma",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de assimetria e curtose, considere as seguintes afirmações:\n\nI. Para variáveis aleatórias em que o skewness seja diferente de zero, a mediana é sempre igual à média.\nII. Distribuições com assimetria à esquerda geralmente apresentam média menor que a mediana.\nIII. Assimetria negativa indica que a distribuição possui maior concentração de valores à esquerda e uma cauda mais longa que se estende para a direita.\nIV. Em distribuições leptocúrticas, os valores se concentram mais próximos da média.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -265,7 +265,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "ES-753", disciplina: "Estatística", assunto: "Medidas de dispersão",
-    subassunto: "Derivado de ES-257, ES-261, ES-262, ES-278 — propriedades das medidas de dispersão",
+    subassunto: "Propriedades das medidas de dispersão",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca das medidas de dispersão, considere as seguintes afirmações:\n\nI. Em um conjunto de dados, é possível que a amplitude seja um valor grande e a variância seja um valor pequeno.\nII. A amplitude de uma amostra de dados é expressa pelo desvio padrão dividido pela média, sendo, portanto, classificada como medida de dispersão relativa.\nIII. Sendo X uma variável aleatória com variância σ2, ao se adicionar uma constante k aos valores da variável, a variância resultante serám σ2 + k .\nIV. Se o desvio padrão de V for igual a 3 e se o desvio padrão de W for igual a 4, então o desvio padrão da diferença V − W será igual a 5.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -292,7 +292,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "ES-754", disciplina: "Estatística", assunto: "Testes de hipóteses",
-    subassunto: "Derivado de ES-541, ES-542, ES-543, ES-544 — erros e nível de significância",
+    subassunto: "Erros e nível de significância",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de testes de hipóteses, considere as seguintes afirmações:\n\nI. Em um teste de hipóteses, o erro do tipo II consiste em rejeitar a hipótese alternativa quando esta for falsa.\nII. Em um teste de hipóteses, o erro do tipo I consiste em rejeitar a hipótese nula quando esta for verdadeira.\nIII. Testar hipóteses consiste, essencialmente, em avaliar a hipótese nula.\nIV. O nível de significância de um teste assume valores altos, tais como 90%, 95% e 99%.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -319,7 +319,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "ES-755", disciplina: "Estatística", assunto: "Distribuições de probabilidade",
-    subassunto: "Derivado de ES-392, ES-393, ES-401, ES-521 — parâmetros de distribuições",
+    subassunto: "Parâmetros de distribuições",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de distribuições de probabilidade, considere as seguintes afirmações:\n\nI. Sendo X uma variável aleatória com distribuição geométrica com parâmetro p (número de ensaios até o primeiro sucesso), julgue o item. E(X) = 1/p.\nII. Sendo X uma variável aleatória com distribuição geométrica com parâmetro p (número de ensaios até o primeiro sucesso), julgue o item. Var(X) = 1/p².\nIII. Em uma distribuição binomial, as séries de tentativas, ou observações, são constituídas de eventos independentes.\nIV. Se Z segue uma distribuição normal padrão, então a variável X = 4Z + 2 segue uma distribuição normal com média 2 e variância 4.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -346,7 +346,7 @@ const QUESTOES_PCAL_LOTE129 = [
   {
     ...BASE129,
     id: "ES-756", disciplina: "Estatística", assunto: "Correlação e regressão",
-    subassunto: "Derivado de ES-324, ES-333, ES-338, ES-339 — correlação, causalidade e regressão",
+    subassunto: "Correlação, causalidade e regressão",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de correlação e regressão, considere as seguintes afirmações:\n\nI. O coeficiente de correlação de Pearson, que varia entre −1 e 1, é uma medida estatística de causalidade, derivada da associação linear entre duas variáveis independentes.\nII. Um modelo de regressão linear representa uma relação linear entre a variável resposta e as variáveis preditoras.\nIII. São verificadas a correlação e a regressão linear perfeitas quando todos os pontos amostrais encontram-se sobre uma reta.\nIV. A reta de regressão de y sobre x permite estimar x para determinados valores de y.\n\nAssinale a alternativa correta:",
     alternativas: [

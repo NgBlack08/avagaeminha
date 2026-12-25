@@ -65,8 +65,8 @@ const QUESTOES_PCAL_LOTE85 = [
       palavraCritica: "requisição",
     },
     comentario: {
-      resolucao: "ERRADO. O art. 5º, § 5º, do CPP é expresso: nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito A REQUERIMENTO de quem tenha qualidade para intentá-la. A requisição do Ministério Público, prevista no § 2º, vale para a ação pública. A lógica é a da titularidade: se o ofendido é o dono da ação, ele decide se a máquina investigativa se move; permitir que o MP a acionasse esvaziaria essa escolha. Note também a diferença de força entre os termos — requerimento é pedido, e pode ser indeferido, com recurso ao chefe de polícia (art. 5º, § 2º); requisição é ordem.",
-      fundamento: "CPP, art. 5º, §§ 2º e 5º.",
+      resolucao: "ERRADO. O art. 5º, § 5º, do CPP é expresso: nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito A REQUERIMENTO de quem tenha qualidade para intentá-la. A requisição do Ministério Público, prevista no art. 5º, II, vale para a ação pública. A lógica é a da titularidade: se o ofendido é o dono da ação, ele decide se a máquina investigativa se move; permitir que o MP a acionasse esvaziaria essa escolha. Note também a diferença de força entre os termos — requerimento é pedido, e pode ser indeferido, com recurso ao chefe de polícia (art. 5º, § 2º); requisição é ordem.",
+      fundamento: "CPP, art. 5º, II e § 5º.",
       macete: "Ação privada: só o ofendido abre a porta.",
       erroComum: "Achar que o MP, por ser fiscal da lei, pode requisitar inquérito em qualquer crime.",
       comoBancaPensa: "Troca o legitimado, mantendo todo o resto do enunciado correto.",
@@ -84,11 +84,11 @@ const QUESTOES_PCAL_LOTE85 = [
     pegadinha: "restricao-indevida",
     palavraChave: "mesmo nos crimes de ação pública incondicionada",
     cognitivo: {
-      motivo: "Par invertido com PP-104: o requerimento do ofendido cabe na ação pública, o que não cabe é a requisição do MP na privada.",
+      motivo: "O requerimento do ofendido cabe na ação pública; o que não cabe é a requisição do MP na ação privada.",
       palavraCritica: "mesmo",
     },
     comentario: {
-      resolucao: "CERTO. O art. 5º, II, do CPP prevê que, nos crimes de ação pública, o inquérito é iniciado a requerimento do ofendido ou de quem tenha qualidade para representá-lo — ao lado das outras portas de entrada: de ofício (inciso I), por requisição da autoridade judiciária ou do MP e mediante representação (§§ 2º e 4º). Ser incondicionada significa que o MP não depende de autorização da vítima para denunciar; não significa que a vítima esteja proibida de provocar a investigação. As duas coisas convivem, e é exatamente essa convivência que o item testa.",
+      resolucao: "CERTO. O art. 5º, II, do CPP prevê que, nos crimes de ação pública, o inquérito é iniciado a requerimento do ofendido ou de quem tenha qualidade para representá-lo — ao lado das outras portas de entrada: de ofício (inciso I), por requisição da autoridade judiciária ou do MP e mediante representação (§ 4º). Ser incondicionada significa que o MP não depende de autorização da vítima para denunciar; não significa que a vítima esteja proibida de provocar a investigação. As duas coisas convivem, e é exatamente essa convivência que o item testa.",
       fundamento: "CPP, art. 5º, I e II.",
       macete: "Incondicionada = o MP não precisa da vítima. Não = a vítima não pode pedir.",
       erroComum: "Ler 'incondicionada' como se excluísse qualquer iniciativa do ofendido.",
@@ -111,7 +111,7 @@ const QUESTOES_PCAL_LOTE85 = [
       palavraCritica: "ainda que não confirmados",
     },
     comentario: {
-      resolucao: "CERTO. O art. 155 do CPP proíbe ao juiz fundamentar a decisão EXCLUSIVAMENTE nos elementos informativos colhidos na investigação — a palavra 'exclusivamente' é o núcleo da regra. Havendo prova produzida em contraditório judicial, os elementos do inquérito podem compô-la e corroborá-la, e é isso que o enunciado afirma. Leia o item com cuidado: ele não diz que a condenação pode repousar só no inquérito. Há ainda a ressalva final do próprio art. 155, que autoriza o uso direto das provas cautelares, não repetíveis e antecipadas, como a perícia em local de crime, que por natureza não se repete em juízo.",
+      resolucao: "CERTO. O art. 155 do CPP proíbe ao juiz fundamentar a decisão EXCLUSIVAMENTE nos elementos informativos colhidos na investigação — a palavra 'exclusivamente' é o núcleo da regra. Havendo prova produzida em contraditório judicial, os elementos do inquérito podem compô-la e corroborá-la, e é isso que o enunciado afirma. Leia o item com cuidado: ele não diz que a condenação pode repousar só no inquérito. Há ainda a ressalva final do próprio art. 155, que autoriza o uso direto das provas cautelares, não repetíveis e antecipadas, como a perícia em local de crime, que por natureza não se repete em juízo. Atenção: ao pé da letra, 'ainda que não confirmados' parece autorizar condenação só com o inquérito, o que o art. 155 proíbe; o gabarito oficial é CERTO. Em prova A–E, procure o 'exclusivamente'.",
       fundamento: "CPP, art. 155, caput.",
       macete: "O proibido é o 'exclusivamente'. Corroborar sempre pôde.",
       erroComum: "Responder ERRADO de memória, porque a frase 'inquérito não serve para condenar' virou slogan.",
@@ -134,8 +134,8 @@ const QUESTOES_PCAL_LOTE85 = [
       palavraCritica: "inquérito civil",
     },
     comentario: {
-      resolucao: "CERTO. O inquérito policial é peça DISPENSÁVEL: serve para reunir elementos que autorizem a acusação, e se esses elementos já existem por outra via, a denúncia pode ser oferecida sem ele. O art. 39, § 5º, do CPP diz exatamente isso — o órgão do MP dispensará o inquérito se com a representação forem oferecidos elementos que o habilitem a promover a ação. Inquérito civil, procedimento investigatório criminal, relatório de CPI e sindicância administrativa são fontes idôneas para essa finalidade. O que não se dispensa é a justa causa: sem lastro probatório mínimo, a denúncia é inepta, venha de onde vier.",
-      fundamento: "CPP, arts. 12 e 39, § 5º.",
+      resolucao: "CERTO. O inquérito policial é peça DISPENSÁVEL: serve para reunir elementos que autorizem a acusação, e se esses elementos já existem por outra via, a denúncia pode ser oferecida sem ele. O art. 39, § 5º, do CPP diz exatamente isso — o órgão do MP dispensará o inquérito se com a representação forem oferecidos elementos que o habilitem a promover a ação. Inquérito civil, procedimento investigatório criminal, relatório de CPI e sindicância administrativa são fontes idôneas para essa finalidade. O que não se dispensa é a justa causa: sem lastro probatório mínimo, falta justa causa e a denúncia é rejeitada (art. 395, III), venha de onde vier.",
+      fundamento: "CPP, arts. 12, 39, § 5º, e 395, III.",
       macete: "Denúncia precisa de justa causa, não de inquérito.",
       erroComum: "Tratar o inquérito como condição de procedibilidade da ação penal.",
       comoBancaPensa: "Escolhe uma fonte de outro ramo (cível/administrativo) para ver se o candidato conhece a dispensabilidade.",
@@ -203,7 +203,7 @@ const QUESTOES_PCAL_LOTE85 = [
       palavraCritica: "incondicionada",
     },
     comentario: {
-      resolucao: "CERTO. Na ação penal pública incondicionada, a autoridade policial instaura o inquérito DE OFÍCIO assim que toma conhecimento da infração (art. 5º, I), e o Ministério Público denuncia sem depender de manifestação de vontade da vítima (art. 24). É o regime da regra geral: só é condicionada a ação quando a lei disser expressamente que depende de representação ou de requisição do Ministro da Justiça. Compare com PP-105 — a vítima PODE requerer a instauração, mas o inquérito não depende disso.",
+      resolucao: "CERTO. Na ação penal pública incondicionada, a autoridade policial instaura o inquérito DE OFÍCIO assim que toma conhecimento da infração (art. 5º, I), e o Ministério Público denuncia sem depender de manifestação de vontade da vítima (art. 24). É o regime da regra geral: só é condicionada a ação quando a lei disser expressamente que depende de representação ou de requisição do Ministro da Justiça. A vítima PODE requerer a instauração, mas o inquérito não depende disso.",
       fundamento: "CPP, arts. 5º, I, e 24; CP, art. 100.",
       macete: "Incondicionada: o Estado age sozinho, com ou sem a vítima.",
       erroComum: "Exigir representação em crime cuja lei nada condiciona.",

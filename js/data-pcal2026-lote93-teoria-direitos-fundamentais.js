@@ -427,7 +427,7 @@ const QUESTOES_PCAL_LOTE93 = [
       palavraCritica: "bloco de constitucionalidade",
     },
     comentario: {
-      resolucao: "CERTO. Equivaler a emenda constitucional significa ter estatura de norma constitucional — e norma constitucional serve de parâmetro para aferir a validade das demais. O tratado assim aprovado passa, portanto, a integrar o bloco de constitucionalidade, e lei que o contrarie é inconstitucional, não meramente ilegal. Único caso no Brasil até hoje: a Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo, promulgados pelo Decreto 6.949/2009.",
+      resolucao: "CERTO. Equivaler a emenda constitucional significa ter estatura de norma constitucional — e norma constitucional serve de parâmetro para aferir a validade das demais. O tratado assim aprovado passa, portanto, a integrar o bloco de constitucionalidade, e lei que o contrarie é inconstitucional, não meramente ilegal. Já passaram por esse rito a Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo (Decreto 6.949/2009), o Tratado de Marraqueche (Decreto 9.522/2018) e a Convenção Interamericana contra o Racismo (Decreto 10.932/2022).",
       fundamento: "CF, art. 5º, § 3º (EC 45/2004); Decreto 6.949/2009 (Convenção de Nova York).",
       macete: "Status de emenda = vira régua. O que vira régua mede a validade do resto.",
       erroComum: "Parar na equivalência formal sem extrair o efeito: se é norma constitucional, é parâmetro de controle.",

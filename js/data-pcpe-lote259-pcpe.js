@@ -29,7 +29,7 @@ const QUESTOES_PCPE_LOTE259 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "respeito à ordem original",
     "cognitivo": {
-      "motivo": "Confundir a posição física de acondicionamento com a ordem que documenta os processos de trabalho.",
+      "motivo": "A banca explora a tendência de confundir a posição física de acondicionamento com a ordem que documenta os processos de trabalho.",
       "palavraCritica": "respeito à ordem original"
     },
     "comentario": {
@@ -37,7 +37,7 @@ const QUESTOES_PCPE_LOTE259 = [
       "fundamento": "O Dicionário Brasileiro de Terminologia Arquivística define o princípio pelo arranjo estabelecido por quem produziu o arquivo. Um dossiê pode manter suas relações com a série e a atividade que o gerou mesmo após uma mudança de mobiliário. Separar os fundos impede a mistura de produtores. Preservar a ordem original protege a organização interna que dá contexto aos registros.\n\nDicionário Brasileiro de Terminologia Arquivística",
       "macete": "No verbete sobre ordem original, o Arquivo Nacional se refere ao “arranjo dado” pelo produtor. O objeto da preservação é a organização interna do conjunto.",
       "erroComum": "Confundir o arranjo interno do fundo com a separação entre produtores.",
-      "comoBancaPensa": "Confundir a posição física de acondicionamento com a ordem que documenta os processos de trabalho."
+      "comoBancaPensa": "A banca explora a tendência de confundir a posição física de acondicionamento com a ordem que documenta os processos de trabalho."
     }
   },
   {
@@ -67,7 +67,7 @@ const QUESTOES_PCPE_LOTE259 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "ciclo vital dos documentos",
     "cognitivo": {
-      "motivo": "Confundir a produção de um documento com uma idade arquivística autônoma.",
+      "motivo": "A banca explora a tendência de confundir a produção de um documento com uma idade arquivística autônoma.",
       "palavraCritica": "ciclo vital dos documentos"
     },
     "comentario": {
@@ -75,7 +75,7 @@ const QUESTOES_PCPE_LOTE259 = [
       "fundamento": "Produzir, usar e destinar documentos descreve um processo de gestão. A teoria das três idades agrupa os documentos conforme o uso e o valor ao longo do ciclo. O art. 8º da Lei 8.159/1991 define corrente, intermediário e permanente. A questão da PC-PB cobra essa divisão, embora use “etapas” no comando. Alguns documentos podem passar diretamente do corrente ao permanente, conforme a avaliação.\n\nLei 8.159/1991, arts. 3º e 8º\n\nLei 8.159/1991, art. 8º: “Os documentos públicos são identificados como correntes, intermediários e permanentes.”",
       "macete": "O art. 8º identifica os documentos públicos como “correntes, intermediários e permanentes”. O art. 3º define os procedimentos e operações de gestão.",
       "erroComum": "Tomar produzir, usar e destinar como se fossem as três idades.",
-      "comoBancaPensa": "Confundir a produção de um documento com uma idade arquivística autônoma."
+      "comoBancaPensa": "A banca explora a tendência de confundir a produção de um documento com uma idade arquivística autônoma."
     }
   },
   {
@@ -105,7 +105,7 @@ const QUESTOES_PCPE_LOTE259 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "arquivo intermediário",
     "cognitivo": {
-      "motivo": "Entender a menor frequência de consulta como ausência completa de utilidade.",
+      "motivo": "A banca explora a tendência de entender a menor frequência de consulta como ausência completa de utilidade.",
       "palavraCritica": "arquivo intermediário"
     },
     "comentario": {
@@ -113,7 +113,7 @@ const QUESTOES_PCPE_LOTE259 = [
       "fundamento": "Mesmo quando a tramitação de um caso termina, seus documentos podem permanecer sujeitos a prazos administrativos, legais ou fiscais. Se deixam de ser de uso corrente, podem ser transferidos ao intermediário. A tabela determina por quanto tempo devem ficar e qual destinação tomarão. O arquivo mantém condições de localização porque o documento pode ser necessário antes que o prazo termine.\n\nLei 8.159/1991, art. 8º, § 2º\n\nLei 8.159/1991, art. 8º, § 2º: “Consideram-se documentos intermediários aqueles que, não sendo de uso corrente nos órgãos produtores, por razões de interesse administrativo, aguardam a sua eliminação ou recolhimento para guarda permanente.”",
       "macete": "O dispositivo define como intermediários os documentos sem uso corrente que “aguardam a sua eliminação ou recolhimento para guarda permanente”.",
       "erroComum": "Achar que documento pouco usado já é permanente ou eliminável.",
-      "comoBancaPensa": "Entender a menor frequência de consulta como ausência completa de utilidade."
+      "comoBancaPensa": "A banca explora a tendência de entender a menor frequência de consulta como ausência completa de utilidade."
     }
   },
   {
@@ -143,7 +143,7 @@ const QUESTOES_PCPE_LOTE259 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "destinação final",
     "cognitivo": {
-      "motivo": "Tomar a criação de uma cópia em outro formato como definição de destino do original.",
+      "motivo": "A banca explora a tendência de tomar a criação de uma cópia em outro formato como definição de destino do original.",
       "palavraCritica": "destinação final"
     },
     "comentario": {
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE259 = [
       "fundamento": "A tabela combina prazo de guarda e decisão final por classe documental. Quando o documento sai da guarda temporária, a destinação prevista pode ser a eliminação autorizada ou a guarda permanente, efetivada pelo recolhimento quando cabível. Digitalizar e microfilmar podem atender a objetivos de acesso ou preservação. Nenhuma dessas operações cria, por si só, autorização para eliminar o original.\n\nLei 8.159/1991, arts. 3º e 9º\n\nLei 8.159/1991, art. 10: “Os documentos de valor permanente são inalienáveis e imprescritíveis.”",
       "macete": "O art. 3º liga a gestão à eliminação ou ao recolhimento para guarda permanente. O art. 9º exige autorização arquivística na esfera competente para eliminar.",
       "erroComum": "Tratar digitalização ou microfilmagem como destinação final.",
-      "comoBancaPensa": "Tomar a criação de uma cópia em outro formato como definição de destino do original."
+      "comoBancaPensa": "A banca explora a tendência de tomar a criação de uma cópia em outro formato como definição de destino do original."
     }
   },
   {
@@ -181,7 +181,7 @@ const QUESTOES_PCPE_LOTE259 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "legislação arquivística em vigor",
     "cognitivo": {
-      "motivo": "Marcar os graus de sigilo por reconhecer a lista sem identificar o recorte de legislação arquivística.",
+      "motivo": "A banca explora a tendência de marcar os graus de sigilo por reconhecer a lista sem identificar o recorte de legislação arquivística.",
       "palavraCritica": "legislação arquivística em vigor"
     },
     "comentario": {
@@ -189,7 +189,7 @@ const QUESTOES_PCPE_LOTE259 = [
       "fundamento": "O comando recupera a formulação do art. 8º da Lei de Arquivos. A alternativa D enumera classificações válidas em outro eixo. A LAI dispõe sobre graus aplicáveis a informações cujo teor justifique a proteção da sociedade ou do Estado. Um documento corrente ou intermediário pode conter informação classificada, pois a idade e a restrição de acesso respondem a perguntas diferentes.\n\nLei 8.159/1991, art. 8º, e Lei 12.527/2011, art. 24\n\nLei 8.159/1991, art. 8º: “Os documentos públicos são identificados como correntes, intermediários e permanentes.”",
       "macete": "A Lei de Arquivos identifica as idades documentais. O art. 24 da LAI enumera os graus de sigilo quando o teor da informação justificar sua classificação.",
       "erroComum": "Trocar a idade do documento pelo grau de sigilo.",
-      "comoBancaPensa": "Marcar os graus de sigilo por reconhecer a lista sem identificar o recorte de legislação arquivística."
+      "comoBancaPensa": "A banca explora a tendência de marcar os graus de sigilo por reconhecer a lista sem identificar o recorte de legislação arquivística."
     }
   },
   {
@@ -219,7 +219,7 @@ const QUESTOES_PCPE_LOTE259 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "inicia a aplicação",
     "cognitivo": {
-      "motivo": "Imaginar que a tabela é consultada pela primeira vez apenas para autorizar a eliminação.",
+      "motivo": "A banca explora a tendência de imaginar que a tabela é consultada pela primeira vez apenas para autorizar a eliminação.",
       "palavraCritica": "inicia a aplicação"
     },
     "comentario": {
@@ -227,7 +227,7 @@ const QUESTOES_PCPE_LOTE259 = [
       "fundamento": "A tabela registra prazos de guarda nas fases corrente e intermediária e define a destinação final. Aplicar o instrumento começa por identificar a classe e verificar o prazo ou evento de referência previsto para o documento. A contagem pode depender de um marco próprio, como o encerramento da tramitação. Esse marco varia conforme o item da tabela e não muda a resposta sobre o estágio em que começa a aplicação.\n\nTabela de temporalidade e destinação do Arquivo Nacional",
       "macete": "O instrumento prevê o prazo de guarda na fase corrente e, quando aplicável, no intermediário. Também indica a destinação final de cada classe.",
       "erroComum": "Achar que a tabela só é usada quando o documento sai do corrente.",
-      "comoBancaPensa": "Imaginar que a tabela é consultada pela primeira vez apenas para autorizar a eliminação."
+      "comoBancaPensa": "A banca explora a tendência de imaginar que a tabela é consultada pela primeira vez apenas para autorizar a eliminação."
     }
   },
   {
@@ -257,15 +257,15 @@ const QUESTOES_PCPE_LOTE259 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "manutenção dos documentos nos arquivos correntes",
     "cognitivo": {
-      "motivo": "Considerar que todo processo concluído precisa sair imediatamente do arquivo corrente.",
+      "motivo": "A banca explora a tendência de considerar que todo processo concluído precisa sair imediatamente do arquivo corrente.",
       "palavraCritica": "manutenção dos documentos nos arquivos correntes"
     },
     "comentario": {
       "resolucao": "E. A grande possibilidade de uso justifica a permanência no arquivo corrente. Os documentos ficam próximos à área que os utiliza enquanto tramitam ou são consultados com frequência para executar e acompanhar suas atividades.\n\nAlternativa por alternativa:\nA) Errada: O possível valor informativo do conteúdo não caracteriza a idade corrente. A intensidade de uso e a tramitação são os critérios pertinentes.\nB) Errada: O prazo precaucional pode justificar a guarda após o fim da vigência. Isoladamente, ele não explica a necessidade de acesso corrente.\nC) Errada: O encerramento da tramitação pode anteceder a transferência. Um documento encerrado também pode continuar corrente se ainda for consultado frequentemente.\nD) Errada: A destinação final informa se o documento será eliminado ou preservado. Ela não descreve a razão de sua manutenção próxima à área usuária.\nE) Certa: A elevada possibilidade de consulta condiz com a razão prática da guarda no arquivo corrente.",
       "fundamento": "O art. 8º, § 1º, da Lei de Arquivos considera correntes tanto os documentos em curso quanto os que, sem movimentação, são consultados frequentemente. Por exemplo, um processo concluído pode continuar disponível no setor enquanto é usado para monitorar entregas. Quando a frequência cai e é necessário cumprir prazo adicional, a tabela pode indicar sua transferência ao intermediário.\n\nLei 8.159/1991, art. 8º, § 1º\n\nLei 8.159/1991, art. 8º, § 1º: “Consideram-se documentos correntes aqueles em curso ou que, mesmo sem movimentação, constituam de consultas freqüentes.”",
-      "macete": "A lei abrange documentos em curso e os que, mesmo sem movimentação, “constituam objeto de consultas frequentes”.",
+      "macete": "A lei abrange os documentos em curso e os que, mesmo sem movimentação, são objeto de consultas frequentes.",
       "erroComum": "Achar que o fim da tramitação tira o documento do corrente.",
-      "comoBancaPensa": "Considerar que todo processo concluído precisa sair imediatamente do arquivo corrente."
+      "comoBancaPensa": "A banca explora a tendência de considerar que todo processo concluído precisa sair imediatamente do arquivo corrente."
     }
   },
   {
@@ -333,7 +333,7 @@ const QUESTOES_PCPE_LOTE259 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "extensão do arquivo corrente",
     "cognitivo": {
-      "motivo": "Entender “probatório” na alternativa como sinônimo de todo documento mantido para qualquer comprovação administrativa.",
+      "motivo": "A banca explora a tendência de entender “probatório” na alternativa como sinônimo de todo documento mantido para qualquer comprovação administrativa.",
       "palavraCritica": "extensão do arquivo corrente"
     },
     "comentario": {
@@ -341,7 +341,7 @@ const QUESTOES_PCPE_LOTE259 = [
       "fundamento": "Uma vez encerrado o uso rotineiro, determinados documentos ainda precisam ficar disponíveis para auditorias, comprovação de direitos ou outras necessidades do produtor. Essa utilidade explica o valor primário remanescente. Documentos com potencial secundário também podem atravessar a fase intermediária. A avaliação é que determina se, ao fim do prazo aplicável, eles serão eliminados ou preservados em caráter definitivo.\n\nArquivo Nacional, valoração documental",
       "macete": "A orientação do Arquivo Nacional trata como primário o valor baseado na utilidade administrativa, legal ou fiscal para o órgão produtor.",
       "erroComum": "Achar que, sem uso rotineiro, o valor passa a ser secundário.",
-      "comoBancaPensa": "Entender “probatório” na alternativa como sinônimo de todo documento mantido para qualquer comprovação administrativa."
+      "comoBancaPensa": "A banca explora a tendência de entender “probatório” na alternativa como sinônimo de todo documento mantido para qualquer comprovação administrativa."
     }
   },
   {
@@ -371,7 +371,7 @@ const QUESTOES_PCPE_LOTE259 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "fase intermediária",
     "cognitivo": {
-      "motivo": "Tomar guarda temporária muito longa como prova suficiente de que o documento deve ser preservado para sempre.",
+      "motivo": "A banca explora a tendência de tomar guarda temporária muito longa como prova suficiente de que o documento deve ser preservado para sempre.",
       "palavraCritica": "fase intermediária"
     },
     "comentario": {
@@ -379,7 +379,7 @@ const QUESTOES_PCPE_LOTE259 = [
       "fundamento": "A transferência é formalizada para que a unidade intermediária conheça os documentos recebidos e consiga recuperá-los. O arquivo pode atender demandas conforme as regras de acesso enquanto os prazos correm. Quando eles terminarem, aplica-se a destinação indicada na tabela. Um prazo de cem anos, por si só, não transforma um documento em permanente.\n\nArquivo Nacional, transferência e recolhimento",
       "macete": "A orientação técnica distingue a transferência ao intermediário da passagem à guarda permanente por recolhimento.",
       "erroComum": "Confundir a entrada no intermediário com a saída dele.",
-      "comoBancaPensa": "Tomar guarda temporária muito longa como prova suficiente de que o documento deve ser preservado para sempre."
+      "comoBancaPensa": "A banca explora a tendência de tomar guarda temporária muito longa como prova suficiente de que o documento deve ser preservado para sempre."
     }
   },
   {
@@ -409,7 +409,7 @@ const QUESTOES_PCPE_LOTE259 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "arquivos intermediários",
     "cognitivo": {
-      "motivo": "Interpretar “temporário” como livre de tabela ou confundir guarda documental com classificação de acesso.",
+      "motivo": "A banca explora a tendência de interpretar “temporário” como livre de tabela ou confundir guarda documental com classificação de acesso.",
       "palavraCritica": "arquivos intermediários"
     },
     "comentario": {
@@ -417,7 +417,7 @@ const QUESTOES_PCPE_LOTE259 = [
       "fundamento": "Documentos intermediários deixaram de ser de uso corrente, mas podem ser necessários para resguardar direitos, permitir controle ou comprovar atos. A questão usa prazos prescricionais e precaucionais como motivos de guarda. O prazo efetivo é o previsto para cada classe documental. A possibilidade de consulta é avaliada segundo as regras de acesso, de forma independente da destinação.\n\nLei 8.159/1991, art. 8º, § 2º\n\nLei 8.159/1991, art. 8º, § 2º: “Consideram-se documentos intermediários aqueles que, não sendo de uso corrente nos órgãos produtores, por razões de interesse administrativo, aguardam a sua eliminação ou recolhimento para guarda permanente.”",
       "macete": "A lei descreve a segunda idade como uma espera pela eliminação ou pelo recolhimento para guarda permanente. A tabela operacionaliza a decisão e os prazos.",
       "erroComum": "Achar que a guarda provisória dispensa a tabela.",
-      "comoBancaPensa": "Interpretar “temporário” como livre de tabela ou confundir guarda documental com classificação de acesso."
+      "comoBancaPensa": "A banca explora a tendência de interpretar “temporário” como livre de tabela ou confundir guarda documental com classificação de acesso."
     }
   },
   {
@@ -447,7 +447,7 @@ const QUESTOES_PCPE_LOTE259 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "ações efetivas em duas fases",
     "cognitivo": {
-      "motivo": "Supor que avaliar o valor secundário em fase corrente já o torna predominante nessa idade.",
+      "motivo": "A banca explora a tendência de supor que avaliar o valor secundário em fase corrente já o torna predominante nessa idade.",
       "palavraCritica": "ações efetivas em duas fases"
     },
     "comentario": {
@@ -455,7 +455,7 @@ const QUESTOES_PCPE_LOTE259 = [
       "fundamento": "A Lei 8.159/1991 inclui produção, tramitação, uso, avaliação e arquivamento na gestão de documentos em fase corrente e intermediária. A avaliação pode descobrir valor secundário quando o documento ainda está nessas fases. Isso não muda o valor predominante que justifica seu uso e sua guarda temporária. O valor primário ajuda a explicar por que o mesmo documento pode continuar necessário após a tramitação.\n\nLei 8.159/1991, art. 3º, e orientação do Arquivo Nacional\n\nLei 8.159/1991, art. 3º: “Considera-se gestão de documentos o conjunto de procedimentos e operações técnicas à sua produção, tramitação, uso, avaliação e arquivamento em fase corrente e intermediária, visando a sua eliminação ou recolhimento para guarda permanente.”",
       "macete": "O art. 3º situa a gestão nas fases corrente e intermediária. A orientação técnica identifica como primárias as utilidades administrativa, legal e fiscal.",
       "erroComum": "Achar que avaliar no corrente já faz predominar o valor secundário.",
-      "comoBancaPensa": "Supor que avaliar o valor secundário em fase corrente já o torna predominante nessa idade."
+      "comoBancaPensa": "A banca explora a tendência de supor que avaliar o valor secundário em fase corrente já o torna predominante nessa idade."
     }
   }
 ];

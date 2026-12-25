@@ -272,8 +272,8 @@ const QUESTOES_PCAL_LOTE55 = [
       palavraCritica: "setenta e duas horas",
     },
     comentario: {
-      resolucao: "ERRADO. O prazo máximo é de 24 (vinte e quatro) horas contadas da realização da prisão. A composição da audiência descrita no enunciado — acusado, advogado ou defensor público e membro do Ministério Público — está correta.",
-      fundamento: "CPP, art. 310, caput.",
+      resolucao: "ERRADO. O prazo máximo é de 24 (vinte e quatro) horas contadas da realização da prisão. A composição da audiência descrita no enunciado — acusado, advogado ou defensor público e membro do Ministério Público — está correta. Desde a Lei 15.358/2026, a audiência é por videoconferência, em tempo real; a presencial ficou para força maior, por decisão justificada.",
+      fundamento: "CPP, art. 310, caput e § 13 (Lei 15.358/2026).",
       macete: "Custódia em 24 horas, contadas da prisão.",
       erroComum: "Adotar 72 horas.",
       comoBancaPensa: "Acerta a composição do ato e altera só o prazo."
@@ -388,8 +388,8 @@ const QUESTOES_PCAL_LOTE55 = [
       palavraCritica: "e as de competência da Justiça Eleitoral",
     },
     comentario: {
-      resolucao: "ERRADO. A única exceção prevista é a das infrações penais militares. Crimes eleitorais, embora processados e julgados perante a Justiça Eleitoral, são apurados pela polícia judiciária comum — não há exclusão constitucional dessa atribuição.",
-      fundamento: "CF, art. 144, §4º.",
+      resolucao: "ERRADO. A única exceção prevista é a das infrações penais militares. Crimes eleitorais, embora processados e julgados perante a Justiça Eleitoral, não estão entre as exceções do art. 144, § 4º. Na prática, a apuração cabe à Polícia Federal, com atuação supletiva da polícia civil onde não houver órgão da PF (Res. TSE 23.640/2021).",
+      fundamento: "CF, art. 144, § 4º; Res. TSE 23.640/2021.",
       macete: "A ressalva é só 'exceto as militares'.",
       erroComum: "Acrescentar exceções ao rol constitucional.",
       comoBancaPensa: "Copia o dispositivo inteiro e amplia a exceção com hipótese que soa institucionalmente coerente."

@@ -60,7 +60,7 @@ const QUESTOES_PCAL_LOTE18 = [
       palavraCritica: "comuns",
     },
     comentario: {
-      resolucao: "CERTO. Na Lei 14.133/2021, o pregão serve aos bens e serviços COMUNS, aqueles com padrões de desempenho e qualidade definíveis objetivamente pelo edital (art. 6º, XLI), o que inclui serviços comuns de engenharia. Não se aplica a serviços técnicos especializados intelectuais nem a obras e serviços especiais de engenharia (art. 29, parágrafo único).",
+      resolucao: "CERTO. Na Lei 14.133/2021, o pregão serve aos bens e serviços COMUNS, aqueles com padrões de desempenho e qualidade definíveis objetivamente pelo edital (art. 6º, XIII), o que inclui serviços comuns de engenharia. Não se aplica a serviços técnicos especializados intelectuais nem a obras e serviços especiais de engenharia (art. 29, parágrafo único).",
       fundamento: "Lei 14.133/2021, art. 29 e parágrafo único.",
       macete: "Pregão = comum (até engenharia comum). Especial ou obra = concorrência.",
       erroComum: "Achar que tudo que envolve engenharia sai do pregão.",
@@ -98,7 +98,7 @@ const QUESTOES_PCAL_LOTE18 = [
       palavraCritica: "habilitação antecede o julgamento",
     },
     comentario: {
-      resolucao: "ERRADO. Na Lei 14.133/2021, em regra, a fase de habilitação sucede a de julgamento (art. 17, VI e VII), à semelhança do pregão. A inversão — habilitação antes do julgamento — é excepcional e depende de ato motivado, com expressa previsão no edital (art. 17, § 1º).",
+      resolucao: "ERRADO. Na Lei 14.133/2021, em regra, a fase de habilitação sucede a de julgamento (art. 17, IV e V), à semelhança do pregão. A inversão — habilitação antes do julgamento — é excepcional e depende de ato motivado, com expressa previsão no edital (art. 17, § 1º).",
       fundamento: "Lei 14.133/2021, art. 17, caput e § 1º.",
       macete: "Nova lei: julgamento antes, habilitação depois.",
       erroComum: "Reproduzir a ordem da Lei 8.666/93.",
@@ -137,7 +137,7 @@ const QUESTOES_PCAL_LOTE18 = [
     },
     comentario: {
       resolucao: "CERTO. A contratação direta engloba a inexigibilidade de licitação (quando inviável a competição) e a dispensa (que se subdivide em licitação dispensável e dispensada). São as hipóteses em que se contrata sem certame.",
-      fundamento: "Lei 14.133/2021, arts. 72 a 75.",
+      fundamento: "Lei 14.133/2021, arts. 72 a 76.",
       macete: "Direta = inexigibilidade + dispensa.",
       erroComum: "Reduzir a contratação direta à dispensa.",
       comoBancaPensa: "Testa a taxonomia da contratação direta."
@@ -193,8 +193,8 @@ const QUESTOES_PCAL_LOTE18 = [
       palavraCritica: "mesmo patamar",
     },
     comentario: {
-      resolucao: "ERRADO. Os limites de dispensa por valor são distintos: para obras e serviços de engenharia (e serviços de manutenção de veículos automotores) o teto é maior — em torno de R$ 100 mil, com atualização por decreto; para as demais compras e serviços, gira em torno de R$ 50 mil (art. 75, I e II). Logo, não se trata do 'mesmo patamar'.",
-      fundamento: "Lei 14.133/2021, art. 75, I e II (valores atualizados por decreto).",
+      resolucao: "ERRADO. Os limites de dispensa por valor são distintos: para obras e serviços de engenharia (e serviços de manutenção de veículos automotores) o teto é maior (R$ 100 mil no texto da lei; R$ 130.984,20 em 2026); para as demais compras e serviços, é menor (R$ 50 mil na lei; R$ 65.492,11 em 2026). Os valores são atualizados todo ano por decreto. Logo, não se trata do 'mesmo patamar'.",
+      fundamento: "Lei 14.133/2021, art. 75, I e II; Decreto 12.807/2025 (valores de 2026).",
       macete: "Engenharia: teto maior. Demais: teto menor.",
       erroComum: "Igualar os dois limites de dispensa por valor.",
       comoBancaPensa: "Iguala patamares que a lei diferencia."
@@ -250,8 +250,8 @@ const QUESTOES_PCAL_LOTE18 = [
       palavraCritica: "sempre aberto",
     },
     comentario: {
-      resolucao: "ERRADO. O art. 56 da Lei 14.133/2021 admite os modos de disputa aberto e fechado, isolados ou combinados. O modo fechado não é vedado — é cabível, por exemplo, quando a divulgação antecipada das propostas possa causar prejuízo à competição.",
-      fundamento: "Lei 14.133/2021, art. 56.",
+      resolucao: "ERRADO. O art. 56 da Lei 14.133/2021 admite os modos de disputa aberto e fechado, isolados ou combinados. O fechado, usado isoladamente, só é vedado com os critérios de menor preço ou maior desconto (§ 1º); o aberto, com técnica e preço (§ 2º).",
+      fundamento: "Lei 14.133/2021, art. 56, §§ 1º e 2º.",
       macete: "Aberto, fechado ou combinado — não só aberto.",
       erroComum: "Vedar o modo fechado.",
       comoBancaPensa: "Termo absoluto para negar o modo fechado."

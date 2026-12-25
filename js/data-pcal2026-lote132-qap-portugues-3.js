@@ -328,7 +328,7 @@ const QUESTOES_PCAL_LOTE132 = [
       fundamento: "Acentuação gráfica.",
       macete: "Separe as sílabas pela pronúncia culta: o ditongo final fica junto.",
       erroComum: "Separar 'á-re-a' e chamar de proparoxítona.",
-      comoBancaPensa: "Mesma armadilha do caderno anterior, com outras palavras.",
+      comoBancaPensa: "Reúne três paroxítonas em ditongo para conferir a regra comum.",
     },
   },
 

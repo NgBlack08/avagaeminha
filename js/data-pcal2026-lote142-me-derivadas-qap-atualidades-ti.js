@@ -21,7 +21,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "AT-109", disciplina: "Atualidades", assunto: "Economia e Comércio Exterior",
-    subassunto: "Derivado de AT-070, AT-071, AT-076, AT-079 — política econômica, tributação e clima",
+    subassunto: "Política econômica, tributação e clima",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de temas recentes de economia e meio ambiente, considere as seguintes afirmações:\n\nI. No regime de metas de inflação, a elevação da taxa Selic pelo Comitê de Política Monetária (Copom) busca conter pressões inflacionárias, pois encarece o crédito e desestimula parte do consumo e do investimento.\nII. Pela Reforma Tributária do consumo, o PIS e a Cofins serão substituídos pelo IBS, ao passo que o ICMS e o ISS darão lugar à CBS.\nIII. O hidrogênio verde é obtido exclusivamente com eletricidade de origem solar fotovoltaica; por isso, projetos abastecidos por parques eólicos ficam fora dessa classificação.\nIV. O Acordo de Paris fixa metas de redução de emissões de gases de efeito estufa, mas, por respeitar a soberania dos Estados, não prevê sanções internacionais capazes de obrigar um país em desenvolvimento, como o Brasil, a cumprir seus compromissos no prazo.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -48,7 +48,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "AT-110", disciplina: "Atualidades", assunto: "Segurança Pública",
-    subassunto: "Derivado de AT-084, AT-082, AT-086, AT-090 — indicadores e tecnologia na segurança pública",
+    subassunto: "Indicadores e tecnologia na segurança pública",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Com relação à segurança pública no Brasil, considere as seguintes afirmações:\n\nI. Para compor o indicador de Mortes Violentas Intencionais (MVI), o Anuário Brasileiro de Segurança Pública classifica as mortes decorrentes de intervenção policial como homicídios dolosos.\nII. Os dados de violência letal reunidos pelo Anuário Brasileiro de Segurança Pública revelam desigualdades territoriais e sociais na distribuição dos homicídios, que não se repartem de modo homogêneo por todo o território nacional.\nIII. Operação Contenção foi o nome da ação policial deflagrada pelo governo do Rio de Janeiro em 28 de outubro de 2025 nos complexos da Penha e do Alemão, contra o Comando Vermelho.\nIV. Os sistemas de reconhecimento facial asseguram neutralidade absoluta na identificação de pessoas, o que afasta o risco de vieses nas abordagens policiais.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -75,7 +75,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "TI-518", disciplina: "TI e Segurança Cibernética", assunto: "Linguagem de programação Java",
-    subassunto: "Derivado de TI-329, TI-340, TI-334, TI-318 — plataforma Java e .NET",
+    subassunto: "Plataforma Java e .NET",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca das linguagens Java e C#, considere as seguintes afirmações:\n\nI. No ambiente Java, o JRE contém o JDK, que por sua vez contém a JVM; por isso, para apenas executar um programa Java, é preciso instalar todo o kit de desenvolvimento.\nII. Em Java, o array tem tamanho definido no momento da criação, que não pode ser alterado depois, e seus índices começam em zero.\nIII. Em Java, String é um dos oito tipos primitivos, ao lado de int, double, char e boolean.\nIV. No ambiente .NET, a CLR é responsável pela execução do programa e pelo gerenciamento de memória, ao passo que o JIT converte o código CIL em código de máquina no momento da execução.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -102,7 +102,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "TI-519", disciplina: "TI e Segurança Cibernética", assunto: "Aritmética computacional",
-    subassunto: "Derivado de TI-306, TI-307, TI-312, TI-314 — unidades e sistemas de numeração",
+    subassunto: "Unidades e sistemas de numeração",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de unidades de medida da informação e de sistemas de numeração, considere as seguintes afirmações:\n\nI. Em condições ideais, um plano de Internet de 200 Mbps permite baixar arquivos a uma taxa máxima de 25 MB/s, pois cada byte é formado por 8 bits.\nII. Por ser formado por 8 bits, um byte permite 256 combinações distintas, e 256 é o maior valor inteiro sem sinal que nele pode ser armazenado.\nIII. O hexadecimal 2F corresponde ao decimal 47, uma vez que F equivale a 15 e o algarismo 2 ocupa a posição de peso 16.\nIV. Com 10 bits é possível representar, sem sinal, os inteiros de 0 a 1.024, o que explica por que cada unidade de armazenamento vale 1.024 vezes a anterior.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -129,7 +129,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "TI-520", disciplina: "TI e Segurança Cibernética", assunto: "Linguagem de programação Python",
-    subassunto: "Derivado de TI-346, TI-344, TI-349, TI-347 — tipos e coleções em Python",
+    subassunto: "Tipos e coleções em Python",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Com relação à linguagem Python, considere as seguintes afirmações:\n\nI. Em Python, listas são estruturas de dados imutáveis, o que as torna ideais para servirem de chaves de dicionários (dict).\nII. A linguagem Python tem tipagem dinâmica, pois os tipos das variáveis são definidos em tempo de execução.\nIII. Em Python, listas e tuplas têm as mesmas propriedades, podendo ser aumentadas ou diminuídas depois de criadas.\nIV. Em Python, as listas são coleções heterogêneas e mutáveis de objetos de qualquer tipo, inclusive de outras listas.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -156,7 +156,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "TI-521", disciplina: "TI e Segurança Cibernética", assunto: "Ciência de dados e aprendizado de máquina",
-    subassunto: "Derivado de TI-360, TI-370, TI-373, TI-372 — aprendizado de máquina e PLN",
+    subassunto: "Aprendizado de máquina e PLN",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de aprendizado de máquina e processamento de linguagem natural, considere as seguintes afirmações:\n\nI. O aprendizado por reforço consiste em treinar um modelo com dados previamente rotulados, para que ele associe cada entrada à saída correta, à semelhança do aprendizado supervisionado.\nII. A lematização reduz as palavras à forma canônica de dicionário, ao passo que o stemming corta sufixos por regras e pode gerar radicais que não são palavras válidas.\nIII. Hiperparâmetros são valores definidos antes do treinamento que controlam o aprendizado, como a profundidade máxima de uma árvore de decisão, ao contrário dos parâmetros, que são aprendidos a partir dos dados.\nIV. Um modelo com erro muito baixo no conjunto de treinamento e erro elevado no de teste caracteriza underfitting, situação associada a alto viés.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -183,7 +183,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "TI-522", disciplina: "TI e Segurança Cibernética", assunto: "Edição de planilhas",
-    subassunto: "Derivado de TI-378, TI-380, TI-407, TI-402 — Excel e Word",
+    subassunto: "Excel e Word",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca do Microsoft Excel e do Microsoft Word, considere as seguintes afirmações:\n\nI. A função ALEATÓRIO do Microsoft Excel gera um número real aleatório maior ou igual a 0 e menor que 1.\nII. No Microsoft Excel, o endereço E$6 indica referência mista, em que a linha é relativa e a coluna é absoluta.\nIII. No Word do Office 365, o Pincel de Formatação é o recurso destinado a marcar o texto com cores, para destaque, durante a edição.\nIV. No Word, a opção Salvamento Automático só está disponível para documentos armazenados no OneDrive ou no SharePoint Online.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -210,7 +210,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "TI-523", disciplina: "TI e Segurança Cibernética", assunto: "Criptografia",
-    subassunto: "Derivado de TI-434, TI-432, TI-465, TI-464 — hash, HMAC e criptografia assimétrica",
+    subassunto: "Hash, HMAC e criptografia assimétrica",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de mecanismos criptográficos, considere as seguintes afirmações:\n\nI. A assinatura digital tem como finalidade principal assegurar a confidencialidade do conteúdo assinado, pois somente o detentor da chave pública correspondente à chave privada do signatário consegue recuperar a mensagem.\nII. Funções hash criptográficas produzem resumos de tamanho determinado e não empregam chave de decifragem para recuperar a mensagem original, razão pela qual não devem ser confundidas com algoritmos de criptografia reversível.\nIII. Diferentemente de uma função hash convencional, o HMAC usa chave secreta em conjunto com a função hash, o que permite oferecer integridade e autenticidade à mensagem.\nIV. Na criptografia assimétrica usada para garantir confidencialidade, o remetente cifra a informação com sua própria chave privada, de modo que somente o destinatário, com a chave pública correspondente, recupere o conteúdo.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -237,7 +237,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "TI-524", disciplina: "TI e Segurança Cibernética", assunto: "Gestão de riscos e conformidade",
-    subassunto: "Derivado de TI-437, TI-438, TI-440, TI-445 — riscos e controles",
+    subassunto: "Riscos e controles",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da gestão de riscos em segurança da informação, considere as seguintes afirmações:\n\nI. O risco residual é o que existe antes da aplicação dos controles de segurança, ao passo que o risco inerente é a parcela que permanece depois de implementadas as medidas de tratamento.\nII. A decisão de descontinuar um serviço cuja exposição a ameaças seja incompatível com os critérios definidos pela organização constitui forma de evitar o risco associado a esse serviço.\nIII. Controles detectivos têm como finalidade principal impedir a ocorrência de incidentes, ao passo que controles preventivos servem para identificar eventos de segurança depois que eles ocorrem.\nIV. A ISO/IEC 27001 estabelece requisitos para o sistema de gestão de segurança da informação, enquanto a ISO/IEC 27002 traz orientações relacionadas a controles de segurança da informação.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -264,7 +264,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "TI-525", disciplina: "TI e Segurança Cibernética", assunto: "Sistemas operacionais",
-    subassunto: "Derivado de TI-506, TI-511, TI-516, TI-512 — comandos do Linux",
+    subassunto: "Comandos do Linux",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de comandos e da inicialização do Linux, considere as seguintes afirmações:\n\nI. No Linux, o comando iostat é usado para verificar estatísticas dos discos e das operações de entrada e saída.\nII. No Linux, o comando chmod u=rwx,g=rx,o= arquivo equivale a chmod 750 arquivo.\nIII. No processo de inicialização do Linux, o GRUB é o programa responsável por exibir o menu com os sistemas operacionais instalados e por carregar o kernel na memória.\nIV. Em terminal Linux, o comando whois permite ao usuário confirmar com qual conta está conectado na sessão atual.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -291,7 +291,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "TI-526", disciplina: "TI e Segurança Cibernética", assunto: "Governo digital e serviços públicos digitais",
-    subassunto: "Derivado de TI-473, TI-479, TI-478, TI-482 — governo digital e assinaturas eletrônicas",
+    subassunto: "Governo digital e assinaturas eletrônicas",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "No que se refere ao governo digital, considere as seguintes afirmações:\n\nI. É vedado exigir do usuário a apresentação de documento ou informação que já conste de base de dados da própria administração pública.\nII. A assinatura eletrônica avançada equipara-se, para todos os efeitos, à qualificada, podendo substituí-la nos atos de transferência de bens imóveis.\nIII. A assinatura eletrônica qualificada é a que usa certificado digital emitido no âmbito da Infraestrutura de Chaves Públicas Brasileira.\nIV. A transparência ativa consiste na divulgação de informações de interesse público independentemente de requerimento do cidadão.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -318,7 +318,7 @@ const QUESTOES_PCAL_LOTE142 = [
   {
     ...BASE142,
     id: "TI-527", disciplina: "TI e Segurança Cibernética", assunto: "Gestão de identidades e acesso",
-    subassunto: "Derivado de TI-424, TI-428, TI-429, TI-430 — autenticação e protocolos de identidade",
+    subassunto: "Autenticação e protocolos de identidade",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de autenticação e gestão de identidades, considere as seguintes afirmações:\n\nI. O uso simultâneo de senha e de PIN caracteriza autenticação multifator, uma vez que são apresentadas duas credenciais independentes na validação da identidade do usuário.\nII. O OAuth 2.0 é voltado à autorização delegada e permite que uma aplicação obtenha acesso limitado a recursos sem receber a senha do usuário; o OpenID Connect acrescenta a esse modelo uma camada padronizada de autenticação.\nIII. No OpenID Connect, o ID Token destina-se principalmente a ser apresentado ao servidor de recursos para autorizar o acesso a APIs, ao passo que o access token fornece ao cliente as informações sobre a autenticação do usuário.\nIV. No password spraying, o atacante tende a testar pequeno conjunto de senhas comuns contra diversas contas, estratégia que pode reduzir os bloqueios em comparação com tentativas sucessivas contra uma única conta.\n\nAssinale a alternativa correta:",
     alternativas: [

@@ -23,7 +23,7 @@ const QUESTOES_PCAL_LOTE134 = [
     ...BASE134,
     cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"],
     id: "PT-446", disciplina: "Língua Portuguesa", assunto: "Ortografia e acentuação",
-    subassunto: "Derivado de PT-339, PT-341, PT-342, PT-362 — Acordo Ortográfico — trema, hiatos e prefixo co-",
+    subassunto: "Acordo Ortográfico — trema, hiatos e prefixo co-",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca da ortografia oficial e da acentuação gráfica, considere as seguintes afirmações:\n\nI. A palavra \"consequências\" pode ser grafada, de acordo com a ortografia oficial, com o uso do trema: conseqüências.\nII. Os vocábulos \"inteligência\", \"área\" e \"prévio\" são acentuados graficamente de acordo com a mesma regra de acentuação gráfica.\nIII. Estaria de acordo com a ortografia oficial vigente caso o vocábulo \"voo\" estivesse grafado da seguinte forma: vôo.\nIV. De acordo com a ortografia oficial, o prefixo co-, presente em “coautor”, une-se, sem a intermediação de hífen, ao segundo elemento mesmo quando este se inicia por o, a exemplo de coobrigação.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -51,7 +51,7 @@ const QUESTOES_PCAL_LOTE134 = [
     ...BASE134,
     cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"],
     id: "PT-447", disciplina: "Língua Portuguesa", assunto: "Ortografia e acentuação",
-    subassunto: "Derivado de PT-343, PT-344, PT-360, PT-345 — regras de acentuação gráfica",
+    subassunto: "Regras de acentuação gráfica",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Com relação às regras de acentuação gráfica, considere as seguintes afirmações:\n\nI. Os vocábulos \"semântico\", \"sintático\" e \"linguísticas\" são acentuados graficamente de acordo com a regra de acentuação gráfica das palavras proparoxítonas.\nII. As palavras \"lá\" e \"também\" são acentuadas graficamente em razão de regras de acentuação distintas.\nIII. Os vocábulos “homicídios” e “caíram” são acentuados graficamente de acordo com a mesma regra de acentuação gráfica.\nIV. Os vocábulos \"língua\" e \"história\" são acentuados graficamente em razão da regra que determina que se acentuem palavras paroxítonas terminadas em ditongo crescente, seguido, ou não, de s.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -79,7 +79,7 @@ const QUESTOES_PCAL_LOTE134 = [
     ...BASE134,
     cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"],
     id: "PT-448", disciplina: "Língua Portuguesa", assunto: "Crase",
-    subassunto: "Derivado de PT-314, PT-401, PT-316, PT-402 — crase e regência",
+    subassunto: "Crase e regência",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "No que se refere ao emprego do sinal indicativo de crase, considere as seguintes afirmações:\n\nI. Em “Cabe à gestão superior”, o sinal indicativo de crase é facultativo.\nII. Prejudicaria a correção gramatical do trecho a inserção do sinal indicativo de crase no vocábulo “a”, em “submeter-se voluntariamente a uma tirania desnecessária”.\nIII. O trecho “com respeito à liberdade e à privacidade” poderia ser reescrito, mantidas a coerência e a correção gramatical do trecho, como respeitando à liberdade e à privacidade.\nIV. A inserção do sinal indicativo de crase no vocábulo “a” em “implique a derrubada” prejudicaria a correção gramatical do trecho em questão.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -107,7 +107,7 @@ const QUESTOES_PCAL_LOTE134 = [
     ...BASE134,
     cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"],
     id: "PT-449", disciplina: "Língua Portuguesa", assunto: "Orações subordinadas",
-    subassunto: "Derivado de PT-416, PT-322, PT-415, PT-321 — valores do 'se'",
+    subassunto: "Valores do 'se'",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca dos valores do vocábulo \"se\", considere as seguintes afirmações:\n\nI. Em “Trata-se de uma tática”, o vocábulo “se” funciona como pronome apassivador.\nII. No fragmento \"Constatou-se, ainda, que, atualmente, menos da metade dos indivíduos no Brasil consome frutas diariamente\", a partícula \"se\", empregada na primeira oração, indica que esta está na voz passiva.\nIII. Em “Abriram-se as urnas”, a partícula “se” exerce função de realce, podendo ser omitida sem alterar o sentido original do período e as relações sintáticas da oração.\nIV. No trecho “se você trabalha oito horas por dia”, o vocábulo “se” tem a mesma classificação gramatical que o vocábulo “se” empregado em “e você acha que está se divertindo em Anastácia”.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -135,7 +135,7 @@ const QUESTOES_PCAL_LOTE134 = [
     ...BASE134,
     cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"],
     id: "PT-450", disciplina: "Língua Portuguesa", assunto: "Colocação pronominal",
-    subassunto: "Derivado de PT-280, PT-278, PT-281, PT-412 — próclise, ênclise e casos facultativos",
+    subassunto: "Próclise, ênclise e casos facultativos",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Quanto à colocação dos pronomes átonos, considere as seguintes afirmações:\n\nI. No trecho \"Trata-se, em última análise, de reconhecer que o exercício contemporâneo da fiscalização depende de agentes públicos dotados de letramento digital específico\", é obrigatória a ênclise do pronome átono em \"Trata-se\".\nII. No trecho \"Na atualidade, saneamento básico se tornou algo tão comum\", a alteração da posição proclítica do pronome átono \"se\" para a posição enclítica — tornou-se — prejudicaria a correção gramatical do trecho.\nIII. No trecho \"Lucas disse ter se encontrado\", a partícula \"se\" poderia ser conectada ao verbo auxiliar mediante hífen, escrevendo-se ter-se encontrado, sem prejuízo da correção gramatical do trecho.\nIV. No trecho “O direito se constitui em esfera especial e profissional”, a colocação enclítica do pronome “se” prejudicaria a correção gramatical do trecho.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -163,7 +163,7 @@ const QUESTOES_PCAL_LOTE134 = [
     ...BASE134,
     cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"],
     id: "PT-451", disciplina: "Língua Portuguesa", assunto: "Concordância verbal",
-    subassunto: "Derivado de PT-283, PT-288, PT-284, PT-434 — concordância com porcentagem, sujeito composto e 'haver'",
+    subassunto: "Concordância com porcentagem, sujeito composto e 'haver'",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "No que diz respeito à concordância verbal, considere as seguintes afirmações:\n\nI. Estariam garantidas a correção gramatical e a coerência do trecho caso o segmento \"mais de 68% da população mundial deverão viver em ambiente urbano\" fosse reescrito como mais de 68% da população mundial deverá viver em ambiente urbano.\nII. Na oração \"A facilidade de acesso e a promessa de ganhos rápidos atraem um número crescente de brasileiros\", não haveria prejuízo da correção gramatical se o verbo fosse flexionado na terceira pessoa do singular, pois, nesse caso, como o sujeito é composto, a concordância pode ser feita com o núcleo do sujeito mais próximo, de acordo com a norma padrão.\nIII. No trecho \"o uso e a aplicação da IA nunca foram tão grandes\", a flexão do verbo e do adjetivo no singular — nunca foi tão grande — prejudicaria a correção gramatical do trecho.\nIV. A correção gramatical do trecho seria mantida caso se substituísse “existam” por hajam.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -191,7 +191,7 @@ const QUESTOES_PCAL_LOTE134 = [
     ...BASE134,
     cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"],
     id: "PT-452", disciplina: "Língua Portuguesa", assunto: "Conjunções e conectivos",
-    subassunto: "Derivado de PT-290, PT-390, PT-394, PT-291 — conectivos concessivos e adversativos",
+    subassunto: "Conectivos concessivos e adversativos",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca do valor e da substituição de conectivos, considere as seguintes afirmações:\n\nI. No trecho \"esse agrupamento reflete decisões políticas, ainda que elas não sejam explícitas\", a substituição de \"ainda que\" por conquanto manteria as relações sintáticas e semânticas estabelecidas originalmente.\nII. A substituição de “mas” por embora manteria a coerência do trecho e seus sentidos, uma vez que ambas as conjunções são adversativas.\nIII. A expressão “Ainda que” introduz oração que expressa circunstância de tempo.\nIV. A oração \"embora mais pesquisas sejam ainda necessárias para elucidar alguns mecanismos da relação entre componentes da dieta e desenvolvimento dessas doenças\" expressa circunstância de concessão.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -219,7 +219,7 @@ const QUESTOES_PCAL_LOTE134 = [
     ...BASE134,
     cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"],
     id: "PT-453", disciplina: "Língua Portuguesa", assunto: "Classes de palavras",
-    subassunto: "Derivado de PT-328, PT-327, PT-369, PT-325 — classe de palavras no contexto",
+    subassunto: "Classe de palavras no contexto",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Com relação às classes de palavras, considere as seguintes afirmações:\n\nI. Em “A eclosão da mal chamada Inconfidência Mineira deveria ter lugar em 1789”, o vocábulo “mal” está empregado como adjetivo.\nII. No trecho “aspectos substantivos da legitimidade”, o termo “substantivos” está empregado como adjetivo e tem o mesmo sentido de essenciais ou concretos.\nIII. O deslocamento do vocábulo “certa” para logo após “ousadia” alteraria o sentido do termo deslocado, bem como a classe de palavras a que ele pertence.\nIV. No trecho “Mantenha a caixa-d’água bem fechada”, o vocábulo “bem” classifica-se como advérbio e sua função é intensificar o sentido da forma verbal “Mantenha”.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -247,7 +247,7 @@ const QUESTOES_PCAL_LOTE134 = [
     ...BASE134,
     cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"],
     id: "PT-454", disciplina: "Língua Portuguesa", assunto: "Regência verbal",
-    subassunto: "Derivado de PT-312, PT-397, PT-396, PT-395 — regência verbal",
+    subassunto: "Regência verbal",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Quanto à regência dos verbos, segundo a norma-padrão, considere as seguintes afirmações:\n\nI. No trecho \"O crescimento das casas de apostas online no Brasil impacta diretamente o consumo e a renda das famílias brasileiras\", o segmento \"o consumo e a renda\" poderia ser corretamente reescrito como no consumo e na renda, pois, de acordo com a norma padrão, a regência do verbo impactar é variável.\nII. A correção gramatical e o sentido do trecho seriam mantidos caso se substituísse a expressão “em busca do desenvolvimento” por visando ao desenvolvimento.\nIII. O trecho “obedecer a três condições” poderia ser reescrito, mantendo-se a coerência do trecho e sua correção gramatical, da seguinte forma: obedecer às três condições a seguir.\nIV. A inclusão de \"aos\" após a forma verbal ‘orientaria’ preservaria a correção gramatical do trecho bem como seus sentidos originais.\n\nAssinale a alternativa correta:",
     alternativas: [

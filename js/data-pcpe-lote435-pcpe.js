@@ -282,7 +282,7 @@ const QUESTOES_PCPE_LOTE435 = [
     "comentario": {
       "resolucao": "C. I e II procedem; “uma” introduz referente e se articula ao restante do texto.\n\nAlternativa por alternativa:\nA) Errada: A II também está correta. Por isso, não serve.\nB) Errada: A I também está correta. Por isso, não serve.\nC) Certa: “Ademais” soma ideias e “essa” retoma a consciência citada.\nD) Errada: A III é falsa pelo advérbio “exclusivamente”.\nE) Errada: A III está errada. Por isso, não serve.",
       "fundamento": "Coesão sequencial e referencial\n\n“Ademais” é conector de adição, equivalente a “além disso”. O demonstrativo “essa”, em “essa consciência”, aponta para algo já mencionado, portanto é anafórico. Já o artigo “uma” antes de “Comunicação Consciente” determina o núcleo e participa da construção de referência no parágrafo; dizer que não estabelece relação alguma, e com exclusividade, contraria a função dos determinantes, que sempre se ligam ao nome e ao contexto. Questões com termos como “exclusivamente” ou “sempre” merecem leitura atenta antes de serem aceitas.",
-      "macete": "Cuidado com “exclusivamente”.",
+      "macete": "Artigo também faz coesão: verifique a função no texto.",
       "erroComum": "Negar qualquer função coesiva ao artigo.",
       "comoBancaPensa": "Três itens, um deles absoluto."
     },

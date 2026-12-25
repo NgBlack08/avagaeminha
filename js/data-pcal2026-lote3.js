@@ -131,7 +131,7 @@ const QUESTOES_PCAL_LOTE3 = [
     comentario: {
       resolucao: "ERRADO — hoje. O art. 3º da Lei nº 15.397/2026 REVOGOU o § 5º do art. 171 do CP, e o estelionato voltou a ser crime de AÇÃO PENAL PÚBLICA INCONDICIONADA: o Ministério Público age independentemente da vontade da vítima. O item reproduz a regra que vigorou entre a Lei 13.964/2019 (Pacote Anticrime) e 4 de maio de 2026 — correta ontem, falsa agora. Vale para todas as modalidades, inclusive a fraude eletrônica do § 2º-A.",
       fundamento: "CP, art. 171, § 5º, REVOGADO pelo art. 3º da Lei nº 15.397, de 30/04/2026 (DOU de 04/05/2026, vigência na publicação).",
-      jurisprudencia: "Como a revogação prejudica o réu (novatio legis in pejus), não retroage: para fatos praticados até 04/05/2026 a representação continua sendo condição de procedibilidade.",
+      jurisprudencia: "Como a revogação prejudica o réu (novatio legis in pejus), não retroage: para fatos praticados antes de 04/05/2026 a representação continua sendo condição de procedibilidade.",
       macete: "Linha do tempo do estelionato: incondicionada até 2019 → condicionada de 2019 a 04/05/2026 → incondicionada de novo. A regra da representação durou sete anos.",
       erroComum: "Responder pelo Pacote Anticrime, que foi a regra por sete anos e está em todo material anterior a maio de 2026.",
       comoBancaPensa: "Lei nova dentro da janela do edital, que INVERTE o gabarito de questões antigas — é o material de prova mais barato que existe para a banca."
@@ -205,8 +205,8 @@ const QUESTOES_PCAL_LOTE3 = [
       palavraCritica: "setenta e duas horas (o correto é 24)",
     },
     comentario: {
-      resolucao: "ERRADO. CPP, art. 310: o juiz deve promover a audiência de custódia em até 24 (vinte e quatro) horas após a prisão, com a apresentação do preso, ocasião em que decidirá pelo relaxamento, conversão em preventiva, concessão de liberdade (com ou sem cautelares) ou fiança.",
-      fundamento: "CPP, art. 310, caput.",
+      resolucao: "ERRADO. CPP, art. 310: o juiz deve promover a audiência de custódia em até 24 (vinte e quatro) horas após a prisão, com a apresentação do preso, ocasião em que decidirá pelo relaxamento, conversão em preventiva, concessão de liberdade (com ou sem cautelares) ou fiança. Desde a Lei 15.358/2026, a audiência é por videoconferência, em tempo real; a presencial ficou para força maior, por decisão justificada.",
+      fundamento: "CPP, art. 310, caput e § 13 (Lei 15.358/2026).",
       macete: "Custódia = 24h. É um dos números mais cobrados do CPP em provas policiais.",
       erroComum: "Trocar 24h por 48h ou 72h.",
       comoBancaPensa: "Números do CPP são o alvo preferido da troca numérica."

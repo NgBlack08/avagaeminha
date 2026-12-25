@@ -254,7 +254,7 @@ const QUESTOES_PCPE_LOTE349 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "assinale a afirmativa correta",
     "cognitivo": {
-      "motivo": "Os verbos fortes “elimina”, “substitui” e “garante” denunciam as alternativas erradas.",
+      "motivo": "Mede se o candidato sabe que o GED apoia a gestão, mas não elimina a tabela de temporalidade nem substitui os instrumentos.",
       "palavraCritica": "assinale a afirmativa correta"
     },
     "comentario": {
@@ -262,7 +262,7 @@ const QUESTOES_PCPE_LOTE349 = [
       "fundamento": "GED e instrumentos de gestão documental\n\nGerenciamento Eletrônico de Documentos reúne tecnologias de captura, indexação, armazenamento, fluxo de trabalho e recuperação. Ele pode registrar a localização de pastas em papel (acervo híbrido) e exportar dados para outros sistemas, inclusive os que atendem à publicidade exigida pela Lei 12.527/2011. Não dispensa os instrumentos arquivísticos, como o plano de classificação e a tabela de temporalidade, nem garante sozinho autenticidade e permanência, que dependem de requisitos arquivísticos e de repositório confiável.",
       "macete": "GED apoia a gestão; não a substitui.",
       "erroComum": "Acreditar em soluções automáticas para guarda e temporalidade.",
-      "comoBancaPensa": "Os verbos fortes “elimina”, “substitui” e “garante” denunciam as alternativas erradas."
+      "comoBancaPensa": "Mede se o candidato sabe que o GED apoia a gestão, mas não elimina a tabela de temporalidade nem substitui os instrumentos."
     }
   },
   {

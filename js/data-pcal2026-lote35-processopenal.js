@@ -131,16 +131,16 @@ const QUESTOES_PCAL_LOTE35 = [
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (STF, ADCs 43, 44 e 54)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 75, probReaparecer: 0.86,
-    enunciado: "Conforme o princípio da presunção de inocência (ou da não culpabilidade) e o entendimento firmado pelo Supremo Tribunal Federal, é vedada a execução da pena antes do trânsito em julgado da sentença penal condenatória, admitida a prisão do acusado, nessa fase, apenas a título cautelar.",
+    enunciado: "Ressalvada a condenação pelo Tribunal do Júri, conforme o princípio da presunção de inocência (ou da não culpabilidade) e o entendimento firmado pelo Supremo Tribunal Federal, é vedada a execução da pena antes do trânsito em julgado da sentença penal condenatória, admitida a prisão do acusado, nessa fase, apenas a título cautelar.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "vedada a execução ... apenas a título cautelar",
     cognitivo: {
       motivo: "Cobrar a posição atual do STF sobre a execução provisória da pena.",
       palavraCritica: "vedada a execução ... apenas a título cautelar",
     },
     comentario: {
-      resolucao: "CERTO. Em 2019, o STF (ADCs 43, 44 e 54) fixou o entendimento de que é vedada a execução da pena antes do trânsito em julgado da sentença penal condenatória, admitindo-se a prisão do acusado, nessa fase, apenas a título cautelar (preventiva ou temporária), com fundamentação própria de necessidade, e não como antecipação da pena.",
-      fundamento: "STF, ADCs 43, 44 e 54 (2019).",
-      macete: "Execução da pena: só após trânsito em julgado. Antes disso, só prisão cautelar fundamentada.",
+      resolucao: "CERTO. Em 2019, o STF (ADCs 43, 44 e 54) fixou o entendimento de que é vedada a execução da pena antes do trânsito em julgado da sentença penal condenatória, admitindo-se a prisão do acusado, nessa fase, apenas a título cautelar (preventiva ou temporária), com fundamentação própria de necessidade, e não como antecipação da pena. Exceção: no júri, o CPP prevê execução provisória para pena de 15 anos ou mais (art. 492, I, 'e'), e o STF a admitiu para qualquer pena (Tema 1.068).",
+      fundamento: "STF, ADCs 43, 44 e 54 (2019) e Tema 1.068 (RE 1.235.340); CPP, art. 492, I, 'e'.",
+      macete: "Execução da pena: só após o trânsito em julgado, salvo no júri. Antes disso, só prisão cautelar fundamentada.",
       erroComum: "Aplicar a posição de 2016 (execução após 2ª instância), superada pelo STF em 2019.",
       comoBancaPensa: "Cobra a posição atual e vigente do STF, testando se o candidato está atualizado."
     }
@@ -157,9 +157,9 @@ const QUESTOES_PCAL_LOTE35 = [
       palavraCritica: "entendimento atualmente vigente ... independentemente do trânsito em julgado",
     },
     comentario: {
-      resolucao: "ERRADO. O entendimento que admitia a execução da pena após condenação em segunda instância foi REVERTIDO pelo STF em 2019 (ADCs 43, 44 e 54) — atualmente, a execução da pena depende do trânsito em julgado da sentença condenatória, admitindo-se, antes disso, apenas prisão cautelar fundamentada.",
-      fundamento: "STF, ADCs 43, 44 e 54 (2019).",
-      macete: "Execução após 2ª instância: superada desde 2019. Hoje é preciso trânsito em julgado.",
+      resolucao: "ERRADO. O entendimento que admitia a execução da pena após condenação em segunda instância foi REVERTIDO pelo STF em 2019 (ADCs 43, 44 e 54) — atualmente, a execução da pena depende do trânsito em julgado da sentença condenatória, admitindo-se, antes disso, apenas prisão cautelar fundamentada. Exceção: no júri, o CPP prevê execução provisória para pena de 15 anos ou mais (art. 492, I, 'e'), e o STF a admitiu para qualquer pena (Tema 1.068).",
+      fundamento: "STF, ADCs 43, 44 e 54 (2019) e Tema 1.068 (RE 1.235.340); CPP, art. 492, I, 'e'.",
+      macete: "Execução após 2ª instância: superada desde 2019. Hoje é preciso trânsito em julgado, salvo no júri.",
       erroComum: "Apresentar como 'atual' um entendimento que já foi revertido pelo próprio STF.",
       comoBancaPensa: "Testa se o candidato confunde entendimentos históricos já superados com o posicionamento atual da Corte."
     }

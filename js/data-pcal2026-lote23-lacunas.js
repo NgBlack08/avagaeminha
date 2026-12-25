@@ -118,83 +118,63 @@ const QUESTOES_PCAL_LOTE23 = [
 
   /* ================= JURISPRUDÊNCIA / SÚMULA INVENTADA ================= */
   {
-    id: "DP-077", disciplina: "Direito Penal", assunto: "Princípios penais", subassunto: "Súmula inventada (insignificância)",
+    id: "DP-077", disciplina: "Direito Penal", assunto: "Princípios penais", subassunto: "Insignificância no furto — vetores",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
-    origem: "Inédita — estilo CEBRASPE (súmula fictícia)",
+    origem: "Inédita — estilo CEBRASPE (princípio da insignificância)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 55, probReaparecer: 0.8,
-    enunciado: "Conforme a Súmula 912 do STJ, o furto de bem de pequeno valor é sempre atípico, por aplicação obrigatória e automática do princípio da insignificância.",
-    gabarito: "E", pegadinha: "juris-inventada", palavraChave: "Súmula 912 do STJ",
+    enunciado: "Segundo o STF e o STJ, o furto de bem de pequeno valor é sempre atípico, por aplicação automática do princípio da insignificância.",
+    gabarito: "E", pegadinha: "generalizacao", palavraChave: "sempre atípico",
     cognitivo: {
-      motivo: "Treinar a desconfiança de número de súmula fictício.",
-      palavraCritica: "Súmula 912 do STJ (inexistente) + 'sempre/automática'",
+      motivo: "Cobrar os quatro vetores da insignificância.",
+      palavraCritica: "sempre / automática",
     },
     comentario: {
-      resolucao: "ERRADO. Não existe a 'Súmula 912 do STJ' com esse teor, e o conteúdo é falso: a insignificância não é automática nem decorre do simples pequeno valor — exige os quatro vetores fixados pelo STF (mínima ofensividade, ausência de periculosidade social, reduzido grau de reprovabilidade e inexpressividade da lesão). A banca reveste conteúdo falso com uma súmula inventada.",
+      resolucao: "ERRADO. A insignificância não é automática nem decorre do simples pequeno valor da coisa. Exige os quatro vetores fixados pelo STF: mínima ofensividade da conduta, ausência de periculosidade social da ação, reduzido grau de reprovabilidade e inexpressividade da lesão jurídica.",
       fundamento: "STF, HC 84.412 (vetores da insignificância).",
       jurisprudencia: "STF, HC 84.412.",
-      macete: "Desconfie do número; confirme o conteúdo pela lógica.",
-      erroComum: "Aceitar a 'súmula' pela aparência de autoridade.",
-      comoBancaPensa: "Fabrica súmula para dar credibilidade a conteúdo falso."
+      macete: "Pequeno valor não basta: confira os quatro vetores.",
+      erroComum: "Tratar todo furto de pequeno valor como atípico.",
+      comoBancaPensa: "Transforma um critério em regra automática."
     }
   },
   {
-    id: "PP-054", disciplina: "Processo Penal", assunto: "Prisão", subassunto: "Súmula inventada (depositário infiel)",
-    concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
-    origem: "Inédita — estilo CEBRASPE (súmula vinculante fictícia)",
-    tipo: "CE", dificuldade: 3, tempoIdealSeg: 55, probReaparecer: 0.78,
-    enunciado: "De acordo com a Súmula Vinculante 74 do STF, é lícita a prisão civil do depositário infiel, qualquer que seja a modalidade do depósito.",
-    gabarito: "E", pegadinha: "juris-inventada", palavraChave: "Súmula Vinculante 74",
-    cognitivo: {
-      motivo: "Treinar a checagem de número de súmula vinculante e do conteúdo.",
-      palavraCritica: "Súmula Vinculante 74 (inexistente) + 'é lícita'",
-    },
-    comentario: {
-      resolucao: "ERRADO. A súmula pertinente é a Súmula Vinculante 25 do STF (não há 'SV 74' com esse teor), e ela afirma justamente o oposto: é ILÍCITA a prisão civil do depositário infiel, qualquer que seja a modalidade do depósito. Número inventado e conteúdo invertido.",
-      fundamento: "STF, Súmula Vinculante 25; CADH, art. 7.7.",
-      jurisprudencia: "STF, SV 25.",
-      macete: "Confira o número E o sentido: SV 25 diz ILÍCITA.",
-      erroComum: "Aceitar a 'SV 74' e a licitude.",
-      comoBancaPensa: "Troca número e inverte o conteúdo de súmula real."
-    }
-  },
-  {
-    id: "DC-031", disciplina: "Direito Constitucional", assunto: "Remédios constitucionais", subassunto: "Súmula inventada (MS)",
+    id: "DC-031", disciplina: "Direito Constitucional", assunto: "Remédios constitucionais", subassunto: "Mandado de segurança contra lei em tese — Súmula 266 do STF",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (súmula fictícia)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 55, probReaparecer: 0.78,
-    enunciado: "Segundo a Súmula 780 do STF, é cabível mandado de segurança contra lei em tese.",
-    gabarito: "E", pegadinha: "juris-inventada", palavraChave: "Súmula 780 do STF",
+    enunciado: "Segundo súmula do STF, é cabível mandado de segurança contra lei em tese.",
+    gabarito: "E", pegadinha: "troca-conceito", palavraChave: "cabível mandado de segurança contra lei em tese",
     cognitivo: {
-      motivo: "Treinar verificação de número e conteúdo (súmula real oposta).",
-      palavraCritica: "Súmula 780 (inexistente) + 'cabível contra lei em tese'",
+      motivo: "Cobrar a Súmula 266 do STF.",
+      palavraCritica: "é cabível",
     },
     comentario: {
-      resolucao: "ERRADO. A súmula aplicável é a Súmula 266 do STF, que dispõe o oposto: NÃO cabe mandado de segurança contra lei em tese. A 'Súmula 780' com esse teor não existe. Número fictício e conteúdo invertido.",
+      resolucao: "ERRADO. A Súmula 266 do STF dispõe o oposto: NÃO cabe mandado de segurança contra lei em tese.",
       fundamento: "STF, Súmula 266.",
       jurisprudencia: "STF, Súmula 266.",
       macete: "Lei em tese: sem MS (Súmula 266).",
-      erroComum: "Aceitar o número inventado.",
-      comoBancaPensa: "Infla o número e inverte o enunciado real."
+      erroComum: "Admitir mandado de segurança sem ato concreto a impugnar.",
+      comoBancaPensa: "Inverte o enunciado da súmula."
     }
   },
   {
-    id: "DA-046", disciplina: "Direito Administrativo", assunto: "Atos administrativos", subassunto: "Súmula inventada (autotutela)",
+    id: "DA-046", disciplina: "Direito Administrativo", assunto: "Atos administrativos", subassunto: "Autotutela — Súmula 473 do STF",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (súmula fictícia)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 55, probReaparecer: 0.78,
-    enunciado: "Nos termos da Súmula 1.200 do STF, a Administração Pública não pode anular seus próprios atos ilegais, dependendo sempre de prévia decisão do Poder Judiciário.",
-    gabarito: "E", pegadinha: "juris-inventada", palavraChave: "Súmula 1.200 do STF",
+    enunciado: "Segundo súmula do STF, a Administração Pública não pode anular seus próprios atos ilegais, dependendo sempre de prévia decisão do Poder Judiciário.",
+    gabarito: "E", pegadinha: "troca-conceito", palavraChave: "não pode anular seus próprios atos ilegais",
     cognitivo: {
-      motivo: "Treinar verificação de número (fora de faixa) e conteúdo.",
-      palavraCritica: "Súmula 1.200 (inexistente) + 'não pode anular'",
+      motivo: "Cobrar a autotutela (Súmula 473 do STF).",
+      palavraCritica: "não pode anular",
     },
     comentario: {
-      resolucao: "ERRADO. Pela Súmula 473 do STF (princípio da autotutela), a Administração PODE anular seus próprios atos quando ilegais, sem depender do Poder Judiciário, além de revogar os inconvenientes. Não existe 'Súmula 1.200 do STF', e o conteúdo é o oposto do correto.",
+      resolucao: "ERRADO. A Súmula 473 do STF diz o oposto: pela autotutela, a Administração PODE anular os próprios atos quando ilegais, sem depender do Poder Judiciário, e revogar os inconvenientes ou inoportunos, respeitados os direitos adquiridos.",
       fundamento: "STF, Súmula 473; Lei 9.784/1999.",
       jurisprudencia: "STF, Súmula 473.",
       macete: "Autotutela: a Administração se autocorrige (Súmula 473).",
       erroComum: "Aceitar a dependência do Judiciário.",
-      comoBancaPensa: "Número fora de faixa + inversão da autotutela."
+      comoBancaPensa: "Inverte o conteúdo da súmula da autotutela."
     }
   },
   {
@@ -218,43 +198,43 @@ const QUESTOES_PCAL_LOTE23 = [
     }
   },
   {
-    id: "DP-078", disciplina: "Direito Penal", assunto: "Aplicação da pena", subassunto: "Súmula real (controle de verificação)",
+    id: "DP-078", disciplina: "Direito Penal", assunto: "Aplicação da pena", subassunto: "Súmula 231 do STJ — atenuante e pena mínima",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (Súmula 231 do STJ)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 55, probReaparecer: 0.78,
     enunciado: "De acordo com a Súmula 231 do STJ, a incidência de circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal cominado ao crime.",
-    gabarito: "C", pegadinha: "juris-inventada", palavraChave: "Súmula 231 do STJ",
+    gabarito: "C", pegadinha: "juris-mais-lei", palavraChave: "Súmula 231 do STJ",
     cognitivo: {
-      motivo: "Item de CONTROLE: súmula real e corretamente citada, no mesmo padrão das súmulas inventadas.",
-      palavraCritica: "Súmula 231 do STJ (real e corretamente citada)",
+      motivo: "Fixar a Súmula 231 do STJ.",
+      palavraCritica: "abaixo do mínimo legal",
     },
     comentario: {
-      resolucao: "CERTO. A Súmula 231 do STJ estabelece que a incidência de circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal. A citação é real e o conteúdo, fielmente reproduzido — reconhecer isso é tão importante quanto flagrar uma súmula inventada.",
+      resolucao: "CERTO. A Súmula 231 do STJ estabelece que a incidência de circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal. A citação é real e o conteúdo, fielmente reproduzido.",
       fundamento: "STJ, Súmula 231; CP, art. 65.",
       jurisprudencia: "STJ, Súmula 231.",
-      macete: "Súmula 231 STJ: atenuante não fura o piso. Aqui, citação correta.",
-      erroComum: "Rejeitar por desconfiança automática do número citado.",
-      comoBancaPensa: "Mistura súmulas reais entre as inventadas para testar se o candidato verifica, em vez de só desconfiar."
+      macete: "Súmula 231 do STJ: atenuante não fura o piso.",
+      erroComum: "Achar que a atenuante pode levar a pena abaixo do mínimo.",
+      comoBancaPensa: "Cobra a súmula quase literal."
     }
   },
   {
-    id: "PP-055", disciplina: "Processo Penal", assunto: "Prisão em flagrante", subassunto: "Súmula real (controle de verificação)",
+    id: "PP-055", disciplina: "Processo Penal", assunto: "Prisão em flagrante", subassunto: "Flagrante preparado — Súmula 145 do STF",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (Súmula 145 do STF)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 55, probReaparecer: 0.78,
     enunciado: "Conforme a Súmula 145 do STF, não há crime quando a preparação do flagrante pela autoridade policial torna impossível a sua consumação.",
-    gabarito: "C", pegadinha: "juris-inventada", palavraChave: "Súmula 145 do STF",
+    gabarito: "C", pegadinha: "juris-mais-lei", palavraChave: "Súmula 145 do STF",
     cognitivo: {
-      motivo: "Item de CONTROLE: súmula real e corretamente citada, no mesmo padrão das súmulas inventadas.",
-      palavraCritica: "Súmula 145 do STF (real e corretamente citada)",
+      motivo: "Fixar a Súmula 145 do STF.",
+      palavraCritica: "torna impossível a sua consumação",
     },
     comentario: {
-      resolucao: "CERTO. A Súmula 145 do STF de fato estabelece que não há crime quando a preparação do flagrante pela autoridade torna impossível a sua consumação (flagrante preparado). A citação é real e fielmente reproduzida.",
+      resolucao: "CERTO. A Súmula 145 do STF de fato estabelece que não há crime quando a preparação do flagrante pela autoridade torna impossível a sua consumação (flagrante preparado).",
       fundamento: "STF, Súmula 145; CP, art. 17.",
       jurisprudencia: "STF, Súmula 145.",
-      macete: "Flagrante preparado = crime impossível (Súmula 145 STF, real).",
-      erroComum: "Rejeitar a citação por desconfiança reflexa.",
-      comoBancaPensa: "Intercala súmulas reais com inventadas para cobrar verificação genuína, não desconfiança automática."
+      macete: "Flagrante preparado = crime impossível (Súmula 145 do STF).",
+      erroComum: "Confundir com o flagrante esperado, que é válido.",
+      comoBancaPensa: "Cobra a súmula quase literal."
     }
   },
 

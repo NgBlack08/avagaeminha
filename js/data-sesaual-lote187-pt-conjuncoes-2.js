@@ -630,7 +630,7 @@ const QUESTOES_SESAUAL_LOTE187 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2023,
     origem: "CEBRASPE / CGDF / 2023 — questão do material Estratégia (Língua Portuguesa, Aula 03)",
     tipo: "ME", dificuldade: 2, tempoIdealSeg: 150, probReaparecer: 0.65,
-    enunciado: "A história mostrou que a resistência fiscal, por mais que pareça natural e inevitável a toda realidade tributária, teve proporções menores em regimes considerados mais democráticos, uma vez que os abusos e o arbítrio das autoridades foram, em muitas sociedades, as principais causas para a recusa ao pagamento dos tributos. Verifica-se, assim, uma razão inversamente proporcional entre o quantum democrático de um regime político e a resistência social aos tributos por ele instituídos. Assim, a democracia participativa, em superação aos modelos clássicos e insuficientes da representação ou do exercício semidireto do poder, aponta para uma “relegitimação” do Estado fiscal, na qual a sociedade passa a tomar parte de espaços de decisões políticas. No primeiro período do trecho do trecho CB1A1, a expressão “por mais que” introduz oração que expressa circunstância de",
+    enunciado: "A história mostrou que a resistência fiscal, por mais que pareça natural e inevitável a toda realidade tributária, teve proporções menores em regimes considerados mais democráticos, uma vez que os abusos e o arbítrio das autoridades foram, em muitas sociedades, as principais causas para a recusa ao pagamento dos tributos. Verifica-se, assim, uma razão inversamente proporcional entre o quantum democrático de um regime político e a resistência social aos tributos por ele instituídos. Assim, a democracia participativa, em superação aos modelos clássicos e insuficientes da representação ou do exercício semidireto do poder, aponta para uma “relegitimação” do Estado fiscal, na qual a sociedade passa a tomar parte de espaços de decisões políticas. No primeiro período do trecho CB1A1, a expressão “por mais que” introduz oração que expressa circunstância de",
     alternativas: [
       "causa.",
       "concessão.",
@@ -1030,7 +1030,7 @@ const QUESTOES_SESAUAL_LOTE187 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2021,
     origem: "CEBRASPE / COREN - CE / 2021 — questão do material Estratégia (Língua Portuguesa, Aula 03)",
     tipo: "ME", dificuldade: 3, tempoIdealSeg: 170, probReaparecer: 0.65,
-    enunciado: "Você pode adorar morango e lhe ser alérgico. Se comer, já sabe, é um desastre. Outro pode ter horror a cebola e não lhe ser alérgico. Não come porque detesta. Assim como não se discutem, gostos também não se explicam. São tabus. No período “Assim como não se discutem, gostos também não se explicam”, do trecho do trecho CG2A1-II, a locução “Assim como” introduz uma oração",
+    enunciado: "Você pode adorar morango e lhe ser alérgico. Se comer, já sabe, é um desastre. Outro pode ter horror a cebola e não lhe ser alérgico. Não come porque detesta. Assim como não se discutem, gostos também não se explicam. São tabus. No período “Assim como não se discutem, gostos também não se explicam”, do trecho CG2A1-II, a locução “Assim como” introduz uma oração",
     alternativas: [
       "comparativa.",
       "aditiva.",
@@ -1043,7 +1043,7 @@ const QUESTOES_SESAUAL_LOTE187 = [
       palavraCritica: "adição",
     },
     comentario: {
-      resolucao: "B. Reforçada por 'também', a locução soma duas negações: gostos não se discutem e também não se explicam. O valor é aditivo, não comparativo.",
+      resolucao: "B. Reforçada por 'também', a locução soma duas negações: gostos não se discutem e também não se explicam. O valor é aditivo, não comparativo. 'Assim como' costuma ser comparativo (a banca aceitou isso na PRF 2019). Aqui o 'também' decide pela adição.",
       fundamento: "Edital SESAU-AL, Língua Portuguesa — conjunções; relações de coordenação e subordinação entre orações. Base: Estratégia, Língua Portuguesa, Aula 03.",
       macete: "Conjunção: troque por outra da mesma classe e veja se o sentido se mantém.",
       erroComum: "Classificar pelo som, não pela relação lógica.",
@@ -1101,32 +1101,6 @@ const QUESTOES_SESAUAL_LOTE187 = [
     },
     comentario: {
       resolucao: "CERTO. O 'ou' original é inclusivo (todos nunca tinham ido); 'nem meus irmãos nem eu tínhamos ido' preserva a soma negativa, com o verbo no plural.",
-      fundamento: "Edital SESAU-AL, Língua Portuguesa — conjunções; relações de coordenação e subordinação entre orações. Base: Estratégia, Língua Portuguesa, Aula 03.",
-      macete: "Conjunção: troque por outra da mesma classe e veja se o sentido se mantém.",
-      erroComum: "Classificar pelo som, não pela relação lógica.",
-      comoBancaPensa: "Conjunções.",
-    },
-  },
-  {
-    id: "PT-1385", disciplina: "Língua Portuguesa", assunto: "Conjunções", subassunto: "'pela melhora' causal",
-    concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2018,
-    origem: "CEBRASPE / CAGE-RS / 2018 — questão do material Estratégia (Língua Portuguesa, Aula 03)",
-    tipo: "ME", dificuldade: 2, tempoIdealSeg: 150, probReaparecer: 0.65,
-    enunciado: "Com a redução da carga tributária sobre o consumo, todos ganham: a população de baixa e média renda, pela melhora no seu poder aquisitivo; a de maior renda, pelo desenvolvimento econômico e social, que gera ganhos econômicos e financeiros, novas oportunidades e expansão da oferta de empregos. No trecho, no trecho “a população de baixa e média renda, pela melhora no seu poder aquisitivo”, a preposição por, em “pela”, introduz uma ideia de",
-    alternativas: [
-      "causa.",
-      "finalidade.",
-      "consequência.",
-      "condição.",
-      "conclusão.",
-    ],
-    gabarito: "A", pegadinha: "troca-conceito", palavraChave: "causa",
-    cognitivo: {
-      motivo: "Treinar 'pela melhora' causal — ponto de conjunções que a banca transforma em item.",
-      palavraCritica: "causa",
-    },
-    comentario: {
-      resolucao: "A. A preposição 'por' (em 'pela') introduz a causa: a população de baixa e média renda ganha porque seu poder aquisitivo melhora.",
       fundamento: "Edital SESAU-AL, Língua Portuguesa — conjunções; relações de coordenação e subordinação entre orações. Base: Estratégia, Língua Portuguesa, Aula 03.",
       macete: "Conjunção: troque por outra da mesma classe e veja se o sentido se mantém.",
       erroComum: "Classificar pelo som, não pela relação lógica.",

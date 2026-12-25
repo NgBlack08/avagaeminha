@@ -58,7 +58,7 @@ const QUESTOES_PCAL_LOTE94 = [
 
   {
     ...BASE94, disciplina: "Direito Constitucional",
-    id: "DC-132", assunto: "Direitos fundamentais", subassunto: "EF-DC01, alternativa E — eficácia horizontal",
+    id: "DC-132", assunto: "Direitos fundamentais", subassunto: "Eficácia horizontal",
     dificuldade: 2, tempoIdealSeg: 60,
     enunciado: "Alguns direitos fundamentais aplicam-se não só nas relações dos indivíduos com o Estado, mas também entre pessoas privadas, no que se conhece como eficácia horizontal desses direitos.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "eficácia horizontal",
@@ -76,7 +76,7 @@ const QUESTOES_PCAL_LOTE94 = [
   },
   {
     ...BASE94, disciplina: "Direito Constitucional",
-    id: "DC-133", assunto: "Direitos fundamentais", subassunto: "EF-DC01, alternativa A — rol do art. 5º",
+    id: "DC-133", assunto: "Direitos fundamentais", subassunto: "Rol do art. 5º",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "Os direitos e as garantias fundamentais estão taxativamente enumerados no art. 5.º da Constituição Federal de 1988.",
     gabarito: "E", pegadinha: "termo-absoluto", palavraChave: "taxativamente",
@@ -94,7 +94,7 @@ const QUESTOES_PCAL_LOTE94 = [
   },
   {
     ...BASE94, disciplina: "Direitos Humanos",
-    id: "DH-236", assunto: "Teoria dos direitos fundamentais", subassunto: "EF-DC01, alternativa C — imprescritibilidade × universalidade",
+    id: "DH-236", assunto: "Teoria dos direitos fundamentais", subassunto: "Imprescritibilidade × universalidade",
     dificuldade: 3, tempoIdealSeg: 70,
     enunciado: "A característica da imprescritibilidade estabelece que os direitos fundamentais assistem a todas as pessoas.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "imprescritibilidade",
@@ -115,7 +115,7 @@ const QUESTOES_PCAL_LOTE94 = [
 
   {
     ...BASE94, disciplina: "Direito Constitucional",
-    id: "DC-134", assunto: "Direitos fundamentais", subassunto: "EF-DC02 — aplicação das normas definidoras",
+    id: "DC-134", assunto: "Direitos fundamentais", subassunto: "Aplicação das normas definidoras",
     dificuldade: 1, tempoIdealSeg: 40,
     enunciado: "De acordo com o texto constitucional, as normas definidoras dos direitos e garantias fundamentais têm aplicação mediata.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "mediata",
@@ -136,7 +136,7 @@ const QUESTOES_PCAL_LOTE94 = [
 
   {
     ...BASE94, disciplina: "Direitos Humanos",
-    id: "DH-237", assunto: "Teoria dos direitos fundamentais", subassunto: "EF-DC03 — direitos humanos × direitos fundamentais",
+    id: "DH-237", assunto: "Teoria dos direitos fundamentais", subassunto: "Direitos humanos × direitos fundamentais",
     dificuldade: 3, tempoIdealSeg: 80,
     enunciado: "Enquanto os direitos fundamentais se encontram consagrados nos tratados e convenções internacionais (plano internacional), os direitos humanos estão consagrados e positivados na Constituição de cada país (plano interno), podendo seu conteúdo e conformação variar de acordo com cada Estado.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "plano internacional / plano interno",
@@ -157,7 +157,7 @@ const QUESTOES_PCAL_LOTE94 = [
 
   {
     ...BASE94, disciplina: "Direitos Humanos",
-    id: "DH-238", assunto: "Teoria dos direitos fundamentais", subassunto: "EF-DC04, alternativa C — rol de características",
+    id: "DH-238", assunto: "Teoria dos direitos fundamentais", subassunto: "Rol de características",
     dificuldade: 2, tempoIdealSeg: 60,
     enunciado: "São principais características dos direitos fundamentais: universalidade, irrenunciabilidade, inalienabilidade, relatividade e imprescritibilidade.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "relatividade e imprescritibilidade",
@@ -178,7 +178,7 @@ const QUESTOES_PCAL_LOTE94 = [
 
   {
     ...BASE94, disciplina: "Direitos Humanos",
-    id: "DH-239", assunto: "Teoria dos direitos fundamentais", subassunto: "EF-DC05, alternativa B — terceira geração",
+    id: "DH-239", assunto: "Teoria dos direitos fundamentais", subassunto: "Terceira geração",
     dificuldade: 2, tempoIdealSeg: 60,
     enunciado: "Os direitos de terceira geração estão ligados aos direitos sociais, econômicos e culturais.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "terceira geração",
@@ -196,7 +196,7 @@ const QUESTOES_PCAL_LOTE94 = [
   },
   {
     ...BASE94, disciplina: "Direitos Humanos",
-    id: "DH-240", assunto: "Teoria dos direitos fundamentais", subassunto: "EF-DC05, alternativa C — primeira geração",
+    id: "DH-240", assunto: "Teoria dos direitos fundamentais", subassunto: "Primeira geração",
     dificuldade: 2, tempoIdealSeg: 60,
     enunciado: "Os direitos de primeira geração impõem ao Estado um dever de não interferência, prestigiando, portanto, as liberdades individuais, intimamente relacionados aos direitos civis e políticos.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "dever de não interferência",
@@ -214,7 +214,7 @@ const QUESTOES_PCAL_LOTE94 = [
   },
   {
     ...BASE94, disciplina: "Direitos Humanos",
-    id: "DH-241", assunto: "Teoria dos direitos fundamentais", subassunto: "EF-DC05, alternativa D — terceira geração",
+    id: "DH-241", assunto: "Teoria dos direitos fundamentais", subassunto: "Terceira geração",
     dificuldade: 2, tempoIdealSeg: 60,
     enunciado: "Os direitos de terceira geração consagram os princípios da solidariedade e da fraternidade, ou seja, estão relacionados aos direitos transindividuais.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "transindividuais",
@@ -232,7 +232,7 @@ const QUESTOES_PCAL_LOTE94 = [
   },
   {
     ...BASE94, disciplina: "Direitos Humanos",
-    id: "DH-242", assunto: "Teoria dos direitos fundamentais", subassunto: "EF-DC05, alternativa E — segunda geração",
+    id: "DH-242", assunto: "Teoria dos direitos fundamentais", subassunto: "Segunda geração",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "Os direitos de segunda geração correspondem a direitos positivos que buscam a igualdade entre os indivíduos.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "direitos positivos",
@@ -253,7 +253,7 @@ const QUESTOES_PCAL_LOTE94 = [
 
   {
     ...BASE94, disciplina: "Direitos Humanos",
-    id: "DH-243", assunto: "Teoria dos direitos fundamentais", subassunto: "EF-DC06 — teorias sobre conteúdo e sobre limites",
+    id: "DH-243", assunto: "Teoria dos direitos fundamentais", subassunto: "Teorias sobre conteúdo e sobre limites",
     dificuldade: 3, tempoIdealSeg: 85,
     enunciado: "A amplitude de proteção dos direitos fundamentais depende da análise de seu conteúdo. Dessa análise surge a classificação em teoria interna e teoria externa.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "teoria interna e teoria externa",
@@ -274,7 +274,7 @@ const QUESTOES_PCAL_LOTE94 = [
 
   {
     ...BASE94, disciplina: "Direito Constitucional",
-    id: "DC-135", assunto: "Direitos fundamentais", subassunto: "EF-DC07 — quórum de aprovação dos tratados",
+    id: "DC-135", assunto: "Direitos fundamentais", subassunto: "Quórum de aprovação dos tratados",
     dificuldade: 2, tempoIdealSeg: 60,
     enunciado: "Conforme o texto constitucional, os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em três turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às leis complementares.",
     gabarito: "E", pegadinha: "troca-numerica", palavraChave: "três turnos ... leis complementares",
@@ -295,7 +295,7 @@ const QUESTOES_PCAL_LOTE94 = [
 
   {
     ...BASE94, disciplina: "Direitos Humanos",
-    id: "DH-244", assunto: "Teoria dos direitos fundamentais", subassunto: "EF-DC08 — relatividade e hierarquia",
+    id: "DH-244", assunto: "Teoria dos direitos fundamentais", subassunto: "Relatividade e hierarquia",
     dificuldade: 3, tempoIdealSeg: 70,
     enunciado: "Decorre da característica da relatividade dos direitos fundamentais a inexistência de hierarquia entre eles.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "inexistência de hierarquia",
@@ -316,7 +316,7 @@ const QUESTOES_PCAL_LOTE94 = [
 
   {
     ...BASE94, disciplina: "Direitos Humanos",
-    id: "DH-245", assunto: "Teoria dos direitos fundamentais", subassunto: "EF-DC09, alternativa B — exemplos de primeira geração",
+    id: "DH-245", assunto: "Teoria dos direitos fundamentais", subassunto: "Exemplos de primeira geração",
     dificuldade: 2, tempoIdealSeg: 55,
     enunciado: "São exemplos de direitos de primeira geração ou dimensão o direito à liberdade e o direito à propriedade.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "liberdade e propriedade",
@@ -337,7 +337,7 @@ const QUESTOES_PCAL_LOTE94 = [
 
   {
     ...BASE94, disciplina: "Direito Constitucional",
-    id: "DC-136", assunto: "Direitos fundamentais", subassunto: "EF-DC10, afirmativa II — cláusula de abertura",
+    id: "DC-136", assunto: "Direitos fundamentais", subassunto: "Cláusula de abertura",
     dificuldade: 3, tempoIdealSeg: 70,
     enunciado: "Os direitos e garantias expressos na Constituição excluem outros decorrentes dos tratados internacionais em que a República Federativa do Brasil seja parte.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "excluem",
@@ -355,7 +355,7 @@ const QUESTOES_PCAL_LOTE94 = [
   },
   {
     ...BASE94, disciplina: "Direito Constitucional",
-    id: "DC-137", assunto: "Direitos fundamentais", subassunto: "EF-DC10, afirmativa III — Casa e quórum",
+    id: "DC-137", assunto: "Direitos fundamentais", subassunto: "Casa e quórum",
     dificuldade: 3, tempoIdealSeg: 75,
     enunciado: "Os tratados internacionais sobre direitos humanos que forem aprovados na Câmara dos Deputados, pela maioria absoluta dos votos, serão equivalentes às emendas constitucionais.",
     gabarito: "E", pegadinha: "troca-numerica", palavraChave: "Câmara dos Deputados, maioria absoluta",

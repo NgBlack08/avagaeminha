@@ -172,7 +172,7 @@ const QUESTOES_PCAL_LOTE67 = [
     origem: "Inédita — estilo CEBRASPE (padrão de troca numérica — contraexemplo)",
     tipo: "CE", dificuldade: 3, tempoIdealSeg: 90, probReaparecer: 0.79,
     enunciado: "Em \"Necessita-se de peritos criminais na região\", o pronome \"se\" funciona como índice de indeterminação do sujeito, razão pela qual o verbo permanece na terceira pessoa do singular, ainda que \"peritos criminais\" esteja no plural.",
-    gabarito: "C", pegadinha: "troca-numerica", palavraChave: "índice de indeterminação do sujeito ... terceira pessoa do singular",
+    gabarito: "C", pegadinha: "troca-conceito", palavraChave: "índice de indeterminação do sujeito ... terceira pessoa do singular",
     cognitivo: {
       motivo: "Cobrar o SE com verbo transitivo indireto, que não admite flexão no plural.",
       palavraCritica: "ainda que ... esteja no plural",

@@ -32,7 +32,7 @@ const QUESTOES_PCAL_LOTE46 = [
     },
     comentario: {
       resolucao: "CERTO. Nos termos do art. 12, I, 'c', da CF, o nascido no estrangeiro, de pai brasileiro ou mãe brasileira, sem registro em repartição brasileira competente, só adquire a condição de brasileiro nato se vier a residir no Brasil e optar formalmente, em juízo, em qualquer tempo após atingida a maioridade, pela nacionalidade brasileira — a opção confirmativa gera nacionalidade originária, e nada nesse processo é automático.",
-      fundamento: "CF/88, art. 12, I, 'c'; STF, RE 1.163.774/MG, Rel. Min. Cármen Lúcia (Tema 1253).",
+      fundamento: "CF, arts. 12, I, 'c', e 109, X; Lei 13.445/2017, art. 63.",
       macete: "Sem registro consular: residir + maioridade + OPÇÃO EM JUÍZO — os três, nunca só os dois primeiros.",
       erroComum: "Achar que residir no Brasil e completar 18 anos, por si só, geram a nacionalidade nata automaticamente.",
       comoBancaPensa: "Item 'limpo' que exige conhecer as duas vias autônomas da alínea 'c' e a exigência do ato de opção."
@@ -51,7 +51,7 @@ const QUESTOES_PCAL_LOTE46 = [
     },
     comentario: {
       resolucao: "ERRADO. A mera residência no Brasil e o atingimento da maioridade civil não são suficientes para a aquisição da condição de brasileiro nato. O art. 12, I, 'c', da CF exige um ato expresso de vontade: a opção formal pela nacionalidade brasileira, manifestada em juízo, em qualquer tempo, depois de atingida a maioridade — nada é automático.",
-      fundamento: "CF/88, art. 12, I, 'c'; STF, RE 1.163.774/MG, Rel. Min. Cármen Lúcia (Tema 1253).",
+      fundamento: "CF, arts. 12, I, 'c', e 109, X; Lei 13.445/2017, art. 63.",
       macete: "Sem o ato de opção em juízo, não há nacionalidade nata pela via da residência — nunca é automático.",
       erroComum: "Tratar a residência e a maioridade como requisitos suficientes, dispensando o ato formal de opção.",
       comoBancaPensa: "Nega a exigência central do dispositivo (a opção em juízo) para testar se o candidato confunde essa hipótese com uma aquisição automática."

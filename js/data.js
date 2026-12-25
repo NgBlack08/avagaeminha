@@ -441,17 +441,17 @@ const QUESTOES = [
     id: "PP-006", disciplina: "Processo Penal", assunto: "Provas", subassunto: "Cadeia de custódia",
     concurso: "PCAL", cargo: ["Escrivão"], ano: 2026, origem: "Inédita — estilo CEBRASPE (padrão PCAL)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 40, probReaparecer: 0.85,
-    enunciado: "A cadeia de custódia tem início com o reconhecimento do vestígio, assim entendido o ato de distinguir um elemento como de potencial interesse para a produção da prova pericial.",
+    enunciado: "O reconhecimento, primeira etapa do rastreamento do vestígio na cadeia de custódia, é o ato de distinguir um elemento como de potencial interesse para a produção da prova pericial.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "reconhecimento",
     cognitivo: {
       motivo: "Cobrar o art. 158-A e as 10 etapas incluídas pelo Pacote Anticrime — tema quente para peritos e papiloscopistas.",
-      palavraCritica: "início com o reconhecimento",
+      palavraCritica: "primeira etapa do rastreamento",
     },
     comentario: {
-      resolucao: "CERTO. CPP, art. 158-A, § 1º: 'O início da cadeia de custódia dá-se com a preservação do local de crime ou com procedimentos policiais ou periciais nos quais seja detectada a existência de vestígio.' E o art. 158-B, I, define o reconhecimento como 'ato de distinguir um elemento como de potencial interesse para a produção da prova pericial'.",
+      resolucao: "CERTO. É o art. 158-B, I, do CPP: reconhecimento é o 'ato de distinguir um elemento como de potencial interesse para a produção da prova pericial'. Não confunda com o INÍCIO da cadeia de custódia, que se dá com a preservação do local de crime ou com procedimentos policiais ou periciais nos quais seja detectada a existência de vestígio (art. 158-A, § 1º).",
       fundamento: "CPP, arts. 158-A e 158-B (Lei 13.964/2019).",
       macete: "1ª etapa = RECONHECER (enxergar que aquilo é vestígio). Só depois isola, fixa e coleta.",
-      erroComum: "Inverter a ordem das etapas iniciais.",
+      erroComum: "Confundir a primeira etapa (reconhecimento) com o início da cadeia de custódia (art. 158-A, § 1º).",
       comoBancaPensa: "Tema novo em lei = cobrança literal por vários anos seguidos."
     }
   },
@@ -1583,20 +1583,20 @@ const ESTRATEGIAS = [
     porqueTrecho: "A definição descreve phishing com precisão técnica — engenharia social, mensagem fraudulenta, captura de credenciais. Nada nela está errado, exceto o rótulo colado na primeira palavra. Ransomware sequestra dados por criptografia e exige resgate.",
   },
   {
-    id: "sumula-existe", categoria: "conteudo", escopo: "juridica", nome: "A súmula existe mesmo?",
-    desc: "Número de súmula que você não reconhece é sinal de alerta. A banca inventa enunciados com aparência de autoridade.",
+    id: "sumula-existe", categoria: "conteudo", escopo: "juridica", nome: "A súmula diz isso mesmo?",
+    desc: "Citar súmula dá aparência de autoridade ao item. Confira se o conteúdo é o da súmula, e não a versão invertida dela.",
     aplicar: "Itens abertos por 'Conforme a Súmula nº X', 'Segundo entendimento sumulado', 'Nos termos da SV nº X'.",
-    padrao: "A citação numerada transfere autoridade e desliga a checagem: o candidato passa a julgar se o conteúdo é razoável, não se a fonte existe. A banca explora isso de duas formas — número fictício com conteúdo plausível, ou número real com enunciado adulterado.",
+    padrao: "A citação numerada transfere autoridade e desliga a checagem: o candidato passa a julgar se o conteúdo é razoável, não se é aquilo que a súmula diz. O que muda nos itens é o conteúdo: a súmula é real e o enunciado aparece invertido ou ampliado.",
     passos: [
-      "Ao ver citação numerada, pergunte primeiro: eu conheço essa súmula?",
+      "Ao ver a citação, lembre o que a súmula diz antes de ler o resto do item.",
       "Julgue o CONTEÚDO por conta própria, ignorando a autoridade citada.",
       "Se o conteúdo contraria o que você sabe da matéria, não recue por causa do número.",
     ],
     ganho: "Impede que a aparência de fonte oficial sobreponha o conhecimento que você já tem do tema.",
     armadilha: "Não desconfie de toda citação: súmulas verdadeiras são cobradas o tempo todo, e desconhecê-las não as torna falsas. O teste é o conteúdo, não a sua memória do número.",
     contraDNA: ["juris-inventada"],
-    exemplo: "DP-077", trecho: "Conforme a Súmula 912 do STJ",
-    porqueTrecho: "A súmula não existe — e o conteúdo entrega a fraude sozinho: a insignificância nunca é de aplicação 'obrigatória e automática', pois depende dos vetores fixados pelo STF (mínima ofensividade, ausência de periculosidade social, reduzido grau de reprovabilidade e inexpressividade da lesão).",
+    exemplo: "DC-031", trecho: "Segundo súmula do STF",
+    porqueTrecho: "A súmula existe (266), mas diz o oposto: NÃO cabe mandado de segurança contra lei em tese. A citação dá autoridade ao item; quem confere o conteúdo percebe a inversão.",
   },
   {
     id: "juris-mais-lei", categoria: "conteudo", escopo: "juridica", nome: "Jurisprudência + lei: confira as duas pontas",
@@ -2271,7 +2271,7 @@ const EDITAIS = {
       fonte: "Mediana dos candidatos a Agente de ampla concorrência com discursiva corrigida, PC-PE 2023 (Edital nº 5, de 1º/4/2024)." },
     /* Lacunas que o banco não cobre e o plano precisa dizer. */
     lacunas: [
-      "Redação oficial (Manual de Redação da Presidência): 3 a 4 das 12 questões de Português em 2023, e o app não tem questões dela.",
+      "Redação oficial (Manual de Redação da Presidência, 3ª ed.): em 2023, 4 das 12 questões de Português no Agente e 1 das 12 no Escrivão. O app tem só cerca de 20, quase todas inéditas: leia no Manual fechos, signatário, partes do padrão ofício, formatação e e-mail.",
       "Legislação Estadual de PE: leia a lei seca das 5 normas do item 22.2.3.1 — Constituição de PE (arts. 101 a 105-B), Lei 6.425/1972, Lei 6.123/1968, LC 137/2008 e LC 317/2015. Em 2023 caiu uma questão por norma, nenhuma da LC 317.",
       "Direito Penal de 2026 inclui o Estatuto da Juventude (Lei 12.852/2013), acrescentado pelo Edital 2.",
     ],

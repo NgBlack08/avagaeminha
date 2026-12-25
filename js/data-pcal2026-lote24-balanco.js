@@ -67,7 +67,7 @@ const QUESTOES_PCAL_LOTE24 = [
     },
     comentario: {
       resolucao: "CERTO. O art. 312 do CPP exige a demonstração de risco concreto à ordem pública, à ordem econômica, à instrução criminal ou à aplicação da lei penal (periculum libertatis). É pacífico na jurisprudência que a gravidade abstrata do crime, por si só, não fundamenta a prisão preventiva.",
-      fundamento: "CPP, art. 312; STJ e STF (vedação à fundamentação genérica).",
+      fundamento: "CPP, art. 312, caput e § 4º (Lei 15.272/2025); STJ e STF (vedação à fundamentação genérica).",
       jurisprudencia: "STJ/STF — vedação à motivação abstrata da preventiva.",
       macete: "Preventiva: risco concreto e fundamentado, nunca gravidade em abstrato.",
       erroComum: "Rejeitar a exigência real por parecer 'condição demais'.",
@@ -195,7 +195,7 @@ const QUESTOES_PCAL_LOTE24 = [
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (CF, art. 37, caput)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 50, probReaparecer: 0.85,
-    enunciado: "A administração pública direta e indireta de qualquer dos Poderes obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e razoabilidade.",
+    enunciado: "São princípios expressos no caput do art. 37 da Constituição Federal: legalidade, impessoalidade, moralidade, publicidade e razoabilidade.",
     gabarito: "E", pegadinha: "literalidade", palavraChave: "razoabilidade",
     cognitivo: {
       motivo: "Reproduz o famoso 'LIMPE' do art. 37, trocando o quinto princípio.",
@@ -366,7 +366,7 @@ const QUESTOES_PCAL_LOTE24 = [
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (CF, art. 5º, LIV)",
     tipo: "CE", dificuldade: 2, tempoIdealSeg: 45, probReaparecer: 0.8,
-    enunciado: "Ninguém será privado da liberdade ou de seus direitos políticos sem o devido processo legal.",
+    enunciado: "Nos termos literais do art. 5º, LIV, da Constituição Federal, ninguém será privado da liberdade ou de seus direitos políticos sem o devido processo legal.",
     gabarito: "E", pegadinha: "literalidade", palavraChave: "direitos políticos",
     cognitivo: {
       motivo: "Reproduz o art. 5º, LIV, trocando 'bens' por 'direitos políticos'.",

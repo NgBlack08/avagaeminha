@@ -27,7 +27,7 @@ const QUESTOES_PCAL_LOTE6 = [
       fundamento: "Lei nº 9.099/1995, art. 61, com a redação da Lei nº 11.313/2006.",
       macete: "Hoje só o quantum importa: 2 anos de máxima. Procedimento especial não exclui mais nada.",
       erroComum: "Responder pela redação original, que ainda aparece em material antigo e em resumos.",
-      comoBancaPensa: "Cita fielmente um trecho revogado — padrão de atualização legislativa, o mesmo do art. 4º da Lei 6.276/2001."
+      comoBancaPensa: "Cita fielmente um trecho revogado: é o padrão da atualização legislativa."
     }
   },
   {
@@ -265,8 +265,8 @@ const QUESTOES_PCAL_LOTE6 = [
       palavraCritica: "até o trânsito em julgado",
     },
     comentario: {
-      resolucao: "CERTO. CF, art. 5º, LVII: 'ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória'. É a presunção de inocência (não culpabilidade). O STF (ADCs 43, 44 e 54) reafirmou a impossibilidade de execução da pena antes do trânsito em julgado.",
-      fundamento: "CF, art. 5º, LVII; STF, ADCs 43, 44 e 54.",
+      resolucao: "CERTO. CF, art. 5º, LVII: 'ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória'. É a presunção de inocência (não culpabilidade). O STF (ADCs 43, 44 e 54) reafirmou a impossibilidade de execução da pena antes do trânsito em julgado. Exceção: a condenação pelo Tribunal do Júri admite execução imediata (STF, RE 1.235.340, Tema 1.068).",
+      fundamento: "CF, art. 5º, LVII; STF, ADCs 43, 44 e 54, e Tema 1.068.",
       macete: "Presunção de inocência = até 'não caber mais recurso'.",
       erroComum: "Antecipar a culpa para a condenação em 2ª instância.",
       comoBancaPensa: "Marco temporal do inciso LVII é o ponto manipulado."

@@ -255,7 +255,7 @@ const QUESTOES_SESAUAL_LOTE184 = [
     concurso: "SESAU", cargo: ["Escrivão", "Agente", "Especialista em Saúde — Fisioterapia"], ano: 2022,
     origem: "CEBRASPE / APEX BRASIL / 2022 — questão do material Estratégia (Língua Portuguesa, Aula 11)",
     tipo: "ME", dificuldade: 1, tempoIdealSeg: 130, probReaparecer: 0.65,
-    enunciado: "Utilize o passo a passo sugerido neste guia e seja bem-sucedido em seu comércio eletrônico! Quanto à tipologia textual, o trecho do trecho CB2A1-I é predominantemente",
+    enunciado: "Utilize o passo a passo sugerido neste guia e seja bem-sucedido em seu comércio eletrônico! Quanto à tipologia textual, o trecho CB2A1-I é predominantemente",
     alternativas: [
       "descritivo.",
       "injuntivo.",

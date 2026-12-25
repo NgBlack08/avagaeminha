@@ -1850,7 +1850,7 @@ const QUESTOES_PCPE_LOTE213 = [
     "dificuldade": 2,
     "tempoIdealSeg": 100,
     "probReaparecer": 0.65,
-    "enunciado": "Uma pesquisa a respeito do crescimento populacional de certa comunidade constatou que esse crescimento varia segundo a lei P(t) = P₀e0,1155t, em que e é a base do logaritmo natural, P₀ é a população da comunidade no início da pesquisa e P(t) é a população t anos depois do início da pesquisa. Nessa situação, tomando 0,693 como valor aproximado de ln 2, é correto afirmar que, 6 anos depois do início da pesquisa, a população inicial foi multiplicada por",
+    "enunciado": "Uma pesquisa a respeito do crescimento populacional de certa comunidade constatou que esse crescimento varia segundo a lei P(t) = P₀·e^(0,1155t), em que e é a base do logaritmo natural, P₀ é a população da comunidade no início da pesquisa e P(t) é a população t anos depois do início da pesquisa. Nessa situação, tomando 0,693 como valor aproximado de ln 2, é correto afirmar que, 6 anos depois do início da pesquisa, a população inicial foi multiplicada por",
     "alternativas": [
       "6.",
       "5.",

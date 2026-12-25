@@ -67,7 +67,7 @@ const QUESTOES_PCPE_LOTE342 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "uma ciência que estuda a autenticidade e a veracidade dos documentos",
     "cognitivo": {
-      "motivo": "A banca cria negativas absolutas nas demais opções.",
+      "motivo": "Nega funções reais da Diplomática e deixa a verdadeira em uma só alternativa.",
       "palavraCritica": "uma ciência que estuda a autenticidade e a veracidade dos documentos"
     },
     "comentario": {
@@ -75,7 +75,7 @@ const QUESTOES_PCPE_LOTE342 = [
       "fundamento": "Diplomática contemporânea\n\nDesde Luciana Duranti, a diplomática contemporânea estuda a gênese, a forma e a transmissão dos documentos e sua relação com os fatos representados e com o produtor. No ambiente digital, apoia a verificação de autenticidade, identidade e integridade. Na arquivística, a análise diplomática e tipológica alimenta a classificação e a avaliação, pois esclarece para que o documento foi produzido e que efeito jurídico pretende.",
       "macete": "Forma e gênese revelam contexto e valor.",
       "erroComum": "Achar que a diplomática parou nos documentos medievais.",
-      "comoBancaPensa": "A banca cria negativas absolutas nas demais opções."
+      "comoBancaPensa": "Nega funções reais da Diplomática e deixa a verdadeira em uma só alternativa."
     }
   },
   {

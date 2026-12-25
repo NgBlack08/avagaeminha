@@ -827,25 +827,6 @@ const QUESTOES_PCAL_LOTE63 = [
      reais, e quem responde pelo formato — e não pelo conteúdo — erra.
      ------------------------------------------------------------------- */
   {
-    id: "CT-075", disciplina: "Contabilidade e Análise Financeira", assunto: "Escrituração contábil", subassunto: "Livro Diário como único livro indispensável",
-    concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
-    origem: "Inédita — estilo CEBRASPE (contraexemplo de restrição indevida)",
-    tipo: "CE", dificuldade: 3, tempoIdealSeg: 75, probReaparecer: 0.72,
-    enunciado: "O livro Diário é o único livro contábil cuja escrituração é indispensável a todo empresário e a toda sociedade empresária, ressalvadas as exigências específicas previstas em leis especiais.",
-    gabarito: "C", pegadinha: "restricao-indevida", palavraChave: "único livro contábil cuja escrituração é indispensável",
-    cognitivo: {
-      motivo: "Testar se o candidato marca ERRADO só por ver 'único', mesmo quando a restrição é a da própria lei.",
-      palavraCritica: "único",
-    },
-    comentario: {
-      resolucao: "CERTO. O art. 1.180 do Código Civil é expresso: além dos demais livros exigidos por lei, é indispensável o Diário, que pode ser substituído por fichas no caso de escrituração mecanizada ou eletrônica. A palavra 'indispensável' aparece no texto legal referida a um único livro. O Razão é auxiliar e o Caixa deixa de ser exigido quando a entidade escritura o Diário com individuação. Note que a ressalva do enunciado — 'ressalvadas as exigências específicas previstas em leis especiais' — reproduz exatamente o 'além dos demais livros exigidos por lei' do dispositivo, e é ela que torna a restrição legítima.",
-      fundamento: "Código Civil, arts. 1.180 e 1.181; Lei 6.404/1976, art. 177.",
-      macete: "Diário: indispensável por lei. Razão: auxiliar. Plano de contas: nem livro é.",
-      erroComum: "Marcar ERRADO por reflexo diante de 'único', sem checar se a exclusividade é a da lei.",
-      comoBancaPensa: "Usa o formato restritivo que costuma sinalizar erro para punir quem responde sem ler o conteúdo."
-    }
-  },
-  {
     id: "CT-076", disciplina: "Contabilidade e Análise Financeira", assunto: "Contas contábeis", subassunto: "Alcance da depreciação",
     concurso: "PCAL", cargo: ["Agente","Escrivão"], ano: 2026,
     origem: "Inédita — estilo CEBRASPE (contraexemplo de restrição indevida)",

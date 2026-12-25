@@ -20,7 +20,7 @@ const QUESTOES_PCAL_LOTE144 = [
   {
     ...BASE144,
     id: "TI-579", disciplina: "TI e Segurança Cibernética", assunto: "Sistemas operacionais",
-    subassunto: "Derivado de TI-561, TI-565, TI-556, TI-566 — atalhos e recursos do Windows",
+    subassunto: "Atalhos e recursos do Windows",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de atalhos e recursos do Windows, considere as seguintes afirmações:\n\nI. O comando Windows + L realiza a captura de um printscreen, enquanto o comando Windows + Shift + S bloqueia a tela do computador.\nII. O conjunto de teclas Ctrl + Alt + Del permite, também, acessar o gerenciador de tarefas do Windows.\nIII. O recurso Histórico de Área de Transferência do Windows 10 permite ao usuário acessar apenas o último item copiado com o atalho Ctrl + V.\nIV. O usuário, no Windows 11, pode realizar uma captura retangular, por meio do recurso Ferramenta de Captura.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -47,7 +47,7 @@ const QUESTOES_PCAL_LOTE144 = [
   {
     ...BASE144,
     id: "TI-580", disciplina: "TI e Segurança Cibernética", assunto: "Computação em nuvem",
-    subassunto: "Derivado de TI-552, TI-548, TI-550, TI-553 — modelos de serviço e de implantação da nuvem",
+    subassunto: "Modelos de serviço e de implantação da nuvem",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de computação em nuvem, considere as seguintes afirmações:\n\nI. Dos modelos de serviços em nuvem, o SaaS (software as a service) é aquele que fornece aos usuários o controle do nível mais baixo dos recursos de computação na nuvem.\nII. Considere que o acesso ao Microsoft Office 365 se dará exclusivamente por meio de browser e que os documentos editados devem ser salvos na solução nativa da Microsoft na nuvem. Nessa situação, o Excel 365, que faz parte do Microsoft Office 365, constitui um exemplo de aplicação do modelo PaaS (plataforma como serviço) na cloud computing.\nIII. Ao se armazenar determinado arquivo em uma nuvem computacional pública, o acesso a esse arquivo passa a ser feito por meio da Internet.\nIV. A nuvem privada é um ambiente de nuvem que combina vários benefícios de computação em nuvem, mas não oferece elasticidade devido à natureza de sua concepção.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -74,7 +74,7 @@ const QUESTOES_PCAL_LOTE144 = [
   {
     ...BASE144,
     id: "TI-581", disciplina: "TI e Segurança Cibernética", assunto: "Criptografia",
-    subassunto: "Derivado de TI-569, TI-571, TI-575, TI-570 — HTTPS, hash e chaves assimétricas",
+    subassunto: "HTTPS, hash e chaves assimétricas",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de mecanismos criptográficos, considere as seguintes afirmações:\n\nI. A utilização de HTTPS contribui para a integridade e a confidencialidade dos dados transmitidos entre o cliente e o servidor de um aplicativo web.\nII. A confidencialidade é uma propriedade verificável por meio do hash de uma mensagem.\nIII. Esquemas de assinatura digital fundamentados em criptografia de chave pública não garantem, por si mesmos, a confidencialidade da informação.\nIV. Operações feitas com chave pública RSA pertencente a um certificado digital somente podem ser desfeitas com a chave privada correspondente.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -101,7 +101,7 @@ const QUESTOES_PCAL_LOTE144 = [
   {
     ...BASE144,
     id: "TI-582", disciplina: "TI e Segurança Cibernética", assunto: "Malwares",
-    subassunto: "Derivado de TI-576, TI-573, TI-568, TI-578 — malwares, DDoS e isolamento",
+    subassunto: "Malwares, DDoS e isolamento",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de ameaças e defesas em segurança da informação, considere as seguintes afirmações:\n\nI. Os vírus de computador são programas autônomos que se propagam automaticamente por meio de redes sem a necessidade de ação humana, ao passo que os worms exigem interação do usuário para iniciar sua replicação.\nII. Uma forma usual de atuação de um adware é analisar o conteúdo dos emails para identificar termos-chave de interesse comercial, enviando esses dados para anunciantes que podem, então, enviar emails direcionados ao destinatário.\nIII. Em ataques DDoS que envolvam uma botnet, a saturação dos pacotes ocorre no botmaster.\nIV. Uma sandbox é um ambiente de segurança isolado que permite a execução de programas ou códigos potencialmente perigosos sem que eles afetem diretamente o sistema operacional principal ou outros arquivos importantes da máquina.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -128,7 +128,7 @@ const QUESTOES_PCAL_LOTE144 = [
   {
     ...BASE144,
     id: "TI-583", disciplina: "TI e Segurança Cibernética", assunto: "Ciência de dados e aprendizado de máquina",
-    subassunto: "Derivado de TI-535, TI-537, TI-538, TI-541 — deep learning e tipos de IA",
+    subassunto: "Deep learning e tipos de IA",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de inteligência artificial, considere as seguintes afirmações:\n\nI. Deep learning é um campo da IA cujos modelos conseguem reconhecer padrões de dados, tais como imagens e textos, para produzir insights e previsões precisas, sendo as redes neurais sua tecnologia subjacente.\nII. Deep learning é um tipo de aprendizado de máquina que se baseia no uso de redes neurais de uma única camada.\nIII. O conceito de inteligência artificial fraca compreende sistemas desenvolvidos para realizar tarefas específicas, por exemplo, reconhecimento de voz.\nIV. Todos os sistemas de inteligência artificial operam de forma completamente autônoma, sem necessidade de supervisão ou de intervenção humana em nenhum estágio.\n\nAssinale a alternativa correta:",
     alternativas: [
@@ -155,7 +155,7 @@ const QUESTOES_PCAL_LOTE144 = [
   {
     ...BASE144,
     id: "TI-584", disciplina: "TI e Segurança Cibernética", assunto: "Correio eletrônico",
-    subassunto: "Derivado de TI-528, TI-532, TI-533, TI-534 — Gmail, Outlook e clientes de e-mail",
+    subassunto: "Gmail, Outlook e clientes de e-mail",
     dificuldade: 3, tempoIdealSeg: 130,
     enunciado: "Acerca de correio eletrônico, considere as seguintes afirmações:\n\nI. No Gmail, ao clicar em “Arquivar” uma mensagem, ela é removida da caixa de entrada, mas pode ser localizada posteriormente por meio da busca.\nII. O Microsoft Outlook 2019 não permite que sejam criadas contas POP, ou seja, aquelas que armazenam as informações do usuário em arquivos de dados do Outlook (*.pst).\nIII. No Outlook 2016, determinados tipos de contas, como, por exemplo, contas POP armazenam suas informações em Arquivos de Dados do Outlook (.pst).\nIV. Os clientes de e-mail são softwares capazes de receber e enviar e-mails. Entre suas desvantagens, destacam-se a impossibilidade de anexar arquivos e imagens.\n\nAssinale a alternativa correta:",
     alternativas: [
