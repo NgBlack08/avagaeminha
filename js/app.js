@@ -744,6 +744,20 @@ function vigenciaDe(q) {
   return VIGENCIA_STATUS.find(v => v.id === q.vigencia) || null;
 }
 
+/* Selo do edital que o aluno estuda. Na PC-PE só aparece em "Ver banco
+   completo", porque a trilha já não traz essas questões. */
+function foraDoEditalTagHtml(q) {
+  const ed = editalDoFoco();
+  if (ed && ed.assuntosForaDoEdital) {
+    return foraDoConteudo(q, ed)
+      ? `<span class="tag warn" title="Tema não consta do conteúdo programático do edital ${escapeHtml(ed.curto)} — mantido como treino complementar">fora do edital ${escapeHtml(ed.curto)}</span>` : "";
+  }
+  if (!q.foraEdital) return "";
+  return q.disciplina === "Fisioterapia"
+    ? '<span class="tag warn" title="Tema retirado do conteúdo de Fisioterapia pelo Edital nº 2 (retificação) da SESAU-AL — mantido como treino complementar">fora do edital retificado SESAU-AL</span>'
+    : '<span class="tag warn" title="Tema não consta do conteúdo programático de Agente/Escrivão no edital PC-AL 2026 — mantido como treino complementar">fora do edital PC-AL 2026</span>';
+}
+
 function vigenciaTagHtml(q) {
   const v = vigenciaDe(q);
   if (!v) return "";
@@ -1750,9 +1764,7 @@ function questaoCardHtml(q, opts) {
       <span class="tag">${q.disciplina}</span>
       <span class="tag">${q.assunto}</span>
       <span class="tag diff" title="dificuldade">${diff}</span>
-      ${q.foraEdital ? (q.disciplina === "Fisioterapia"
-        ? '<span class="tag warn" title="Tema retirado do conteúdo de Fisioterapia pelo Edital nº 2 (retificação) da SESAU-AL — mantido como treino complementar">fora do edital retificado SESAU-AL</span>'
-        : '<span class="tag warn" title="Tema não consta do conteúdo programático de Agente/Escrivão no edital PC-AL 2026 — mantido como treino complementar">fora do edital PC-AL 2026</span>') : ""}
+      ${foraDoEditalTagHtml(q)}
       ${vigenciaTagHtml(q)}
       ${s.tentativas && !opts.semHistorico ? `<span class="tag ${s.ultima.branco ? "" : s.ultima.correta ? "ok" : "bad"}">${s.ultima.branco ? "em branco" : s.ultima.correta ? "acertou" : "errou"} na última</span>` : ""}
       <span class="tag" title="tempo ideal de resolução">⏱ ideal: ${q.tempoIdealSeg}s</span>

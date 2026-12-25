@@ -90,7 +90,7 @@ function normalizarAssunto(s) {
 /* Item que pode entrar na campanha: dentro do edital e com norma vigente.
    Material fora do edital ou superado não pode ser ensinado como matéria. */
 function itemDaJornada(q) {
-  return !q.foraEdital && (!q.vigencia || q.vigencia === "vigente");
+  return !foraDoEditalAtivo(q) && (!q.vigencia || q.vigencia === "vigente");
 }
 
 /* ---------------- Índice: mundos e fases (memoizado) ---------------- */
@@ -229,9 +229,10 @@ function migrarJornadaAntiga(est) {
   return est;
 }
 
-/* Rodada salva que aponta para questão fora do banco não pode ser desenhada. */
+/* Rodada salva que aponta para questão fora do banco não pode ser desenhada;
+   a que traz questão que saiu da trilha (recorte do edital) recomeça. */
 function rodadaValida(run) {
-  return Array.isArray(run.teste) && run.teste.every(id => questaoPorId(id));
+  return Array.isArray(run.teste) && run.teste.every(id => { const q = questaoPorId(id); return !!q && noEscopo(q); });
 }
 
 function gravarJornada(estado) {

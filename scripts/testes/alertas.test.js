@@ -303,7 +303,7 @@ test("questão do dia na PC-PE: sem fora do edital, revogada, discutível, outra
       const r = questaoDoDia(${Date.now()} + i * ${DIA});
       if (!r) continue;
       const q = r.q, fora = (ed.assuntosForaDoEdital[q.disciplina] || []).includes(q.assunto);
-      if (q.foraEdital || (q.vigencia && q.vigencia !== "vigente") || q.discutivel || fora || ORIGEM_OUTRA_BANCA.test(q.origem || "")) out.push(q.id);
+      if (foraDoEditalAtivo(q, ed) || (q.vigencia && q.vigencia !== "vigente") || q.discutivel || fora || ORIGEM_OUTRA_BANCA.test(q.origem || "")) out.push(q.id);
     }
     return out;
   })()`);

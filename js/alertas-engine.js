@@ -351,11 +351,9 @@ function chaveQuestaoDoDia() { return chaveAlertas() + ":questaoDoDia"; }
    preferida quando vem da própria banca. */
 const ORIGEM_OUTRA_BANCA = /\b(FUNDATEC|IBFC|VUNESP|IBADE|IDECAN|IBGP|UNESC|CPCON|ESAF|QUADRIX|FGV|AOCP|FCC)\b|Banca não identificada|Prefeitura de/i;
 function questaoServeParaODia(q, ed) {
-  if (q.foraEdital) return false;
+  if (foraDoEditalAtivo(q, ed)) return false;
   if (q.vigencia && q.vigencia !== "vigente") return false;
   if (q.discutivel) return false;
-  const fora = ed && ed.assuntosForaDoEdital && ed.assuntosForaDoEdital[q.disciplina];
-  if (fora && fora.some(a => a === q.assunto)) return false;
   if (ed && ed.banca === "CEBRASPE" && ORIGEM_OUTRA_BANCA.test(q.origem || "")) return false;
   return true;
 }

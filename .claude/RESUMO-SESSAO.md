@@ -8,6 +8,12 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**25/12/2026 — v7.333, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.332): trilha PC-PE só com conteúdo programático (decisão do usuário).**
+- `EDITAIS.PCPE` em `js/data.js`: `assuntosForaDoEdital` (assunto inteiro), `questoesForaDoEdital` (assunto misto, por id) e `questoesNoEdital` (exceções). `foraDoConteudo()`/`questaoNaTrilha()` em `js/engine.js` aplicam em toda a trilha; "Ver banco completo" ainda mostra, com selo "fora do edital PC-PE". Nenhuma questão alterada; Supabase não muda.
+- `q.foraEdital` é marca da PC-AL/SESAU: na PC-PE usa-se `foraDoEditalAtivo()` (improbidade, item 9.4, voltou à questão do dia e à campanha).
+- Lote novo: conferir o tema contra os itens 22.2.3 e 22.2.5 antes de incluir. O validador acusa nome de assunto ou id inexistente nas listas.
+- Casos-limite mantidos: teoria do crime (item 2 de Penal), ADI (Poder Judiciário), consórcios e estatais (adm. indireta), erro padrão (tamanho amostral), determinantes.
+
 **25/12/2026 — v7.332: correções da auditoria, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, a partir da v7.331).** Correções da auditoria (`../analises/auditoria-2026-12-25/RELATORIO.md`):
 - Retiradas (12): RL-237, 247, 279, 577; ES-160, 236, 299, 354, 391; PT-1281; PCPE-62947 (anulada); PCPE-65173 (duas respostas após o STF; rever quando o acórdão sair).
 - Gabarito trocado: DP-125 E→C, DA-009 E→C, DA-048 C→E. Reescritas sem trocar gabarito: ES-026, DA-047, PCPE-10472 (anulada, com aviso). Comentários de improbidade: DA-044, PCPE-60060, 53248, 2512, 53253, 54735, 57569, 54736, 54733.

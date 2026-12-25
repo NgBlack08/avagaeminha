@@ -1022,6 +1022,22 @@ function validar({ quieto = false } = {}) {
     avisos.push(`${semPesoNenhum.length} disciplina(s) do banco sem peso em nenhuma trilha — tratadas como treino complementar: ${semPesoNenhum.join(", ")}.`);
   }
 
+  const foraDoConteudo = (q, t) => !!t.assuntosForaDoEdital &&
+    ((t.questoesForaDoEdital || []).includes(q.id) ||
+     ((t.assuntosForaDoEdital[q.disciplina] || []).includes(q.assunto) && !(t.questoesNoEdital || []).includes(q.id)));
+  /* Recorte do conteúdo programático: nome trocado ou id retirado faria a
+     lista deixar de valer em silêncio. */
+  for (const t of Object.values(EDITAIS)) {
+    if (!t.assuntosForaDoEdital) continue;
+    const existe = new Set(QUESTOES.map(q => q.disciplina + "|" + q.assunto));
+    const porId = new Map(QUESTOES.map(q => [q.id, q]));
+    for (const [d, lista] of Object.entries(t.assuntosForaDoEdital)) {
+      for (const a of lista) if (!existe.has(d + "|" + a)) erros.push(`EDITAIS.${t.id}.assuntosForaDoEdital: "${d} / ${a}" não existe no banco`);
+    }
+    for (const campo of ["questoesForaDoEdital", "questoesNoEdital"]) {
+      for (const id of t[campo] || []) if (!porId.has(id)) erros.push(`EDITAIS.${t.id}.${campo}: ${id} não existe no banco`);
+    }
+  }
   for (const trilha of visoesDeCargo()) {
     const itensEdital = trilha.itensPorDisciplina;
     const rotulo = trilha.curto || trilha.id;
@@ -1034,6 +1050,7 @@ function validar({ quieto = false } = {}) {
       if (q.caderno) continue; /* reservado ao diagnóstico, fora do escopo (questaoReservada) */
       if (!(q.disciplina in itensEdital)) continue;
       if (trilha.concursos ? !trilha.concursos.includes(q.concurso) : exclusivos.has(q.concurso)) continue;
+      if (foraDoConteudo(q, trilha)) continue; /* mesmo recorte de foraDoConteudo() em js/engine.js */
       naTrilha.set(q.disciplina, (naTrilha.get(q.disciplina) || 0) + 1);
     }
     const discNoBanco = naTrilha;

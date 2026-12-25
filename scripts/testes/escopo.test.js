@@ -34,7 +34,10 @@ const escopoNaUnha = app => app.json(`(() => {
      que são o mesmo caderno (cadernoDiagnostico.reservaTambem) nunca
      entram no escopo. */
   const reservadas = new Set(Object.values(EDITAIS).flatMap(e => [...((e.cadernoDiagnostico && e.cadernoDiagnostico.reservaTambem) || []), ...(e.reservaOutrasProvas || [])]));
-  return QUESTOES.filter(q => questaoLiberada(q) && !q.caderno && !reservadas.has(q.id) && (!discs || discs.has(q.disciplina)) && origemOk(q)).length;
+  /* Conteúdo programático (PC-PE): refeito sem passar por foraDoConteudo(). */
+  const fora = q => !!(ed && ed.assuntosForaDoEdital) && (ed.questoesForaDoEdital.includes(q.id)
+    || ((ed.assuntosForaDoEdital[q.disciplina] || []).includes(q.assunto) && !ed.questoesNoEdital.includes(q.id)));
+  return QUESTOES.filter(q => questaoLiberada(q) && !fora(q) && !q.caderno && !reservadas.has(q.id) && (!discs || discs.has(q.disciplina)) && origemOk(q)).length;
 })()`);
 
 test("o escopo em cache é igual ao filtro refeito na unha", () => {
@@ -190,4 +193,37 @@ test("trocar de cargo invalida o cache quando o edital tem tabela por cargo (PC-
   assert.ok(app.json(`disciplinasDoFoco().has("Arquivologia")`));
   assert.ok(!app.json(`disciplinasDoFoco().has("Contabilidade e Análise Financeira")`));
   assert.notEqual(agente, escrivao);
+});
+
+/* Decisão do usuário, 25/12/2026: a trilha PC-PE só tem questão do conteúdo
+   programático do edital (22.2.3 e 22.2.5). */
+test("PC-PE só traz o conteúdo programático, em todas as portas da trilha", () => {
+  const app = criarApp();
+  app.rodar(`APP_STATE.config.plano = "completo"; APP_STATE.config.concursoFoco = "PCPE";`);
+  for (const cargo of ["Agente", "Escrivão"]) {
+    app.rodar(`APP_STATE.config.cargoFoco = ${JSON.stringify(cargo)};`);
+    const ids = new Set(app.json("questoesDoEscopo().map(q => q.id)"));
+    const assuntos = new Set(app.json("questoesDoEscopo().map(q => q.disciplina + '|' + q.assunto)"));
+    for (const a of ["TI e Segurança Cibernética|Linguagem SQL", "Estatística|Testes de hipóteses", "Estatística|Distribuição normal",
+      "Direito Penal|Concurso de pessoas", "Processo Penal|Nulidades"]) assert.equal(assuntos.has(a), false, `${cargo}: ${a} não consta do edital`);
+    /* assunto misto: Linux sai, Windows fica */
+    assert.equal(ids.has("TI-011"), false);
+    assert.equal(ids.has("TI-060"), true);
+    /* exceção dentro de assunto excluído, e improbidade (item 9.4), que a
+       marca foraEdital da PC-AL não pode tirar */
+    assert.equal(ids.has("TI-413"), true);
+    assert.equal(ids.has("DA-004"), true);
+    assert.equal(app.json("foraDoEditalAtivo(QUESTOES_POR_ID.get('DA-004'))"), false);
+    const fora = "QUESTOES.filter(q => foraDoConteudo(q, EDITAIS.PCPE)).map(q => q.id)";
+    const excluidas = new Set(app.json(fora));
+    assert.ok(excluidas.size > 700);
+    for (const porta of ["questoesDoEscopo()", "filtrarQuestoes({})", "indiceJornada().mundos.flatMap(m => m.fases.flatMap(f => f.qids)).map(id => ({ id }))"]) {
+      assert.deepEqual(app.json(`(${porta}).map(q => q.id)`).filter(id => excluidas.has(id)), [], `${cargo}: ${porta}`);
+    }
+  }
+  /* nada some do banco completo, nem das outras trilhas */
+  assert.ok(app.json("filtrarQuestoes({ todoOBanco: true }).some(q => q.id === 'TI-011')"));
+  app.rodar(`APP_STATE.config.concursoFoco = "PCAL"; APP_STATE.config.cargoFoco = null;`);
+  assert.ok(app.json("questoesDoEscopo().some(q => q.id === 'TI-011')"));
+  assert.equal(app.json("foraDoEditalAtivo(QUESTOES_POR_ID.get('DA-004'))"), true);
 });

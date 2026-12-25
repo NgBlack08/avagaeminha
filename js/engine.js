@@ -1190,7 +1190,8 @@ function questoesDoCaderno(id) {
    veria Direito Penal como disciplina a dominar.
 
    O critério é a DISCIPLINA constar do edital, não `q.concurso` bater. Ver
-   EDITAIS em js/data.js para o porquê.
+   EDITAIS em js/data.js para o porquê. A PC-PE recorta também por conteúdo
+   programático (foraDoConteudo).
 
    Sem trilha escolhida (concursoFoco null), o escopo é o banco inteiro —
    é o estado de quem já usa o app e não escolheu nada. */
@@ -1325,8 +1326,36 @@ function concursosExclusivos() {
   }
   return concursosExclusivosMemo;
 }
+/* CONTEÚDO PROGRAMÁTICO. Constar a disciplina não basta quando o edital
+   declara o que NÃO cobra dela (hoje, a PC-PE: ver assuntosForaDoEdital em
+   js/data.js). Memoizado pela própria lista, que editalDoCargo() repassa
+   sem copiar. */
+const foraDoConteudoMemo = new WeakMap();
+function foraDoConteudo(q, ed) {
+  if (!ed.assuntosForaDoEdital) return false;
+  let m = foraDoConteudoMemo.get(ed.assuntosForaDoEdital);
+  if (!m) {
+    m = {
+      assuntos: new Map(Object.entries(ed.assuntosForaDoEdital).map(([d, l]) => [d, new Set(l)])),
+      fora: new Set(ed.questoesForaDoEdital || []),
+      dentro: new Set(ed.questoesNoEdital || []),
+    };
+    foraDoConteudoMemo.set(ed.assuntosForaDoEdital, m);
+  }
+  if (m.fora.has(q.id)) return true;
+  const assuntos = m.assuntos.get(q.disciplina);
+  return !!assuntos && assuntos.has(q.assunto) && !m.dentro.has(q.id);
+}
+/* "Fora do edital" do ponto de vista da trilha ativa. `q.foraEdital` foi
+   marcado contra os editais PC-AL e SESAU: improbidade, por exemplo, está
+   fora do primeiro e no item 9.4 da PC-PE. Trilha com lista própria usa a
+   lista dela; as outras seguem com a marca. */
+function foraDoEditalAtivo(q, ed = editalDoFoco()) {
+  return ed && ed.assuntosForaDoEdital ? foraDoConteudo(q, ed) : !!q.foraEdital;
+}
 function questaoNaTrilha(q, ed) {
   if (!(q.disciplina in ed.itensPorDisciplina)) return false;
+  if (foraDoConteudo(q, ed)) return false;
   if (ed.concursos) return ed.concursos.includes(q.concurso);
   return !concursosExclusivos().has(q.concurso);
 }
@@ -1403,7 +1432,7 @@ function sugerirReteste(origemId = null) {
   if (origemId && !origem) return null;
   const chavePedida = origem && grupo(origem);
   for (const q of questoesDoEscopo()) {
-    if (!q.pegadinha || q.foraEdital || (q.vigencia && q.vigencia !== "vigente")) continue;
+    if (!q.pegadinha || foraDoEditalAtivo(q) || (q.vigencia && q.vigencia !== "vigente")) continue;
     if (foco.concursoFoco && foco.cargoFoco && !q.cargo.includes(foco.cargoFoco)) continue;
     const chave = grupo(q);
     if (chavePedida && chave !== chavePedida) continue;

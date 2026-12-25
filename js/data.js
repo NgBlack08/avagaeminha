@@ -2154,20 +2154,71 @@ const EDITAIS = {
       "PCPE-30655", "DP-227", "PT-743", "PT-758", "PT-899", "PT-907",
       "PT-908", "PT-909", "PT-1166", "PT-1169", "PT-1170", "PT-1182",
       "PT-1183", "PT-1184"],
-    /* Assuntos do banco (vindos da PC-AL) que o conteúdo da PC-PE não cobra.
-       Saem da questão do dia (js/alertas-engine.js); continuam no Banco.
-       Lista do professor-banca, 05/12/2026, conferida contra o edital PE
-       (Informática: Windows, Microsoft 365, redes e Internet, segurança,
-       backup; Contabilidade: CONTABILIDADE GERAL). */
+    /* CONTEÚDO PROGRAMÁTICO (decisão do usuário, 25/12/2026): a trilha só
+       tem questão com item no edital (22.2.3 Agente, 22.2.5 Escrivão; o
+       texto das disciplinas em comum é o mesmo nos dois). O que está aqui
+       sai da trilha inteira — Banco, fila, simulados, campanha, plano e
+       questão do dia — por questaoNaTrilha() em js/engine.js; só aparece em
+       "Ver banco completo". O histórico do aluno não é apagado.
+       - assuntosForaDoEdital: o assunto inteiro não consta;
+       - questoesForaDoEdital: assunto misto, decidido questão a questão;
+       - questoesNoEdital: exceção, cai apesar do assunto.
+       Ao criar lote novo, confira o tema contra o edital antes de incluir.
+       Se sair retificação, reveja as três listas. */
     assuntosForaDoEdital: {
-      "TI e Segurança Cibernética": ["Banco de dados", "Linguagem SQL", "Linguagem de programação Java",
-        "Linguagem de programação C#", "Linguagem de programação Python", "Linguagem de programação Apex",
-        "Programação", "Aritmética computacional", "Arquitetura de sistemas", "Inteligência artificial",
-        "Ciência de dados e aprendizado de máquina", "Segurança de aplicações web"],
-      "Contabilidade e Análise Financeira": ["Orçamento empresarial", "Gestão de riscos financeiros",
-        "Lei 4.320/1964", "Despesa pública", "Receita pública", "Lavagem de dinheiro", "Tipologias de lavagem",
-        "Contabilidade e crimes tributários", "Análise de fraudes financeiras", "Análise financeira investigativa"],
+      "Direito Constitucional": [
+        "Direito processual civil", "Interpretação constitucional", "Ordem econômica"],
+      "Direito Administrativo": [
+        "Finanças públicas"],
+      "Direito Penal": [
+        "Ação penal", "Aplicação da pena", "Concurso de crimes", "Concurso de pessoas",
+        "Crimes contra a fé pública", "Teoria da pena"],
+      "Processo Penal": [
+        "Ação penal", "ANPP", "Competência", "Nulidades"],
+      "Língua Portuguesa": [
+        "Fonética e fonologia"],
+      "TI e Segurança Cibernética": [
+        "Aritmética computacional", "Arquitetura de sistemas", "Banco de dados",
+        "Ciência de dados e aprendizado de máquina", "Criminologia digital",
+        "Frameworks de segurança", "Gestão de riscos e conformidade",
+        "Gestão de riscos em segurança da informação",
+        "Governo digital e serviços públicos digitais", "Inteligência artificial", "LGPD",
+        "Linguagem de programação Apex", "Linguagem de programação C#",
+        "Linguagem de programação Java", "Linguagem de programação Python", "Linguagem SQL",
+        "Programação", "Segurança de aplicações web", "Sistema operacional",
+        "Soluções de segurança da informação"],
+      "Contabilidade e Análise Financeira": [
+        "Análise de demonstrações contábeis", "Análise de fraudes financeiras",
+        "Análise financeira", "Análise financeira investigativa", "Conciliações contábeis",
+        "Contabilidade e crimes tributários", "Despesa pública", "Gestão de riscos financeiros",
+        "Índices financeiros", "Lavagem de dinheiro", "Lei 4.320/1964", "Orçamento empresarial",
+        "Receita pública", "Tipologias de lavagem"],
+      "Estatística": [
+        "Análise de dados", "Correlação", "Correlação e regressão", "Distribuição binomial",
+        "Distribuição binomial negativa", "Distribuição de Bernoulli", "Distribuição de Poisson",
+        "Distribuição exponencial", "Distribuição geométrica", "Distribuição hipergeométrica",
+        "Distribuição multinomial", "Distribuição normal", "Distribuição uniforme",
+        "Distribuições de probabilidade", "Estimação", "Estimação intervalar", "Inferência",
+        "Inteligência Artificial", "Machine Learning", "Mineração de dados", "Teste de hipóteses",
+        "Teste qui-quadrado", "Testes de hipóteses", "Variáveis aleatórias contínuas"],
     },
+    questoesForaDoEdital: [
+      "CT-056", "CT-057", "CT-074", "ES-111", "ES-127", "ES-285", "ES-460", "ES-461", "ES-462",
+      "ES-463", "ES-465", "ES-466", "ES-467", "ES-469", "ES-472", "ES-473", "ES-623", "ES-635",
+      "ES-727", "ES-729", "ES-730", "ES-733", "ES-734", "ES-736", "ES-739", "ES-740", "ES-743",
+      "ES-744", "ES-745", "ES-746", "ES-747", "ES-748", "PCPE-58441", "PCPE-58984", "PCPE-61586",
+      "PCPE-63801", "PCPE-70771", "PCPE-70773", "PCPE-70774", "PCPE-70785", "PP-034", "TI-002",
+      "TI-007", "TI-011", "TI-018", "TI-021", "TI-024", "TI-025", "TI-032", "TI-098", "TI-099",
+      "TI-107", "TI-108", "TI-109", "TI-110", "TI-111", "TI-112", "TI-113", "TI-114", "TI-115",
+      "TI-116", "TI-117", "TI-118", "TI-119", "TI-120", "TI-121", "TI-122", "TI-123", "TI-124",
+      "TI-125", "TI-126", "TI-127", "TI-128", "TI-129", "TI-130", "TI-131", "TI-132", "TI-133",
+      "TI-134", "TI-135", "TI-136", "TI-137", "TI-138", "TI-139", "TI-140", "TI-141", "TI-142",
+      "TI-257", "TI-259", "TI-280", "TI-282", "TI-284", "TI-285", "TI-426", "TI-427", "TI-428",
+      "TI-429", "TI-447", "TI-448", "TI-449", "TI-451", "TI-452", "TI-454", "TI-456", "TI-457",
+      "TI-458", "TI-459", "TI-460", "TI-461", "TI-462", "TI-501", "TI-506", "TI-507", "TI-508",
+      "TI-509", "TI-510", "TI-511", "TI-512", "TI-513", "TI-514", "TI-515", "TI-516", "TI-517",
+      "TI-525", "TI-527", "TI-567", "TI-568"],
+    questoesNoEdital: ["DP-050", "TI-413", "TI-418", "TI-490", "CT-361"],
     /* Itens 7.2 (Agente, tarde) e 7.5 (Escrivão, manhã): objetiva e
        discursiva em 4 horas, num turno só. */
     duracaoMin: 240,
