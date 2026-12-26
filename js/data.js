@@ -2271,7 +2271,7 @@ const EDITAIS = {
       fonte: "Mediana dos candidatos a Agente de ampla concorrência com discursiva corrigida, PC-PE 2023 (Edital nº 5, de 1º/4/2024)." },
     /* Lacunas que o banco não cobre e o plano precisa dizer. */
     lacunas: [
-      "Redação oficial (Manual de Redação da Presidência, 3ª ed.): em 2023, 4 das 12 questões de Português no Agente e 1 das 12 no Escrivão. O app tem 32 questões, quase todas inéditas: leia também no Manual fechos, signatário, partes do padrão ofício, formatação e e-mail.",
+      "Redação oficial (Manual de Redação da Presidência, 3ª ed.): em 2023, 4 das 12 questões de Português no Agente e 1 das 12 no Escrivão. O app tem 56 questões para treino, todas inéditas, além das 4 do caderno de 2023: leia também o Manual, sobretudo a finalidade de cada expediente, as partes do padrão ofício e o e-mail.",
       "Legislação Estadual de PE: o app tem questões das 5 normas, mas leia também a lei seca (item 22.2.3.1) — Constituição de PE (arts. 101 a 105-B), Lei 6.425/1972, Lei 6.123/1968, LC 137/2008 e LC 317/2015. Em 2023 caiu uma questão por norma, nenhuma da LC 317.",
       "Estatística: 7 das 60 questões em 2023. O app tem 108 questões A–E para treino, a maior parte inédita ou de outras provas da CEBRASPE; o resto do treino, cerca de 380 questões, é Certo/Errado.",
     ],

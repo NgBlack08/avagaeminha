@@ -8,11 +8,18 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**26/12/2026 — v7.344, publicada com OK do usuário (worktree `../app-lote-estatistica`, sobre a v7.343 `0dce4d7`): lote 485, Redação oficial A–E (pedido do usuário).**
+- 28 inéditas da PC-PE (PCPE-71567 a 71594; próximo id 71595), fonte: Manual de Redação da Presidência, 3ª ed., caps. I e II. Gabaritos A6 B6 C6 D5 E5. Banco: 13.465 → 13.493; o assunto tem 56 livres. Lacuna em `js/data.js` atualizada.
+- Gerador em `../material/RadarDSO-PCPE/lote485/gerar.js` (2º argumento: texto do Manual, confere as citações): corrigir no gerador e regerar.
+- Revisão com os três agentes: nenhum gabarito errado; ajustes aplicados.
+- Supabase: 28 chaves inseridas (13.465 → 13.493).
+- Próximo lote sugerido pelo estrategista: Contabilidade A–E (~40; duplicatas, folha/provisões, estoques, balancete, DRE). Se o cargo for Escrivão, Arquivologia.
+
 **26/12/2026 — v7.343, publicada com OK do usuário (worktree `../app-lote-estatistica`, sobre a v7.342 `d99d296`): lote 484, Estatística A–E.**
 - 40 inéditas da PC-PE (PCPE-71527 a 71566; próximo id 71567): probabilidade 15, tamanho de amostra 8, gráficos e tabelas 7, assimetria e curtose 5, tipos de variáveis 5. Gabaritos 8 por letra; a certa é a mais longa em 1 de 40. Banco: 13.425 → 13.465.
 - Gerador e conferência das contas em `../material/RadarDSO-PCPE/lote484` (`gerar.js`, `conferir.py`): corrigir no gerador e regerar.
 - Revisão com os três agentes: nenhum gabarito errado; correções de texto aplicadas (principais: 71541, 71545, 71546, 71554). Lacuna de Estatística em `js/data.js` atualizada: 108 A–E livres para treino (fora as reservadas dos cadernos de 2023).
-- Ao publicar: inserir as 40 chaves em `public.gabaritos` (13.425 → 13.465).
+- Supabase: 40 chaves inseridas (13.425 → 13.465).
 - Próximo lote sugerido pelo estrategista: Redação oficial A–E (~28): 26 livres para 4 questões do Agente em 2023.
 
 **26/12/2026 — v7.342, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.341 `f787783`): assuntos unificados e lote 483 (pedido do usuário).**
