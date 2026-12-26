@@ -8,6 +8,13 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**26/12/2026 — v7.343, publicada com OK do usuário (worktree `../app-lote-estatistica`, sobre a v7.342 `d99d296`): lote 484, Estatística A–E.**
+- 40 inéditas da PC-PE (PCPE-71527 a 71566; próximo id 71567): probabilidade 15, tamanho de amostra 8, gráficos e tabelas 7, assimetria e curtose 5, tipos de variáveis 5. Gabaritos 8 por letra; a certa é a mais longa em 1 de 40. Banco: 13.425 → 13.465.
+- Gerador e conferência das contas em `../material/RadarDSO-PCPE/lote484` (`gerar.js`, `conferir.py`): corrigir no gerador e regerar.
+- Revisão com os três agentes: nenhum gabarito errado; correções de texto aplicadas (principais: 71541, 71545, 71546, 71554). Lacuna de Estatística em `js/data.js` atualizada: 108 A–E livres para treino (fora as reservadas dos cadernos de 2023).
+- Ao publicar: inserir as 40 chaves em `public.gabaritos` (13.425 → 13.465).
+- Próximo lote sugerido pelo estrategista: Redação oficial A–E (~28): 26 livres para 4 questões do Agente em 2023.
+
 **26/12/2026 — v7.342, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.341 `f787783`): assuntos unificados e lote 483 (pedido do usuário).**
 - `scripts/assuntos.json`: tabela nome antigo → nome único (`assuntos`) e exceções por id (`questoes`), aplicada na montagem (`unificarAssuntos` em `fontes.js`); os lotes-fonte não mudam. Lote novo deve usar os nomes únicos. 4.502 questões mudaram de assunto; trilha do Agente: 495 → 178 assuntos, 148 → 108 fases.
 - Questão renomeada leva `av` (posição do nome antigo em `ASSUNTOS_UNIFICADOS`); `assuntoAntigo(q)` devolve o nome. Campanha: `migrarAssuntosUnificados` (uma vez, `assuntosV`), vence se ≥ 50% das questões em ALGUMA trilha já estavam vencidas; antigos em `vencidosAntigos`. Medalha de retenção: contagem antiga vale até `UNIFICACAO_ASSUNTOS_EM` (29/12/2026 UTC); se publicar depois, adiar a data.

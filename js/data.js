@@ -2273,7 +2273,7 @@ const EDITAIS = {
     lacunas: [
       "Redação oficial (Manual de Redação da Presidência, 3ª ed.): em 2023, 4 das 12 questões de Português no Agente e 1 das 12 no Escrivão. O app tem 32 questões, quase todas inéditas: leia também no Manual fechos, signatário, partes do padrão ofício, formatação e e-mail.",
       "Legislação Estadual de PE: o app tem questões das 5 normas, mas leia também a lei seca (item 22.2.3.1) — Constituição de PE (arts. 101 a 105-B), Lei 6.425/1972, Lei 6.123/1968, LC 137/2008 e LC 317/2015. Em 2023 caiu uma questão por norma, nenhuma da LC 317.",
-      "Estatística: 7 das 60 questões em 2023. O treino do app ainda é quase todo Certo/Errado: há poucas questões A–E, sobretudo de probabilidade, tamanho de amostra, gráficos e assimetria.",
+      "Estatística: 7 das 60 questões em 2023. O app tem 108 questões A–E para treino, a maior parte inédita ou de outras provas da CEBRASPE; o resto do treino, cerca de 380 questões, é Certo/Errado.",
     ],
     /* Nomes do banco → nome no edital, só para exibição. O conteúdo de
        Informática da PC-PE é mais básico que o de "TI e Segurança
