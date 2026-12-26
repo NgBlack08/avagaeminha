@@ -32,7 +32,7 @@ const path = require("path");
 const crypto = require("crypto");
 
 const {
-  DIR_JS, GLOBAIS_PUBLICAS, sincronizarManifesto, carregarDados, slug,
+  DIR_JS, GLOBAIS_PUBLICAS, GLOBAIS_DERIVADAS, sincronizarManifesto, carregarDados, slug,
 } = require("./fontes.js");
 
 const DIR_SAIDA = path.join(DIR_JS, "gerado");
@@ -106,7 +106,7 @@ function dividirDados({ silencioso = false } = {}) {
   /* ---------- 5. gravar a base ---------- */
 
   const partes = [cabecalho];
-  for (const nome of GLOBAIS_PUBLICAS) {
+  for (const nome of [...GLOBAIS_PUBLICAS, ...GLOBAIS_DERIVADAS]) {
     const valor = nome === "QUESTOES" ? leves : dados[nome];
     partes.push(`const ${nome} = ${JSON.stringify(valor)};`);
   }

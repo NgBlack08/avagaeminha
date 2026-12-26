@@ -8,6 +8,12 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**26/12/2026 — v7.342, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.341 `f787783`): assuntos unificados e lote 483 (pedido do usuário).**
+- `scripts/assuntos.json`: tabela nome antigo → nome único (`assuntos`) e exceções por id (`questoes`), aplicada na montagem (`unificarAssuntos` em `fontes.js`); os lotes-fonte não mudam. Lote novo deve usar os nomes únicos. 4.502 questões mudaram de assunto; trilha do Agente: 495 → 178 assuntos, 148 → 108 fases.
+- Questão renomeada leva `av` (posição do nome antigo em `ASSUNTOS_UNIFICADOS`); `assuntoAntigo(q)` devolve o nome. Campanha: `migrarAssuntosUnificados` (uma vez, `assuntosV`), vence se ≥ 50% das questões em ALGUMA trilha já estavam vencidas; antigos em `vencidosAntigos`. Medalha de retenção: contagem antiga vale até `UNIFICACAO_ASSUNTOS_EM` (29/12/2026 UTC); se publicar depois, adiar a data.
+- Lote 483: 67 inéditas A–E da PC-PE (PCPE-71460 a 71526; próximo id 71527). Supabase: 67 chaves inseridas (13.358 → 13.425).
+- Revisão com os três agentes. Próximo lote sugerido: Estatística A–E (~40).
+
 **26/12/2026 — v7.341, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.340 `7497672`): frases de bastidor fora dos textos (pedido do usuário).**
 - 49 questões, 57 trechos: 15 questões falavam do banco/lote ("ausente do banco", "outra questão do lote") e as outras 34 remetiam a um "item anterior" ou par que o aluno não vê. Só mudaram comentário e `cognitivo.motivo`; Supabase não muda.
 - Teste em `anexo-auditoria.test.js`. Specs dos lotes 31, 35, 39, 52, 55, 63, 65, 66, 67, 69, 74, 75, 78, 79, 87, 91, 92, 93, 95, 99, 102, 113, 130, 191, 194, 195, 200, 207 não corrigidos: regerar desfaz.

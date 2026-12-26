@@ -198,7 +198,7 @@ function chaveJornada() {
   return STORAGE_KEY + ":jornada:" + (CURRENT_USER && CURRENT_USER.id ? CURRENT_USER.id : "local");
 }
 function estadoJornadaVazio() {
-  return { fases: {}, vencidos: {}, vistos: {}, stats: {}, medalhas: {}, run: null };
+  return { fases: {}, vencidos: {}, vistos: {}, stats: {}, medalhas: {}, run: null, assuntosV: 1 };
 }
 function lerJornada() {
   const vazio = estadoJornadaVazio();
@@ -208,7 +208,8 @@ function lerJornada() {
     if (v && typeof v === "object" && !Array.isArray(v)) {
       const obj = x => (x && typeof x === "object" && !Array.isArray(x) ? x : {});
       const lido = { fases: obj(v.fases), vencidos: obj(v.vencidos), vistos: obj(v.vistos),
-        stats: obj(v.stats), medalhas: obj(v.medalhas), run: v.run || null };
+        stats: obj(v.stats), medalhas: obj(v.medalhas), run: v.run || null, assuntosV: v.assuntosV };
+      if (v.vencidosAntigos) lido.vencidosAntigos = obj(v.vencidosAntigos);
       return migrarJornadaAntiga(lido);
     }
   } catch (e) { /* estado corrompido: recomeça o cache, o domínio derivado segue valendo */ }
@@ -220,6 +221,7 @@ function migrarJornadaAntiga(est) {
   const vistos = {};
   for (const id in est.vistos) vistos[qidAtual(id)] = est.vistos[id];
   est.vistos = vistos;
+  if (!est.assuntosV) migrarAssuntosUnificados(est);
   const run = est.run;
   if (run) {
     for (const campo of ["teste", "briefing", "usados", "reforcoDe", "reforcoBrancos"])
@@ -227,6 +229,45 @@ function migrarJornadaAntiga(est) {
     if (Array.isArray(run.respostas)) run.respostas = run.respostas.map(r => ({ ...r, qid: qidAtual(r.qid) }));
   }
   return est;
+}
+
+/* Unificação de assuntos (26/12/2026, scripts/assuntos.json): vários assuntos
+   viraram um. O assunto unido conta como vencido quando os antigos já vencidos
+   somam ao menos metade das questões dele EM ALGUMA TRILHA: a fase só mostrava
+   as questões da trilha, então contar o banco inteiro tiraria a conclusão de
+   quem venceu tudo na PM-BA. Vencer "Predicativo" não vence "Termos da oração"
+   inteiro. Assunto que não mudou não é tocado. Roda uma vez por aparelho
+   (assuntosV), e os registros antigos ficam em vencidosAntigos. */
+function migrarAssuntosUnificados(est) {
+  est.assuntosV = 1;
+  const antes = { ...est.vencidos };
+  if (!Object.keys(antes).length) return;
+  const memo = new Map();
+  const chave = (d, a) => {
+    const k = d + "|" + a;
+    if (!memo.has(k)) memo.set(k, slugDisciplina(d) + ":" + normalizarAssunto(a));
+    return memo.get(k);
+  };
+  const mudou = new Set(), novas = {};
+  for (const q of QUESTOES) if (q.av != null) {
+    mudou.add(chave(q.disciplina, q.assunto));
+    mudou.add(chave(q.disciplina, assuntoAntigo(q)));
+  }
+  for (const ed of [...Object.values(EDITAIS), null]) {
+    const soma = new Map();
+    for (const q of QUESTOES) {
+      const nova = chave(q.disciplina, q.assunto);
+      if (!mudou.has(nova) || questaoReservada(q) || (ed && !questaoNaTrilha(q, ed))) continue;
+      if (!soma.has(nova)) soma.set(nova, { total: 0, ganhas: 0, estrelas: 3 });
+      const s = soma.get(nova), e = antes[chave(q.disciplina, assuntoAntigo(q))];
+      s.total++;
+      if (e != null) { s.ganhas++; s.estrelas = Math.min(s.estrelas, e); }
+    }
+    for (const [k, s] of soma) if (s.ganhas * 2 >= s.total) novas[k] = Math.max(novas[k] || 0, s.estrelas);
+  }
+  est.vencidosAntigos = antes;
+  for (const k of mudou) delete est.vencidos[k];
+  Object.assign(est.vencidos, novas);
 }
 
 /* Rodada salva que aponta para questão fora do banco não pode ser desenhada;

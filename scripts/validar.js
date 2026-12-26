@@ -769,10 +769,7 @@ function validar({ quieto = false } = {}) {
   const PORTUGUES_MORFOSSINTAXE_MAX = 0.30; /* real: ~10% */
   /* Assuntos que, no banco, tratam de análise da oração fora de um texto. */
   const ASSUNTOS_MORFOSSINTAXE = new Set([
-    "Termos essenciais da oração", "Termos integrantes da oração",
-    "Termos acessórios da oração", "Complemento nominal e adjunto adnominal",
-    "Tipos de predicado", "Predicativo", "Predicação verbal",
-    "Orações subordinadas", "Frase, oração e período", "Sintaxe",
+    "Termos da oração", "Período composto: coordenação e subordinação",
   ]);
 
   /* ================================================================

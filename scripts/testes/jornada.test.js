@@ -134,7 +134,7 @@ test("persistência: rodada salva por usuário e estado corrompido não derruba"
   assert.ok(app.localStorage.chaves().some(k => k.endsWith(":jornada:u-9")));
   assert.equal(app.json(`lerJornada().fases.x.estrelas`), 2);
   app.localStorage.setItem(app.rodar("chaveJornada()"), "{quebrado");
-  assert.deepEqual(app.json(`lerJornada()`), { fases: {}, vencidos: {}, vistos: {}, stats: {}, medalhas: {}, run: null });
+  assert.deepEqual(app.json(`lerJornada()`), { fases: {}, vencidos: {}, vistos: {}, stats: {}, medalhas: {}, run: null, assuntosV: 1 });
 });
 
 /* ---------- Revisão crítica nº 2 ---------- */

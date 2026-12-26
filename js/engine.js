@@ -3189,9 +3189,30 @@ function calcularXP() { return detalharXP().total; }
    como acerto. Uma medalha por assunto (a primeira conquistada).
    Devolve também os assuntos com a 1ª etapa cumprida e a janela da 2ª
    ainda aberta — é o que a tela mostra como "próximo teste". */
+/* Nome que o assunto da questão tinha antes da unificação de 26/12/2026. */
+function assuntoAntigo(q) {
+  return q.av == null ? q.assunto : ASSUNTOS_UNIFICADOS[q.disciplina][q.av];
+}
+/* Medalha é conquista e não se perde: até esta data, vale também a contagem
+   pelos nomes antigos. Depois dela, só o assunto unido gera medalha nova. */
+const UNIFICACAO_ASSUNTOS_EM = Date.UTC(2026, 11, 29);
 const MEDALHA_RETENCAO = { n1: 10, min1: 8, spanDias1: 3, n2: 5, min2: 4, de: 7, ate: 14 };
-function medalhasRetencao({ agora = Date.now(), questoes = QUESTOES,
-  escopo = questoes === QUESTOES ? questoesDoEscopo() : questoes } = {}) {
+function medalhasRetencao(op = {}) {
+  const atual = apurarRetencao(op, q => q.assunto);
+  const antigas = apurarRetencao(op, assuntoAntigo).conquistadas.filter(c => c.d2 < UNIFICACAO_ASSUNTOS_EM);
+  if (!antigas.length) return atual;
+  const nomeNovo = new Map();
+  for (const q of op.questoes || QUESTOES) if (q.av != null) nomeNovo.set(q.disciplina + "\u0000" + assuntoAntigo(q), q.assunto);
+  const de = c => c.disciplina + "\u0000" + (nomeNovo.get(c.disciplina + "\u0000" + c.assunto) || c.assunto);
+  const cobertos = new Set(antigas.map(de));
+  const livre = c => !cobertos.has(c.disciplina + "\u0000" + c.assunto);
+  return {
+    conquistadas: [...antigas, ...atual.conquistadas.filter(livre)].sort((a, b) => b.d2 - a.d2),
+    emAndamento: atual.emAndamento.filter(livre), elegiveis: atual.elegiveis.filter(livre),
+  };
+}
+function apurarRetencao({ agora = Date.now(), questoes = QUESTOES,
+  escopo = questoes === QUESTOES ? questoesDoEscopo() : questoes } = {}, assuntoDe) {
   const R = MEDALHA_RETENCAO, dia = 864e5;
   const liberados = new Set(escopo.map(q => q.id));
   const ids = new Set();
@@ -3204,9 +3225,9 @@ function medalhasRetencao({ agora = Date.now(), questoes = QUESTOES,
     if (!liberada && !hs?.length) continue;
     const texto = (q.enunciado || "").normalize("NFC").trim().toLowerCase().replace(/\s+/g, " ");
     if (!texto) continue;
-    const chave = q.disciplina + "\u0000" + q.assunto;
+    const nome = assuntoDe(q), chave = q.disciplina + "\u0000" + nome;
     if (!porAssunto.has(chave)) porAssunto.set(chave, {
-      disciplina: q.disciplina, assunto: q.assunto, disponiveis: new Set(), primeiras: new Map(),
+      disciplina: q.disciplina, assunto: nome, disponiveis: new Set(), primeiras: new Map(),
     });
     const grupo = porAssunto.get(chave);
     if (liberada) grupo.disponiveis.add(texto);
