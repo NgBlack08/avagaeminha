@@ -1807,12 +1807,48 @@ function questaoCardHtml(q, opts) {
    Parágrafos separados por linha em branco, como no caderno. Os números
    "¶ n" ficam na margem só quando há 2+ parágrafos e nunca alteram a
    redação da banca. A última linha costuma ser a fonte ("Internet: …"),
-   que não é parágrafo do texto e por isso não recebe número. */
+   que não é parágrafo do texto e por isso não recebe número. O mesmo vale
+   para o que vem antes do texto: rótulo ("Texto-base - CG1A4"), comando
+   ("Leia o texto a seguir.") e título. Contá-los deslocava o "¶ n" e os
+   links "segundo parágrafo" em relação ao caderno da banca. */
+const RE_ROTULO_TEXTO = /^(?:texto(?:[ -]base)?(?:\s+(?:associado|de apoio|para (?:a|as|o|os) (?:quest(?:ão|ões)|ite(?:m|ns))))?(?:\s*[-–—:]?\s*(?:[IVX]+|\d{1,2}|(?=[A-Z\d]*\d|CG)[A-Z\d]{2,}(?:\s+[A-Z]\d+)?(?:-[IVX]+)?))?|situação hipotética\s+[A-Z\d]+(?:-[IVX]+)?)\s*[.:]?$/i;
+const RE_COMANDO_TEXTO = /^(?:leia|considere|observe|atenção)\b[^\n]{0,90}\b(?:texto|trecho|fragmento|quest(?:ão|ões))\b[^\n]{0,70}[.:]$/i;
+/* Trechos avulsos: a ordem deles não é a dos parágrafos do texto original. */
+const RE_TRECHOS_AVULSOS = /^Trecho\(s\) citado\(s\) no item/i;
+function ehTituloDoTexto(s) {
+  return s.length <= 110 && !s.includes("\n") && /^[\p{Lu}\d]/u.test(s) && !/[.:;,…!"”»)]$/.test(s);
+}
+/* Autoria sem "Internet:"/"In:": URL solta, "[Autor]", "Texto autoral…",
+   "Nome Sobrenome. Título. Ed. 310, 2021." */
+const RE_NOME_PROPRIO = /^\p{Lu}[\p{L}.'’-]*(?:\s+(?:(?:d[aeo]s?|e)\s+)?\p{Lu}[\p{L}.'’-]*){1,7}(?:\s+et al)?\.(?:\s*\p{Lu}|\s*\d|$)/u;
+function ehReferencia(s) {
+  return s.length <= 220 && !s.includes("\n") && (/^\(?(?:fonte\s*:\s*)?https?:\/\/\S+$/i.test(s) || /^\[[^\].]+\]$/.test(s)
+    || /^\(?texto (?:autoral|produzido|elaborado)\b/i.test(s) || /^idem, ibidem\.?$/i.test(s) || RE_NOME_PROPRIO.test(s));
+}
+/* "[...]" sozinho na linha é corte da banca, não parágrafo: fica junto do vizinho. */
+function juntarOmissoes(partes) {
+  const out = [];
+  let pendente = "";
+  for (const p of partes) {
+    if (/^[\[(]\s*(?:\.{3}|…)\s*[\])]$/.test(p)) {
+      if (out.length) out[out.length - 1] += "\n" + p; else pendente = p + "\n";
+    } else { out.push(pendente + p); pendente = ""; }
+  }
+  return pendente ? [...out, pendente.trim()] : out;
+}
 function partesTextoBase(q) {
-  const partes = String(q.textoApoio || "").split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
-  let fonte = null;
-  if (partes.length > 1 && ehFonteDoTexto(partes[partes.length - 1])) fonte = partes.pop();
-  return { paragrafos: partes, fonte };
+  const partes = juntarOmissoes(String(q.textoApoio || "").split(/\n\s*\n/).map(s => s.trim()).filter(Boolean));
+  const fontes = [];
+  const ult = k => partes[partes.length - k] || "";
+  /* referência quebrada em duas linhas: "Autor. Título." + "Editora, ano." */
+  if (partes.length > 2 && ult(1).length <= 110 && !ehFonteDoTexto(ult(1)) && !ehReferencia(ult(1)) && ehReferencia(ult(2))) fontes.unshift(partes.pop());
+  while (partes.length > 1 && ((!fontes.length && ehFonteDoTexto(ult(1))) || ehReferencia(ult(1)))) fontes.unshift(partes.pop());
+  const fonte = fontes.length ? fontes.join("\n") : null;
+  const cabecalho = [];
+  while (partes.length > 1 && (RE_ROTULO_TEXTO.test(partes[0]) || RE_COMANDO_TEXTO.test(partes[0]))) cabecalho.push(partes.shift());
+  const avulsos = partes.length > 1 && RE_TRECHOS_AVULSOS.test(partes[0]);
+  if (avulsos || (partes.length > 1 && ehTituloDoTexto(partes[0]))) cabecalho.push(partes.shift());
+  return { cabecalho, paragrafos: partes, fonte, numerar: !avulsos && partes.length >= 2 };
 }
 function ehFonteDoTexto(s) {
   return s.length < 400 && /(Internet\s*:|\bIn\s*:|Dispon[íi]vel em|Acesso em|com adapta[çc][õo]es|adaptado|Adaptado de)/i.test(s);
@@ -1840,8 +1876,7 @@ function periodosDoParagrafo(p) {
   return cortes;
 }
 function textoBaseHtml(q) {
-  const { paragrafos, fonte } = partesTextoBase(q);
-  const numerar = paragrafos.length >= 2;
+  const { cabecalho, paragrafos, fonte, numerar } = partesTextoBase(q);
   const corpo = (p, i) => {
     const cortes = periodosDoParagrafo(p);
     if (!cortes) return escapeHtml(p);
@@ -1851,6 +1886,7 @@ function textoBaseHtml(q) {
   };
   return `<div class="q-texto-apoio" id="qtx-${q.id}">
     <span class="q-rot">Texto</span>
+    ${cabecalho.map(c => `<p class="q-texto-cab">${escapeHtml(c)}</p>`).join("")}
     ${paragrafos.map((p, i) => `<p id="qtp-${q.id}-${i + 1}" tabindex="-1">${numerar
       ? `<span class="q-par-n" aria-label="parágrafo ${i + 1}">¶ ${i + 1}</span>` : ""}${corpo(p, i)}</p>`).join("")}
     ${fonte ? `<p class="q-fonte">${escapeHtml(fonte)}</p>` : ""}
@@ -1878,13 +1914,13 @@ function ordinalParaNumero(ord, total) {
 }
 function ligarRefsTexto(q, html) {
   if (!q.textoApoio) return html;
-  const pars = partesTextoBase(q).paragrafos;
+  const { cabecalho, paragrafos: pars, numerar } = partesTextoBase(q);
   const n = pars.length;
-  if (!n) return html;
+  if (!n || RE_TRECHOS_AVULSOS.test(cabecalho[cabecalho.length - 1] || "")) return html;
   const periodos = pars.map(periodosDoParagrafo).map((c, i) => c ? c.length + 1 : 0); /* 0 = divisão duvidosa */
   const btn = (frase, onclick, destino) =>
     `<button type="button" class="q-ref" onclick="${onclick}" aria-label="${frase} (${destino})">${frase}</button>`;
-  const linkPar = (frase, k) => n >= 2 ? btn(frase, `irAoParagrafo('${q.id}',${k})`, `ir ao parágrafo ${k} do texto`) : null;
+  const linkPar = (frase, k) => numerar ? btn(frase, `irAoParagrafo('${q.id}',${k})`, `ir ao parágrafo ${k} do texto`) : null;
   const linkPer = (frase, k, s) => btn(frase, `irAoParagrafo('${q.id}',${k},${s})`, `ir ao período ${s} do parágrafo ${k}`);
   return html.split(/(<[^>]+>)/).map(parte => parte.startsWith("<") ? parte : parte.replace(RE_REF_TEXTO,
     (m, antes, frase, ordPerPar, ordPar1, ordPerTxt, ordPar2) => {

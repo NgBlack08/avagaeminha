@@ -8,6 +8,8 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**26/12/2026 — v7.345: rótulo, comando e título do texto-base não contam mais como parágrafo (commit e push pedidos pelo usuário).** `partesTextoBase` em `js/app.js` separa cabeçalho, parágrafos e fonte; autoria sem "Internet:" e "[...]" isolado também saem da contagem; trechos avulsos ficam sem ¶. Teste em `scripts/testes/texto-base.test.js`. Mantidos como estão por decisão do usuário: subtítulos no meio do texto e o poema "Socorro" (cada verso numerado).
+
 **26/12/2026 — v7.344, publicada com OK do usuário (worktree `../app-lote-estatistica`, sobre a v7.343 `0dce4d7`): lote 485, Redação oficial A–E (pedido do usuário).**
 - 28 inéditas da PC-PE (PCPE-71567 a 71594; próximo id 71595), fonte: Manual de Redação da Presidência, 3ª ed., caps. I e II. Gabaritos A6 B6 C6 D5 E5. Banco: 13.465 → 13.493; o assunto tem 56 livres. Lacuna em `js/data.js` atualizada.
 - Gerador em `../material/RadarDSO-PCPE/lote485/gerar.js` (2º argumento: texto do Manual, confere as citações): corrigir no gerador e regerar.
