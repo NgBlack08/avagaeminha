@@ -84,7 +84,7 @@ async function podeTrocarSimulado() {
 async function iniciarDezQuestoes(revisao) {
   if (!(await podeTrocarSimulado())) return;
   let fila;
-  if (revisao) fila = questoesDevidas().slice(0, 10);
+  if (revisao) fila = semPares(questoesDevidas(), 10);
   if (!fila || !fila.length) {
     const plano = planoEstudoDirigido();
     fila = (plano.fila.length ? plano.fila
@@ -100,7 +100,7 @@ async function iniciarDezQuestoes(revisao) {
 /* Ação do alerta C: 20 questões que o aluno nunca respondeu, da disciplina. */
 async function iniciarBlocoDisciplina(disciplina, n) {
   if (!(await podeTrocarSimulado())) return;
-  const fila = embaralhar(questoesDoEscopo().filter(q => q.disciplina === disciplina && !(APP_STATE.respostas[q.id] || []).length)).slice(0, n);
+  const fila = semPares(embaralhar(questoesDoEscopo().filter(q => q.disciplina === disciplina && !(APP_STATE.respostas[q.id] || []).length)), n);
   if (!fila.length) { navigate("planoestudo"); return; }
   await navigate("simulado");
   if (currentView !== "simulado") return;

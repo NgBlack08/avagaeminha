@@ -2399,7 +2399,7 @@ async function iniciarSimulado() {
     questoes = montarIntercalado(n, filtros, { evitarNovatos: simEvitarNovatos });
     if (!questoes.length) return mostrarAlerta("Amplie os filtros para incluir ao menos 5 questões de 3 assuntos diferentes.");
   } else if (modo === "revisao") {
-    questoes = embaralhar(questoesDevidas()).slice(0, n);
+    questoes = semPares(embaralhar(questoesDevidas()), n);
     if (!questoes.length) { await mostrarAlerta("Nenhuma revisão devida no momento. Bom sinal! Use o modo adaptativo."); return; }
   } else if (modo === "erradas") {
     questoes = montarSimulado(n, { ...filtros, somenteErradas: true });
@@ -2701,7 +2701,7 @@ function montarProva(n, filtros) {
      solicitado dentro do filtro, a prova sai menor, nunca completada
      com questões fora do filtro escolhido. */
   const pool = embaralhar(filtrarQuestoes(filtros || {}));
-  return pool.slice(0, Math.min(n, pool.length));
+  return semPares(pool, n);
 }
 
 async function iniciarProva() {
@@ -2739,7 +2739,7 @@ async function iniciarProva() {
     questoes = montarProva(n, filtros);
     if (!questoes.length) { await mostrarAlerta("Nenhuma questão encontrada com esses filtros."); return; }
     if (questoes.length < n) {
-      const ok = await mostrarConfirm(`Apenas ${questoes.length} questão(ões) encontradas com esses filtros (menos que as ${n} solicitadas). Iniciar a prova mesmo assim com ${questoes.length} questões?`, "Menos questões que o solicitado");
+      const ok = await mostrarConfirm(`Apenas ${questoes.length} questão(ões) encontradas com esses filtros, sem contar as repetidas (menos que as ${n} solicitadas). Iniciar a prova mesmo assim com ${questoes.length} questões?`, "Menos questões que o solicitado");
       if (!ok) return;
     }
     duracaoSeg = tempoSel === "auto" ? Math.round(questoes.length * 150) : +tempoSel * 60;
@@ -4389,14 +4389,13 @@ async function acaoQuadrante(disciplina, quad) {
   }
   let fila;
   if (quad === "rapido-errado") {
-    fila = embaralhar(d.ids["rapido-errado"].map(id => QUESTOES_POR_ID.get(id)).filter(Boolean)).slice(0, 10);
+    fila = semPares(embaralhar(d.ids["rapido-errado"].map(id => QUESTOES_POR_ID.get(id)).filter(Boolean)), 10);
   } else if (quad === "lento-certo") {
     /* Prioriza o formato da prova; se faltar item nele (o banco é quase todo
        C/E), completa com o outro formato da mesma disciplina. */
     fila = montarSimulado(10, { disciplina, formato: formatoPadraoSimulado() });
     if (fila.length < 10) {
-      const ja = new Set(fila.map(q => q.id));
-      fila = fila.concat(montarSimulado(30, { disciplina }).filter(q => !ja.has(q.id)).slice(0, 10 - fila.length));
+      fila = fila.concat(semPares(montarSimulado(30, { disciplina }), 10 - fila.length, fila));
     }
   }
   if (!fila?.length) { await mostrarAlerta("Não há questões disponíveis para esta ação agora."); return; }

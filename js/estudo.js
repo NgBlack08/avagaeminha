@@ -154,8 +154,15 @@ function montarIntercalado(n, filtros, opcoes = {}) {
   const capacidade = g => Math.min(g.length, cota);
   const escolhidos = grupos.sort((a,b) => capacidade(b) - capacidade(a) || prioridade(a[0],b[0])).slice(0,4);
   const fila = [];
-  for (let i = 0; fila.length < n; i++) {
-    const rodada = escolhidos.map(g => g[i]).filter(Boolean);
+  while (fila.length < n) {
+    const rodada = [];
+    /* Pula o item que repete ou espelha outro já na fila (semPares). */
+    for (const g of escolhidos) {
+      while (g.length) {
+        const q = g.shift();
+        if (!temParEm(q, fila) && !temParEm(q, rodada)) { rodada.push(q); break; }
+      }
+    }
     if (rodada.length < 2 && fila.length) break;
     fila.push(...rodada.slice(0, n - fila.length));
   }
@@ -191,7 +198,11 @@ function iniciarDiagnostico() {
   const temas = agruparItens(embaralhar(grupo), q => q.subassunto || q.assunto);
   const questoes = [];
   while (questoes.length < Math.min(10, grupo.length)) {
-    for (const tema of temas) if (tema.length && questoes.length < 10) questoes.push(tema.pop());
+    if (!temas.some(t => t.length)) break;
+    for (const tema of temas) if (tema.length && questoes.length < 10) {
+      const q = tema.pop();
+      if (!temParEm(q, questoes)) questoes.push(q);
+    }
   }
   SIM = { modo: "diagnostico", questoes, idx: 0, respostas: [], inicio: Date.now() };
   renderQuestaoSimulado();

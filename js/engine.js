@@ -1834,7 +1834,7 @@ function montarProvaOficial() {
          `formato: "ME"`; a PC-PE, `formatoProva: "ME"` (o treino no Banco
          continua em C/E, mas o caderno simula a prova). */
       const pool = embaralhar(filtrarQuestoes({ disciplina: c.nome, formato: ed.formatoProva || ed.formato || "CE" }));
-      const escolhidas = pool.slice(0, c.itens);
+      const escolhidas = semPares(pool, c.itens);
       if (escolhidas.length < c.itens) {
         faltantes.push({ disciplina: c.nome, previstos: c.itens, disponiveis: escolhidas.length });
       }
@@ -2550,7 +2550,7 @@ function montarFilaDoDia(foco, restantes) {
       }
       return !hist.length;
     });
-    for (const q of ordenar(pool).slice(0, n)) { usados.add(q.id); fila.push(q); }
+    for (const q of semPares(ordenar(pool), n, fila)) { usados.add(q.id); fila.push(q); }
   };
   /* Primeira passada respeita a cota de cada disciplina; a segunda completa
      o que sobrou quando alguma delas esgotou o próprio estoque. */
@@ -2748,6 +2748,64 @@ function pesoAdaptativo(q, ctx) {
   return Math.max(w, 0.1);
 }
 
+/* ---------------- Pares repetidos ou espelhados ----------------
+   O banco tem itens que cobram o mesmo ponto com quase as mesmas palavras,
+   muitos com gabaritos opostos: responder um entrega o outro. Eles não caem
+   juntos na mesma sessão; o que fica de fora continua no banco e pode sair
+   em outra. Itens que só dividem o texto-base não são par: as frases iguais
+   nos dois são descartadas antes de comparar. */
+const PAR_SIMILARIDADE_MIN = 0.45;
+/* Mesmo ponto com redação diferente, que a comparação não alcança
+   (professor, auditoria de 25/12/2026). */
+const PARES_MANUAIS = [
+  ["PCPE-56215", "PCPE-62706"], ["PCPE-37173", "PCPE-62718"],
+  ["PCPE-62711", "PCPE-62757"], ["PCPE-62702", "PCPE-62750"],
+];
+const PAR_CHAVES_MANUAIS = new Set(PARES_MANUAIS.flatMap(([a, b]) => [a + "|" + b, b + "|" + a]));
+/* Palavras vazias e o jargão de comando, comum a itens sem relação. */
+const PAR_IGNORADAS = new Set(("a o as os de da do das dos e em no na nos nas um uma que para por com se ao aos ser sao nao ou " +
+  "sua seu como mais pelo pela sobre entre item itens julgue julguem seguir seguinte seguintes acerca relacao respeito proximo " +
+  "situacao considerando correta correto corretamente alternativa assinale opcao prejuizo correcao gramatical sentido sentidos " +
+  "original originais coerencia coesao texto trecho substituido substituida substituir poderia seria seriam estariam mantida mantidas " +
+  "paragrafo periodo primeiro segundo terceiro quarto quinto ultimo vocabulo palavra expressao termo segmento").split(" "));
+const parFrasesCache = new Map();
+function parFrases(q) {
+  let f = parFrasesCache.get(q.id);
+  if (!f) {
+    const certa = q.tipo === "ME" ? ". " + ((q.alternativas || [])["ABCDE".indexOf(q.gabarito)] || "") : "";
+    f = String((q.enunciado || "") + certa).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/([.!?;:])\s+/g, "$1\n").split("\n")
+      .map(s => s.replace(/[^a-z0-9]+/g, " ").trim()).filter(Boolean)
+      .map(s => ({ s, palavras: s.split(" ").filter(w => w.length > 1 && !PAR_IGNORADAS.has(w)) }));
+    parFrasesCache.set(q.id, f);
+  }
+  return f;
+}
+function formamPar(a, b) {
+  if (a.id === b.id) return true;
+  if (PAR_CHAVES_MANUAIS.has(a.id + "|" + b.id)) return true;
+  if (a.disciplina !== b.disciplina) return false;
+  const fa = parFrases(a), fb = parFrases(b);
+  const sa = new Set(fa.map(f => f.s)), sb = new Set(fb.map(f => f.s));
+  const pa = new Set(fa.filter(f => !sb.has(f.s)).flatMap(f => f.palavras));
+  const pb = new Set(fb.filter(f => !sa.has(f.s)).flatMap(f => f.palavras));
+  if (!pa.size && !pb.size) return true;
+  let comuns = 0;
+  for (const w of pa) if (pb.has(w)) comuns++;
+  return comuns / (pa.size + pb.size - comuns) >= PAR_SIMILARIDADE_MIN;
+}
+function temParEm(q, lista) { return lista.some(x => formamPar(q, x)); }
+/* Primeiros `n` da lista, na ordem, sem dois que formem par entre si nem com
+   os de `ja`. Se só sobrarem pares, vem menos que `n`: a sessão sai menor. */
+function semPares(lista, n = lista.length, ja = []) {
+  const out = [];
+  for (const q of lista) {
+    if (out.length >= n) break;
+    if (!temParEm(q, out) && !temParEm(q, ja)) out.push(q);
+  }
+  return out;
+}
+
 /* Fisher–Yates: garante que toda geração de questões saia em ordem
    diferente, nunca repetindo a ordem de inserção do banco. */
 function embaralhar(arr) {
@@ -2795,7 +2853,7 @@ function montarSimulado(n, filtros) {
     let idx = 0;
     for (; idx < pesosCopy.length; idx++) { r -= pesosCopy[idx]; if (r <= 0) break; }
     idx = Math.min(idx, poolCopy.length - 1);
-    escolhidas.push(poolCopy[idx]);
+    if (!temParEm(poolCopy[idx], escolhidas)) escolhidas.push(poolCopy[idx]);
     poolCopy.splice(idx, 1); pesosCopy.splice(idx, 1);
   }
   return escolhidas;

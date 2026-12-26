@@ -8,6 +8,12 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**26/12/2026 — v7.338, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.337 `2fa5f3d`): pares repetidos ou espelhados não caem juntos no mesmo simulado (pedido do usuário).**
+- `formamPar`/`semPares` em `js/engine.js`: compara em tempo de sorteio, na mesma disciplina, as palavras do enunciado + alternativa certa, depois de tirar as frases iguais nos dois (texto-base) e o jargão de comando; limiar 0,45. `PARES_MANUAIS` = 4 pares do professor que a comparação não alcança. Vale para lotes novos sem cadastro.
+- Medido: 1.108 pares no banco, 504 na trilha PC-PE. Prova oficial sorteada com par: 8 de 200 antes, 0 de 100 depois.
+- Aplicado em: Modo Prova (oficial e livre), duelo, simulados (todos os modos), fila do dia, bloco de disciplina, pré-teste e erros rápidos. Se só sobrar o par, a sessão sai menor. Fora: Banco, "Erros com certeza", caderno real de 2023 e campanha (jornada).
+- Testes em `scripts/testes/pares.test.js`. Nenhuma questão mudou; Supabase não muda.
+
 **26/12/2026 — v7.337, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.336): alternativa certa encurtada em 198 inéditas das outras disciplinas (pedido do usuário).**
 - Medido por disciplina: nas inéditas A–E a certa era a mais longa em 38% (420 de 1.113); agora 20% (222). Nas de prova real já era 21% e não foram tocadas. Mexidas: TI 53, Penal 40, Português 40, Constitucional 26, Processo Penal 24, Administrativo 15. Nenhum gabarito, distrator ou enunciado mudou; Supabase não muda. 41 comentários ajustados.
 - Teste em `anexo-auditoria.test.js`: teto de 25% por disciplina com 50+ inéditas. Specs dos lotes NÃO corrigidos: regerar os lotes 224, 233, 238, 241, 247, 254, 265, 273, 275, 283, 285, 293, 294, 302, 303, 311, 312, 321, 330, 331, 338, 339, 345, 346, 352, 353, 358, 359, 363, 364, 368, 369, 373, 391, 394, 397, 400, 403, 406, 407, 410, 412, 413, 415, 416, 418, 419, 421, 423, 433, 435, 437, 439, 441, 443, 445, 456, 457, 458, 459, 460, 461, 482 desfaz o encurtamento.
