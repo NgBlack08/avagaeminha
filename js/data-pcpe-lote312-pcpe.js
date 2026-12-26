@@ -98,7 +98,7 @@ const QUESTOES_PCPE_LOTE312 = [
     "probReaparecer": 0.65,
     "enunciado": "Um agente precisa padronizar uma apresentação do Microsoft PowerPoint do Microsoft 365 com 40 slides, de modo que o brasão da instituição apareça na mesma posição em todos os slides e que a fonte de todos os títulos seja alterada de uma só vez.\n\nAcerca dos recursos do PowerPoint, assinale a opção correta.",
     "alternativas": [
-      "Ao inserir o brasão e alterar a fonte do título no Slide Mestre, acessado pela guia Exibir, as alterações são aplicadas aos layouts vinculados a esse mestre e, consequentemente, aos slides que utilizam esses layouts.",
+      "As alterações feitas no Slide Mestre, acessado pela guia Exibir, aplicam-se aos layouts vinculados a ele e aos slides que utilizam esses layouts.",
       "O modo de exibição Classificação de Slides é o mais indicado para editar o texto dos espaços reservados de cada slide, pois exibe os slides individualmente e em tamanho ampliado.",
       "Os efeitos disponíveis na guia Transições definem a forma como os objetos de um slide, como textos e imagens, entram, se movem ou saem durante a apresentação.",
       "A tecla F5 inicia a apresentação a partir do slide selecionado, enquanto a combinação SHIFT + F5 inicia a apresentação sempre a partir do primeiro slide.",
@@ -138,7 +138,7 @@ const QUESTOES_PCPE_LOTE312 = [
     "enunciado": "O sistema de nomes de domínio (DNS) é um dos componentes fundamentais para o funcionamento da internet, permitindo a tradução entre nomes de domínio e endereços IP.\n\nAssinale a opção que descreve corretamente a função do protocolo DNS (Domain Name System).",
     "alternativas": [
       "Criptografar o tráfego de dados entre o navegador e o servidor web, garantindo a confidencialidade da comunicação.",
-      "Traduzir nomes de domínio (como www.exemplo.com.br) em endereços IP correspondentes, permitindo a localização de servidores na rede.",
+      "Traduzir nomes de domínio (como www.exemplo.com.br) nos endereços IP correspondentes.",
       "Atribuir dinamicamente endereços IP aos dispositivos conectados a uma rede local.",
       "Estabelecer um túnel criptografado entre dois pontos de uma rede, permitindo o acesso remoto seguro.",
       "Filtrar pacotes de rede com base em regras predefinidas, bloqueando acessos não autorizados."
@@ -179,7 +179,7 @@ const QUESTOES_PCPE_LOTE312 = [
       "O endereço IPv4 é composto por 128 bits, enquanto o IPv6 utiliza apenas 32 bits.",
       "Uma rede LAN (Local Area Network) caracteriza-se por interligar dispositivos entre diferentes países e continentes.",
       "As redes sem fio Wi-Fi seguem o padrão IEEE 802.3, o mesmo utilizado nas redes Ethernet cabeadas.",
-      "O endereço IPv4 é composto por 32 bits, representados por quatro octetos em notação decimal (ex.: 192.168.1.1), ao passo que o IPv6 utiliza 128 bits.",
+      "O endereço IPv4 é composto por 32 bits, ao passo que o IPv6 utiliza 128 bits.",
       "O IPv6 foi criado para reduzir o número de endereços disponíveis em relação ao IPv4, tornando a Internet mais restrita."
     ],
     "gabarito": "D",
@@ -255,7 +255,7 @@ const QUESTOES_PCPE_LOTE312 = [
     "alternativas": [
       "Dispensa o uso de senha para o acesso à conta do usuário",
       "Garante que o computador do usuário esteja livre de vírus",
-      "É criptografada, o que dificulta a leitura dos dados por quem intercepte o tráfego",
+      "É criptografada, o que dificulta a leitura por terceiros",
       "Ocorre exclusivamente dentro de uma intranet corporativa",
       "Impede que o sítio grave cookies no computador do usuário"
     ],
@@ -295,7 +295,7 @@ const QUESTOES_PCPE_LOTE312 = [
       "O endereço IPv4 é composto por 128 bits, representados por oito grupos de dígitos hexadecimais separados por dois-pontos.",
       "O DNS realiza a resolução de nomes a partir de uma base centralizada em um único servidor mundial, arranjo que assegura a inexistência de divergências entre as respostas fornecidas.",
       "As faixas 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16 correspondem a endereços públicos, roteáveis diretamente na internet e atribuídos individualmente a cada equipamento de uma rede local.",
-      "O DNS traduz nomes de domínio em endereços IP, operando por padrão na porta 53, ao passo que o DHCP atribui automaticamente aos hosts da rede parâmetros como endereço IP, máscara de sub-rede e gateway padrão.",
+      "O DNS traduz nomes de domínio em endereços IP, ao passo que o DHCP atribui automaticamente aos hosts parâmetros como endereço IP e máscara de sub-rede.",
       "O DHCP tem por função converter o endereço físico MAC de uma interface em endereço IP definitivo e imutável, que acompanha o equipamento em qualquer rede a que venha a se conectar."
     ],
     "gabarito": "D",
@@ -411,7 +411,7 @@ const QUESTOES_PCPE_LOTE312 = [
     "alternativas": [
       "A intranet, por ser uma rede corporativa interna, não pode utilizar o protocolo TCP/IP nem navegadores, empregando tecnologia totalmente distinta da Internet.",
       "A extranet é sinônimo de Internet, caracterizando-se pelo acesso público e irrestrito a qualquer usuário da rede mundial.",
-      "A intranet é uma rede privada corporativa que utiliza as mesmas tecnologias da Internet (TCP/IP, navegadores e servidores web), porém com acesso restrito aos membros da organização.",
+      "A intranet é uma rede privada que utiliza as mesmas tecnologias da Internet, porém com acesso restrito aos membros da organização.",
       "A Internet é uma rede privada, mantida e controlada por uma única empresa mundial, que concede acesso apenas a assinantes cadastrados.",
       "A extranet é uma rede totalmente isolada, sem qualquer comunicação com usuários externos à organização."
     ],

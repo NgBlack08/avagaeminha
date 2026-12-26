@@ -296,7 +296,7 @@ const QUESTOES_PCPE_LOTE403 = [
       "As áreas situadas nas ilhas oceânicas e costeiras pertencem integralmente à União, de modo que nenhuma delas pode figurar entre os bens do Estado.",
       "Incluem-se entre os bens do Estado as áreas, nas ilhas oceânicas e costeiras, que estiverem no domínio dos Municípios nele situados.",
       "Incluem-se entre os bens do Estado as áreas, nas ilhas oceânicas e costeiras, que estiverem sob domínio de terceiros particulares.",
-      "Incluem-se entre os bens do Estado as áreas, nas ilhas oceânicas e costeiras, que estiverem no seu domínio, excluídas as da União, dos Municípios ou de terceiros.",
+      "Incluem-se entre os bens do Estado as áreas, nas ilhas oceânicas e costeiras, que estiverem no seu domínio.",
       "O Estado não possui bens em ilhas oceânicas e costeiras, pois essas áreas se repartem apenas entre a União, os Municípios e terceiros."
     ],
     "gabarito": "D",
@@ -450,7 +450,7 @@ const QUESTOES_PCPE_LOTE403 = [
     "enunciado": "Acerca do regime constitucional das jazidas, dos demais recursos minerais e dos potenciais de energia hidráulica, assinale a alternativa correta, nos termos da Constituição Federal.",
     "alternativas": [
       "As jazidas, em lavra ou não, pertencem ao proprietário do solo, garantida ao concessionário a propriedade do produto da lavra.",
-      "As jazidas, em lavra ou não, são propriedade distinta da do solo e pertencem à União, assegurada ao proprietário do solo participação nos resultados da lavra.",
+      "As jazidas pertencem à União, assegurada ao proprietário do solo participação nos resultados da lavra.",
       "As jazidas pertencem à União, a quem também pertence o produto da lavra, ainda que a lavra seja realizada por concessionário.",
       "Pertencendo as jazidas à União, não é assegurada ao proprietário do solo participação nos resultados da lavra.",
       "Os potenciais de energia hidráulica, ao contrário das jazidas, integram a propriedade do solo para efeito de exploração ou aproveitamento."

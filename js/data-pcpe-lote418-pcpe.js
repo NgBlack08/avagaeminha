@@ -139,7 +139,7 @@ const QUESTOES_PCPE_LOTE418 = [
     "alternativas": [
       "contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público.",
       "nomeação para cargos em comissão de livre indicação vinculados ao órgão administrador do sistema penal.",
-      "transformação dos cargos isolados, dos cargos de carreira dos atuais agentes penitenciários e dos cargos públicos equivalentes.",
+      "transformação dos cargos dos atuais agentes penitenciários e dos cargos públicos equivalentes.",
       "redistribuição de policiais militares e civis que já exerciam funções de guarda nas unidades prisionais.",
       "delegação do serviço a empresas privadas especializadas na vigilância e custódia de estabelecimentos penais."
     ],
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE418 = [
       "palavraCritica": "preenchimento do quadro de servidores das polícias penais"
     },
     "comentario": {
-      "resolucao": "C. Concurso público e transformação dos cargos de agentes penitenciários e equivalentes.\n\nAlternativa por alternativa:\nA) Errada: A emenda não prevê contratação temporária.\nB) Errada: Não há preenchimento por cargos em comissão.\nC) Certa: É a redação do art. 4º da emenda.\nD) Errada: Não há redistribuição de policiais militares ou civis.\nE) Errada: A custódia policial não é delegada a empresas.",
+      "resolucao": "C. Concurso público e transformação dos cargos de agentes penitenciários e equivalentes.\n\nAlternativa por alternativa:\nA) Errada: A emenda não prevê contratação temporária.\nB) Errada: Não há preenchimento por cargos em comissão.\nC) Certa: É a regra do art. 4º da emenda.\nD) Errada: Não há redistribuição de policiais militares ou civis.\nE) Errada: A custódia policial não é delegada a empresas.",
       "fundamento": "EC 104/2019, art. 4º\n\nA Emenda Constitucional 104/2019 criou as polícias penais federal, estaduais e distrital. Seu art. 4º prevê que o preenchimento do quadro de servidores das polícias penais será feito, exclusivamente, por meio de concurso público e por meio da transformação dos cargos isolados, dos cargos de carreira dos atuais agentes penitenciários e dos cargos públicos equivalentes. A transformação aproveitou quem já exercia a função em cargos próprios, sem nova seleção, enquanto os ingressos futuros dependem de concurso. Terceirizados não são transformados.",
       "macete": "Concurso ou transformação dos agentes.",
       "erroComum": "Lembrar apenas do concurso e ignorar a transformação.",

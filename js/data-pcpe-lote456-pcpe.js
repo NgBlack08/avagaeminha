@@ -451,7 +451,7 @@ const QUESTOES_PCPE_LOTE456 = [
     "alternativas": [
       "O Direito Administrativo é ramo do Direito Privado, pois regula predominantemente relações patrimoniais entre particulares e a Administração Pública.",
       "A jurisprudência, por decorrer da atuação do Poder Judiciário, é considerada fonte primária do Direito Administrativo e possui, em regra, força normativa originária equivalente à lei.",
-      "A lei, em sentido amplo, é considerada a principal fonte primária do Direito Administrativo, pois inova de forma originária o ordenamento jurídico, criando normas para a Administração Pública e para os administrados.",
+      "A lei, em sentido amplo, é a principal fonte primária do Direito Administrativo, pois inova de forma originária o ordenamento jurídico.",
       "A doutrina é fonte formal primária do Direito Administrativo, pois cria diretamente normas jurídicas obrigatórias para a Administração Pública.",
       "Os costumes administrativos podem contrariar a lei quando representarem prática reiterada da Administração Pública e forem aceitos pelos administrados."
     ],

@@ -143,7 +143,7 @@ const QUESTOES_PCPE_LOTE443 = [
     "enunciado": "De acordo com a estruturação argumentativa do texto, o autor expõe uma dinâmica comportamental no ambiente corporativo. Sobre essa dinâmica, assinale a afirmativa correta.",
     "alternativas": [
       "O ato de cessar o sorriso no trabalho é apresentado pelo autor como uma imposição regulamentar explícita das organizações.",
-      "O autor estabelece uma relação de proporcionalidade direta entre a elevação da posição hierárquica e a supressão da manifestação de alegria.",
+      "O autor relaciona diretamente a elevação da posição hierárquica à supressão da manifestação de alegria.",
       "A confusão entre bom humor e futilidade é descrita como um fenômeno restrito aos colaboradores de nível operacional.",
       "O texto demonstra que a ausência de riso é o único fator determinante para que um profissional seja considerado comprometido.",
       "A associação entre sorriso e falta de seriedade é defendida pelo autor como um mecanismo necessário para a eficiência laboral."
@@ -349,7 +349,7 @@ const QUESTOES_PCPE_LOTE443 = [
     "alternativas": [
       "A investigação criminal foca exclusivamente em crimes que ainda não aconteceram.",
       "O conceito de \"passado\" para o investigador é estático e ignora as condutas atuais.",
-      "O trabalho investigativo atua na prevenção, transformando o futuro em objeto de análise presente.",
+      "O trabalho investigativo também atua na prevenção, com atenção ao futuro.",
       "A inteligência policial foca no passado, enquanto a investigação foca no futuro.",
       "A repressão ao crime organizado descarta a análise de tendências e eventos futuros."
     ],

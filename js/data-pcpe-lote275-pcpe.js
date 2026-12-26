@@ -24,7 +24,7 @@ const QUESTOES_PCPE_LOTE275 = [
       "O BitLocker é o antivírus nativo do Windows 11, responsável por identificar códigos maliciosos por meio de assinaturas atualizadas periodicamente e por colocá-los em quarentena.",
       "O Firewall do Microsoft Defender atua removendo códigos maliciosos já instalados no equipamento, a partir da comparação dos arquivos do disco com uma base de assinaturas mantida pelo fabricante.",
       "O Windows Hello armazena obrigatoriamente as imagens biométricas do usuário em servidores do fabricante, de modo que o reconhecimento facial somente funciona quando o equipamento está conectado à internet.",
-      "O BitLocker é o recurso nativo de criptografia de unidade de disco do Windows, que protege os dados gravados contra acesso não autorizado em caso de furto do equipamento, podendo apoiar-se no chip TPM para o armazenamento e a liberação das chaves de criptografia."
+      "O BitLocker é o recurso nativo de criptografia de unidade do Windows, que protege os dados em caso de furto do equipamento e pode usar o chip TPM para proteger as chaves."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -59,7 +59,7 @@ const QUESTOES_PCPE_LOTE275 = [
     "probReaparecer": 0.65,
     "enunciado": "O Gerenciador de Tarefas do Windows 11 é uma ferramenta de monitoramento e controle do sistema. Acerca desse recurso, assinale a alternativa correta.",
     "alternativas": [
-      "O Gerenciador de Tarefas permite encerrar, por meio do botão Finalizar tarefa, aplicativos que estejam travados ou sem resposta.",
+      "O botão Finalizar tarefa permite encerrar aplicativos travados ou sem resposta.",
       "O atalho de teclado que abre diretamente o Gerenciador de Tarefas é Ctrl + C.",
       "A guia Desempenho é utilizada para desinstalar programas instalados no computador.",
       "O Gerenciador de Tarefas não exibe informações sobre o uso de CPU e de memória.",

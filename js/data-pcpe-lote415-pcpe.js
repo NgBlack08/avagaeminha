@@ -178,7 +178,7 @@ const QUESTOES_PCPE_LOTE415 = [
     "alternativas": [
       "O prazo de sessenta dias contado da publicação da medida provisória não se suspende durante os períodos de recesso do Congresso Nacional.",
       "As medidas provisórias terão sua votação iniciada no Senado Federal, cabendo à comissão mista de Deputados e Senadores examiná-las e sobre elas emitir parecer.",
-      "Não apreciada a medida provisória em até quarenta e cinco dias contados de sua publicação, entrará ela em regime de urgência, subsequentemente, em cada uma das Casas do Congresso Nacional, ficando sobrestadas, até que se ultime a votação, todas as demais deliberações legislativas da Casa em que estiver tramitando.",
+      "Não apreciada em até quarenta e cinco dias contados de sua publicação, a medida provisória entrará em regime de urgência, subsequentemente, em cada uma das Casas do Congresso Nacional.",
       "É admitida a reedição, na mesma sessão legislativa, de medida provisória que tenha perdido sua eficácia por decurso de prazo, desde que demonstrados novos pressupostos de relevância e urgência.",
       "É vedada a edição de medidas provisórias sobre matéria relativa a direito tributário e a direito civil."
     ],
@@ -372,7 +372,7 @@ const QUESTOES_PCPE_LOTE415 = [
     "enunciado": "O Conselho Nacional de Justiça (CNJ) exerce importante função no controle da atuação administrativa e financeira do Poder Judiciário, sem substituir a atividade jurisdicional desempenhada pelos órgãos judiciais. Considerando as competências constitucionais do CNJ, assinale a alternativa correta.",
     "alternativas": [
       "Compete ao CNJ revisar decisões judiciais proferidas pelos tribunais e reformá-las sempre que entender necessário.",
-      "O CNJ exerce controle da atuação administrativa e financeira do Poder Judiciário, bem como do cumprimento dos deveres funcionais dos magistrados, não lhe competindo rever o conteúdo das decisões jurisdicionais",
+      "O CNJ exerce o controle da atuação administrativa e financeira do Poder Judiciário e do cumprimento dos deveres funcionais dos magistrados, sem rever decisões jurisdicionais",
       "O CNJ integra o Supremo Tribunal Federal e exerce competência jurisdicional originária para processar e julgar magistrados por crimes comuns.",
       "O CNJ possui competência para declarar a inconstitucionalidade de leis e atos normativos quando verificar incompatibilidade com a Constituição Federal.",
       "Compete ao CNJ substituir os tribunais na condução de processos administrativos disciplinares instaurados contra magistrados, assumindo obrigatoriamente todos os procedimentos em andamento."
@@ -453,7 +453,7 @@ const QUESTOES_PCPE_LOTE415 = [
       "Durante o Estado de Sítio, o Congresso Nacional poderá suspender suas atividades legislativas, retornando ao funcionamento apenas após o término da medida excepcional.",
       "O decreto que institui o Estado de Sítio dispensa a indicação das garantias constitucionais que permanecerão suspensas, podendo essas restrições ser definidas posteriormente pelo Poder Executivo.",
       "O Estado de Sítio possui duração inicial máxima de sessenta dias em qualquer hipótese, admitindo-se uma única prorrogação por igual período.",
-      "O Presidente da República somente poderá decretar o Estado de Sítio após ouvir o Conselho da República e o Conselho de Defesa Nacional, obter autorização prévia do Congresso Nacional e expedir decreto indicando sua duração, as garantias constitucionais suspensas e as medidas necessárias à execução."
+      "O Presidente da República ouvirá o Conselho da República e o Conselho de Defesa Nacional e dependerá de autorização do Congresso Nacional para decretar o Estado de Sítio."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE415 = [
       "palavraCritica": "O Estado de Sítio consiste em medida excepcional"
     },
     "comentario": {
-      "resolucao": "E. Exige oitivas, autorização prévia do Congresso e decreto detalhado.\n\nAlternativa por alternativa:\nA) Errada: A autorização do Congresso é indispensável.\nB) Errada: O Congresso permanece em funcionamento.\nC) Errada: O decreto indica as garantias suspensas.\nD) Errada: O prazo e a prorrogação variam conforme a hipótese.\nE) Certa: Reúne consulta, autorização e conteúdo do decreto.",
+      "resolucao": "E. Exige oitivas, autorização prévia do Congresso e decreto detalhado.\n\nAlternativa por alternativa:\nA) Errada: A autorização do Congresso é indispensável.\nB) Errada: O Congresso permanece em funcionamento.\nC) Errada: O decreto indica as garantias suspensas.\nD) Errada: O prazo e a prorrogação variam conforme a hipótese.\nE) Certa: Reúne a consulta aos conselhos e a autorização do Congresso.",
       "fundamento": "Arts. 137 a 140 da Constituição\n\nPara o estado de sítio, o Presidente ouve o Conselho da República e o Conselho de Defesa Nacional e solicita autorização ao Congresso, que decide por maioria absoluta. O decreto indica duração, normas de execução e garantias constitucionais suspensas. No caso de comoção grave ou ineficácia do estado de defesa, não pode exceder trinta dias, nem ser prorrogado por mais de trinta de cada vez; em guerra ou agressão armada, pode durar enquanto ela persistir. O Congresso continua funcionando até o fim das medidas coercitivas.",
       "macete": "Sítio: ouve, pede autorização, decreta.",
       "erroComum": "Confundir com o estado de defesa, que é aprovado depois.",

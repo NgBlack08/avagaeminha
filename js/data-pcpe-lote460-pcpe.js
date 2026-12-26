@@ -62,7 +62,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública qualquer ação ou omissão que viole os deveres de honestidade, imparcialidade, legalidade e lealdade às instituições.",
       "Configura improbidade a mera nomeação ou indicação política por parte dos detentores de mandatos eletivos, independentemente da aferição de dolo com finalidade ilícita por parte do agente.",
       "Os atos de improbidade que atentam contra os princípios da administração pública independem de lesividade relevante ao bem jurídico tutelado para serem passíveis de sancionamento.",
-      "Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por uma das condutas expressamente arroladas no art. 11 da Lei.",
+      "Constitui essa espécie de improbidade a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por uma das condutas arroladas no art. 11 da Lei.",
       "O enquadramento de conduta funcional na categoria dos atos que atentam contra os princípios da administração pública dispensa a indicação das normas constitucionais, legais ou infralegais violadas."
     ],
     "gabarito": "D",
@@ -141,7 +141,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "A multa pode ser aumentada até o triplo, se o juiz considerar que, em virtude da situação econômica do réu, o valor calculado na forma dos incisos I, II e III do caput é ineficaz para reprovação e prevenção do ato de improbidade.",
       "No caso de atos de menor ofensa aos bens jurídicos tutelados pela Lei, a sanção limitar-se-á à aplicação de multa, ficando afastados, nessa hipótese, o ressarcimento do dano e a perda dos valores obtidos.",
       "As sanções previstas no art. 12 podem ser executadas provisoriamente a partir da decisão colegiada que confirmar a condenação, ainda que pendente de julgamento recurso interposto pelo réu.",
-      "As sanções previstas no art. 12 somente poderão ser executadas após o trânsito em julgado da sentença condenatória, computando-se retroativamente, para efeito de contagem do prazo da suspensão dos direitos políticos, o intervalo de tempo entre a decisão colegiada e o trânsito em julgado."
+      "As sanções previstas no art. 12 somente poderão ser executadas após o trânsito em julgado da sentença condenatória."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE460 = [
       "palavraCritica": "regime de aplicação e de execução das sanções"
     },
     "comentario": {
-      "resolucao": "E. Só se executa após o trânsito, contando o tempo entre o acórdão e o trânsito.\n\nAlternativa por alternativa:\nA) Errada: As sanções podem ser isoladas.\nB) Errada: A multa pode chegar até o dobro, e não o triplo.\nC) Errada: O ressarcimento e a perda dos valores não são afastados.\nD) Errada: Não há execução provisória.\nE) Certa: Descreve o art. 12, §§ 9º e 10.",
+      "resolucao": "E. Só se executa após o trânsito, contando o tempo entre o acórdão e o trânsito.\n\nAlternativa por alternativa:\nA) Errada: As sanções podem ser isoladas.\nB) Errada: A multa pode chegar até o dobro, e não o triplo.\nC) Errada: O ressarcimento e a perda dos valores não são afastados.\nD) Errada: Não há execução provisória.\nE) Certa: Descreve o art. 12, § 9º.",
       "fundamento": "Lei 8.429/1992, art. 12, §§ 2º, 5º, 9º e 10\n\nA multa pode ser elevada até o dobro quando ineficaz diante da situação econômica do réu. Em atos de menor ofensa, a sanção se limita à multa, sem prejuízo do ressarcimento e da perda dos valores. As sanções só podem ser executadas após o trânsito em julgado, e, para contar a suspensão dos direitos políticos, computa-se retroativamente o tempo entre a decisão colegiada e o trânsito, evitando punir duas vezes.  A sentença deve indicar a dosimetria e justificar cada sanção escolhida para o caso. Atenção: o art. 12, § 10, foi questionado na ADI 7.236, julgada pelo STF em 2026; a questão cobra a letra da lei. Confira o acórdão antes da prova.",
       "macete": "Sem execução provisória.",
       "erroComum": "Aceitar o triplo na multa.",
@@ -294,7 +294,7 @@ const QUESTOES_PCPE_LOTE460 = [
     "enunciado": "À luz do tema fixado nas definições legais da Lei nº 14.133/2021 (Lei de Licitações e Contratos Administrativos), é possível dizer que:",
     "alternativas": [
       "A definição legal de órgão abrange exclusivamente as pessoas jurídicas dotadas de autonomia financeira e personalidade jurídica própria.",
-      "Considera-se agente público o indivíduo que exerce cargo, emprego ou função na Administração Pública, independentemente de o vínculo decorrer de eleição, nomeação, designação ou contratação.",
+      "Agente público é o indivíduo que exerce cargo, emprego ou função na Administração Pública, seja o vínculo decorrente de eleição, nomeação ou contratação.",
       "O conceito de Administração restringe-se às fundações públicas, excluindo do seu alcance os órgãos que compõem a estrutura direta do Estado.",
       "O termo entidade refere-se unicamente às unidades desprovidas de personalidade jurídica integrantes da estrutura interna do poder público.",
       "A Administração Pública abrange tão somente a estrutura direta da União, excluídos os Estados, o Distrito Federal, os Municípios e as entidades da administração indireta."

@@ -101,7 +101,7 @@ const QUESTOES_PCPE_LOTE368 = [
       "O backup diferencial copia somente os arquivos criados ou alterados desde o último backup diferencial realizado, o que torna cada cópia progressivamente menor ao longo da semana.",
       "A estratégia conhecida como regra 3-2-1 recomenda manter três cópias dos dados na mesma mídia e no mesmo local físico, de modo a facilitar a restauração imediata em caso de incidente.",
       "O espelhamento de discos em RAID 1 substitui integralmente a política de backup, uma vez que protege os dados contra exclusão acidental, corrupção lógica e ação de ransomware.",
-      "O backup incremental copia apenas os arquivos criados ou alterados desde o último backup de qualquer tipo, o que reduz o tempo de cópia, mas exige, na restauração, o último backup completo somado a todos os incrementais posteriores, na ordem em que foram gerados.",
+      "O backup incremental copia apenas os arquivos criados ou alterados desde o último backup de qualquer tipo, mas a restauração exige o completo e todos os incrementais posteriores.",
       "O backup completo, por copiar todos os arquivos selecionados, é o mais rápido de executar e o mais lento de restaurar entre as três modalidades tradicionais."
     ],
     "gabarito": "D",

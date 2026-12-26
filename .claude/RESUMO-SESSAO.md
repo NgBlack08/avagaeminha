@@ -8,6 +8,10 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**26/12/2026 — v7.337, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.336): alternativa certa encurtada em 198 inéditas das outras disciplinas (pedido do usuário).**
+- Medido por disciplina: nas inéditas A–E a certa era a mais longa em 38% (420 de 1.113); agora 20% (222). Nas de prova real já era 21% e não foram tocadas. Mexidas: TI 53, Penal 40, Português 40, Constitucional 26, Processo Penal 24, Administrativo 15. Nenhum gabarito, distrator ou enunciado mudou; Supabase não muda. 41 comentários ajustados.
+- Teste em `anexo-auditoria.test.js`: teto de 25% por disciplina com 50+ inéditas. Specs dos lotes NÃO corrigidos: regerar os lotes 224, 233, 238, 241, 247, 254, 265, 273, 275, 283, 285, 293, 294, 302, 303, 311, 312, 321, 330, 331, 338, 339, 345, 346, 352, 353, 358, 359, 363, 364, 368, 369, 373, 391, 394, 397, 400, 403, 406, 407, 410, 412, 413, 415, 416, 418, 419, 421, 423, 433, 435, 437, 439, 441, 443, 445, 456, 457, 458, 459, 460, 461, 482 desfaz o encurtamento.
+
 **26/12/2026 — v7.336, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.335): alternativa certa encurtada em 60 inéditas de Legislação de PE (pedido do usuário).**
 - A certa era a mais longa em 90 das 143 A–E de PE; agora em 30 (21%; acaso = 20%). Nenhum gabarito, distrator ou enunciado mudou; Supabase não muda. Comentário da certa ajustado onde citava trecho cortado. Teste de proporção em `anexo-auditoria.test.js`.
 - Specs dos lotes NÃO corrigidos: regerar 243, 256, 267, 277, 287, 296, 305, 314, 323, 332, 340 ou 347 desfaz o encurtamento.

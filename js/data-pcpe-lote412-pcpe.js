@@ -217,7 +217,7 @@ const QUESTOES_PCPE_LOTE412 = [
     "alternativas": [
       "A sustação da ação penal depende de decisão do Supremo Tribunal Federal, após manifestação favorável da maioria absoluta de seus ministros.",
       "O pedido de sustação somente poderá ser formulado pelo próprio parlamentar acusado, sendo vedada a iniciativa por partido político.",
-      "Recebida a denúncia, o Supremo Tribunal Federal dará ciência à Casa Legislativa competente, que poderá sustar o andamento da ação penal mediante iniciativa de partido político nela representado e aprovação pela maioria de seus membros.",
+      "Recebida a denúncia, a Casa respectiva, por iniciativa de partido nela representado e pelo voto da maioria de seus membros, poderá sustar a ação.",
       "A sustação da ação penal poderá ser requerida apenas antes do recebimento da denúncia pelo Supremo Tribunal Federal.",
       "A sustação da ação penal extingue definitivamente a pretensão punitiva estatal e impede a retomada do processo após o término do mandato parlamentar."
     ],
@@ -333,7 +333,7 @@ const QUESTOES_PCPE_LOTE412 = [
     "enunciado": "À luz da Constituição Federal, que disciplina as comissões parlamentares de inquérito no âmbito do Poder Legislativo federal, assinale a opção correta a respeito dos poderes, dos requisitos de criação e do objeto dessas comissões.",
     "alternativas": [
       "As comissões parlamentares de inquérito detêm exclusivamente os poderes previstos nos regimentos internos das respectivas Casas, não lhes sendo atribuídos poderes de investigação próprios das autoridades judiciais.",
-      "As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas mediante requerimento de um terço dos membros da Casa respectiva, para a apuração de fato determinado e por prazo certo.",
+      "As comissões parlamentares de inquérito, com poderes de investigação próprios das autoridades judiciais, serão criadas mediante requerimento de um terço dos membros da Casa, para a apuração de fato determinado e por prazo certo.",
       "As comissões parlamentares de inquérito, dotadas de poderes de investigação próprios das autoridades judiciais, serão criadas mediante requerimento da maioria absoluta dos membros da Casa respectiva, para a apuração de fato determinado e por prazo certo.",
       "As comissões parlamentares de inquérito, dotadas de poderes de investigação próprios das autoridades judiciais, serão criadas mediante requerimento de um terço de seus membros para a apuração de fato determinado, sem prazo previamente definido de funcionamento.",
       "As comissões parlamentares de inquérito serão criadas mediante requerimento de dois terços dos membros da Casa respectiva, cabendo-lhes encaminhar suas conclusões, se for o caso, ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores."

@@ -141,7 +141,7 @@ const QUESTOES_PCPE_LOTE293 = [
       "Nos atestados de antecedentes que lhe forem solicitados, a autoridade policial poderá mencionar anotações referentes à instauração de inquérito contra os requerentes, desde que exista condenação anterior.",
       "O acesso do defensor aos autos do inquérito compreende as diligências em andamento ainda não documentadas, sob pena de violação da ampla defesa.",
       "O sigilo assegurado no inquérito impede o acesso aos autos pelo Ministério Público e pelo Poder Judiciário até a conclusão do relatório final.",
-      "A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade, sendo direito do defensor, no interesse do representado, o acesso amplo aos elementos de prova já documentados que digam respeito ao exercício do direito de defesa."
+      "É direito do defensor, no interesse do representado, o acesso amplo aos elementos de prova já documentados que digam respeito ao exercício do direito de defesa."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE293 = [
       "palavraCritica": "sigilo do inquérito policial e os seus limites"
     },
     "comentario": {
-      "resolucao": "E. A autoridade deve resguardar o sigilo necessário da investigação, e o defensor pode consultar os elementos de prova já documentados que sejam relevantes para a defesa do representado. A resposta E reúne a regra do CPP e o limite estabelecido pela Súmula Vinculante 14.\n\nAlternativa por alternativa:\nA) Errada: O defensor tem direito de acesso ao acervo já documentado que interesse à defesa. A reserva de publicidade convive com essa prerrogativa.\nB) Errada: O parágrafo único do art. 20 proíbe mencionar a instauração de inquérito no atestado solicitado. A regra deixou de comportar a ressalva histórica ligada a condenação anterior.\nC) Errada: A súmula protege o acesso à prova já documentada. O Estatuto da Advocacia permite delimitar o exame das diligências em andamento ainda sem documentação quando houver risco à sua finalidade.\nD) Errada: O Ministério Público exerce funções de investigação ou controle externo e o Judiciário decide matérias sujeitas à reserva de jurisdição. O sigilo do procedimento é compatível com esse acesso institucional.\nE) Certa: O acesso é amplo quanto ao acervo já documentado que diga respeito ao direito de defesa, enquanto o sigilo persiste onde for necessário à investigação ou ao interesse da sociedade.",
+      "resolucao": "E. A autoridade deve resguardar o sigilo necessário da investigação, e o defensor pode consultar os elementos de prova já documentados que sejam relevantes para a defesa do representado. A resposta E traz o limite estabelecido pela Súmula Vinculante 14.\n\nAlternativa por alternativa:\nA) Errada: O defensor tem direito de acesso ao acervo já documentado que interesse à defesa. A reserva de publicidade convive com essa prerrogativa.\nB) Errada: O parágrafo único do art. 20 proíbe mencionar a instauração de inquérito no atestado solicitado. A regra deixou de comportar a ressalva histórica ligada a condenação anterior.\nC) Errada: A súmula protege o acesso à prova já documentada. O Estatuto da Advocacia permite delimitar o exame das diligências em andamento ainda sem documentação quando houver risco à sua finalidade.\nD) Errada: O Ministério Público exerce funções de investigação ou controle externo e o Judiciário decide matérias sujeitas à reserva de jurisdição. O sigilo do procedimento é compatível com esse acesso institucional.\nE) Certa: O acesso é amplo quanto ao acervo já documentado que diga respeito ao direito de defesa, enquanto o sigilo persiste onde for necessário à investigação ou ao interesse da sociedade.",
       "fundamento": "Nos autos sigilosos, exige-se procuração para o exercício da prerrogativa de consulta do defensor. Para atestados de antecedentes, aplica-se a redação dada pela Lei nº 12.681/2012 ao art. 20 do CPP.\n\nCPP, art. 20. Lei nº 8.906/1994, art. 7º, XIV e §§ 10 e 11. STF, Súmula Vinculante 14.\n\nCPP, art. 20: “A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade.”",
       "macete": "Verifique o destinatário do acesso, o vínculo com a defesa e se o elemento já está documentado.",
       "erroComum": "Tratar o sigilo ou o acesso como se qualquer deles alcançasse indistintamente todo o inquérito.",
@@ -179,7 +179,7 @@ const QUESTOES_PCPE_LOTE293 = [
       "A polícia judiciária será exercida pelas autoridades policiais no território de suas respectivas circunscrições e terá por fim a apuração das infrações penais e da sua autoria.",
       "A competência da polícia judiciária não excluirá a de autoridades administrativas, a quem por lei seja cometida a mesma função.",
       "Todas as peças do inquérito policial serão, num só processado, reduzidas a escrito ou datilografadas e, neste caso, rubricadas pela autoridade.",
-      "Ao fazer a remessa dos autos do inquérito ao juiz competente, a autoridade policial oficiará ao Instituto de Identificação e Estatística, ou repartição congênere, apenas quando houver requerimento expresso do Ministério Público nesse sentido.",
+      "Ao remeter os autos do inquérito ao juiz, a autoridade oficiará ao Instituto de Identificação e Estatística apenas se houver requerimento expresso do Ministério Público.",
       "Concluídas as investigações, a autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao juiz competente."
     ],
     "gabarito": "D",
@@ -294,7 +294,7 @@ const QUESTOES_PCPE_LOTE293 = [
     "enunciado": "Sobre as formas de instauração do inquérito policial nos crimes de ação penal pública, conforme o art. 5º do Código de Processo Penal, assinale a alternativa correta.",
     "alternativas": [
       "A requisição da autoridade judiciária ou do Ministério Público é dirigida ao juiz competente, que decidirá sobre a conveniência da instauração do inquérito.",
-      "Nos crimes de ação pública, o inquérito policial será iniciado de ofício ou mediante requisição da autoridade judiciária ou do Ministério Público, ou a requerimento do ofendido ou de quem tiver qualidade para representá-lo.",
+      "Nos crimes de ação pública, o inquérito será iniciado de ofício, mediante requisição da autoridade judiciária ou do Ministério Público, ou a requerimento do ofendido.",
       "Do despacho da autoridade policial que indeferir o requerimento de abertura de inquérito caberá recurso ao juiz das garantias.",
       "A comunicação de infração penal por qualquer pessoa do povo à autoridade policial somente pode ser feita por escrito, vedada a forma verbal.",
       "O requerimento de abertura de inquérito formulado pelo ofendido deverá conter, obrigatoriamente e sob pena de indeferimento, a narração do fato, a individualização do indiciado e a nomeação das testemunhas."

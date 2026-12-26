@@ -450,7 +450,7 @@ const QUESTOES_PCPE_LOTE294 = [
     "probReaparecer": 0.65,
     "enunciado": "No que se refere aos editores de planilhas eletrônicas (Microsoft Excel e LibreOffice Calc), assinale a alternativa correta.",
     "alternativas": [
-      "A referência absoluta, indicada pelo cifrão (ex.: $A$1), mantém fixas a coluna e a linha quando a fórmula que a contém é copiada para outras células.",
+      "A referência absoluta (ex.: $A$1) mantém fixas a coluna e a linha quando a fórmula é copiada para outras células.",
       "No LibreOffice Calc, a extensão padrão dos arquivos é o formato .xlsx, próprio do pacote da Microsoft.",
       "O operador utilizado para a potenciação (exponenciação) nas fórmulas é o símbolo de cerquilha (#).",
       "A referência relativa (ex.: A1) permanece inalterada ao ser copiada, ao contrário da absoluta, que se ajusta automaticamente.",

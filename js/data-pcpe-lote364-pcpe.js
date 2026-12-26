@@ -61,7 +61,7 @@ const QUESTOES_PCPE_LOTE364 = [
     "alternativas": [
       "não tem direito à meia-entrada, pois o benefício é restrito aos estudantes regularmente matriculados.",
       "não tem direito à meia-entrada, porque o benefício destinado aos jovens de baixa renda alcança apenas os jovens de até 24 anos.",
-      "tem direito ao acesso mediante pagamento da metade do preço do ingresso cobrado do público em geral, por ser jovem de até 29 anos pertencente a família de baixa renda.",
+      "tem direito a pagar metade do preço do ingresso, por ser jovem de até 29 anos pertencente a família de baixa renda.",
       "tem direito à gratuidade do ingresso, por pertencer a família inscrita no CadÚnico.",
       "não tem direito ao benefício, pois a meia-entrada não alcança eventos realizados em estabelecimentos particulares."
     ],
@@ -140,7 +140,7 @@ const QUESTOES_PCPE_LOTE364 = [
       "deve alcançar todos os interessados que comprovem a condição de estudante ou de jovem de baixa renda, sem qualquer limite quantitativo.",
       "é limitada a 50% do total de ingressos disponíveis para o evento.",
       "é limitada a 30% do total de ingressos disponíveis para o evento.",
-      "é limitada a 40% do total de ingressos disponíveis, o que corresponde a 800 ingressos, cabendo aos órgãos públicos competentes a fiscalização do cumprimento da regra e a aplicação das sanções cabíveis.",
+      "é limitada a 40% do total de ingressos disponíveis para o evento, o que corresponde a 800 ingressos.",
       "é limitada a 40% do total de ingressos disponíveis, competindo exclusivamente à União a fiscalização e a aplicação das sanções cabíveis."
     ],
     "gabarito": "D",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE364 = [
       "palavraCritica": "2.000 ingressos disponíveis"
     },
     "comentario": {
-      "resolucao": "D. A meia é limitada a 40% dos ingressos do evento, aqui 800, com fiscalização dos órgãos federais, estaduais, municipais e distritais.\n\nAlternativa por alternativa:\nA) Errada: Há limite quantitativo expresso.\nB) Errada: O limite é de 40%, e não 50%.\nC) Errada: O limite legal não é de 30%, e sim de 40%.\nD) Certa: 40% de 2.000 são 800 ingressos, com fiscalização dos órgãos competentes.\nE) Errada: A fiscalização não é exclusiva da União.",
+      "resolucao": "D. A meia é limitada a 40% dos ingressos do evento, aqui 800, com fiscalização dos órgãos federais, estaduais, municipais e distritais.\n\nAlternativa por alternativa:\nA) Errada: Há limite quantitativo expresso.\nB) Errada: O limite é de 40%, e não 50%.\nC) Errada: O limite legal não é de 30%, e sim de 40%.\nD) Certa: 40% de 2.000 são 800 ingressos.\nE) Errada: A fiscalização não é exclusiva da União.",
       "fundamento": "Lei 12.852/2013, art. 23, §§ 7º e 10\n\nLei 12.852/2013, art. 23, § 10: “A concessão do benefício da meia-entrada de que trata o caput é limitada a 40% (quarenta por cento) do total de ingressos disponíveis para cada evento.” Lei 12.852/2013, art. 23, § 7º: “Caberá aos órgãos públicos competentes federais, estaduais, municipais e do Distrito Federal a fiscalização do cumprimento do disposto neste artigo e a aplicação das sanções cabíveis, nos termos do regulamento.” ",
       "macete": "Meia: teto de 40% por evento.",
       "erroComum": "Fiscalização atribuída a um só ente.",
@@ -176,7 +176,7 @@ const QUESTOES_PCPE_LOTE364 = [
     "probReaparecer": 0.65,
     "enunciado": "Ana, de 22 anos, jovem de baixa renda, pretende viajar de ônibus de Recife (PE) para Salvador (BA). Ao tentar emitir sua passagem, foi informada de que as vagas gratuitas destinadas aos jovens de baixa renda naquele veículo já haviam sido preenchidas. Considerando o Estatuto da Juventude, é correto afirmar que Ana",
     "alternativas": [
-      "poderá utilizar uma das 2 vagas por veículo com desconto mínimo de 50% no valor da passagem, destinadas aos jovens de baixa renda após esgotadas as vagas gratuitas.",
+      "poderá utilizar uma das 2 vagas por veículo com desconto mínimo de 50%, destinadas aos jovens de baixa renda.",
       "terá direito a desconto de, no máximo, 50% no valor da passagem, independentemente da existência de vagas reservadas.",
       "não terá direito a qualquer benefício, pois o Estatuto prevê apenas a reserva de 2 vagas gratuitas por veículo.",
       "terá direito à gratuidade de qualquer forma, pois a reserva de vagas gratuitas aos jovens de baixa renda não tem limite por veículo.",
@@ -217,7 +217,7 @@ const QUESTOES_PCPE_LOTE364 = [
     "alternativas": [
       "O direito do jovem à prática desportiva tem prioridade para o desporto de rendimento, voltado à formação de atletas de alto nível.",
       "Todas as escolas deverão construir ginásio poliesportivo coberto, como condição para seu funcionamento regular.",
-      "Pessoas físicas ou jurídicas podem optar por aplicar parcelas do imposto sobre a renda, a título de doações ou patrocínios, no apoio a projetos culturais apresentados por entidades juvenis legalmente constituídas há, pelo menos, 1 ano.",
+      "Parcelas do imposto sobre a renda podem apoiar projetos culturais de entidades juvenis legalmente constituídas há, pelo menos, 1 ano.",
       "O jovem tem direito ao meio ambiente ecologicamente equilibrado, não lhe sendo atribuído pelo Estatuto o dever de defendê-lo e preservá-lo.",
       "O Estado promoverá a educação ambiental voltada à preservação do meio ambiente e à sustentabilidade apenas no ensino médio."
     ],
@@ -294,7 +294,7 @@ const QUESTOES_PCPE_LOTE364 = [
     "enunciado": "Quanto às competências dos entes federados no âmbito do Sistema Nacional de Juventude (Sinajuve), nos termos da Lei nº 12.852/2013, assinale a alternativa correta.",
     "alternativas": [
       "Compete à União elaborar, com exclusividade, o Plano Nacional de Políticas de Juventude, sem participação dos demais entes federados.",
-      "Os Estados devem convocar e realizar as Conferências Estaduais de Juventude juntamente com o respectivo Conselho Estadual de Juventude, observado o intervalo máximo de 4 anos.",
+      "Os Estados devem realizar as Conferências Estaduais de Juventude em conjunto com o Conselho Estadual, com intervalo máximo de 4 anos.",
       "Ao Distrito Federal são atribuídas apenas as competências dos Estados, em razão de sua natureza de ente federado autônomo.",
       "Aos Municípios é vedado instituir consórcios públicos para o cumprimento das políticas públicas de juventude, por se tratar de competência indelegável.",
       "A composição, a organização, a competência e o funcionamento do Sinajuve serão definidos por lei complementar federal."
@@ -335,7 +335,7 @@ const QUESTOES_PCPE_LOTE364 = [
       "São órgãos temporários e jurisdicionais, instituídos para julgar violações aos direitos dos jovens.",
       "Sua composição deve observar a participação da sociedade civil em proporção, no máximo, paritária com os representantes do poder público.",
       "Têm entre suas atribuições aplicar diretamente sanções administrativas e penais aos responsáveis por violações aos direitos do jovem.",
-      "Cabe-lhes levar ao conhecimento do Ministério Público notícia de fato que configure infração administrativa ou penal contra os direitos do jovem garantidos na legislação.",
+      "Cabe-lhes encaminhar ao Ministério Público notícia de infração administrativa ou penal contra os direitos do jovem.",
       "Sua organização, funcionamento e composição serão disciplinados exclusivamente por lei federal, aplicável de modo uniforme a todos os entes."
     ],
     "gabarito": "D",
@@ -373,7 +373,7 @@ const QUESTOES_PCPE_LOTE364 = [
     "alternativas": [
       "A integração internacional entre os jovens deve ser promovida preferencialmente no âmbito da Europa e da América do Norte, em razão dos programas de intercâmbio acadêmico já existentes.",
       "A integração das políticas de juventude deve ocorrer com os Poderes Legislativo e Judiciário, excluídos o Ministério Público e a Defensoria Pública, por exercerem funções de controle externo.",
-      "Inclui-se entre as diretrizes a proteção dos direitos dos jovens de 18 a 29 anos presos ou egressos do sistema prisional, com políticas de educação e trabalho, inclusive com o estímulo a oportunidades de estudo e ocupação compatíveis com o regime semiaberto.",
+      "Inclui-se entre as diretrizes a proteção dos direitos dos jovens de 18 a 29 anos presos ou egressos do sistema prisional, com o estímulo a oportunidades de estudo e trabalho.",
       "As diretrizes gerais vinculam exclusivamente os agentes públicos, uma vez que entidades privadas não se submetem às políticas públicas de juventude.",
       "O atendimento ao jovem perante órgãos públicos e privados prestadores de serviços deve ser uniforme, sendo vedado considerar suas especificidades, sob pena de violação à isonomia."
     ],
@@ -413,7 +413,7 @@ const QUESTOES_PCPE_LOTE364 = [
       "A interlocução da juventude com o poder público somente pode realizar-se por meio de conselhos de juventude oficialmente instituídos, vedada a atuação de redes e movimentos juvenis.",
       "O incentivo à livre associação dos jovens constitui mera faculdade do poder público, condicionada à conveniência e oportunidade administrativas.",
       "A inclusão dos jovens nos espaços públicos de decisão assegura-lhes o direito a voz, mas não o direito a voto, reservado aos representantes do poder público.",
-      "A interlocução institucional com adolescentes entre 15 e 18 anos é atribuída ao órgão governamental de gestão e aos conselhos voltados aos direitos da criança e do adolescente, o que não afasta as atribuições do órgão gestor das políticas de juventude e dos conselhos de juventude.",
+      "A interlocução institucional com adolescentes entre 15 e 18 anos cabe ao órgão governamental de gestão e aos conselhos dos direitos da criança e do adolescente.",
       "Entre as diretrizes da interlocução institucional juvenil está o incentivo à criação de conselhos de juventude apenas na União e nos Estados, dispensada sua instituição nos Municípios."
     ],
     "gabarito": "D",

@@ -23,7 +23,7 @@ const QUESTOES_PCPE_LOTE346 = [
       "O ato é regular, pois a redistribuição de inquérito policial em curso insere-se no poder hierárquico e independe de motivação específica.",
       "O ato é irregular, pois, embora praticado por autoridade competente e devidamente fundamentado, a redistribuição de inquérito policial em curso é vedada pela lei.",
       "O ato é irregular, pois a redistribuição de inquérito policial em curso somente pode ser determinada pelo juízo competente, ouvido o Ministério Público.",
-      "O ato é irregular, pois a conveniência da Administração não se enquadra nos motivos legais que autorizam a redistribuição, que exige interesse público ou inobservância de procedimento regulamentar prejudicial à eficácia da investigação.",
+      "O ato é irregular, pois a mera conveniência da Administração não se enquadra nos motivos legais que autorizam a redistribuição do inquérito.",
       "O ato é regular, pois a redistribuição foi determinada por superior hierárquico, único requisito exigido pela lei para o deslocamento de inquérito em curso."
     ],
     "gabarito": "D",
@@ -60,7 +60,7 @@ const QUESTOES_PCPE_LOTE346 = [
     "enunciado": "A Lei nº 12.830/2013 estabelece que a remoção do delegado de polícia dar-se-á somente por ato fundamentado. A respeito do alcance dessa previsão, assinale a alternativa correta.",
     "alternativas": [
       "A exigência de fundamentação equivale à garantia da inamovibilidade, de modo que o delegado de polícia somente pode ser removido por vontade própria.",
-      "A exigência de ato fundamentado revela, a contrario sensu, que o delegado de polícia não é dotado da garantia da inamovibilidade, podendo ser removido de ofício desde que motivado o ato administrativo.",
+      "A exigência de ato fundamentado revela que o delegado de polícia não é inamovível, podendo ser removido de ofício, desde que motivado o ato.",
       "A previsão alcança apenas a remoção de uma comarca para outra, não incidindo sobre a transferência entre delegacias situadas no mesmo município.",
       "A remoção do delegado de polícia depende de prévia autorização do Ministério Público, no exercício do controle externo da atividade policial.",
       "A exigência de fundamentação foi afastada pelo Supremo Tribunal Federal no julgamento da ADI 5.043/DF, por configurar indevida limitação ao poder de autotutela da Administração."
@@ -258,7 +258,7 @@ const QUESTOES_PCPE_LOTE346 = [
       "O indiciamento indireto é aquele que decorre exclusivamente de prova pericial, sem oitiva do investigado, e é vedado pelo ordenamento jurídico brasileiro.",
       "Realizado o indiciamento, o ato é definitivo e somente pode ser desconstituído por sentença penal absolutória transitada em julgado.",
       "O desindiciamento depende de requerimento do Ministério Público ao juízo competente, sendo vedada a iniciativa do próprio investigado.",
-      "O indiciamento direto é o realizado na presença do investigado, e o indireto é cabível quando ele não é localizado ou, regularmente intimado, deixa de comparecer injustificadamente."
+      "O indiciamento direto é realizado na presença do investigado, e o indireto, quando ele não é localizado ou deixa de comparecer injustificadamente."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -295,7 +295,7 @@ const QUESTOES_PCPE_LOTE346 = [
     "alternativas": [
       "Os atos são regulares, pois o indiciamento é privativo do delegado de polícia e não se submete a autorização de qualquer outro órgão.",
       "Os atos são regulares, pois o foro por prerrogativa de função incide apenas sobre o julgamento da ação penal, não alcançando a fase investigativa.",
-      "Os atos podem ser anulados, pois as investigações e o indiciamento que envolvam autoridade com foro por prerrogativa de função no Supremo Tribunal Federal dependem de prévia autorização e supervisão da Corte.",
+      "Os atos podem ser anulados, pois a investigação de autoridade com foro no Supremo Tribunal Federal depende de prévia autorização e supervisão da Corte.",
       "Os atos são nulos, pois autoridades com foro por prerrogativa de função no Supremo Tribunal Federal não podem, em hipótese alguma, ser investigadas criminalmente.",
       "Os atos são regulares, desde que o inquérito seja posteriormente remetido ao Supremo Tribunal Federal antes do oferecimento da denúncia."
     ],
@@ -335,7 +335,7 @@ const QUESTOES_PCPE_LOTE346 = [
       "Suspeito e indiciado são expressões sinônimas, pois em ambos os casos há juízo de probabilidade quanto à autoria da infração penal.",
       "A condição de acusado surge com o indiciamento, ato pelo qual a autoridade policial formaliza a imputação da infração penal.",
       "O indiciamento produz apenas efeitos endoprocessuais, não repercutindo na vida social do investigado.",
-      "Em relação ao suspeito há juízo de possibilidade de autoria; em relação ao indiciado há juízo de probabilidade, formalizado por ato fundamentado; e a condição de acusado surge com o recebimento da peça acusatória.",
+      "Há juízo de possibilidade de autoria quanto ao suspeito e juízo de probabilidade quanto ao indiciado.",
       "A condição de investigado somente é adquirida após o formal indiciamento pela autoridade policial."
     ],
     "gabarito": "D",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE346 = [
       "palavraCritica": "distingue as diversas posições que uma pessoa pode ocupar"
     },
     "comentario": {
-      "resolucao": "D. Do suspeito há juízo de possibilidade; do indiciado, de probabilidade, por ato fundamentado; acusado é quem tem denúncia ou queixa recebida.\n\nAlternativa por alternativa:\nA) Errada: Os graus de convicção são diferentes entre suspeito e indiciado.\nB) Errada: Acusado nasce com o recebimento da peça, não com o indiciamento.\nC) Errada: O indiciamento gera repercussão social e profissional.\nD) Certa: Escala de possibilidade, probabilidade e acusação.\nE) Errada: O investigado existe antes do indiciamento.",
+      "resolucao": "D. Do suspeito há juízo de possibilidade; do indiciado, de probabilidade, por ato fundamentado; acusado é quem tem denúncia ou queixa recebida.\n\nAlternativa por alternativa:\nA) Errada: Os graus de convicção são diferentes entre suspeito e indiciado.\nB) Errada: Acusado nasce com o recebimento da peça, não com o indiciamento.\nC) Errada: O indiciamento gera repercussão social e profissional.\nD) Certa: Escala que vai da possibilidade à probabilidade.\nE) Errada: O investigado existe antes do indiciamento.",
       "fundamento": "Posições na persecução\n\nLei 12.830/2013, art. 2º, § 6º: “O indiciamento, privativo do delegado de polícia, dar-se-á por ato fundamentado, mediante análise técnico-jurídica do fato, que deverá indicar a autoria, materialidade e suas circunstâncias”. A evolução é gradual: investigado ou suspeito, indiciado (quando há indícios convergentes) e acusado (com a denúncia ou queixa recebida). O réu só é culpado após o trânsito em julgado (CF, art. 5º, LVII).",
       "macete": "Possível, provável, acusado.",
       "erroComum": "Tratar indiciado como acusado.",

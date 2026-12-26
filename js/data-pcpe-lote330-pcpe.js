@@ -21,7 +21,7 @@ const QUESTOES_PCPE_LOTE330 = [
     "enunciado": "Ao navegar na internet, diversos tipos de dados são armazenados temporária ou permanentemente pelo navegador e pelos sítios eletrônicos visitados, com finalidades distintas.\n\nAssinale a opção que descreve corretamente a função dos cookies em um navegador de internet.",
     "alternativas": [
       "Armazenar cópias de páginas e recursos já acessados, com o objetivo de acelerar o carregamento em visitas futuras.",
-      "Armazenar pequenas quantidades de dados enviadas por um sítio eletrônico, mantendo informações de sessão, preferências e autenticação do usuário.",
+      "Armazenar pequenos dados enviados pelo sítio, como informações de sessão, preferências e autenticação.",
       "Criptografar integralmente o tráfego trocado entre o navegador e o servidor, independentemente do protocolo utilizado.",
       "Bloquear anúncios publicitários exibidos automaticamente durante a navegação.",
       "Traduzir endereços de domínio em endereços IP correspondentes durante o carregamento de uma página."
@@ -101,7 +101,7 @@ const QUESTOES_PCPE_LOTE330 = [
       "A navegação anônima impede que o provedor de acesso à internet e os sítios visitados identifiquem qualquer atividade do usuário, garantindo anonimato completo na rede.",
       "Os cookies são programas executáveis transferidos pelos sítios visitados, capazes de instalar códigos maliciosos e de assumir o controle do sistema operacional do usuário.",
       "O cache do navegador tem por finalidade específica armazenar, em texto claro e de forma obrigatória, todas as senhas digitadas pelo usuário nos formulários de autenticação dos sítios visitados.",
-      "Os cookies são pequenos arquivos de texto gravados pelo navegador a pedido do sítio visitado, utilizados, entre outras finalidades, para manter a sessão do usuário autenticado e registrar preferências de navegação.",
+      "Os cookies são pequenos arquivos de texto gravados pelo navegador a pedido do sítio visitado, utilizados, por exemplo, para manter a sessão do usuário.",
       "Metadados são o próprio conteúdo principal de um arquivo, razão pela qual a remoção dos metadados de uma fotografia elimina integralmente a imagem nela registrada."
     ],
     "gabarito": "D",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE330 = [
       "palavraCritica": "Sobre cookies, cache e metadados"
     },
     "comentario": {
-      "resolucao": "D. Cookies são arquivos de texto gravados a pedido do sítio para sessão e preferências. A navegação anônima não esconde o usuário do provedor, cache não guarda senhas obrigatoriamente e metadados são dados sobre o arquivo.\n\nAlternativa por alternativa:\nA) Errada: O modo anônimo apenas evita registros locais; não garante anonimato na rede.\nB) Errada: Cookie não é executável e não assume o controle do sistema.\nC) Errada: O cache guarda recursos de páginas, não todas as senhas em texto claro.\nD) Certa: Arquivos de texto para sessão e preferências.\nE) Errada: Metadados descrevem o arquivo; removê-los não apaga a imagem.",
+      "resolucao": "D. Cookies são arquivos de texto gravados a pedido do sítio para sessão e preferências. A navegação anônima não esconde o usuário do provedor, cache não guarda senhas obrigatoriamente e metadados são dados sobre o arquivo.\n\nAlternativa por alternativa:\nA) Errada: O modo anônimo apenas evita registros locais; não garante anonimato na rede.\nB) Errada: Cookie não é executável e não assume o controle do sistema.\nC) Errada: O cache guarda recursos de páginas, não todas as senhas em texto claro.\nD) Certa: Arquivos de texto usados, entre outros fins, para manter a sessão.\nE) Errada: Metadados descrevem o arquivo; removê-los não apaga a imagem.",
       "fundamento": "Conceitos para a perícia\n\nCookie é um pequeno arquivo de texto que o servidor pede ao navegador para guardar e reenviar nas visitas seguintes, com dados como identificador de sessão e preferências. Não é programa e não executa código. Cache guarda cópias de páginas e imagens para acelerar o carregamento, e o histórico registra os endereços visitados. Metadados são dados sobre dados, como data, equipamento e localização de uma fotografia.",
       "macete": "Metadado descreve, não é o conteúdo.",
       "erroComum": "Achar que o modo anônimo oculta tudo.",
@@ -141,7 +141,7 @@ const QUESTOES_PCPE_LOTE330 = [
       "A coleta em fontes abertas dispensa a documentação do procedimento, uma vez que o conteúdo publicamente disponível poderá ser reapresentado a qualquer tempo nas mesmas condições em que foi encontrado.",
       "A preservação de uma publicação em rede social é satisfeita pela simples anotação do endereço eletrônico, sendo desnecessária a captura do conteúdo, pois a publicação permanece inalterada de forma definitiva.",
       "A evidência digital caracteriza-se pela impossibilidade de duplicação fiel, razão pela qual o exame deve recair sempre sobre o suporte original apreendido, e não sobre cópia dele extraída.",
-      "Os logs registram eventos ocorridos em sistemas e equipamentos e, para servirem como evidência, precisam ter a integridade preservada e os horários sincronizados por fonte confiável de tempo, o que viabiliza a correlação entre registros de origens distintas."
+      "Os logs registram eventos ocorridos em sistemas e, para servirem como evidência, precisam ter a integridade preservada e os horários sincronizados por fonte confiável."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -178,7 +178,7 @@ const QUESTOES_PCPE_LOTE330 = [
     "alternativas": [
       "No modelo SaaS, cabe ao cliente instalar, atualizar e manter o sistema operacional dos servidores em que a aplicação é executada, além de dimensionar o hardware necessário.",
       "No modelo PaaS, o provedor entrega ao usuário final um software pronto para uso imediato, acessado pelo navegador, sem qualquer atividade de desenvolvimento por parte do contratante.",
-      "No modelo IaaS, o provedor disponibiliza recursos computacionais fundamentais, como processamento, armazenamento e rede, cabendo ao cliente instalar e gerenciar o sistema operacional e as aplicações que serão executadas.",
+      "No modelo IaaS, o provedor disponibiliza processamento, armazenamento e rede, cabendo ao cliente gerenciar o sistema operacional e as aplicações.",
       "A nuvem híbrida caracteriza-se pela contratação simultânea de dois ou mais provedores de nuvem pública, sem qualquer integração com infraestrutura mantida pela própria organização.",
       "A nuvem comunitária é aquela oferecida gratuitamente ao público em geral, sem restrição de acesso e sem contrapartida contratual entre as partes envolvidas."
     ],
@@ -297,7 +297,7 @@ const QUESTOES_PCPE_LOTE330 = [
       "No modelo de serviço em nuvem SaaS (software as a service), o cliente é responsável por instalar, configurar e atualizar o sistema operacional dos servidores virtuais em que o aplicativo contratado é executado.",
       "Na pesquisa realizada no Google, o operador site:, como em edital site:gov.br, restringe os resultados a arquivos cujo tipo seja o indicado após os dois-pontos.",
       "Ao se enviar uma mensagem de correio eletrônico com destinatários nos campos Para, Cc e Cco, todos os destinatários visualizam os endereços informados no campo Cco, que se diferencia do campo Cc apenas pela prioridade de entrega.",
-      "A intranet é uma rede privada que utiliza as mesmas tecnologias e protocolos da Internet, como o TCP/IP e o HTTP, e, quando parte dela é disponibilizada, de forma controlada, a usuários externos autorizados, como parceiros e fornecedores, caracteriza-se uma extranet."
+      "A intranet é uma rede privada que utiliza as tecnologias e os protocolos da Internet e, quando parte dela é aberta de forma controlada a usuários externos autorizados, caracteriza-se uma extranet."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -452,7 +452,7 @@ const QUESTOES_PCPE_LOTE330 = [
       "O OneDrive é um serviço desenvolvido pela Google e integrado de forma nativa ao Gmail, ao passo que o Google Drive pertence à Microsoft.",
       "A sincronização de uma pasta local com a nuvem exige a exclusão da cópia existente no dispositivo, de modo que o arquivo passa a existir apenas no servidor remoto.",
       "O acesso aos arquivos armazenados nesses serviços somente é possível com conexão ativa à Internet, pois não há qualquer recurso de disponibilidade offline.",
-      "Esses serviços mantêm cópias sincronizadas entre o dispositivo e o servidor remoto, permitem o compartilhamento por link com definição de permissões e admitem a edição colaborativa de documentos.",
+      "Esses serviços sincronizam cópias entre o dispositivo e o servidor remoto e permitem o compartilhamento por link com definição de permissões.",
       "A adoção de armazenamento em nuvem dispensa políticas de backup e de controle de acesso, uma vez que o provedor assume integralmente a responsabilidade pelos dados do cliente."
     ],
     "gabarito": "D",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE330 = [
       "palavraCritica": "serviços de armazenamento em nuvem, como o Microsoft OneDrive"
     },
     "comentario": {
-      "resolucao": "D. Esses serviços sincronizam cópias entre dispositivo e servidor, compartilham por link com permissões e permitem edição simultânea.\n\nAlternativa por alternativa:\nA) Errada: OneDrive é da Microsoft e Google Drive é do Google.\nB) Errada: Sincronizar mantém cópia local e remota, sem exigir exclusão.\nC) Errada: Há disponibilidade offline para arquivos marcados.\nD) Certa: Sincronização, permissões e coautoria.\nE) Errada: O cliente continua responsável por acesso e cópias de segurança.",
+      "resolucao": "D. Esses serviços sincronizam cópias entre dispositivo e servidor, compartilham por link com permissões e permitem edição simultânea.\n\nAlternativa por alternativa:\nA) Errada: OneDrive é da Microsoft e Google Drive é do Google.\nB) Errada: Sincronizar mantém cópia local e remota, sem exigir exclusão.\nC) Errada: Há disponibilidade offline para arquivos marcados.\nD) Certa: Sincronização e compartilhamento com permissões.\nE) Errada: O cliente continua responsável por acesso e cópias de segurança.",
       "fundamento": "Armazenamento colaborativo\n\nOs serviços de armazenamento em nuvem mantêm cópias sincronizadas, com controle de versões, compartilhamento por usuário ou link com permissão de leitura, comentário ou edição, e edição colaborativa. Arquivos podem ser marcados como disponíveis offline e sincronizam ao voltar a conexão. A responsabilidade pelos dados é compartilhada, e a sincronização não substitui o backup: apagar num lado apaga no outro.",
       "macete": "Sincronizar não é fazer backup.",
       "erroComum": "Achar que o provedor assume tudo.",

@@ -185,7 +185,7 @@ const QUESTOES_PCPE_LOTE423 = [
     "enunciado": "No terceiro parágrafo do texto, lê-se o seguinte fragmento: “Segundo Mary Land Brito, Secretária de Cultura do RN, a cultura é preservação, patrimônio, e tudo aquilo que formam as pessoas e integra o cotidiano...”.\n\nConsiderando as regras de concordância estabelecidas pela norma-padrão da Língua Portuguesa, assinale a alternativa correta:",
     "alternativas": [
       "A forma verbal “formam” está empregada corretamente, pois deve concordar no plural com o substantivo composto “preservação, patrimônio”.",
-      "Ocorre um desvio sintático de concordância no trecho, visto que o verbo deveria estar flexionado no singular (forma), concordando com o pronome demonstrativo antecedente “aquilo”.",
+      "Há desvio de concordância, visto que o verbo deveria estar no singular (forma), concordando com o antecedente “aquilo”.",
       "A forma verbal “integra” deveria estar obrigatoriamente grafada no plural (integram), para realizar a concordância atrativa com o termo plural “as pessoas”.",
       "O termo “tudo aquilo” exige que todos os verbos subsequentes da estrutura fiquem obrigatoriamente flexionados na terceira pessoa do plural.",
       "A substituição de “tudo aquilo que” por “as coisas que” exigiria que a forma verbal “integra” permanecesse obrigatoriamente no singular."

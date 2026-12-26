@@ -228,7 +228,7 @@ const QUESTOES_PCPE_LOTE441 = [
     "alternativas": [
       "O zelador tenta reativar a estação, embora saiba que nenhum trem voltará a partir às 6h17.",
       "A rotina do zelador denuncia a falsificação histórica criada por quem imobilizou os ponteiros.",
-      "Ao manter em funcionamento um mecanismo destinado a não avançar, o zelador preserva deliberadamente o instante da ruptura.",
+      "Ao dar corda ao relógio, o zelador preserva deliberadamente o instante da ruptura.",
       "A corda dada ao relógio prova que os visitantes se enganam ao considerar imóveis os ponteiros.",
       "O relógio é conservado para corrigir, no futuro, a hora registrada no momento do último trem."
     ],
@@ -271,7 +271,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "“Prova do tempo” significa exclusivamente teste de resistência física aplicado ao mecanismo.",
       "“Dar corda” é expressão figurada que significa incentivar os visitantes a fotografar.",
       "“Falha” nomeia apenas um defeito acidental, sem participação de uma escolha humana posterior.",
-      "“Honesto” avalia a fidelidade da escolha à história da estação, e “lugar certo” converte o instante preservado em ponto de referência."
+      "“Lugar certo” converte o instante preservado em ponto de referência."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -281,7 +281,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "sentidos construídos no texto"
     },
     "comentario": {
-      "resolucao": "E. “Honesto” julga a fidelidade à história, e “lugar certo” faz do instante uma referência.\n\nAlternativa por alternativa:\nA) Errada: Honestidade ali não é precisão mecânica.\nB) Errada: “prova do tempo” é metáfora da passagem histórica.\nC) Errada: “dar corda” é literal, sem incentivo a fotos.\nD) Errada: A falha foi conservada por decisão humana.\nE) Certa: Descreve os dois sentidos figurados.",
+      "resolucao": "E. “Honesto” julga a fidelidade à história, e “lugar certo” faz do instante uma referência.\n\nAlternativa por alternativa:\nA) Errada: Honestidade ali não é precisão mecânica.\nB) Errada: “prova do tempo” é metáfora da passagem histórica.\nC) Errada: “dar corda” é literal, sem incentivo a fotos.\nD) Errada: A falha foi conservada por decisão humana.\nE) Certa: Descreve o sentido figurado da expressão.",
       "fundamento": "Linguagem figurada\n\nA conservação da falha é descrita como honesta por respeitar o que aconteceu, e não por marcar a hora exata. “Lugar certo” transforma o horário parado em ponto de memória, como se o tempo tivesse um endereço. A expressão “dar corda” mantém o sentido literal, porque o zelador efetivamente maneja o mecanismo. O texto mistura, portanto, o concreto e o simbólico. Em questões assim, leia a palavra dentro do período inteiro antes de atribuir um sentido de dicionário.",
       "macete": "Teste se a palavra é literal ou moral.",
       "erroComum": "Ler “honesto” como “preciso”.",
@@ -308,7 +308,7 @@ const QUESTOES_PCPE_LOTE441 = [
     "probReaparecer": 0.65,
     "enunciado": "A argumentação do texto conduz à conclusão de que",
     "alternativas": [
-      "a preservação indiscriminada pode comprometer o acesso, porque memória utilizável exige também seleção e critérios de recuperação.",
+      "a preservação sem critérios de seleção pode comprometer o acesso.",
       "esquecer deliberadamente é sempre preferível a arquivar mensagens digitais.",
       "um arquivo completo se torna inacessível apenas quando sofre falha técnica.",
       "a memória digital diminui à medida que novos registros são acumulados.",
@@ -349,7 +349,7 @@ const QUESTOES_PCPE_LOTE441 = [
     "probReaparecer": 0.65,
     "enunciado": "A estratégia argumentativa central do texto consiste em",
     "alternativas": [
-      "admitir que a memória reorganiza o passado sem concluir que toda lembrança seja falsa, redefinindo a fidelidade como reconhecimento dessa mediação.",
+      "admitir que a memória reorganiza o passado sem julgar falsa toda lembrança.",
       "equiparar qualquer esquecimento à falsificação voluntária do testemunho.",
       "defender que somente relatos imutáveis mantêm vínculo legítimo com o passado.",
       "substituir uma tese por uma sequência narrativa cronológica destinada a comprová-la.",
@@ -363,7 +363,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "estratégia argumentativa central do texto"
     },
     "comentario": {
-      "resolucao": "A. O autor admite a reorganização do passado sem concluir que toda lembrança é falsa.\n\nAlternativa por alternativa:\nA) Certa: Concede a mediação e redefine a fidelidade.\nB) Errada: Não iguala esquecer a falsificar.\nC) Errada: Não exige relatos imutáveis.\nD) Errada: Não se trata de narrativa cronológica.\nE) Errada: A falta de clareza não se atribui só ao tempo.",
+      "resolucao": "A. O autor admite a reorganização do passado sem concluir que toda lembrança é falsa.\n\nAlternativa por alternativa:\nA) Certa: Concede a mediação da memória sem tomá-la por falsa.\nB) Errada: Não iguala esquecer a falsificar.\nC) Errada: Não exige relatos imutáveis.\nD) Errada: Não se trata de narrativa cronológica.\nE) Errada: A falta de clareza não se atribui só ao tempo.",
       "fundamento": "Concessão e redefinição\n\nO autor reconhece que, ao narrar, mudamos ênfases e esquecemos margens, mas não deduz disso que a memória engane sempre. Propõe compreender a fidelidade como reconhecimento dessa mediação. É uma estratégia de concessão seguida de reformulação, que evita os dois extremos: o relato intacto e a falsidade total. As alternativas que absolutizam um lado não representam o raciocínio. Note como o autor desfaz a oposição simples entre lembrança verdadeira e lembrança inventada.",
       "macete": "Concede um ponto e nega a conclusão extrema.",
       "erroComum": "Ler a mediação como mentira.",
@@ -433,7 +433,7 @@ const QUESTOES_PCPE_LOTE441 = [
     "alternativas": [
       "O verbo “acompanha” indica deslocamento físico simultâneo ao dos contratos, e “reunindo” marca ação posterior à fiscalização.",
       "O advérbio “antes” ordena cronologicamente a seleção dos casos antes da fiscalização e não interfere na argumentação.",
-      "Em “permite, antes, selecionar”, “antes” corrige uma possível leitura de substituição; “Assim”, por sua vez, introduz conclusão derivada do papel atribuído ao painel.",
+      "Em “permite, antes, selecionar”, “antes” corrige uma possível leitura de substituição da fiscalização pelo painel.",
       "As ocorrências de “que” em “casos que exigem” e “para que a decisão” são pronomes relativos com o mesmo antecedente.",
       "O segmento “se necessário” apresenta a causa certa das sanções, enquanto “mas” soma duas funções equivalentes do painel."
     ],
@@ -445,7 +445,7 @@ const QUESTOES_PCPE_LOTE441 = [
       "palavraCritica": "sobre a significação e a estrutura do texto"
     },
     "comentario": {
-      "resolucao": "C. “Antes” corrige a ideia de substituição, e “assim” introduz conclusão.\n\nAlternativa por alternativa:\nA) Errada: “acompanha” é supervisionar, e “reunindo” não indica ação posterior.\nB) Errada: “antes” tem valor argumentativo de retificação.\nC) Certa: Descreve os dois conectores conforme o papel no texto.\nD) Errada: Nem todo “que” é relativo, há conjunção em “para que”.\nE) Errada: “se necessário” é condição, e não causa certa.",
+      "resolucao": "C. “Antes” corrige a ideia de substituição, e “assim” introduz conclusão.\n\nAlternativa por alternativa:\nA) Errada: “acompanha” é supervisionar, e “reunindo” não indica ação posterior.\nB) Errada: “antes” tem valor argumentativo de retificação.\nC) Certa: Descreve o papel de “antes” no texto.\nD) Errada: Nem todo “que” é relativo, há conjunção em “para que”.\nE) Errada: “se necessário” é condição, e não causa certa.",
       "fundamento": "Operadores argumentativos\n\nNa frase em que o painel não substitui a fiscalização, mas permite, antes, selecionar casos, “antes” equivale a “na verdade” ou “em vez disso”, reorientando o leitor. “Assim” extrai uma consequência do papel atribuído ao painel. A locução “para que” forma conjunção final, diferente do relativo em “casos que exigem”, e “se necessário” apenas condiciona a ação. Testar a troca por “na verdade” ajuda a perceber o valor corretivo do advérbio no período.",
       "macete": "“Antes” nem sempre é tempo.",
       "erroComum": "Ler todo “que” como relativo.",

@@ -20,7 +20,7 @@ const QUESTOES_PCPE_LOTE358 = [
     "probReaparecer": 0.65,
     "enunciado": "Acerca dos agentes de segurança empregados na proteção de redes e de dispositivos, assinale a alternativa correta.",
     "alternativas": [
-      "O firewall controla o tráfego de rede com base em regras de endereço, porta e protocolo, mas não substitui o antivírus, que atua sobre arquivos e processos maliciosos presentes no dispositivo.",
+      "O firewall controla o tráfego de rede com base em regras, mas não substitui o antivírus, que atua sobre arquivos e processos maliciosos.",
       "O antivírus dispensa atualizações periódicas, pois a detecção é feita exclusivamente por análise de comportamento, técnica que independe de qualquer base de assinaturas.",
       "O firewall do sistema operacional atua apenas sobre o tráfego de entrada, sendo tecnicamente impossível restringir as conexões de saída iniciadas por programas instalados.",
       "A autenticação multifator consiste em exigir duas senhas distintas do usuário, ambas pertencentes ao fator de conhecimento, o que dobra a segurança do processo de acesso.",
@@ -139,7 +139,7 @@ const QUESTOES_PCPE_LOTE358 = [
       "O firewall é um tipo de antivírus capaz de localizar e remover códigos maliciosos já instalados no computador.",
       "O firewall atua apenas sobre o tráfego de entrada, não sendo capaz de bloquear conexões de saída iniciadas pelo próprio computador.",
       "Com o firewall ativado, dispensa-se o uso de antivírus, pois ele impede qualquer tipo de ataque, inclusive o phishing.",
-      "O firewall do tipo filtro de pacotes stateless analisa cada pacote isoladamente, com base em informações como endereços IP, portas e protocolo.",
+      "O filtro de pacotes stateless analisa cada pacote isoladamente, com base em endereços IP, portas e protocolo.",
       "O Firewall do Windows só pode ser ativado quando o computador está conectado a uma rede pública."
     ],
     "gabarito": "D",
@@ -177,7 +177,7 @@ const QUESTOES_PCPE_LOTE358 = [
     "alternativas": [
       "O firewall é o programa responsável por remover arquivos infectados por vírus, substituindo integralmente o antivírus nas estações de trabalho protegidas.",
       "O Microsoft Defender Antivírus é desativado de forma permanente sempre que o Firewall do Windows está ativo, o que evita conflitos entre as duas ferramentas.",
-      "O firewall controla o tráfego de rede de entrada e de saída com base em regras e pode bloquear conexões não autorizadas, mas não substitui o antivírus na detecção de arquivos maliciosos.",
+      "O firewall controla o tráfego de rede com base em regras, mas não substitui o antivírus na detecção de arquivos maliciosos.",
       "A detecção por assinatura, utilizada pelos antivírus, identifica qualquer malware inédito, ainda não catalogado, o que dispensa atualizações periódicas da ferramenta.",
       "A quarentena consiste na exclusão definitiva e irreversível do arquivo suspeito, sem que exista possibilidade de restauração do arquivo pelo usuário."
     ],
@@ -254,7 +254,7 @@ const QUESTOES_PCPE_LOTE358 = [
     "enunciado": "Uma organização deseja implementar um mecanismo de segurança que registre, de forma detalhada, todas as ações realizadas por cada usuário em seus sistemas críticos, permitindo, posteriormente, a reconstituição de eventos em caso de incidente de segurança.\n\nAssinale a opção que indica o mecanismo de segurança da informação adequado a essa finalidade.",
     "alternativas": [
       "Criptografia simétrica.",
-      "Registro de logs e trilhas de auditoria.",
+      "Trilhas de auditoria.",
       "Firewall de aplicação.",
       "Backup incremental.",
       "Autenticação multifator."
@@ -366,7 +366,7 @@ const QUESTOES_PCPE_LOTE358 = [
     "alternativas": [
       "O perfil do criminoso cibernético é homogêneo, restringindo-se exclusivamente a indivíduos com elevado conhecimento técnico em programação e redes de computadores.",
       "A vitimização digital independe de qualquer comportamento do usuário na internet, sendo determinada exclusivamente por fatores externos alheios à exposição de dados pessoais.",
-      "Fatores como a exposição excessiva de informações pessoais em redes sociais e a adoção de comportamentos de risco online estão associados a maior vitimização digital, ao passo que o perfil do criminoso cibernético é heterogêneo, variando desde indivíduos com elevado conhecimento técnico até aqueles que utilizam ferramentas prontas, sem domínio técnico aprofundado.",
+      "A exposição excessiva de informações pessoais em redes sociais e a adoção de comportamentos de risco online estão associadas a maior vitimização digital.",
       "A dark web constitui o único ambiente digital criminógeno relevante para o estudo da criminologia digital, não havendo outros ambientes a serem considerados nessa análise.",
       "A preservação de evidências digitais é irrelevante para a elucidação de crimes cibernéticos, bastando o depoimento da vítima para a responsabilização do agressor."
     ],
@@ -378,7 +378,7 @@ const QUESTOES_PCPE_LOTE358 = [
       "palavraCritica": "Estudos de criminologia digital"
     },
     "comentario": {
-      "resolucao": "C. O perfil dos autores é variado, e a exposição de dados e os comportamentos de risco aumentam a chance de vitimização.\n\nAlternativa por alternativa:\nA) Errada: Há autores sem domínio técnico que usam ferramentas prontas.\nB) Errada: O comportamento do usuário influencia o risco, embora não o torne culpado.\nC) Certa: Associa exposição e risco à vitimização e reconhece perfis heterogêneos.\nD) Errada: Redes sociais, mensageiros e fóruns abertos também são ambientes relevantes.\nE) Errada: A preservação de evidências digitais é essencial à apuração.",
+      "resolucao": "C. O perfil dos autores é variado, e a exposição de dados e os comportamentos de risco aumentam a chance de vitimização.\n\nAlternativa por alternativa:\nA) Errada: Há autores sem domínio técnico que usam ferramentas prontas.\nB) Errada: O comportamento do usuário influencia o risco, embora não o torne culpado.\nC) Certa: Associa exposição e comportamento de risco à vitimização.\nD) Errada: Redes sociais, mensageiros e fóruns abertos também são ambientes relevantes.\nE) Errada: A preservação de evidências digitais é essencial à apuração.",
       "fundamento": "Fatores de risco e perfil\n\nA criminologia digital adapta a teoria das atividades rotineiras: há risco quando um ofensor motivado encontra um alvo exposto sem proteção adequada. Identificar fatores de vitimização orienta a prevenção, sem transferir a responsabilidade à vítima. A prova digital exige coleta e cadeia de custódia cuidadosas.",
       "macete": "Perfil heterogêneo e exposição aumentam o risco.",
       "erroComum": "Imaginar o criminoso cibernético sempre como um especialista.",
@@ -404,7 +404,7 @@ const QUESTOES_PCPE_LOTE358 = [
     "enunciado": "Um usuário recebeu um e-mail que aparentava ser de seu banco, solicitando a atualização urgente de seus dados cadastrais por meio de um link. Ao clicar no link, o usuário foi direcionado a uma página muito semelhante ao sítio oficial do banco, onde inseriu seus dados de acesso, os quais foram capturados por criminosos.\n\nAssinale a opção que classifica corretamente o golpe sofrido pelo usuário.",
     "alternativas": [
       "Ransomware, pois o objetivo do golpe foi bloquear o acesso à conta bancária do usuário.",
-      "Phishing, pois o golpista se passou por uma instituição confiável para induzir o usuário a fornecer dados sensíveis.",
+      "Phishing, pois o golpista se passou por instituição confiável para obter dados sensíveis.",
       "Ataque de negação de serviço, pois o objetivo foi indisponibilizar o acesso ao sítio do banco.",
       "Spyware, pois o golpe dependeu da instalação prévia de um programa espião no dispositivo do usuário.",
       "Worm, pois o golpe se propagou automaticamente para os contatos do usuário sem qualquer ação de sua parte."
@@ -442,7 +442,7 @@ const QUESTOES_PCPE_LOTE358 = [
     "probReaparecer": 0.65,
     "enunciado": "A respeito dos códigos maliciosos (malwares) e de suas principais características, assinale a alternativa correta.",
     "alternativas": [
-      "O worm é um código malicioso capaz de se autorreplicar e se propagar automaticamente pela rede, sem depender de um arquivo hospedeiro.",
+      "O worm é capaz de se autorreplicar e se propagar pela rede, sem depender de arquivo hospedeiro.",
       "O cavalo de Troia (trojan) caracteriza-se por se autorreplicar automaticamente, assim como um vírus de computador.",
       "O ransomware tem como principal finalidade a exibição de propagandas indesejadas na tela do usuário.",
       "O spyware é um programa cuja função é proteger o computador contra invasões externas.",

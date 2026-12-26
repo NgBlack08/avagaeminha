@@ -21,7 +21,7 @@ const QUESTOES_PCPE_LOTE363 = [
     "enunciado": "A respeito dos códigos maliciosos (malware) e de suas características, assinale a alternativa correta.",
     "alternativas": [
       "O worm é um malware que depende de um arquivo hospedeiro e da ação do usuário para se propagar, não conseguindo se replicar de forma autônoma.",
-      "O ransomware é um código malicioso que restringe o acesso da vítima aos seus dados, geralmente por criptografia, e exige o pagamento de um resgate para restabelecer o acesso.",
+      "O ransomware restringe o acesso da vítima aos seus dados, geralmente por criptografia, e exige resgate para restabelecê-lo.",
       "O cavalo de troia (trojan) caracteriza-se por se autorreplicar e infectar automaticamente outros arquivos, sem depender de qualquer disfarce.",
       "O spyware é um programa de segurança cuja função é proteger o computador contra a ação de vírus e worms.",
       "Vírus e worm são termos sinônimos, pois ambos necessitam de um arquivo hospedeiro para existir e se propagar."
@@ -179,7 +179,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "O phishing consiste em sobrecarregar um servidor com volume excessivo de requisições simultâneas, tornando o serviço indisponível aos usuários legítimos.",
       "O cavalo de troia caracteriza-se pela autorreplicação automática entre equipamentos da rede, dispensando qualquer ação do usuário para se instalar no sistema.",
       "A engenharia social explora exclusivamente vulnerabilidades técnicas de software, não sendo eficaz contra organizações que mantenham seus sistemas atualizados.",
-      "O ransomware é o código malicioso que cifra os dados da vítima e exige pagamento de resgate para o restabelecimento do acesso, sendo a manutenção de cópias de segurança off-line uma das medidas mais eficazes de recuperação."
+      "O ransomware cifra os dados da vítima e exige pagamento de resgate para restabelecer o acesso, sendo o backup off-line medida eficaz de recuperação."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -257,7 +257,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "O pharming e o spam são expressões equivalentes, pois ambos designam o envio em massa de mensagens publicitárias não solicitadas.",
       "A engenharia social ocorre exclusivamente por mensagens de correio eletrônico, não se configurando em contatos telefônicos ou presenciais.",
       "A exibição do cadeado e do protocolo HTTPS no navegador constitui garantia de que o sítio acessado é legítimo e de que a instituição por ele representada é idônea.",
-      "No pharming, o atacante corrompe a resolução de nomes, por meio do arquivo hosts ou do servidor DNS consultado, e direciona a vítima a um sítio falso ainda que o endereço tenha sido digitado corretamente."
+      "No pharming, o atacante corrompe a resolução de nomes e direciona a vítima a um sítio falso, ainda que o endereço tenha sido digitado corretamente."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -267,7 +267,7 @@ const QUESTOES_PCPE_LOTE363 = [
       "palavraCritica": "golpes aplicados na Internet"
     },
     "comentario": {
-      "resolucao": "E. No pharming, a resolução de nomes é corrompida e o usuário vai ao site falso mesmo digitando o endereço certo.\n\nAlternativa por alternativa:\nA) Errada: O phishing explora a pessoa e não depende de falha no navegador.\nB) Errada: Spam é envio em massa; pharming é desvio por resolução de nomes.\nC) Errada: A engenharia social também ocorre por telefone e presencialmente.\nD) Errada: O cadeado indica conexão cifrada, e não a idoneidade do site.\nE) Certa: Descreve o envenenamento de DNS ou a alteração do arquivo hosts.",
+      "resolucao": "E. No pharming, a resolução de nomes é corrompida e o usuário vai ao site falso mesmo digitando o endereço certo.\n\nAlternativa por alternativa:\nA) Errada: O phishing explora a pessoa e não depende de falha no navegador.\nB) Errada: Spam é envio em massa; pharming é desvio por resolução de nomes.\nC) Errada: A engenharia social também ocorre por telefone e presencialmente.\nD) Errada: O cadeado indica conexão cifrada, e não a idoneidade do site.\nE) Certa: Descreve o desvio pela resolução de nomes, feito no DNS ou no arquivo hosts.",
       "fundamento": "Phishing, pharming e HTTPS\n\nA engenharia social explora a confiança, o medo e a urgência. O phishing usa mensagem que imita instituição e leva a página falsa; o pharming adultera a resolução de nomes, de modo que mesmo o endereço correto conduz ao site falso. Conferir o remetente e o endereço, não usar links recebidos e habilitar autenticação multifator reduzem o risco. Na dúvida, o usuário deve procurar a instituição por um canal que já conheça.",
       "macete": "HTTPS cifra, mas não garante honestidade.",
       "erroComum": "Confiar no cadeado como prova de autenticidade do negócio.",
@@ -450,7 +450,7 @@ const QUESTOES_PCPE_LOTE363 = [
     "alternativas": [
       "O comportamento descrito é característico de um vírus, já que esse tipo de malware se propaga de forma autônoma pela rede, sem depender de arquivo hospedeiro nem de qualquer ação do usuário.",
       "Caso estivesse presente nas estações comprometidas, um rootkit teria como principal finalidade cifrar os dados armazenados e exigir o pagamento de resgate para liberar o acesso a eles.",
-      "O comportamento descrito é característico de um worm, que se replica e se propaga automaticamente pela rede, explorando vulnerabilidades, sem necessidade de se anexar a outro programa nem de ser executado pelo usuário.",
+      "O comportamento descrito é característico de um worm, que se propaga automaticamente pela rede, explorando vulnerabilidades, sem depender de execução pelo usuário.",
       "Um keylogger instalado nas estações comprometidas teria como função capturar imagens da tela no momento em que o mouse é clicado, de modo a contornar a proteção oferecida por teclados virtuais.",
       "O cavalo de troia distingue-se dos demais códigos maliciosos por se autorreplicar e enviar cópias de si mesmo a outros computadores, o que o torna a categoria mais provável para o caso narrado."
     ],

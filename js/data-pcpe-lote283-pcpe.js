@@ -177,7 +177,7 @@ const QUESTOES_PCPE_LOTE283 = [
     "enunciado": "Pedro criou um falso perfil em uma rede social simulando ser representante de uma conhecida loja de eletrônicos. Após anunciar a venda de aparelhos celulares por preços muito inferiores aos praticados no mercado, convenceu Ana a realizar o pagamento antecipado por meio de transferência bancária. Para dar aparência de legitimidade, encaminhou mensagens contendo links para uma página falsa da empresa, desenvolvida em aplicação de internet. O dinheiro foi imediatamente transferido para contas controladas por Pedro, que jamais entregou qualquer produto. Constatou-se, ainda, que toda a operação fraudulenta foi executada por meio de servidor localizado no exterior.\n\nConsiderando exclusivamente as informações apresentadas e as disposições do Código Penal, assinale a alternativa correta.",
     "alternativas": [
       "Pedro responderá por estelionato simples, pois a utilização da internet constitui mero meio de execução incapaz de qualificar o delito.",
-      "Pedro responderá pelo crime de fraude eletrônica, modalidade qualificada de estelionato, sendo possível, considerada a relevância do resultado gravoso, o aumento de pena de um terço a dois terços em razão da utilização de servidor mantido fora do território nacional.",
+      "Pedro responderá por fraude eletrônica, modalidade qualificada de estelionato, sendo possível o aumento de pena de um terço a dois terços pela utilização de servidor mantido no exterior.",
       "A incidência da qualificadora da fraude eletrônica exige que a vítima forneça espontaneamente seus dados bancários, não sendo suficiente a utilização de aplicação de internet para induzi-la em erro.",
       "A utilização de perfil falso em rede social descaracteriza o crime de estelionato.",
       "A causa de aumento relativa ao servidor mantido fora do território nacional substitui a qualificadora da fraude eletrônica, impedindo a aplicação conjunta das duas disposições."
@@ -215,7 +215,7 @@ const QUESTOES_PCPE_LOTE283 = [
     "probReaparecer": 0.65,
     "enunciado": "Rafael, delegado de polícia titular de uma delegacia, é o responsável direto pela avaliação do estágio probatório de Beatriz, escrivã recém-empossada e a ele subordinada. Em reunião reservada, Rafael declarou a Beatriz que somente emitiria parecer favorável à sua permanência no cargo caso ela mantivesse relação sexual. Beatriz recusou a proposta de imediato e levou o fato à corregedoria; nenhum ato de natureza sexual chegou a ocorrer.\n\nConsiderando o Código Penal e a doutrina majoritária, assinale a opção correta",
     "alternativas": [
-      "Rafael responde por assédio sexual, crime formal, que se consuma com o constrangimento, ainda que não obtida a vantagem ou o favorecimento sexual pretendido",
+      "Rafael responde por assédio sexual, crime formal, que se consuma com o constrangimento, ainda que não obtido o favorecimento",
       "A conduta é atípica, pois o assédio sexual pressupõe a reiteração das investidas, não se configurando por ato único",
       "Rafael responde por importunação sexual, uma vez que não houve contato físico com a vítima",
       "Rafael responde por assédio sexual, mas a persecução penal depende de representação de Beatriz",

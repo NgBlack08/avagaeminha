@@ -413,7 +413,7 @@ const QUESTOES_PCPE_LOTE331 = [
       "Verificado o risco atual ou iminente, o afastamento imediato do agressor somente poderá ser determinado pela autoridade judicial, vedada a atuação do delegado de polícia ou do policial.",
       "O delegado de polícia poderá determinar o afastamento imediato do agressor quando o Município for sede de comarca, cabendo ao policial fazê-lo nos demais casos.",
       "Nas hipóteses em que o afastamento for determinado pelo delegado de polícia ou pelo policial, o juiz será comunicado no prazo máximo de 48 (quarenta e oito) horas e decidirá, em igual prazo, sobre a manutenção ou a revogação da medida.",
-      "O policial poderá afastar imediatamente o agressor quando o Município não for sede de comarca e não houver delegado disponível no momento da denúncia, devendo o juiz ser comunicado no prazo máximo de 24 (vinte e quatro) horas, com ciência concomitante ao Ministério Público.",
+      "O policial poderá afastar o agressor quando o Município não for sede de comarca e não houver delegado disponível no momento da denúncia, devendo o juiz ser comunicado em até 24 (vinte e quatro) horas.",
       "Ainda que haja risco à integridade física da ofendida ou à efetividade da medida protetiva de urgência, será concedida liberdade provisória ao preso, por se tratar de direito subjetivo decorrente da ausência de prisão preventiva."
     ],
     "gabarito": "D",
@@ -453,7 +453,7 @@ const QUESTOES_PCPE_LOTE331 = [
       "As medidas protetivas de urgência dependem, para sua concessão, da prévia audiência das partes e da manifestação do Ministério Público, que deve opinar antes da decisão do juiz.",
       "As medidas protetivas de urgência vigorarão pelo prazo determinado de 90 (noventa) dias, admitida uma única prorrogação por igual período mediante nova decisão judicial.",
       "As medidas protetivas de urgência exigem juízo de cognição exauriente, precedido de instrução probatória e contraditório plenos, não bastando o depoimento da ofendida perante a autoridade policial.",
-      "As medidas protetivas de urgência serão concedidas em juízo de cognição sumária a partir do depoimento da ofendida perante a autoridade policial ou da apresentação de suas alegações escritas, independentemente da existência de inquérito policial ou do registro de boletim de ocorrência, e vigorarão enquanto persistir risco à integridade física, psicológica, sexual, patrimonial ou moral da ofendida ou de seus dependentes."
+      "As medidas protetivas de urgência serão concedidas em juízo de cognição sumária, independentemente de inquérito policial ou de boletim de ocorrência, e vigorarão enquanto persistir o risco."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",

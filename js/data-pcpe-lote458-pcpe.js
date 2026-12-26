@@ -22,7 +22,7 @@ const QUESTOES_PCPE_LOTE458 = [
     "alternativas": [
       "O poder vinculado permite à Administração Pública escolher, conforme conveniência e oportunidade, se praticará ou não o ato, ainda que estejam preenchidos todos os requisitos legais.",
       "O poder hierárquico estabelece relação de subordinação entre a Administração Direta e as entidades da Administração Indireta.",
-      "O poder disciplinar incide sobre agentes públicos e particulares que possuam vínculo específico com a Administração, permitindo a apuração de infrações e a aplicação de sanções, assegurados o contraditório e a ampla defesa.",
+      "O poder disciplinar incide sobre agentes públicos e sobre particulares com vínculo específico com a Administração, assegurados o contraditório e a ampla defesa.",
       "O decreto de execução, editado no exercício do poder regulamentar, pode inovar livremente no ordenamento jurídico, criando direitos e obrigações não previstos em lei.",
       "O abuso de poder ocorre apenas quando o agente público atua com excesso de poder, não abrangendo hipóteses de desvio de finalidade."
     ],
@@ -219,7 +219,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "A culpa exclusiva do terceiro que sofreu o dano apenas atenua a indenização devida, que será fixada em montante proporcional à gravidade da conduta estatal concorrente.",
       "Cabe ao terceiro que sofreu o dano demonstrar a ausência de culpa própria no evento danoso, sob pena de ficar excluída a responsabilidade do poder público ou da delegatária.",
       "Tanto a culpa exclusiva quanto a culpa concorrente do terceiro lesado produzem o mesmo efeito de redução proporcional da indenização, variando apenas o percentual de abatimento.",
-      "A responsabilidade fica excluída na hipótese de ser demonstrada culpa exclusiva do terceiro que sofreu o dano, e será proporcionalmente reduzida se comprovada culpa concorrente da administração e do terceiro."
+      "A responsabilidade é excluída pela culpa exclusiva do terceiro que sofreu o dano e proporcionalmente reduzida se houver culpa concorrente."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -335,7 +335,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "Baseia-se no princípio da culpa presumida do agente público, substituindo-se o nexo de causalidade pela demonstração do funcionamento anormal do serviço.",
       "Baseia-se no princípio da igualdade de todos perante os encargos sociais, mantendo-se a culpa como elemento central, apenas com inversão do ônus de sua prova.",
       "Baseia-se no princípio da supremacia do interesse público sobre o privado, substituindo-se a culpa do agente pela culpa anônima da Administração.",
-      "Baseia-se no princípio da igualdade de todos perante os encargos sociais, substituindo-se a culpa pelo nexo de causalidade entre o funcionamento do serviço público e o prejuízo sofrido pelo administrado.",
+      "Baseia-se no princípio da igualdade de todos perante os encargos sociais, substituindo-se a culpa pelo nexo de causalidade entre o serviço e o prejuízo.",
       "Baseia-se no princípio da autotutela administrativa, substituindo-se o nexo de causalidade pela verificação da licitude ou ilicitude da conduta estatal."
     ],
     "gabarito": "D",
@@ -413,7 +413,7 @@ const QUESTOES_PCPE_LOTE458 = [
       "As teorias publicistas têm inspiração no caso Blanco, ocorrido em 1926, no qual se firmou que a responsabilidade do Estado se sujeita a regras especiais de direito público.",
       "As teorias publicistas têm inspiração no caso Blanco, ocorrido em 1873, no qual se entendeu que a responsabilidade do Estado deve reger-se pelos princípios do Código Civil, afastadas as regras especiais.",
       "O caso Blanco, de 1873, é o marco das teorias civilistas da culpa, que submeteram a responsabilidade do Estado aos princípios do Código Civil.",
-      "As teorias publicistas passaram a aplicar princípios do direito público, tendo inspiração no caso Blanco, de 1873, no qual se entendeu que a responsabilidade do Estado não pode reger-se por princípios do Código Civil, e sim por regras especiais de direito público.",
+      "As teorias publicistas têm inspiração no caso Blanco, de 1873, no qual se entendeu que a responsabilidade do Estado não pode reger-se pelo Código Civil, e sim por regras especiais de direito público.",
       "As teorias publicistas têm inspiração no caso Blanco, ocorrido em 1873, no qual se concluiu que a responsabilidade do Estado permanece regida por princípios do Código Civil, aplicando-se o direito público apenas aos contratos administrativos."
     ],
     "gabarito": "D",

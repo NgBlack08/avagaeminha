@@ -21,7 +21,7 @@ const QUESTOES_PCPE_LOTE285 = [
     "enunciado": "Antes de encaminhar a versão final de um relatório para divulgação externa, um servidor foi orientado a remover do arquivo, editado no Microsoft Word do Microsoft 365, em português, os dados que identificam autores, revisores e comentários internos.",
     "alternativas": [
       "Verificar Acessibilidade, que localiza e remove automaticamente as propriedades do documento incompatíveis com leitores de tela.",
-      "Inspecionar Documento, que examina o arquivo em busca de propriedades, comentários, anotações e dados pessoais e permite a remoção dos itens localizados.",
+      "Inspecionar Documento, que localiza propriedades, comentários e dados pessoais e permite removê-los.",
       "Restringir Edição, que apaga o histórico de autoria do arquivo ao aplicar uma senha de proteção contra alterações.",
       "Contar Palavras, que gera um relatório estatístico do documento e elimina os campos de propriedade preenchidos automaticamente.",
       "Salvar como PDF, procedimento que, por converter o arquivo para formato de leitura, elimina por completo qualquer metadado nele existente."
@@ -297,7 +297,7 @@ const QUESTOES_PCPE_LOTE285 = [
     "alternativas": [
       "Basta posicionar o cursor na página 12 e, na guia Layout, alterar a Orientação para Paisagem, pois o Word aplica essa configuração apenas à página em que se encontra o cursor.",
       "Devem ser inseridas quebras de página antes e depois do conteúdo da página 12, já que esse tipo de quebra cria seções independentes, cada uma com orientação e cabeçalho próprios.",
-      "Devem ser inseridas quebras de seção do tipo Próxima Página antes e depois do conteúdo da página 12; em seguida, a orientação dessa nova seção deve ser alterada para Paisagem, e a opção Vincular ao Anterior deve ser desativada nos cabeçalhos dessa seção e da seção seguinte, antes da edição do cabeçalho da página 12.",
+      "Devem ser inseridas quebras de seção Próxima Página antes e depois do conteúdo da página 12, com orientação própria nessa seção e Vincular ao Anterior desativado nos cabeçalhos dela e da seguinte.",
       "A quebra de seção do tipo Contínua é a mais adequada nesse caso, pois inicia uma nova seção na mesma página, o que permite que parte da página 12 permaneça em retrato e a outra parte seja exibida em paisagem.",
       "A opção Primeira Página Diferente, do grupo Opções da guia Cabeçalho e Rodapé, permite atribuir um cabeçalho exclusivo a qualquer página escolhida pelo usuário, como a página 12, dispensando a criação de seções."
     ],
@@ -377,7 +377,7 @@ const QUESTOES_PCPE_LOTE285 = [
       "uma quebra de página, por meio das teclas Ctrl + Enter, que divide o documento em partes com cabeçalhos e rodapés de formatação independente.",
       "uma quebra de coluna, disponível em Layout > Quebras, que permite reiniciar a numeração de páginas na coluna seguinte.",
       "uma quebra de linha, por meio das teclas Shift + Enter, que inicia uma nova página com numeração própria.",
-      "uma quebra de seção do tipo Próxima Página, disponível em Layout > Quebras, que cria uma nova seção cujos cabeçalho, rodapé e formato de numeração podem ser configurados de modo independente.",
+      "uma quebra de seção do tipo Próxima Página, que permite configurar de modo independente cabeçalho, rodapé e numeração.",
       "uma quebra de disposição do texto, disponível na guia Inserir, que separa o texto ao redor dos objetos e reinicia a numeração de páginas."
     ],
     "gabarito": "D",

@@ -227,7 +227,7 @@ const QUESTOES_PCPE_LOTE413 = [
     "alternativas": [
       "A estrutura expressa uma relação de exclusão, indicando que o sucesso profissional anula o bem-estar individual.",
       "O termo \"tanto\" funciona como um pronome indefinido que quantifica o substantivo \"bem-estar\".",
-      "A locução correlativa \"tanto... quanto...\" conecta dois elementos de base sintática idêntica, estabelecendo entre eles um valor de adição ou concomitância.",
+      "A locução correlativa \"tanto... quanto...\" conecta dois elementos paralelos, com valor de adição.",
       "A substituição de \"quanto\" por \"como também\" provocaria um erro de regência nominal da palavra \"essenciais\".",
       "O segmento introduz uma compensação concessiva, relativizando a importância das habilidades socioemocionais."
     ],
@@ -472,7 +472,7 @@ const QUESTOES_PCPE_LOTE413 = [
     "enunciado": "Analise a estrutura do seguinte trecho retirado do segundo parágrafo do texto:\n\n\"Se a sociedade não mais compartilha de um conjunto mínimo de fatos consensuais, o diálogo democrático se inviabiliza.\"\n\nA respeito das duas ocorrências da palavra \"se\" destacadas no trecho, assinale a alternativa correta.",
     "alternativas": [
       "Ambas as ocorrências exercem a mesma função sintática e classificam-se como conjunções subordinativas condicionais.",
-      "O primeiro \"se\" classifica-se como uma conjunção subordinativa condicional, enquanto o segundo \"se\" atua como parte integrante do verbo (verbo pronominal).",
+      "O primeiro \"se\" é conjunção subordinativa condicional, e o segundo, parte integrante do verbo.",
       "O primeiro \"se\" introduz uma oração coordenada explicativa e o segundo funciona como um pronome apassivador.",
       "A primeira ocorrência é um pronome reflexivo e a segunda ocorrência classifica-se como uma conjunção consecutiva.",
       "O segundo \"se\" indica que o sujeito da oração é indeterminado, classificando-se como índice de indeterminação do sujeito."

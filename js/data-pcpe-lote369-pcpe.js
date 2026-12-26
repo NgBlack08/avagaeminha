@@ -20,7 +20,7 @@ const QUESTOES_PCPE_LOTE369 = [
     "probReaparecer": 0.65,
     "enunciado": "No que concerne ao direito à educação superior e às medidas de acesso e permanência previstas no Estatuto da Juventude, assinale a alternativa correta.",
     "alternativas": [
-      "Cabe ao poder público promover a ampliação da oferta de educação superior pública, bem como o financiamento estudantil e a concessão de bolsas na rede privada, com atenção especial, entre outros, aos jovens com deficiência e aos alunos oriundos da escola pública.",
+      "Cabe ao poder público promover a expansão da educação superior pública, o financiamento estudantil e a concessão de bolsas na rede privada, em especial para jovens com deficiência.",
       "O direito do jovem à educação superior é assegurado apenas em instituições públicas, afastadas, em favor do jovem, as regras de acesso próprias de cada instituição.",
       "O programa suplementar de transporte escolar foi imediatamente estendido a todos os estudantes, inclusive aos da educação superior, mas apenas para os residentes na zona rural.",
       "A participação dos jovens nos colegiados deliberativos que integram a gestão democrática de escolas e universidades depende de filiação a entidade estudantil oficialmente reconhecida.",
@@ -60,7 +60,7 @@ const QUESTOES_PCPE_LOTE369 = [
     "enunciado": "Lucas, de 16 anos, e Marina, de 22 anos, buscam inserção no mercado de trabalho. À luz do Estatuto da Juventude, assinale a alternativa correta.",
     "alternativas": [
       "O direito à profissionalização e à proteção no trabalho de ambos é regido integralmente pela Seção do Estatuto da Juventude que trata da profissionalização, do trabalho e da renda.",
-      "O direito à profissionalização e à proteção no trabalho de Lucas rege-se pelo Estatuto da Criança e do Adolescente e por leis específicas, não lhe sendo aplicável a Seção do Estatuto da Juventude que trata do tema, ao passo que Marina tem esse direito tutelado pelo Estatuto da Juventude.",
+      "O direito de Lucas à profissionalização e à proteção no trabalho rege-se pelo Estatuto da Criança e do Adolescente e por leis específicas; o de Marina, pelo Estatuto da Juventude.",
       "Lucas, por ser adolescente, não é considerado jovem pelo Estatuto da Juventude, razão pela qual nenhuma das disposições dessa lei o alcança.",
       "Marina tem direito ao trabalho exercido em condições de liberdade e equidade, mas o Estatuto não lhe assegura proteção social, por se tratar de matéria exclusivamente previdenciária.",
       "Lucas pode invocar as medidas do Estatuto da Juventude sobre jornada de trabalho para afastar as regras do Estatuto da Criança e do Adolescente sempre que aquelas lhe forem mais favoráveis."
@@ -100,7 +100,7 @@ const QUESTOES_PCPE_LOTE369 = [
     "alternativas": [
       "A criação de linha de crédito especial é medida destinada exclusivamente ao jovem trabalhador rural, como forma de apoio à agricultura familiar.",
       "A aprendizagem, como via de ingresso no mercado de trabalho, é ação prevista no bloco de apoio ao jovem trabalhador rural.",
-      "A oferta de condições especiais de jornada de trabalho aparece tanto como medida geral, voltada à compatibilização entre trabalho e estudo, quanto como ação específica de apoio ao jovem trabalhador com deficiência.",
+      "A oferta de condições especiais de jornada aparece como medida geral, para compatibilizar trabalho e estudo, e como ação de apoio ao jovem com deficiência.",
       "O incentivo a atividades econômicas rurais ligadas à cultura e ao turismo é ação integrante do bloco de apoio ao jovem trabalhador com deficiência.",
       "A atuação estatal quanto à exploração e à precarização do trabalho juvenil é exclusivamente repressiva, a cargo da fiscalização do trabalho, após a constatação da irregularidade."
     ],
@@ -140,7 +140,7 @@ const QUESTOES_PCPE_LOTE369 = [
       "O rol de motivos pelos quais o jovem não pode ser discriminado não contempla a orientação sexual, tema tratado apenas em legislação específica.",
       "Os programas de governo voltados à igualdade de direitos entre jovens de todas as raças e etnias devem ser instituídos apenas pela União.",
       "É vedada a inclusão, nos conteúdos curriculares, de temas relacionados à sexualidade, como forma de respeito à diversidade de valores e crenças.",
-      "A formação dos profissionais de segurança pública, a exemplo dos policiais militares, deve abordar temas como diversidade étnico-racial, deficiência, orientação sexual, gênero e violência doméstica e sexual contra a mulher.",
+      "A formação dos profissionais de segurança pública, como os policiais militares, deve incluir temas como orientação sexual, gênero e violência doméstica.",
       "As diretrizes curriculares para a educação indígena devem ser afastadas em favor de um currículo nacional uniforme, como garantia de igualdade entre os jovens."
     ],
     "gabarito": "D",
@@ -180,7 +180,7 @@ const QUESTOES_PCPE_LOTE369 = [
       "A proibição de propagandas com participação de pessoa menor de 18 anos restringe-se às bebidas com teor alcoólico superior a 13 graus Gay-Lussac.",
       "A atuação conjunta entre saúde e justiça na prevenção ao consumo abusivo de drogas tem, segundo o Estatuto, a maconha como alvo prioritário.",
       "A política de atenção à saúde do jovem reconhece o impacto da gravidez apenas sob o aspecto médico e somente quando não planejada.",
-      "Constitui diretriz da política de saúde do jovem a proibição de propagandas de bebidas de qualquer teor alcoólico que contem com a participação de pessoa com menos de 18 anos de idade."
+      "É diretriz da política de saúde a proibição de propagandas de bebidas de qualquer teor alcoólico com a participação de pessoa com menos de 18 anos."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -215,7 +215,7 @@ const QUESTOES_PCPE_LOTE369 = [
     "probReaparecer": 0.65,
     "enunciado": "No que se refere ao direito à cultura previsto no Estatuto da Juventude, assinale a alternativa correta.",
     "alternativas": [
-      "Ao garantir a participação do jovem na produção de bens culturais, incentivar os movimentos juvenis a desenvolver atividades artístico-culturais e assegurar ao jovem do campo a produção e a fruição cultural, o poder público deve observar a legislação específica sobre profissionalização e proteção no trabalho dos adolescentes.",
+      "Ao garantir a participação do jovem na produção de bens culturais, o poder público deve observar a legislação sobre proteção no trabalho dos adolescentes.",
       "O acesso do jovem aos locais e eventos culturais mediante preços reduzidos deve ser propiciado pelo poder público apenas no âmbito do respectivo Estado de residência.",
       "O direito do jovem à cultura não abrange a participação nas decisões de política cultural, que é atribuição reservada aos gestores públicos da área.",
       "A promoção da inclusão digital dos jovens é tema estranho à Seção que trata do direito à cultura, sendo prevista exclusivamente no direito à comunicação.",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE369 = [
       "palavraCritica": "No que se refere ao direito à cultura"
     },
     "comentario": {
-      "resolucao": "A. A garantia de participação do jovem na produção cultural deve observar a legislação sobre profissionalização e proteção do trabalho do adolescente.\n\nAlternativa por alternativa:\nA) Certa: Os incisos I, III e VIII têm essa ressalva no parágrafo único.\nB) Errada: O acesso com preço reduzido vale em âmbito nacional.\nC) Errada: A participação nas decisões de política cultural é parte do direito.\nD) Errada: A inclusão digital também está na Seção da cultura.\nE) Errada: Ao jovem com deficiência cabem acessibilidade e adaptações razoáveis.",
+      "resolucao": "A. A garantia de participação do jovem na produção cultural deve observar a legislação sobre profissionalização e proteção do trabalho do adolescente.\n\nAlternativa por alternativa:\nA) Certa: O inciso I do art. 22 tem essa ressalva no parágrafo único.\nB) Errada: O acesso com preço reduzido vale em âmbito nacional.\nC) Errada: A participação nas decisões de política cultural é parte do direito.\nD) Errada: A inclusão digital também está na Seção da cultura.\nE) Errada: Ao jovem com deficiência cabem acessibilidade e adaptações razoáveis.",
       "fundamento": "Ressalva do art. 22\n\nLei 12.852/2013, art. 22, parágrafo único: “A aplicação dos incisos I, III e VIII do caput deve observar a legislação específica sobre o direito à profissionalização e à proteção no trabalho dos adolescentes.” Lei 12.852/2013, art. 21: “O jovem tem direito à cultura, incluindo a livre criação, o acesso aos bens e serviços culturais e a participação nas decisões de política cultural, à identidade e diversidade cultural e à memória social.” O art. 22, II, fala em preços reduzidos em âmbito nacional, o VII em inclusão digital e o IX em acessibilidade e adaptações razoáveis ao jovem com deficiência.",
       "macete": "Art. 22, I, III, VIII: olhar o trabalho do adolescente.",
       "erroComum": "Aceitar a limitação ao Estado de residência.",
@@ -335,7 +335,7 @@ const QUESTOES_PCPE_LOTE369 = [
       "Os recursos para o fomento de projetos culturais destinados aos jovens devem provir exclusivamente do Fundo Nacional da Cultura, vedada sua previsão nos orçamentos dos entes.",
       "Doações ou patrocínios com aplicação de parcelas do imposto sobre a renda podem apoiar projetos culturais de entidades juvenis independentemente do tempo de constituição da entidade.",
       "O direito do jovem à comunicação limita-se à produção individual de conteúdo, não alcançando a produção colaborativa.",
-      "Uma entidade juvenil legalmente constituída há dois anos pode apresentar projeto cultural apto a receber, a título de doação ou patrocínio, parcelas do imposto sobre a renda de pessoas físicas ou jurídicas, nos termos da Lei nº 8.313/1991.",
+      "Uma entidade juvenil legalmente constituída há dois anos pode apresentar projeto cultural apto a receber doação ou patrocínio com parcelas do imposto sobre a renda.",
       "A garantia de acessibilidade à comunicação para os jovens com deficiência é medida meramente programática, sem previsão de tecnologias assistivas ou adaptações razoáveis."
     ],
     "gabarito": "D",
@@ -450,7 +450,7 @@ const QUESTOES_PCPE_LOTE369 = [
     "enunciado": "Em relação ao direito à sustentabilidade e ao meio ambiente previsto no Estatuto da Juventude, assinale a alternativa correta.",
     "alternativas": [
       "O jovem é titular do direito ao meio ambiente ecologicamente equilibrado, cabendo exclusivamente ao poder público o dever de defendê-lo e preservá-lo.",
-      "Nas políticas com dimensão ambiental, a inserção de jovens em projetos sustentáveis de geração de trabalho e renda, no campo ou na cidade, deve respeitar a legislação específica de profissionalização e proteção do trabalho do adolescente.",
+      "A inserção de jovens em projetos sustentáveis de geração de trabalho e renda deve respeitar a legislação sobre profissionalização e proteção no trabalho dos adolescentes.",
       "A educação ambiental promovida pelo Estado, nos termos do Estatuto, restringe-se ao ensino fundamental, etapa considerada decisiva para a formação da consciência ecológica.",
       "Na formulação de políticas públicas ambientais, o poder público deve considerar a participação dos jovens apenas na fase de execução, sendo-lhes vedada a participação na elaboração.",
       "O estímulo a coletivos de juventude que atuem em questões ambientais alcança apenas organizações formalmente registradas, excluídos os movimentos e as redes."

@@ -21,7 +21,7 @@ const QUESTOES_PCPE_LOTE254 = [
     "enunciado": "No Microsoft Windows 11, em português e em sua configuração padrão, a Área de Transferência é o recurso responsável por armazenar temporariamente os conteúdos copiados ou recortados pelo usuário. A respeito desse recurso e dos atalhos de teclado a ele associados, assinale a alternativa correta.",
     "alternativas": [
       "O atalho Ctrl + X remove o item selecionado e o envia diretamente para a Lixeira, de onde ele poderá ser recuperado posteriormente por meio do atalho Ctrl + V.",
-      "O histórico da Área de Transferência, acionado pelo atalho Windows + V, precisa ser habilitado pelo usuário e permite colar itens copiados anteriormente, além de fixar itens para que não sejam removidos quando o computador for reiniciado.",
+      "O histórico da Área de Transferência, acionado por Windows + V, precisa ser habilitado e permite colar itens copiados anteriormente, além de fixá-los.",
       "A Área de Transferência armazena exclusivamente arquivos e pastas selecionados no Explorador de Arquivos, não sendo possível utilizá-la para transferir trechos de texto ou imagens entre aplicativos.",
       "O atalho Ctrl + C move o conteúdo selecionado para a Área de Transferência, de modo que esse conteúdo deixa de existir no local de origem.",
       "Ao se pressionar Ctrl + V, o conteúdo é colado no destino e imediatamente descartado da Área de Transferência, o que impede que uma mesma cópia seja colada mais de uma vez."

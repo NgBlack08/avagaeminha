@@ -217,7 +217,7 @@ const QUESTOES_PCPE_LOTE241 = [
     "enunciado": "Um servidor público do Ministério da Fazenda utiliza um computador com Windows 10 no seu dia a dia. Durante o expediente, ele precisa realizar as seguintes operações:\n\n(I) copiar um arquivo da pasta Documentos para um pen drive sem removê-lo da origem;\n(II) mover um arquivo da Área de Trabalho para a pasta Downloads, utilizando apenas o teclado;\n(III) excluir permanentemente um arquivo sem enviá-lo para a Lixeira;\n(IV) encerrar à força um programa que parou de responder.\n\nAssinale a alternativa que apresenta, respectivamente, os procedimentos CORRETOS para realizar as operações (I), (II), (III) e (IV):",
     "alternativas": [
       "Ctrl+C e Ctrl+V; Ctrl+X, navegar até Downloads e Ctrl+V; Delete; Alt+F4.",
-      "Ctrl+C e Ctrl+V; Ctrl+X, navegar até Downloads e Ctrl+V; Shift+Delete; Ctrl+Alt+Del → Gerenciador de Tarefas → Finalizar Tarefa.",
+      "Ctrl+C e Ctrl+V; Ctrl+X, navegar até Downloads e Ctrl+V; Shift+Delete; Gerenciador de Tarefas.",
       "Ctrl+X e Ctrl+V; Ctrl+C, navegar até Downloads e Ctrl+V; Shift+Delete; Alt+F4.",
       "Ctrl+C e Ctrl+V; Ctrl+X, navegar até Downloads e Ctrl+V; Del+Shift; Windows+D → Gerenciador de Tarefas.",
       "Ctrl+C e Ctrl+V; Ctrl+X, navegar até Downloads e Ctrl+V; Shift+Delete; Windows+R → mstsc."
@@ -256,7 +256,7 @@ const QUESTOES_PCPE_LOTE241 = [
     "enunciado": "Acerca de noções dos sistemas operacionais Windows e Linux — envolvendo arquivos, atalhos, área de trabalho e área de transferência —, assinale a alternativa correta.",
     "alternativas": [
       "A área de transferência (clipboard) é o local em que os arquivos excluídos ficam permanentemente armazenados, de onde podem ser restaurados.",
-      "No Windows, os comandos Copiar (Ctrl+C) e Colar (Ctrl+V) utilizam a área de transferência como local de armazenamento temporário do conteúdo selecionado.",
+      "No Windows, Copiar (Ctrl+C) e Colar (Ctrl+V) utilizam a área de transferência como armazenamento temporário do conteúdo.",
       "Um atalho, ao ser excluído, provoca automaticamente a exclusão do arquivo ou programa original ao qual ele faz referência.",
       "No Linux, o sistema de arquivos é organizado por letras de unidade (C:, D:), da mesma forma que no Windows.",
       "A área de trabalho (desktop) e a área de transferência são o mesmo recurso, apenas com nomes diferentes."

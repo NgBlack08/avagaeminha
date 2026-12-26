@@ -137,7 +137,7 @@ const QUESTOES_PCPE_LOTE400 = [
     "probReaparecer": 0.65,
     "enunciado": "Acerca dos Direitos Sociais previstos na Constituição Federal de 1988, assinale a alternativa correta.",
     "alternativas": [
-      "A educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância e a assistência aos desamparados constituem direitos sociais expressamente previstos na Constituição Federal.",
+      "A alimentação, a moradia, o transporte e a proteção à maternidade e à infância são direitos sociais previstos na Constituição Federal.",
       "Os direitos sociais possuem natureza exclusivamente programática, não produzindo efeitos jurídicos imediatos.",
       "A previdência social e a assistência aos desamparados não integram o rol dos direitos sociais previstos na Constituição Federal.",
       "Os direitos sociais destinam-se apenas aos trabalhadores urbanos e rurais regularmente empregados.",
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "Acerca dos Direitos Sociais"
     },
     "comentario": {
-      "resolucao": "A. O art. 6º enumera educação, saúde, alimentação, trabalho, moradia, transporte e outros.\n\nAlternativa por alternativa:\nA) Certa: Reproduz o rol do art. 6º.\nB) Errada: Há direitos sociais de aplicação imediata, e não só programas.\nC) Errada: Previdência e assistência integram o rol.\nD) Errada: Os direitos sociais não se limitam aos empregados.\nE) Errada: A Constituição não permite restrição por ato administrativo.",
+      "resolucao": "A. O art. 6º enumera educação, saúde, alimentação, trabalho, moradia, transporte e outros.\n\nAlternativa por alternativa:\nA) Certa: Todos constam do rol do art. 6º.\nB) Errada: Há direitos sociais de aplicação imediata, e não só programas.\nC) Errada: Previdência e assistência integram o rol.\nD) Errada: Os direitos sociais não se limitam aos empregados.\nE) Errada: A Constituição não permite restrição por ato administrativo.",
       "fundamento": "CF, art. 6º\n\nO art. 6º declara: “São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição”. São direitos de segunda dimensão, que exigem atuação do Estado, mas produzem efeitos jurídicos e podem ser exigidos, em especial o mínimo existencial. O parágrafo único trata da renda básica familiar. A questão cobra memorização do rol, inclusive das inclusões feitas por emenda, como alimentação, moradia e transporte.",
       "macete": "Art. 6º: decore o rol.",
       "erroComum": "Tratar os direitos sociais como meras promessas.",
@@ -179,7 +179,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "São considerados brasileiros natos todos os indivíduos nascidos no território nacional, inclusive os filhos de pais estrangeiros que estejam a serviço de seu país de origem.",
       "O estrangeiro residente no Brasil há mais de quinze anos ininterruptos poderá adquirir automaticamente a nacionalidade brasileira, ainda que não manifeste interesse em sua obtenção.",
       "Os portugueses com residência permanente no Brasil recebem os mesmos direitos atribuídos aos brasileiros natos, independentemente da existência de reciprocidade em favor dos brasileiros em Portugal.",
-      "Considera-se brasileiro nato o indivíduo nascido no exterior, filho de pai brasileiro ou mãe brasileira, desde que seja registrado em repartição brasileira competente ou venha a residir no Brasil e, após atingir a maioridade, opte pela nacionalidade brasileira.",
+      "É brasileiro nato o nascido no exterior, filho de pai ou mãe brasileiros, desde que registrado em repartição competente ou que venha a residir no Brasil e opte, após a maioridade, pela nacionalidade brasileira.",
       "Os cargos de Ministro do Supremo Tribunal Federal, Ministro de Estado da Defesa e Presidente da Câmara dos Deputados podem ser exercidos por brasileiros naturalizados, desde que possuam mais de dez anos de naturalização."
     ],
     "gabarito": "D",
@@ -219,7 +219,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "Os estrangeiros com residência permanente no Brasil podem alistar-se como eleitores, desde que comprovem domicílio eleitoral na circunscrição correspondente.",
       "A filiação partidária constitui requisito dispensável para a elegibilidade aos cargos eletivos, bastando ao interessado possuir nacionalidade brasileira e capacidade eleitoral ativa.",
       "Para o cargo de Governador de Estado exige-se idade mínima de trinta e cinco anos, a mesma prevista para Presidente da República e Senador.",
-      "Entre as condições constitucionais de elegibilidade encontram-se a nacionalidade brasileira, o pleno exercício dos direitos políticos, o alistamento eleitoral, o domicílio eleitoral na circunscrição, a filiação partidária e a idade mínima prevista para cada cargo."
+      "Entre as condições de elegibilidade estão a nacionalidade brasileira, o pleno exercício dos direitos políticos, o domicílio eleitoral na circunscrição e a filiação partidária."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE400 = [
       "palavraCritica": "direitos políticos, ao alistamento eleitoral"
     },
     "comentario": {
-      "resolucao": "E. As condições de elegibilidade incluem nacionalidade, direitos políticos, alistamento, domicílio, filiação e idade.\n\nAlternativa por alternativa:\nA) Errada: O voto é facultativo aos jovens de dezesseis e dezessete anos.\nB) Errada: Estrangeiros não podem alistar-se como eleitores.\nC) Errada: A filiação partidária é condição de elegibilidade.\nD) Errada: Para Governador, a idade mínima é de trinta anos.\nE) Certa: Reproduz o rol do art. 14, § 3º.",
+      "resolucao": "E. As condições de elegibilidade incluem nacionalidade, direitos políticos, alistamento, domicílio, filiação e idade.\n\nAlternativa por alternativa:\nA) Errada: O voto é facultativo aos jovens de dezesseis e dezessete anos.\nB) Errada: Estrangeiros não podem alistar-se como eleitores.\nC) Errada: A filiação partidária é condição de elegibilidade.\nD) Errada: Para Governador, a idade mínima é de trinta anos.\nE) Certa: Todas constam do rol do art. 14, § 3º.",
       "fundamento": "CF, art. 14, § 3º\n\nO art. 14, § 3º, fixa como condições: nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento eleitoral, domicílio eleitoral na circunscrição, filiação partidária e idade mínima. São trinta e cinco anos para Presidente, Vice e Senador, trinta para Governador, vinte e um para deputado e prefeito e dezoito para vereador.",
       "macete": "Idades: 35, 30, 21 e 18.",
       "erroComum": "Igualar a idade do Governador à do Senador.",

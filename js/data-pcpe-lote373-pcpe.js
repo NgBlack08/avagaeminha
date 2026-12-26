@@ -62,7 +62,7 @@ const QUESTOES_PCPE_LOTE373 = [
       "Compete aos Municípios, ao lado do Conselho Nacional de Juventude, promover as Conferências Nacionais de Juventude, observado o intervalo máximo de 4 anos.",
       "Cabe à União expedir normas complementares sobre a estrutura e o funcionamento do Sinajuve nos âmbitos estadual e municipal.",
       "O Distrito Federal exerce apenas as competências atribuídas aos Estados, sendo as competências municipais exercidas pela União em seu território.",
-      "Com vistas à articulação federativa, os Municípios podem valer-se de consórcios públicos, nos termos da Lei nº 11.107/2005, ou de outro instrumento jurídico apropriado, repartindo entre si responsabilidades na execução das políticas de juventude.",
+      "Os Municípios podem valer-se de consórcios públicos para a execução das políticas de juventude, com vistas à articulação federativa.",
       "A composição, a organização, a competência e o funcionamento do Sinajuve foram integralmente definidos no próprio Estatuto, dispensando regulamentação."
     ],
     "gabarito": "D",
@@ -102,7 +102,7 @@ const QUESTOES_PCPE_LOTE373 = [
       "A composição dos conselhos de juventude deve assegurar participação da sociedade civil em número inferior ao dos representantes do poder público, garantindo-se a direção governamental do colegiado.",
       "Constatada infração penal contra direito do jovem, cabe ao conselho de juventude instaurar procedimento investigatório e aplicar a sanção correspondente.",
       "Deliberar e controlar as ações relativas aos adolescentes de 15 a 18 anos compete exclusivamente aos conselhos de juventude, por se tratar de jovens nos termos do Estatuto.",
-      "Entre as atribuições dos conselhos de juventude estão expedir notificações, solicitar informações das autoridades públicas e assessorar o Poder Executivo local na elaboração da proposta orçamentária das políticas públicas de juventude."
+      "Entre as atribuições dos conselhos estão expedir notificações e assessorar o Poder Executivo local na elaboração da proposta orçamentária das políticas de juventude."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE373 = [
       "palavraCritica": "Acerca dos conselhos de juventude"
     },
     "comentario": {
-      "resolucao": "E. Os conselhos expedem notificações, pedem informações e assessoram o Executivo local, inclusive na proposta orçamentária.\n\nAlternativa por alternativa:\nA) Errada: Os conselhos são permanentes e autônomos, mas não jurisdicionais.\nB) Errada: A lei não impõe minoria da sociedade civil nem direção governamental.\nC) Errada: O conselho encaminha a notícia ao Ministério Público, sem punir.\nD) Errada: A deliberação sobre adolescentes cabe aos conselhos dos direitos da criança.\nE) Certa: Reúne atribuições dos incisos III, IV e V do art. 46.",
+      "resolucao": "E. Os conselhos expedem notificações, pedem informações e assessoram o Executivo local, inclusive na proposta orçamentária.\n\nAlternativa por alternativa:\nA) Errada: Os conselhos são permanentes e autônomos, mas não jurisdicionais.\nB) Errada: A lei não impõe minoria da sociedade civil nem direção governamental.\nC) Errada: O conselho encaminha a notícia ao Ministério Público, sem punir.\nD) Errada: A deliberação sobre adolescentes cabe aos conselhos dos direitos da criança.\nE) Certa: Reúne atribuições dos incisos III e V do art. 46.",
       "fundamento": "Atribuições do art. 46\n\nLei 12.852/2013, art. 46, III: “São atribuições dos conselhos de juventude: (...) III - expedir notificações” Lei 12.852/2013, art. 46, V: “São atribuições dos conselhos de juventude: (...) V - assessorar o Poder Executivo local na elaboração dos planos, programas, projetos, ações e proposta orçamentária das políticas públicas de juventude.” O art. 45 diz que os conselhos são não jurisdicionais, e o art. 47 reserva aos conselhos de direitos da criança e do adolescente o controle das ações voltadas a essa faixa.",
       "macete": "Conselho aconselha e fiscaliza, não julga.",
       "erroComum": "Tratar o conselho como órgão que aplica sanção.",
@@ -217,7 +217,7 @@ const QUESTOES_PCPE_LOTE373 = [
     "alternativas": [
       "Somente o servidor público estatutário integrante da administração direta pode figurar como sujeito ativo dos crimes de abuso de autoridade.",
       "Os crimes previstos na lei são de ação penal pública condicionada à representação do ofendido, admitida a ação privada subsidiária da pública.",
-      "As condutas descritas na lei somente constituem crime de abuso de autoridade quando praticadas com a finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal, não se admitindo a modalidade culposa.",
+      "As condutas só constituem crime quando praticadas com finalidade específica, como a de prejudicar outrem, ou por mero capricho ou satisfação pessoal.",
       "As penas restritivas de direitos substitutivas das privativas de liberdade previstas na lei devem ser aplicadas isoladamente, vedada a cumulação.",
       "A divergência na interpretação de lei ou na avaliação de fatos e provas configura abuso de autoridade quando dela resultar prejuízo concreto ao investigado."
     ],
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE373 = [
       "palavraCritica": "Sobre os aspectos gerais dessa lei"
     },
     "comentario": {
-      "resolucao": "C. Só há crime com finalidade específica de prejudicar, beneficiar ou por capricho, sem modalidade culposa.\n\nAlternativa por alternativa:\nA) Errada: O sujeito ativo é qualquer agente público, servidor ou não.\nB) Errada: A ação é pública incondicionada, com subsidiária privada em caso de inércia.\nC) Certa: Reproduz o art. 1º, § 1º, e não há tipo culposo.\nD) Errada: As restritivas de direitos podem ser cumuladas entre si.\nE) Errada: A divergência interpretativa não configura o crime.",
+      "resolucao": "C. Só há crime com finalidade específica de prejudicar, beneficiar ou por capricho, sem modalidade culposa.\n\nAlternativa por alternativa:\nA) Errada: O sujeito ativo é qualquer agente público, servidor ou não.\nB) Errada: A ação é pública incondicionada, com subsidiária privada em caso de inércia.\nC) Certa: É a exigência do art. 1º, § 1º.\nD) Errada: As restritivas de direitos podem ser cumuladas entre si.\nE) Errada: A divergência interpretativa não configura o crime.",
       "fundamento": "Elemento subjetivo especial\n\nLei 13.869/2019, art. 1º, § 1º: “As condutas descritas nesta Lei constituem crime de abuso de autoridade quando praticadas pelo agente com a finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal.” Lei 13.869/2019, art. 1º, § 2º: “A divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade.” Como não há previsão de modalidade culposa, o crime depende de dolo acompanhado da finalidade especial.",
       "macete": "Abuso exige dolo e finalidade específica.",
       "erroComum": "Esquecer que o capricho também basta como finalidade.",
@@ -256,7 +256,7 @@ const QUESTOES_PCPE_LOTE373 = [
     "alternativas": [
       "A conduta do delegado é atípica, pois a apreensão do aparelho em situação de flagrante foi regular, o que legitima o acesso ao respectivo conteúdo.",
       "A conduta do delegado configura abuso de autoridade, mas a do promotor de justiça é penalmente irrelevante, por não ter ele concorrido para a obtenção da prova.",
-      "Ambas as condutas configuram crime de abuso de autoridade, respondendo o delegado por proceder à obtenção de prova por meio manifestamente ilícito e o promotor por fazer uso da prova com prévio conhecimento de sua ilicitude.",
+      "Ambos praticaram abuso de autoridade: o delegado, ao obter prova por meio manifestamente ilícito; o promotor, ao usá-la ciente de sua ilicitude.",
       "A conduta do delegado somente configuraria crime se resultasse a decretação da prisão preventiva de Vicente, dado tratar-se de crime material.",
       "Embora típicas, as condutas dependem de representação do ofendido para a instauração da persecução penal."
     ],

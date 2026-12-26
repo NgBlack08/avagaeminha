@@ -63,7 +63,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "O policial responderá objetivamente perante a vítima, independentemente de dolo ou culpa.",
       "A responsabilidade do Estado será afastada pelo simples fato de o policial também poder ser responsabilizado.",
       "O Estado não responderá, pois a condução imprudente da viatura constitui ato pessoal do agente.",
-      "O Estado responderá objetivamente perante a vítima e poderá ajuizar ação regressiva contra o policial, desde que comprovado dolo ou culpa."
+      "O Estado responderá objetivamente e terá ação regressiva contra o policial em caso de dolo ou culpa."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -336,7 +336,7 @@ const QUESTOES_PCPE_LOTE459 = [
       "A Lei nº 14.230/2021 retroage para beneficiar o réu sempre que as instâncias ordinárias não tiverem afirmado expressamente a presença de dolo específico, ainda que o ato imputado não seja culposo.",
       "A Lei nº 14.230/2021 é integralmente irretroativa, não alcançando sequer os atos de improbidade culposos ainda pendentes de trânsito em julgado.",
       "A Lei nº 14.230/2021 retroage para alcançar as alterações relativas à indisponibilidade de bens decretada antes de sua vigência, por se tratar de matéria de ordem pública.",
-      "O Supremo Tribunal Federal afirmou a irretroatividade geral das novas disposições da Lei nº 14.230/2021, ressalvando apenas a hipótese de retroação aos atos de improbidade administrativa culposos praticados na vigência do texto anterior da lei, porém sem condenação transitada em julgado."
+      "A Lei nº 14.230/2021 não retroage, como regra, ressalvados os atos de improbidade culposos praticados na vigência do texto anterior e ainda sem condenação transitada em julgado."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -373,7 +373,7 @@ const QUESTOES_PCPE_LOTE459 = [
     "alternativas": [
       "As sanções da lei alcançam exclusivamente os atos que atinjam a integridade do patrimônio público e social dos Poderes Executivo, Legislativo e Judiciário e da administração direta e indireta, ficando fora de seu alcance os atos praticados contra o patrimônio de entidades privadas beneficiadas por recursos públicos.",
       "Os atos de improbidade praticados contra o patrimônio de entidade privada que receba subvenção, benefício ou incentivo, fiscal ou creditício, de entes públicos ou governamentais somente se sujeitam às sanções da lei se a entidade beneficiada integrar a administração indireta.",
-      "Independentemente de integrar a administração indireta, estão sujeitos às sanções da lei os atos de improbidade praticados contra o patrimônio de entidade privada para cuja criação ou custeio o erário haja concorrido ou concorra no seu patrimônio ou receita atual, limitado o ressarcimento de prejuízos, nesse caso, à repercussão do ilícito sobre a contribuição dos cofres públicos.",
+      "Estão sujeitos às sanções da lei os atos praticados contra o patrimônio de entidade privada para cuja criação ou custeio o erário haja concorrido ou concorra, limitado o ressarcimento, nesse caso, à repercussão do ilícito sobre a contribuição dos cofres públicos.",
       "Os atos de improbidade praticados contra o patrimônio de entidade privada para cuja criação ou custeio o erário haja concorrido sujeitam-se às sanções da lei, impondo-se ao responsável o ressarcimento integral do prejuízo suportado pela entidade privada, ainda que superior à contribuição dos cofres públicos.",
       "Os atos praticados contra o patrimônio de entidade privada beneficiada por incentivo fiscal ou creditício de entes públicos ou governamentais estão excluídos do alcance da lei, que somente sanciona os atos praticados contra entidades privadas destinatárias de subvenção direta do erário."
     ],

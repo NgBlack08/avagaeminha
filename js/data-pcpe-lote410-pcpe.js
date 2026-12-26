@@ -347,7 +347,7 @@ const QUESTOES_PCPE_LOTE410 = [
     "alternativas": [
       "Em \"consumiria horas de busca\" (2º parágrafo), o futuro do presente situa a busca necessariamente depois do momento em que o narrador escreve.",
       "Em \"uma câmera estivera fora de serviço\" (4º parágrafo), o pretérito imperfeito apresenta uma ação habitual e simultânea à reunião dos peritos.",
-      "Em \"a máquina encurtara distâncias; o trabalho humano impedira um atalho\" (6º parágrafo), o pretérito mais-que-perfeito situa os dois processos antes da confirmação expressa por \"Confirmou-se\"; as formas admitem, nesse contexto, \"havia encurtado\" e \"havia impedido\".",
+      "Em \"a máquina encurtara distâncias\" (6º parágrafo), o pretérito mais-que-perfeito situa o fato antes da confirmação expressa por \"Confirmou-se\".",
       "Em \"o algoritmo podia presumir\" (4º parágrafo), o pretérito imperfeito expressa autorização formal concedida ao algoritmo, não uma capacidade limitada pelas lacunas.",
       "Em \"A pista esfriaria ali\" (5º parágrafo), o futuro do pretérito apresenta como certa a perda de força da pista, independentemente da condição introduzida por \"se\"."
     ],
@@ -428,7 +428,7 @@ const QUESTOES_PCPE_LOTE410 = [
     "enunciado": "Assinale a alternativa que apresenta trecho de texto em voz passiva.",
     "alternativas": [
       "Embora a atuação policial seja sua face mais visível, a questão não se restringe a ela...",
-      "Quando se reduz o debate ao binômio repressão e punição, ignora-se que a violência possui raízes sociais profundas,...",
+      "Quando se reduz o debate ao binômio repressão e punição,...",
       "A sensação de insegurança, em síntese, corrói a confiança no Estado…",
       "Além disso, deve haver diálogo com os cidadãos brasileiros…",
       "…o equilíbrio entre prevenção e repressão precisa constituir o seu cerne…"
@@ -441,7 +441,7 @@ const QUESTOES_PCPE_LOTE410 = [
       "palavraCritica": "trecho de texto em voz passiva"
     },
     "comentario": {
-      "resolucao": "B. Ignora-se que a violência possui raízes é voz passiva sintética.\n\nAlternativa por alternativa:\nA) Errada: Restringe-se é pronominal, sem sentido passivo.\nB) Certa: Ignora-se que equivale a é ignorado que.\nC) Errada: Corrói é voz ativa, com objeto direto.\nD) Errada: Deve haver é impessoal, sem passiva.\nE) Errada: Constituir o seu cerne é voz ativa.",
+      "resolucao": "B. Ignora-se que a violência possui raízes é voz passiva sintética.\n\nAlternativa por alternativa:\nA) Errada: Restringe-se é pronominal, sem sentido passivo.\nB) Certa: Se reduz o debate equivale a o debate é reduzido.\nC) Errada: Corrói é voz ativa, com objeto direto.\nD) Errada: Deve haver é impessoal, sem passiva.\nE) Errada: Constituir o seu cerne é voz ativa.",
       "fundamento": "Voz passiva com se\n\nNa passiva sintética, o verbo transitivo direto vem com o pronome se e tem sujeito paciente: reduz-se o debate equivale a o debate é reduzido, e ignora-se que equivale a é ignorado que. Restringir-se a algo é uso pronominal, em que o se integra o verbo. Haver impessoal não tem sujeito, e corrói tem sujeito agente. A conversão para a forma analítica confirma a resposta. Em caso de dúvida, procure o objeto direto da forma ativa: é ele que vira sujeito na passiva.",
       "macete": "Se + transitivo direto = passiva.",
       "erroComum": "Ver passiva em verbo pronominal.",

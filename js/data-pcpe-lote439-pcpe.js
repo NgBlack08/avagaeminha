@@ -309,7 +309,7 @@ const QUESTOES_PCPE_LOTE439 = [
     "enunciado": "O texto apresenta a ideia geral de que",
     "alternativas": [
       "a humanização arquitetônica das prisões, isoladamente, explica o êxito de qualquer política de reabilitação.",
-      "a segurança duradoura pode ser favorecida por políticas que preparem a reintegração desde o ingresso, embora os modelos devam ser adaptados a cada contexto.",
+      "a segurança duradoura pode ser favorecida por políticas de reintegração, adaptadas a cada contexto.",
       "a liberdade constitui necessariamente uma ruptura, razão pela qual o acompanhamento deve terminar quando a pena é cumprida.",
       "Noruega, Alemanha, Países Baixos e Singapura adotam mecanismos idênticos e alcançam resultados diretamente comparáveis.",
       "a reabilitação somente funciona quando a pena elimina, além da liberdade, os demais direitos do condenado."
@@ -351,7 +351,7 @@ const QUESTOES_PCPE_LOTE439 = [
     "alternativas": [
       "narra cronologicamente a criação de sistemas prisionais e termina por escolher o modelo mais antigo como universal.",
       "justapõe frases fragmentadas para reproduzir a desorientação dos detentos, sem formular uma tese verificável.",
-      "apresenta uma premissa geral, concretiza-a com experiências nacionais, acrescenta um dado quantitativo com ressalva e encerra com uma síntese condicionada.",
+      "parte de uma premissa geral, concretiza-a com experiências nacionais e encerra com uma síntese condicionada.",
       "parte de um depoimento pessoal, opõe-lhe dados estatísticos equivalentes de quatro países e conclui que a reincidência foi eliminada.",
       "defende inicialmente o isolamento punitivo para depois refutá-lo por meio exclusivo do exemplo de Singapura."
     ],
@@ -393,7 +393,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "legitimidade da segurança pública decorre exclusivamente da eficiência técnica, pois a confiança social é consequência automática dos resultados.",
       "O medo dos moradores constitui obstáculo secundário, já que investigações independem da circulação de informações provenientes da comunidade.",
       "A proximidade comunitária deve substituir os critérios legais sempre que uma intervenção policial puder gerar desconfiança.",
-      "A segurança pública precisa articular competência técnica e legitimidade relacional, porque a desconfiança pode interromper informações necessárias à atuação institucional.",
+      "A segurança pública precisa articular competência técnica e legitimidade, porque a desconfiança pode interromper informações necessárias.",
       "A confiança social surge quando a instituição divulga números, ainda que suas práticas cotidianas permaneçam imprevisíveis."
     ],
     "gabarito": "D",
@@ -432,7 +432,7 @@ const QUESTOES_PCPE_LOTE439 = [
     "enunciado": "Assinale a alternativa que sintetiza corretamente a tese do texto, sem ampliar nem restringir indevidamente seu alcance.",
     "alternativas": [
       "A atividade policial contemporânea somente alcança legitimidade quando substitui protocolos gerais por avaliações sociais individualizadas.",
-      "A atuação policial qualificada requer integração crítica de saberes especializados, contexto e autocontrole, preservados a legalidade, os direitos e a possibilidade de revisão da decisão.",
+      "A atuação policial qualificada requer integração crítica de saberes especializados, contexto e autocontrole, preservados a legalidade e os direitos.",
       "A principal deficiência da formação policial está nos relatórios institucionais, cuja linguagem imprecisa inviabiliza a investigação e o controle externo.",
       "O uso de tecnologia deve ser afastado das decisões policiais, pois probabilidades computacionais necessariamente produzem julgamentos automáticos sobre pessoas.",
       "O conhecimento holístico torna secundário o domínio técnico, uma vez que a complexidade social impede a aplicação adequada de protocolos previamente estabelecidos."
@@ -475,7 +475,7 @@ const QUESTOES_PCPE_LOTE439 = [
       "explicitar os três componentes que devem integrar uma política de segurança consistente.",
       "advertir que a subnotificação pode produzir uma redução meramente aparente das ocorrências.",
       "subordinar o emprego dos recursos tecnológicos ao conhecimento territorial e à supervisão humana.",
-      "exemplificar como a associação entre redução de ocorrências e confiança institucional pode fornecer indícios que a produtividade policial, isoladamente, não revela.",
+      "exemplificar como a redução de ocorrências somada à confiança institucional fornece indícios que a produtividade não revela.",
       "definir como pública a política que coordena instituições, adapta estratégias e submete suas ferramentas ao controle democrático."
     ],
     "gabarito": "D",

@@ -146,7 +146,7 @@ const QUESTOES_PCPE_LOTE416 = [
     "alternativas": [
       "indica intensidade elevada e torna a vulnerabilidade equivalente a ameaça real.",
       "exprime tempo recente, sugerindo que a situação se tornou vulnerável há pouco.",
-      "tem valor restritivo, focaliza a condição de vulnerabilidade e contribui para distingui-la de uma ameaça real.",
+      "tem valor restritivo e contribui para distinguir vulnerabilidade de ameaça real.",
       "funciona como adjetivo e concorda implicitamente com o substantivo feminino “situação”.",
       "funciona como advérbio e explica por que os agentes devem ignorar a situação."
     ],
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE416 = [
     "enunciado": "Observe o trecho: \"...a certeza de ser punido é que deve desviar o homem do crime e não mais o abominável teatro...\"\n\nSobre a estruturação sintática e os efeitos de sentido desse segmento, assinale a opção correta.",
     "alternativas": [
       "A expressão \"é que\" funciona como conectivo explicativo, introduzindo a causa real da diminuição da criminalidade.",
-      "O termo \"é que\" constitui uma locução expletiva ou de realce, cuja supressão não afetaria a correção gramatical do período, servindo para enfatizar o sujeito.",
+      "O termo \"é que\" é locução expletiva ou de realce, cuja supressão não afetaria a correção gramatical do período.",
       "O segmento \"o abominável teatro\" exerce a função sintática de objeto direto do verbo \"desviar\".",
       "A palavra \"teatro\" foi empregada em seu sentido estrito e denotativo, fazendo referência às encenações artísticas da época.",
       "A oração \"de ser punido\" classifica-se como subordinada adverbial condicional reduzida de infinitivo."
@@ -391,7 +391,7 @@ const QUESTOES_PCPE_LOTE416 = [
     "enunciado": "No período “o gestor dispõe de indícios de que a política alcançou resultados que a simples produtividade policial não revela” (2º período do 4º parágrafo), as duas ocorrências de “que” classificam-se, respectivamente, como",
     "alternativas": [
       "pronome relativo com função de complemento nominal e conjunção integrante.",
-      "conjunção integrante que introduz oração completiva nominal e pronome relativo com função de objeto direto de “revela”.",
+      "conjunção integrante e pronome relativo com função de objeto direto.",
       "conjunção causal e pronome relativo com função de sujeito de “revela”.",
       "pronomes relativos que retomam, respectivamente, “indícios” e “política”.",
       "conjunções integrantes que introduzem duas orações substantivas."

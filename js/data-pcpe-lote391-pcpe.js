@@ -99,7 +99,7 @@ const QUESTOES_PCPE_LOTE391 = [
     "enunciado": "Acerca da classificação das normas constitucionais quanto à sua eficácia, assinale a alternativa correta:",
     "alternativas": [
       "As normas de eficácia limitada produzem todos os seus efeitos essenciais desde a promulgação da Constituição, independentemente de regulamentação posterior.",
-      "As normas de eficácia contida possuem aplicabilidade direta, imediata e restringível, produzindo efeitos desde a promulgação da Constituição, embora possam ter seu alcance restringido por norma infraconstitucional.",
+      "As normas de eficácia contida produzem efeitos desde a promulgação da Constituição, embora possam ter seu alcance restringido por norma infraconstitucional.",
       "As normas de eficácia plena dependem de regulamentação legislativa para produzirem efeitos jurídicos concretos.",
       "As normas de eficácia limitada possuem aplicabilidade imediata e integral, não admitindo complementação legislativa.",
       "As normas de eficácia contida e as normas de eficácia limitada possuem a mesma estrutura normativa e produzem efeitos idênticos desde a promulgação da Constituição."
@@ -141,7 +141,7 @@ const QUESTOES_PCPE_LOTE391 = [
       "As normas constitucionais que dependem de regulamentação infraconstitucional são destituídas de qualquer eficácia jurídica enquanto não editada a lei integradora.",
       "A aplicação imediata determinada pelo art. 5º, § 1º, torna os direitos e garantias fundamentais absolutos, insuscetíveis de qualquer limitação.",
       "A previsão de que o Estado promoverá, na forma da lei, a defesa do consumidor é exemplo de norma de eficácia plena, por não depender de atuação do legislador ordinário.",
-      "A norma que assegura ser livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer, tem aplicação imediata, admitindo, contudo, que a legislação infraconstitucional restrinja o seu alcance."
+      "A norma que assegura o livre exercício de qualquer trabalho, ofício ou profissão tem aplicação imediata, admitindo, contudo, que a lei restrinja o seu alcance."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -294,7 +294,7 @@ const QUESTOES_PCPE_LOTE391 = [
     "enunciado": "No que se refere ao controle externo das contas prestadas anualmente pelo presidente da República, nos termos da Constituição Federal de 1988, assinale a opção correta.",
     "alternativas": [
       "Compete ao Tribunal de Contas da União julgar as contas prestadas anualmente pelo presidente da República, cabendo ao Congresso Nacional apenas apreciar os relatórios sobre a execução dos planos de governo.",
-      "Compete ao Congresso Nacional julgar as contas prestadas anualmente pelo presidente da República, cabendo ao Tribunal de Contas da União apreciá-las mediante parecer prévio a ser elaborado em sessenta dias a contar de seu recebimento.",
+      "Compete ao Congresso Nacional julgar as contas prestadas anualmente pelo presidente da República, após parecer prévio do Tribunal de Contas da União, elaborado em sessenta dias de seu recebimento.",
       "Compete ao Senado Federal, isoladamente, julgar as contas prestadas anualmente pelo presidente da República, cabendo ao Tribunal de Contas da União apreciá-las mediante parecer prévio elaborado em sessenta dias.",
       "Compete ao Supremo Tribunal Federal julgar as contas prestadas anualmente pelo presidente da República, cabendo ao Tribunal de Contas da União apreciá-las mediante parecer prévio elaborado em sessenta dias.",
       "Compete ao Congresso Nacional julgar as contas prestadas anualmente pelo presidente da República, ficando, porém, vinculado ao parecer prévio que o Tribunal de Contas da União elaborar em sessenta dias."
@@ -374,7 +374,7 @@ const QUESTOES_PCPE_LOTE391 = [
       "Admitida a acusação por dois terços da Câmara dos Deputados, o presidente da República será julgado perante o Supremo Tribunal Federal nos crimes de responsabilidade e perante o Senado Federal nas infrações penais comuns.",
       "Admitida a acusação por dois terços de seus membros, compete à própria Câmara dos Deputados processar e julgar o presidente da República nos crimes de responsabilidade.",
       "Compete privativamente ao Senado Federal processar e julgar os ministros de Estado nos crimes de responsabilidade, independentemente de conexão com crimes da mesma natureza praticados pelo presidente da República.",
-      "Compete privativamente ao Senado Federal processar e julgar o presidente e o vice-presidente da República nos crimes de responsabilidade, bem como os comandantes da Marinha, do Exército e da Aeronáutica nos crimes da mesma natureza conexos com aqueles.",
+      "Compete privativamente ao Senado Federal processar e julgar o presidente da República nos crimes de responsabilidade, bem como os comandantes das Forças Armadas nos crimes da mesma natureza conexos com aqueles.",
       "Compete privativamente ao Senado Federal processar e julgar o presidente da República e os governadores dos estados nos crimes de responsabilidade, bem como os ministros de Estado nos crimes da mesma natureza conexos com aqueles."
     ],
     "gabarito": "D",

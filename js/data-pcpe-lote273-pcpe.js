@@ -218,7 +218,7 @@ const QUESTOES_PCPE_LOTE273 = [
       "No crime de violação do segredo profissional, o sujeito ativo é quem figura como destinatário ou detentor do segredo revelado, ainda que não tenha tido ciência dele em razão de sua atividade.",
       "Pratica o crime de violação do segredo profissional qualquer pessoa que revele, sem justa causa, segredo de que tenha ciência, independentemente de como dele tomou conhecimento.",
       "O crime de violação do segredo profissional é punido com pena de detenção de um a seis meses ou multa, a mesma prevista para a divulgação de segredo.",
-      "A violação do segredo profissional exige que o agente tenha ciência do segredo em razão de função, ministério, ofício ou profissão; já a divulgação de segredo recai sobre o destinatário ou detentor do documento ou da correspondência.",
+      "A violação do segredo profissional exige ciência do segredo em razão de função, ofício ou profissão; a divulgação de segredo recai sobre o destinatário ou detentor do documento.",
       "No crime de violação do segredo profissional, a ação penal é pública incondicionada, razão pela qual não se exige representação do ofendido."
     ],
     "gabarito": "D",
@@ -411,7 +411,7 @@ const QUESTOES_PCPE_LOTE273 = [
     "enunciado": "Acerca dos crimes contra o patrimônio previstos no Código Penal e do entendimento consolidado dos tribunais superiores, assinale a alternativa correta.",
     "alternativas": [
       "Na apropriação indébita, o agente obtém a posse do bem mediante artifício ou ardil, induzindo a vítima em erro.",
-      "O roubo consuma-se com a inversão da posse do bem, ainda que por breve tempo e seguida de perseguição imediata ao agente, sendo prescindível a posse mansa e pacífica.",
+      "O roubo consuma-se com a inversão da posse do bem, ainda que por breve tempo, sendo prescindível a posse mansa e pacífica.",
       "A receptação somente é punível se houver condenação transitada em julgado do autor do crime de que proveio a coisa.",
       "O furto distingue-se do roubo pelo valor da coisa subtraída, pois ambos pressupõem o emprego de violência ou grave ameaça à pessoa.",
       "No estelionato, a vantagem ilícita é obtida contra a vontade da vítima, que cede ao constrangimento imposto pelo agente."

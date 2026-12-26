@@ -22,7 +22,7 @@ const QUESTOES_PCPE_LOTE397 = [
     "alternativas": [
       "a separação dos Poderes figura no rol ao lado da forma republicana de governo, ambas protegidas contra proposta de emenda tendente a aboli-las.",
       "a separação dos Poderes não integra o rol, razão pela qual a proposta de emenda tendente a aboli-la pode ser objeto de deliberação.",
-      "não será objeto de deliberação a proposta de emenda tendente a abolir a separação dos Poderes, vedação que também protege a forma federativa de Estado, o voto direto, secreto, universal e periódico e os direitos e garantias individuais.",
+      "não será objeto de deliberação a proposta de emenda tendente a abolir a separação dos Poderes, vedação que também protege a forma federativa de Estado e os direitos e garantias individuais.",
       "a proposta de emenda tendente a abolir a separação dos Poderes pode ser discutida e votada pelo Congresso Nacional, ficando vedada apenas a sua promulgação.",
       "a separação dos Poderes é protegida ao lado apenas da forma federativa de Estado e dos direitos e garantias individuais, não alcançando a vedação o voto direto, secreto, universal e periódico."
     ],
@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "no que se refere à separação dos Poderes"
     },
     "comentario": {
-      "resolucao": "C. Emenda tendente a abolir a separação dos Poderes não é sequer deliberada.\n\nAlternativa por alternativa:\nA) Errada: A forma republicana não consta do rol do § 4º.\nB) Errada: A separação dos Poderes integra expressamente o rol.\nC) Certa: Reúne os quatro itens do art. 60, § 4º.\nD) Errada: A vedação impede a própria deliberação, não só a promulgação.\nE) Errada: O voto direto, secreto, universal e periódico também está no rol.",
+      "resolucao": "C. Emenda tendente a abolir a separação dos Poderes não é sequer deliberada.\n\nAlternativa por alternativa:\nA) Errada: A forma republicana não consta do rol do § 4º.\nB) Errada: A separação dos Poderes integra expressamente o rol.\nC) Certa: Os três itens constam do art. 60, § 4º.\nD) Errada: A vedação impede a própria deliberação, não só a promulgação.\nE) Errada: O voto direto, secreto, universal e periódico também está no rol.",
       "fundamento": "CF, art. 60, § 4º\n\nO art. 60, § 4º, diz: “Não será objeto de deliberação a proposta de emenda tendente a abolir” a forma federativa de Estado, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais. A proposta nem chega a ser votada. A forma republicana e o sistema presidencialista não integram o rol expresso, embora haja discussão doutrinária sobre limites implícitos.",
       "macete": "Quatro cláusulas: federação, voto, Poderes, direitos.",
       "erroComum": "Incluir a forma republicana no rol expresso.",
@@ -332,7 +332,7 @@ const QUESTOES_PCPE_LOTE397 = [
     "probReaparecer": 0.65,
     "enunciado": "Constituem objetivos fundamentais da República Federativa do Brasil, nos termos da Constituição Federal:",
     "alternativas": [
-      "construir uma sociedade livre, justa e solidária e promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.",
+      "construir uma sociedade livre, justa e solidária e promover o bem de todos.",
       "garantir o desenvolvimento nacional e erradicar as desigualdades sociais e regionais.",
       "garantir o desenvolvimento regional e reduzir a pobreza e a marginalização.",
       "construir uma sociedade livre, justa e solidária e assegurar a defesa da paz.",
@@ -375,7 +375,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "A República buscará a integração econômica, política, social e cultural dos povos da América do Sul, visando à formação de uma comunidade sul-americana de nações.",
       "A intervenção humanitária figura entre os princípios que regem as relações internacionais do Brasil.",
       "A Constituição consagra a prevalência da soberania nacional sobre os direitos humanos nas relações internacionais.",
-      "Entre esses princípios estão a autodeterminação dos povos, a igualdade entre os Estados, a solução pacífica dos conflitos e a cooperação entre os povos para o progresso da humanidade."
+      "Entre esses princípios estão a autodeterminação dos povos, a igualdade entre os Estados e a solução pacífica dos conflitos."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -453,7 +453,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "Os tratados internacionais sobre direitos humanos aprovados pelo Congresso Nacional em turno único e por maioria simples possuem equivalência às emendas constitucionais.",
       "Os tratados internacionais que não tratam de direitos humanos possuem status supralegal após a incorporação ao ordenamento jurídico brasileiro.",
       "Os tratados internacionais sobre direitos humanos aprovados pelo Congresso Nacional, independentemente do quórum de votação, sempre possuirão status constitucional.",
-      "Os tratados e convenções internacionais sobre direitos humanos aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais."
+      "Os tratados sobre direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos dos votos, equivalem às emendas constitucionais."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE397 = [
       "palavraCritica": "Acerca dos tratados e convenções internacionais"
     },
     "comentario": {
-      "resolucao": "E. Tratados de direitos humanos aprovados em dois turnos, por três quintos, equivalem a emendas.\n\nAlternativa por alternativa:\nA) Errada: Só os de direitos humanos aprovados no rito especial têm esse status.\nB) Errada: O rito exige dois turnos e três quintos em cada Casa.\nC) Errada: Os tratados comuns têm força de lei ordinária.\nD) Errada: Sem o quórum qualificado, não têm status constitucional.\nE) Certa: Reproduz o art. 5º, § 3º, da Constituição.",
+      "resolucao": "E. Tratados de direitos humanos aprovados em dois turnos, por três quintos, equivalem a emendas.\n\nAlternativa por alternativa:\nA) Errada: Só os de direitos humanos aprovados no rito especial têm esse status.\nB) Errada: O rito exige dois turnos e três quintos em cada Casa.\nC) Errada: Os tratados comuns têm força de lei ordinária.\nD) Errada: Sem o quórum qualificado, não têm status constitucional.\nE) Certa: Segue o art. 5º, § 3º, da Constituição.",
       "fundamento": "CF, art. 5º, § 3º\n\nO § 3º do art. 5º dispõe: “Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais”. Fora desse rito, o Supremo reconhece natureza supralegal aos tratados de direitos humanos e status de lei ordinária aos demais. Por isso, o quórum e a matéria definem a posição do tratado na hierarquia, e nem todo tratado internacional ganha força de emenda.",
       "macete": "Direitos humanos + 3/5 em dois turnos = emenda.",
       "erroComum": "Atribuir supralegalidade a qualquer tratado.",

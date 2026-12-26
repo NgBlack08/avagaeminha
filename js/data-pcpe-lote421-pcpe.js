@@ -270,7 +270,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "“de que” introduz uma causa e pode ser substituído por “porque”.",
       "a preposição “de” pertence ao antecedente “reciprocidade” e pode ser retirada sem alterar a regência.",
       "“que” é conjunção integrante, pois não retoma nenhum termo anterior.",
-      "o relativo retoma “reciprocidade”, integra o complemento exigido por “necessita” e pode ser substituído por “da qual”.",
+      "o relativo retoma “reciprocidade” e, com a preposição, pode ser substituído por “da qual”.",
       "o relativo retoma “cooperação pública” e funciona como sujeito da forma verbal “necessita”."
     ],
     "gabarito": "D",
@@ -310,7 +310,7 @@ const QUESTOES_PCPE_LOTE421 = [
     "alternativas": [
       "Em “critérios que os administradores definem”, o relativo retoma “administradores” e funciona como sujeito de “definem”.",
       "Em “dados cuja origem”, “cuja” equivale a “que” e funciona como objeto direto de “deve ser documentada”.",
-      "O “que” de “critérios que os administradores definem” é objeto direto de “definem”, enquanto o de “a autoridade que decide” é sujeito de “decide”.",
+      "O “que” de “critérios que os administradores definem” é objeto direto de “definem”.",
       "Em “prova que ele seja”, “que” retoma “caso” e exerce função de predicativo de “ele”.",
       "Em “por que acolheu”, “que” é pronome relativo cujo antecedente expresso é “sugestão”."
     ],
@@ -322,7 +322,7 @@ const QUESTOES_PCPE_LOTE421 = [
       "palavraCritica": "ocorrências de “que” no texto"
     },
     "comentario": {
-      "resolucao": "C. Um que é objeto direto de definem; o outro é sujeito de decide.\n\nAlternativa por alternativa:\nA) Errada: O relativo retoma critérios e é objeto direto.\nB) Errada: Cuja indica posse e acompanha origem.\nC) Certa: As duas funções estão certas.\nD) Errada: O que de prova que ele seja é conjunção.\nE) Errada: Por que introduz a interrogação indireta sobre o motivo.",
+      "resolucao": "C. Um que é objeto direto de definem; o outro é sujeito de decide.\n\nAlternativa por alternativa:\nA) Errada: O relativo retoma critérios e é objeto direto.\nB) Errada: Cuja indica posse e acompanha origem.\nC) Certa: O relativo retoma “critérios”, que os administradores definem.\nD) Errada: O que de prova que ele seja é conjunção.\nE) Errada: Por que introduz a interrogação indireta sobre o motivo.",
       "fundamento": "Função do pronome relativo\n\nPara achar a função do relativo, recoloque o antecedente na oração. Em critérios que os administradores definem: os administradores definem critérios; o que é objeto direto. Em a autoridade que decide: a autoridade decide; o que é sujeito. Já cuja relaciona possuidor e coisa possuída, sempre como determinante do nome seguinte. Depois de provar, que ele seja é oração substantiva, aberta por conjunção. Em por que acolheu, por que significa por qual motivo.",
       "macete": "Recoloque o antecedente na oração.",
       "erroComum": "Achar que o nome mais próximo é o antecedente.",

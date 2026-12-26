@@ -20,7 +20,7 @@ const QUESTOES_PCPE_LOTE311 = [
     "probReaparecer": 0.65,
     "enunciado": "Durante a instrução criminal, o juiz procede ao interrogatório do acusado, observando a estrutura e o conteúdo fixados no Código de Processo Penal. Considerando a disciplina legal do interrogatório judicial, assinale a opção correta.",
     "alternativas": [
-      "O interrogatório será constituído de duas partes: na primeira, o interrogando será perguntado sobre a sua residência, meios de vida ou profissão e vida pregressa; na segunda, sobre ser verdadeira a acusação que lhe é feita e onde estava ao tempo em que foi cometida a infração.",
+      "O interrogatório será constituído de duas partes: na primeira, perguntas sobre residência, profissão e vida pregressa do interrogando; na segunda, sobre ser verdadeira a acusação e onde estava ao tempo da infração.",
       "O interrogatório será constituído de duas partes: na primeira, o interrogando será perguntado sobre os fatos, inclusive sobre as provas já apuradas; na segunda, sobre a sua pessoa, especialmente residência, meios de vida ou profissão e vida pregressa.",
       "O interrogatório será constituído de uma única parte, relativa aos fatos, na qual o interrogando será perguntado sobre ser verdadeira a acusação, sobre as provas já apuradas e sobre se tem algo mais a alegar em sua defesa.",
       "O interrogatório será constituído de duas partes, perguntando-se ao interrogando, na primeira delas, se é verdadeira a acusação que lhe é feita e se conhece as vítimas e testemunhas já inquiridas ou por inquirir.",
@@ -178,7 +178,7 @@ const QUESTOES_PCPE_LOTE311 = [
     "alternativas": [
       "O ofendido será comunicado dos atos processuais relativos à conclusão do inquérito policial, ao ingresso e à saída do acusado da prisão e à designação de data para audiência.",
       "As comunicações ao ofendido deverão ser feitas no endereço por ele indicado, sendo o uso de meio eletrônico determinado pelo juiz, independentemente da concordância do ofendido.",
-      "O ofendido será comunicado dos atos processuais relativos ao ingresso e à saída do acusado da prisão, à designação de data para audiência e à sentença e respectivos acórdãos que a mantenham ou modifiquem.",
+      "O ofendido será comunicado do ingresso e da saída do acusado da prisão, da designação de data para audiência e da sentença e dos acórdãos que a mantenham ou modifiquem.",
       "As comunicações ao ofendido deverão ser feitas no endereço constante do inquérito policial ou, na sua falta, no endereço de seu representante legal, admitido o meio eletrônico.",
       "Ao ofendido será comunicada apenas a designação de data para audiência, não se estendendo o dever de comunicação à sentença e aos acórdãos que a mantenham ou modifiquem."
     ],
@@ -219,7 +219,7 @@ const QUESTOES_PCPE_LOTE311 = [
       "Qualquer das autoridades arroladas no caput do dispositivo poderá optar pela prestação de depoimento por escrito, hipótese em que as perguntas, formuladas pelas partes e deferidas pelo juiz, lhes serão transmitidas por ofício.",
       "Os militares serão intimados diretamente, na forma comum prevista para as demais testemunhas, dispensada qualquer providência perante a autoridade superior a que estejam subordinados.",
       "Aos funcionários públicos aplica-se o disposto no art. 218 do CPP, sendo dispensada a comunicação ao chefe da repartição em que servirem quanto à expedição do mandado.",
-      "O Presidente e o Vice-Presidente da República e os presidentes do Senado Federal, da Câmara dos Deputados e do Supremo Tribunal Federal poderão optar pela prestação de depoimento por escrito, caso em que as perguntas, formuladas pelas partes e deferidas pelo juiz, lhes serão transmitidas por ofício."
+      "O Presidente e o Vice-Presidente da República e os presidentes do Senado, da Câmara dos Deputados e do Supremo Tribunal Federal poderão optar pela prestação de depoimento por escrito."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -254,7 +254,7 @@ const QUESTOES_PCPE_LOTE311 = [
     "probReaparecer": 0.65,
     "enunciado": "Em processo penal no qual se apura crime violento, a vítima, ouvida em juízo, apresenta abalo emocional intenso e manifesta receio de ter sua identidade e seus depoimentos divulgados pela imprensa. Considerando o regime de proteção ao ofendido previsto no Código de Processo Penal, assinale a opção correta.",
     "alternativas": [
-      "Se entender necessário, o juiz poderá encaminhar o ofendido para atendimento multidisciplinar, especialmente nas áreas psicossocial, de assistência jurídica e de saúde, a expensas do ofensor ou do Estado, cabendo-lhe ainda adotar as providências necessárias à preservação da intimidade, vida privada, honra e imagem da vítima.",
+      "Se entender necessário, o juiz poderá encaminhar o ofendido para atendimento multidisciplinar, especialmente nas áreas psicossocial, de assistência jurídica e de saúde, a expensas do ofensor ou do Estado.",
       "O juiz poderá encaminhar o ofendido para atendimento multidisciplinar nas áreas psicossocial, de assistência jurídica e de saúde, correndo o custeio do atendimento exclusivamente a expensas do ofendido ou de sua família.",
       "O juiz tomará as providências necessárias à preservação da intimidade e da imagem do ofendido, sendo automático e obrigatório o segredo de justiça quanto aos dados, depoimentos e demais informações constantes dos autos a seu respeito.",
       "Se entender necessário, o juiz poderá encaminhar o ofendido para atendimento a expensas do ofensor ou do Estado, restrito, contudo, à área de saúde, não alcançando as áreas psicossocial e de assistência jurídica.",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE311 = [
       "palavraCritica": "Considerando o regime de proteção ao ofendido previsto no Código de Processo Penal"
     },
     "comentario": {
-      "resolucao": "A. O juiz pode encaminhar o ofendido a atendimento multidisciplinar psicossocial, jurídico e de saúde, a expensas do ofensor ou do Estado, e preservar intimidade, vida privada, honra e imagem.\n\nAlternativa por alternativa:\nA) Certa: Combina os §§ 5º e 6º do art. 201.\nB) Errada: O custeio é do ofensor ou do Estado, e não do ofendido.\nC) Errada: O segredo de justiça é possibilidade, não automático.\nD) Errada: O atendimento não se restringe à saúde.\nE) Errada: A competência descrita é do juiz, não do delegado.",
+      "resolucao": "A. O juiz pode encaminhar o ofendido a atendimento multidisciplinar psicossocial, jurídico e de saúde, a expensas do ofensor ou do Estado, e preservar intimidade, vida privada, honra e imagem.\n\nAlternativa por alternativa:\nA) Certa: Reproduz o § 5º do art. 201.\nB) Errada: O custeio é do ofensor ou do Estado, e não do ofendido.\nC) Errada: O segredo de justiça é possibilidade, não automático.\nD) Errada: O atendimento não se restringe à saúde.\nE) Errada: A competência descrita é do juiz, não do delegado.",
       "fundamento": "CPP, art. 201, §§ 5º e 6º\n\nCPP, art. 201, § 5º: “Se o juiz entender necessário, poderá encaminhar o ofendido para atendimento multidisciplinar, especialmente nas áreas psicossocial, de assistência jurídica e de saúde, a expensas do ofensor ou do Estado.” CPP, art. 201, § 6º: “O juiz tomará as providências necessárias à preservação da intimidade, vida privada, honra e imagem do ofendido, podendo, inclusive, determinar o segredo de justiça em relação aos dados, depoimentos e outras informações constantes dos autos a seu respeito para evitar sua exposição aos meios de comunicação.”",
       "macete": "Atende o ofensor ou o Estado; sigilo pode, não precisa.",
       "erroComum": "Achar obrigatório o segredo de justiça.",
@@ -371,7 +371,7 @@ const QUESTOES_PCPE_LOTE311 = [
     "probReaparecer": 0.65,
     "enunciado": "No curso de ação penal, o magistrado é informado de que uma das testemunhas arroladas encontra-se em idade avançada e em estado de saúde debilitado, havendo fundado receio de que não mais exista ao tempo da instrução criminal. Considerando o disposto no Código de Processo Penal acerca da produção antecipada da prova testemunhal, assinale a opção correta.",
     "alternativas": [
-      "Se qualquer testemunha houver de ausentar-se, ou, por enfermidade ou por velhice, inspirar receio de que ao tempo da instrução criminal já não exista, o juiz poderá, de ofício ou a requerimento de qualquer das partes, tomar-lhe antecipadamente o depoimento.",
+      "Se, por enfermidade ou velhice, houver receio de que a testemunha já não exista ao tempo da instrução, o juiz poderá, de ofício ou a requerimento das partes, tomar-lhe antecipadamente o depoimento.",
       "Verificado o receio de que a testemunha não exista ao tempo da instrução criminal, o juiz somente poderá tomar-lhe antecipadamente o depoimento mediante requerimento de qualquer das partes, vedada a determinação de ofício.",
       "Basta que a testemunha resida em comarca diversa daquela em que tramita o processo para que o juiz, de ofício ou a requerimento de qualquer das partes, lhe tome antecipadamente o depoimento.",
       "A tomada antecipada do depoimento da testemunha somente é cabível antes do recebimento da denúncia, não se admitindo a medida após a instauração da ação penal.",

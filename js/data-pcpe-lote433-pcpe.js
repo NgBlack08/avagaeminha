@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE433 = [
       "Injuntivo, dado que instrui o leitor sobre como gerenciar as próprias emoções passo a passo.",
       "Narrativo, pois o foco central do relato é a biografia cronológica de Daniel Goleman na publicação de seu livro.",
       "Argumentativo-polêmico, visto que contesta as bases científicas estabelecidas pelos psicólogos da Universidade de Yale.",
-      "Expositivo-explicativo, cuja finalidade principal é apresentar a definição, o histórico e o escopo de aplicação de um conceito específico.",
+      "Expositivo-explicativo, cuja finalidade é apresentar a definição, o histórico e a aplicação de um conceito.",
       "Descritivo de cenas, por mapear visualmente o comportamento das pessoas em seus ambientes de trabalho."
     ],
     "gabarito": "D",
@@ -392,7 +392,7 @@ const QUESTOES_PCPE_LOTE433 = [
     "alternativas": [
       "Narrativo, pois encadeia ações cronológicas protagonizadas pelo \"trabalhador do conhecimento\" ao longo do século XXI.",
       "Descritivo, visto que se limita a listar as ferramentas tecnológicas capazes de processar, armazenar e recuperar informações.",
-      "Dissertativo-argumentativo, pois defende a tese de que apenas a educação prepara o indivíduo para os desafios de uma nova realidade laboral, sustentando-se em análises e citações de autoridade.",
+      "Dissertativo-argumentativo, pois defende a tese de que a educação prepara o indivíduo para uma nova realidade laboral.",
       "Injuntivo, dado que instrui o leitor com regras imperativas sobre como se comportar para atingir o sucesso no ambiente das empresas modernas.",
       "Expositivo-informativo puro, uma vez que o autor se abstém de emitir juízos de valor ou de direcionar as conclusões a respeito da globalização."
     ],

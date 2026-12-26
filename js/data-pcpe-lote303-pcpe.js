@@ -218,7 +218,7 @@ const QUESTOES_PCPE_LOTE303 = [
       "A mensagem de erro #DIV/0! é exibida quando a fórmula faz referência a uma célula que foi excluída da planilha.",
       "Ao copiar a fórmula =$A$1+B2, contida na célula C1, para a célula C2, a referência $A$1 é automaticamente ajustada para $A$2, enquanto B2 permanece inalterada.",
       "A função SE admite um único teste lógico por fórmula, sendo tecnicamente impossível utilizá-la de forma aninhada dentro de outra função SE.",
-      "A função CONT.SE conta as células de um intervalo que atendem a um critério informado, ao passo que a função SOMASE soma os valores das células que atendem ao critério estabelecido.",
+      "A função CONT.SE conta as células que atendem a um critério, ao passo que a SOMASE soma os valores das células que o atendem.",
       "A função PROCV realiza a busca do valor procurado ao longo da primeira linha do intervalo informado, retornando o resultado da coluna indicada."
     ],
     "gabarito": "D",

@@ -23,7 +23,7 @@ const QUESTOES_PCPE_LOTE302 = [
       "As funções de polícia judiciária e a apuração de infrações penais exercidas pelo delegado de polícia são de natureza jurídica e essenciais, mas não exclusivas de Estado, admitindo-se seu desempenho por entidades privadas de segurança.",
       "O indiciamento, embora formalizado pelo delegado de polícia, pode também ser determinado pelo membro do Ministério Público que acompanha a investigação, mediante requisição dirigida à autoridade policial.",
       "O inquérito policial em curso poderá ser avocado ou redistribuído por superior hierárquico, por motivo de interesse público, independentemente de despacho fundamentado.",
-      "Cabe ao delegado de polícia, na qualidade de autoridade policial, a condução da investigação criminal por meio de inquérito policial ou outro procedimento previsto em lei, que tem como objetivo a apuração das circunstâncias, da materialidade e da autoria das infrações penais.",
+      "Cabe ao delegado de polícia a condução da investigação criminal, por inquérito policial ou outro procedimento previsto em lei, para apurar circunstâncias, materialidade e autoria das infrações penais.",
       "Durante a investigação criminal, a requisição de perícia, informações, documentos e dados que interessem à apuração dos fatos é atribuição privativa do juiz competente, cabendo ao delegado de polícia apenas representar nesse sentido."
     ],
     "gabarito": "D",
@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE302 = [
       "palavraCritica": "assinale a opção correta"
     },
     "comentario": {
-      "resolucao": "D. A alternativa D transcreve o art. 2º, § 1º, da Lei 12.830/2013: o delegado conduz a investigação por inquérito ou outro procedimento legal, para apurar circunstâncias, materialidade e autoria. As demais invertem os §§ do mesmo artigo.\n\nAlternativa por alternativa:\nA) Errada: As funções são de natureza jurídica, essenciais e exclusivas de Estado; não se admite desempenho privado.\nB) Errada: O indiciamento é privativo do delegado; o Ministério Público não pode determiná-lo.\nC) Errada: A avocação ou redistribuição exige despacho fundamentado, por interesse público ou inobservância de regulamento.\nD) Certa: Reproduz o § 1º do art. 2º sobre a condução da investigação.\nE) Errada: A requisição de perícia, informações e documentos cabe ao delegado, sem necessidade de representar ao juiz.",
+      "resolucao": "D. A alternativa D resume o art. 2º, § 1º, da Lei 12.830/2013: o delegado conduz a investigação por inquérito ou outro procedimento legal, para apurar circunstâncias, materialidade e autoria. As demais invertem os §§ do mesmo artigo.\n\nAlternativa por alternativa:\nA) Errada: As funções são de natureza jurídica, essenciais e exclusivas de Estado; não se admite desempenho privado.\nB) Errada: O indiciamento é privativo do delegado; o Ministério Público não pode determiná-lo.\nC) Errada: A avocação ou redistribuição exige despacho fundamentado, por interesse público ou inobservância de regulamento.\nD) Certa: Reproduz o § 1º do art. 2º sobre a condução da investigação.\nE) Errada: A requisição de perícia, informações e documentos cabe ao delegado, sem necessidade de representar ao juiz.",
       "fundamento": "Lei 12.830/2013, art. 2º: atribuições do delegado\n\nLei 12.830/2013, art. 2º, § 1º: “Ao delegado de polícia, na qualidade de autoridade policial, cabe a condução da investigação criminal por meio de inquérito policial ou outro procedimento previsto em lei, que tem como objetivo a apuração das circunstâncias, da materialidade e da autoria das infrações penais.” Lei 12.830/2013, art. 2º, § 6º: “O indiciamento, privativo do delegado de polícia, dar-se-á por ato fundamentado, mediante análise técnico-jurídica do fato, que deverá indicar a autoria, materialidade e suas circunstâncias.”",
       "macete": "Delegado investiga, requisita e indicia; MP não indicia.",
       "erroComum": "Aceitar que o superior avoque o inquérito sem fundamentar.",
@@ -63,7 +63,7 @@ const QUESTOES_PCPE_LOTE302 = [
       "O ofendido não possui legitimidade para requerer diligências no inquérito policial, prerrogativa exclusiva do indiciado e do Ministério Público.",
       "O Ministério Público poderá requerer a devolução do inquérito à autoridade policial para qualquer finalidade que repute conveniente à persecução penal.",
       "O indeferimento de diligência requerida pelo indiciado contamina de nulidade absoluta a ação penal que vier a ser proposta.",
-      "O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade; já o Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para novas diligências, imprescindíveis ao oferecimento da denúncia."
+      "O Ministério Público só poderá requerer a devolução do inquérito para novas diligências, imprescindíveis ao oferecimento da denúncia."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE302 = [
       "palavraCritica": "Sobre as diligências no curso do inquérito policial e a devolução dos autos à autoridade policial"
     },
     "comentario": {
-      "resolucao": "E. A alternativa E junta os arts. 14 e 16 do CPP: ofendido e indiciado podem requerer diligências, que a autoridade realiza ou não; o MP só devolve o inquérito para novas diligências imprescindíveis à denúncia.\n\nAlternativa por alternativa:\nA) Errada: As diligências do indiciado ficam a juízo da autoridade, sem obrigatoriedade nem nulidade automática.\nB) Errada: O art. 14 dá a legitimidade também ao ofendido e a seu representante.\nC) Errada: A devolução só é permitida para novas diligências imprescindíveis, e não para qualquer finalidade.\nD) Errada: O indeferimento de diligência no inquérito, procedimento informativo, não gera nulidade absoluta da ação penal.\nE) Certa: Combina fielmente os arts. 14 e 16 do Código.",
+      "resolucao": "E. A alternativa E segue o art. 16 do CPP: o MP só devolve o inquérito para novas diligências imprescindíveis à denúncia.\n\nAlternativa por alternativa:\nA) Errada: As diligências do indiciado ficam a juízo da autoridade, sem obrigatoriedade nem nulidade automática.\nB) Errada: O art. 14 dá a legitimidade também ao ofendido e a seu representante.\nC) Errada: A devolução só é permitida para novas diligências imprescindíveis, e não para qualquer finalidade.\nD) Errada: O indeferimento de diligência no inquérito, procedimento informativo, não gera nulidade absoluta da ação penal.\nE) Certa: Segue o art. 16 do Código.",
       "fundamento": "CPP, arts. 14 e 16: requerimentos e devolução\n\nCPP, art. 14: “O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade.” CPP, art. 16: “O Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para novas diligências, imprescindíveis ao oferecimento da denúncia.”",
       "macete": "Pedir pode; obrigar não. MP devolve só para o imprescindível.",
       "erroComum": "Imaginar que a defesa tem direito absoluto a toda diligência.",
@@ -137,7 +137,7 @@ const QUESTOES_PCPE_LOTE302 = [
     "probReaparecer": 0.65,
     "enunciado": "Sobre o arquivamento do inquérito policial na sistemática instituída pela Lei nº 13.964/2019 (Pacote Anticrime), conforme o Código de Processo Penal, assinale a alternativa correta.",
     "alternativas": [
-      "Ordenado o arquivamento do inquérito policial, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei.",
+      "Ordenado o arquivamento, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos à instância de revisão ministerial para homologação.",
       "A autoridade policial poderá mandar arquivar os autos de inquérito, desde que o faça por despacho fundamentado e comunique o fato ao Ministério Público.",
       "O arquivamento do inquérito policial depende de prévia homologação pela autoridade judiciária, que poderá rejeitar as razões invocadas pelo Ministério Público.",
       "Se a vítima não concordar com o arquivamento, poderá, no prazo de 15 dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial.",
@@ -177,7 +177,7 @@ const QUESTOES_PCPE_LOTE302 = [
     "enunciado": "Acerca das consequências do arquivamento do inquérito policial e da possibilidade de retomada da persecução penal, conforme o Código de Processo Penal e a jurisprudência sumulada do Supremo Tribunal Federal, assinale a alternativa correta.",
     "alternativas": [
       "Depois de ordenado o arquivamento do inquérito, a autoridade policial não poderá, em nenhuma hipótese, proceder a novas pesquisas sobre o fato.",
-      "Depois de ordenado o arquivamento do inquérito por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia; a ação penal, contudo, arquivado o inquérito, não pode ser iniciada sem novas provas.",
+      "Arquivado o inquérito por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia.",
       "A simples notícia da existência de outras provas autoriza, por si só, o imediato oferecimento da denúncia relativamente a fato objeto de inquérito arquivado.",
       "O desarquivamento do inquérito policial exige prévia autorização judicial, mediante decisão fundamentada do juiz das garantias.",
       "A decisão de arquivamento do inquérito policial produz coisa julgada material em qualquer hipótese, impedindo definitivamente a retomada da persecução penal."
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE302 = [
       "palavraCritica": "Acerca das consequências do arquivamento do inquérito policial e da possibilidade de retomada da persecução penal"
     },
     "comentario": {
-      "resolucao": "B. Arquivado por falta de base para a denúncia, a polícia pode fazer novas pesquisas se tiver notícia de outras provas (art. 18); a ação penal, porém, só pode ser iniciada com provas novas, conforme a súmula do STF sobre o tema.\n\nAlternativa por alternativa:\nA) Errada: O art. 18 permite novas pesquisas quando há notícia de outras provas; a vedação absoluta é falsa.\nB) Certa: Distingue a retomada das pesquisas da exigência de prova nova para denunciar.\nC) Errada: A notícia autoriza pesquisar, mas a denúncia depende de prova efetivamente nova.\nD) Errada: O CPP não exige autorização do juiz das garantias para o desarquivamento pela falta de base.\nE) Errada: O arquivamento por falta de base não faz coisa julgada material; só em hipóteses como atipicidade.",
+      "resolucao": "B. Arquivado por falta de base para a denúncia, a polícia pode fazer novas pesquisas se tiver notícia de outras provas (art. 18); a ação penal, porém, só pode ser iniciada com provas novas, conforme a súmula do STF sobre o tema.\n\nAlternativa por alternativa:\nA) Errada: O art. 18 permite novas pesquisas quando há notícia de outras provas; a vedação absoluta é falsa.\nB) Certa: É a retomada das pesquisas autorizada pelo art. 18.\nC) Errada: A notícia autoriza pesquisar, mas a denúncia depende de prova efetivamente nova.\nD) Errada: O CPP não exige autorização do juiz das garantias para o desarquivamento pela falta de base.\nE) Errada: O arquivamento por falta de base não faz coisa julgada material; só em hipóteses como atipicidade.",
       "fundamento": "CPP, art. 18, e exigência de prova nova para a ação\n\nCPP, art. 18: “Depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia.” A Súmula 524 do STF exige novas provas para iniciar a ação penal depois do arquivamento.",
       "macete": "Notícia permite pesquisar; denunciar exige prova nova.",
       "erroComum": "Tratar qualquer arquivamento como coisa julgada definitiva.",
@@ -294,7 +294,7 @@ const QUESTOES_PCPE_LOTE302 = [
     "enunciado": "Em relação ao instituto da prova emprestada e às espécies de provas no processo penal, assinale a alternativa correta de acordo com a jurisprudência dos Tribunais Superiores e a doutrina.",
     "alternativas": [
       "É vedada a utilização de prova emprestada produzida em processo criminal para instruir Processo Administrativo Disciplinar (PAD).",
-      "Conforme entendimento sumulado do Superior Tribunal de Justiça, é permitida a prova emprestada no processo administrativo disciplinar, desde que autorizada pelo juízo competente e respeitados o contraditório e a ampla defesa.",
+      "Admite-se a prova emprestada no PAD, desde que autorizada pelo juízo competente e respeitados o contraditório e a ampla defesa.",
       "O STJ entende que a prova emprestada só pode ser utilizada se houver identidade absoluta entre as partes do processo de origem e do processo de destino.",
       "A reconstituição do crime constitui exemplo clássico de prova inominada no ordenamento jurídico pátrio.",
       "A prova emprestada fundamenta-se exclusivamente no princípio do duplo grau de jurisdição."
@@ -374,7 +374,7 @@ const QUESTOES_PCPE_LOTE302 = [
       "Se o exame complementar tiver por fim precisar a classificação do delito como lesão corporal de natureza grave por incapacidade para as ocupações habituais por mais de trinta dias, deverá ser feito logo que decorra o prazo de sessenta dias, contado da data do crime.",
       "O exame complementar somente poderá ser realizado mediante requerimento do Ministério Público, do ofendido ou do acusado, ou de seu defensor, sendo vedado à autoridade policial ou judiciária determiná-lo de ofício.",
       "A falta de exame complementar, por se tratar de prova de natureza técnica e insubstituível, não poderá ser suprida pela prova testemunhal, ainda que existentes testemunhas presenciais das lesões.",
-      "O exame complementar poderá ser determinado de ofício pela autoridade policial ou judiciária, ou a requerimento do Ministério Público, do ofendido ou do acusado, ou de seu defensor, devendo os peritos ter presente o auto de corpo de delito, a fim de suprir-lhe a deficiência ou retificá-lo.",
+      "O exame complementar poderá ser determinado de ofício pela autoridade policial ou judiciária, ou a requerimento do Ministério Público, do ofendido ou do acusado, ou de seu defensor.",
       "No exame complementar, os peritos prescindem do auto de corpo de delito anteriormente elaborado, devendo proceder a exame inteiramente autônomo, sem vinculação ao laudo incompleto que o antecedeu."
     ],
     "gabarito": "D",
@@ -385,7 +385,7 @@ const QUESTOES_PCPE_LOTE302 = [
       "palavraCritica": "Considerando a disciplina do exame de corpo de delito e das perícias em geral no Código de Processo Penal"
     },
     "comentario": {
-      "resolucao": "D. Quando o primeiro exame é incompleto, o complementar é determinado pela autoridade policial ou judiciária, de ofício, ou a requerimento das partes e do ofendido; os peritos usam o auto anterior para suprir ou retificar.\n\nAlternativa por alternativa:\nA) Errada: O prazo para precisar a lesão grave por incapacidade é de 30 dias, e não de 60.\nB) Errada: A autoridade pode determiná-lo de ofício.\nC) Errada: A prova testemunhal pode suprir a falta do exame complementar.\nD) Certa: Combina o caput e o § 1º do art. 168.\nE) Errada: Os peritos devem ter presente o auto anterior.",
+      "resolucao": "D. Quando o primeiro exame é incompleto, o complementar é determinado pela autoridade policial ou judiciária, de ofício, ou a requerimento das partes e do ofendido; os peritos usam o auto anterior para suprir ou retificar.\n\nAlternativa por alternativa:\nA) Errada: O prazo para precisar a lesão grave por incapacidade é de 30 dias, e não de 60.\nB) Errada: A autoridade pode determiná-lo de ofício.\nC) Errada: A prova testemunhal pode suprir a falta do exame complementar.\nD) Certa: Segue o caput do art. 168.\nE) Errada: Os peritos devem ter presente o auto anterior.",
       "fundamento": "CPP, art. 168: exame complementar\n\nCPP, art. 168: “Em caso de lesões corporais, se o primeiro exame pericial tiver sido incompleto, proceder-se-á a exame complementar por determinação da autoridade policial ou judiciária, de ofício, ou a requerimento do Ministério Público, do ofendido ou do acusado, ou de seu defensor.” CPP, art. 168, § 1º: “No exame complementar, os peritos terão presente o auto de corpo de delito, a fim de suprir-lhe a deficiência ou retificá-lo.” CPP, art. 168, § 2º: “Se o exame tiver por fim precisar a classificação do delito no art. 129, § 1º, I, do Código Penal, deverá ser feito logo que decorra o prazo de 30 dias, contado da data do crime.”",
       "macete": "Complementar: de ofício ou a pedido, com o auto antigo à mão.",
       "erroComum": "Contar 60 dias para a incapacidade de mais de 30.",

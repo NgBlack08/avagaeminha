@@ -21,7 +21,7 @@ const QUESTOES_PCPE_LOTE353 = [
     "enunciado": "Considerando o disposto na Lei n.º 12.850/2013 quanto ao crime de organização criminosa, assinale a opção correta a respeito das condutas típicas, da pena cominada e da causa de aumento relativa ao emprego de arma de fogo.",
     "alternativas": [
       "Promover, constituir, financiar ou integrar, pessoalmente ou por interposta pessoa, organização criminosa é punido com reclusão, de 2 (dois) a 8 (oito) anos, e multa, sem prejuízo das penas correspondentes às demais infrações penais praticadas.",
-      "Promover, constituir, financiar ou integrar, pessoalmente ou por interposta pessoa, organização criminosa é punido com reclusão, de 3 (três) a 8 (oito) anos, e multa, sem prejuízo das penas correspondentes às demais infrações penais praticadas, aumentando-se as penas até a metade se na atuação da organização criminosa houver emprego de arma de fogo.",
+      "O crime de organização criminosa é punido com reclusão, de 3 (três) a 8 (oito) anos, e multa, aumentando-se as penas até a metade se houver emprego de arma de fogo na atuação da organização.",
       "As penas do crime de organização criminosa são aplicadas em dobro se na atuação da organização criminosa houver emprego de arma de fogo.",
       "O tipo penal abrange as condutas de promover, constituir, financiar ou participar esporadicamente, pessoalmente ou por interposta pessoa, de organização criminosa, punidas com reclusão, de 3 (três) a 8 (oito) anos, e multa.",
       "O emprego de arma de fogo na atuação da organização criminosa acarreta o aumento das penas de 1/6 (um sexto) a 2/3 (dois terços)."
@@ -102,7 +102,7 @@ const QUESTOES_PCPE_LOTE353 = [
       "A infiltração de agentes, quando realizada por policiais em atividade de investigação, prescinde de autorização judicial, bastando a requisição do delegado de polícia ou do Ministério Público.",
       "A captação ambiental de sinais eletromagnéticos, ópticos ou acústicos é expressamente vedada como meio de obtenção da prova, admitindo-se apenas a interceptação de comunicações telefônicas e telemáticas.",
       "O afastamento dos sigilos financeiro, bancário e fiscal é admitido como meio de obtenção da prova independentemente da observância dos termos da legislação específica sobre a matéria.",
-      "A cooperação entre instituições e órgãos federais, distritais, estaduais e municipais na busca de provas e informações de interesse da investigação ou da instrução criminal figura expressamente entre os meios de obtenção da prova admitidos."
+      "A cooperação entre instituições e órgãos federais, distritais, estaduais e municipais na busca de provas figura expressamente entre os meios de obtenção da prova."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -254,7 +254,7 @@ const QUESTOES_PCPE_LOTE353 = [
     "probReaparecer": 0.65,
     "enunciado": "Em investigação sobre organização criminosa dedicada ao tráfico de drogas e à lavagem de dinheiro, foi deferida judicialmente a infiltração de agentes de polícia. No curso da diligência, o agente infiltrado praticou fatos típicos, tendo o juízo, posteriormente, examinado sua responsabilidade penal e a regularidade da própria medida.\n\nÀ luz da Lei n.º 12.850/2013, assinale a opção correta a respeito dos requisitos de admissibilidade da infiltração e da responsabilidade do agente infiltrado.",
     "alternativas": [
-      "O agente infiltrado que não guardar, em sua atuação, a devida proporcionalidade com a finalidade da investigação responderá pelos excessos praticados, não sendo punível, contudo, a prática de crime por ele cometida no curso da investigação quando inexigível conduta diversa.",
+      "O agente infiltrado responderá pelos excessos que praticar sem a devida proporcionalidade, mas não será punível o crime cometido no curso da investigação quando inexigível conduta diversa.",
       "Em razão da natureza da medida, não é punível qualquer crime praticado pelo agente infiltrado no curso da investigação, respondendo ele apenas administrativamente perante a corregedoria do órgão a que estiver vinculado.",
       "A infiltração será admitida desde que haja autorização fundamentada do delegado de polícia responsável pela investigação, dispensada a demonstração de que a prova não poderia ser produzida por outros meios disponíveis.",
       "Pelos excessos praticados na atuação infiltrada responde exclusivamente o Estado, ficando o agente isento de responsabilidade penal, ainda que não guardada a devida proporcionalidade com a finalidade da investigação.",
@@ -296,7 +296,7 @@ const QUESTOES_PCPE_LOTE353 = [
       "A instrução criminal deverá ser encerrada em prazo não superior a 90 (noventa) dias quando o réu estiver preso, prorrogáveis em até igual período por decisão fundamentada.",
       "A instrução criminal deverá ser encerrada em prazo não superior a 120 (cento e vinte) dias quando o réu estiver preso, admitida uma única prorrogação de 60 (sessenta) dias por decisão fundamentada.",
       "Determinado o depoimento do investigado, seu defensor terá assegurada a prévia vista dos autos, salvo os classificados como sigilosos, no prazo mínimo de 3 (três) dias que antecedem ao ato.",
-      "Determinado o depoimento do investigado, seu defensor terá assegurada a prévia vista dos autos, ainda que classificados como sigilosos, no prazo mínimo de 3 (três) dias que antecedem ao ato, podendo ser ampliado a critério da autoridade responsável pela investigação.",
+      "Determinado o depoimento do investigado, seu defensor terá assegurada a prévia vista dos autos, ainda que sigilosos, no prazo mínimo de 3 (três) dias que antecedem ao ato.",
       "A instrução criminal deverá ser encerrada em prazo não superior a 120 (cento e vinte) dias quando o réu estiver preso, prorrogáveis automaticamente por igual período, independentemente de decisão fundamentada."
     ],
     "gabarito": "D",
@@ -452,7 +452,7 @@ const QUESTOES_PCPE_LOTE353 = [
       "As condutas de promover, constituir, financiar ou integrar organização criminosa são punidas com reclusão, de 1 (um) a 3 (três) anos, e multa, sem prejuízo das penas correspondentes às demais infrações penais praticadas.",
       "São núcleos do tipo promover, constituir, financiar, integrar ou filiar-se a organização criminosa, punindo-se o agente com reclusão, de 3 (três) a 8 (oito) anos, e multa.",
       "A pena de reclusão, de 3 (três) a 8 (oito) anos, e multa absorve as sanções correspondentes às demais infrações penais praticadas pelo agente no contexto da organização criminosa.",
-      "Promover, constituir, financiar ou integrar, pessoalmente ou por interposta pessoa, organização criminosa sujeita o agente à pena de reclusão, de 3 (três) a 8 (oito) anos, e multa, sem prejuízo das penas correspondentes às demais infrações penais praticadas.",
+      "Promover, constituir, financiar ou integrar organização criminosa sujeita o agente a reclusão, de 3 (três) a 8 (oito) anos, e multa, sem prejuízo das penas das demais infrações praticadas.",
       "A tipificação exige a atuação pessoal do agente na promoção, constituição, financiamento ou integração da organização criminosa, cominando-se pena de reclusão, de 5 (cinco) a 10 (dez) anos, e multa."
     ],
     "gabarito": "D",

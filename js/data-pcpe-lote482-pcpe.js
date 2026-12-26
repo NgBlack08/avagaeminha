@@ -146,7 +146,7 @@ const QUESTOES_PCPE_LOTE482 = [
     "alternativas": [
       "“Aquela” é um pronome adjetivo, de sentido genérico; “Essa” é um pronome substantivo, empregado por alguém que se encontra junto de alguma coisa.",
       "“Que” é um pronome demonstrativo empregado para evitar repetição desnecessária.",
-      "“Aquela” é um pronome adjetivo, que delimita o substantivo subsequente; “Essa” é um pronome substantivo, empregado para construir o sentido da situação comunicativa.",
+      "“Aquela” é um pronome adjetivo, que delimita o substantivo subsequente; “Essa” é um pronome substantivo.",
       "“Que” é um pronome relativo, empregado para fazer referência a um termo subsequente.",
       "“Eu” é um pronome pessoal de primeira pessoa do singular, mas que foi empregado para generalizar uma informação."
     ],

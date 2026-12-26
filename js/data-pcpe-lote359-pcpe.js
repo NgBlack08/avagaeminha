@@ -137,7 +137,7 @@ const QUESTOES_PCPE_LOTE359 = [
     "probReaparecer": 0.65,
     "enunciado": "Os agentes públicos ou privados envolvidos com políticas públicas de juventude devem observar as diretrizes gerais fixadas pela Lei nº 12.852/2013.\n\nEntre essas diretrizes, inclui-se",
     "alternativas": [
-      "zelar pelos direitos dos jovens de 18 a 29 anos privados de liberdade e egressos do sistema prisional, inclusive criando e estimulando oportunidades de estudo e trabalho que favoreçam o cumprimento do regime semiaberto.",
+      "zelar pelos direitos dos jovens de 18 a 29 anos privados de liberdade e egressos do sistema prisional, estimulando oportunidades de estudo e trabalho.",
       "promover a integração internacional entre os jovens, exclusivamente no âmbito dos países integrantes do Mercosul.",
       "garantir a integração das políticas de juventude com o Poder Executivo, vedada a articulação com os Poderes Legislativo e Judiciário, em respeito à separação dos Poderes.",
       "zelar pelos direitos dos jovens de 15 a 29 anos privados de liberdade, formulando políticas que favoreçam a progressão direta ao regime aberto.",
@@ -254,7 +254,7 @@ const QUESTOES_PCPE_LOTE359 = [
     "probReaparecer": 0.65,
     "enunciado": "Com relação ao direito à educação assegurado ao jovem pelo Estatuto da Juventude, assinale a alternativa correta.",
     "alternativas": [
-      "Aos jovens que não concluíram a educação básica, o Estado deve oferecer programas de educação de jovens e adultos ajustados às necessidades da juventude, podendo essa oferta ocorrer inclusive à noite, ressalvada a legislação educacional específica.",
+      "Aos jovens que não concluíram a educação básica, o Estado deve oferecer programas de educação de jovens e adultos, inclusive no período noturno.",
       "A educação básica será ministrada exclusivamente em língua portuguesa, vedada aos jovens indígenas a utilização de suas línguas maternas no processo de aprendizagem.",
       "O uso e o ensino da Língua Brasileira de Sinais são assegurados aos jovens com surdez apenas na educação superior.",
       "A garantia de educação básica obrigatória e gratuita alcança somente os jovens que estejam na idade escolar considerada adequada.",
@@ -297,7 +297,7 @@ const QUESTOES_PCPE_LOTE359 = [
       "O direito à educação superior restringe-se às instituições públicas, cabendo às instituições privadas apenas a oferta de educação profissional.",
       "Os programas de financiamento estudantil e de bolsas de estudos previstos no Estatuto destinam-se exclusivamente às instituições públicas de ensino superior.",
       "As escolas e as universidades estão dispensadas de formular medidas de permanência estudantil, que competem exclusivamente à União.",
-      "Incumbe ao poder público promover programas de ampliação da oferta de educação superior pública e de financiamento estudantil e bolsas em instituições privadas, com especial atenção a jovens com deficiência, negros, indígenas e alunos oriundos da escola pública."
+      "Incumbe ao poder público promover a ampliação da oferta de educação superior pública e o financiamento estudantil e bolsas em instituições privadas, em especial para alunos da escola pública."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -453,7 +453,7 @@ const QUESTOES_PCPE_LOTE359 = [
       "a capacitação dos professores do ensino superior para o enfrentamento da discriminação, excluídos os professores dos ensinos fundamental e médio.",
       "a adoção de programas governamentais de igualdade de direitos apenas no âmbito federal, vedada a atuação dos Estados, do Distrito Federal e dos Municípios.",
       "a substituição das diretrizes curriculares para a educação indígena pelas diretrizes curriculares gerais, como forma de integração cultural.",
-      "a abordagem, na formação dos profissionais de segurança pública e dos operadores do direito, de conteúdos relacionados a questões étnicas, raciais, de deficiência, de orientação sexual, de gênero e de violência doméstica e sexual contra a mulher."
+      "a inclusão de temas sobre questões étnicas, raciais e de gênero na formação dos profissionais de segurança pública e dos operadores do direito."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",

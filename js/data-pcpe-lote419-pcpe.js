@@ -146,7 +146,7 @@ const QUESTOES_PCPE_LOTE419 = [
       "O termo \"de sobra\" tem natureza adverbial e expressa a ideia de intensidade.",
       "O vocábulo \"ainda\" tem natureza adverbial e expressa a ideia de tempo.",
       "O termo \"no papel\" atua como complemento do verbo \"existem\".",
-      "O ponto e vírgula pode ser substituído por \"mas\" antecedido de vírgula, sem comprometer a correção e o sentido.",
+      "O ponto e vírgula pode ser substituído por vírgula seguida de \"mas\".",
       "As duas aparições de \"que\" pertencem a diferentes classes gramaticais."
     ],
     "gabarito": "D",

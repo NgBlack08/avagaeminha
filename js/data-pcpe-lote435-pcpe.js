@@ -105,7 +105,7 @@ const QUESTOES_PCPE_LOTE435 = [
     "alternativas": [
       "Catafórico, pois antecipa os desafios que serão listados e detalhados nos parágrafos subsequentes.",
       "Exofórico, dado que faz referência a elementos situacionais externos à estrutura do texto escrito.",
-      "Anafórico sumarizante, visto que encapsula e resume um conjunto de argumentos e características apresentados anteriormente no parágrafo.",
+      "Anafórico sumarizante, visto que resume argumentos apresentados anteriormente no parágrafo.",
       "Dêitico temporal, porque localiza cronologicamente o leitor dentro do século XXI.",
       "Homonímico, já que altera o sentido semântico do substantivo \"educação\"."
     ],
@@ -186,7 +186,7 @@ const QUESTOES_PCPE_LOTE435 = [
     "enunciado": "Uma biblioteca recebeu um mapa manuscrito e um caderno de campo. O documento cartográfico estava incompleto; o caderno, intacto. O mapa, por ser a peça mais frágil, foi digitalizado primeiro. \n\nAssinale a explicação correta para o emprego dos artigos definidos no texto.",
     "alternativas": [
       "“O documento cartográfico” introduz referente novo, identificado apenas pelo conhecimento de mundo do leitor.",
-      "“O documento cartográfico” retoma “um mapa manuscrito” por reclassificação descritiva, enquanto “o caderno” retoma o mesmo substantivo por repetição lexical.",
+      "“O documento cartográfico” retoma “um mapa manuscrito” por reclassificação descritiva.",
       "“O caderno” é definido porque todo leitor conhece previamente o único caderno existente na biblioteca.",
       "“O documento cartográfico” e “o caderno” são referências catafóricas, esclarecidas somente no último período.",
       "“A peça” introduz objeto sem relação coesiva com “o mapa”, pois o artigo definido não pode acompanhar hiperônimos."
@@ -199,7 +199,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "palavraCritica": "emprego dos artigos definidos no texto"
     },
     "comentario": {
-      "resolucao": "B. Os dois definidos retomam referentes já apresentados, um por reclassificação e outro por repetição.\n\nAlternativa por alternativa:\nA) Errada: O documento cartográfico não é novo; é o mapa.\nB) Certa: Reclassifica o mapa e repete o substantivo “caderno”.\nC) Errada: O definido se deve à menção anterior, não a conhecimento prévio da biblioteca.\nD) Errada: A remissão é para trás, e não para a frente.\nE) Errada: “a peça” é hiperônimo que retoma o mapa, com artigo definido.",
+      "resolucao": "B. Os dois definidos retomam referentes já apresentados, um por reclassificação e outro por repetição.\n\nAlternativa por alternativa:\nA) Errada: O documento cartográfico não é novo; é o mapa.\nB) Certa: Retoma o mapa por outra descrição.\nC) Errada: O definido se deve à menção anterior, não a conhecimento prévio da biblioteca.\nD) Errada: A remissão é para trás, e não para a frente.\nE) Errada: “a peça” é hiperônimo que retoma o mapa, com artigo definido.",
       "fundamento": "Artigo e referente conhecido\n\nO artigo indefinido costuma apresentar um referente novo, como “um mapa manuscrito”, e o definido retoma o que já foi introduzido. “O documento cartográfico” é outra descrição do mesmo mapa, e “o caderno” repete o substantivo. Mais adiante, “a peça” retoma o mapa por hiperônimo. Toda retomada é anafórica, pois o leitor busca o antecedente nas frases anteriores. O texto é curto e encadeado, o que permite acompanhar cada referente sem ambiguidade entre os dois objetos.",
       "macete": "Indefinido apresenta; definido retoma.",
       "erroComum": "Achar que hiperônimo não aceita definido.",
@@ -393,7 +393,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "O primeiro atribui o problema exclusivamente aos moradores, enquanto o segundo transfere integralmente a responsabilidade às campanhas institucionais.",
       "O segundo transforma a confiança, apresentada como resultado no primeiro, em sinônimo de obediência prévia.",
       "O primeiro sustenta que a informação produz confiança; o segundo afirma, em sentido inverso, que a confiança impede todo contato institucional.",
-      "O primeiro expõe efeitos da desconfiança sobre a relação e o fluxo informacional; o segundo explica que a confiança se consolida por experiências institucionais previsíveis e coerentes."
+      "O primeiro expõe efeitos da desconfiança; o segundo explica que a confiança se consolida por experiências institucionais previsíveis e coerentes."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -433,7 +433,7 @@ const QUESTOES_PCPE_LOTE435 = [
       "ambos exprimem intensidade e modificam apenas os adjetivos que os seguem.",
       "“também” exprime tempo, enquanto “tampouco” introduz condição.",
       "“tampouco” anula a negação do enunciado e transforma “indulgência” em finalidade da proximidade.",
-      "os dois acrescentam proposições ao encadeamento; “também” opera inclusão, e “tampouco” adiciona uma negação equivalente, no contexto, a “também não”.",
+      "ambos acrescentam ideias, mas “tampouco” equivale, no contexto, a “também não”.",
       "“também” restringe o sentido de transparência, e “tampouco” indica dúvida do autor."
     ],
     "gabarito": "D",

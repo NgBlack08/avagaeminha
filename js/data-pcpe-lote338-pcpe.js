@@ -219,7 +219,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "Modo Leitura.",
       "Modo Eficiência.",
       "Modo Quiosque.",
-      "Navegação InPrivate."
+      "InPrivate."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -258,7 +258,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "Os cookies são programas executáveis instalados no computador do usuário, com capacidade de executar rotinas em segundo plano e de alterar arquivos do sistema.",
       "O cache do navegador armazena, por padrão, as senhas digitadas pelo usuário em texto claro, o que dispensa o uso de gerenciadores de senhas.",
       "Os favoritos são mantidos exclusivamente em servidores do fabricante do navegador e se perdem sempre que a janela do programa é fechada.",
-      "Os cookies são pequenos arquivos de texto gravados pelo navegador a pedido do sítio visitado, empregados para manter a sessão e as preferências do usuário; na navegação anônima, eles são descartados ao final da sessão."
+      "Os cookies são pequenos arquivos de texto gravados pelo navegador a pedido do sítio visitado, para manter a sessão e as preferências do usuário."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -268,7 +268,7 @@ const QUESTOES_PCPE_LOTE338 = [
       "palavraCritica": "armazenamento local de dados de navegação"
     },
     "comentario": {
-      "resolucao": "E. Cookies são arquivos de texto pedidos pelo sítio para sessão e preferências e, na navegação privativa, são descartados ao fim da sessão.\n\nAlternativa por alternativa:\nA) Errada: O modo privativo não oculta o endereço IP.\nB) Errada: Cookies não são programas executáveis.\nC) Errada: O cache não guarda senhas em texto claro por padrão.\nD) Errada: Favoritos ficam no dispositivo e podem ser sincronizados.\nE) Certa: Arquivos de texto descartados ao fim da sessão privada.",
+      "resolucao": "E. Cookies são arquivos de texto pedidos pelo sítio para sessão e preferências e, na navegação privativa, são descartados ao fim da sessão.\n\nAlternativa por alternativa:\nA) Errada: O modo privativo não oculta o endereço IP.\nB) Errada: Cookies não são programas executáveis.\nC) Errada: O cache não guarda senhas em texto claro por padrão.\nD) Errada: Favoritos ficam no dispositivo e podem ser sincronizados.\nE) Certa: Arquivos de texto que guardam sessão e preferências.",
       "fundamento": "Dados locais do navegador\n\nA navegação privativa, chamada anônima no Chrome e InPrivate no Edge, não guarda histórico, cookies nem dados de formulário depois de encerradas as janelas. Não criptografa o tráfego nem esconde o endereço IP: provedor, administrador da rede e sítios continuam capazes de registrar o acesso. Arquivos baixados e favoritos criados permanecem no computador. O modo serve sobretudo para quem usa equipamento compartilhado, e não substitui ferramentas de anonimização nem proteção contra programas maliciosos. Cookie é texto, e o cache guarda cópias de páginas para acelerar o acesso.",
       "macete": "Cookie: texto, não programa.",
       "erroComum": "Pensar que o anônimo esconde o IP.",

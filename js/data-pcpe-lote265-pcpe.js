@@ -100,7 +100,7 @@ const QUESTOES_PCPE_LOTE265 = [
     "alternativas": [
       "Arquivos excluídos de um pendrive com a tecla Delete são enviados para a Lixeira do computador e podem ser restaurados a partir dela.",
       "O atalho Shift + Delete envia o arquivo selecionado para a Lixeira sem exibir nenhuma mensagem de confirmação.",
-      "Nas Propriedades da Lixeira, é possível definir o tamanho máximo que ela ocupa em cada unidade e optar por não mover os arquivos para a Lixeira, removendo-os imediatamente.",
+      "Nas Propriedades da Lixeira, é possível definir o tamanho máximo que ela ocupa em cada unidade de disco.",
       "Ao esvaziar a Lixeira, os arquivos nela contidos retornam automaticamente às suas pastas de origem.",
       "A opção Restaurar da Lixeira sempre move o arquivo para a Área de Trabalho, independentemente da pasta em que ele estava."
     ],
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE265 = [
       "palavraCritica": "funcionamento da Lixeira"
     },
     "comentario": {
-      "resolucao": "C. As Propriedades da Lixeira permitem configurar, por unidade compatível, o tamanho máximo destinado à retenção ou optar pela exclusão direta dos arquivos.\n\nAlternativa por alternativa:\nA) Errada: Pendrives classificados como mídias removíveis normalmente não encaminham os arquivos apagados para a Lixeira do computador.\nB) Errada: Shift + Delete ignora a Lixeira. Logo, a afirmação erra ao atribuir a esse atalho o envio do item ao armazenamento temporário.\nC) Certa: O usuário pode escolher a unidade nas propriedades e definir o tamanho personalizado ou o descarte imediato sem usar a Lixeira.\nD) Errada: Esvaziar remove os itens da Lixeira. A operação de retorno à pasta original chama-se Restaurar.\nE) Errada: Restaurar devolve o item ao local de onde foi excluído, mesmo quando esse local não é a Área de Trabalho.",
+      "resolucao": "C. As Propriedades da Lixeira permitem configurar, por unidade compatível, o tamanho máximo destinado à retenção ou optar pela exclusão direta dos arquivos.\n\nAlternativa por alternativa:\nA) Errada: Pendrives classificados como mídias removíveis normalmente não encaminham os arquivos apagados para a Lixeira do computador.\nB) Errada: Shift + Delete ignora a Lixeira. Logo, a afirmação erra ao atribuir a esse atalho o envio do item ao armazenamento temporário.\nC) Certa: O usuário escolhe a unidade nas propriedades e define o tamanho personalizado.\nD) Errada: Esvaziar remove os itens da Lixeira. A operação de retorno à pasta original chama-se Restaurar.\nE) Errada: Restaurar devolve o item ao local de onde foi excluído, mesmo quando esse local não é a Área de Trabalho.",
       "fundamento": "A interface reúne em uma única Lixeira os itens disponíveis de unidades compatíveis, mas a configuração de capacidade é feita por unidade. Se a opção de remoção imediata estiver ativa, uma exclusão comum pode não produzir item recuperável na Lixeira. O usuário deve distinguir essa configuração persistente de Shift + Delete, que determina a exclusão direta para a ação selecionada.\n\nPropriedades da Lixeira e atalhos de exclusão",
       "macete": "A configuração de tamanho controla a retenção. Shift + Delete ignora a Lixeira e Esvaziar retira os itens já armazenados nela.",
       "erroComum": "Supor que todo Delete vai para a Lixeira, mesmo com a remoção imediata configurada.",
@@ -297,7 +297,7 @@ const QUESTOES_PCPE_LOTE265 = [
       "O Painel de Controle foi definitivamente removido do Windows 11, de modo que todos os ajustes passaram a ser realizados exclusivamente pelo aplicativo Configurações.",
       "O recurso Histórico da Área de Transferência, acionado pela combinação Windows + V, permite restaurar arquivos que já tenham sido excluídos definitivamente do computador.",
       "O Gerenciador de Tarefas do Windows 11 limita-se a exibir a lista de processos em execução, não sendo possível, por meio dele, encerrar um aplicativo que deixou de responder.",
-      "O aplicativo Configurações concentra os ajustes de sistema, contas, rede e privacidade, sendo por meio de sua seção Windows Update que se verifica a disponibilidade de atualizações do sistema operacional."
+      "O aplicativo Configurações concentra ajustes de sistema, contas e rede, e sua seção Windows Update permite verificar atualizações do sistema operacional."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -451,7 +451,7 @@ const QUESTOES_PCPE_LOTE265 = [
     "probReaparecer": 0.65,
     "enunciado": "A respeito desses recursos, assinale a opção correta.",
     "alternativas": [
-      "O BitLocker criptografa a unidade de armazenamento, de modo que os dados permaneçam ilegíveis caso o disco seja retirado do equipamento e conectado a outro computador.",
+      "O BitLocker criptografa a unidade de armazenamento, mantendo os dados ilegíveis caso o disco seja conectado a outro computador.",
       "O Windows Hello substitui a conta de usuário do sistema, o que dispensa a criação de credenciais e o vínculo do acesso a um perfil específico.",
       "O Ponto de Restauração, quando aplicado, devolve os arquivos pessoais do usuário exatamente ao estado em que se encontravam na data de criação do ponto.",
       "As áreas de trabalho virtuais criam partições independentes no disco, cada uma com sua própria cópia do sistema operacional e dos programas instalados.",

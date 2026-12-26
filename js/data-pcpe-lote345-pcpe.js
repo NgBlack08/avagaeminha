@@ -215,7 +215,7 @@ const QUESTOES_PCPE_LOTE345 = [
     "probReaparecer": 0.65,
     "enunciado": "Os princípios básicos da segurança da informação orientam a proteção dos dados nas organizações. A respeito desses princípios, assinale a alternativa correta.",
     "alternativas": [
-      "A confidencialidade assegura que a informação seja acessível apenas a pessoas devidamente autorizadas.",
+      "A confidencialidade assegura que apenas pessoas autorizadas acessem a informação.",
       "A integridade garante que os sistemas e serviços estejam sempre disponíveis aos usuários.",
       "A disponibilidade assegura que a informação não seja alterada de forma indevida.",
       "A autenticidade permite que qualquer usuário modifique livremente os dados armazenados.",
@@ -256,7 +256,7 @@ const QUESTOES_PCPE_LOTE345 = [
     "alternativas": [
       "A integridade é o princípio que garante que a informação esteja acessível e utilizável sempre que requerida pelas pessoas autorizadas.",
       "A confidencialidade é o princípio que assegura que a informação não seja alterada de forma indevida, mantendo-se exata e completa.",
-      "A disponibilidade é o princípio que assegura que a informação e os serviços associados estejam acessíveis e utilizáveis, quando requeridos, pelas pessoas autorizadas.",
+      "A disponibilidade assegura que a informação esteja acessível e utilizável, quando requerida, pelas pessoas autorizadas.",
       "A tríade básica da segurança da informação é composta pelos elementos vírus, worm e trojan.",
       "A confidencialidade garante que qualquer pessoa, autorizada ou não, tenha acesso irrestrito à informação."
     ],
@@ -449,7 +449,7 @@ const QUESTOES_PCPE_LOTE345 = [
     "probReaparecer": 0.65,
     "enunciado": "Um documento eletrônico produzido por autoridade policial deve ser assinado digitalmente antes do envio ao Poder Judiciário. Sobre criptografia, assinatura digital e certificados digitais, assinale a alternativa correta.",
     "alternativas": [
-      "Na assinatura digital, o remetente cifra o resumo criptográfico (hash) do documento com sua chave privada, e o destinatário verifica a assinatura utilizando a chave pública do remetente, o que confere autenticidade, integridade e não repúdio ao documento.",
+      "Na assinatura digital, o remetente cifra o resumo (hash) do documento com sua chave privada, e o destinatário a verifica com a chave pública do remetente.",
       "A criptografia simétrica utiliza um par de chaves matematicamente relacionadas, sendo uma pública e outra privada, distribuídas separadamente entre os interlocutores.",
       "O certificado digital emitido por autoridade certificadora contém a chave privada de seu titular, que fica assim disponível para consulta por qualquer pessoa que receba o documento assinado.",
       "A assinatura digital, por si só, torna o conteúdo do documento ilegível a terceiros, assegurando a confidencialidade das informações nele contidas.",
@@ -463,7 +463,7 @@ const QUESTOES_PCPE_LOTE345 = [
       "palavraCritica": "Um documento eletrônico produzido por autoridade policial"
     },
     "comentario": {
-      "resolucao": "A. O remetente cifra o hash com a chave privada e o destinatário confere com a pública, garantindo autenticidade, integridade e não repúdio.\n\nAlternativa por alternativa:\nA) Certa: Descrição completa do mecanismo.\nB) Errada: Par de chaves é da criptografia assimétrica.\nC) Errada: O certificado contém a chave pública; a privada é secreta.\nD) Errada: Assinar não torna o conteúdo ilegível a terceiros.\nE) Errada: O hash não permite reconstituir o documento.",
+      "resolucao": "A. O remetente cifra o hash com a chave privada e o destinatário confere com a pública, garantindo autenticidade, integridade e não repúdio.\n\nAlternativa por alternativa:\nA) Certa: Descreve o papel de cada chave na assinatura.\nB) Errada: Par de chaves é da criptografia assimétrica.\nC) Errada: O certificado contém a chave pública; a privada é secreta.\nD) Errada: Assinar não torna o conteúdo ilegível a terceiros.\nE) Errada: O hash não permite reconstituir o documento.",
       "fundamento": "Assinatura e certificado\n\nNa assinatura digital, calcula-se o resumo do documento e cifra-se esse resumo com a chave privada do signatário; o destinatário usa a chave pública, contida no certificado, para recuperar o resumo e compará-lo ao recalculado. Se coincidirem, o conteúdo não mudou e veio de quem detém a chave privada. Na ICP-Brasil, instituída pela MP 2.200-2/2001, a autoridade certificadora atesta o vínculo entre pessoa e chave pública. Por não cifrar o documento, a assinatura não assegura sigilo; para isso cifra-se o conteúdo com a chave pública do destinatário.",
       "macete": "Assinatura: autenticidade, integridade, não repúdio.",
       "erroComum": "Achar que assinar também esconde.",

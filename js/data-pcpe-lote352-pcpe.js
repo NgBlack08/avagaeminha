@@ -21,7 +21,7 @@ const QUESTOES_PCPE_LOTE352 = [
     "enunciado": "A respeito de certificado digital, de criptografia e da infraestrutura de chaves públicas adotada no Brasil, assinale a alternativa correta.",
     "alternativas": [
       "O certificado digital contém a chave privada do titular, publicada de forma acessível para que terceiros possam conferir a autoria dos documentos assinados.",
-      "O certificado digital vincula uma identidade a uma chave pública e é emitido por uma Autoridade Certificadora; no Brasil, a ICP-Brasil organiza essa cadeia de confiança, cabendo ao ITI a função de Autoridade Certificadora Raiz.",
+      "O certificado digital vincula uma identidade a uma chave pública, e, na ICP-Brasil, cabe ao ITI a função de Autoridade Certificadora Raiz.",
       "A assinatura digital é produzida com criptografia simétrica, na qual emissor e destinatário compartilham a mesma chave secreta para assinar e verificar o documento.",
       "A exibição do protocolo HTTPS em um sítio comprova que o conteúdo nele publicado é verdadeiro e que a instituição responsável foi previamente auditada pela Autoridade Certificadora.",
       "No âmbito da ICP-Brasil, o certificado do tipo A1 é armazenado em token ou cartão inteligente, enquanto o do tipo A3 é gravado diretamente no computador do titular."
@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE352 = [
       "palavraCritica": "certificado digital, de criptografia e da infraestrutura"
     },
     "comentario": {
-      "resolucao": "B. O certificado liga uma identidade a uma chave pública e é emitido por autoridade certificadora; na ICP-Brasil, a raiz é o ITI.\n\nAlternativa por alternativa:\nA) Errada: O certificado traz a chave pública; a privada permanece em sigilo com o titular.\nB) Certa: Descreve o certificado, a autoridade emissora e o papel do ITI como raiz.\nC) Errada: A assinatura digital usa criptografia assimétrica, com par de chaves.\nD) Errada: HTTPS protege o canal e identifica o domínio, sem atestar veracidade do conteúdo.\nE) Errada: É o contrário, A1 fica no computador e A3 em token ou cartão.",
+      "resolucao": "B. O certificado liga uma identidade a uma chave pública e é emitido por autoridade certificadora; na ICP-Brasil, a raiz é o ITI.\n\nAlternativa por alternativa:\nA) Errada: O certificado traz a chave pública; a privada permanece em sigilo com o titular.\nB) Certa: Descreve o certificado e o papel do ITI como raiz.\nC) Errada: A assinatura digital usa criptografia assimétrica, com par de chaves.\nD) Errada: HTTPS protege o canal e identifica o domínio, sem atestar veracidade do conteúdo.\nE) Errada: É o contrário, A1 fica no computador e A3 em token ou cartão.",
       "fundamento": "MP 2.200-2/2001 e cadeia de certificação\n\nA MP 2.200-2/2001 instituiu a ICP-Brasil para garantir autenticidade, integridade e validade jurídica de documentos eletrônicos. A autoridade certificadora raiz credencia a cadeia; as autoridades certificadoras emitem certificados que ligam uma identidade a uma chave pública, e as autoridades de registro identificam os titulares. O ITI é a AC Raiz. A chave privada é gerada e mantida sob controle exclusivo do titular e nunca integra o certificado publicado.",
       "macete": "Certificado público, chave privada secreta, raiz no ITI.",
       "erroComum": "Supor que o cadeado do navegador garante conteúdo confiável.",
@@ -140,7 +140,7 @@ const QUESTOES_PCPE_LOTE352 = [
       "Na criptografia simétrica, utiliza-se um par de chaves distintas (pública e privada), uma para cifrar e outra para decifrar a informação.",
       "A criptografia assimétrica emprega a mesma chave secreta tanto para cifrar quanto para decifrar a mensagem.",
       "O certificado digital é gerado e emitido pelo próprio usuário, dispensando a atuação de uma autoridade certificadora.",
-      "A assinatura digital, baseada em criptografia assimétrica, garante a autenticidade e a integridade de um documento eletrônico, além do não repúdio por parte de quem o assina.",
+      "A assinatura digital, baseada em criptografia assimétrica, garante autenticidade, integridade e não repúdio ao documento.",
       "A assinatura digital equivale à assinatura digitalizada, ou seja, à simples imagem de uma assinatura manuscrita inserida no documento."
     ],
     "gabarito": "D",
@@ -333,7 +333,7 @@ const QUESTOES_PCPE_LOTE352 = [
     "enunciado": "No estudo da criminologia digital, é comum a confusão entre os conceitos de deep web e dark web, ambos frequentemente associados, de forma equivocada, exclusivamente a atividades criminosas na internet.\n\nAssinale a opção que diferencia corretamente esses dois conceitos.",
     "alternativas": [
       "Deep web e dark web são termos sinônimos, ambos referindo-se exclusivamente a conteúdo ilegal disponível na internet.",
-      "Deep web corresponde a todo o conteúdo da internet não indexado por mecanismos de busca convencionais (como bancos de dados privados, sistemas corporativos e webmails), enquanto a dark web é uma pequena parte da deep web, acessível apenas por meio de softwares específicos, como o Tor, e frequentemente associada a atividades ilícitas.",
+      "Deep web é o conteúdo não indexado pelos buscadores; dark web é a pequena parte dela acessível apenas por softwares específicos, como o Tor.",
       "A dark web é acessível diretamente por navegadores convencionais, como Google Chrome ou Microsoft Edge, sem necessidade de qualquer software ou configuração adicional.",
       "A deep web é destinada exclusivamente a atividades criminosas, ao passo que a dark web reúne apenas conteúdo institucional não indexado por mecanismos de busca.",
       "Não há diferença técnica relevante entre navegar na internet convencional (surface web) e na dark web, havendo apenas diferença quanto ao conteúdo disponibilizado."
@@ -373,7 +373,7 @@ const QUESTOES_PCPE_LOTE352 = [
     "alternativas": [
       "A deep web corresponde ao conjunto de páginas criadas exclusivamente para a prática de ilícitos, sendo, por definição, um ambiente integralmente criminoso e acessível apenas por meio de redes de anonimização.",
       "A dark web é a porção da internet integralmente indexada pelos mecanismos de busca convencionais, circunstância que torna imediato o rastreamento de seus usuários pelos órgãos de persecução penal.",
-      "A web de superfície abrange o conteúdo indexado pelos mecanismos de busca convencionais; a deep web reúne páginas legítimas não indexadas, como áreas restritas por autenticação e bases de consulta dinâmica; e a dark web exige software específico de anonimização para acesso, sendo ambiente frequentemente associado a mercados ilícitos.",
+      "A web de superfície abrange o conteúdo indexado pelos buscadores; a deep web, páginas não indexadas, como áreas restritas; e a dark web exige software específico de anonimização.",
       "O perfil do criminoso cibernético é homogêneo, restringindo-se a agentes jovens, de elevado domínio técnico, que atuam isoladamente e sem qualquer finalidade lucrativa.",
       "A teoria das atividades rotineiras é inaplicável ao ambiente digital, uma vez que pressupõe a convergência física entre ofensor e alvo em um mesmo espaço geográfico."
     ],
@@ -381,7 +381,7 @@ const QUESTOES_PCPE_LOTE352 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "comportamento delitivo praticado em ambiente eletrônico",
     "cognitivo": {
-      "motivo": "A alternativa certa é a mais longa e precisa, e as erradas usam “por definição”, “integralmente” e “homogêneo”.",
+      "motivo": "A alternativa certa é precisa, e as erradas usam “por definição”, “integralmente” e “homogêneo”.",
       "palavraCritica": "comportamento delitivo praticado em ambiente eletrônico"
     },
     "comentario": {
@@ -389,7 +389,7 @@ const QUESTOES_PCPE_LOTE352 = [
       "fundamento": "Camadas da rede e atividades rotineiras\n\nA criminologia digital aproveita a teoria das atividades rotineiras, de Cohen e Felson, segundo a qual o delito ocorre quando coincidem ofensor motivado, alvo adequado e ausência de guardião capaz. No ambiente eletrônico o encontro se dá em redes e sistemas, mesmo à distância e em tempos diferentes, e o guardião pode ser o antivírus, a moderação ou o administrador. O perfil dos agentes é heterogêneo, indo de oportunistas pouco técnicos a organizações especializadas.",
       "macete": "Três camadas: indexada, não indexada e anonimizada.",
       "erroComum": "Aceitar estereótipo único de criminoso cibernético.",
-      "comoBancaPensa": "A alternativa certa é a mais longa e precisa, e as erradas usam “por definição”, “integralmente” e “homogêneo”."
+      "comoBancaPensa": "A alternativa certa é precisa, e as erradas usam “por definição”, “integralmente” e “homogêneo”."
     }
   },
   {
@@ -410,7 +410,7 @@ const QUESTOES_PCPE_LOTE352 = [
     "probReaparecer": 0.65,
     "enunciado": "A respeito das camadas da Internet e dos conceitos de Deep Web e de Dark Web, assinale a alternativa correta.",
     "alternativas": [
-      "A Deep Web corresponde ao conjunto de conteúdos não indexados pelos mecanismos de busca convencionais, como páginas protegidas por autenticação e bancos de dados internos, não constituindo, por si só, sinônimo de atividade ilícita.",
+      "A Deep Web reúne os conteúdos não indexados pelos buscadores, como páginas protegidas por autenticação, e não é, por si só, sinônimo de atividade ilícita.",
       "A Dark Web é a camada mais extensa da Internet em volume de conteúdo, superando a soma da Surface Web com a Deep Web.",
       "O acesso à Dark Web depende exclusivamente da contratação de uma VPN comercial, sendo dispensável o uso de navegadores específicos, como o Tor.",
       "Todo o conteúdo da Deep Web é criptografado por padrão e hospedado em domínios de terminação .onion.",

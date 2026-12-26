@@ -146,7 +146,7 @@ const QUESTOES_PCPE_LOTE407 = [
     "alternativas": [
       "O \"se\" classifica-se como índice de indeterminação do sujeito, tornando o sujeito da oração desconhecido.",
       "O verbo \"constatar\" está na voz reflexiva, indicando que o processo constata a si mesmo.",
-      "O \"se\" é uma partícula apassivadora e a oração “que esse é um processo sem possibilidade de reversão” exerce a função de sujeito oracional (paciente).",
+      "O \"se\" é partícula apassivadora, e a oração iniciada por “que” exerce a função de sujeito paciente.",
       "Trata-se de uma parte integrante do verbo, visto que o verbo \"constatar-se\" é essencialmente pronominal.",
       "A substituição de \"Constata-se\" por \"Constatam-se\" manteria a correção gramatical caso a palavra \"processo\" fosse levada para o plural."
     ],
@@ -348,7 +348,7 @@ const QUESTOES_PCPE_LOTE407 = [
     "probReaparecer": 0.65,
     "enunciado": "No segundo parágrafo, encontra-se a seguinte construção: \"Muitas pessoas param de sorrir no ambiente de trabalho, como se fosse proibido ter alegria ao trabalhar ou como se o sorriso fosse sinônimo de que não estamos levando o trabalho suficientemente a sério. E isso, quanto mais alto o nível hierárquico, normalmente se intensifica.\"\n\nA respeito do termo destacado \"isso\", assinale a opção que indica sua correta classificação morfológica e papel estrutural no trecho.",
     "alternativas": [
-      "Pronome demonstrativo neutro com função anafórica, responsável por retomar toda a situação hipotética descrita no período anterior.",
+      "Pronome demonstrativo com função anafórica, que retoma toda a situação descrita no período anterior.",
       "Pronome relativo com função sintática de sujeito, responsável por conectar orações coordenadas assindéticas.",
       "Pronome pessoal oblíquo com função de objeto direto, responsável por indicar reciprocidade na ação verbal.",
       "Pronome indefinido substantivo, empregado para indeterminar o agente causador do estresse no ambiente de trabalho.",
@@ -390,7 +390,7 @@ const QUESTOES_PCPE_LOTE407 = [
     "enunciado": "No primeiro período do texto, lê-se o seguinte trecho:\n\n“...com finalidade heurística e de apoio à gestão, tal como o é a análise criminal, a psicologia criminal, a perícia...”\n\nA respeito da palavra “o” sublinhada no fragmento acima, assinale a opção que indica sua correta classificação morfológica e papel textual:",
     "alternativas": [
       "Artigo definido, cuja função é determinar o substantivo abstrato \"análise criminal\" que aparece na sequência do período.",
-      "Pronome demonstrativo, que funciona como um elemento vicário (substituto) para retomar a ideia ou predicativo expressos anteriormente.",
+      "Pronome demonstrativo, que funciona como elemento vicário para retomar o predicativo expresso anteriormente.",
       "Pronome pessoal oblíquo, que atua como objeto direto do verbo \"ser\", representando o investigador criminal.",
       "Conjunção subordinativa, integrante de uma estrutura comparativa que conecta duas orações de mesmo valor sintático.",
       "Preposição acidental, que serve para ligar o conector comparativo \"tal como\" ao verbo de ligação que o sucede."

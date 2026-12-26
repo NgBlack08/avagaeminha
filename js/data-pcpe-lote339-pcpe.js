@@ -217,7 +217,7 @@ const QUESTOES_PCPE_LOTE339 = [
     "alternativas": [
       "O dispositivo foi declarado integralmente inconstitucional, com a consequente supressão do § 1º do art. 2º do ordenamento jurídico.",
       "A ação foi julgada improcedente, reconhecendo-se a constitucionalidade da exclusividade da autoridade policial na condução de investigações criminais.",
-      "O Tribunal declarou a inconstitucionalidade parcial, sem redução de texto, da interpretação que atribua privativa ou exclusivamente ao delegado de polícia a condução de investigações criminais.",
+      "O Tribunal afastou, sem redução de texto, a interpretação que atribua privativamente ao delegado de polícia a condução de investigações criminais.",
       "O Tribunal conferiu interpretação conforme a Constituição ao dispositivo para admitir que o Ministério Público assuma a presidência do inquérito policial.",
       "O Tribunal modulou os efeitos da decisão para anular as investigações criminais conduzidas diretamente pelo Ministério Público antes do julgamento."
     ],
@@ -293,7 +293,7 @@ const QUESTOES_PCPE_LOTE339 = [
     "probReaparecer": 0.65,
     "enunciado": "A respeito da distinção entre as funções de polícia judiciária e a atividade de investigação criminal, à luz da Lei nº 12.830/2013 e da jurisprudência do Supremo Tribunal Federal, assinale a alternativa correta.",
     "alternativas": [
-      "A exclusividade reconhecida à Polícia Civil e aos delegados de polícia alcança as funções de polícia judiciária, podendo as infrações penais ser apuradas também por outras instituições responsáveis pela garantia da segurança pública e da ordem jurídica.",
+      "A exclusividade reconhecida à Polícia Civil alcança as funções de polícia judiciária, podendo as infrações penais ser apuradas também por outras instituições.",
       "A Polícia Civil detém exclusividade tanto sobre as funções de polícia judiciária quanto sobre a apuração de infrações penais praticadas no território do respectivo Estado.",
       "Além da polícia judiciária, somente o Ministério Público e as comissões parlamentares de inquérito dispõem de poderes investigatórios no âmbito penal.",
       "A lavratura de termo circunstanciado configura atividade investigativa e, por isso, é função privativa de polícia judiciária.",
@@ -333,7 +333,7 @@ const QUESTOES_PCPE_LOTE339 = [
     "enunciado": "A respeito dos poderes de requisição conferidos ao delegado de polícia durante a investigação criminal, assinale a alternativa correta.",
     "alternativas": [
       "A requisição de perícia pelo delegado de polícia depende de prévia autorização do Ministério Público, titular da ação penal pública.",
-      "O poder de requisição do delegado de polícia não afasta a exigência de ordem judicial para as medidas submetidas à reserva de jurisdição, como a busca domiciliar e a interceptação telefônica.",
+      "O poder de requisição do delegado não afasta a exigência de ordem judicial para medidas como a busca domiciliar e a interceptação telefônica.",
       "O delegado de polícia não dispõe de poder requisitório próprio, cabendo-lhe apenas representar à autoridade judiciária para a obtenção de documentos e informações.",
       "O poder de requisição alcança a quebra do sigilo bancário e fiscal do investigado, independentemente de autorização judicial.",
       "A requisição de perícia, informações, documentos e dados somente pode ser formulada após o formal indiciamento do investigado."
@@ -413,7 +413,7 @@ const QUESTOES_PCPE_LOTE339 = [
       "A supressão do dispositivo retirou do delegado de polícia a possibilidade de conduzir o inquérito segundo convencimento técnico-jurídico próprio, que passou a depender de anuência do Ministério Público.",
       "A supressão impede que o delegado de polícia deixe de indiciar o investigado quando reconhecer a incidência de causa excludente da ilicitude.",
       "O dispositivo foi retirado por decisão do Supremo Tribunal Federal, que reconheceu sua incompatibilidade com o princípio da obrigatoriedade da ação penal pública.",
-      "A razão da supressão foi a possibilidade de o dispositivo sugerir conflito com as atribuições investigativas de outras instituições, notadamente com o poder de requisição de diligências conferido ao Ministério Público pela Constituição Federal.",
+      "A razão da supressão foi a possibilidade de o dispositivo sugerir conflito com as atribuições investigativas de outras instituições, como o poder de requisição do Ministério Público.",
       "Apesar da supressão, o delegado de polícia permanece obrigado a cumprir toda e qualquer requisição de diligência formulada pelo Ministério Público, ainda que manifestamente ilegal."
     ],
     "gabarito": "D",
@@ -451,7 +451,7 @@ const QUESTOES_PCPE_LOTE339 = [
     "alternativas": [
       "Na avocação, o procedimento é deslocado para outra autoridade policial de igual hierarquia; na redistribuição, o superior hierárquico traz para si a condução da investigação.",
       "A avocação e a redistribuição podem ser determinadas pelo superior hierárquico ou pelo membro do Ministério Público que exerça o controle externo da atividade policial.",
-      "A avocação e a redistribuição dependem de despacho fundamentado do superior hierárquico e somente se admitem por motivo de interesse público ou por inobservância de procedimentos previstos em regulamento da corporação que prejudique a eficácia da investigação.",
+      "A avocação e a redistribuição exigem despacho fundamentado do superior, por interesse público ou por inobservância de regulamento que prejudique a investigação.",
       "Basta o juízo de conveniência e oportunidade da Administração para que o superior hierárquico avoque inquérito policial em curso, dispensada a motivação do ato.",
       "A avocação é vedada em qualquer hipótese, admitindo-se apenas a redistribuição do inquérito policial mediante prévia concordância do delegado que o preside."
     ],

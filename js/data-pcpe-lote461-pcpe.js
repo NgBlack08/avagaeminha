@@ -62,7 +62,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "É inexigível a licitação para aquisição de materiais que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos, admitida a indicação de preferência por marca específica.",
       "É inexigível a licitação nos casos de emergência ou de calamidade pública, quando caracterizada urgência de atendimento de situação que possa ocasionar prejuízo ou comprometer a continuidade dos serviços públicos.",
       "É inexigível a licitação para contratação de serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, incluídos os serviços de publicidade e divulgação.",
-      "É inexigível a licitação quando inviável a competição, em especial nos casos de contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
+      "É inexigível a licitação para contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
       "É inexigível a licitação para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras."
     ],
     "gabarito": "D",
@@ -102,7 +102,7 @@ const QUESTOES_PCPE_LOTE461 = [
       "A dispensa alcança as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, admitida uma única prorrogação por igual período, mediante justificativa da autoridade competente.",
       "Caracterizada a emergência, a Administração fica dispensada de observar os valores praticados pelo mercado, dada a urgência do atendimento.",
       "A contratação emergencial afasta a apuração de responsabilidade dos agentes públicos que deram causa à situação de emergência, em razão do estado de necessidade administrativa.",
-      "A dispensa alcança as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência ou da calamidade, vedadas a prorrogação dos respectivos contratos e a recontratação de empresa já contratada com base no mesmo inciso."
+      "A dispensa alcança as parcelas de obras e serviços que possam ser concluídas em até 1 (um) ano da ocorrência da emergência, vedada a prorrogação dos respectivos contratos."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -137,7 +137,7 @@ const QUESTOES_PCPE_LOTE461 = [
     "probReaparecer": 0.65,
     "enunciado": "De acordo com as disposições da Lei nº 14.133/2021 acerca do processo de contratação direta e das hipóteses de inexigibilidade de licitação, assinale a alternativa INCORRETA.",
     "alternativas": [
-      "Para a contratação de profissional do setor artístico por inexigibilidade de licitação, considera-se empresário exclusivo aquele que possua representação permanente e contínua, sendo admitida também a contratação direta por meio de empresário com representação restrita a um evento ou local específico.",
+      "Na inexigibilidade para contratação de profissional do setor artístico, admite-se empresário exclusivo com representação restrita a um evento ou local específico.",
       "Na hipótese de contratação direta indevida que tenha ocorrido com dolo, fraude ou erro grosseiro, o contratado e o agente público responsável responderão de forma solidária pelo dano causado ao erário.",
       "É inexigível a licitação para a contratação de serviços técnicos especializados de natureza predominantemente intelectual com profissionais de notória especialização, sendo expressamente vedada a inexigibilidade para serviços de publicidade e divulgação.",
       "A aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha é caso de inexigibilidade, exigindo-se, entre outros requisitos, a certificação da inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto.",

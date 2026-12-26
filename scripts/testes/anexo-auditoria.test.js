@@ -47,3 +47,18 @@ test("Legislação de PE: tamanho não entrega a alternativa certa", () => {
   assert.ok(pe.length > 100);
   assert.ok(maisLonga.length / pe.length <= 0.25, `${maisLonga.length} de ${pe.length}`);
 });
+
+/* v7.337: a pista só aparecia nas inéditas (até 52% por disciplina); nas de prova real é 21%. */
+test("inéditas: tamanho não entrega a alternativa certa em nenhuma disciplina", () => {
+  const porDisciplina = {};
+  for (const q of Array.from(QUESTOES)) {
+    if (q.tipo !== "ME" || !/inédit/i.test(q.origem || "")) continue;
+    const certa = "ABCDE".indexOf(q.gabarito);
+    const d = (porDisciplina[q.disciplina] = porDisciplina[q.disciplina] || { n: 0, longas: 0 });
+    d.n++;
+    if (q.alternativas.every((a, i) => i === certa || a.length < q.alternativas[certa].length)) d.longas++;
+  }
+  const grandes = Object.entries(porDisciplina).filter(([, d]) => d.n >= 50);
+  assert.ok(grandes.length >= 8);
+  for (const [nome, d] of grandes) assert.ok(d.longas / d.n <= 0.25, `${nome}: ${d.longas} de ${d.n}`);
+});

@@ -62,7 +62,7 @@ const QUESTOES_PCPE_LOTE457 = [
       "A empresa pública possui capital misto e deve ser constituída obrigatoriamente sob a forma de sociedade anônima.",
       "A sociedade de economia mista possui capital integralmente público e pode adotar qualquer forma societária admitida em direito.",
       "A fundação pública possui necessariamente personalidade jurídica de direito privado.",
-      "A empresa pública e a sociedade de economia mista possuem personalidade jurídica de direito privado, mas se diferenciam, entre outros aspectos, quanto à composição do capital e à forma societária.",
+      "A empresa pública e a sociedade de economia mista têm personalidade de direito privado, mas diferem quanto à composição do capital e à forma societária.",
       "A criação de empresa pública e de sociedade de economia mista ocorre diretamente por lei específica, independentemente do registro de seus atos constitutivos."
     ],
     "gabarito": "D",

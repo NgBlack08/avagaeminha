@@ -23,7 +23,7 @@ const QUESTOES_PCPE_LOTE321 = [
       "O acesso aos serviços da dark web dispensa programa específico, bastando digitar o endereço desejado em qualquer navegador convencional.",
       "A deep web é formada exclusivamente por sítios de conteúdo ilícito, razão pela qual o simples acesso a essa camada configura conduta criminosa.",
       "Os mecanismos de busca convencionais indexam integralmente o conteúdo protegido por autenticação, como as caixas de correio eletrônico dos usuários.",
-      "O Tor encaminha o tráfego por uma sucessão de nós intermediários, cada um conhecendo apenas o ponto anterior e o seguinte, o que dificulta a identificação da origem da conexão.",
+      "O Tor encaminha o tráfego por uma sucessão de nós intermediários, o que dificulta a identificação da origem da conexão.",
       "Os endereços da dark web terminados em .onion são resolvidos pelo sistema de nomes de domínio tradicional da internet, da mesma forma que os demais domínios."
     ],
     "gabarito": "D",
@@ -176,7 +176,7 @@ const QUESTOES_PCPE_LOTE321 = [
     "probReaparecer": 0.65,
     "enunciado": "Considerando os navegadores de internet Google Chrome, Mozilla Firefox e Microsoft Edge, em suas versões atuais para o sistema operacional Windows, em português, assinale a alternativa que apresenta corretamente a função associada ao atalho de teclado indicado.",
     "alternativas": [
-      "Ctrl + Shift + N, no Google Chrome e no Microsoft Edge, abre uma janela de navegação anônima ou InPrivate, na qual o histórico de navegação não é gravado no dispositivo, sem que isso torne o usuário anônimo perante o provedor de acesso e os sites visitados.",
+      "Ctrl + Shift + N, no Google Chrome e no Microsoft Edge, abre uma janela de navegação anônima ou InPrivate.",
       "Ctrl + T reabre a última guia fechada, restaurando o endereço anteriormente acessado.",
       "F5 adiciona a página em exibição à lista de favoritos do navegador.",
       "Ctrl + J exibe a barra de pesquisa na página, permitindo localizar palavras no documento carregado.",
@@ -186,15 +186,15 @@ const QUESTOES_PCPE_LOTE321 = [
     "pegadinha": "troca-conceito",
     "palavraChave": "função associada ao atalho de teclado indicado",
     "cognitivo": {
-      "motivo": "O item ancora uma ressalva correta na alternativa certa.",
+      "motivo": "O item descreve um atalho real na alternativa certa.",
       "palavraCritica": "função associada ao atalho de teclado indicado"
     },
     "comentario": {
-      "resolucao": "A. Ctrl+Shift+N abre janela anônima no Chrome e InPrivate no Edge: o histórico não é salvo no dispositivo, mas o provedor e os sites continuam identificando a conexão. As outras opções trocam a função dos atalhos.\n\nAlternativa por alternativa:\nA) Certa: Janela privativa, sem anonimato perante a rede.\nB) Errada: Ctrl+T abre uma nova guia; reabrir a fechada é Ctrl+Shift+T.\nC) Errada: F5 recarrega a página; favoritos usam Ctrl+D.\nD) Errada: Ctrl+J abre os downloads; localizar na página é Ctrl+F.\nE) Errada: Ctrl+H apenas mostra o histórico, sem apagá-lo.",
+      "resolucao": "A. Ctrl+Shift+N abre janela anônima no Chrome e InPrivate no Edge: o histórico não é salvo no dispositivo, mas o provedor e os sites continuam identificando a conexão. As outras opções trocam a função dos atalhos.\n\nAlternativa por alternativa:\nA) Certa: Abre a janela privativa do Chrome e do Edge.\nB) Errada: Ctrl+T abre uma nova guia; reabrir a fechada é Ctrl+Shift+T.\nC) Errada: F5 recarrega a página; favoritos usam Ctrl+D.\nD) Errada: Ctrl+J abre os downloads; localizar na página é Ctrl+F.\nE) Errada: Ctrl+H apenas mostra o histórico, sem apagá-lo.",
       "fundamento": "Atalhos dos navegadores\n\nAtalhos comuns a Chrome, Edge e Firefox no Windows: Ctrl+T abre guia; Ctrl+Shift+T reabre a guia fechada; Ctrl+W fecha; Ctrl+J abre downloads; Ctrl+H, o histórico; Ctrl+D adiciona aos favoritos; Ctrl+F localiza na página; F5 recarrega. A janela anônima, Ctrl+Shift+N no Chrome e no Edge e Ctrl+Shift+P no Firefox, não grava histórico e cookies ao fechar, mas não oculta a atividade do provedor nem dos sites.",
       "macete": "Anônima não grava, mas não esconde.",
       "erroComum": "Trocar Ctrl+T com Ctrl+Shift+T.",
-      "comoBancaPensa": "O item ancora uma ressalva correta na alternativa certa."
+      "comoBancaPensa": "O item descreve um atalho real na alternativa certa."
     }
   },
   {
@@ -215,7 +215,7 @@ const QUESTOES_PCPE_LOTE321 = [
     "probReaparecer": 0.65,
     "enunciado": "A respeito dos conceitos de Surface Web, Deep Web e Dark Web, assinale a alternativa correta.",
     "alternativas": [
-      "A Deep Web corresponde ao conjunto de conteúdos que não são indexados pelos mecanismos de busca convencionais, nele se incluindo páginas protegidas por autenticação, como caixas de correio eletrônico, sistemas de internet banking e intranets corporativas.",
+      "A Deep Web corresponde aos conteúdos não indexados pelos mecanismos de busca, como caixas de correio eletrônico, sistemas de internet banking e intranets.",
       "As expressões Deep Web e Dark Web são sinônimas, pois ambas designam exclusivamente os ambientes da internet utilizados para a prática de crimes cibernéticos.",
       "A Surface Web é composta pelas páginas que exigem autenticação prévia do usuário, ao passo que a Deep Web reúne os sítios livremente indexados por mecanismos de busca como Google e Bing.",
       "O acesso à Dark Web é realizado por navegadores convencionais, como o Google Chrome, bastando digitar na barra de endereços o domínio desejado, sem necessidade de qualquer software específico.",
@@ -255,7 +255,7 @@ const QUESTOES_PCPE_LOTE321 = [
     "enunciado": "Durante a análise preliminar de um equipamento, o servidor precisa compreender de que maneira o navegador localiza os endereços acessados e quais registros permanecem gravados no computador após a navegação.\n\nA respeito de serviços da internet e de registros de navegação, assinale a afirmativa correta.",
     "alternativas": [
       "Os cookies são arquivos executáveis gravados pelo navegador e capazes de instalar programas no equipamento sem a interferência do usuário.",
-      "O DNS converte nomes de domínio em endereços IP por meio de uma estrutura hierárquica e distribuída de servidores, o que dispensa a memorização de sequências numéricas pelos usuários.",
+      "O DNS converte nomes de domínio em endereços IP por meio de uma estrutura hierárquica e distribuída de servidores.",
       "O cache do navegador armazena as credenciais de acesso aos sítios visitados, sendo o local em que as senhas ficam gravadas de forma criptografada.",
       "A navegação privativa impede que o provedor de acesso e os sítios visitados identifiquem a origem das requisições, garantindo o anonimato completo do usuário.",
       "O uso do protocolo HTTPS torna desnecessária a consulta ao DNS, uma vez que o certificado digital do sítio já contém o endereço IP do servidor de destino."
@@ -373,7 +373,7 @@ const QUESTOES_PCPE_LOTE321 = [
     "alternativas": [
       "A intranet utiliza protocolos próprios e incompatíveis com os da internet, motivo pelo qual o seu conteúdo não pode ser acessado por meio de navegadores comuns, como o Microsoft Edge ou o Google Chrome.",
       "A parte do portal disponibilizada às empresas terceirizadas caracteriza uma internet pública, pois qualquer acesso feito por usuários externos à instituição transforma a rede privada em uma rede aberta.",
-      "A intranet é uma rede privada que utiliza as mesmas tecnologias e protocolos da internet, como o TCP/IP e o HTTP, e a extensão controlada de parte de seus recursos a parceiros externos autorizados caracteriza uma extranet.",
+      "A intranet é uma rede privada baseada nos protocolos da internet, e a extensão controlada de parte de seus recursos a parceiros externos autorizados caracteriza uma extranet.",
       "Por ser uma rede privada, a intranet deve obrigatoriamente funcionar sem qualquer conexão física com a internet, sendo vedado o acesso remoto de servidores por meio de VPN.",
       "Extranet é o nome dado à intranet quando ela passa a ser acessada exclusivamente por meio de redes sem fio (Wi-Fi), dentro das instalações da própria instituição."
     ],
@@ -410,7 +410,7 @@ const QUESTOES_PCPE_LOTE321 = [
     "probReaparecer": 0.65,
     "enunciado": "Considere a URL https://www.exemplo.gov.br/servicos/index.html. Sobre os componentes dessa URL, assinale a alternativa correta:",
     "alternativas": [
-      "O trecho \"https\" indica o protocolo utilizado, que provê comunicação criptografada entre o navegador e o servidor.",
+      "O trecho \"https\" indica o protocolo, que provê comunicação criptografada com o servidor.",
       "O trecho \"www.exemplo.gov.br\" corresponde ao endereço de e-mail do responsável pelo site.",
       "O trecho \"/servicos/index.html\" corresponde ao domínio de primeiro nível do endereço.",
       "O trecho \".br\" identifica o tipo de organização, indicando que se trata de um órgão governamental.",

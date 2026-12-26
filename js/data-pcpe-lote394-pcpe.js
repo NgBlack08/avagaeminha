@@ -63,7 +63,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "A decisão produz eficácia apenas entre as partes da ação direta. Por isso, nem a autarquia estadual nem o juiz de primeiro grau, que não participaram do processo, estão vinculados a ela.",
       "A decisão tem eficácia contra todos e efeito vinculante que alcança o Poder Judiciário e a administração pública direta. Por isso, a autarquia estadual, que integra a administração indireta, não está vinculada a ela.",
       "A decisão tem eficácia contra todos e efeito vinculante que alcança o Poder Judiciário, a administração pública e também o Poder Legislativo no exercício de sua função legislativa típica.",
-      "A decisão tem eficácia contra todos e efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta. Por isso, tanto o juiz de primeiro grau quanto a autarquia estadual estão vinculados a ela."
+      "A decisão tem eficácia contra todos e efeito vinculante para os demais órgãos do Judiciário e a administração pública direta e indireta. Por isso, o juiz e a autarquia estão vinculados a ela."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -99,7 +99,7 @@ const QUESTOES_PCPE_LOTE394 = [
     "enunciado": "As comissões parlamentares de inquérito (CPIs) são um dos principais instrumentos de fiscalização do Poder Legislativo. Considerando o disposto na Constituição Federal de 1988, assinale a opção correta a respeito das CPIs.",
     "alternativas": [
       "As CPIs, por terem poderes de investigação próprios das autoridades judiciais, podem, ao final dos trabalhos, julgar e condenar os infratores, promovendo diretamente sua responsabilidade civil ou criminal.",
-      "As CPIs serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, e suas conclusões serão, se for o caso, encaminhadas ao Ministério Público.",
+      "As CPIs serão criadas mediante requerimento de um terço dos membros da Casa, e suas conclusões serão, se for o caso, encaminhadas ao Ministério Público.",
       "As CPIs serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de dois terços de seus membros, para a apuração de fato determinado e por prazo certo.",
       "As CPIs poderão ser criadas para a apuração de fato indeterminado, desde que o requerimento seja subscrito por um terço dos membros da respectiva Casa e que o funcionamento se dê por prazo certo.",
       "As CPIs, criadas para a apuração de fato determinado mediante requerimento de um terço dos membros da Casa, funcionarão por prazo indeterminado, até a conclusão das investigações."
@@ -179,7 +179,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "Compete ao TCU julgar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio que deverá ser elaborado em sessenta dias a contar de seu recebimento.",
       "Compete ao TCU apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio que deverá ser elaborado em trinta dias a contar de seu recebimento.",
       "Compete ao TCU julgar as contas dos administradores da administração direta e indireta, excluídas as fundações e sociedades instituídas e mantidas pelo Poder Público federal.",
-      "Compete ao TCU julgar as contas dos responsáveis por dinheiros, bens e valores públicos e as daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário.",
+      "Compete ao TCU julgar as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário.",
       "O julgamento das contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos cabe ao Congresso Nacional, limitando-se o TCU a emitir parecer prévio."
     ],
     "gabarito": "D",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE394 = [
       "palavraCritica": "competências do Tribunal de Contas da União"
     },
     "comentario": {
-      "resolucao": "D. O TCU julga contas de quem administra ou causa prejuízo com dinheiro e bens públicos.\n\nAlternativa por alternativa:\nA) Errada: O TCU aprecia as contas presidenciais, e quem julga é o Congresso.\nB) Errada: O prazo do parecer prévio é de sessenta dias.\nC) Errada: Fundações e sociedades instituídas e mantidas pelo poder público estão incluídas.\nD) Certa: Reproduz o art. 71, II, sobre julgamento de contas.\nE) Errada: O julgamento das contas dos administradores cabe ao próprio Tribunal.",
+      "resolucao": "D. O TCU julga contas de quem administra ou causa prejuízo com dinheiro e bens públicos.\n\nAlternativa por alternativa:\nA) Errada: O TCU aprecia as contas presidenciais, e quem julga é o Congresso.\nB) Errada: O prazo do parecer prévio é de sessenta dias.\nC) Errada: Fundações e sociedades instituídas e mantidas pelo poder público estão incluídas.\nD) Certa: Segue o art. 71, II, sobre julgamento de contas.\nE) Errada: O julgamento das contas dos administradores cabe ao próprio Tribunal.",
       "fundamento": "CF, art. 71, I e II\n\nO art. 71, II, atribui ao TCU “julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo poder público federal”, e as contas de quem causar perda, extravio ou outra irregularidade com prejuízo ao erário. Já o inciso I trata das contas do Presidente: parecer prévio em sessenta dias, e julgamento pelo Congresso.",
       "macete": "Presidente: parecer; demais: julgamento.",
       "erroComum": "Achar que o TCU julga as contas presidenciais.",
@@ -450,7 +450,7 @@ const QUESTOES_PCPE_LOTE394 = [
     "enunciado": "Determinado Tribunal de Justiça aprovou, em sessão do seu órgão competente, novo regimento interno que dispõe sobre a competência e o funcionamento de suas câmaras julgadoras e de seus órgãos administrativos, observando as normas de processo e as garantias processuais das partes.\n\nConsiderando a classificação doutrinária das funções típicas e atípicas dos Poderes e o disposto na Constituição Federal, essa atuação do tribunal corresponde ao exercício de",
     "alternativas": [
       "função típica do Poder Judiciário, uma vez que a elaboração do regimento interno pelo próprio tribunal integra a sua atividade jurisdicional.",
-      "função atípica de natureza normativa, pois cabe aos próprios tribunais elaborar seus regimentos internos, dispondo sobre a competência e o funcionamento de seus órgãos.",
+      "função atípica de natureza normativa, pois cabe aos próprios tribunais elaborar seus regimentos internos.",
       "função que não cabe ao Poder Judiciário, já que esse Poder apenas julga e não exerce função normativa, de modo que o regimento deve ser editado por lei.",
       "competência que pertence ao Congresso Nacional, a quem cabe elaborar os regimentos internos dos tribunais, cabendo a estes apenas aplicá-los.",
       "competência do Conselho Nacional de Justiça, a quem cabe elaborar o regimento interno de cada tribunal, cabendo a estes apenas executá-lo."

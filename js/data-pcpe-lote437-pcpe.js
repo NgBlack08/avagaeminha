@@ -186,7 +186,7 @@ const QUESTOES_PCPE_LOTE437 = [
     "alternativas": [
       "A transição da punição pública para a esfera velada ocorreu porque a justiça se tornou incapaz de controlar a violência gerada pelas execuções.",
       "A eficácia do processo penal moderno reside no impacto visual e diário que a punição exerce sobre o corpo do condenado.",
-      "A ocultação da violência estatal no ato de punir reflete uma mudança de estratégia, em que o controle social migra da percepção física para o campo ideológico e abstrato.",
+      "A ocultação da violência no ato de punir reflete mudança de estratégia: o controle migra da percepção física para o campo abstrato.",
       "A justiça contemporânea assumiu voluntária e orgulhosamente o ato de matar e ferir como demonstração máxima de sua soberania.",
       "O fim dos suplícios públicos gerou um aumento na certeza da impunidade, dado que o crime deixou de ser combatido de forma exemplar."
     ],

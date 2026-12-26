@@ -101,7 +101,7 @@ const QUESTOES_PCPE_LOTE406 = [
       "A autorização de pesquisa poderá ser outorgada por prazo indeterminado, e as autorizações e concessões não poderão ser cedidas sem prévia anuência do poder concedente.",
       "A autorização de pesquisa será sempre por prazo determinado, e as autorizações e concessões poderão ser cedidas parcialmente independentemente de prévia anuência do poder concedente.",
       "A autorização de pesquisa será sempre por prazo determinado, e o aproveitamento do potencial de energia renovável de capacidade reduzida dependerá de concessão.",
-      "As autorizações e concessões não poderão ser transferidas, total ou parcialmente, sem prévia anuência do poder concedente, e o aproveitamento do potencial de energia renovável de capacidade reduzida não dependerá de autorização ou concessão.",
+      "A transferência das concessões depende de prévia anuência do poder concedente, e o aproveitamento de energia renovável de capacidade reduzida dispensa autorização ou concessão.",
       "A autorização de pesquisa será sempre por prazo determinado, e a cessão, total ou parcial, das autorizações e concessões dependerá de prévia anuência do concessionário."
     ],
     "gabarito": "D",
@@ -138,7 +138,7 @@ const QUESTOES_PCPE_LOTE406 = [
     "enunciado": "A Constituição Federal adotou critérios para a repartição de competências entre os entes federativos, levando em consideração o princípio da predominância do interesse e prevendo hipóteses específicas de delegação legislativa. Com base nesse tema, assinale a alternativa correta.",
     "alternativas": [
       "Os Municípios possuem competência para legislar sobre assuntos de interesse nacional, enquanto os Estados exercem competência privativa sobre matérias de interesse local.",
-      "A competência legislativa dos Estados é residual, abrangendo as matérias que não forem atribuídas aos demais entes federativos, sendo possível, ainda, que lei complementar autorize os Estados a legislar sobre questões específicas de competência privativa da União.",
+      "Os Estados têm competência legislativa residual, e lei complementar pode autorizá-los a legislar sobre questões específicas de competência privativa da União.",
       "O Distrito Federal possui apenas as competências atribuídas aos Municípios, não lhe sendo conferidas competências reservadas aos Estados.",
       "A União exerce competência para disciplinar assuntos de interesse predominantemente regional, enquanto os Municípios possuem competência residual.",
       "A delegação de competência privativa da União aos Estados pode ocorrer mediante lei ordinária, desde que restrita a matérias de interesse regional."
@@ -372,7 +372,7 @@ const QUESTOES_PCPE_LOTE406 = [
     "enunciado": "Ao analisar a situação de servidor nomeado para cargo de provimento efetivo em virtude de concurso público, a Constituição Federal estabelece regras próprias sobre a aquisição da estabilidade e sobre as hipóteses em que o servidor estável pode perder o cargo. Considerando o disposto no art. 41 da Constituição Federal, assinale a opção correta.",
     "alternativas": [
       "São estáveis, após dois anos de efetivo exercício, os servidores nomeados para cargo de provimento efetivo em virtude de concurso público, sendo obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.",
-      "A estabilidade pressupõe três anos de efetivo exercício em cargo de provimento efetivo, provido em virtude de concurso público, sendo obrigatória, como condição para sua aquisição, a avaliação especial de desempenho por comissão instituída para essa finalidade.",
+      "A estabilidade pressupõe três anos de efetivo exercício em cargo efetivo provido por concurso público, sendo obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.",
       "A estabilidade do servidor nomeado para cargo de provimento efetivo em virtude de concurso público é adquirida pelo mero decurso de três anos de efetivo exercício, independentemente de avaliação especial de desempenho.",
       "O servidor público estável poderá perder o cargo em virtude de sentença judicial transitada em julgado ou por ato motivado pela conveniência e oportunidade da Administração, devidamente fundamentado pela autoridade competente.",
       "O servidor público estável somente perderá o cargo em virtude de sentença judicial transitada em julgado ou mediante processo administrativo, independentemente de ampla defesa, quando apurada infração disciplinar."

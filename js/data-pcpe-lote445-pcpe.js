@@ -266,7 +266,7 @@ const QUESTOES_PCPE_LOTE445 = [
     "probReaparecer": 0.65,
     "enunciado": "Assinale a opção em que a reescrita do último período do texto é gramaticalmente correta e coerente com as ideias originais.",
     "alternativas": [
-      "O êxito não provém da escolha entre eficiência e direitos; depende de que ambos sejam integrados em procedimentos verificáveis e de que se evite que resultados imediatos ocultem custos sociais capazes de comprometer a própria cooperação.",
+      "O êxito não provém da escolha entre eficiência e direitos; depende de que ambos sejam integrados em procedimentos verificáveis e de que resultados imediatos não ocultem custos sociais.",
       "O êxito não advém da opção por eficiência ou direitos; depende de articulá-los em procedimentos verificáveis, ainda que resultados imediatos ocultem custos sociais capazes de comprometer a própria cooperação.",
       "O êxito não decorre entre escolher eficiência e direitos: depende de integrá-los a procedimentos verificáveis, evitando custos sociais que comprometem a cooperação.",
       "O êxito decorre de não escolher entre eficiência e direitos; depende que ambos integrem procedimentos verificáveis e que resultados imediatos não ocultem custos sociais.",

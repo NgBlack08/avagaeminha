@@ -142,7 +142,7 @@ const QUESTOES_PCPE_LOTE247 = [
     "probReaparecer": 0.65,
     "enunciado": "O Manual de Redação da Presidência da República estabelece regras para a comunicação institucional, incluindo o uso adequado dos pronomes de tratamento. Considerando as orientações desse manual, assinale a alternativa correta sobre o emprego desses pronomes.",
     "alternativas": [
-      "Quando nos dirigimos diretamente à autoridade, o pronome de tratamento adequado é \"Vossa Excelência\", sendo que os verbos e pronomes correlatos devem concordar com a terceira pessoa do discurso.",
+      "Ao dirigir-se diretamente à autoridade, emprega-se \"Vossa Excelência\", com verbos e pronomes correlatos na terceira pessoa.",
       "O pronome \"Vossa Senhoria\" é empregado, indistintamente, para autoridades civis, militares e eclesiásticas de qualquer escalão.",
       "Emprega-se \"Sua Excelência\" quando o emissor se dirige diretamente ao destinatário da mensagem, enquanto \"Vossa Excelência\" é usado para falar sobre a autoridade.",
       "O vocativo empregado em correspondências dirigidas a um Reitor de Universidade é \"Digno Reitor\".",
@@ -186,7 +186,7 @@ const QUESTOES_PCPE_LOTE247 = [
       "Em comunicações dirigidas aos Chefes de Poder, utiliza-se a expressão Excelentíssimo Senhor ou Excelentíssima Senhora e o cargo respectivo, seguidos de vírgula.",
       "Escrevem-se com hífen os cargos formados pelo adjetivo “geral”: diretor-geral, relator-geral, ouvidor-geral.",
       "Nas comunicações oficiais, o vocativo será sempre seguido de vírgula.",
-      "O pronome de tratamento no endereçamento das comunicações dirigidas às autoridades tratadas por Vossa Excelência terá a seguinte forma: “A Sua Digníssima Excelência o Senhor” ou “A Sua Ilustríssima Excelência a Senhora”."
+      "O endereçamento às autoridades tratadas por Vossa Excelência terá a forma “A Sua Digníssima Excelência o Senhor”."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -196,7 +196,7 @@ const QUESTOES_PCPE_LOTE247 = [
       "palavraCritica": "marque a alternativa incorreta"
     },
     "comentario": {
-      "resolucao": "E. A alternativa E contém as formas indevidas Digníssima e Ilustríssima. O Manual apresenta para o endereçamento tradicional “A Sua Excelência o Senhor” ou a forma feminina correspondente. O vocativo é uma parte distinta, e a regra da vírgula vale para a saudação que interpela o destinatário.\n\nAlternativa por alternativa:\nA) Afirmação correta: Está correta. O item 4.1 separa o endereçamento, o vocativo e o corpo do documento ao orientar o tratamento.\nB) Afirmação correta: Está correta segundo o modelo do Manual. Nele, o vocativo dos chefes de Poder recebe o tratamento de Excelentíssimo ou Excelentíssima, com cargo e vírgula.\nC) Afirmação correta: Está correta. O Manual usa hífen em composições de cargo com geral, como diretor-geral e ouvidor-geral.\nD) Afirmação correta: Está correta. Na saudação do expediente, a vírgula separa o vocativo do corpo da comunicação.\nE) Gabarito (afirmação errada): Está incorreta. O modelo de endereçamento usa Sua Excelência sem os qualificadores adicionados pela alternativa.",
+      "resolucao": "E. A alternativa E contém a forma indevida Digníssima. O Manual apresenta para o endereçamento tradicional “A Sua Excelência o Senhor” ou a forma feminina correspondente. O vocativo é uma parte distinta, e a regra da vírgula vale para a saudação que interpela o destinatário.\n\nAlternativa por alternativa:\nA) Afirmação correta: Está correta. O item 4.1 separa o endereçamento, o vocativo e o corpo do documento ao orientar o tratamento.\nB) Afirmação correta: Está correta segundo o modelo do Manual. Nele, o vocativo dos chefes de Poder recebe o tratamento de Excelentíssimo ou Excelentíssima, com cargo e vírgula.\nC) Afirmação correta: Está correta. O Manual usa hífen em composições de cargo com geral, como diretor-geral e ouvidor-geral.\nD) Afirmação correta: Está correta. Na saudação do expediente, a vírgula separa o vocativo do corpo da comunicação.\nE) Gabarito (afirmação errada): Está incorreta. O modelo de endereçamento usa Sua Excelência sem o qualificador adicionado pela alternativa.",
       "fundamento": "Manual de Redação da Presidência da República, 3ª ed., itens 4.1, 4.3, 4.4 e 5.1.4\n\nAs formas de tratamento dependem da posição no documento. No endereçamento tradicional, a fórmula contém Sua Excelência e identifica quem receberá o ofício. No vocativo, o texto interpela o destinatário e termina a saudação com vírgula. A questão cobra o Manual, e o Decreto 9.758/2019 traz regra própria para seu âmbito federal.\n\nDecreto 9.758/2019, art. 4º: “O endereçamento das comunicações dirigidas a agentes públicos federais não conterá pronome de tratamento ou o nome do agente público.”",
       "macete": "Imagine o mesmo documento em duas linhas distintas. Uma identifica quem vai receber a correspondência. A outra começa a falar com a pessoa.",
       "erroComum": "Transferir Excelentíssimo do vocativo de chefe de Poder para o endereçamento ou acrescentar adjetivos honoríficos altera o formato previsto.",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE247 = [
       "O objetivo é propor alguma medida;  submeter projeto de ato normativo à consideração; informar de determinado assunto.",
       "A exposição de motivos é dirigida ao Presidente da República por um Ministro de Estado.",
       "A numeração começa e termina dentro de um mesmo ano civil.",
-      "Nos casos em que o assunto tratado envolva mais de um ministério, a exposição de motivos não será assinada por todos os ministros envolvidos, sendo, por essa razão, chamada de interministerial."
+      "No assunto que envolva mais de um ministério, a exposição não será assinada por todos os ministros."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -356,7 +356,7 @@ const QUESTOES_PCPE_LOTE247 = [
       "palavraCritica": "opção incorreta acerca da exposição de motivos"
     },
     "comentario": {
-      "resolucao": "E. A exposição de motivos interministerial abrange assunto de mais de um ministério e deve ser assinada pelos ministros envolvidos. A opção E preserva o nome da modalidade, mas nega exatamente o requisito de autoria conjunta que o Manual estabelece.\n\nAlternativa por alternativa:\nA) Afirmação correta: Está correta. O Manual menciona Presidente ou Vice-Presidente como destinatários na definição geral da exposição de motivos.\nB) Afirmação correta: Está correta. A exposição pode propor providência, submeter projeto de ato normativo ou informar o destinatário sobre assunto determinado.\nC) Afirmação correta: Está correta. O Manual descreve o Ministro de Estado como remetente da exposição de motivos dirigida ao Presidente da República.\nD) Afirmação correta: Está correta. A sequência numérica é única para exposições individuais e interministeriais e começa e termina dentro do mesmo ano civil.\nE) Gabarito (afirmação errada): Está incorreta. Se o assunto envolve mais de um ministério, os ministros envolvidos assinam o expediente. A negativa inverte essa exigência.",
+      "resolucao": "E. A exposição de motivos interministerial abrange assunto de mais de um ministério e deve ser assinada pelos ministros envolvidos. A opção E nega exatamente o requisito de autoria conjunta que o Manual estabelece.\n\nAlternativa por alternativa:\nA) Afirmação correta: Está correta. O Manual menciona Presidente ou Vice-Presidente como destinatários na definição geral da exposição de motivos.\nB) Afirmação correta: Está correta. A exposição pode propor providência, submeter projeto de ato normativo ou informar o destinatário sobre assunto determinado.\nC) Afirmação correta: Está correta. O Manual descreve o Ministro de Estado como remetente da exposição de motivos dirigida ao Presidente da República.\nD) Afirmação correta: Está correta. A sequência numérica é única para exposições individuais e interministeriais e começa e termina dentro do mesmo ano civil.\nE) Gabarito (afirmação errada): Está incorreta. Se o assunto envolve mais de um ministério, os ministros envolvidos assinam o expediente. A negativa inverte essa exigência.",
       "fundamento": "Manual de Redação da Presidência da República, 3ª ed., item 6.2.1\n\nA exposição de motivos informa ou fundamenta providência submetida à chefia do Executivo. No caso interministerial, é necessário identificar a participação conjunta dos titulares na assinatura. A assinatura conjunta é o que distingue a exposição interministerial daquela apresentada por um só ministro.",
       "macete": "Para identificar a modalidade, pergunte quantos ministérios estão envolvidos. Se a matéria for conjunta, devem aparecer as assinaturas correspondentes.",
       "erroComum": "Confundir a sequência numérica única com autoria única leva a pensar que a assinatura não pode ser compartilhada.",
