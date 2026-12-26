@@ -55,3 +55,26 @@ test("quando só sobra o par, a sessão sai menor; o outro continua no banco", (
   assert.equal(a.get(`semPares([QUESTOES_POR_ID.get("ES-081")], 5, [QUESTOES_POR_ID.get("ES-080")]).length`), 0);
   assert.equal(a.get(`QUESTOES_POR_ID.has("ES-081")`), true);
 });
+
+test("campanha: nenhum teste de fase traz par, nenhuma ficha espelha o teste e nenhuma fase trava", () => {
+  const a = app();
+  const r = a.json(`[...indiceJornada().fasesPorId.values()].map(f => {
+    const n = f.tipo === "chefao" ? JORNADA.chefao : JORNADA.teste;
+    const ids = montarTesteJornada(f, [], n, Date.now(), {}) || [];
+    const qs = ids.map(questaoPorId);
+    const fichas = f.tipo === "chefao" ? [] : montarBriefingJornada(f, ids, [], JORNADA.briefing).map(questaoPorId);
+    return { id: f.id, n, tam: ids.length, pares: __pares(qs), fichas: fichas.filter(q => temParEm(q, qs)).map(q => q.id) };
+  })`);
+  assert.ok(r.length > 20);
+  for (const f of r) {
+    assert.equal(f.tam, f.n, f.id);
+    assert.deepEqual(f.pares, [], f.id);
+    assert.deepEqual(f.fichas, [], f.id);
+  }
+});
+
+test("campanha: fase só com pares completa o teste mínimo em vez de travar", () => {
+  const a = app();
+  const n = a.get(`montarTesteJornada({ tipo: "fase", qids: ["ES-080", "ES-081", "ES-082", "ES-083", "CT-027", "CT-028"] }, [], 10, Date.now(), {}).length`);
+  assert.equal(n, 6);
+});

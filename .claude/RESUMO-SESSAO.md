@@ -8,6 +8,9 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**26/12/2026 — v7.339, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.338 `20ff634`): regra dos pares também na campanha (pedido do usuário).**
+- `montarTesteJornada` usa `semPares`; se faltar item para o teste mínimo (6), completa com o par para não travar a fase. As fichas do briefing também não espelham item do teste (`temParEm`). Rodada já em andamento não muda. Supabase não muda.
+
 **26/12/2026 — v7.338, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.337 `2fa5f3d`): pares repetidos ou espelhados não caem juntos no mesmo simulado (pedido do usuário).**
 - `formamPar`/`semPares` em `js/engine.js`: compara em tempo de sorteio, na mesma disciplina, as palavras do enunciado + alternativa certa, depois de tirar as frases iguais nos dois (texto-base) e o jargão de comando; limiar 0,45. `PARES_MANUAIS` = 4 pares do professor que a comparação não alcança. Vale para lotes novos sem cadastro.
 - Medido: 1.108 pares no banco, 504 na trilha PC-PE. Prova oficial sorteada com par: 8 de 200 antes, 0 de 100 depois.

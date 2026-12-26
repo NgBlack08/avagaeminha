@@ -385,7 +385,15 @@ function montarTesteJornada(fase, usados, n, agora, vistos) {
     || (a.b === 1 ? a.t - b.t : 0)
     || a.ordem - b.ordem);
   if (frescos.length < JORNADA.testeMinimo) return null;
-  return frescos.slice(0, n).sort((a, b) => a.d - b.d || a.ordem - b.ordem).map(p => p.id);
+  /* Par repetido ou espelhado não cai no mesmo teste (semPares, engine.js).
+     Se sem os pares faltar item para o teste mínimo, completa com eles: a
+     regra encurta o teste, mas nunca trava a fase. */
+  const porQ = new Map(frescos.map(p => [questaoPorId(p.id), p]));
+  let escolhidos = semPares([...porQ.keys()].filter(Boolean), n).map(q => porQ.get(q));
+  if (escolhidos.length < JORNADA.testeMinimo) {
+    escolhidos = escolhidos.concat(frescos.filter(p => !escolhidos.includes(p)).slice(0, JORNADA.testeMinimo - escolhidos.length));
+  }
+  return escolhidos.sort((a, b) => a.d - b.d || a.ordem - b.ordem).map(p => p.id);
 }
 
 function tokensDe(texto) {
@@ -405,12 +413,14 @@ function jaccard(a, b) {
 function montarBriefingJornada(fase, teste, usados, n, focoSubassuntos) {
   const exclui = new Set([...(teste || []), ...(usados || [])]);
   const tokTeste = (teste || []).map(id => tokensDe((questaoPorId(id) || {}).enunciado));
+  const doTeste = (teste || []).map(questaoPorId).filter(Boolean);
   const alvo = new Set(focoSubassuntos && focoSubassuntos.length
     ? focoSubassuntos
     : (teste || []).map(id => (questaoPorId(id) || {}).subassunto).filter(Boolean));
   const cand = embaralhar(fase.qids.filter(id => !exclui.has(id)))
     .map(id => questaoPorId(id))
-    .filter(q => q && !tokTeste.some(t => jaccard(t, tokensDe(q.enunciado)) >= JORNADA.similaridadeMax));
+    .filter(q => q && !temParEm(q, doTeste) &&
+      !tokTeste.some(t => jaccard(t, tokensDe(q.enunciado)) >= JORNADA.similaridadeMax));
   cand.sort((a, b) => (alvo.has(b.subassunto) ? 1 : 0) - (alvo.has(a.subassunto) ? 1 : 0));
   const escolhidos = [], vistos = new Set();
   for (const q of cand) {
