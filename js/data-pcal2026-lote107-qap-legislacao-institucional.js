@@ -750,7 +750,7 @@ const QUESTOES_PCAL_LOTE107 = [
       palavraCritica: "incorporam-se",
     },
     comentario: {
-      resolucao: "ERRADO. Os adicionais de insalubridade e periculosidade são pagos enquanto durar a exposição ao agente nocivo ou ao risco. Cessadas as condições que os ensejaram, cessa o pagamento. São vantagens propter laborem, ligadas à condição do trabalho, e não se incorporam. O banco já tem o mesmo ponto em redação afirmativa (LI-155).",
+      resolucao: "ERRADO. Os adicionais de insalubridade e periculosidade são pagos enquanto durar a exposição ao agente nocivo ou ao risco. Cessadas as condições que os ensejaram, cessa o pagamento. São vantagens propter laborem, ligadas à condição do trabalho, e não se incorporam.",
       fundamento: "Lei estadual nº 5.247/1991 (adicionais de insalubridade e periculosidade).",
       macete: "Acabou o risco, acabou o adicional.",
       erroComum: "Achar que todo adicional se incorpora.",

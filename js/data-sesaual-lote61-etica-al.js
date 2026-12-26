@@ -547,7 +547,7 @@ const QUESTOES_SESAUAL_LOTE61 = [
       palavraCritica: "desde que",
     },
     comentario: {
-      resolucao: "ERRADO. O art. 7º da Lei 6.754/2006 impõe à Comissão de Ética o dever de fornecer esses registros, sem condicioná-lo a qualquer autorização do servidor. O consentimento acrescentado pelo item inverteria a lógica do dispositivo: quem é avaliado passaria a controlar o que a Administração pode saber a seu respeito para fins de promoção. É o par espelhado do ET-018, que traz o mesmo artigo sem o acréscimo.",
+      resolucao: "ERRADO. O art. 7º da Lei 6.754/2006 impõe à Comissão de Ética o dever de fornecer esses registros, sem condicioná-lo a qualquer autorização do servidor. O consentimento acrescentado pelo item inverteria a lógica do dispositivo: quem é avaliado passaria a controlar o que a Administração pode saber a seu respeito para fins de promoção.",
       fundamento: "Lei estadual 6.754/2006, art. 7º.",
       macete: "Dever de informar não pede licença ao avaliado.",
       erroComum: "Aceitar a condição por ela soar protetiva da privacidade do servidor.",

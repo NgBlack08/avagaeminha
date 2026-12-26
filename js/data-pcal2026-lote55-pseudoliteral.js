@@ -432,7 +432,7 @@ const QUESTOES_PCAL_LOTE55 = [
       fundamento: "Lei 12.850/2013, art. 1º, § 1º.",
       macete: "Organização criminosa: 4 pessoas e pena acima de 4 anos. Associação criminosa (CP, art. 288): 3 pessoas.",
       erroComum: "Baixar o mínimo para três, que é o número da associação criminosa do art. 288 do CP.",
-      comoBancaPensa: "O par deste item é o LE-007, que altera exatamente o primeiro numeral — treinar os dois juntos ensina onde olhar."
+      comoBancaPensa: "Na versão errada, a banca troca quatro por três pessoas e mantém o resto: confira primeiro o numeral."
     }
   },
   {

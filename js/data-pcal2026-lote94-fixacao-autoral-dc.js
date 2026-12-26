@@ -63,7 +63,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "Alguns direitos fundamentais aplicam-se não só nas relações dos indivíduos com o Estado, mas também entre pessoas privadas, no que se conhece como eficácia horizontal desses direitos.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "eficácia horizontal",
     cognitivo: {
-      motivo: "Cobrar o conceito de eficácia horizontal, alternativa correta da questão EF-DC01.",
+      motivo: "Cobrar o conceito de eficácia horizontal.",
       palavraCritica: "entre pessoas privadas",
     },
     comentario: {
@@ -81,7 +81,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "Os direitos e as garantias fundamentais estão taxativamente enumerados no art. 5.º da Constituição Federal de 1988.",
     gabarito: "E", pegadinha: "termo-absoluto", palavraChave: "taxativamente",
     cognitivo: {
-      motivo: "Cobrar o caráter exemplificativo do rol, alternativa incorreta da questão EF-DC01.",
+      motivo: "Cobrar o caráter exemplificativo do rol.",
       palavraCritica: "taxativamente",
     },
     comentario: {
@@ -99,7 +99,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "A característica da imprescritibilidade estabelece que os direitos fundamentais assistem a todas as pessoas.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "imprescritibilidade",
     cognitivo: {
-      motivo: "Cobrar a distinção entre imprescritibilidade e universalidade, alternativa incorreta da questão EF-DC01.",
+      motivo: "Cobrar a distinção entre imprescritibilidade e universalidade.",
       palavraCritica: "assistem a todas as pessoas",
     },
     comentario: {
@@ -120,7 +120,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "De acordo com o texto constitucional, as normas definidoras dos direitos e garantias fundamentais têm aplicação mediata.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "mediata",
     cognitivo: {
-      motivo: "Cobrar o § 1º do art. 5º pela via da alternativa incorreta da questão EF-DC02, que oferecia 'mediata' como distrator.",
+      motivo: "Cobrar o § 1º do art. 5º trocando 'imediata' por 'mediata'.",
       palavraCritica: "mediata",
     },
     comentario: {
@@ -162,7 +162,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "São principais características dos direitos fundamentais: universalidade, irrenunciabilidade, inalienabilidade, relatividade e imprescritibilidade.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "relatividade e imprescritibilidade",
     cognitivo: {
-      motivo: "Cobrar o rol de características, alternativa correta da questão EF-DC04.",
+      motivo: "Cobrar o rol de características.",
       palavraCritica: "imprescritibilidade",
     },
     comentario: {
@@ -183,7 +183,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "Os direitos de terceira geração estão ligados aos direitos sociais, econômicos e culturais.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "terceira geração",
     cognitivo: {
-      motivo: "Cobrar a troca entre segunda e terceira gerações, alternativa incorreta da questão EF-DC05.",
+      motivo: "Cobrar a troca entre segunda e terceira gerações.",
       palavraCritica: "sociais, econômicos e culturais",
     },
     comentario: {
@@ -201,7 +201,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "Os direitos de primeira geração impõem ao Estado um dever de não interferência, prestigiando, portanto, as liberdades individuais, intimamente relacionados aos direitos civis e políticos.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "dever de não interferência",
     cognitivo: {
-      motivo: "Cobrar a natureza negativa da primeira geração, alternativa correta da questão EF-DC05.",
+      motivo: "Cobrar a natureza negativa da primeira geração.",
       palavraCritica: "não interferência",
     },
     comentario: {
@@ -219,7 +219,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "Os direitos de terceira geração consagram os princípios da solidariedade e da fraternidade, ou seja, estão relacionados aos direitos transindividuais.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "transindividuais",
     cognitivo: {
-      motivo: "Cobrar o conteúdo da terceira geração, alternativa correta da questão EF-DC05.",
+      motivo: "Cobrar o conteúdo da terceira geração.",
       palavraCritica: "solidariedade",
     },
     comentario: {
@@ -237,7 +237,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "Os direitos de segunda geração correspondem a direitos positivos que buscam a igualdade entre os indivíduos.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "direitos positivos",
     cognitivo: {
-      motivo: "Cobrar a natureza prestacional da segunda geração, alternativa correta da questão EF-DC05.",
+      motivo: "Cobrar a natureza prestacional da segunda geração.",
       palavraCritica: "igualdade",
     },
     comentario: {
@@ -279,7 +279,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "Conforme o texto constitucional, os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em três turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às leis complementares.",
     gabarito: "E", pegadinha: "troca-numerica", palavraChave: "três turnos ... leis complementares",
     cognitivo: {
-      motivo: "Cobrar o § 3º pela via de um distrator da questão EF-DC07, que combinava número de turnos e status errados.",
+      motivo: "Cobrar o § 3º combinando número de turnos e status errados.",
       palavraCritica: "três turnos",
     },
     comentario: {
@@ -321,7 +321,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "São exemplos de direitos de primeira geração ou dimensão o direito à liberdade e o direito à propriedade.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "liberdade e propriedade",
     cognitivo: {
-      motivo: "Cobrar exemplos concretos da primeira geração, alternativa correta da questão EF-DC09.",
+      motivo: "Cobrar exemplos concretos da primeira geração.",
       palavraCritica: "propriedade",
     },
     comentario: {
@@ -342,7 +342,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "Os direitos e garantias expressos na Constituição excluem outros decorrentes dos tratados internacionais em que a República Federativa do Brasil seja parte.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "excluem",
     cognitivo: {
-      motivo: "Cobrar a cláusula de abertura do § 2º, afirmativa incorreta da questão EF-DC10.",
+      motivo: "Cobrar a cláusula de abertura do § 2º.",
       palavraCritica: "excluem",
     },
     comentario: {
@@ -360,7 +360,7 @@ const QUESTOES_PCAL_LOTE94 = [
     enunciado: "Os tratados internacionais sobre direitos humanos que forem aprovados na Câmara dos Deputados, pela maioria absoluta dos votos, serão equivalentes às emendas constitucionais.",
     gabarito: "E", pegadinha: "troca-numerica", palavraChave: "Câmara dos Deputados, maioria absoluta",
     cognitivo: {
-      motivo: "Cobrar o rito completo do § 3º, afirmativa incorreta da questão EF-DC10.",
+      motivo: "Cobrar o rito completo do § 3º.",
       palavraCritica: "maioria absoluta",
     },
     comentario: {

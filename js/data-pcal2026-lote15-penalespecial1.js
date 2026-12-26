@@ -356,7 +356,7 @@ const QUESTOES_PCAL_LOTE15 = [
       palavraCritica: "não sendo efeito automático",
     },
     comentario: {
-      resolucao: "ERRADO. Na Lei nº 9.455/1997 a perda do cargo é efeito AUTOMÁTICO da condenação: o art. 1º, § 5º, a impõe junto com a interdição para o exercício pelo dobro do prazo da pena, sem exigir declaração motivada. A exigência descrita no item é a do art. 92, parágrafo único, do Código Penal — regra GERAL, que a lei especial afasta neste ponto. É o par espelhado do LE-018, que enuncia o mesmo dispositivo sem a distorção.",
+      resolucao: "ERRADO. Na Lei nº 9.455/1997 a perda do cargo é efeito AUTOMÁTICO da condenação: o art. 1º, § 5º, a impõe junto com a interdição para o exercício pelo dobro do prazo da pena, sem exigir declaração motivada. A exigência descrita no item é a do art. 92, parágrafo único, do Código Penal — regra GERAL, que a lei especial afasta neste ponto.",
       fundamento: "Lei nº 9.455/1997, art. 1º, § 5º; CP, art. 92, parágrafo único (regra geral afastada).",
       macete: "Tortura: perda do cargo sai sozinha. No CP comum, o juiz precisa declarar.",
       erroComum: "Generalizar a exigência de motivação do art. 92 do CP para as leis especiais.",

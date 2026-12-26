@@ -78,7 +78,7 @@ const QUESTOES_PCAL_BASICOS = [
       fundamento: "Tabela-verdade do conectivo condicional.",
       macete: "Promessa: só é descumprida quando a condição aconteceu e o prometido não veio.",
       erroComum: "Achar que antecedente falso torna o condicional falso.",
-      comoBancaPensa: "Planta um 'somente' verdadeiro para punir o atalho cego — o mesmo padrão de DP-004."
+      comoBancaPensa: "Planta um 'somente' verdadeiro para punir quem marca ERRADO só por ver a palavra."
     }
   },
   {
@@ -206,7 +206,7 @@ const QUESTOES_PCAL_BASICOS = [
       fundamento: "Doutrina — teoria das dimensões/gerações (Karel Vasak; Bobbio).",
       macete: "1ª: Estado fica LONGE. 2ª: Estado ENTREGA. 3ª: TODOS juntos (paz, meio ambiente, consumidor).",
       erroComum: "Aceitar o item porque cada metade, isolada, 'existe' na teoria.",
-      comoBancaPensa: "Par conceitual espelhado = inversão simétrica, o mesmo DNA de DA-005."
+      comoBancaPensa: "Par conceitual espelhado = inversão simétrica: as definições estão certas, com os nomes trocados."
     }
   },
 

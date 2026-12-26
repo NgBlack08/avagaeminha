@@ -237,7 +237,7 @@ const QUESTOES_PCAL_LOTE62 = [
       palavraCritica: "em hipótese alguma",
     },
     comentario: {
-      resolucao: "CERTO — e a expressão absoluta é da própria lei, não do examinador. O § 2º do art. 40 usa literalmente 'não poderá, em hipótese alguma'. Quem responde por reflexo, marcando ERRADO diante de todo termo absoluto, cai aqui. CONTEXTO ATUAL: a Polícia Civil e a Polícia Militar são órgãos distintos, e o cargo de delegado é de carreira própria. Desde a CF/88 (art. 144, § 4º), a polícia civil é dirigida por delegado de polícia de carreira, e a Lei 14.735/2023 reforça essa exigência. Por isso o § 1º do mesmo artigo — que admitia oficiais superiores da PM ou capitães com CAO como Delegado Regional ou Especializado — não foi recepcionado (veja LI-048). O § 2º, ao contrário, continua verdadeiro: hoje a vedação vale para qualquer militar, não só para o cabo. O item é CERTO pelos dois caminhos — pela letra do Estatuto e pelo regime vigente.",
+      resolucao: "CERTO — e a expressão absoluta é da própria lei, não do examinador. O § 2º do art. 40 usa literalmente 'não poderá, em hipótese alguma'. Quem responde por reflexo, marcando ERRADO diante de todo termo absoluto, cai aqui. CONTEXTO ATUAL: a Polícia Civil e a Polícia Militar são órgãos distintos, e o cargo de delegado é de carreira própria. Desde a CF/88 (art. 144, § 4º), a polícia civil é dirigida por delegado de polícia de carreira, e a Lei 14.735/2023 reforça essa exigência. Por isso o § 1º do mesmo artigo — que admitia oficiais superiores da PM ou capitães com CAO como Delegado Regional ou Especializado — não foi recepcionado. O § 2º, ao contrário, continua verdadeiro: hoje a vedação vale para qualquer militar, não só para o cabo. O item é CERTO pelos dois caminhos — pela letra do Estatuto e pelo regime vigente.",
       fundamento: "Lei estadual 3.437/1975, art. 40, §§ 1º e 2º; CF/88, art. 144, § 4º; Lei 14.735/2023.",
       macete: "Cabo: 'em hipótese alguma' (letra do Estatuto). Hoje, nenhum militar exerce cargo de delegado — o § 1º não foi recepcionado.",
       erroComum: "Marcar ERRADO automaticamente ao ver 'em hipótese alguma'.",
@@ -511,7 +511,7 @@ const QUESTOES_PCAL_LOTE62 = [
       palavraCritica: "um único",
     },
     comentario: {
-      resolucao: "ERRADO. As hipóteses de cabimento estão certas e são mesmo alternativas, mas o art. 117 da Lei 3.437/1975 atribui a condução da sindicância a DOIS funcionários policiais de categoria igual ou superior à do sindicado — não a um só. O item acerta a primeira metade para dar credibilidade e altera apenas o número de condutores. É o par espelhado do LI-073, que enuncia o dispositivo completo e correto.",
+      resolucao: "ERRADO. As hipóteses de cabimento estão certas e são mesmo alternativas, mas o art. 117 da Lei 3.437/1975 atribui a condução da sindicância a DOIS funcionários policiais de categoria igual ou superior à do sindicado — não a um só. O item acerta a primeira metade para dar credibilidade e altera apenas o número de condutores.",
       fundamento: "Lei estadual 3.437/1975, arts. 113 e 117.",
       macete: "Sindicância: DOIS condutores, de categoria igual ou superior à do sindicado.",
       erroComum: "Supor condução singular, por analogia com o sindicante único de outros estatutos.",
@@ -725,7 +725,7 @@ const QUESTOES_PCAL_LOTE62 = [
       palavraCritica: "Atualmente",
     },
     comentario: {
-      resolucao: "ERRADO. O § 1º do art. 40 da Lei 3.437/1975 de fato dizia isso, mas não foi recepcionado pela Constituição de 1988: o art. 144, § 4º, determina que a polícia civil seja dirigida por delegado de polícia de carreira, e a Lei Orgânica Nacional das Polícias Civis (Lei 14.735/2023) reforça a exigência. Polícia Civil e Polícia Militar são órgãos distintos, e o cargo de delegado pertence a carreira própria, provida por concurso — não pode ser exercido por oficial da PM, seja qual for o posto. A palavra 'atualmente' é o que decide o item: ela pede o regime vigente, não a redação histórica. O § 2º, que veda o cargo ao cabo 'em hipótese alguma', continua verdadeiro e hoje vale para qualquer militar (veja LI-091 e LI-048).",
+      resolucao: "ERRADO. O § 1º do art. 40 da Lei 3.437/1975 de fato dizia isso, mas não foi recepcionado pela Constituição de 1988: o art. 144, § 4º, determina que a polícia civil seja dirigida por delegado de polícia de carreira, e a Lei Orgânica Nacional das Polícias Civis (Lei 14.735/2023) reforça a exigência. Polícia Civil e Polícia Militar são órgãos distintos, e o cargo de delegado pertence a carreira própria, provida por concurso — não pode ser exercido por oficial da PM, seja qual for o posto. A palavra 'atualmente' é o que decide o item: ela pede o regime vigente, não a redação histórica. O § 2º, que veda o cargo ao cabo 'em hipótese alguma', continua verdadeiro e hoje vale para qualquer militar.",
       fundamento: "Lei estadual 3.437/1975, art. 40, §§ 1º e 2º (o § 1º não foi recepcionado); CF/88, art. 144, § 4º; Lei 14.735/2023.",
       macete: "Delegado é de carreira. Oficial da PM como delegado: só no texto de 1975, que não foi recepcionado.",
       erroComum: "Responder pela letra do Estatuto de 1975 sem confrontá-la com a CF/88.",

@@ -62,3 +62,13 @@ test("inéditas: tamanho não entrega a alternativa certa em nenhuma disciplina"
   assert.ok(grandes.length >= 8);
   for (const [nome, d] of grandes) assert.ok(d.longas / d.n <= 0.25, `${nome}: ${d.longas} de ${d.n}`);
 });
+
+/* v7.340: o aluno não vê o ID das questões; citar um no texto não ajuda ninguém. */
+test("comentário e motivo não citam código interno de questão", () => {
+  const prefixos = [...new Set(Array.from(QUESTOES, q => q.id.replace(/-[^-]*$/, "")))];
+  const codigo = new RegExp(`\\b(?:(?:${prefixos.join("|")})-\\d{2,6}|EF-[A-Z]{2}\\d+)\\b`);
+  const ruins = Array.from(QUESTOES).filter(q =>
+    [...Object.values(q.comentario || {}), q.cognitivo && q.cognitivo.motivo, q.subassunto]
+      .some(t => typeof t === "string" && codigo.test(t))).map(q => q.id);
+  assert.deepEqual(ruins, []);
+});

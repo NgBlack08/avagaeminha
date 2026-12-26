@@ -8,6 +8,10 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**26/12/2026 — v7.340, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.339 `2814769`): códigos internos fora dos textos (pedido do usuário).**
+- Eram 14 na anotação; a busca achou 40 questões (25 em comentário, 16 em `cognitivo.motivo`, ES-145 nos dois). O código saiu ou deu lugar ao conteúdo da questão citada. `origem` ainda tem códigos, mas não aparece no app. Nenhum gabarito, enunciado ou alternativa mudou; Supabase não muda.
+- Teste em `anexo-auditoria.test.js`. Specs dos lotes 107, 108, 14, 15, 55, 58, 61, 62, 86, 87, 88, 89, 94 não corrigidos: regerar desfaz.
+
 **26/12/2026 — v7.339, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.338 `20ff634`): regra dos pares também na campanha (pedido do usuário).**
 - `montarTesteJornada` usa `semPares`; se faltar item para o teste mínimo (6), completa com o par para não travar a fase. As fichas do briefing também não espelham item do teste (`temParEm`). Rodada já em andamento não muda. Supabase não muda.
 

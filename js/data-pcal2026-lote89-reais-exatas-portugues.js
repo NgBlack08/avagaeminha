@@ -131,7 +131,7 @@ const QUESTOES_PCAL_LOTE89 = [
       palavraCritica: "diminuiria",
     },
     comentario: {
-      resolucao: "ERRADO — a potência AUMENTA. O nível de significância (alfa) é a probabilidade do erro tipo I, rejeitar H0 verdadeira. Elevá-lo de 0,01 para 0,05 amplia a região de rejeição, tornando mais fácil rejeitar H0 — tanto quando ela é verdadeira (mais erro tipo I) quanto quando é falsa (mais acerto). E potência é justamente 1 - beta, a probabilidade de rejeitar H0 falsa. Logo, subir alfa reduz beta e aumenta a potência. O trade-off real é entre os DOIS ERROS, não entre alfa e potência: com n fixo, diminuir um tipo de erro aumenta o outro. A única forma de melhorar os dois ao mesmo tempo é aumentar a amostra — que é exatamente o que ES-142 cobra.",
+      resolucao: "ERRADO — a potência AUMENTA. O nível de significância (alfa) é a probabilidade do erro tipo I, rejeitar H0 verdadeira. Elevá-lo de 0,01 para 0,05 amplia a região de rejeição, tornando mais fácil rejeitar H0 — tanto quando ela é verdadeira (mais erro tipo I) quanto quando é falsa (mais acerto). E potência é justamente 1 - beta, a probabilidade de rejeitar H0 falsa. Logo, subir alfa reduz beta e aumenta a potência. O trade-off real é entre os DOIS ERROS, não entre alfa e potência: com n fixo, diminuir um tipo de erro aumenta o outro. A única forma de melhorar os dois ao mesmo tempo é aumentar a amostra.",
       fundamento: "Teoria dos testes de hipóteses — erros tipo I e II, potência.",
       macete: "Alfa sobe, beta desce, potência sobe. Alfa e potência andam juntas.",
       erroComum: "Supor que qualquer aumento de alfa piora o teste em tudo.",
@@ -244,11 +244,11 @@ const QUESTOES_PCAL_LOTE89 = [
     pegadinha: "troca-numerica",
     palavraChave: "(b-a)²/12",
     cognitivo: {
-      motivo: "Par direto de ES-144: a outra metade da fórmula da uniforme.",
+      motivo: "Fixar a variância da uniforme, que completa a fórmula da média.",
       palavraCritica: "12",
     },
     comentario: {
-      resolucao: "CERTO. A variância da uniforme contínua em [a, b] é (b - a)²/12, e o desvio padrão, portanto, (b - a)/raiz de 12. Note a coerência interna da fórmula: a variância depende só da AMPLITUDE do intervalo, não de onde ele está na reta — deslocar o intervalo não muda a dispersão, o que é exatamente o esperado. O denominador 12 é o alvo preferido de adulteração nas versões seguintes (aparece como 2, 4 ou 6). Junte com ES-144 e o par fica completo: média (a+b)/2, variância (b-a)²/12.",
+      resolucao: "CERTO. A variância da uniforme contínua em [a, b] é (b - a)²/12, e o desvio padrão, portanto, (b - a)/raiz de 12. Note a coerência interna da fórmula: a variância depende só da AMPLITUDE do intervalo, não de onde ele está na reta — deslocar o intervalo não muda a dispersão, o que é exatamente o esperado. O denominador 12 é o alvo preferido de adulteração nas versões seguintes (aparece como 2, 4 ou 6). Guarde as duas fórmulas juntas: média (a+b)/2, variância (b-a)²/12.",
       fundamento: "Distribuição uniforme contínua — momentos.",
       macete: "Uniforme: média soma e divide por 2; variância subtrai, eleva ao quadrado e divide por 12.",
       erroComum: "Trocar o denominador ou usar (b+a) no lugar de (b-a).",
@@ -292,7 +292,7 @@ const QUESTOES_PCAL_LOTE89 = [
     pegadinha: "literalidade",
     palavraChave: "conjunto de dados rotulados",
     cognitivo: {
-      motivo: "Definição-base, par direto de ES-146.",
+      motivo: "Definição-base do aprendizado supervisionado.",
       palavraCritica: "rotulados",
     },
     comentario: {
@@ -321,7 +321,7 @@ const QUESTOES_PCAL_LOTE89 = [
       palavraCritica: "grupos de contas",
     },
     comentario: {
-      resolucao: "ERRADO. O OBJETO da contabilidade é o PATRIMÔNIO da entidade — o conjunto de bens, direitos e obrigações — e suas variações. As contas são apenas o INSTRUMENTO pelo qual esse objeto é registrado e classificado; confundir os dois é como dizer que o objeto da medicina é o prontuário. A distinção não é acadêmica: é dela que decorre o campo de aplicação (as entidades com patrimônio) e a finalidade (fornecer informação útil sobre esse patrimônio para a tomada de decisão). Um segundo detalhe do enunciado também merece atenção: nem todo evento que a contabilidade registra afeta o patrimônio em valor — os fatos permutativos apenas o recompõem, como em CT-084.",
+      resolucao: "ERRADO. O OBJETO da contabilidade é o PATRIMÔNIO da entidade — o conjunto de bens, direitos e obrigações — e suas variações. As contas são apenas o INSTRUMENTO pelo qual esse objeto é registrado e classificado; confundir os dois é como dizer que o objeto da medicina é o prontuário. A distinção não é acadêmica: é dela que decorre o campo de aplicação (as entidades com patrimônio) e a finalidade (fornecer informação útil sobre esse patrimônio para a tomada de decisão). Um segundo detalhe do enunciado também merece atenção: nem todo evento que a contabilidade registra afeta o patrimônio em valor — os fatos permutativos apenas o recompõem, como na compra de mercadorias à vista.",
       fundamento: "Teoria da contabilidade — objeto, campo de aplicação e finalidade.",
       macete: "Objeto é o patrimônio. Conta é ferramenta.",
       erroComum: "Definir a contabilidade pela técnica de escrituração.",
@@ -668,7 +668,7 @@ const QUESTOES_PCAL_LOTE89 = [
       palavraCritica: "nenhum",
     },
     comentario: {
-      resolucao: "ERRADO, por dois motivos que se somam. Primeiro, negar 'TODO' produz 'ALGUM NÃO', jamais 'NENHUM' — 'nenhum' é a contrária, não a contraditória, como em RL-044. Segundo, ao negar o predicado é preciso aplicar De Morgan: a negação de 'brasileiro OU estrangeiro' é 'não brasileiro E não estrangeiro'. A negação correta, portanto, é: 'Pelo menos um condutor abordado não era brasileiro E não era estrangeiro'. O item erra no quantificador e ainda preserva o 'ou', que deveria ter virado 'e'.",
+      resolucao: "ERRADO, por dois motivos que se somam. Primeiro, negar 'TODO' produz 'ALGUM NÃO', jamais 'NENHUM' — 'nenhum' é a contrária, não a contraditória. Segundo, ao negar o predicado é preciso aplicar De Morgan: a negação de 'brasileiro OU estrangeiro' é 'não brasileiro E não estrangeiro'. A negação correta, portanto, é: 'Pelo menos um condutor abordado não era brasileiro E não era estrangeiro'. O item erra no quantificador e ainda preserva o 'ou', que deveria ter virado 'e'.",
       fundamento: "Lógica de predicados; leis de De Morgan.",
       macete: "Nega TODO vira ALGUM NÃO; e ao negar, OU vira E.",
       erroComum: "Negar só o quantificador e deixar o predicado intacto.",

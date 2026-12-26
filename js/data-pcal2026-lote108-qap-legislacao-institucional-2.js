@@ -562,7 +562,7 @@ const QUESTOES_PCAL_LOTE108 = [
       palavraCritica: "15%",
     },
     comentario: {
-      resolucao: "CERTO. A lei fixa diferença de 15% entre Classes sucessivas (art. 5º, como indicado no material e no item LI-129 do banco). O § 3º do art. 5º fixa 5% entre Níveis, calculados sobre o menor subsídio do Nível I da Classe A, conforme o Anexo IV.",
+      resolucao: "CERTO. A lei fixa diferença de 15% entre Classes sucessivas (art. 5º, como indicado no material). O § 3º do art. 5º fixa 5% entre Níveis, calculados sobre o menor subsídio do Nível I da Classe A, conforme o Anexo IV.",
       fundamento: "Lei estadual nº 6.276/2001, art. 5º, § 3º, e Anexo IV.",
       macete: "Classe: 15%. Nível: 5%.",
       erroComum: "Inverter os percentuais.",
@@ -1584,7 +1584,7 @@ const QUESTOES_PCAL_LOTE108 = [
       palavraCritica: "ressalvados",
     },
     comentario: {
-      resolucao: "CERTO. O art. 56 da Constituição estadual assegura a lotação na mesma localidade a cônjuges e companheiros servidores. Para magistrados e membros do Ministério Público, o direito depende da existência de mais de uma vara na comarca (LI-029 do banco trata do mesmo dispositivo).",
+      resolucao: "CERTO. O art. 56 da Constituição estadual assegura a lotação na mesma localidade a cônjuges e companheiros servidores. Para magistrados e membros do Ministério Público, o direito depende da existência de mais de uma vara na comarca.",
       fundamento: "Constituição do Estado de Alagoas, art. 56.",
       macete: "Casal servidor: mesma localidade, salvo juiz/promotor em vara única.",
       erroComum: "Desconfiar da ressalva.",
@@ -1745,7 +1745,7 @@ const QUESTOES_PCAL_LOTE108 = [
       palavraCritica: "desvinculado",
     },
     comentario: {
-      resolucao: "ERRADO. A Constituição de Alagoas prevê a supervisão operacional das guardas municipais pela Polícia Militar (como registra LI-041 do banco). As guardas também não exercem polícia judiciária. O STF reconhece a elas papel no sistema de segurança pública (ADPF 995), sem alterar esse ponto do texto estadual.",
+      resolucao: "ERRADO. A Constituição de Alagoas prevê a supervisão operacional das guardas municipais pela Polícia Militar. As guardas também não exercem polícia judiciária. O STF reconhece a elas papel no sistema de segurança pública (ADPF 995), sem alterar esse ponto do texto estadual.",
       fundamento: "Constituição do Estado de Alagoas (segurança pública); CF, art. 144, § 8º.",
       macete: "Guarda municipal em AL: supervisão operacional da PM.",
       erroComum: "Achar que a guarda é totalmente autônoma pelo texto estadual.",

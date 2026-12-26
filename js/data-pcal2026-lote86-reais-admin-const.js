@@ -88,7 +88,7 @@ const QUESTOES_PCAL_LOTE86 = [
       fundamento: "Lei 4.717/1965, art. 2º, parágrafo único, 'e'; Lei 4.898/1965 (revogada) e doutrina clássica.",
       macete: "Excesso é de COMPETÊNCIA. Desvio é de FINALIDADE.",
       erroComum: "Tratar 'abuso' como sinônimo de 'excesso', ignorando a segunda espécie.",
-      comoBancaPensa: "Descreve corretamente um vício e troca a etiqueta — mesma manobra do abolitio criminis em DP-116.",
+      comoBancaPensa: "Descreve corretamente um vício e troca a etiqueta: a finalidade diversa é desvio, não excesso de poder.",
     },
   },
 

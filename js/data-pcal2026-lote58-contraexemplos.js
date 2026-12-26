@@ -500,7 +500,7 @@ const QUESTOES_PCAL_LOTE58 = [
       palavraCritica: "meio de prova",
     },
     comentario: {
-      resolucao: "ERRADO. O art. 3º-A da Lei 12.850/2013 define a colaboração premiada como negócio jurídico processual e MEIO DE OBTENÇÃO DE PROVA — não meio de prova. A distinção não é preciosismo: meio de prova é a fonte que vai ao juízo (o depoimento, o documento); meio de obtenção é a técnica que serve para chegar até ela. Daí a exigência de corroboração do art. 4º, § 16, que a segunda metade do item reproduz corretamente. É o par espelhado do LE-030.",
+      resolucao: "ERRADO. O art. 3º-A da Lei 12.850/2013 define a colaboração premiada como negócio jurídico processual e MEIO DE OBTENÇÃO DE PROVA — não meio de prova. A distinção não é preciosismo: meio de prova é a fonte que vai ao juízo (o depoimento, o documento); meio de obtenção é a técnica que serve para chegar até ela. Daí a exigência de corroboração do art. 4º, § 16, que a segunda metade do item reproduz corretamente.",
       fundamento: "Lei 12.850/2013, art. 3º-A e art. 4º, § 16.",
       macete: "Colaboração, infiltração e ação controlada: todas são meio de OBTENÇÃO de prova.",
       erroComum: "Tratar as duas expressões como sinônimas por proximidade vocabular.",

@@ -427,7 +427,7 @@ const QUESTOES_PCAL_ESPECIFICOS = [
       fundamento: "Técnicas de amostragem probabilística.",
       macete: "Pesquisa por bairros sorteando QUARTEIRÕES inteiros = conglomerado. Garantindo homens E mulheres na amostra = estrato.",
       erroComum: "Aceitar o item porque as duas mecânicas 'existem'.",
-      comoBancaPensa: "Par espelhado de procedimentos — o mesmo molde de DA-005 e DH-005."
+      comoBancaPensa: "Par espelhado de procedimentos: descreve certo as duas técnicas e troca os nomes."
     }
   },
   {

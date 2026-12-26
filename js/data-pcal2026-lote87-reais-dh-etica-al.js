@@ -235,7 +235,7 @@ const QUESTOES_PCAL_LOTE87 = [
       fundamento: "CADH, art. 4º, 2 e 3; CF, art. 5º, XLVII, 'a', e art. 60, § 4º, IV.",
       macete: "Efeito cliquet: em direitos humanos, a catraca não gira para trás.",
       erroComum: "Marcar ERRADO pelo 'não poderá', sem notar que a vedação é mesmo absoluta.",
-      comoBancaPensa: "Repete a estratégia de DA-087: termo absoluto verdadeiro, para punir a resposta por reflexo.",
+      comoBancaPensa: "Usa um termo absoluto verdadeiro para punir a resposta por reflexo.",
     },
   },
 
@@ -306,7 +306,7 @@ const QUESTOES_PCAL_LOTE87 = [
       fundamento: "Regras de Mandela, Regra 11; CF, art. 5º, XLVIII; LEP, art. 84.",
       macete: "Provisório não fica com condenado — está em Mandela, na Constituição e na LEP.",
       erroComum: "Validar o item pelos critérios corretos do começo, sem checar a negação do fim.",
-      comoBancaPensa: "Lista verdades e encerra com uma negação — a mesma estrutura de DH-213.",
+      comoBancaPensa: "Lista verdades e encerra com uma negação falsa.",
     },
   },
 
@@ -377,7 +377,7 @@ const QUESTOES_PCAL_LOTE87 = [
       fundamento: "Doutrina filosófica clássica (Vázquez, Ética).",
       macete: "Moral é o que se faz. Ética é o estudo do que se faz.",
       erroComum: "Inverter os dois, tratando a moral como ciência da ética.",
-      comoBancaPensa: "Item de base, que se repete com os termos invertidos em ET-053.",
+      comoBancaPensa: "Item de base, que a banca também cobra com os termos invertidos, chamando a moral individual de ética.",
     },
   },
 
@@ -415,7 +415,7 @@ const QUESTOES_PCAL_LOTE87 = [
     pegadinha: "troca-conceito",
     palavraChave: "conjunto de valores pessoais",
     cognitivo: {
-      motivo: "Par invertido de ET-051: o enunciado descreve moral individual e chama de ética.",
+      motivo: "Conceitos invertidos: o enunciado descreve moral individual e chama de ética.",
       palavraCritica: "pessoais",
     },
     comentario: {
@@ -511,7 +511,7 @@ const QUESTOES_PCAL_LOTE87 = [
       palavraCritica: "sem remuneração",
     },
     comentario: {
-      resolucao: "ERRADO. O Decreto 1.171/1994 define como servidor público, para os fins do Código, TODO AQUELE que, por força de lei, contrato ou qualquer ato jurídico, preste serviços de natureza permanente, temporária ou EXCEPCIONAL, ainda que SEM RETRIBUIÇÃO FINANCEIRA, a qualquer órgão do poder estatal. Gratuidade e transitoriedade não isentam ninguém: mesário, jurado, voluntário e conselheiro respondem eticamente enquanto atuam em nome do Estado. Note o paralelo exato com DP-131, em que o art. 327 do CP alcança quem exerce função pública 'transitoriamente ou sem remuneração' — os dois ramos adotam a mesma lógica de abrangência.",
+      resolucao: "ERRADO. O Decreto 1.171/1994 define como servidor público, para os fins do Código, TODO AQUELE que, por força de lei, contrato ou qualquer ato jurídico, preste serviços de natureza permanente, temporária ou EXCEPCIONAL, ainda que SEM RETRIBUIÇÃO FINANCEIRA, a qualquer órgão do poder estatal. Gratuidade e transitoriedade não isentam ninguém: mesário, jurado, voluntário e conselheiro respondem eticamente enquanto atuam em nome do Estado. Note o paralelo com o art. 327 do CP, que alcança quem exerce função pública 'transitoriamente ou sem remuneração' — os dois ramos adotam a mesma lógica de abrangência.",
       fundamento: "Decreto 1.171/1994, XXIV; paralelo com o CP, art. 327.",
       macete: "De graça e por um dia também é servidor, na ética e no penal.",
       erroComum: "Vincular o dever ético à existência de vínculo formal e remunerado.",

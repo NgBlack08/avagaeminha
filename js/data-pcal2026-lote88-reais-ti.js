@@ -57,7 +57,7 @@ const QUESTOES_PCAL_LOTE88 = [
       fundamento: "Cartilha de Segurança para Internet (CERT.br), capítulo sobre códigos maliciosos.",
       macete: "Vírus precisa de carona (hospedeiro). Worm anda sozinho pela rede.",
       erroComum: "Usar 'vírus' como termo genérico para qualquer malware.",
-      comoBancaPensa: "Descreve corretamente os dois comportamentos e permuta os rótulos — mesma manobra de DA-088 e DC-123.",
+      comoBancaPensa: "Descreve corretamente os dois comportamentos e permuta os rótulos.",
     },
   },
 
