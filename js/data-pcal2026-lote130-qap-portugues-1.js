@@ -1106,7 +1106,7 @@ const QUESTOES_PCAL_LOTE130 = [
       fundamento: "Orações substantivas subjetivas reduzidas.",
       macete: "'É preciso/necessário/importante + infinitivo' → o infinitivo é sujeito.",
       erroComum: "Ligar a oração ao adjetivo como complemento nominal.",
-      comoBancaPensa: "Mesma armadilha do item anterior, agora com oração reduzida.",
+      comoBancaPensa: "Disfarça o sujeito oracional, aqui em oração reduzida, como complemento do adjetivo.",
     },
   },
 

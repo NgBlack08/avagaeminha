@@ -158,7 +158,7 @@ const QUESTOES_PCAL_LOTE99 = [
       fundamento: "Lei estadual nº 6.441/2003, art. 33.",
       macete: "Art. 33: 'de preferência'. Se o item disser 'obrigatório', 'exigido' ou 'em qualquer caso', está errado.",
       erroComum: "Tratar nível superior como requisito do cargo de chefia, porque é requisito de ingresso na carreira.",
-      comoBancaPensa: "Termo absoluto aplicado a uma preferência legal. Mesmo artigo do item sobre 'obrigatoriamente', com outro marcador."
+      comoBancaPensa: "Termo absoluto aplicado a uma preferência legal."
     }
   },
 
@@ -310,7 +310,7 @@ const QUESTOES_PCAL_LOTE99 = [
       fundamento: "Lei estadual nº 6.441/2003, art. 19, IV, c/c art. 5º.",
       macete: "Quem tolera o desvio funcional também responde (art. 5º, parte final).",
       erroComum: "Limitar a vedação à 'função policial' e esquecer dos 'atos típicos'.",
-      comoBancaPensa: "Variante do item anterior com a redação integral do art. 5º."
+      comoBancaPensa: "Combina o art. 19 com a redação integral do art. 5º."
     }
   },
 
@@ -378,7 +378,7 @@ const QUESTOES_PCAL_LOTE99 = [
     enunciado: "À Assessoria de Comunicação compete informar à opinião pública, independentemente de autorização, sobre as atividades da Polícia Civil, exercendo suas atribuições com autonomia em relação à política de comunicação social do Governo do Estado.",
     gabarito: "E", pegadinha: "termo-absoluto", palavraChave: "autonomia",
     cognitivo: {
-      motivo: "Reaplicar o art. 16 em redação mais curta.",
+      motivo: "Fixar as duas condições do art. 16.",
       palavraCritica: "autonomia",
     },
     comentario: {
@@ -386,7 +386,7 @@ const QUESTOES_PCAL_LOTE99 = [
       fundamento: "Lei estadual nº 6.441/2003, art. 16 e parágrafo único.",
       macete: "Sem autorização e sem alinhamento, a Assessoria de Comunicação não fala pela PC.",
       erroComum: "Confundir a autonomia administrativa da Polícia Civil (art. 1º) com autonomia de comunicação.",
-      comoBancaPensa: "Mesmo mecanismo do item anterior."
+      comoBancaPensa: "Troca a exigência de autorização por dispensa e a subordinação por autonomia."
     }
   },
 
@@ -606,7 +606,7 @@ const QUESTOES_PCAL_LOTE99 = [
     enunciado: "Ao Departamento de Inteligência compete monitorar pessoas sob investigações policiais e controlar as atividades de inteligência no âmbito da Polícia Civil, por meio de mapeamento das áreas de maior incidência criminal.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "monitorar pessoas sob investigações policiais",
     cognitivo: {
-      motivo: "Reaplicar o art. 26 em formulação resumida.",
+      motivo: "Fixar o art. 26 em formulação resumida.",
       palavraCritica: "monitorar pessoas sob investigações policiais",
     },
     comentario: {
@@ -614,7 +614,7 @@ const QUESTOES_PCAL_LOTE99 = [
       fundamento: "Lei estadual nº 6.441/2003, art. 26.",
       macete: "Mapeamento de incidência criminal e monitoramento de investigados são do DEINT.",
       erroComum: "Estranhar o 'monitorar pessoas' como atribuição de inteligência.",
-      comoBancaPensa: "Versão enxuta do item anterior."
+      comoBancaPensa: "Resume o artigo em versão enxuta, sem alterar o sentido."
     }
   },
 

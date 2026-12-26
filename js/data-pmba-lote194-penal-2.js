@@ -2444,7 +2444,7 @@ const QUESTOES_PMBA_LOTE194 = [
       fundamento: "CP, art. 333.",
       macete: "Exigir = concussão (316). Solicitar/receber/aceitar promessa = corrupção passiva (317). Oferecer/prometer = corrupção ativa (333). Corrupção ativa × passiva: exceção pluralista à teoria monista. Na concussão, o particular é vítima.",
       erroComum: "Achar que a aceitação do funcionário absorve a corrupção ativa.",
-      comoBancaPensa: "A A afirma o contrário da questão anterior da mesma banca.",
+      comoBancaPensa: "A A afirma o contrário de outra questão da mesma banca.",
     },
   },
   {

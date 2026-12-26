@@ -72,3 +72,12 @@ test("comentário e motivo não citam código interno de questão", () => {
       .some(t => typeof t === "string" && codigo.test(t))).map(q => q.id);
   assert.deepEqual(ruins, []);
 });
+
+/* As questões são sorteadas: "item anterior" remete a algo que o aluno não vê. */
+test("comentário e motivo não trazem frase de bastidor do banco", () => {
+  const bastidor = /(ausentes?|descobert[oa]s?) (d|n)o banco|nosso banco|o banco (já|não|quase) |ancorar o banco|itens no banco|outra (questão )?do lote|perfil de comprimento|itens anteriores (com|incorretos)|(do|no|ao) item anterior|em item anterior|bloco anterior|questão gêmea|após (o|um) item (que|cujo)/i;
+  const ruins = Array.from(QUESTOES).filter(q =>
+    [...Object.values(q.comentario || {}), q.cognitivo && q.cognitivo.motivo]
+      .some(t => typeof t === "string" && bastidor.test(t))).map(q => q.id);
+  assert.deepEqual(ruins, []);
+});

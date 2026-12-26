@@ -1527,7 +1527,7 @@ const QUESTOES_SESAUAL_LOTE69 = [
     enunciado: "A notificação compulsória semanal é aquela realizada em até sete dias, a partir do conhecimento da ocorrência de doença ou agravo, pelo responsável pelo estabelecimento de saúde à autoridade de saúde competente.",
     gabarito: "C", pegadinha: "troca-numerica", palavraChave: "em até sete dias",
     cognitivo: {
-      motivo: "Contraexemplo: prazo numérico exato e verdadeiro, logo após um item cujo número era falso.",
+      motivo: "Contraexemplo: prazo numérico exato e verdadeiro.",
       palavraCritica: "sete dias",
     },
     comentario: {
@@ -1603,7 +1603,7 @@ const QUESTOES_SESAUAL_LOTE69 = [
     enunciado: "Entende-se por vigilância epidemiológica o conjunto de ações que proporciona o conhecimento, a detecção ou a prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com a finalidade de recomendar e adotar as medidas de prevenção e controle das doenças ou agravos.",
     gabarito: "C", pegadinha: "troca-conceito", palavraChave: "conhecimento, a detecção ou a prevenção de qualquer mudança nos fatores determinantes",
     cognitivo: {
-      motivo: "Contraexemplo: a definição correta de vigilância epidemiológica, após o item que a trocou.",
+      motivo: "Fixar a definição correta de vigilância epidemiológica.",
       palavraCritica: "recomendar e adotar as medidas de prevenção e controle",
     },
     comentario: {
@@ -1611,7 +1611,7 @@ const QUESTOES_SESAUAL_LOTE69 = [
       fundamento: "Lei nº 8.080/1990, art. 6º, §2º.",
       macete: "Epidemiológica: conhece, detecta, previne — e age.",
       erroComum: "Trocá-la pela definição de vigilância sanitária.",
-      comoBancaPensa: "Apresenta a definição no rótulo certo, após tê-la deslocado em outro item."
+      comoBancaPensa: "Apresenta a definição no rótulo certo; a troca com a vigilância sanitária é a armadilha comum."
     }
   },
   {

@@ -113,7 +113,7 @@ const QUESTOES_PCAL_LOTE52 = [
     enunciado: "O petróleo bruto, a soja e o minério de ferro lideram a pauta exportadora brasileira, tendo a China como principal destino.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "China",
     cognitivo: {
-      motivo: "Fixar corretamente o perfil real do comércio exterior brasileiro, após os itens anteriores com trocas de sujeito/conceito.",
+      motivo: "Fixar corretamente o perfil real do comércio exterior brasileiro.",
       palavraCritica: "China",
     },
     comentario: {
@@ -726,14 +726,14 @@ const QUESTOES_PCAL_LOTE52 = [
     enunciado: "A crescente atuação de facções criminosas em mais de um país reforça a percepção de que a criminalidade organizada deixou de ser apenas um problema de segurança pública interna, assumindo também relevância geopolítica e de segurança internacional.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "relevância geopolítica",
     cognitivo: {
-      motivo: "Reforçar, em sentido oposto ao item anterior, a dimensão internacional/geopolítica do crime organizado contemporâneo.",
+      motivo: "Reforçar a dimensão internacional/geopolítica do crime organizado contemporâneo.",
       palavraCritica: "relevância geopolítica",
     },
     comentario: {
       resolucao: "CERTO. A atuação de facções criminosas em mais de um país reforça a compreensão de que a criminalidade organizada transnacional não é apenas uma questão de segurança pública interna, mas também assume relevância geopolítica e de segurança internacional.",
       fundamento: "Acompanhamento de atualidades — segurança internacional e crime organizado transnacional.",
       macete: "Facção transnacional = segurança pública interna + segurança internacional/geopolítica.",
-      erroComum: "Julgar este item como errado por associação com itens anteriores incorretos sobre o mesmo tema.",
+      erroComum: "Marcar ERRADO por tratar o crime organizado só como problema de segurança interna.",
       comoBancaPensa: "Intercala itens corretos e incorretos sobre o mesmo assunto para testar a leitura independente de cada item."
     }
   },

@@ -758,7 +758,7 @@ const QUESTOES_PCAL_LOTE95 = [
     enunciado: "O WPA3 é o padrão mais recente e seguro para redes Wi-Fi, oferecendo proteções adicionais contra ataques de força bruta.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "WPA3",
     cognitivo: {
-      motivo: "Ancorar o banco no padrão vigente, e não no WPA2 dos materiais mais antigos.",
+      motivo: "Fixar o padrão vigente, e não o WPA2 dos materiais mais antigos.",
       palavraCritica: "mais recente e seguro",
     },
     comentario: {

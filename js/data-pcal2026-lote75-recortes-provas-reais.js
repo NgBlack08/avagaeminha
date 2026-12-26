@@ -397,7 +397,7 @@ const QUESTOES_PCAL_LOTE75 = [
     enunciado: "A indenização devida pelo Estado poderá ser reduzida quando a conduta do lesado houver concorrido para o resultado danoso.",
     gabarito: "C", pegadinha: "verdade-mais-falso", palavraChave: "poderá ser reduzida",
     cognitivo: {
-      motivo: "Fixar o efeito da culpa concorrente, que atenua sem excluir — recorte descoberto no banco.",
+      motivo: "Fixar o efeito da culpa concorrente, que atenua sem excluir a responsabilidade.",
       palavraCritica: "reduzida",
     },
     comentario: {
@@ -417,7 +417,7 @@ const QUESTOES_PCAL_LOTE75 = [
     enunciado: "Decretada a calamidade pública, tornam-se automaticamente dispensáveis todas as licitações dos entes abrangidos pelo decreto.",
     gabarito: "E", pegadinha: "generalizacao", palavraChave: "automaticamente ... todas",
     cognitivo: {
-      motivo: "Cobrar os limites da dispensa emergencial, recorte que estava descoberto no banco.",
+      motivo: "Cobrar os limites da dispensa emergencial, que não é automática.",
       palavraCritica: "automaticamente",
     },
     comentario: {

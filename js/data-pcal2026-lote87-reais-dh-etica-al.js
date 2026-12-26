@@ -227,7 +227,7 @@ const QUESTOES_PCAL_LOTE87 = [
     pegadinha: "termo-absoluto",
     palavraChave: "não poderá restabelecê-la",
     cognitivo: {
-      motivo: "Outro item em que a formulação absoluta é a correta — a Convenção veda o retrocesso sem ressalva.",
+      motivo: "Item em que a formulação absoluta é a correta — a Convenção veda o retrocesso sem ressalva.",
       palavraCritica: "não poderá",
     },
     comentario: {

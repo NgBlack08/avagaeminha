@@ -424,7 +424,7 @@ const QUESTOES_PCAL_LOTE55 = [
     enunciado: "Considera-se organização criminosa a associação de quatro ou mais pessoas, estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com objetivo de obter, direta ou indiretamente, vantagem de qualquer natureza, mediante a prática de infrações penais cujas penas máximas sejam superiores a quatro anos, ou que sejam de caráter transnacional.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "quatro ou mais pessoas",
     cognitivo: {
-      motivo: "Fixar o conceito legal íntegro, para servir de referência ao par espelhado que troca o numeral.",
+      motivo: "Fixar o conceito legal íntegro, com atenção ao numeral.",
       palavraCritica: "quatro ou mais pessoas",
     },
     comentario: {

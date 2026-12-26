@@ -76,7 +76,7 @@ const QUESTOES_PCAL_LOTE93 = [
     enunciado: "As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "aplicação imediata",
     cognitivo: {
-      motivo: "Cobrar a literalidade do § 1º do art. 5º, dispositivo que o banco não tinha e que a banca reproduz sem alteração.",
+      motivo: "Cobrar a literalidade do § 1º do art. 5º, dispositivo que a banca reproduz sem alteração.",
       palavraCritica: "imediata",
     },
     comentario: {
@@ -133,7 +133,7 @@ const QUESTOES_PCAL_LOTE93 = [
     enunciado: "Para a teoria absoluta do núcleo essencial, existe um conteúdo mínimo do direito fundamental determinável em abstrato e intangível a qualquer restrição.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "determinável em abstrato",
     cognitivo: {
-      motivo: "Cobrar a definição da teoria absoluta, ausente do banco.",
+      motivo: "Cobrar a definição da teoria absoluta.",
       palavraCritica: "intangível",
     },
     comentario: {
@@ -190,7 +190,7 @@ const QUESTOES_PCAL_LOTE93 = [
     enunciado: "A teoria externa distingue o direito prima facie do direito definitivo, admitindo que restrições sejam impostas a partir de fora do direito, o que abre espaço para a ponderação.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "prima facie",
     cognitivo: {
-      motivo: "Cobrar a definição da teoria externa, ausente do banco e pressuposto de toda a técnica de ponderação.",
+      motivo: "Cobrar a definição da teoria externa, pressuposto de toda a técnica de ponderação.",
       palavraCritica: "prima facie",
     },
     comentario: {
@@ -247,7 +247,7 @@ const QUESTOES_PCAL_LOTE93 = [
     enunciado: "A eficácia horizontal dos direitos fundamentais consiste na sua incidência nas relações entre particulares.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "entre particulares",
     cognitivo: {
-      motivo: "Cobrar a definição de eficácia horizontal, tema com apenas dois itens no banco.",
+      motivo: "Cobrar a definição de eficácia horizontal.",
       palavraCritica: "particulares",
     },
     comentario: {
@@ -265,7 +265,7 @@ const QUESTOES_PCAL_LOTE93 = [
     enunciado: "Denomina-se eficácia diagonal a aplicação dos direitos fundamentais às relações entre particulares marcadas por desequilíbrio de poder, como as relações de consumo e de trabalho.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "desequilíbrio de poder",
     cognitivo: {
-      motivo: "Cobrar a eficácia diagonal, que o banco não distinguia da horizontal.",
+      motivo: "Cobrar a eficácia diagonal e distingui-la da horizontal.",
       palavraCritica: "diagonal",
     },
     comentario: {
@@ -291,7 +291,7 @@ const QUESTOES_PCAL_LOTE93 = [
       fundamento: "Doutrina — eficácia vertical e horizontal dos direitos fundamentais.",
       macete: "Pense na imagem: vertical é de cima para baixo, e quem está em cima é o Estado.",
       erroComum: "Aceitar o item por reconhecer as duas descrições como familiares.",
-      comoBancaPensa: "Troca de rótulos entre conceitos pareados, o mesmo mecanismo dos itens de núcleo essencial e de limites."
+      comoBancaPensa: "Troca de rótulos entre conceitos pareados."
     }
   },
 

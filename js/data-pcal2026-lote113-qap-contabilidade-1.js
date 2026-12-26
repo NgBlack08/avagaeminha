@@ -248,7 +248,7 @@ const QUESTOES_PCAL_LOTE113 = [
       palavraCritica: "informações úteis",
     },
     comentario: {
-      resolucao: "CERTO. Oferecer aos agentes econômicos informações úteis para suas decisões é o objetivo fundamental da contabilidade moderna. Observação: no caderno o professor não circulou o gabarito; a anotação 'objetivo fundamental' indica CERTO, coerente com os itens vizinhos.",
+      resolucao: "CERTO. Oferecer aos agentes econômicos informações úteis para suas decisões é o objetivo fundamental da contabilidade moderna. Observação: a fonte desta questão não traz o gabarito marcado; o CERTO foi deduzido da anotação 'objetivo fundamental'.",
       fundamento: "CPC 00 (R2) — Estrutura Conceitual, item 1.2.",
       macete: "Razão de ser: informação útil para decidir.",
       erroComum: "Confundir com controle fiscal.",
@@ -1869,7 +1869,7 @@ const QUESTOES_PCAL_LOTE113 = [
       resolucao: "CERTO, segundo a banca. A ideia central é que a cada débito corresponde crédito de igual valor, no conjunto do lançamento. A banca aceitou a formulação simplificada.",
       fundamento: "Método das partidas dobradas.",
       macete: "Débitos = créditos.",
-      erroComum: "Confundir com a redação do item anterior.",
+      erroComum: "Marcar ERRADO por lembrar que um lançamento pode ter vários débitos e um só crédito.",
       comoBancaPensa: "Formulação simplificada aceita.",
     },
   },

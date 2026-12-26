@@ -255,7 +255,7 @@ const QUESTOES_PCAL_LOTE79 = [
     enunciado: "Matar, perseguir, caçar ou apanhar espécimes da fauna silvestre sem a devida permissão da autoridade competente é punido com detenção de seis meses a um ano, e multa.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "seis meses a um ano",
     cognitivo: {
-      motivo: "Cobrir os crimes em espécie da lei ambiental, ausentes do banco, começando pelo tipo básico da fauna.",
+      motivo: "Fixar o tipo básico dos crimes contra a fauna na lei ambiental.",
       palavraCritica: "sem a devida permissão",
     },
     comentario: {

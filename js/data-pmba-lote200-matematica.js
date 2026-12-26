@@ -599,7 +599,7 @@ const QUESTOES_PMBA_LOTE200 = [
       fundamento: "MDC.",
       macete: "O MDC tem duas faces. (1) 'Maior quantidade em cada caixa/pedaço' → MDC = conteúdo de cada parte; o número de partes é a soma de cada quantidade ÷ MDC. (2) 'Maior número de grupos/estações com a mesma composição' → MDC = número de grupos; cada quantidade ÷ MDC dá a composição de cada grupo.",
       erroComum: "Marcar 12 (o MDC) em vez de 25 (as caixas).",
-      comoBancaPensa: "Mesmo molde de outra questão do lote: o MDC é o distrator e a resposta é a soma dos quocientes.",
+      comoBancaPensa: "O MDC é o distrator e a resposta é a soma dos quocientes.",
     },
   },
   {

@@ -241,7 +241,7 @@ const QUESTOES_PCAL_LOTE31 = [
       fundamento: "Convenção Americana sobre Direitos Humanos (Pacto de São José da Costa Rica), arts. 61 a 64.",
       macete: "Corte IDH: contenciosa (julga) + consultiva (opina); legitimidade contenciosa restrita a Estados/Comissão.",
       erroComum: "Achar que indivíduos podem acionar diretamente a via contenciosa da Corte.",
-      comoBancaPensa: "Consolida, em um único item correto, a distinção testada de forma invertida no item anterior."
+      comoBancaPensa: "Reúne em um único item correto as duas competências, que costuma cobrar trocadas."
     }
   },
 

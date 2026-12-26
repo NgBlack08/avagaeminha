@@ -342,7 +342,7 @@ const QUESTOES_PCAL_LOTE91 = [
       fundamento: "Compreensão de texto — identificação da tese.",
       macete: "Estrutura 'não é A; é B' entrega a tese em B.",
       erroComum: "Confundir 'parte do resultado' com 'etapa do procedimento', que é justamente o que o texto nega.",
-      comoBancaPensa: "Item curto e correto de abertura, para calibrar a leitura do bloco."
+      comoBancaPensa: "Item curto e correto, que se resolve voltando ao texto."
     }
   },
   {

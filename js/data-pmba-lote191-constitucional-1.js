@@ -836,7 +836,7 @@ const QUESTOES_PMBA_LOTE191 = [
       palavraCritica: "segunda geração",
     },
     comentario: {
-      resolucao: "D. Mesma lógica de outra questão do lote: a 2ª geração cuida de direitos sociais prestacionais, ligados à igualdade material e à Revolução Industrial. B erra: genética e cibernética são associadas à 4ª geração; C põe a fraternidade na 1ª; A põe o pós-guerra na 2ª.",
+      resolucao: "D. A 2ª geração cuida de direitos sociais prestacionais, ligados à igualdade material e à Revolução Industrial. B erra: genética e cibernética são associadas à 4ª geração; C põe a fraternidade na 1ª; A põe o pós-guerra na 2ª.",
       fundamento: "Doutrina (Bonavides).",
       macete: "Liberdade, Igualdade, Fraternidade = 1ª, 2ª, 3ª.",
       erroComum: "Escolher B por achar que temas tecnológicos ficam fora da classificação.",

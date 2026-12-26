@@ -258,7 +258,7 @@ const QUESTOES_PCAL_LOTE78 = [
     enunciado: "A pena da fraude a credores é aumentada de 1/6 a 1/3 se o devedor manteve ou movimentou recursos ou valores paralelamente à contabilidade exigida pela legislação.",
     gabarito: "E", pegadinha: "troca-numerica", palavraChave: "1/6 a 1/3",
     cognitivo: {
-      motivo: "Cobrar a fração do § 2º, que difere da do § 1º cobrada no item anterior.",
+      motivo: "Cobrar a fração do § 2º, que difere da do § 1º.",
       palavraCritica: "1/6",
     },
     comentario: {
@@ -492,7 +492,7 @@ const QUESTOES_PCAL_LOTE78 = [
     enunciado: "O crime de aquisição, distribuição e revenda de derivados de petróleo em desacordo com as normas legais configura norma penal em branco, cuja complementação depende de regulamentação editada pela autoridade administrativa competente.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "norma penal em branco",
     cognitivo: {
-      motivo: "Cobrar a técnica legislativa do tipo, e não sua literalidade — ângulo distinto do que o banco já tinha sobre o mesmo artigo.",
+      motivo: "Cobrar a técnica legislativa do tipo, e não sua literalidade.",
       palavraCritica: "complementação",
     },
     comentario: {

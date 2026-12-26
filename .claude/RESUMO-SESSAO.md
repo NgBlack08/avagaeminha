@@ -8,6 +8,10 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**26/12/2026 — v7.341, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.340 `7497672`): frases de bastidor fora dos textos (pedido do usuário).**
+- 49 questões, 57 trechos: 15 questões falavam do banco/lote ("ausente do banco", "outra questão do lote") e as outras 34 remetiam a um "item anterior" ou par que o aluno não vê. Só mudaram comentário e `cognitivo.motivo`; Supabase não muda.
+- Teste em `anexo-auditoria.test.js`. Specs dos lotes 31, 35, 39, 52, 55, 63, 65, 66, 67, 69, 74, 75, 78, 79, 87, 91, 92, 93, 95, 99, 102, 113, 130, 191, 194, 195, 200, 207 não corrigidos: regerar desfaz.
+
 **26/12/2026 — v7.340, publicada com OK do usuário (worktree `../app-correcoes-auditoria`, sobre a v7.339 `2814769`): códigos internos fora dos textos (pedido do usuário).**
 - Eram 14 na anotação; a busca achou 40 questões (25 em comentário, 16 em `cognitivo.motivo`, ES-145 nos dois). O código saiu ou deu lugar ao conteúdo da questão citada. `origem` ainda tem códigos, mas não aparece no app. Nenhum gabarito, enunciado ou alternativa mudou; Supabase não muda.
 - Teste em `anexo-auditoria.test.js`. Specs dos lotes 107, 108, 14, 15, 55, 58, 61, 62, 86, 87, 88, 89, 94 não corrigidos: regerar desfaz.

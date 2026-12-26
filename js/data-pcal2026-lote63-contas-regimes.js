@@ -410,7 +410,7 @@ const QUESTOES_PCAL_LOTE63 = [
       fundamento: "Doutrina contábil — regime de caixa x regime de competência.",
       macete: "Caixa é só o que entrou menos o que saiu.",
       erroComum: "Aplicar os valores de competência ao regime de caixa.",
-      comoBancaPensa: "Inverte o comando em relação ao item anterior, cobrando atenção ao regime pedido."
+      comoBancaPensa: "Dá os números dos dois regimes e cobra atenção ao regime pedido."
     }
   },
   {
@@ -682,7 +682,7 @@ const QUESTOES_PCAL_LOTE63 = [
       fundamento: "Doutrina contábil — disponibilidades; Lei 6.404/1976, art. 178, § 1º.",
       macete: "Bancos pode ficar credor — vira passivo, não erro.",
       erroComum: "Estender a impossibilidade do caixa a todas as disponibilidades.",
-      comoBancaPensa: "Constrói a generalização a partir de um item anterior verdadeiro, criando armadilha em par."
+      comoBancaPensa: "Parte de uma regra verdadeira sobre a conta caixa e a estende indevidamente à conta bancos."
     }
   },
   {
@@ -739,7 +739,7 @@ const QUESTOES_PCAL_LOTE63 = [
       fundamento: "Doutrina contábil — balancete de verificação; erros não detectáveis pela igualdade aritmética.",
       macete: "Conta errada de mesma natureza: balancete fecha e o erro passa.",
       erroComum: "Supor que todo erro de escrituração desequilibra o balancete.",
-      comoBancaPensa: "Cobra em caso concreto o limite teórico que o item anterior enuncia em abstrato."
+      comoBancaPensa: "Cobra em caso concreto um limite teórico do balancete."
     }
   },
   {
@@ -777,7 +777,7 @@ const QUESTOES_PCAL_LOTE63 = [
       fundamento: "Doutrina contábil — encerramento do exercício; Lei 6.404/1976, art. 187.",
       macete: "Resultado é transitória e zera. Patrimonial é permanente e continua.",
       erroComum: "Supor que o saldo das contas de resultado é transportado para o exercício seguinte.",
-      comoBancaPensa: "Cobra o mecanismo que fundamenta a classificação cobrada em outros itens."
+      comoBancaPensa: "Cobra o mecanismo que fundamenta a classificação das contas em patrimoniais e de resultado."
     }
   },
   {

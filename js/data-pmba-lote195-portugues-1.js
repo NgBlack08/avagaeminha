@@ -1299,7 +1299,7 @@ const QUESTOES_PMBA_LOTE195 = [
       fundamento: "Tipologia textual.",
       macete: "Narrar = fatos em sequência no tempo (verbos de ação, pretérito). Descrever = características (verbos de estado, adjetivos). Expor = informar ou explicar sem tomar partido. Argumentar = defender um ponto de vista. Injunção = instruir ou mandar (imperativo).",
       erroComum: "Marcar 'informativo' porque cita fatos da autora.",
-      comoBancaPensa: "Questão gêmea de outra do lote, com alternativas parecidas.",
+      comoBancaPensa: "Junta a cada rótulo uma justificativa que parece plausível; confira se o rótulo cabe no texto.",
     },
   },
   {
@@ -1404,7 +1404,7 @@ const QUESTOES_PMBA_LOTE195 = [
       fundamento: "Interpretação textual.",
       macete: "Questão de interpretação: a resposta tem de estar NO texto (dita ou logicamente implicada). Desconfie da alternativa que generaliza, inverte a relação ou traz opinião do candidato.",
       erroComum: "Marcar 'neutra' por ser descrição.",
-      comoBancaPensa: "Questão gêmea da anterior, no mesmo texto.",
+      comoBancaPensa: "Oferece alternativas que invertem a posição do autor sobre o campo e a cidade.",
     },
   },
   {
@@ -1671,7 +1671,7 @@ const QUESTOES_PMBA_LOTE195 = [
       fundamento: "Interpretação textual.",
       macete: "Questão de interpretação: a resposta tem de estar NO texto (dita ou logicamente implicada). Desconfie da alternativa que generaliza, inverte a relação ou traz opinião do candidato.",
       erroComum: "Ler 'tédio' como algo negativo e escolher o elogio da diversão.",
-      comoBancaPensa: "Questão gêmea da anterior.",
+      comoBancaPensa: "Cerca a resposta de elogios à diversão, o contrário do que o título anuncia.",
     },
   },
   {

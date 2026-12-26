@@ -288,7 +288,7 @@ const QUESTOES_PCAL_LOTE65 = [
     enunciado: "Somente mediante o uso de soluções que cifram a própria mensagem, como o S/MIME e o OpenPGP, obtém-se sigilo do conteúdo perante os servidores intermediários, uma vez que a proteção conferida pelo TLS se restringe ao trecho percorrido entre dois pontos da comunicação.",
     gabarito: "C", pegadinha: "restricao-indevida", palavraChave: "Somente mediante ... S/MIME e OpenPGP ... TLS se restringe ao trecho",
     cognitivo: {
-      motivo: "Contraexemplo: um 'somente' verdadeiro, na mesma matéria em que o item anterior generalizava indevidamente.",
+      motivo: "Contraexemplo: um 'somente' verdadeiro, em matéria na qual a banca costuma generalizar indevidamente.",
       palavraCritica: "Somente mediante",
     },
     comentario: {
@@ -577,7 +577,7 @@ const QUESTOES_PCAL_LOTE65 = [
     enunciado: "No Gmail, tanto as mensagens movidas para a lixeira quanto as classificadas como spam são excluídas automaticamente após 30 dias, sem prejuízo de o usuário restaurá-las ou apagá-las em definitivo antes desse prazo.",
     gabarito: "C", pegadinha: "troca-numerica", palavraChave: "lixeira quanto ... spam ... 30 dias",
     cognitivo: {
-      motivo: "Contraexemplo: prazo numérico exato e verdadeiro, logo após um item cujo número era inventado.",
+      motivo: "Contraexemplo: prazo numérico exato e verdadeiro.",
       palavraCritica: "após 30 dias",
     },
     comentario: {
@@ -585,7 +585,7 @@ const QUESTOES_PCAL_LOTE65 = [
       fundamento: "Políticas de retenção do Gmail para as pastas Lixeira e Spam — 30 dias.",
       macete: "Gmail: 30 dias na lixeira e 30 no spam. Mesmo prazo.",
       erroComum: "Marcar ERRADO por desconfiança generalizada de qualquer prazo em enunciado.",
-      comoBancaPensa: "Cobra o número correto logo depois de tê-lo distorcido em outro item, para separar quem sabe de quem chuta."
+      comoBancaPensa: "Cobra o número correto para separar quem sabe de quem chuta."
     }
   },
   {

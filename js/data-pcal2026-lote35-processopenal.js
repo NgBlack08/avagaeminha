@@ -237,7 +237,7 @@ const QUESTOES_PCAL_LOTE35 = [
       fundamento: "Código de Processo Penal, art. 302, IV.",
       macete: "Encontrado com indícios de autoria, sem perseguição = flagrante presumido.",
       erroComum: "Exigir perseguição para toda e qualquer modalidade de quase-flagrante.",
-      comoBancaPensa: "Consolida, na forma correta, a distinção testada de forma invertida no item anterior."
+      comoBancaPensa: "Descreve o caso e cobra a distinção correta entre flagrante presumido e impróprio."
     }
   },
 

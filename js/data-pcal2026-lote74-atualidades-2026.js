@@ -276,7 +276,7 @@ const QUESTOES_PCAL_LOTE74 = [
       palavraCritica: "operações integradas",
     },
     comentario: {
-      resolucao: "CERTO. A Secretaria de Segurança Pública de Alagoas intensificou em 2026 operações simultâneas em divisas terrestres, na faixa litorânea e por meio de setores de inteligência, com foco no desmonte de facções. A lógica é a mesma que a PEC da Segurança busca generalizar no plano nacional: integração entre órgãos em vez de atuação isolada — o que conecta este item ao bloco anterior e ao próprio conceito de Susp.",
+      resolucao: "CERTO. A Secretaria de Segurança Pública de Alagoas intensificou em 2026 operações simultâneas em divisas terrestres, na faixa litorânea e por meio de setores de inteligência, com foco no desmonte de facções. A lógica é a mesma que a PEC da Segurança busca generalizar no plano nacional: integração entre órgãos em vez de atuação isolada — o próprio conceito de Susp.",
       fundamento: "Ações da Secretaria de Segurança Pública de Alagoas, 2026.",
       macete: "Integração — divisa, litoral e inteligência atuando juntos.",
       erroComum: "Imaginar o enfrentamento a facções como ação policial isolada.",

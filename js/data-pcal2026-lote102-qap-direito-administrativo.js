@@ -2349,7 +2349,7 @@ const QUESTOES_PCAL_LOTE102 = [
       fundamento: "CF, art. 37, § 6º; STF, ARE 1.385.315 (Tema 1.237).",
       macete: "Dúvida sobre a origem do tiro em operação policial: responde o Estado.",
       erroComum: "Exigir a prova do nexo pela vítima.",
-      comoBancaPensa: "Mesmo tema do item anterior, em formato de caso.",
+      comoBancaPensa: "Cobra a tese do STF em formato de caso.",
     },
   },
 

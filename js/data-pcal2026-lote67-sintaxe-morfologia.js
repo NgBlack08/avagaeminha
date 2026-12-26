@@ -463,7 +463,7 @@ const QUESTOES_PCAL_LOTE67 = [
     enunciado: "Em \"Os investigadores retornaram exaustos ao plantão\", o termo \"exaustos\" classifica-se como adjunto adverbial de modo, por indicar a maneira como se deu o retorno.",
     gabarito: "E", pegadinha: "troca-conceito", palavraChave: "\"exaustos\" ... adjunto adverbial de modo",
     cognitivo: {
-      motivo: "Cobrar o mesmo teste do item anterior, agora com a classificação errada.",
+      motivo: "Cobrar o teste de flexão, que separa predicativo de adjunto adverbial.",
       palavraCritica: "adjunto adverbial de modo",
     },
     comentario: {

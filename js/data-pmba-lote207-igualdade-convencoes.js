@@ -448,7 +448,7 @@ const QUESTOES_PMBA_LOTE207 = [
       fundamento: "CEDAW, arts. 4.2, 6º, 8º e 12.",
       macete: "CEDAW: proteger a maternidade não discrimina; tráfico combatido inclusive por lei; saúde inclui planejamento familiar.",
       erroComum: "Marcar C por achar planejamento familiar tema sensível.",
-      comoBancaPensa: "Mesmos artigos de outra questão do lote, agora com 'exceto' e 'mas não' inventados.",
+      comoBancaPensa: "Copia os artigos e insere restrições inventadas: 'exceto' e 'mas não'.",
     },
   },
 ];

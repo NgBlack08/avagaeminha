@@ -127,7 +127,7 @@ const QUESTOES_PCAL_LOTE39 = [
       fundamento: "Lei Estadual nº 6.754/2006 (Alagoas), art. 8º, §1º.",
       macete: "Prazo de manifestação do investigado: 5 dias (Lei 6.754/2006).",
       erroComum: "Confundir com prazos de outros diplomas disciplinares.",
-      comoBancaPensa: "Cobra a literalidade correta do prazo, complementando a versão invertida testada em item anterior."
+      comoBancaPensa: "Cobra a literalidade do prazo."
     }
   },
   {

@@ -621,7 +621,7 @@ const QUESTOES_PCAL_LOTE66 = [
     enunciado: "A execução do comando SELECT * FROM OCORRENCIA LIMIT 10 OFFSET 5 retorna, no máximo, dez registros, iniciando-se a apresentação pelo sexto registro do conjunto de resultados.",
     gabarito: "C", pegadinha: "troca-numerica", palavraChave: "no máximo, dez registros ... pelo sexto registro",
     cognitivo: {
-      motivo: "Contraexemplo: os mesmos números do item anterior, agora corretamente atribuídos.",
+      motivo: "Fixar o papel de cada número: LIMIT é o teto, OFFSET é o deslocamento.",
       palavraCritica: "dez registros ... sexto registro",
     },
     comentario: {
@@ -629,7 +629,7 @@ const QUESTOES_PCAL_LOTE66 = [
       fundamento: "Padrão SQL — cláusulas LIMIT e OFFSET aplicadas a paginação.",
       macete: "OFFSET n começa em n+1. LIMIT é o teto de linhas.",
       erroComum: "Contar o OFFSET como se iniciasse no quinto registro.",
-      comoBancaPensa: "Repete o mesmo comando com atribuição correta, separando quem sabe a sintaxe de quem chuta pelo padrão do enunciado anterior."
+      comoBancaPensa: "Dá a cada número o papel correto, separando quem sabe a sintaxe de quem chuta."
     }
   },
   {
@@ -813,7 +813,7 @@ const QUESTOES_PCAL_LOTE66 = [
     enunciado: "A criação de índices em todas as colunas de uma tabela constitui prática recomendada de otimização, por assegurar ganho de desempenho em qualquer consulta que venha a ser executada sobre ela.",
     gabarito: "E", pegadinha: "generalizacao", palavraChave: "todas as colunas ... assegurar ganho ... em qualquer consulta",
     cognitivo: {
-      motivo: "Cobrar o limite do benefício da indexação, logo após o item que expôs seu custo.",
+      motivo: "Cobrar o limite do benefício da indexação.",
       palavraCritica: "todas as colunas ... qualquer consulta",
     },
     comentario: {

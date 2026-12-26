@@ -112,7 +112,7 @@ const QUESTOES_PCAL_LOTE92 = [
       fundamento: "Lógica proposicional — princípio da não contradição.",
       macete: "Proposição tem um valor só. Se parecer ter dois, mudou o tempo ou o aspecto.",
       erroComum: "Marcar ERRADO por 'Nenhuma', ou por lembrar de paradoxos que não são proposições no sentido clássico.",
-      comoBancaPensa: "Negativa absoluta verdadeira — o espelho do item anterior e mais uma contraprova do reflexo."
+      comoBancaPensa: "Negativa absoluta verdadeira: pune quem marca ERRADO por reflexo diante de 'nenhuma'."
     }
   },
   {
@@ -313,15 +313,15 @@ const QUESTOES_PCAL_LOTE92 = [
     enunciado: "Se a probabilidade de um evento ocorrer é 0,3, a de ele não ocorrer é 0,7.",
     gabarito: "C", pegadinha: "literalidade", palavraChave: "0,7",
     cognitivo: {
-      motivo: "Cobrar o complementar em item curto e correto, para povoar a faixa curta com CERTO.",
+      motivo: "Cobrar o complementar em item curto e correto.",
       palavraCritica: "não ocorrer",
     },
     comentario: {
       resolucao: "CERTO. A probabilidade do evento complementar é 1 menos a do evento: 1 − 0,3 = 0,7. A soma das probabilidades de um evento e do seu complementar é sempre 1, porque juntos esgotam o espaço amostral.",
       fundamento: "Probabilidade — evento complementar.",
       macete: "P(A) + P(não A) = 1. Sempre.",
-      erroComum: "Nenhum frequente — o item existe para calibrar o perfil de comprimento do banco, não para pegar o candidato.",
-      comoBancaPensa: "A prova real tem itens curtos e diretos como este; nosso banco quase não tinha."
+      erroComum: "Desconfiar do item por ser curto e direto demais.",
+      comoBancaPensa: "A prova real também traz itens curtos e diretos como este, sem armadilha."
     }
   },
   {
