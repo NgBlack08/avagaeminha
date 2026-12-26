@@ -36,3 +36,14 @@ test("fundamento que só cita edital ou aula não é exibido como explicação",
   assert.equal(util({}), false);
   assert.equal((app.match(/\$\{c\.fundamento \?|\$\{c\.fundamento\n/g) || []).length, 0);
 });
+
+/* Ao acaso, a certa seria a mais longa em 20% das A–E. Antes da v7.336 eram 63%. */
+test("Legislação de PE: tamanho não entrega a alternativa certa", () => {
+  const pe = Array.from(QUESTOES).filter(q => q.tipo === "ME" && /^PCPE-/.test(q.id) && q.disciplina === "Legislação Estadual (PE)");
+  const maisLonga = pe.filter(q => {
+    const certa = "ABCDE".indexOf(q.gabarito);
+    return q.alternativas.every((a, i) => i === certa || a.length < q.alternativas[certa].length);
+  });
+  assert.ok(pe.length > 100);
+  assert.ok(maisLonga.length / pe.length <= 0.25, `${maisLonga.length} de ${pe.length}`);
+});

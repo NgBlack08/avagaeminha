@@ -102,7 +102,7 @@ const QUESTOES_PCPE_LOTE305 = [
       "A promoção e a reversão não figuram entre as formas de provimento dos cargos de natureza policial previstas no estatuto.",
       "A nomeação em comissão é admitida para qualquer cargo policial, a critério da autoridade nomeante, independentemente de previsão legal específica.",
       "Os cargos vagos em classe inicial de série de classes serão providos integralmente por nomeação, vedado o provimento por acesso.",
-      "O provimento por nomeação e por acesso depende de aprovação em processo de seleção constituído de concurso público e de frequência e aproveitamento em curso de formação profissional específica para o cargo."
+      "O provimento por nomeação e por acesso depende de concurso público e de aproveitamento em curso de formação profissional específica para o cargo."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -138,7 +138,7 @@ const QUESTOES_PCPE_LOTE305 = [
     "enunciado": "A Lei n.º 6.425/1972 disciplina o processo de seleção para ingresso nos cargos policiais civis do Estado de Pernambuco, conjugando concurso público e curso de formação profissional.\n\nAcerca desse processo, assinale a opção correta.",
     "alternativas": [
       "O processo de seleção inicia-se com a inscrição definitiva do candidato e encerra-se com a conclusão do curso de formação profissional.",
-      "O exame psicotécnico será realizado por entidade credenciada, estranha ao serviço público, com no mínimo cinco anos de experiência em recrutamento de pessoal, ao passo que as provas serão elaboradas e corrigidas por comissão examinadora designada pelo Secretário da Segurança Pública e aplicadas pela Academia de Polícia Civil.",
+      "O exame psicotécnico será realizado por entidade credenciada, estranha ao serviço público, com no mínimo cinco anos de experiência em recrutamento de pessoal.",
       "O concurso público de provas, ou de provas e títulos, destina-se diretamente ao provimento do cargo, sendo o curso de formação etapa facultativa, posterior à posse.",
       "A nomeação observará a ordem de classificação obtida exclusivamente no curso de formação, desconsiderando-se a nota alcançada no concurso público.",
       "Todos os candidatos aprovados no concurso serão admitidos no curso de formação profissional, independentemente do número de vagas do curso constante do edital."
@@ -151,7 +151,7 @@ const QUESTOES_PCPE_LOTE305 = [
       "palavraCritica": "conjugando concurso público e curso de formação profissional"
     },
     "comentario": {
-      "resolucao": "B. A lei determina que o psicotécnico seja feito por entidade credenciada estranha ao serviço público com ao menos cinco anos de experiência, e que as provas sejam elaboradas e corrigidas por comissão designada pelo Secretário e aplicadas pela Academia.\n\nAlternativa por alternativa:\nA) Errada: O processo começa com o edital e termina com a nomeação.\nB) Certa: Transcreve o § 1º do art. 8º.\nC) Errada: O concurso é apenas para admissão ao curso de formação.\nD) Errada: A classificação considera a média da nota do concurso com a média global do curso.\nE) Errada: Admitem-se no curso só tantos quantas as vagas do curso previstas no edital.",
+      "resolucao": "B. A lei determina que o psicotécnico seja feito por entidade credenciada estranha ao serviço público com ao menos cinco anos de experiência, e que as provas sejam elaboradas e corrigidas por comissão designada pelo Secretário e aplicadas pela Academia.\n\nAlternativa por alternativa:\nA) Errada: O processo começa com o edital e termina com a nomeação.\nB) Certa: Reproduz a primeira parte do § 1º do art. 8º.\nC) Errada: O concurso é apenas para admissão ao curso de formação.\nD) Errada: A classificação considera a média da nota do concurso com a média global do curso.\nE) Errada: Admitem-se no curso só tantos quantas as vagas do curso previstas no edital.",
       "fundamento": "Arts. 7º a 9º: concurso, curso e classificação\n\nLei estadual 6.425/1972, art. 8º, § 1º: “O exame psicotécnico será realizado por entidade credenciada, estranha ao serviço público, que tenha, no mínimo, 05 (cinco) anos de experiência em atividade de recrutamento de pessoal e as provas do concurso público serão elaboradas e corrigidas por comissão examinadora, designada pelo Secretário da Segurança Pública, e aplicadas pela Academia de Polícia Civil.” Lei estadual 6.425/1972, art. 7º, § 2º: “O processo de seleção se inicia com o edital do concurso e se encerra com a nomeação do candidato.”",
       "macete": "Edital abre; nomeação fecha.",
       "erroComum": "Achar que o concurso já provê o cargo.",
@@ -215,7 +215,7 @@ const QUESTOES_PCPE_LOTE305 = [
     "probReaparecer": 0.65,
     "enunciado": "Marina, aprovada no concurso e no curso de formação para o cargo efetivo de agente de polícia civil do Estado de Pernambuco, foi nomeada e está prestes a tomar posse. À luz da Lei n.º 6.425/1972, assinale a opção correta acerca da posse de Marina.",
     "alternativas": [
-      "Além dos requisitos gerais, exige-se de Marina, por se tratar de cargo de provimento efetivo, temperamento adequado ao exercício da função policial, apurado em exame psicotécnico realizado através da Academia de Polícia Civil.",
+      "Além dos requisitos gerais, exige-se de Marina temperamento adequado ao exercício da função policial, apurado em exame psicotécnico.",
       "Para a posse, exige-se idade mínima de vinte e um anos completos, mesmo patamar fixado como idade mínima para a inscrição no concurso.",
       "A boa saúde física e psíquica não é requisito para a posse, uma vez que a aptidão física já foi verificada em exames durante o concurso.",
       "A competência para dar posse a Marina é do Secretário da Segurança Pública, autoridade a quem a lei reserva a posse em todos os cargos policiais.",
@@ -256,7 +256,7 @@ const QUESTOES_PCPE_LOTE305 = [
     "alternativas": [
       "O policial civil que se invalidar definitivamente em razão de serviço será aposentado com os vencimentos do próprio cargo, vedada qualquer promoção por esse motivo.",
       "O policial civil que, em situação de incapacidade definitiva para a atividade fim decorrente de deficiência, optar pela readaptação em atividade administrativa fará jus, ainda assim, à promoção ao padrão imediatamente superior.",
-      "A pensão especial devida aos beneficiários do policial civil que falecer em consequência de ferimentos recebidos em luta contra malfeitores equivale à remuneração do padrão imediatamente superior ao do policial falecido e é concedida sem prejuízo da pensão devida pelo órgão previdenciário estadual.",
+      "A pensão especial dos beneficiários do policial civil morto em luta contra malfeitores equivale à remuneração do padrão imediatamente superior ao dele, sem prejuízo da pensão previdenciária estadual.",
       "O policial civil poderá ser posto à disposição de órgãos federais, estaduais ou municipais por prazo indeterminado, para exercer quaisquer atividades, a critério do Secretário da Segurança Pública.",
       "A promoção decorrente de invalidez definitiva em razão do serviço é considerada para efeito de alternância dos critérios de promoção."
     ],
@@ -333,7 +333,7 @@ const QUESTOES_PCPE_LOTE305 = [
     "enunciado": "Acerca das vantagens que podem ser conferidas ao funcionário policial civil, além do vencimento, nos termos da Lei n.º 6.425/1972, assinale a opção correta.",
     "alternativas": [
       "A ajuda de custo destina-se ao ressarcimento das despesas de viagem, nova instalação e transporte, podendo alcançar até três meses de vencimento.",
-      "A ajuda de custo será concedida ao policial que passar a ter exercício em nova sede ou que tenha sido designado para missão ou estudo fora de sua sede, inclusive no estrangeiro, e será paga adiantadamente ou, se o policial preferir, na nova sede.",
+      "A ajuda de custo será concedida ao policial que passar a ter exercício em nova sede ou for designado para missão ou estudo fora de sua sede, inclusive no estrangeiro.",
       "As diárias devidas ao policial que se deslocar de sua sede em objeto de serviço, missão oficial ou estudo são arbitradas com base no salário mínimo do local de origem do funcionário.",
       "O auxílio-acidente corresponde a valor fixo mensal, devido ao funcionário acidentado em serviço independentemente da comprovação das despesas médico-hospitalares.",
       "Para a concessão do auxílio-acidente, basta que o acidente em serviço seja atestado pelo chefe do órgão de lotação do funcionário, dispensada qualquer homologação superior."
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE305 = [
       "palavraCritica": "Acerca das vantagens que podem ser conferidas ao funcionário policial civil"
     },
     "comentario": {
-      "resolucao": "B. A ajuda de custo é devida ao policial que passa a ter exercício em nova sede ou é designado para missão ou estudo fora dela, inclusive no exterior, e é paga adiantadamente ou na nova sede, se o policial preferir.\n\nAlternativa por alternativa:\nA) Errada: A ajuda não inclui transporte e não excede um mês de vencimento.\nB) Certa: Soma o caput e o § 2º do art. 18.\nC) Errada: As diárias têm por base o maior salário mínimo do local de destino.\nD) Errada: O auxílio-acidente corresponde às despesas médico-hospitalares, que devem ser comprovadas.\nE) Errada: O acidente atestado pelo chefe deve ser homologado pelo Secretário.",
+      "resolucao": "B. A ajuda de custo é devida ao policial que passa a ter exercício em nova sede ou é designado para missão ou estudo fora dela, inclusive no exterior, e é paga adiantadamente ou na nova sede, se o policial preferir.\n\nAlternativa por alternativa:\nA) Errada: A ajuda não inclui transporte e não excede um mês de vencimento.\nB) Certa: Reproduz o caput do art. 18.\nC) Errada: As diárias têm por base o maior salário mínimo do local de destino.\nD) Errada: O auxílio-acidente corresponde às despesas médico-hospitalares, que devem ser comprovadas.\nE) Errada: O acidente atestado pelo chefe deve ser homologado pelo Secretário.",
       "fundamento": "Arts. 18, 19 e 21: vantagens\n\nLei estadual 6.425/1972, art. 18: “A ajuda de custo será concedida ao policial que passar a ter exercício em nova sede, ou que tenha sido designado para missão ou estudo fora da sua sede, inclusive, no estrangeiro.” Lei estadual 6.425/1972, art. 18, § 1º: “A ajuda de custo destina-se ao ressarcimento das despesas de viagem e nova instalação, exceto as de transporte, e, não excederá de um mês de vencimento.” Lei estadual 6.425/1972, art. 18, § 2º: “A ajuda de custo será paga adiantadamente ao funcionário policial ou, se este o preferir, na nova sede.”",
       "macete": "Ajuda de custo: até um mês, sem transporte.",
       "erroComum": "Trocar o salário mínimo do destino pelo de origem.",

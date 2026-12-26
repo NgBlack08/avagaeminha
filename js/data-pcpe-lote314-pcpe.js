@@ -24,7 +24,7 @@ const QUESTOES_PCPE_LOTE314 = [
       "Como a detenção excede quarenta e oito horas, ela será cumprida na residência do funcionário, com perda proporcional dos vencimentos.",
       "A ordem de detenção deverá ser entregue ao investigador exclusivamente por funcionário de categoria superior à sua, e dela constarão apenas o motivo e o local de cumprimento.",
       "O período de detenção começa a correr da data de publicação da ordem, e o tempo de cumprimento é computado normalmente nos assentamentos funcionais do servidor.",
-      "Durante a detenção cumprida na sede da Secretaria da Segurança Pública, o investigador não poderá ser incumbido de qualquer atividade, mas poderá receber visitas de familiares em horário determinado pelo titular da Pasta."
+      "Detido na sede da Secretaria, o investigador não poderá ser incumbido de qualquer atividade, mas poderá receber visitas de familiares em horário determinado."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -60,7 +60,7 @@ const QUESTOES_PCPE_LOTE314 = [
     "enunciado": "Um agente de polícia civil cumpria detenção disciplinar quando sobreveio situação de emergência que levou o Secretário da Segurança Pública a fazer cessar a medida. Em outro caso, um comissário de polícia, ao receber ordem de detenção disciplinar, recusou-se a cumpri-la.\n\nConsiderando essas situações hipotéticas e o disposto na Lei n.º 6.425/1972, assinale a opção correta.",
     "alternativas": [
       "Se o Secretário tiver determinado a interrupção da detenção, a pena será consignada nos assentamentos do agente como cumprida integralmente.",
-      "Se o Secretário tiver determinado a suspensão da detenção, a pena será consignada nos assentamentos do agente como cumprida integralmente; se tiver determinado a interrupção, o agente voltará a cumprir a penalidade até o seu final, cessados os motivos da medida.",
+      "Se o Secretário tiver determinado a interrupção da detenção, o agente voltará a cumprir a penalidade até o seu final, cessados os motivos da medida.",
       "A recusa do comissário configura transgressão de natureza leve, punível com repreensão, por não ter havido início do cumprimento da detenção.",
       "A interrupção ou a suspensão da detenção disciplinar pode ser determinada por qualquer autoridade competente para aplicar a pena de suspensão, inclusive o delegado de polícia.",
       "Em vez de converter a suspensão em detenção, a Administração pode convertê-la em multa, hipótese em que o funcionário fica dispensado de comparecer ao serviço, com desconto integral do vencimento diário."
@@ -101,7 +101,7 @@ const QUESTOES_PCPE_LOTE314 = [
       "A ofensa física a pessoa, praticada pelo policial em serviço, enseja a pena de demissão ainda que o agente tenha atuado no estrito cumprimento do dever legal.",
       "A falta ao serviço, sem causa justificada, por trinta dias interpolados durante o período de doze meses enseja a pena de demissão.",
       "A destituição de função tem por fundamento a prática de crime contra a Administração Pública pelo ocupante da função.",
-      "A reincidência em falta que deu origem à aplicação da pena de suspensão por trinta dias ou de detenção disciplinar enseja a pena de demissão, cujo ato mencionará sempre a causa da penalidade.",
+      "A reincidência em falta que deu origem à pena de suspensão por trinta dias ou de detenção disciplinar enseja a pena de demissão.",
       "A contumácia na prática de transgressões disciplinares somente autoriza a demissão quando as transgressões reiteradas forem de natureza grave."
     ],
     "gabarito": "D",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE314 = [
       "palavraCritica": "pena de demissão e da destituição de função"
     },
     "comentario": {
-      "resolucao": "D. A reincidência em falta que motivou suspensão de trinta dias ou detenção disciplinar é causa de demissão, e o ato demissório sempre indica a causa. As outras opções suprimem excludentes, reduzem o número de faltas ou trocam o fundamento da destituição de função.\n\nAlternativa por alternativa:\nA) Errada: A ofensa física em serviço é excepcionada pela legítima defesa e pelo estrito cumprimento do dever legal.\nB) Errada: A falta que demite é de sessenta dias interpolados em doze meses, e não trinta.\nC) Errada: A destituição de função tem por fundamento a falta de exação no cumprimento do dever (art. 48).\nD) Certa: Reincidência nessas penas acarreta demissão, e o ato menciona a causa.\nE) Errada: A contumácia em transgressões autoriza a demissão qualquer que seja a natureza delas.",
+      "resolucao": "D. A reincidência em falta que motivou suspensão de trinta dias ou detenção disciplinar é causa de demissão, e o ato demissório sempre indica a causa. As outras opções suprimem excludentes, reduzem o número de faltas ou trocam o fundamento da destituição de função.\n\nAlternativa por alternativa:\nA) Errada: A ofensa física em serviço é excepcionada pela legítima defesa e pelo estrito cumprimento do dever legal.\nB) Errada: A falta que demite é de sessenta dias interpolados em doze meses, e não trinta.\nC) Errada: A destituição de função tem por fundamento a falta de exação no cumprimento do dever (art. 48).\nD) Certa: Reincidência nessas penas acarreta demissão (art. 49, X).\nE) Errada: A contumácia em transgressões autoriza a demissão qualquer que seja a natureza delas.",
       "fundamento": "Arts. 48 a 50 da Lei 6.425/1972\n\nLei estadual 6.425/1972, art. 49, X: “X - reincidência em falta que deu origem à aplicação das penas de suspensão por trinta (30) dias ou detenção disciplinar”. O art. 50 determina: “O ato de demissão mencionará sempre a causa da penalidade”. O art. 48 dispõe que “A destituição de função terá por fundamento a falta de exação no cumprimento do dever”. O art. 49 lista ainda crimes, abandono do cargo, insubordinação grave e outras causas.",
       "macete": "Reincidiu em suspensão de 30 ou detenção: demissão.",
       "erroComum": "Esquecer as excludentes da ofensa física praticada em serviço.",
@@ -178,7 +178,7 @@ const QUESTOES_PCPE_LOTE314 = [
     "alternativas": [
       "A suspensão preventiva do escrivão poderá ser imposta pelo delegado titular da delegacia em que ele estiver lotado, pelo prazo de até trinta dias.",
       "A suspensão preventiva poderá ser convertida em detenção disciplinar preventiva por ordem verbal do Chefe de Gabinete, independentemente das circunstâncias do caso.",
-      "A suspensão preventiva e a detenção disciplinar preventiva poderão ser prorrogadas até noventa dias, após o que cessarão seus efeitos, ainda que o processo a que o escrivão responde não esteja concluído.",
+      "A suspensão preventiva do escrivão poderá ser prorrogada até noventa dias, após o que cessarão seus efeitos, ainda que o processo não esteja concluído.",
       "A detenção disciplinar preventiva segue rito próprio, distinto do previsto no estatuto para a detenção disciplinar aplicada como pena.",
       "A suspensão preventiva pode ser imposta, de início, por até sessenta dias, prazo que dispensa prorrogação durante a apuração."
     ],
@@ -219,7 +219,7 @@ const QUESTOES_PCPE_LOTE314 = [
       "Os titulares de delegacias e os delegados de polícia são competentes para instaurar o processo disciplinar contra os policiais a eles subordinados.",
       "O processo disciplinar é dispensável para a aplicação da pena de demissão quando a falta for confessada pelo funcionário.",
       "A simples alegação de injustiça da penalidade constitui fundamento suficiente para a revisão do processo disciplinar.",
-      "A sindicância será instaurada quando as irregularidades não se revelarem evidentes ou quando for incerta a sua autoria, e será procedida por dois funcionários policiais designados mediante despacho da autoridade que determinar a sua inauguração."
+      "A sindicância será instaurada quando as irregularidades não se revelarem evidentes ou quando for incerta a sua autoria."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE314 = [
       "palavraCritica": "processo disciplinar e de sua revisão"
     },
     "comentario": {
-      "resolucao": "E. A sindicância é instaurada quando as irregularidades não são evidentes ou a autoria é incerta, e é conduzida por dois funcionários policiais designados por despacho da autoridade que a determinar. Ela integra o processo disciplinar junto com o inquérito disciplinar.\n\nAlternativa por alternativa:\nA) Errada: O processo disciplinar compreende a sindicância e o inquérito disciplinar.\nB) Errada: Delegados e titulares de delegacia não estão entre os que podem instaurar o processo (art. 57).\nC) Errada: O processo disciplinar precede a demissão, sem exceção para falta confessada.\nD) Errada: A simples alegação de injustiça da penalidade não fundamenta revisão (art. 71).\nE) Certa: Reproduz o art. 60 sobre quando e por quem se faz a sindicância.",
+      "resolucao": "E. A sindicância é instaurada quando as irregularidades não são evidentes ou a autoria é incerta, e é conduzida por dois funcionários policiais designados por despacho da autoridade que a determinar. Ela integra o processo disciplinar junto com o inquérito disciplinar.\n\nAlternativa por alternativa:\nA) Errada: O processo disciplinar compreende a sindicância e o inquérito disciplinar.\nB) Errada: Delegados e titulares de delegacia não estão entre os que podem instaurar o processo (art. 57).\nC) Errada: O processo disciplinar precede a demissão, sem exceção para falta confessada.\nD) Errada: A simples alegação de injustiça da penalidade não fundamenta revisão (art. 71).\nE) Certa: Reproduz a primeira parte do art. 60, sobre quando se instaura a sindicância.",
       "fundamento": "Arts. 56 a 60 e 71 da Lei 6.425/1972\n\nLei estadual 6.425/1972, art. 60: “A sindicância será instaurada quando as irregularidades de que trata o artigo 56 não se revelarem evidentes ou quando for incerta a sua autoria e será procedida por dois funcionários policiais designados mediante despacho da autoridade que determinar a sua inauguração”. O art. 57 reserva a instauração ao Governador, ao Secretário, ao Chefe de Gabinete e às autoridades do art. 52, IV; o art. 58 exige processo antes da demissão e da suspensão acima de quinze dias.",
       "macete": "Dúvida na falta ou no autor: sindicância.",
       "erroComum": "Estender aos delegados a competência para instaurar o processo.",
@@ -255,7 +255,7 @@ const QUESTOES_PCPE_LOTE314 = [
     "enunciado": "Acerca da Comissão Permanente de Disciplina, responsável pelo inquérito disciplinar no regime da Lei n.º 6.425/1972, assinale a opção correta.",
     "alternativas": [
       "A Comissão Permanente de Disciplina é composta de cinco membros, obrigatoriamente funcionários policiais bacharéis em direito, designados pelo Conselho Superior de Polícia.",
-      "Quando o indiciado for hierarquicamente superior aos membros das Comissões Permanentes de Disciplina, o Secretário da Segurança Pública constituirá, mediante portaria, Comissão Especial de Inquérito integrada por membros de hierarquia igual ou superior à daquele.",
+      "Se o indiciado for superior hierárquico dos membros da comissão, será constituída Comissão Especial, com membros de hierarquia igual ou superior à dele.",
       "Os membros da Comissão Permanente de Disciplina têm mandato de dois anos, vedada a sua designação para o período de mandato subsequente.",
       "Acolhida a arguição de suspeição de um dos membros, este perderá o mandato e será substituído em todos os processos em curso na comissão.",
       "A perda dos prazos legais pelos membros da comissão acarreta a perda do mandato, mas não impede que sejam reconduzidos no mandato seguinte."
@@ -296,7 +296,7 @@ const QUESTOES_PCPE_LOTE314 = [
       "O Conselho Superior de Polícia é órgão deliberativo e executivo, competente para aplicar diretamente a pena de demissão aos policiais civis.",
       "O Conselho é presidido pelo Governador do Estado, cabendo ao Secretário da Segurança Pública a vice-presidência.",
       "As reuniões do Conselho exigem a presença de dois terços de seus membros, e suas decisões são tomadas em sessão pública, por unanimidade.",
-      "Extraordinariamente, e por convocação de seu Presidente, o Conselho se reunirá como Tribunal de Ética para dar parecer, a pedido de Comissão Permanente de Disciplina, sobre conduta ou atos de funcionário policial, a fim de instruir processos disciplinares.",
+      "O Conselho se reunirá, extraordinariamente, como Tribunal de Ética, para dar parecer, a pedido de Comissão Permanente de Disciplina, sobre conduta de funcionário policial.",
       "Compete ao Conselho examinar, julgar e aprovar a concessão da Medalha do Mérito Policial, honraria destinada exclusivamente a funcionários policiais civis, vedada sua concessão a outras personalidades."
     ],
     "gabarito": "D",
@@ -374,7 +374,7 @@ const QUESTOES_PCPE_LOTE314 = [
       "Fingir estar doente com o propósito de furtar-se ao cumprimento de suas obrigações funcionais.",
       "Faltar com a verdade, por malícia ou má-fé, no exercício de suas funções.",
       "Apresentar-se ao serviço em estado de embriaguez.",
-      "Submeter a maus-tratos preso que esteja sob sua guarda ou empregar violência desnecessária no exercício da função policial.",
+      "Maltratar preso sob sua guarda ou usar de violência desnecessária na função policial.",
       "Tratar os colegas de trabalho e o público em geral sem urbanidade."
     ],
     "gabarito": "D",
@@ -413,7 +413,7 @@ const QUESTOES_PCPE_LOTE314 = [
       "A conversão poderia ter sido determinada pelo chefe de gabinete da Secretaria da Segurança Pública, mediante ordem verbal.",
       "Durante a detenção, o agente perderá os vencimentos correspondentes aos dias de cumprimento da penalidade.",
       "Como a detenção excede quarenta e oito horas, ela deverá ser cumprida na residência do agente.",
-      "O período de detenção começará a correr a partir do momento em que o agente for recolhido ao local de cumprimento, e esse período não será computado para nenhum efeito em seus assentamentos funcionais.",
+      "O período de detenção correrá do recolhimento do agente ao local de cumprimento e não será computado em seus assentamentos funcionais.",
       "Durante o cumprimento, o agente poderá ser incumbido de atividades administrativas internas, desde que compatíveis com o local em que estiver recolhido."
     ],
     "gabarito": "D",

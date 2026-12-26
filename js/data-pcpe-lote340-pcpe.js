@@ -24,7 +24,7 @@ const QUESTOES_PCPE_LOTE340 = [
       "Nos municípios que não disponham de delegado de polícia de carreira, admite-se que sargento da polícia militar exerça, em caráter excepcional, as funções de delegado de polícia.",
       "As polícias civis são dirigidas por delegados de polícia, sendo facultado ao governador nomear para a chefia da instituição pessoa estranha à carreira, desde que bacharel em direito.",
       "A qualificação das funções de apuração de infrações penais como exclusivas de Estado torna a investigação criminal atribuição exclusiva da polícia civil, afastando o poder investigatório do Ministério Público.",
-      "Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares, cabendo a chefia da instituição a delegado de polícia em atividade da classe mais elevada, nomeado pelo governador."
+      "As polícias civis são dirigidas por delegados de carreira, e a chefia da instituição cabe a delegado em atividade da classe mais elevada, nomeado pelo governador."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE340 = [
       "palavraCritica": "funções de polícia judiciária e a apuração de infrações penais exercidas"
     },
     "comentario": {
-      "resolucao": "E. A opção correta reúne o art. 144, § 4º, da CF com a regra de chefia: polícias civis dirigidas por delegados de carreira, com polícia judiciária e apuração de infrações, exceto militares. A chefia cabe a delegado em atividade da classe mais elevada, nomeado pelo governador, como prevê a Lei Orgânica Nacional.\n\nAlternativa por alternativa:\nA) Errada: As infrações militares ficam fora da competência das polícias civis.\nB) Errada: Militar não exerce as funções de delegado, nem em caráter excepcional.\nC) Errada: A direção das polícias civis é reservada a delegado de carreira.\nD) Errada: Exclusiva de Estado não significa exclusiva da polícia civil.\nE) Certa: Texto constitucional somado à chefia por delegado da classe final.",
+      "resolucao": "E. A opção correta reúne o art. 144, § 4º, da CF com a regra de chefia: polícias civis dirigidas por delegados de carreira. A chefia cabe a delegado em atividade da classe mais elevada, nomeado pelo governador, como prevê a Lei Orgânica Nacional.\n\nAlternativa por alternativa:\nA) Errada: As infrações militares ficam fora da competência das polícias civis.\nB) Errada: Militar não exerce as funções de delegado, nem em caráter excepcional.\nC) Errada: A direção das polícias civis é reservada a delegado de carreira.\nD) Errada: Exclusiva de Estado não significa exclusiva da polícia civil.\nE) Certa: Texto constitucional somado à chefia por delegado da classe final.",
       "fundamento": "CF, art. 144, § 4º\n\nCF, art. 144, § 4º: “Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares”. LC estadual 317/2015, art. 1º: “O cargo, as funções de polícia judiciária e a apuração de infrações penais exercidas pelo Delegado de Polícia são de natureza jurídica e policial, essenciais e exclusivas de Estado”. A Lei 14.735/2023, ao tratar da chefia, exige delegado de polícia em atividade, da classe mais elevada, nomeado pelo governador. O § 6º do art. 144 ainda subordina as polícias civis aos governadores. A qualificação como exclusivas de Estado impede a delegação a particulares, sem eliminar o poder investigatório do Ministério Público.",
       "macete": "Civil: delegado de carreira dirige, infração militar fica fora.",
       "erroComum": "Trocar o 'exceto as militares' por 'inclusive'.",
@@ -101,7 +101,7 @@ const QUESTOES_PCPE_LOTE340 = [
       "O cargo de delegado de polícia pode ser ocupado por graduado em qualquer curso superior, desde que comprovados três anos de atividade policial.",
       "A lei federal assegura ao delegado de polícia tratamento remuneratório idêntico ao conferido aos magistrados e aos membros do Ministério Público.",
       "A lei federal assegura ao delegado de polícia tratamento protocolar idêntico apenas ao dispensado aos magistrados, excluídos os advogados e os membros da Defensoria Pública.",
-      "O cargo de delegado de polícia é privativo de bacharel em direito, devendo-lhe ser dispensado o mesmo tratamento protocolar que recebem os magistrados, os membros da Defensoria Pública e do Ministério Público e os advogados.",
+      "O cargo é privativo de bacharel em direito, e seu ocupante deve receber o mesmo tratamento protocolar dispensado aos magistrados e aos advogados.",
       "Ao exigir diploma de bacharel em direito, a lei estadual converteu a carreira de delegado de polícia em carreira jurídica para todos os efeitos, inclusive remuneratórios."
     ],
     "gabarito": "D",
@@ -112,7 +112,7 @@ const QUESTOES_PCPE_LOTE340 = [
       "palavraCritica": "exigir diploma de bacharel em direito para o ingresso"
     },
     "comentario": {
-      "resolucao": "D. A Lei 12.830/2013 torna o cargo privativo de bacharel em Direito e assegura o mesmo tratamento protocolar de magistrados, defensores, membros do Ministério Público e advogados. Tratamento protocolar é questão de forma, não de remuneração.\n\nAlternativa por alternativa:\nA) Errada: O diploma exigido é o de bacharel em Direito, não qualquer curso superior.\nB) Errada: A lei não assegura identidade de remuneração com magistrados ou promotores.\nC) Errada: O tratamento protocolar também alcança advogados e defensores.\nD) Certa: Reproduz o art. 3º da lei federal.\nE) Errada: O diploma não converte o cargo em carreira jurídica para todos os efeitos.",
+      "resolucao": "D. A Lei 12.830/2013 torna o cargo privativo de bacharel em Direito e assegura o mesmo tratamento protocolar de magistrados, defensores, membros do Ministério Público e advogados. Tratamento protocolar é questão de forma, não de remuneração.\n\nAlternativa por alternativa:\nA) Errada: O diploma exigido é o de bacharel em Direito, não qualquer curso superior.\nB) Errada: A lei não assegura identidade de remuneração com magistrados ou promotores.\nC) Errada: O tratamento protocolar também alcança advogados e defensores.\nD) Certa: Reproduz, em parte, o art. 3º da lei federal.\nE) Errada: O diploma não converte o cargo em carreira jurídica para todos os efeitos.",
       "fundamento": "Lei 12.830/2013, art. 3º\n\nLei 12.830/2013, art. 3º: “O cargo de delegado de polícia é privativo de bacharel em Direito, devendo-lhe ser dispensado o mesmo tratamento protocolar que recebem os magistrados, os membros da Defensoria Pública e do Ministério Público e os advogados”. LC estadual 317/2015, art. 2º: “O ingresso no cargo de Delegado de Polícia dar-se-á sempre na faixa e na classe iniciais, mediante prévia aprovação em concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil, sendo exigido diploma de bacharel em Direito e, no mínimo, 3 (três) anos de atividade jurídica ou policial, comprovados no ato da posse”. A igualdade é protocolar: não alcança subsídio, teto ou garantias funcionais, que dependem de previsão constitucional. A lei estadual acrescenta três anos de atividade jurídica ou policial, comprovados na posse.",
       "macete": "Protocolo igual, salário não.",
       "erroComum": "Confundir tratamento protocolar com isonomia remuneratória.",
@@ -179,7 +179,7 @@ const QUESTOES_PCPE_LOTE340 = [
       "A garantia equivale à independência funcional, razão pela qual a polícia civil de Pernambuco deixa de subordinar-se ao governador do estado no que se refere à atividade investigativa.",
       "A garantia autoriza o delegado de polícia a interpretar o ordenamento jurídico segundo sua convicção pessoal, sendo dispensável a exposição dos motivos que o levaram às suas conclusões.",
       "Por força dessa garantia, a Constituição do Estado pode conferir à polícia civil autonomia administrativa e financeira nos mesmos moldes assegurados ao Poder Judiciário.",
-      "A garantia convive com a subordinação da polícia civil ao governador do estado, pois o STF reconhece não ter sido conferida aos delegados de polícia a garantia da independência funcional atribuída a magistrados, membros do Ministério Público e defensores públicos.",
+      "A garantia convive com a subordinação da polícia civil ao governador do estado, pois não equivale à independência funcional atribuída a magistrados e membros do Ministério Público.",
       "A garantia restringe-se à formação do convencimento do delegado de polícia no momento do indiciamento, não alcançando o exercício de suas demais atribuições."
     ],
     "gabarito": "D",
@@ -215,7 +215,7 @@ const QUESTOES_PCPE_LOTE340 = [
     "probReaparecer": 0.65,
     "enunciado": "Em inquérito policial que apura crime de estelionato, o juiz, ao apreciar pedido de dilação de prazo, determinou que o delegado de polícia Otávio indiciasse o investigado. Otávio, contudo, entendia não haver elementos suficientes de autoria.\n\nConsiderando a Lei Complementar estadual n.º 317/2015, a Lei federal n.º 12.830/2013 e a jurisprudência do STJ, assinale a opção correta.",
     "alternativas": [
-      "O indiciamento é ato privativo do delegado de polícia, realizado por ato fundamentado mediante análise técnico-jurídica do fato, não cabendo ao magistrado requisitá-lo, sob pena de violação ao sistema acusatório.",
+      "O indiciamento é ato privativo e fundamentado do delegado de polícia, não cabendo ao magistrado requisitá-lo, sob pena de violação ao sistema acusatório.",
       "Otávio deve cumprir a determinação, pois o indiciamento é ato vinculado que se aperfeiçoa por requisição judicial, independentemente do convencimento da autoridade policial.",
       "O indiciamento pode ser requisitado pelo Ministério Público, que, sem ele, não está autorizado a oferecer denúncia.",
       "O indiciamento constitui juízo conclusivo de culpa, motivo pelo qual somente pode ser realizado após o recebimento da denúncia.",
@@ -297,7 +297,7 @@ const QUESTOES_PCPE_LOTE340 = [
       "O concurso público para o cargo pretendido por Bruno poderá ser apenas de provas, dispensada a etapa de títulos a critério da administração.",
       "Para o ingresso, admite-se diploma de bacharel em direito ou de qualquer outro curso superior acompanhado de especialização em ciências criminais.",
       "A participação da Ordem dos Advogados do Brasil no concurso é facultativa e depende de convênio celebrado com a Secretaria de Defesa Social.",
-      "O ingresso exige prévia aprovação em concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil, diploma de bacharel em direito e, no mínimo, três anos de atividade jurídica ou policial."
+      "Exigem-se concurso de provas e títulos, diploma de bacharel em direito e, no mínimo, três anos de atividade jurídica ou policial."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -307,7 +307,7 @@ const QUESTOES_PCPE_LOTE340 = [
       "palavraCritica": "pretende ingressar no cargo de delegado de polícia"
     },
     "comentario": {
-      "resolucao": "E. O ingresso é sempre na faixa e classe iniciais, por concurso de provas e títulos com participação da OAB, diploma em Direito e três anos de atividade jurídica ou policial.\n\nAlternativa por alternativa:\nA) Errada: O ingresso se dá sempre na faixa e classe iniciais.\nB) Errada: O concurso deve ser de provas e títulos, sem dispensa da segunda fase.\nC) Errada: Só o bacharelado em Direito é admitido, sem substituição por especialização.\nD) Errada: A participação da OAB é obrigatória, sem convênio facultativo.\nE) Certa: Reúne todos os requisitos do art. 2º.",
+      "resolucao": "E. O ingresso é sempre na faixa e classe iniciais, por concurso de provas e títulos com participação da OAB, diploma em Direito e três anos de atividade jurídica ou policial.\n\nAlternativa por alternativa:\nA) Errada: O ingresso se dá sempre na faixa e classe iniciais.\nB) Errada: O concurso deve ser de provas e títulos, sem dispensa da segunda fase.\nC) Errada: Só o bacharelado em Direito é admitido, sem substituição por especialização.\nD) Errada: A participação da OAB é obrigatória, sem convênio facultativo.\nE) Certa: Reúne requisitos do art. 2º.",
       "fundamento": "LC 317, art. 2º\n\nLC estadual 317/2015, art. 2º: “O ingresso no cargo de Delegado de Polícia dar-se-á sempre na faixa e na classe iniciais, mediante prévia aprovação em concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil, sendo exigido diploma de bacharel em Direito e, no mínimo, 3 (três) anos de atividade jurídica ou policial, comprovados no ato da posse”. O parágrafo único afasta a exigência dos três anos apenas para concurso iniciado antes da vigência da lei complementar. A Lei 14.735/2023, art. 20, §§ 3º e 4º, confirma o triênio e a participação da OAB em todas as fases do certame.",
       "macete": "Faixa inicial, provas e títulos, OAB, Direito, 3 anos.",
       "erroComum": "Esquecer que títulos são obrigatórios.",
@@ -411,7 +411,7 @@ const QUESTOES_PCPE_LOTE340 = [
     "enunciado": "Projeto de lei de iniciativa do governador de Pernambuco pretende permitir que escrivães de polícia com mais de dez anos de serviço e bacharéis em direito sejam investidos no cargo de delegado de polícia, em classe intermediária da carreira, mediante aprovação em curso interno de capacitação, sem a realização de novo concurso público.\n\nÀ luz da Lei Complementar estadual n.º 317/2015 e da jurisprudência do STF, assinale a opção correta.",
     "alternativas": [
       "A proposta é válida, pois os escrivães já integram a polícia civil e a experiência policial acumulada supre a exigência de concurso público específico para o cargo de delegado.",
-      "A proposta é incompatível com a lei estadual, que determina o ingresso sempre na faixa e na classe iniciais mediante prévia aprovação em concurso público, e com a Súmula Vinculante 43, que veda a investidura sem concurso em cargo que não integra a carreira em que o servidor foi anteriormente investido.",
+      "A proposta é inválida, pois a investidura em cargo de outra carreira exige concurso público específico, e o ingresso no cargo de delegado ocorre sempre na classe inicial.",
       "A proposta é válida quanto à dispensa de concurso, mas inválida quanto à classe, pois os escrivães deveriam ser investidos na classe inicial do cargo de delegado de polícia.",
       "A proposta é válida, pois a vedação ao provimento derivado de cargos públicos alcança apenas os servidores públicos federais.",
       "A proposta é inválida apenas por exigir curso interno de capacitação, providência que a lei estadual substitui pela avaliação de títulos."
@@ -452,7 +452,7 @@ const QUESTOES_PCPE_LOTE340 = [
       "Tal como ocorre com a magistratura e com o Ministério Público, a Constituição Federal exige expressamente, para o cargo de delegado de polícia, três anos de atividade jurídica.",
       "A Constituição Federal permite que o concurso para qualquer cargo efetivo seja de provas ou de provas e títulos, razão pela qual a lei estadual não poderia exigir, para o cargo de delegado de polícia, a etapa de títulos.",
       "Diferentemente do que ocorre na magistratura e no Ministério Público, o concurso para o cargo de delegado de polícia de Pernambuco dispensa a participação da Ordem dos Advogados do Brasil.",
-      "Assim como na magistratura e no Ministério Público, a lei estadual exige, para o cargo de delegado de polícia, concurso de provas e títulos com participação da Ordem dos Advogados do Brasil, diploma de bacharel em direito e três anos de atividade, admitindo, porém, que esse tempo seja de atividade jurídica ou policial.",
+      "Assim como na magistratura, exigem-se do delegado concurso de provas e títulos e três anos de atividade, mas a lei estadual admite que esse tempo seja de atividade jurídica ou policial.",
       "Por expressa determinação constitucional, o triênio exigido para o cargo de delegado de polícia deve ser comprovado no momento da inscrição definitiva, como ocorre na magistratura."
     ],
     "gabarito": "D",

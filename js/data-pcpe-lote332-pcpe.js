@@ -98,7 +98,7 @@ const QUESTOES_PCPE_LOTE332 = [
     "probReaparecer": 0.65,
     "enunciado": "A Lei Complementar estadual nº 137/2008 organiza os cargos do Grupo Ocupacional Policial Civil de Pernambuco em uma estrutura hierarquizada de matrizes, classes e faixas, além de disciplinar a forma de fixação dos valores de vencimento. Acerca dessa estrutura, assinale a opção correta.",
     "alternativas": [
-      "Cada cargo do grupo ocupacional possui grade de vencimento específica, composta de quatro matrizes, cada uma integrada por quatro classes em ordem crescente, identificadas de I a IV e subdivididas em sete faixas salariais, correspondentes às letras de “a” até “g”.",
+      "A grade de vencimento de cada cargo compõe-se de quatro matrizes, cada uma com quatro classes, subdivididas em sete faixas salariais.",
       "As classes dos cargos são identificadas hierarquicamente da primeira, a mais elevada, até a quarta, a menos elevada, a qual também recebe a denominação “Especial”.",
       "Os valores nominais de vencimento base dos cargos do grupo ocupacional são definidos por decreto do Governador, que também fixa a quantidade de matrizes de cada grade.",
       "As matrizes dos cargos são identificadas hierarquicamente segundo o critério exclusivo da antiguidade do servidor no cargo.",
@@ -295,7 +295,7 @@ const QUESTOES_PCPE_LOTE332 = [
     "alternativas": [
       "A comissão administrativa de avaliação do enquadramento e acompanhamento do PCCV é composta exclusivamente por representantes da administração do órgão, com mandato de quatro anos, admitidas reconduções sucessivas.",
       "Os membros titulares da comissão administrativa fazem jus a gratificação por reunião de que participarem, vedada a remuneração apenas aos suplentes.",
-      "O servidor poderá apresentar pedido de reconsideração ao Secretário de Defesa Social no prazo de até 30 dias, pedido que será submetido à comissão administrativa para estudo e análise prévia, e poderá recorrer dessa decisão ao Conselho Superior de Política de Pessoal no prazo de até 60 dias.",
+      "O servidor poderá pedir reconsideração ao Secretário de Defesa Social em até 30 dias e recorrer da decisão ao Conselho Superior de Política de Pessoal em até 60 dias.",
       "Os casos omissos na lei são decididos em caráter definitivo pela comissão administrativa, que não está obrigada a submeter suas conclusões a qualquer outro órgão.",
       "Não havendo recurso no prazo legal, a decisão sobre a progressão permanece provisória até a sua homologação pelo Conselho Superior de Política de Pessoal."
     ],
@@ -335,7 +335,7 @@ const QUESTOES_PCPE_LOTE332 = [
       "O desenvolvimento na carreira baseia-se exclusivamente no tempo de serviço, sem consideração da titulação ou do desempenho funcional do servidor.",
       "O objetivo geral do PCCV é reduzir as despesas com pessoal, mediante a unificação dos cargos de natureza policial civil em uma só carreira.",
       "O princípio do mérito, adotado pelo PCCV, valoriza apenas as titulações acadêmicas do servidor, sem considerar a avaliação de competência e de desempenho funcional.",
-      "Entre os objetivos específicos do PCCV estão a manutenção de corpo profissional de alto nível e a integração do desenvolvimento profissional ao desempenho das missões institucionais da Polícia Civil.",
+      "É objetivo específico do PCCV a integração do desenvolvimento profissional ao desempenho das missões institucionais da Polícia Civil.",
       "A valorização da carreira prevista no PCCV restringe-se à recomposição remuneratória periódica, sem abranger mecanismos que regulem o desenvolvimento funcional."
     ],
     "gabarito": "D",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE332 = [
       "palavraCritica": "objetivos do Plano de Cargos, Carreiras e Vencimentos"
     },
     "comentario": {
-      "resolucao": "D. Entre os objetivos específicos estão manter corpo profissional de alto nível e integrar o desenvolvimento ao desempenho das missões da Polícia Civil. O desenvolvimento também considera o mérito.\n\nAlternativa por alternativa:\nA) Errada: O mérito e a titulação também orientam o desenvolvimento.\nB) Errada: O objetivo geral é dinamizar a carreira e melhorar os serviços.\nC) Errada: O mérito inclui avaliação de competência e desempenho.\nD) Certa: Reproduz os incisos III e IV do art. 4º.\nE) Errada: A valorização abrange o desenvolvimento funcional e remuneratório.",
+      "resolucao": "D. Entre os objetivos específicos estão manter corpo profissional de alto nível e integrar o desenvolvimento ao desempenho das missões da Polícia Civil. O desenvolvimento também considera o mérito.\n\nAlternativa por alternativa:\nA) Errada: O mérito e a titulação também orientam o desenvolvimento.\nB) Errada: O objetivo geral é dinamizar a carreira e melhorar os serviços.\nC) Errada: O mérito inclui avaliação de competência e desempenho.\nD) Certa: Reproduz o inciso IV do art. 4º.\nE) Errada: A valorização abrange o desenvolvimento funcional e remuneratório.",
       "fundamento": "Art. 4º\n\nLC estadual 137/2008, art. 4º: o objetivo geral é dinamizar a estrutura de carreira, e os específicos são a valorização, o mérito, o corpo profissional de alto nível e a integração do desenvolvimento ao desempenho das missões institucionais.",
       "macete": "Quatro objetivos: valorizar, mérito, alto nível, integrar.",
       "erroComum": "Ler exclusivamente em qualquer opção como verdadeiro.",

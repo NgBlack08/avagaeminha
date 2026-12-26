@@ -23,7 +23,7 @@ const QUESTOES_PCPE_LOTE256 = [
       "os municípios deverão constituí-las, destinando-as à preservação da ordem pública.",
       "sua criação depende de autorização prévia da Assembleia Legislativa.",
       "destinam-se ao policiamento ostensivo e à repressão da criminalidade no âmbito municipal.",
-      "os municípios poderão constituí-las, destinadas à prevenção, proteção e preservação de seus bens, serviços e instalações, observados os preceitos da Lei Federal.",
+      "os municípios poderão constituí-las para proteger seus bens, serviços e instalações.",
       "integram a Secretaria de Estado responsável pela defesa social."
     ],
     "gabarito": "D",
@@ -34,7 +34,7 @@ const QUESTOES_PCPE_LOTE256 = [
       "palavraCritica": "guardas municipais"
     },
     "comentario": {
-      "resolucao": "D. O Município pode constituir guarda municipal para prevenir ameaças e proteger seus bens, serviços e instalações, observadas as normas federais. Essa é a finalidade expressamente descrita no art. 105-A da Constituição pernambucana.\n\nAlternativa por alternativa:\nA) Errada: O verbo “deverão” transforma uma faculdade constitucional em obrigação. A ordem pública tampouco esgota a finalidade definida no art. 105-A.\nB) Errada: A Constituição estadual não condiciona a criação a autorização da Assembleia Legislativa. A instituição da guarda pertence à esfera municipal.\nC) Errada: O STF admite policiamento ostensivo e comunitário dentro das atribuições da guarda. A opção não descreve a destinação do art. 105-A e atribui repressão genérica à criminalidade.\nD) Certa: A opção preserva o caráter facultativo e a proteção de bens, serviços e instalações municipais sob as normas federais.\nE) Errada: A guarda é órgão municipal. A inclusão na segurança pública estadual em sentido sistêmico não a incorpora à Secretaria estadual.\n\nAtenção: depois do Tema 656 do STF, a alternativa C ficou parcialmente defensável. O gabarito se sustenta porque a pergunta é sobre o texto da Constituição de Pernambuco.",
+      "resolucao": "D. O Município pode constituir guarda municipal para prevenir ameaças e proteger seus bens, serviços e instalações, observadas as normas federais. Essa é a finalidade expressamente descrita no art. 105-A da Constituição pernambucana.\n\nAlternativa por alternativa:\nA) Errada: O verbo “deverão” transforma uma faculdade constitucional em obrigação. A ordem pública tampouco esgota a finalidade definida no art. 105-A.\nB) Errada: A Constituição estadual não condiciona a criação a autorização da Assembleia Legislativa. A instituição da guarda pertence à esfera municipal.\nC) Errada: O STF admite policiamento ostensivo e comunitário dentro das atribuições da guarda. A opção não descreve a destinação do art. 105-A e atribui repressão genérica à criminalidade.\nD) Certa: A opção preserva o caráter facultativo e a proteção de bens, serviços e instalações municipais.\nE) Errada: A guarda é órgão municipal. A inclusão na segurança pública estadual em sentido sistêmico não a incorpora à Secretaria estadual.\n\nAtenção: depois do Tema 656 do STF, a alternativa C ficou parcialmente defensável. O gabarito se sustenta porque a pergunta é sobre o texto da Constituição de Pernambuco.",
       "fundamento": "A EC estadual 70/2026 acrescentou as guardas municipais ao rol do art. 101, V. O art. 105-A continua a disciplinar sua instituição e finalidade. No Tema 656, o STF reconheceu ações municipais de segurança urbana, inclusive policiamento ostensivo e comunitário, respeitadas as atribuições dos demais órgãos e excluída a polícia judiciária. A questão pergunta pela finalidade diretamente formulada no texto estadual.\n\nO art. 105-A da Constituição de Pernambuco emprega “poderão constituir” e vincula a guarda à proteção de bens, serviços e instalações municipais.\n\nConstituição de Pernambuco, art. 105-A: “Os municípios poderão constituir guardas municipais destinadas à prevenção, proteção e preservação de seus bens, serviços e instalações, observados os preceitos da Lei Federal.”",
       "macete": "Para a criação da guarda, procure o verbo de faculdade. Para sua atuação concreta, confira também os limites do Tema 656.",
       "erroComum": "Ler o reconhecimento do policiamento ostensivo como transferência geral das atribuições de repressão ou investigação criminal.",
@@ -63,7 +63,7 @@ const QUESTOES_PCPE_LOTE256 = [
       "compreende a educação e a engenharia de trânsito, excluída a fiscalização, atribuída à Polícia Militar.",
       "é exercida para a preservação da ordem pública, competindo privativamente ao Estado.",
       "compreende as ações de defesa civil destinadas a reduzir a sinistralidade nas vias públicas.",
-      "é exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas e compreende a educação, engenharia e fiscalização de trânsito, além de outras previstas em Lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente."
+      "compreende educação, engenharia e fiscalização de trânsito, além de outras previstas em lei."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -73,7 +73,7 @@ const QUESTOES_PCPE_LOTE256 = [
       "palavraCritica": "segurança viária"
     },
     "comentario": {
-      "resolucao": "E. A segurança viária preserva a ordem pública e a integridade das pessoas e de seu patrimônio nas vias públicas. O texto estadual inclui educação, engenharia e fiscalização de trânsito e admite outras ações previstas em lei voltadas à mobilidade urbana eficiente.\n\nAlternativa por alternativa:\nA) Errada: A fiscalização integra a segurança viária, mas o conceito é mais amplo e não se limita às rodovias estaduais.\nB) Errada: Educação e engenharia estão certas, porém a alternativa exclui a fiscalização, que o art. 105-B inclui expressamente.\nC) Errada: A finalidade de preservar a ordem pública está correta. A competência alcança órgãos e agentes do Estado e também dos Municípios.\nD) Errada: A defesa civil é atribuição do Corpo de Bombeiros Militar. A enumeração constitucional da segurança viária contempla atividades de trânsito.\nE) Certa: A alternativa combina a finalidade nas vias públicas, as ações expressamente indicadas e o objetivo de mobilidade urbana eficiente.",
+      "resolucao": "E. A segurança viária preserva a ordem pública e a integridade das pessoas e de seu patrimônio nas vias públicas. O texto estadual inclui educação, engenharia e fiscalização de trânsito e admite outras ações previstas em lei voltadas à mobilidade urbana eficiente.\n\nAlternativa por alternativa:\nA) Errada: A fiscalização integra a segurança viária, mas o conceito é mais amplo e não se limita às rodovias estaduais.\nB) Errada: Educação e engenharia estão certas, porém a alternativa exclui a fiscalização, que o art. 105-B inclui expressamente.\nC) Errada: A finalidade de preservar a ordem pública está correta. A competência alcança órgãos e agentes do Estado e também dos Municípios.\nD) Errada: A defesa civil é atribuição do Corpo de Bombeiros Militar. A enumeração constitucional da segurança viária contempla atividades de trânsito.\nE) Certa: A alternativa reproduz as atividades que o art. 105-B, I, inclui na segurança viária.",
       "fundamento": "O art. 105-B responde a duas perguntas. O caput identifica a finalidade, o inciso I indica as atividades e o inciso II distribui a competência. Educação procura orientar condutas, engenharia abrange o planejamento e a organização do trânsito, e fiscalização verifica a observância das normas. O texto permite outras atividades definidas em lei e conecta o conjunto à mobilidade urbana eficiente.\n\nO art. 105-B, caput e inciso I, da Constituição estadual enumera educação, engenharia e fiscalização de trânsito.\n\nConstituição de Pernambuco, art. 105-B, I: “A segurança viária, exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas: (...) I - compreende a educação, engenharia e fiscalização de trânsito, além de outras previstas em Lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente; e,”",
       "macete": "Recupere as três ações em sequência. Educação, engenharia e fiscalização de trânsito.",
       "erroComum": "Tomar a fiscalização em rodovias estaduais como descrição completa de uma função que abrange as vias públicas.",
@@ -98,7 +98,7 @@ const QUESTOES_PCPE_LOTE256 = [
     "probReaparecer": 0.65,
     "enunciado": "À luz da Constituição do Estado de Pernambuco, a segurança viária compete, no âmbito do Estado e dos Municípios,",
     "alternativas": [
-      "aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em Carreira, na forma da Lei.",
+      "aos respectivos órgãos executivos e agentes de trânsito, estruturados em carreira.",
       "à Polícia Militar e às guardas municipais, estruturadas em carreira.",
       "aos órgãos executivos de trânsito, vedada a estruturação de seus agentes em carreira.",
       "ao Conselho de Defesa Social e aos órgãos executivos de trânsito.",
@@ -258,7 +258,7 @@ const QUESTOES_PCPE_LOTE256 = [
       "O Corpo de Bombeiros Militar não figura como órgão permanente de segurança pública no Estado, pois suas atividades são exercidas como atribuição complementar da Polícia Militar.",
       "Os municípios pernambucanos poderão constituir guardas municipais destinadas à apuração das infrações penais cometidas em seu território, em caráter de polícia judiciária municipal.",
       "Os órgãos de segurança pública são enunciados em caráter exemplificativo, de modo que lei estadual ordinária pode acrescer novas polícias ao rol constitucional, conforme a conveniência do Estado.",
-      "Embora a Constituição estadual preveja órgão específico para as perícias criminais e médico-legais, com plena independência técnica e científica, o Estado não pode erigir a perícia oficial em órgão de segurança pública autônomo, ao lado das polícias."
+      "Embora a Constituição estadual assegure independência técnica ao órgão pericial, o Estado não pode erigir a perícia oficial em órgão autônomo de segurança pública, ao lado das polícias."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -413,7 +413,7 @@ const QUESTOES_PCPE_LOTE256 = [
     "alternativas": [
       "A medida 1 é válida, pois a exigência de direção da Polícia Civil por Delegado de Polícia se estende a todos os órgãos técnicos criados em sua estrutura.",
       "A medida 2 é inválida, pois a direção do órgão de identificação civil e criminal é privativa de perito-criminal ocupante do último nível da carreira.",
-      "Apenas a medida 2 é compatível com a Constituição estadual, já que a direção do órgão setorial de identificação civil e criminal é de livre escolha do Chefe do Poder Executivo entre ocupantes de cargos de nível superior do quadro de pessoal policial civil.",
+      "Apenas a medida 2 é válida, pois a direção do órgão de identificação é de livre escolha do Chefe do Executivo entre ocupantes de cargos de nível superior do quadro policial civil.",
       "A medida 3 é válida, pois a participação do dirigente do órgão pericial no Conselho de Defesa Social depende de convite do Governador do Estado.",
       "As medidas 1 e 3 são válidas, desde que o órgão pericial preserve sua independência técnica, ainda que permaneça cientificamente subordinado à autoridade policial que preside a investigação."
     ],
@@ -455,7 +455,7 @@ const QUESTOES_PCPE_LOTE256 = [
       "As atividades de manutenção da ordem, segurança interna, organização e funcionamento da Polícia Penal serão definidas por decreto do Governador do Estado.",
       "A Polícia Penal integra a Secretaria de Estado responsável pela defesa social e subordina-se operacionalmente ao comando da Polícia Militar.",
       "À Polícia Penal cabem a segurança dos estabelecimentos penais e a apuração das infrações penais cometidas no interior das unidades prisionais, excluída a atuação da Polícia Civil.",
-      "O preenchimento do quadro de servidores da Polícia Penal será feito, exclusivamente, por meio de concurso público e da transformação do cargo de Agente de Segurança Penitenciária, integrante do Grupo Ocupacional Segurança Penitenciária do Estado de Pernambuco."
+      "O quadro de servidores da Polícia Penal será preenchido, exclusivamente, por concurso público e pela transformação do cargo de Agente de Segurança Penitenciária do Estado."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",

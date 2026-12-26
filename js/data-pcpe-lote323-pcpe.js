@@ -22,7 +22,7 @@ const QUESTOES_PCPE_LOTE323 = [
     "alternativas": [
       "A multa é pena autônoma, aplicada diretamente às faltas de natureza leve, em substituição à repreensão.",
       "A destituição de função tem por fundamento a prática de crime contra a Administração Pública.",
-      "Quando houver conveniência para o serviço, a suspensão pode ser convertida em multa, na base de cinquenta por cento por dia de vencimento ou remuneração, permanecendo o policial obrigado a continuar em serviço.",
+      "A suspensão pode, por conveniência do serviço, ser convertida em multa, na base de cinquenta por cento por dia de vencimento ou remuneração.",
       "O ato de demissão pode deixar de mencionar a causa da penalidade quando o processo disciplinar tramitar sob sigilo.",
       "A cassação de aposentadoria ou disponibilidade não integra o rol de penas disciplinares do Estatuto, sendo tratada exclusivamente pela legislação previdenciária."
     ],
@@ -177,7 +177,7 @@ const QUESTOES_PCPE_LOTE323 = [
     "enunciado": "Com relação ao processo disciplinar e à responsabilidade do policial civil, conforme a Lei estadual n.º 6.425/1972, assinale a opção correta.",
     "alternativas": [
       "O processo disciplinar é obrigatório para a aplicação de qualquer pena de suspensão, independentemente de sua duração.",
-      "O processo disciplinar, que compreende a sindicância e o inquérito disciplinar, destina-se também a apurar a responsabilidade do policial por danos causados à Fazenda Estadual em consequência de procedimento doloso ou culposo.",
+      "O processo disciplinar destina-se também a apurar a responsabilidade do policial por danos causados à Fazenda Estadual por procedimento doloso ou culposo.",
       "Os delegados de polícia titulares de delegacias são competentes para instaurar processo disciplinar contra os policiais a eles subordinados.",
       "As responsabilidades civil, penal e administrativa do policial não podem cumular-se pelo mesmo fato, devendo prevalecer a esfera penal.",
       "A sindicância disciplinar do policial civil segue rito processual próprio, distinto daquele previsto para os procedimentos similares dos demais servidores civis do estado."
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE323 = [
       "palavraCritica": "processo disciplinar e à responsabilidade do policial civil"
     },
     "comentario": {
-      "resolucao": "B. O processo disciplinar compreende sindicância e inquérito e apura, além da infração, a responsabilidade por danos à Fazenda Estadual decorrentes de procedimento doloso ou culposo.\n\nAlternativa por alternativa:\nA) Errada: É exigido para suspensão superior a quinze dias, não para qualquer duração.\nB) Certa: Compreende sindicância e inquérito e apura danos à Fazenda.\nC) Errada: Delegados titulares não instauram o processo disciplinar.\nD) Errada: As responsabilidades podem cumular-se e são independentes.\nE) Errada: Sindicância e inquérito seguem o rito dos similares administrativos dos civis.",
+      "resolucao": "B. O processo disciplinar compreende sindicância e inquérito e apura, além da infração, a responsabilidade por danos à Fazenda Estadual decorrentes de procedimento doloso ou culposo.\n\nAlternativa por alternativa:\nA) Errada: É exigido para suspensão superior a quinze dias, não para qualquer duração.\nB) Certa: O art. 58 inclui no processo a apuração dos danos à Fazenda Estadual.\nC) Errada: Delegados titulares não instauram o processo disciplinar.\nD) Errada: As responsabilidades podem cumular-se e são independentes.\nE) Errada: Sindicância e inquérito seguem o rito dos similares administrativos dos civis.",
       "fundamento": "Arts. 56 a 59\n\nLei estadual 6.425/1972, art. 58: “O processo disciplinar precedera à aplicação das penas de suspensão por mais de quinze (15) dias, destituição de função, demissão e cassação de disponibilidade, destinando-se ainda, a apurar a responsabilidade do funcionário policial por danos causados à Fazenda Estadual, em consequência de procedimento doloso ou culposo”. O art. 56, parágrafo único, diz que o processo compreende a sindicância e o inquérito disciplinar, e o art. 59 manda seguir o rito dos procedimentos dos funcionários civis do Estado.",
       "macete": "Acima de 15 dias de suspensão há processo.",
       "erroComum": "Exigir processo para qualquer suspensão.",
@@ -218,7 +218,7 @@ const QUESTOES_PCPE_LOTE323 = [
       "A Comissão Permanente de Disciplina é composta por três membros, obrigatoriamente bacharéis em direito e integrantes dos quadros policiais.",
       "O presidente da Comissão Permanente de Disciplina é eleito pelos próprios membros, dentre eles, na primeira sessão do mandato.",
       "Acolhida a alegação de suspeição de um dos membros, este perde o mandato e é substituído pelo restante do período.",
-      "Quando o indiciado for hierarquicamente superior aos membros das Comissões Permanentes, o Secretário da Segurança Pública constituirá, mediante portaria, Comissão Especial de Inquérito integrada por membros de hierarquia igual ou superior à daquele.",
+      "Se o indiciado for superior hierárquico dos membros da comissão, será constituída, por portaria, Comissão Especial de Inquérito.",
       "Os membros das Comissões Permanentes de Disciplina têm mandato de dois anos, vedada a sua designação para o mandato subsequente."
     ],
     "gabarito": "D",
@@ -229,7 +229,7 @@ const QUESTOES_PCPE_LOTE323 = [
       "palavraCritica": "respeito das Comissões Permanentes de Disciplina"
     },
     "comentario": {
-      "resolucao": "D. Quando o indiciado é hierarquicamente superior aos membros das comissões permanentes, o Secretário constitui por portaria Comissão Especial de Inquérito com membros de hierarquia igual ou superior.\n\nAlternativa por alternativa:\nA) Errada: Os três membros são de preferência bacharéis, policiais ou não.\nB) Errada: O presidente é indicado pelo Secretário ao designar a comissão.\nC) Errada: A suspeição substitui o membro só naquele processo, sem perda de mandato.\nD) Certa: Comissão especial de hierarquia igual ou superior.\nE) Errada: O mandato é de doze meses, com possibilidade de recondução.",
+      "resolucao": "D. Quando o indiciado é hierarquicamente superior aos membros das comissões permanentes, o Secretário constitui por portaria Comissão Especial de Inquérito com membros de hierarquia igual ou superior.\n\nAlternativa por alternativa:\nA) Errada: Os três membros são de preferência bacharéis, policiais ou não.\nB) Errada: O presidente é indicado pelo Secretário ao designar a comissão.\nC) Errada: A suspeição substitui o membro só naquele processo, sem perda de mandato.\nD) Certa: O Secretário constitui, por portaria, comissão especial com membros de hierarquia igual ou superior à do indiciado.\nE) Errada: O mandato é de doze meses, com possibilidade de recondução.",
       "fundamento": "Art. 61, § 1º\n\nLei estadual 6.425/1972, art. 61, § 1º: “Quando o indicado for hierarquicamente superior aos membros das Comissões Permanentes de Disciplina, o Secretário de Segurança Pública constituirá Comissão Especial de Inquérito, mediante portaria, integrado por membros de hierarquia igual ou superior à daquele”. O caput fala em três membros, de preferência bacharéis, e o art. 64 atribui ao Secretário a indicação do presidente. O art. 63 fixa mandato de doze meses, prorrogável para concluir processos em fase de indiciação.",
       "macete": "Indiciado superior pede comissão especial.",
       "erroComum": "Acreditar em mandato de dois anos ou em eleição do presidente.",
@@ -450,7 +450,7 @@ const QUESTOES_PCPE_LOTE323 = [
     "enunciado": "O PCCV da Polícia Civil de Pernambuco, instituído pela Lei Complementar estadual nº 137/2008, possui um objetivo geral e objetivos específicos expressamente enunciados pelo legislador. A respeito desses objetivos, assinale a opção correta.",
     "alternativas": [
       "O objetivo geral do PCCV consiste em uniformizar os vencimentos dos cargos da carreira, de modo a assegurar remuneração idêntica a todos os seus integrantes, independentemente da complexidade das atribuições.",
-      "Constitui objetivo específico do PCCV a adoção do princípio do mérito para o desenvolvimento na carreira, mediante a valoração do conhecimento adquirido pelas titulações acadêmicas e corporativas e por meio da avaliação da competência e do desempenho funcional do servidor.",
+      "É objetivo específico do PCCV a adoção do princípio do mérito, mediante a valoração das titulações acadêmicas e corporativas e a avaliação da competência e do desempenho funcional.",
       "O PCCV objetiva manter corpo profissional de alto nível, dotado de conhecimentos, valores e habilidades compatíveis com a responsabilidade político-partidária do Governo do Estado.",
       "A valorização da carreira, objetivo específico do PCCV, limita-se a dotá-la de estrutura eficaz, sendo estranha ao plano a criação de mecanismos e instrumentos que regulem o desenvolvimento remuneratório do servidor.",
       "Para preservar a autonomia funcional dos policiais civis, o PCCV busca dissociar o desenvolvimento profissional do servidor do desempenho das missões institucionais da Polícia Civil."

@@ -335,7 +335,7 @@ const QUESTOES_PCPE_LOTE243 = [
       "exclusivamente por meio de concurso público de provas ou de provas e títulos.",
       "por meio de concurso público e por aproveitamento de servidores estáveis lotados nos demais órgãos da Secretaria de Estado responsável pela defesa social.",
       "por meio de concurso público e por transformação dos cargos integrantes da carreira de Agente Penitenciário Federal.",
-      "exclusivamente por meio de concurso público e por meio da transformação do cargo de Agente de Segurança Penitenciária, integrante do Grupo Ocupacional Segurança Penitenciária do Estado de Pernambuco.",
+      "exclusivamente por meio de concurso público e por transformação do cargo estadual de Agente de Segurança Penitenciária.",
       "por meio de concurso público, admitida a contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público."
     ],
     "gabarito": "D",

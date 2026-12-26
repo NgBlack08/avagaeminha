@@ -98,7 +98,7 @@ const QUESTOES_PCPE_LOTE287 = [
     "probReaparecer": 0.65,
     "enunciado": "Com base na disciplina da promoção prevista na Lei estadual n.º 6.123/1968, assinale a opção correta.",
     "alternativas": [
-      "Se a promoção não for realizada no trimestre posterior àquele em que ocorreu a vaga, os efeitos do ato de promoção retroagirão ao último dia do trimestre em que deveria ter sido realizada.",
+      "Realizada a promoção fora do prazo, seus efeitos retroagirão ao último dia do trimestre em que deveria ter ocorrido.",
       "Admite-se a promoção do funcionário em estágio probatório, desde que pelo critério de merecimento.",
       "O interstício para promoção é de dois anos de efetivo exercício na classe, apurado no último dia de cada semestre.",
       "A promoção obedece exclusivamente ao critério de antiguidade na classe, sendo dispensável a indicação do critério no ato de promoção.",
@@ -335,7 +335,7 @@ const QUESTOES_PCPE_LOTE287 = [
       "Ana não fará jus à licença-prêmio, porque gozou licença por motivo de doença em pessoa da família durante o decênio.",
       "Ana não fará jus à licença-prêmio, porque faltou ao serviço sem justificação durante o decênio.",
       "Ana terá direito a três meses de licença-prêmio, com metade das vantagens do cargo efetivo.",
-      "Ana fará jus a seis meses de licença-prêmio, com todos os direitos e vantagens do cargo efetivo, podendo, a pedido, gozá-la em parcelas não inferiores a um mês.",
+      "Ana fará jus a seis meses de licença-prêmio, com todos os direitos e vantagens do cargo efetivo.",
       "Se Ana falecer sem gozar a licença-prêmio, nada será devido aos seus beneficiários, por se tratar de direito personalíssimo."
     ],
     "gabarito": "D",
@@ -346,7 +346,7 @@ const QUESTOES_PCPE_LOTE287 = [
       "palavraCritica": "“cem dias [...] vinte dias”"
     },
     "comentario": {
-      "resolucao": "D. Os cem dias de licença familiar ficam abaixo do limite impeditivo de mais de 120 dias. As vinte faltas injustificadas também ficam abaixo do limite de mais de 30 dias. Nos termos do Estatuto, o decênio completado dá direito a seis meses de licença-prêmio.\n\nAlternativa por alternativa:\nA) Errada: A licença por doença familiar impede o benefício somente quando ultrapassa 120 dias no decênio, consecutivos ou não.\nB) Errada: As faltas sem justificativa impedem a licença-prêmio se passam de 30 dias no decênio. Ana teve vinte.\nC) Errada: O art. 112 prevê seis meses com todos os direitos e vantagens do cargo efetivo.\nD) Certa: A opção combina a duração, os efeitos e a possibilidade de gozo em parcelas de pelo menos um mês, a pedido da servidora.\nE) Errada: A afirmação categórica é incompatível com a previsão estatutária de pagamento em caso de falecimento e com a ressalva constitucional relativa a falecimento em atividade.",
+      "resolucao": "D. Os cem dias de licença familiar ficam abaixo do limite impeditivo de mais de 120 dias. As vinte faltas injustificadas também ficam abaixo do limite de mais de 30 dias. Nos termos do Estatuto, o decênio completado dá direito a seis meses de licença-prêmio.\n\nAlternativa por alternativa:\nA) Errada: A licença por doença familiar impede o benefício somente quando ultrapassa 120 dias no decênio, consecutivos ou não.\nB) Errada: As faltas sem justificativa impedem a licença-prêmio se passam de 30 dias no decênio. Ana teve vinte.\nC) Errada: O art. 112 prevê seis meses com todos os direitos e vantagens do cargo efetivo.\nD) Certa: A opção combina a duração e os efeitos da licença previstos no art. 112.\nE) Errada: A afirmação categórica é incompatível com a previsão estatutária de pagamento em caso de falecimento e com a ressalva constitucional relativa a falecimento em atividade.",
       "fundamento": "Lei estadual nº 6.123/1968, arts. 112 a 114 · Constituição de Pernambuco, art. 131, § 7º, III\n\nO art. 113 compara cada espécie de ausência ao seu próprio limite. Somar as faltas à licença por doença familiar misturaria hipóteses legais distintas. A questão trata do gozo da licença-prêmio, subsidiado pelos arts. 112 e 113. Já a conversão em dinheiro exige análise separada do modo de desligamento, da Constituição estadual e da jurisprudência pertinente. A restrição à conversão não elimina por si só o direito ao gozo.\n\nLei estadual 6.123/1968, art. 112: “Serão concedidos ao funcionário, após cada decênio de serviço efetivo prestado ao Estado, seis meses de licença-prêmio, com todos os direitos e vantagens do cargo efetivo.”",
       "macete": "Compare as duas quantidades com seus limites específicos antes de calcular a duração da licença.",
       "erroComum": "Tratar qualquer falta ou licença familiar como impeditiva do decênio.",
@@ -375,7 +375,7 @@ const QUESTOES_PCPE_LOTE287 = [
       "A licença para tratamento de saúde deverá ser requerida no prazo de trinta dias, contados da primeira falta ao serviço.",
       "O vencimento do funcionário licenciado para tratamento de saúde é reduzido à metade a partir do quarto mês de licença.",
       "A licença por motivo de doença em pessoa da família é concedida com vencimento integral por até um ano.",
-      "Se o funcionário licenciado para tratamento de saúde vier a exercer atividade remunerada, a licença será interrompida, com perda total do vencimento, até que reassuma o exercício do cargo."
+      "O exercício de atividade remunerada interrompe a licença para tratamento de saúde, com perda total do vencimento."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -410,7 +410,7 @@ const QUESTOES_PCPE_LOTE287 = [
     "probReaparecer": 0.65,
     "enunciado": "Fernanda, funcionária pública civil estável, ocupante de cargo efetivo do Estado de Pernambuco, pretende afastar-se do serviço para dedicar-se à administração de uma empresa comercial da família. Para tanto, cogita requerer licença para trato de interesse particular.\n\nCom base na Lei estadual n.º 6.123/1968, assinale a opção correta acerca da situação hipotética apresentada.",
     "alternativas": [
-      "A licença poderá ser concedida a critério da Administração, sem remuneração e por prazo não superior a quatro anos, e, durante seu gozo, não se aplicarão a Fernanda as vedações de participar da gerência de empresa comercial e de exercer comércio, observada a legislação sobre conflito de interesses.",
+      "Concedida a licença, Fernanda poderá gerir a empresa durante o afastamento, observada a legislação sobre conflito de interesses.",
       "Por ser Fernanda estável, a licença constitui direito subjetivo, não podendo ser negada pela Administração.",
       "Protocolado o requerimento, Fernanda poderá afastar-se imediatamente do serviço, aguardando, já fora do exercício, a decisão da Administração.",
       "Uma vez concedida, a licença não poderá ser interrompida antes de seu termo final, salvo por iniciativa da própria servidora.",
@@ -424,7 +424,7 @@ const QUESTOES_PCPE_LOTE287 = [
       "palavraCritica": "“a critério da Administração”"
     },
     "comentario": {
-      "resolucao": "A. A autorização pode ser concedida ao servidor efetivo fora do estágio probatório, conforme o interesse da Administração. O afastamento inicial não ultrapassa quatro anos e é sem remuneração. Durante o gozo, o Estatuto excepciona as vedações dos incisos VII e VIII do art. 194, observadas as regras de conflito de interesses.\n\nAlternativa por alternativa:\nA) Certa: Fernanda atende à condição de cargo efetivo fora do estágio probatório. A alternativa observa o juízo da Administração, o limite inicial e a exceção relativa às atividades privadas durante o gozo.\nB) Errada: A estabilidade não torna o afastamento direito subjetivo. O art. 130 condiciona a concessão ao critério da Administração.\nC) Errada: O art. 130, § 1º, obriga o requerente a aguardar em exercício. O protocolo não autoriza afastamento.\nD) Errada: O art. 132 admite interrupção a qualquer tempo, por pedido do servidor ou no interesse do serviço.\nE) Errada: As prorrogações podem ser sucessivas, mas o § 2º fixa periodicidade não superior a dois anos, além de exigir a ausência de prejuízo ao serviço e observar o interesse administrativo.",
+      "resolucao": "A. A autorização pode ser concedida ao servidor efetivo fora do estágio probatório, conforme o interesse da Administração. O afastamento inicial não ultrapassa quatro anos e é sem remuneração. Durante o gozo, o Estatuto excepciona as vedações dos incisos VII e VIII do art. 194, observadas as regras de conflito de interesses.\n\nAlternativa por alternativa:\nA) Certa: O art. 194, § 1º, afasta, durante o gozo da licença, as vedações de gerir empresa e de exercer comércio, observadas as regras de conflito de interesses.\nB) Errada: A estabilidade não torna o afastamento direito subjetivo. O art. 130 condiciona a concessão ao critério da Administração.\nC) Errada: O art. 130, § 1º, obriga o requerente a aguardar em exercício. O protocolo não autoriza afastamento.\nD) Errada: O art. 132 admite interrupção a qualquer tempo, por pedido do servidor ou no interesse do serviço.\nE) Errada: As prorrogações podem ser sucessivas, mas o § 2º fixa periodicidade não superior a dois anos, além de exigir a ausência de prejuízo ao serviço e observar o interesse administrativo.",
       "fundamento": "Lei estadual nº 6.123/1968, arts. 130 a 132 e 194, § 1º · LCs nº 316/2015 e 509/2022\n\nA concessão inicial e a prorrogação seguem prazos distintos. A LC nº 316/2015 fixou até quatro anos no caput do art. 130 e até dois anos por prorrogação no § 2º. A LC nº 509/2022 incluiu a ressalva dos incisos VII e VIII do art. 194 durante o efetivo gozo da licença. A ressalva tem alcance específico e a análise de conflito de interesses continua aplicável.\n\nLei estadual 6.123/1968, art. 130: “Ao servidor ocupante de cargo efetivo e que não esteja em estágio probatório poderá ser concedida, a critério da Administração, licença sem remuneração, para trato de interesse particular, por prazo não superior a quatro anos.”\n\nLei estadual 6.123/1968, art. 194, § 1º: “As vedações de que tratam os incisos VII e VIII não se aplicam ao servidor em gozo de licença para o trato de interesses particulares, na forma dos arts. 130 a 132, observada a legislação sobre conflito de interesses.”",
       "macete": "Memorize os prazos em pares: quatro anos para concessão inicial e dois para cada prorrogação.",
       "erroComum": "Importar a regra da redação antiga de renovação por igual período.",
@@ -450,7 +450,7 @@ const QUESTOES_PCPE_LOTE287 = [
     "enunciado": "Pedro, funcionário público civil do Estado de Pernambuco, recebeu, por erro da Administração, valores indevidos em sua remuneração do mês anterior ao do processamento da folha. No mesmo período, ele chegou ao serviço, em determinado dia, com quarenta minutos de atraso, sem motivo legal.\n\nCom base na Lei estadual n.º 6.123/1968, assinale a opção correta.",
     "alternativas": [
       "Pelo atraso de quarenta minutos, Pedro perderá a remuneração integral do dia.",
-      "As reposições ao erário são, em regra, descontadas em parcelas mensais correspondentes a dez por cento da remuneração, mas, como o pagamento indevido ocorreu no mês anterior ao do processamento da folha, a reposição de Pedro será feita de imediato, em uma única parcela.",
+      "Como o pagamento indevido ocorreu no mês anterior ao do processamento da folha, a reposição de Pedro será feita de imediato, em uma única parcela.",
       "Poderão ser abonadas até cinco faltas durante o mês, por motivo de doença comprovada, mediante atestado médico ou odontológico.",
       "Caso Pedro venha a ser demitido estando em débito com o erário, terá o prazo de trinta dias para quitá-lo, sob pena de inscrição em dívida ativa.",
       "O desconto decorrente de atraso ou de não comparecimento ao serviço incide exclusivamente sobre o vencimento, não alcançando as gratificações percebidas pelo funcionário."

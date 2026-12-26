@@ -98,7 +98,7 @@ const QUESTOES_PCPE_LOTE347 = [
     "probReaparecer": 0.65,
     "enunciado": "A respeito da garantia relativa à remoção do delegado de polícia prevista na Lei Complementar estadual n.º 317/2015, comparada às garantias asseguradas pela Constituição Federal a outras carreiras, assinale a opção correta.",
     "alternativas": [
-      "Diferentemente de magistrados e membros do Ministério Público, que gozam de inamovibilidade constitucional, o delegado de polícia pode ser removido de ofício, desde que por ato devidamente fundamentado, o que permite o controle dos motivos que ensejaram a medida.",
+      "O delegado de polícia não goza da inamovibilidade constitucional de magistrados e membros do Ministério Público, mas sua remoção exige ato devidamente fundamentado.",
       "A remoção do delegado de polícia depende de decisão do órgão colegiado competente da polícia civil, pelo voto da maioria absoluta de seus membros, assegurada ampla defesa.",
       "O delegado de polícia goza de inamovibilidade de matriz constitucional, idêntica à assegurada aos juízes, que somente pode ser excepcionada por motivo de interesse público.",
       "A exigência de fundamentação torna a remoção do delegado de polícia ato vinculado, cabível apenas nas hipóteses taxativamente enumeradas na lei estadual.",
@@ -141,7 +141,7 @@ const QUESTOES_PCPE_LOTE347 = [
       "A remoção é válida, pois o Poder Judiciário não pode examinar a motivação de atos administrativos discricionários, sob pena de violação à separação dos Poderes.",
       "A remoção é ilegal apenas porque Rodrigo não foi consultado previamente, sendo irrelevante o conteúdo da fundamentação apresentada.",
       "A remoção é válida, pois desentendimentos entre o delegado de polícia e seu superior hierárquico autorizam, por si sós, a transferência como forma de punição.",
-      "A remoção é ilegal, pois a fundamentação genérica e subjetiva, sem demonstração concreta do interesse público, revela incongruência entre o motivo e o objetivo do ato, caracterizando desvio de finalidade."
+      "A remoção é ilegal, pois a fundamentação genérica, sem demonstração concreta do interesse público, caracteriza desvio de finalidade."
     ],
     "gabarito": "E",
     "pegadinha": "troca-conceito",
@@ -179,7 +179,7 @@ const QUESTOES_PCPE_LOTE347 = [
       "Ambos os atos dispensam fundamentação, por se inserirem no poder hierárquico do superior sobre o delegado de polícia.",
       "A redistribuição do inquérito policial somente pode ser determinada pelo juiz competente, mediante representação do Ministério Público.",
       "A remoção do delegado de polícia durante a investigação é vedada até a conclusão do inquérito policial, em razão da garantia do delegado natural.",
-      "A redistribuição exige despacho fundamentado do superior hierárquico, por motivo de interesse público ou por inobservância de procedimentos regulamentares que prejudique a eficácia da investigação, ao passo que a remoção exige ato devidamente fundamentado.",
+      "Tanto a redistribuição do inquérito, por despacho do superior hierárquico, quanto a remoção do delegado exigem ato fundamentado.",
       "A redistribuição do inquérito policial pode ser determinada livremente pelo superior hierárquico, mas a remoção do delegado de polícia depende de prévia autorização judicial."
     ],
     "gabarito": "D",
@@ -190,7 +190,7 @@ const QUESTOES_PCPE_LOTE347 = [
       "palavraCritica": "teve a investigação redistribuída a outra autoridade policial"
     },
     "comentario": {
-      "resolucao": "D. Os dois atos exigem fundamentação: a redistribuição, por despacho de superior, com motivo de interesse público ou falha procedimental; a remoção, por ato motivado.\n\nAlternativa por alternativa:\nA) Errada: Os dois atos exigem motivação, apesar do poder hierárquico.\nB) Errada: A redistribuição é ato do superior hierárquico, não do juiz.\nC) Errada: Não há vedação de remoção até o fim do inquérito.\nD) Certa: Descreve os requisitos de cada ato.\nE) Errada: A remoção não depende de autorização judicial.",
+      "resolucao": "D. Os dois atos exigem fundamentação: a redistribuição, por despacho de superior, com motivo de interesse público ou falha procedimental; a remoção, por ato motivado.\n\nAlternativa por alternativa:\nA) Errada: Os dois atos exigem motivação, apesar do poder hierárquico.\nB) Errada: A redistribuição é ato do superior hierárquico, não do juiz.\nC) Errada: Não há vedação de remoção até o fim do inquérito.\nD) Certa: Os dois atos exigem fundamentação.\nE) Errada: A remoção não depende de autorização judicial.",
       "fundamento": "Art. 2º, §§ 4º e 5º\n\nLei 12.830/2013, art. 2º, § 4º: “O inquérito policial ou outro procedimento previsto em lei em curso somente poderá ser avocado ou redistribuído por superior hierárquico, mediante despacho fundamentado, por motivo de interesse público ou nas hipóteses de inobservância dos procedimentos previstos em regulamento da corporação que prejudique a eficácia da investigação”. Lei 12.830/2013, art. 2º, § 5º: “A remoção do delegado de polícia dar-se-á somente por ato fundamentado”. A LC 317/2015, art. 3º, repete a exigência para a remoção. As duas garantias resguardam a condução técnica do inquérito contra interferências, sobretudo em casos de repercussão.",
       "macete": "Redistribuir: despacho e motivo legal; remover: ato fundamentado.",
       "erroComum": "Achar livre a redistribuição.",
