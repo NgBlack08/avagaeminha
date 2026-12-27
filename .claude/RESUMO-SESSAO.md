@@ -8,6 +8,8 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**27/12/2026 — v7.346: 48 questões A–E para a PC-PE (commit e push pedidos pelo usuário).** Lote 486, 36 de Contabilidade (PCPE-71595 a 71630, Agente), e as 12 PCPE-AP de `js/data-pcpe-agente-apoio.js`. Auditadas pelo professor-banca: 48 gabaritos confirmados. Próximo lote de Contabilidade: mais conceitual, itens I–III, menos cálculo.
+
 **26/12/2026 — v7.345: rótulo, comando e título do texto-base não contam mais como parágrafo (commit e push pedidos pelo usuário).** `partesTextoBase` em `js/app.js` separa cabeçalho, parágrafos e fonte; autoria sem "Internet:" e "[...]" isolado também saem da contagem; trechos avulsos ficam sem ¶. Teste em `scripts/testes/texto-base.test.js`. Mantidos como estão por decisão do usuário: subtítulos no meio do texto e o poema "Socorro" (cada verso numerado).
 
 **26/12/2026 — v7.344, publicada com OK do usuário (worktree `../app-lote-estatistica`, sobre a v7.343 `0dce4d7`): lote 485, Redação oficial A–E (pedido do usuário).**
