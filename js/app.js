@@ -1743,7 +1743,11 @@ function questaoCardHtml(q, opts) {
   const diff = "●".repeat(q.dificuldade) + "○".repeat(3 - q.dificuldade);
   /* onRespondido: gancho genérico chamado ao fim de responder(), depois de
      a explicação estar na tela — é por ele que o Modo Campanha avança. */
-  qUI[q.id] = { confianca: null, respondida: false, inicio: Date.now(), modo, ocultarTema: opts.ocultarTema, origemReteste: opts.origemReteste,
+  /* Sair e voltar à mesma questão, na mesma sessão, não apaga o que o aluno lembrou. */
+  const sessao = sessaoDoCartao(modo);
+  const antes = sessao && qUI[q.id]?.sessao === sessao && !qUI[q.id].respondida ? qUI[q.id] : null;
+  const lembrar = pedeLembranca(q, modo) && !antes?.lembrou;
+  qUI[q.id] = { confianca: null, respondida: false, inicio: Date.now(), lembranca: antes?.lembranca || "", lembrou: !!antes?.lembrou, sessao, modo, ocultarTema: opts.ocultarTema, origemReteste: opts.origemReteste,
     onRegistrado: opts.onRegistrado || null, onRespondido: opts.onRespondido || null };
   /* Reteste e questão do dia não mostram destaque de estratégia: seria dica
      ANTES da resposta, e ela entraria como primeira tentativa na medida do alvo. */
@@ -1759,7 +1763,7 @@ function questaoCardHtml(q, opts) {
   const enunciadoHtml = dest
     ? marcarTrechoEstrategia(q.enunciado, dest.trecho, "Trecho que materializa a estratégia: " + e.nome)
     : escapeHtml(q.enunciado);
-  return `<div class="card q-card ${opts.ampliada ? "ampliada" : ""} ${dest ? "com-destaque" : ""} ${fixo ? "q-fixo" : ""}" id="qc-${q.id}">
+  return `<div class="card q-card ${opts.ampliada ? "ampliada" : ""} ${dest ? "com-destaque" : ""} ${fixo ? "q-fixo" : ""} ${lembrar ? "lembrando" : ""}" id="qc-${q.id}">
     ${dest ? `<div class="estrategia-flag">
       <div class="ef-top">
         <span class="tag accent">✦ ${escapeHtml(e.nome)}</span>
@@ -1786,6 +1790,7 @@ function questaoCardHtml(q, opts) {
             ? `<button type="button" class="q-recolher" id="qrc-${q.id}" onclick="recolherItem('${q.id}')" aria-expanded="true" aria-controls="qe-${q.id}">Recolher ▴</button>` : ""}</div>` : ""}
           <div class="q-enunciado" id="qe-${q.id}">${ligarRefsTexto(q, enunciadoHtml)}</div>
         </div>
+        ${lembrar ? lembrarHtml(q, qUI[q.id].lembranca) : ""}
         ${alternativasHtml(q)}
         <div class="q-escolha" id="qa-${q.id}">
           <div class="q-actions ${ce ? "" : "so-branco"}" role="group" aria-label="Sua resposta">
@@ -2246,7 +2251,8 @@ async function responder(qid, resposta) {
       : "O segundo item também trouxe dificuldade. Compare seu raciocínio com a explicação abaixo."}</p>
       <dl class="reteste-pistas">${[ui.origemReteste, q].map(item =>
         `<div><dt>${escapeHtml(item.id)} · ponto de atenção</dt><dd>${escapeHtml(item.palavraChave)}</dd></div>`
-      ).join("")}</dl></section>` : "");
+      ).join("")}</dl></section>` : "")
+    + compararLembrancaHtml(qid); /* por último: junto da resolução e depois do formulário obrigatório */
 
   /* O veredito entra e recebe o foco ANTES de esperar a explicação: em rede
      lenta o aluno via o texto parado, sem retorno, e o foco do teclado

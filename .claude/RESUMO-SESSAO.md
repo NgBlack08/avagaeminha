@@ -8,6 +8,11 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**27/12/2026 — v7.353: lembrar antes de ver as alternativas (método de estudo).**
+- `js/estudo.js` (`pedeLembranca`, `lembrarHtml`, `mostrarOpcoes`, `compararLembrancaHtml`): questão já respondida abre só com o enunciado na guiada, na revisão espaçada, nas erradas e nas filas prontas (SIM sem `modo`). A explicação antiga só aparece DEPOIS do gabarito.
+- Fora: adaptativo, intercalado, pré-teste, Português com texto-base, C/E com texto-base e ME de comando genérico (`RE_COMANDO_GENERICO`).
+- O tempo de escrita é descontado de `tempoMs`. `.table-wrap`/`.tbl`: tabela do "Seu alvo" não estoura mais no celular. Teste: `lembrar`. Supabase sem mudança.
+
 **27/12/2026 — v7.352: lote 492, 40 inéditas A–E de Processo Penal para a PC-PE (publicação lote a lote autorizada pelo usuário).**
 - Ids PCPE-71711 a 71750; próximo id 71751. Custódia com a Lei 15.358/2026 (vídeo é regra), fiança (furto simples agora só com o juiz), Lei 12.830/2013 e aplicação da lei processual. Oito gabaritos por letra; pegadinha `troca-conceito` em só 4 de 40.
 - Se o STF decidir as ADIs 7.952, 7.956, 7.957 e 7.958, rever PCPE-71711 a 71716.

@@ -269,6 +269,95 @@ function notaHtml(nota) {
     <small>Salvo no Caderno de Erros. <span class="status-estudo">${statusEstudo()}</span></small></div>`;
 }
 
+/* ---- Lembrar antes de ver as opções ----
+   Na revisão, reconhecer a alternativa certa é mais fácil que lembrar a regra.
+   Por isso a questão já respondida abre só com o enunciado: o aluno tenta
+   dizer a regra e depois libera as opções. Escrever é opcional e não vale nota.
+
+   A explicação antiga só aparece DEPOIS do gabarito: antes, ela o entregaria. */
+let semLembrarEm = "";          /* cópia em memória: vale mesmo sem localStorage */
+function chaveSemLembrar() { return "questlab.semlembrar.v1." + (CURRENT_USER?.id || "local"); }
+function marcaSemLembrar() { return (CURRENT_USER?.id || "local") + " " + new Date().toLocaleDateString("sv-SE"); }
+function lembrarDispensadoHoje() {
+  if (semLembrarEm === marcaSemLembrar()) return true;
+  try { return localStorage.getItem(chaveSemLembrar()) === marcaSemLembrar(); }
+  catch { return false; }
+}
+
+/* "Acerca do furto, assinale a opção correta": sem as alternativas não há
+   pergunta a responder, e o pedido viraria adivinhação. */
+const RE_COMANDO_GENERICO = /(?:assinale|marque|indique)\s+a\s+(?:única\s+)?(?:opção|alternativa|assertiva|afirmativa|afirmação|proposição)\s+(?:in)?(?:correta|certa|errada|verdadeira|falsa)|é\s+(?:in)?correto\s+(?:o que se )?afirmar?/i;
+const COMANDO_GENERICO_MAX = 200;
+
+/* A sessão a que o cartão pertence: o texto lembrado não passa de uma para outra. */
+function sessaoDoCartao(modo) {
+  return modo === "simulado" ? SIM : modo === "guiada" ? lerGuiada().ativa?.inicio : null;
+}
+
+/* Vale nas sessões de revisão: guiada, revisão espaçada, erradas e filas
+   prontas (plano do dia, erros com certeza), que não têm SIM.modo. Adaptativo,
+   intercalado e pré-teste ficam sem o pedido, para manter o ritmo de prova. */
+function pedeLembranca(q, modo) {
+  const revisao = modo === "guiada" || (modo === "simulado" && [undefined, "revisao", "erradas"].includes(SIM?.modo));
+  if (!revisao || !(APP_STATE.respostas[q.id] || []).length) return false;
+  const ce = formatoDaQuestao(q) === "CE";
+  /* Interpretação: a resposta está no texto. C/E com texto-base usa a barra
+     fixa de resposta no celular, sem lugar para o pedido. */
+  if (q.textoApoio && (ce || q.disciplina === "Língua Portuguesa")) return false;
+  if (!ce && !q.textoApoio && q.enunciado.length <= COMANDO_GENERICO_MAX && RE_COMANDO_GENERICO.test(q.enunciado)) return false;
+  return !lembrarDispensadoHoje();
+}
+
+function lembrarHtml(q, texto = "") {
+  const ce = formatoDaQuestao(q) === "CE";
+  return `<div class="estudo-painel micro lembrar" id="qlb-${q.id}">
+    <strong>${ce ? "Antes de julgar, diga a regra" : "Tente lembrar antes de ver as alternativas"}</strong>
+    <label>Você já respondeu a esta questão. ${ce ? "Que regra decide se o item está certo ou errado?" : "Que regra ou raciocínio leva à resposta?"} Diga para si ou escreva.
+      <textarea rows="2" maxlength="300" oninput="anotarLembranca('${q.id}',this.value)" placeholder="Opcional">${escapeHtml(texto)}</textarea></label>
+    <div class="estudo-linha"><button type="button" class="btn small" onclick="mostrarOpcoes('${q.id}')">${ce ? "Julgar o item" : "Mostrar as alternativas"}</button>
+    <button type="button" class="link-btn" onclick="dispensarLembrar('${q.id}')">Não pedir mais hoje</button></div>
+  </div>`;
+}
+
+/* O tempo de escrita não é tempo de resposta: contado, viraria "Difícil" no
+   FSRS. Conta-se até a primeira letra: só pôr o cursor no campo, ou passar por
+   ele com Tab, não para o relógio. Guarda-se o tempo já decorrido, e não o instante, porque a pausa e a
+   aba oculta deslocam ui.inicio. */
+function anotarLembranca(qid, texto) {
+  const ui = qUI[qid];
+  if (!ui) return;
+  ui.lembranca = texto;
+  if (ui.antesDaEscrita === undefined) ui.antesDaEscrita = Date.now() - ui.inicio;
+}
+
+function mostrarOpcoes(qid) {
+  const ui = qUI[qid], card = $("#qc-" + qid);
+  if (!ui || !card) return;
+  if (ui.antesDaEscrita !== undefined) ui.inicio = Date.now() - ui.antesDaEscrita;
+  ui.lembrou = true;
+  $("#qlb-" + qid)?.remove();
+  card.classList.remove("lembrando");
+  card.querySelector(".q-alt, .q-op")?.focus({ preventScroll: true });
+}
+
+function dispensarLembrar(qid) {
+  semLembrarEm = marcaSemLembrar();
+  try { localStorage.setItem(chaveSemLembrar(), semLembrarEm); } catch { /* fica a cópia em memória */ }
+  mostrarOpcoes(qid);
+}
+
+/* Depois do gabarito: o que lembrou agora ao lado do que escreveu antes. */
+function compararLembrancaHtml(qid) {
+  const ui = qUI[qid];
+  if (!ui?.lembrou) return "";
+  const agora = (ui.lembranca || "").trim(), nota = lerEstudo().notas[qid];
+  if (!agora && !nota?.texto) return "";
+  const antiga = nota?.texto ? `<p><b>Sua explicação${Number.isFinite(nota.data) ? ` de ${new Date(nota.data).toLocaleDateString("pt-BR")}` : ""}.</b> ${escapeHtml(nota.texto)}</p>` : "";
+  return `<section class="estudo-painel micro"><strong>Compare com a resolução</strong>
+    ${agora ? `<p><b>O que você lembrou agora.</b> ${escapeHtml(agora)}</p>` : ""}${antiga}
+    <small>O que ficou faltando ou saiu diferente é o que você precisa rever.</small></section>`;
+}
+
 function salvarMicro(form) {
   const campo = form.querySelector("textarea");
   const texto = campo.value.trim();
