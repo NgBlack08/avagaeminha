@@ -8,6 +8,12 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**28/12/2026 — v7.355: lotes 493 e 494 da PC-PE, 35 inéditas A–E.**
+- Base v7.354, incluindo as medidas de resultado. Banco de 13.788 para 13.823 questões. IDs PCPE-71751 a PCPE-71785, próximo 71786.
+- Lote 493: Lei Henry Borel, ECA, crimes de trânsito e teoria do crime. Lote 494: LC 137/2008, prisão preventiva, Lei Henry Borel e teoria do crime.
+- Revisão de cada gabarito, alternativas e comentários. As letras foram redistribuídas para evitar a repetição de sequências. Nenhum par detectado pelo motor. Validação sem erros, 25 avisos gerais e 40 arquivos de testes aprovados.
+- Fontes dos lotes em `../material/RadarDSO-PCPE/lote493/spec.py` e `../material/RadarDSO-PCPE/lote494/spec.py`. Os gabaritos de duelo são conferidos em `public.gabaritos` com `node scripts/gerar-gabaritos-sql.js --checar`.
+
 **28/12/2026 — v7.354: medida de resultado na tela Desempenho ("O método está funcionando?").**
 - `js/medidas.js`, só leitura do histórico: retenção, erros que se repetem e acertos com dúvida. Sem estado próprio e sem mudança no Supabase.
 - Retenção = inédita de assunto sem questão NOVA há 21+ dias, com ou sem revisão no meio. Não trocar por "sem ver o assunto": com o teto de revisão perto da prova, a medida ficaria vazia para quem revisa em dia.
