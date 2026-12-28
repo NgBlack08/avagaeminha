@@ -8,6 +8,13 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**27/12/2026 — v7.349: lote 489, 35 questões reais da CEBRASPE para a PC-PE (publicação lote a lote autorizada pelo usuário).**
+- PC-MA 2026, Delegado, **gabarito definitivo**; ids `PCPE-MD26-NNN` (NNN = número no caderno). Penal 18, Processo Penal 7, Constitucional 6, Administrativo 4. Só o que cabe nos itens 22.2.3 e 22.2.5 do edital.
+- Fora por mudança de lei: 86 e 87 (dependem da Lei 15.358/2026). As demais excluídas são anuladas ou de tema fora do edital; lista em `../material/RadarDSO-PCPE/PROGRESSO.md`.
+- Gerador em `../material/RadarDSO-PCPE/lote489` (`spec.py` e `gerar.py`): corrigir na spec e regerar.
+- Auditadas pelo professor-banca: 35 gabaritos confirmados; 7 ajustes aplicados. Banco: 13.633 → 13.668.
+- Próximo: lote 490 (Processo Penal, inéditas A–E, ids PCPE-71631 a 71670) e lote 491 (Informática).
+
 **27/12/2026 — v7.348: métodos de estudo (sessão guiada, teto de revisão e fila de revisão).**
 - `js/sessao-guiada.js`: 50 min em 4 etapas; andamento só no aparelho (`questlab.guiada.v1.<conta>`), não vai ao Supabase.
 - Teto (`tetoRevisao`): revisão em até 20% do tempo que falta para a prova, piso de 7 dias. Ler a agenda sempre por `proximaRevisao()`, nunca por `srs.proxima`.
