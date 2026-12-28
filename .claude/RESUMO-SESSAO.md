@@ -8,6 +8,12 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**27/12/2026 — v7.351: lote 491, 40 inéditas A–E de Informática para a PC-PE (publicação lote a lote autorizada pelo usuário).**
+- Ids PCPE-71671 a 71710; próximo id 71711. PowerPoint 9, correio 8, redes 6, firewall e antivírus 4, golpes 4, backup 3, segurança 2, malware 2, nuvem 2. Oito gabaritos por letra; certa mais longa em 4 de 40.
+- Spec em `../material/RadarDSO-PCPE/lote491/spec.py`, gerada por `gerar_ineditas.py`. Fontes: RFC, NIST, CERT.br, CISA e Microsoft, em paráfrase.
+- Auditadas pelo professor-banca: 40 gabaritos confirmados; 13 ajustes aplicados. Banco: 13.708 → 13.748.
+- Próximo: Processo Penal (audiência de custódia, fiança, Lei 12.830/2013, aplicação da lei processual) ou rodada do Radar em FCC/IBFC, com nova confirmação da regra 3/7.
+
 **27/12/2026 — v7.350: lote 490, 40 inéditas A–E de Processo Penal para a PC-PE (publicação lote a lote autorizada pelo usuário).**
 - Ids PCPE-71631 a 71670; próximo id 71671. Perícias e cadeia de custódia 10, provas 8, ofendido e testemunhas 5, interrogatório 4, flagrante 4, preventiva 4, cautelares 3, inquérito 1, temporária 1. Oito gabaritos por letra; certa mais longa em 5 de 40.
 - Gerador novo, para qualquer lote de inéditas: `../material/RadarDSO-PCPE/gerar_ineditas.py` (lê `lote490/spec.py`; leis literais por `{CPP 158}`).
