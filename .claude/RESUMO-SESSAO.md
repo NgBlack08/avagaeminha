@@ -8,6 +8,12 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**27/12/2026 — v7.350: lote 490, 40 inéditas A–E de Processo Penal para a PC-PE (publicação lote a lote autorizada pelo usuário).**
+- Ids PCPE-71631 a 71670; próximo id 71671. Perícias e cadeia de custódia 10, provas 8, ofendido e testemunhas 5, interrogatório 4, flagrante 4, preventiva 4, cautelares 3, inquérito 1, temporária 1. Oito gabaritos por letra; certa mais longa em 5 de 40.
+- Gerador novo, para qualquer lote de inéditas: `../material/RadarDSO-PCPE/gerar_ineditas.py` (lê `lote490/spec.py`; leis literais por `{CPP 158}`).
+- Auditadas pelo professor-banca: 40 gabaritos confirmados; 10 ajustes aplicados. Banco: 13.668 → 13.708.
+- Lacunas para outro lote: audiência de custódia (art. 310 mudou com as Leis 15.272/2025 e 15.358/2026), fiança, Lei 12.830/2013 e aplicação da lei processual.
+
 **27/12/2026 — v7.349: lote 489, 35 questões reais da CEBRASPE para a PC-PE (publicação lote a lote autorizada pelo usuário).**
 - PC-MA 2026, Delegado, **gabarito definitivo**; ids `PCPE-MD26-NNN` (NNN = número no caderno). Penal 18, Processo Penal 7, Constitucional 6, Administrativo 4. Só o que cabe nos itens 22.2.3 e 22.2.5 do edital.
 - Fora por mudança de lei: 86 e 87 (dependem da Lei 15.358/2026). As demais excluídas são anuladas ou de tema fora do edital; lista em `../material/RadarDSO-PCPE/PROGRESSO.md`.
