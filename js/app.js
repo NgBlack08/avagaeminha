@@ -4281,6 +4281,7 @@ function renderDesempenho() {
       ${disciplinas.map(d => `<option ${f.disciplina === d ? "selected" : ""}>${escapeHtml(d)}</option>`).join("")}
     </select></label>
   </div>
+  ${medidasHtml({ dias: f.dias, disciplina: f.disciplina, periodo: rotPeriodo })}
   ${linhas.length ? `<div class="ds-tab-wrap"><table class="ds-tab">
     <caption class="sr-only">Desempenho por assunto, ${escapeHtml(rotPeriodo.toLowerCase())}</caption>
     <thead><tr><th scope="col">Assunto</th><th scope="col" class="num">Inéditas</th><th scope="col" class="num">Repetições</th><th scope="col" class="ds-col-tend">vs. período anterior</th></tr></thead>

@@ -8,6 +8,11 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**28/12/2026 — v7.354: medida de resultado na tela Desempenho ("O método está funcionando?").**
+- `js/medidas.js`, só leitura do histórico: retenção, erros que se repetem e acertos com dúvida. Sem estado próprio e sem mudança no Supabase.
+- Retenção = inédita de assunto sem questão NOVA há 21+ dias, com ou sem revisão no meio. Não trocar por "sem ver o assunto": com o teto de revisão perto da prova, a medida ficaria vazia para quem revisa em dia.
+- Meta de 80% só no formato da prova, com 20+ respostas ("por enquanto" até 50). A tela não diz "melhorou/piorou" de propósito. Teste: `medidas`.
+
 **27/12/2026 — v7.353: lembrar antes de ver as alternativas (método de estudo).**
 - `js/estudo.js` (`pedeLembranca`, `lembrarHtml`, `mostrarOpcoes`, `compararLembrancaHtml`): questão já respondida abre só com o enunciado na guiada, na revisão espaçada, nas erradas e nas filas prontas (SIM sem `modo`). A explicação antiga só aparece DEPOIS do gabarito.
 - Fora: adaptativo, intercalado, pré-teste, Português com texto-base, C/E com texto-base e ME de comando genérico (`RE_COMANDO_GENERICO`).

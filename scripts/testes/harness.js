@@ -31,6 +31,7 @@ const ARQUIVOS = [
   "js/elo-engine.js",
   "js/engine.js",
   "js/estudo.js",
+  "js/medidas.js",
   "js/alvo-engine.js",
   "js/alertas-engine.js",
   "js/jornada-engine.js",
