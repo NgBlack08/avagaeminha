@@ -84,7 +84,7 @@ async function podeTrocarSimulado() {
 async function iniciarDezQuestoes(revisao) {
   if (!(await podeTrocarSimulado())) return;
   let fila;
-  if (revisao) fila = semPares(questoesDevidas(), 10);
+  if (revisao) fila = filaRevisao(10);
   if (!fila || !fila.length) {
     const plano = planoEstudoDirigido();
     fila = (plano.fila.length ? plano.fila

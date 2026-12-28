@@ -14,7 +14,7 @@
     // Garante que a aplicação sempre inicie na versão mais recente:
     // consulta version.json sem cache e força reload se a página
     // carregada (possivelmente em cache do navegador/CDN) estiver desatualizada.
-    var APP_VERSION = "7.347";
+    var APP_VERSION = "7.348";
     // Exposto porque a telemetria de falhas carimba a versão em cada evento:
     // sem isso, um erro reportado não diz de qual release veio.
     window.APP_VERSION = APP_VERSION;
@@ -36,7 +36,7 @@
        requisição a terceiro fica no caminho crítico do primeiro pixel. -->
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=6d8c4223">
+  <link rel="stylesheet" href="css/styles.css?v=1f53cb59">
   <!-- Camada visual "Atlas de prova" (papel marfim, tinta petróleo). Vem
        depois do styles.css: redefine tokens e componentes sem reescrevê-lo. -->
   <link rel="stylesheet" href="css/atlas.css?v=8cbf482c">
@@ -78,7 +78,7 @@
   <script src="js/supabase-client.js?v=cd5cf8e4"></script>
   <script src="js/vendor/ts-fsrs-5.2.3.js?v=126420a9"></script>
   <script src="js/elo-engine.js?v=0109eabc"></script>
-  <script src="js/engine.js?v=8525a825"></script>
+  <script src="js/engine.js?v=be2424f7"></script>
   <script src="js/alvo-engine.js?v=86560456"></script>
   <script src="js/alertas-engine.js?v=0a87102a"></script>
   <script src="js/jornada-engine.js?v=33246bf3"></script>
@@ -90,8 +90,9 @@
   <script src="js/mapa-missoes.js?v=5694ed8a"></script>
   <script src="js/envelope.js?v=4c436f23"></script>
   <script src="js/estudo.js?v=48feb454"></script>
-  <script src="js/app.js?v=d6a996ad"></script>
-  <script src="js/motivacao.js?v=d7700090"></script>
+  <script src="js/sessao-guiada.js?v=299836f4"></script>
+  <script src="js/app.js?v=eaa00c1b"></script>
+  <script src="js/motivacao.js?v=f7025ae7"></script>
   <script src="js/desafios.js?v=8c8bd1b1"></script>
   <script src="js/jornada.js?v=647855b4"></script>
   <script src="js/admin.js?v=8445c1a1"></script>

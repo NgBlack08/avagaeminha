@@ -1124,9 +1124,37 @@ function notaFSRS(r, ideal) {
   return r.confianca === 3 && medido ? Easy : Good;
 }
 
+/* TETO PELA DATA DA PROVA.
+
+   O FSRS estica o intervalo sem saber quando é a prova: uma questão acertada
+   com certeza pode voltar em 8 dias e, na seguinte, só 66 dias depois. O teto
+   é 20% do tempo que falta até a prova, contado do dia da resposta. Ele só
+   antecipa; nunca alonga um intervalo menor do FSRS.
+
+   O piso vale quando faltam menos de 35 dias. Sem ele, a dez dias da prova o
+   teto seria de dois, e as questões já sabidas tomariam o lugar dos erros.
+   A fração e o piso são escolhas de projeto, não valores medidos. */
+const TETO_PROVA_FRACAO = 0.2;
+const TETO_PROVA_MIN_DIAS = 7;
+
+/* Início do dia da prova da trilha ativa, ou null sem data. */
+function instanteDaProva() {
+  const { dataProva } = calendarioDaProva();
+  const t = dataProva ? new Date(dataProva + "T00:00:00").getTime() : NaN;
+  return Number.isFinite(t) ? t : null;
+}
+
+/* Último instante aceitável para rever o que foi respondido em `data`. */
+function tetoRevisao(data, prova) {
+  if (prova === null || data >= prova) return Infinity;
+  const dias = Math.floor((prova - data) / 864e5 * TETO_PROVA_FRACAO);
+  return data + Math.max(TETO_PROVA_MIN_DIAS, dias) * 864e5;
+}
+
 /* Reconstitui a memória da questão a partir das tentativas sincronizadas.
    A data salva prevalece para decidir se a tentativa atual venceu. */
 function intervaloFSRS(qid, registro, ideal) {
+  const prova = instanteDaProva();
   const anteriores = (APP_STATE.respostas[qid] || [])
     .filter(r => r !== registro && Number.isFinite(r.data) && r.data <= registro.data)
     .sort((a,b) => a.data - b.data);
@@ -1137,16 +1165,41 @@ function intervaloFSRS(qid, registro, ideal) {
     const nota = notaFSRS(r, ideal);
     card = agendador.next(card || FSRS.createEmptyCard(data), data, nota).card;
     const dias = nota === FSRS.Rating.Again ? SRS_LAG_ERRO_DIAS : card.scheduled_days;
-    vencimento = r.data + dias * 864e5;
+    vencimento = Math.min(r.data + dias * 864e5, tetoRevisao(r.data, prova));
     card.due = new Date(vencimento);
   }
   return vencimento;
 }
 
+/* Data em que a questão volta. Toda leitura da agenda passa por aqui: a
+   revisão gravada antes do teto existir, ou para outra data de prova,
+   continua salva como estava e é só antecipada na leitura, contando da
+   última resposta (`registro`, quando vem, é a que ainda está sendo gravada).
+   O que já foi gravado com o teto passa sem mudança. */
+function proximaRevisao(qid, registro, prova = instanteDaProva()) {
+  const s = APP_STATE.srs[qid];
+  if (!s) return null;
+  if (prova === null || prova <= Date.now() || s.proxima <= Date.now()) return s.proxima;
+  let ultima = 0;
+  for (const r of APP_STATE.respostas[qid] || []) if (r !== registro && r.data > ultima) ultima = r.data;
+  return ultima ? Math.min(s.proxima, tetoRevisao(ultima, prova)) : s.proxima;
+}
+
+/* O piso pode levar a revisão para o dia da prova ou depois dele. Nesse caso
+   a tela não promete uma data que não serve mais. */
+function textoProximaRevisao(qid, dominou) {
+  const quando = proximaRevisao(qid), prova = instanteDaProva();
+  if (quando === null) return "";
+  if (prova !== null && prova > Date.now() && quando >= prova) return dominou
+    ? "Esta questão não volta para revisão antes da prova."
+    : "Não há nova revisão desta questão antes da prova. Releia a regra hoje.";
+  return `Esta questão volta para revisão em ${new Date(quando).toLocaleDateString("pt-BR")}.`;
+}
+
 function atualizarSRS(qid, acertou, branco, registro, ideal) {
   const s = APP_STATE.srs[qid] || { nivel: 0, proxima: 0 };
   const r = registro || { correta: acertou, branco, data: Date.now() };
-  if (acertou && !branco && s.proxima > r.data) return;
+  if (acertou && !branco && APP_STATE.srs[qid] && proximaRevisao(qid, r) > r.data) return;
   if (!branco) s.nivel = acertou && r.confianca !== 1 ? Math.min(s.nivel + 1, SRS_NIVEL_MAX) : 0;
   s.proxima = intervaloFSRS(qid, r, ideal);
   APP_STATE.srs[qid] = s;
@@ -1402,12 +1455,52 @@ function dnaDoFoco() {
 }
 
 function questoesDevidas() {
-  const agora = Date.now();
-  return QUESTOES.filter(q => {
-    if (!questaoLiberada(q) || !noEscopo(q)) return false;
-    const s = APP_STATE.srs[q.id];
-    return s && s.proxima <= agora;
-  });
+  const agora = Date.now(), prova = instanteDaProva();
+  return QUESTOES.filter(q => APP_STATE.srs[q.id] && questaoLiberada(q) && noEscopo(q)
+    && proximaRevisao(q.id, null, prova) <= agora);
+}
+
+/* ORDEM DA REVISÃO. Com mais vencidas do que cabem no dia, o sorteio dava ao
+   item já dominado a mesma chance de um erro de ontem. O nível sai da última
+   tentativa: 0 erro ou branco, 1 chute ou dúvida, 2 o resto.
+
+   As vagas são repartidas, a começar pelo erro: de cada quatro, duas são do
+   nível 0, uma do 1 e uma do 2. Prioridade absoluta virava exclusão: os erros
+   novos ocupavam tudo, e o erro já recuperado nunca tinha a segunda revisão.
+   Vaga sem candidato passa ao nível seguinte.
+
+   Dentro do nível, as disciplinas se alternam pelo peso no edital e, em cada
+   uma, vem antes a que está há mais tempo sem resposta. */
+const VAGAS_REVISAO = [0, 1, 0, 2];
+function nivelRevisao(q) {
+  const u = (APP_STATE.respostas[q.id] || []).at(-1);
+  if (!u) return 2;
+  if (u.branco || !u.correta) return 0;
+  return u.confianca === 1 || u.confianca === 2 ? 1 : 2;
+}
+/* Rodízio: a k-ésima questão de cada disciplina entra em (k + 0,5) / peso. */
+function alternarDisciplinas(questoes, peso) {
+  const vez = new Map();
+  return questoes.map(q => {
+    const k = vez.get(q.disciplina) || 0;
+    vez.set(q.disciplina, k + 1);
+    return { q, ordem: (k + 0.5) / Math.max(peso(q.disciplina), 0.1) };
+  }).sort((a, b) => a.ordem - b.ordem).map(x => x.q);
+}
+function filaRevisao(n = Infinity, ja = []) {
+  const itens = editalDoFoco()?.itensPorDisciplina || {};
+  const ultima = q => (APP_STATE.respostas[q.id] || []).at(-1)?.data || 0;
+  const niveis = [[], [], []];
+  for (const q of embaralhar(questoesDevidas()).sort((a, b) => ultima(a) - ultima(b))) niveis[nivelRevisao(q)].push(q);
+  const filas = niveis.map(qs => alternarDisciplinas(qs, d => itens[d] ?? PLANO_ITENS_PADRAO));
+  const pos = [0, 0, 0], ordem = [];
+  const total = filas.reduce((s, f) => s + f.length, 0);
+  for (let i = 0; i < total; i++) {
+    const vaga = VAGAS_REVISAO[i % VAGAS_REVISAO.length];
+    const nivel = [vaga, 0, 1, 2].find(k => pos[k] < filas[k].length);
+    ordem.push(filas[nivel][pos[nivel]++]);
+  }
+  return semPares(ordem, n, ja);
 }
 
 /* ---------------- Estatísticas do estudante ---------------- */
@@ -2423,7 +2516,7 @@ const PLANO_ITENS_PADRAO = 2;
 const PLANO_FASES = {
   base:    { id: "base",    nome: "Base",       desc: "Ampliar a cobertura do edital, sem descuidar do que já errou." },
   reforco: { id: "reforco", nome: "Reforço",   desc: "Reforçar os pontos fracos sem parar de cobrir o que falta." },
-  reta:    { id: "reta",    nome: "Reta final", desc: "Só revisão: erros e questões vencidas. Nada de conteúdo novo." },
+  reta:    { id: "reta",    nome: "Reta final", desc: "Revisão primeiro: erros e questões vencidas. Conteúdo novo só para completar a meta." },
   encerrada: { id: "encerrada", nome: "Pós-prova", desc: "Seu histórico de estudo continua disponível." },
 };
 function faseDoPlano(diasRestantes) {
@@ -2521,13 +2614,57 @@ function metaDoDia() {
    prioridade e saca de cada disciplina a cota que ela ainda deve,
    respeitando o modo da fase (revisar erros x explorar conteúdo novo).
    É o que permite um único clique resolver "o que falta hoje" em vez de
-   obrigar o candidato a entrar disciplina por disciplina. */
+   obrigar o candidato a entrar disciplina por disciplina.
+
+   Parte da fila é das revisões vencidas (COTA_REVISAO, por fase); sem isso
+   elas só apareciam para quem abrisse o Simulado de revisão. Elas entram
+   distribuídas: quem faz só dez questões leva revisão e conteúdo novo na
+   mesma proporção de quem faz todas. A cota conta só as vencidas: no último mês o
+   modo "revisar" do foco pode trazer mais erros. As frações são escolha de
+   projeto. */
+const COTA_REVISAO = { base: 0.3, reforco: 0.5, reta: 1 };
+function cotaRevisao() { return COTA_REVISAO[calendarioDaProva().fase.id] ?? 0; }
+
+/* Espalha as revisões pela fila, começando por uma delas. */
+function distribuirRevisoes(revisoes, outras) {
+  const total = revisoes.length + outras.length, fila = [];
+  let r = 0, o = 0;
+  for (let i = 0; i < total; i++)
+    fila.push(r < revisoes.length && (o >= outras.length || r * total <= i * revisoes.length) ? revisoes[r++] : outras[o++]);
+  return fila;
+}
+
+/* Desconta da cota de cada disciplina as revisões que já são dela e reparte
+   o resto em proporção. O ponto de partida muda a cada dia: com meta pequena
+   não há vaga para todas, e um desempate fixo deixaria sempre as mesmas
+   disciplinas de fora. */
+function focoSemRevisoes(foco, revisoes, vagas) {
+  const devido = foco.map(it => Math.max(0, it.restantesHoje - revisoes.filter(q => q.disciplina === it.disciplina).length));
+  const soma = devido.reduce((a, b) => a + b, 0);
+  if (soma <= vagas) return foco.map((it, i) => ({ ...it, restantesHoje: devido[i] }));
+  const dia = Math.floor(Date.parse(new Date().toLocaleDateString("sv-SE")) / 864e5);
+  const inicio = dia * 0.6180339887 % 1;
+  let acumulado = 0, dadas = 0;
+  return foco.map((it, i) => {
+    acumulado += devido[i];
+    const ate = Math.floor(acumulado * vagas / soma + inicio + 1e-9);
+    const cota = ate - dadas;
+    dadas = ate;
+    return { ...it, restantesHoje: cota };
+  });
+}
+
 function montarFilaDoDia(foco, restantes) {
   /* Foco vazio (ex.: reta final sem erros acumulados) não encerra: as
      passadas de complemento abaixo ainda montam a fila. */
   if (restantes <= 0) return [];
+  const revisoes = filaRevisao(Math.round(restantes * cotaRevisao()));
+  const total = restantes;
+  restantes -= revisoes.length;
+  if (revisoes.length) foco = focoSemRevisoes(foco, revisoes, restantes);
   const escopo = questoesDoEscopo();
-  const usados = new Set();
+  const usados = new Set(revisoes.map(q => q.id));
+  const hojeStr = new Date().toLocaleDateString("sv-SE");
   const fila = [];
   /* Trilha que treina em C/E mas faz prova A–E (PC-PE): dentro de cada
      disciplina a múltipla escolha sai primeiro e o C/E só completa a cota.
@@ -2546,11 +2683,12 @@ function montarFilaDoDia(foco, restantes) {
       const hist = APP_STATE.respostas[q.id] || [];
       if (it.modo === "revisar") {
         const u = hist[hist.length - 1];
-        return !!u && !u.branco && !u.correta;
+        /* Erro de hoje não volta hoje: ver SRS_LAG_ERRO_DIAS. */
+        return !!u && !u.branco && !u.correta && new Date(u.data).toLocaleDateString("sv-SE") !== hojeStr;
       }
       return !hist.length;
     });
-    for (const q of semPares(ordenar(pool), n, fila)) { usados.add(q.id); fila.push(q); }
+    for (const q of semPares(ordenar(pool), n, [...revisoes, ...fila])) { usados.add(q.id); fila.push(q); }
   };
   /* Primeira passada respeita a cota de cada disciplina; a segunda completa
      o que sobrou quando alguma delas esgotou o próprio estoque. */
@@ -2575,7 +2713,14 @@ function montarFilaDoDia(foco, restantes) {
       }
     }
   }
-  return fila.slice(0, restantes);
+  /* Faltou conteúdo novo e erro: as vagas que sobrarem são das demais vencidas. */
+  const extras = fila.length < restantes
+    ? filaRevisao(total).filter(q => !usados.has(q.id) && !temParEm(q, [...revisoes, ...fila])).slice(0, restantes - fila.length) : [];
+  /* Mistura também as disciplinas, na proporção do que cada uma recebeu. Em
+     blocos, quem parava antes do fim só via as primeiras do foco. */
+  const escolhidas = fila.slice(0, restantes);
+  const recebeu = d => escolhidas.filter(q => q.disciplina === d).length;
+  return distribuirRevisoes([...revisoes, ...extras], alternarDisciplinas(escolhidas, recebeu));
 }
 
 function planoEstudoDirigido() {
@@ -2679,11 +2824,19 @@ function planoEstudoDirigido() {
      para ver tudo de novo antes da prova. */
   let ritmo = null;
   if (diasRestantes !== null && diasRestantes > 0 && novasRestantes > 0) {
-    const ritmoNecessario = Math.ceil(novasRestantes / diasRestantes);
-    const diasParaCobrir = Math.ceil(novasRestantes / metaDiaria);
-    ritmo = {
-      novasRestantes, ritmoNecessario, diasParaCobrir,
-      noRitmo: diasParaCobrir <= diasRestantes,
+    /* A parte da meta que vai para revisão não cobre conteúdo novo, e ela
+       cresce perto da prova: soma-se dia a dia o que sobra para inéditas.
+       Na última semana não sobra nada, e o ritmo deixa de ser mostrado. */
+    const parteNova = d => 1 - (COTA_REVISAO[faseDoPlano(d).id] ?? 0);
+    let dias = 0, diasParaCobrir = null;
+    for (let d = diasRestantes; d > 0; d--) {
+      dias += parteNova(d);
+      if (diasParaCobrir === null && dias * metaDiaria >= novasRestantes) diasParaCobrir = diasRestantes - d + 1;
+    }
+    if (dias > 0) ritmo = {
+      novasRestantes, ritmoNecessario: Math.ceil(novasRestantes / dias),
+      diasParaCobrir: diasParaCobrir ?? Math.ceil(novasRestantes / (metaDiaria * parteNova(diasRestantes))),
+      noRitmo: diasParaCobrir !== null,
     };
   }
 
@@ -2706,8 +2859,7 @@ function pesoAdaptativo(q, ctx) {
   const s = statsQuestao(q.id);
   const discStats = ctx.porDisc.find(d => d.disciplina === q.disciplina);
   if (discStats && discStats.taxa !== null && discStats.taxa < 0.7) w += 3 * (0.7 - discStats.taxa) / 0.7 * 3;
-  const srs = APP_STATE.srs[q.id];
-  if (srs && srs.proxima <= Date.now()) w += 2.5;
+  if (APP_STATE.srs[q.id] && proximaRevisao(q.id) <= Date.now()) w += 2.5;
   if (!s.tentativas) w += 2;
   /* dificuldade-alvo. Com o rating Elo do subtópico disponível (ctx.eloSubtopicos,
      ver elo-engine.js) e a questão inédita, o alvo passa a ser a zona de 85% de

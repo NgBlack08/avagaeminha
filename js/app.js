@@ -10,6 +10,7 @@ const MAIN = () => $("#main");
 const VIEWS = [
   { id: "dashboard",  nome: "Dashboard",             ico: "◧", secao: "Treinamento" },
   { id: "planoestudo",nome: "Plano de Estudo",       ico: "📅", secao: "Treinamento" },
+  { id: "guiada",     nome: "Sessão Guiada",         ico: "◷", secao: "Treinamento" },
   { id: "jornada",    nome: "Modo Campanha",         ico: "🎮", secao: "Treinamento" },
   { id: "banco",      nome: "Banco de Questões",     ico: "▤", secao: "Treinamento" },
   { id: "caderno",    nome: "Caderno de Erros",       ico: "▤", secao: "Treinamento" },
@@ -274,6 +275,7 @@ async function tratarRetornoMercadoPago() {
 const ATLAS_ICONES = {
   caderno: "M5 3h15v18H5z M9 3v18 M3 8h3 M3 16h3 M12 8h5 M12 12h5",
   "dashboard": "M3 4h7v8H3z M14 4h7v5h-7z M3 16h7v4H3z M14 13h7v7h-7z",
+  "guiada": "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z M12 7v5l4 2",
   "planoestudo": "M3 6h18v15H3z M3 10h18 M7 3v5m10-5v5 M7 14h3m3 0h3",
   "jornada": "M5 21V3m0 1c5-4 9 4 15 0l-2 6 2 3c-6 4-10-4-15 0",
   "banco": "M3 4c3-1 6 0 9 2 3-2 6-3 9-2v15c-4-1-6 0-9 2-3-2-6-3-9-2z M12 6v15",
@@ -337,6 +339,12 @@ function navBtn(v) {
 async function navigate(view, opts = {}) {
   const fromPopstate = !!opts.fromPopstate;
   if ((opts.reteste || (view === currentView && view === "banco")) && pendenciaEstudo()) return;
+  /* Sessão guiada: o menu não pode pular a explicação obrigatória nem perder o texto. */
+  if (currentView === "guiada" && pendenciaEstudo()) {
+    closeSidebar();
+    if (fromPopstate) history.pushState({ view: currentView }, "", "#" + currentView);
+    return;
+  }
   if (SIM && currentView === "simulado" && !SIM.finalizado) {
     if (pendenciaEstudo()) {
       if (fromPopstate) history.pushState({ view: currentView }, "", "#" + currentView);
@@ -397,7 +405,7 @@ async function navigate(view, opts = {}) {
     dashboard: renderDashboard, planoestudo: renderPlanoEstudo, banco: renderBanco, caderno: renderCaderno, simulado: renderSimulado,
     prova: renderProva, ranking: renderRanking, raiox: renderRaioX, pegadinhas: renderPegadinhas,
     predicao: renderPredicao, estrategias: renderEstrategias, perfil: renderPerfil, admin: renderAdmin,
-    planos: renderPlanos, jornada: renderJornada, desempenho: renderDesempenho,
+    planos: renderPlanos, jornada: renderJornada, guiada: renderGuiada, desempenho: renderDesempenho,
   }[view];
   if (view === "banco" && opts.reteste) renderReteste(opts.reteste, opts.voltar);
   else if (view === "banco" && opts.questaoDia && typeof renderQuestaoDoDia === "function") renderQuestaoDoDia();
@@ -1113,6 +1121,7 @@ function renderDashboard() {
     </div>
     <button class="btn hero-card-cta" onclick="navigate('simulado')">${atlasIcone("simulado")} Iniciar simulado</button>
   </div>` +
+  guiadaDashboardHtml() +
   conviteRetesteHtml(sugerirReteste(), "dashboard") +
   '<questlab-envelope id="envelope-atlas" tabindex="-1"></questlab-envelope>' +
   onboardingCardHtml() +
@@ -2230,7 +2239,7 @@ async function responder(qid, resposta) {
       <span>${efeito} <span class="veredito-tempo">Seu tempo: ${tSeg} s (ideal: ${q.tempoIdealSeg} s).</span></span></div>`
     + notaCalibracaoHtml(ui.confianca, branco, res.correta)
     + (precisaExplicar({ ...res, branco, confianca: ui.confianca }) ? microHtml(q,true) : "")
-    + (!diagnostico && APP_STATE.srs[qid] ? '<p class="hint">Revisão FSRS em ' + new Date(APP_STATE.srs[qid].proxima).toLocaleDateString("pt-BR") + '</p>' : "")
+    + (!diagnostico && APP_STATE.srs[qid] ? `<p class="hint">${textoProximaRevisao(qid, res.correta && ui.confianca !== 1)}</p>` : "")
     + (ui.origemReteste ? `<section class="reteste-contexto"><h3>Compare as duas questões</h3><p>${branco
       ? "Você deixou o novo item em branco. Confira abaixo o que decide o gabarito."
       : res.correta ? "Você acertou a primeira tentativa em outro item do mesmo padrão."
@@ -2324,10 +2333,10 @@ async function responder(qid, resposta) {
   }
   if (ui.modo === "banco" && !branco && !res.correta) {
     const par = sugerirReteste(qid);
-    const revisao = APP_STATE.srs[qid]?.proxima;
+    const revisao = textoProximaRevisao(qid, false);
     if (par) slot.insertAdjacentHTML("beforeend", conviteRetesteHtml(par, "banco"));
     else if (revisao) slot.insertAdjacentHTML("beforeend", `<p class="reteste-contexto">Sem outro item disponível para este reteste.
-      Próxima revisão de ${escapeHtml(qid)} em ${new Date(revisao).toLocaleDateString("pt-BR")}.</p>`);
+      ${revisao}</p>`);
   }
   if (typeof ui.onRespondido === "function") {
     ui.onRespondido({ qid, resposta, correta: res.correta, branco, tempoMs, confianca: ui.confianca });
@@ -2405,7 +2414,7 @@ function dicaSimulado() {
     adaptativo: "Prioriza pontos fracos e revisões. Deixe os filtros em branco para incluir toda a trilha.",
     intercalado: "Alterne entre 3 e 4 assuntos prioritários. O tema só aparece após a resposta. A sessão pode ser menor se faltarem itens.",
     erradas: "Refaça questões que você errou na última tentativa.",
-    revisao: "Inclui as revisões vencidas da sua trilha, independentemente dos filtros."
+    revisao: "Traz as revisões vencidas da sua trilha, com mais vagas para erros e questões em branco. Os filtros de concurso, disciplina e formato não valem neste modo.",
   }[modo] + extra;
 }
 /* Filtros do Simulado (concurso/disciplina) — persistem entre renders,
@@ -2435,7 +2444,7 @@ async function iniciarSimulado() {
     questoes = montarIntercalado(n, filtros, { evitarNovatos: simEvitarNovatos });
     if (!questoes.length) return mostrarAlerta("Amplie os filtros para incluir ao menos 5 questões de 3 assuntos diferentes.");
   } else if (modo === "revisao") {
-    questoes = semPares(embaralhar(questoesDevidas()), n);
+    questoes = filaRevisao(n);
     if (!questoes.length) { await mostrarAlerta("Nenhuma revisão devida no momento. Bom sinal! Use o modo adaptativo."); return; }
   } else if (modo === "erradas") {
     questoes = montarSimulado(n, { ...filtros, somenteErradas: true });
@@ -3804,7 +3813,7 @@ function renderPlanoEstudo() {
   const rt = plano.ritmo;
   const coberturaPct = Math.round(pg.cobertura * 100);
   const ritmoHtml = rt ? (rt.noRitmo
-    ? `<div class="pe-ritmo ok">✓ No ritmo: com ${plano.metaDiaria} questões/dia, você cobre as ${rt.novasRestantes} não vistas em ~${rt.diasParaCobrir} dia${rt.diasParaCobrir === 1 ? "" : "s"}, dentro do prazo.</div>`
+    ? `<div class="pe-ritmo ok">✓ No ritmo: com ${plano.metaDiaria} questões/dia, você cobre as ${rt.novasRestantes} não vistas, já contando as revisões, em ~${rt.diasParaCobrir} dia${rt.diasParaCobrir === 1 ? "" : "s"}, dentro do prazo.</div>`
     : `<div class="pe-ritmo bad">⚠ Fora do ritmo: no passo atual (${plano.metaDiaria}/dia) as ${rt.novasRestantes} não vistas levariam ~${rt.diasParaCobrir} dias, mas faltam ${plano.diasRestantes}. Para cobrir tudo, faça ~${rt.ritmoNecessario}/dia — ou priorize pelo peso e aceite deixar o menos cobrado de fora.</div>`)
     : "";
   const progressoHtml = pg.total ? `
@@ -3834,10 +3843,11 @@ function renderPlanoEstudo() {
      nenhum e não dava para saber se o dia estava cumprido. */
   const hj = plano.hoje;
   const podeFechar = plano.fila.length > 0;
+  const revisoesNaFila = plano.fila.filter(q => (APP_STATE.respostas[q.id] || []).length).length;
   const streakAtual = calcularStreak().atual;
   /* Ritmo necessário só vira sugestão quando de fato aperta o passo atual —
      oferecer "ajuste para 9/dia" a quem já faz 14 seria ruído. */
-  const sugestaoRitmo = plano.ritmo && !plano.ritmo.noRitmo && plano.ritmo.ritmoNecessario > hj.meta
+  const sugestaoRitmo = plano.ritmo && !plano.ritmo.noRitmo && plano.ritmo.ritmoNecessario > hj.meta && plano.ritmo.ritmoNecessario <= META_DIARIA_MAX
     ? plano.ritmo.ritmoNecessario : null;
   const taxaHoje = hj.taxa === null ? null : Math.round(hj.taxa * 100);
   const metaDiaHtml = `
@@ -3863,10 +3873,12 @@ function renderPlanoEstudo() {
         : `<button class="btn small" onclick="iniciarMetaDoDia()" ${podeFechar ? "" : "disabled"}>▶ Fazer ${podeFechar ? `as ${plano.fila.length}` : "as"} que faltam</button>`}
       <button class="btn ghost small" onclick="abrirEditorMetaDiaria()">Ajustar meta (${hj.meta}/dia)</button>
     </div>
+    ${revisoesNaFila && !hj.cumprida
+      ? `<div class="hint" style="margin-top:8px">Nesta fila: ${revisoesNaFila} ${revisoesNaFila === 1 ? "questão já vista" : "questões já vistas"} para rever, com prioridade para os erros, e ${plano.fila.length - revisoesNaFila} de conteúdo novo, misturadas. As revisões podem passar da cota de uma disciplina.</div>` : ""}
     ${!podeFechar && !hj.cumprida
       ? `<div class="hint" style="margin-top:8px">Sem questões pendentes nas disciplinas prioritárias para montar a fila — use a revisão abaixo ou o Simulado Adaptativo.</div>` : ""}
     ${sugestaoRitmo
-      ? `<div class="pe-hoje-sugestao">Para cobrir o edital até a prova, o ritmo necessário é <b>${sugestaoRitmo}/dia</b>.
+      ? `<div class="pe-hoje-sugestao">Para ver todas as questões novas do banco até a prova, já contando as revisões, seriam <b>${sugestaoRitmo}/dia</b>. Não é preciso ver todas.
          <a href="#" onclick="definirMetaDiaria(${sugestaoRitmo});renderPlanoEstudo();return false;">Adotar esse ritmo</a></div>` : ""}
     ${hj.feitas === 0 && streakAtual > 0
       ? `<div class="pe-hoje-sugestao">🔥 Sua sequência de ${streakAtual} dia${streakAtual === 1 ? "" : "s"} se mantém com pelo menos uma questão hoje.</div>` : ""}

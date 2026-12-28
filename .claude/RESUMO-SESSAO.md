@@ -8,6 +8,12 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**27/12/2026 — v7.348: métodos de estudo (sessão guiada, teto de revisão e fila de revisão).**
+- `js/sessao-guiada.js`: 50 min em 4 etapas; andamento só no aparelho (`questlab.guiada.v1.<conta>`), não vai ao Supabase.
+- Teto (`tetoRevisao`): revisão em até 20% do tempo que falta para a prova, piso de 7 dias. Ler a agenda sempre por `proximaRevisao()`, nunca por `srs.proxima`.
+- Fila (`filaRevisao`, `montarFilaDoDia`): vagas 2-1-1 (erro/branco, chute/dúvida, certeza), mais antigas primeiro; cota da meta 30%, 50% no último mês e 100% na última semana. Frações são escolha de projeto.
+- Testes: `sessao-guiada`, `teto-prova` e `fila-revisao`. Supabase sem mudança.
+
 **27/12/2026 — v7.347: 92 questões reais da CEBRASPE para a PC-PE (publicação lote a lote autorizada pelo usuário).**
 - Lote 487: 60 da PC-MA 2026, Oficial Investigador (ids `PCPE-MA26-NNN`, NNN = número no caderno). **Gabarito preliminar**: quando sair o definitivo, reconferir, corrigir o campo `origem` e reavaliar as que ficaram fora (32, 77, 80, 83, 85).
 - Lote 488: 32 da CEBRASPE (2003 a 2026), Constitucional, Penal, Português e Arquivologia. Ids 71xxx viraram `PCPE-R71xxx` para não colidir com as inéditas.
