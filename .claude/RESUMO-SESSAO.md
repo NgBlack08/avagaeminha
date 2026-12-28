@@ -8,6 +8,13 @@ Site: `NgBlack08/avagaeminha` (GitHub Pages) + Supabase (`zxhzkucjiipsaumneccg`)
 Vanilla JS, sem build. Prova PC-AL Agente/Escrivão em **2026-12-06** (D-10 em 26/11).
 A prova SESAU-AL (Fisioterapia) já passou (01/11).
 
+**27/12/2026 — v7.347: 92 questões reais da CEBRASPE para a PC-PE (publicação lote a lote autorizada pelo usuário).**
+- Lote 487: 60 da PC-MA 2026, Oficial Investigador (ids `PCPE-MA26-NNN`, NNN = número no caderno). **Gabarito preliminar**: quando sair o definitivo, reconferir, corrigir o campo `origem` e reavaliar as que ficaram fora (32, 77, 80, 83, 85).
+- Lote 488: 32 da CEBRASPE (2003 a 2026), Constitucional, Penal, Português e Arquivologia. Ids 71xxx viraram `PCPE-R71xxx` para não colidir com as inéditas.
+- Geradores em `../material/RadarDSO-PCPE/lote487` e `lote488` (`spec*.py` e `gerar.py`): corrigir na spec e regerar. Provas e gabaritos de 2026 em `../material/provas-2026`.
+- Auditadas pelo professor-banca: 92 gabaritos confirmados; ajustes aplicados. Banco: 13.541 → 13.633.
+- Próximo: lote 489, PC-MA Delegado 2026 (gabarito definitivo), só o que couber no edital; depois Processo Penal e Informática A–E.
+
 **27/12/2026 — v7.346: 48 questões A–E para a PC-PE (commit e push pedidos pelo usuário).** Lote 486, 36 de Contabilidade (PCPE-71595 a 71630, Agente), e as 12 PCPE-AP de `js/data-pcpe-agente-apoio.js`. Auditadas pelo professor-banca: 48 gabaritos confirmados. Próximo lote de Contabilidade: mais conceitual, itens I–III, menos cálculo.
 
 **26/12/2026 — v7.345: rótulo, comando e título do texto-base não contam mais como parágrafo (commit e push pedidos pelo usuário).** `partesTextoBase` em `js/app.js` separa cabeçalho, parágrafos e fonte; autoria sem "Internet:" e "[...]" isolado também saem da contagem; trechos avulsos ficam sem ¶. Teste em `scripts/testes/texto-base.test.js`. Mantidos como estão por decisão do usuário: subtítulos no meio do texto e o poema "Socorro" (cada verso numerado).
